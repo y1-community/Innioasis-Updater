@@ -17,7 +17,7 @@
         "name": "InniClassic-1.5.2.apk",
         "browser_download_url": "https://github.com/FabianZettl/inniclassic/releases/download/v1.5.2/InniClassic-1.5.2.apk",
         "size": 27376621,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-11-24T14:57:03Z",
         "updated_at": "2026-11-24T14:57:13Z",
@@ -28,15 +28,15 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/FabianZettl/inniclassic/releases/download/v1.5.2/rom.zip",
         "size": 463695576,
-        "download_count": 57,
+        "download_count": 61,
         "content_type": "application/zip",
         "created_at": "2026-11-24T14:57:03Z",
         "updated_at": "2026-11-24T14:58:31Z",
         "url": "https://api.github.com/repos/FabianZettl/inniclassic/releases/assets/787623878"
       }
     ],
-    "mirror_downloads": 7,
-    "downloads": 64,
+    "mirror_downloads": 8,
+    "downloads": 69,
     "download_breakdown": {
       "tag": "v1.5.2",
       "mirrors": "y1-community/inniclassic-mirror",
@@ -44,7 +44,7 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/FabianZettl/inniclassic/releases/download/v1.5.2/rom.zip",
-          "downloads": 58,
+          "downloads": 62,
           "mirror_downloads": 1
         }
       ],
@@ -89,7 +89,7 @@
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.2/rom-macos.zip",
           "size": 572312853,
-          "downloads": 1
+          "downloads": 2
         }
       ]
     }
