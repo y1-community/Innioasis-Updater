@@ -4,7 +4,63 @@
   <title>Release notes from ClassyPlayer/Classy</title>
   <link rel="alternate" type="text/html" href="https://innioasis.app/firmware.html"/>
   <link rel="self" type="application/atom+xml" href="https://innioasis.app/feeds/classyplayer/classy/releases.atom"/>
-  <updated>2026-11-26T23:58:17Z</updated>
+  <updated>2026-11-29T12:43:56Z</updated>
+  <entry>
+    <id>tag:innioasis.app,2026:ClassyPlayer/Classy/20261129-beta</id>
+    <updated>2026-11-29T12:43:56Z</updated>
+    <published>2026-11-29T12:43:56Z</published>
+    <title>Classy 20261129 (beta)</title>
+    <link rel="alternate" type="text/html" href="https://github.com/ClassyPlayer/Classy/releases/tag/20261129-beta"/>
+    <innioasis:tag_name>20261129-beta</innioasis:tag_name>
+    <innioasis:prerelease>true</innioasis:prerelease>
+    <innioasis:downloads>50</innioasis:downloads>
+    <innioasis:icon_url>https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261129-beta/Classy-20261129-beta-y1.apk" title="Classy-20261129-beta-y1.apk" length="25730628" type="application/vnd.android.package-archive" innioasis:download_count="6" innioasis:asset_id="808359871"/>
+    <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261129-beta/Classy-20261129-beta.apk" title="Classy-20261129-beta.apk" length="25708952" type="application/vnd.android.package-archive" innioasis:download_count="6" innioasis:asset_id="808359873"/>
+    <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261129-beta/rom_y1_type_a.zip" title="rom_y1_type_a.zip" length="444458152" type="application/zip" innioasis:download_count="15" innioasis:asset_id="808359870"/>
+    <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261129-beta/rom_y1_type_b.zip" title="rom_y1_type_b.zip" length="441875493" type="application/zip" innioasis:download_count="2" innioasis:asset_id="808359864"/>
+    <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261129-beta/rom_y2.zip" title="rom_y2.zip" length="483342054" type="application/zip" innioasis:download_count="12" innioasis:asset_id="808359868"/>
+    <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261129-beta/SHA256SUMS.txt" title="SHA256SUMS.txt" length="430" type="text/plain; charset=utf-8" innioasis:download_count="2" innioasis:asset_id="808988603"/>
+    <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261129-beta/update-y1.json" title="update-y1.json" length="357" type="application/json" innioasis:download_count="6" innioasis:asset_id="808359863"/>
+    <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261129-beta/update.json" title="update.json" length="348" type="application/json" innioasis:download_count="7" innioasis:asset_id="808359866"/>
+    <content type="text">This is a beta release. To get it on the player, choose Settings &gt; About &gt; Update Channel &gt; Beta (on older releases: Settings &gt; General &gt; System Update &gt; Update Channel &gt; Beta).
+
+![Better support for the Y1](https://github.com/user-attachments/assets/2968866f-d248-4870-89ea-fad860f47b14)
+
+&gt; [!IMPORTANT]
+&gt; **Y1 smooth wheel:** the smooth wheel needs the firmware of this release. An in-app update installs only the app. To get it, install `rom_y1_type_a.zip` or `rom_y1_type_b.zip` with Innioasis Updater CE. A full flash erases the internal storage: first copy your files to a computer.
+
+- Wheel Mode (Smooth and Quick) now works on the Y1. The Y1 ROMs put a changed firmware into the wheel controller one time, and the app reads the 8 touch pads (16 positions a turn). A Y1 with an older ROM shows Classic, and a push on the row tells how to get the new firmware.
+- About is now in the top level of Settings, with Software Version, Update Channel, Check for Updates, Library &amp; Storage and Legal. A push on Update Channel changes it (Beta asks first). The System Update page is gone.
+- Seven quick pushes on Settings &gt; About &gt; Software Version turn on a Developer group. It has Wheel Test, which shows the touch pads as a ring and lights the pads under your thumb, and Wireless ADB.
+- The Settings menu is more consistent. Controls is now Click Wheel and Buttons, Appearance is part of Display, rows with a few values change with each push, and Wi-Fi, Bluetooth, Brightness and Volume Limit show their value on the right. With the 12-hour time format, the Hour values show AM and PM.
+- General ends with Reset Settings, Restart and Power Off, and each one asks first. The Power screen stays on a long press of the Power button.
+- The sleep timer is on the Power screen and works for all playback. Choose a preset from 15 minutes to 2 hours or a custom time from 1 minute to 24 hours. The volume fades over the last 30 seconds, then playback pauses and the screen turns off (Settings &gt; Playback &gt; After Sleep Timer can power the player off instead). A moon in the status bar shows that a timer runs.
+- New defaults for a new install and for settings that you never changed: switch toggles, the Auto theme, the clock and the battery percentage in the status bar, and faded list edges.
+- List Glide now works on the Y1, and text on the Y1 sits on the centre line of its row (it was about 4 px low).
+- On the Y1, Android&#x27;s &quot;USB mass storage&quot; screen no longer opens over the app&#x27;s question when you connect a computer (after the next restart), and the boot shows the Classy logo in place of the Rockbox animation.
+- On the Y2, a computer sees the storage over MTP again (after the next restart).
+- M4A files from the iTunes Store that store the genre as a number now show their genre. The library reads all files again one time.
+
+#### Release assets
+
+| File | Target device | Notes |
+| :--- | :--- | :--- |
+| `Classy-20261129-beta.apk` | Innioasis Y2 (Android 4.4) | Standalone launcher APK (sideload or install) |
+| `Classy-20261129-beta-y1.apk` | Innioasis Y1 (Android 4.2) | Standalone launcher APK (sideload or install) |
+| `update.json` | Innioasis Y2 | OTA update metadata for the in-app updater |
+| `update-y1.json` | Innioasis Y1 | OTA update metadata for the in-app updater |
+| `rom_y2.zip` | Innioasis Y2 (MT6582) | Complete flashable ROM with dual-storage, watchdog &amp; clickwheel keylayout |
+| `rom_y1_type_a.zip` | Innioasis Y1 (Type A) | Flashable ROM for Y1 players with original firmware 2.0.0 or higher |
+| `rom_y1_type_b.zip` | Innioasis Y1 (Type B) | Flashable ROM for Y1 players with original firmware below 2.0.0 |
+| `SHA256SUMS.txt` | All files | SHA-256 integrity checksums |
+
+Full changelog: https://github.com/ClassyPlayer/Classy/compare/20261126-beta.2...20261129-beta
+
+
+
+</content>
+  </entry>
   <entry>
     <id>tag:innioasis.app,2026:ClassyPlayer/Classy/20261126-beta.2</id>
     <updated>2026-11-26T23:58:17Z</updated>
@@ -13,13 +69,13 @@
     <link rel="alternate" type="text/html" href="https://github.com/ClassyPlayer/Classy/releases/tag/20261126-beta.2"/>
     <innioasis:tag_name>20261126-beta.2</innioasis:tag_name>
     <innioasis:prerelease>true</innioasis:prerelease>
-    <innioasis:downloads>142</innioasis:downloads>
+    <innioasis:downloads>143</innioasis:downloads>
     <innioasis:icon_url>https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png</innioasis:icon_url>
     <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261126-beta.2/Classy-20261126-beta.2-y1.apk" title="Classy-20261126-beta.2-y1.apk" length="25689713" type="application/vnd.android.package-archive" innioasis:download_count="9" innioasis:asset_id="798208345"/>
     <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261126-beta.2/Classy-20261126-beta.2.apk" title="Classy-20261126-beta.2.apk" length="25682915" type="application/vnd.android.package-archive" innioasis:download_count="7" innioasis:asset_id="798208351"/>
     <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261126-beta.2/rom_y1_type_a.zip" title="rom_y1_type_a.zip" length="444481410" type="application/zip" innioasis:download_count="68" innioasis:asset_id="798208346"/>
     <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261126-beta.2/rom_y1_type_b.zip" title="rom_y1_type_b.zip" length="439101033" type="application/zip" innioasis:download_count="4" innioasis:asset_id="798208348"/>
-    <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261126-beta.2/rom_y2.zip" title="rom_y2.zip" length="483319302" type="application/zip" innioasis:download_count="42" innioasis:asset_id="798208350"/>
+    <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261126-beta.2/rom_y2.zip" title="rom_y2.zip" length="483319302" type="application/zip" innioasis:download_count="43" innioasis:asset_id="798208350"/>
     <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261126-beta.2/SHA256SUMS.txt" title="SHA256SUMS.txt" length="434" type="text/plain" innioasis:download_count="6" innioasis:asset_id="798208344"/>
     <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261126-beta.2/update-y1.json" title="update-y1.json" length="369" type="application/json" innioasis:download_count="18" innioasis:asset_id="798208343"/>
     <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261126-beta.2/update.json" title="update.json" length="360" type="application/json" innioasis:download_count="17" innioasis:asset_id="798208342"/>
@@ -395,12 +451,12 @@ Y1 firmware is not in this release. Y1 builds are in the Y1 experimental pre-rel
     <link rel="alternate" type="text/html" href="https://github.com/ClassyPlayer/Classy/releases/tag/20261117"/>
     <innioasis:tag_name>20261117</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>142</innioasis:downloads>
+    <innioasis:downloads>143</innioasis:downloads>
     <innioasis:icon_url>https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261117/Classy-20261117.apk" title="Classy-20261117.apk" length="25264576" type="application/vnd.android.package-archive" innioasis:download_count="34" innioasis:asset_id="760307934"/>
+    <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261117/Classy-20261117.apk" title="Classy-20261117.apk" length="25264576" type="application/vnd.android.package-archive" innioasis:download_count="35" innioasis:asset_id="760307934"/>
     <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261117/rom_y2.zip" title="rom_y2.zip" length="483284092" type="application/zip" innioasis:download_count="112" innioasis:asset_id="760307932"/>
     <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261117/SHA256SUMS.txt" title="SHA256SUMS.txt" length="163" type="text/plain" innioasis:download_count="8" innioasis:asset_id="760307931"/>
-    <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261117/update.json" title="update.json" length="318" type="application/json" innioasis:download_count="67" innioasis:asset_id="760307928"/>
+    <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261117/update.json" title="update.json" length="318" type="application/json" innioasis:download_count="68" innioasis:asset_id="760307928"/>
     <content type="text">#### Release assets
 
 | File | Target device | Notes |

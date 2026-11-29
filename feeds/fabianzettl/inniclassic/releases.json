@@ -28,15 +28,15 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/FabianZettl/inniclassic/releases/download/v1.5.2/rom.zip",
         "size": 463695576,
-        "download_count": 69,
+        "download_count": 75,
         "content_type": "application/zip",
         "created_at": "2026-11-24T14:57:03Z",
         "updated_at": "2026-11-24T14:58:31Z",
         "url": "https://api.github.com/repos/FabianZettl/inniclassic/releases/assets/787623878"
       }
     ],
-    "mirror_downloads": 8,
-    "downloads": 77,
+    "mirror_downloads": 9,
+    "downloads": 84,
     "download_breakdown": {
       "tag": "v1.5.2",
       "mirrors": "y1-community/inniclassic-mirror",
@@ -44,7 +44,7 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/FabianZettl/inniclassic/releases/download/v1.5.2/rom.zip",
-          "downloads": 70,
+          "downloads": 76,
           "mirror_downloads": 1
         }
       ],
@@ -54,7 +54,7 @@
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.2/rom-windows.zip",
           "size": 652802933,
-          "downloads": 1
+          "downloads": 2
         },
         {
           "platform": "windows-legacy",
