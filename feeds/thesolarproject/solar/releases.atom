@@ -4,7 +4,103 @@
   <title>Release notes from thesolarproject/solar</title>
   <link rel="alternate" type="text/html" href="https://innioasis.app/firmware.html"/>
   <link rel="self" type="application/atom+xml" href="https://innioasis.app/feeds/thesolarproject/solar/releases.atom"/>
-  <updated>2026-11-26T19:53:56Z</updated>
+  <updated>2026-11-29T07:01:25Z</updated>
+  <entry>
+    <id>tag:innioasis.app,2026:thesolarproject/solar/20261129-0651</id>
+    <updated>2026-11-29T07:01:25Z</updated>
+    <published>2026-11-29T07:01:25Z</published>
+    <title>20261129-0651</title>
+    <link rel="alternate" type="text/html" href="https://github.com/thesolarproject/solar/releases/tag/20261129-0651"/>
+    <innioasis:tag_name>20261129-0651</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>4</innioasis:downloads>
+    <innioasis:icon_url>https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261129-0651/app-release.apk" title="app-release.apk" length="41574904" type="application/vnd.android.package-archive" innioasis:download_count="6" innioasis:asset_id="807437050"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261129-0651/rom.zip" title="rom.zip" length="976661685" type="application/zip" innioasis:download_count="1" innioasis:asset_id="807437061"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261129-0651/rom_a5.zip" title="rom_a5.zip" length="319482649" type="application/zip" innioasis:download_count="1" innioasis:asset_id="807437051"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261129-0651/rom_type_b.zip" title="rom_type_b.zip" length="504477826" type="application/zip" innioasis:download_count="1" innioasis:asset_id="807437046"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261129-0651/rom_y2.zip" title="rom_y2.zip" length="637397513" type="application/zip" innioasis:download_count="1" innioasis:asset_id="807437056"/>
+    <content type="text">&gt; **Solar** is a custom firmware and launcher for the Innioasis Y1 — a full interface replacement with podcast downloads, a global quick menu, **Reach** (Deezer + Soulseek), **Stem Player** (stem separation powered by [Lalal.ai](https://www.lalal.ai)), Y1 theme support, and **Rockbox-Y1** on the same ROM (switch without reboot).
+
+### Features
+
+- 🎛️ **Stem Player** — Gen1-style vocal/drums/bass/melody mixing on the wheel; separate local tracks with **Lalal.ai** stem separation (cache local stems; mash up 1–3 songs)
+- 🎵 **Reach** — search, play and download music from Deezer and Soulseek
+- 🎙️ **Podcasts** — search and download episodes to your Y1 over the internet
+- ⚡ **Quick menu** — global context menu for playback, queue, Wi‑Fi, Bluetooth, and more
+- 🎨 **Y1 themes** — install and apply themes from the original Y1 firmware
+- 🔊 **Rockbox-Y1** — co-installed; switch launchers from Settings (no reboot)
+
+## Assets
+
+- `app-release.apk` — signed Solar launcher
+- `rom.zip` — Y1 type A ATA firmware (2.0.0+, MT6572, SP Flash Tool included)
+- `rom_type_b.zip` — Y1 type B ATA firmware (before 2.0.0, MT6572, SP Flash Tool included)
+- `rom_y2.zip` — Y2 ATA firmware (MT6582, desparsed ext4, permissive root)
+- `rom_a5.zip` — Timmkoo A5 ATA firmware (MT6572, A5 keylayouts, family pin, SP Flash Tool included, no Rockbox bake)
+
+## Recent commits
+
+- d22f711 Merge pull request #91 from thesolarproject/feat/es-translation
+- c725f91 Merge pull request #89 from thesolarproject/perf/y1-round3-upstream
+- 7e74c9d Bump stable version for next release.
+- 613c2cc add android launcher based bluetooth
+- 90e3a7d feat(i18n): add Spanish (Spain) translation
+- 1f1b795 fix(root): don&#x27;t exec su paths that don&#x27;t exist
+- 315c564 fix(power): stop WolfiusTlsService pinning the CPU and WiFi awake
+- 6fce625 fix(ui): fast-scroll letter stuck on screen after switching screens
+- 67401ef fix(library): song lists never repainted after a SEGMENTED page landed
+- bfce6ad perf(y1): keep :watchdog out of the app bootstrap
+</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:thesolarproject/solar/20261129-0606</id>
+    <updated>2026-11-29T06:17:50Z</updated>
+    <published>2026-11-29T06:17:50Z</published>
+    <title>20261129-0606</title>
+    <link rel="alternate" type="text/html" href="https://github.com/thesolarproject/solar/releases/tag/20261129-0606"/>
+    <innioasis:tag_name>20261129-0606</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>8</innioasis:downloads>
+    <innioasis:icon_url>https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261129-0606/app-release.apk" title="app-release.apk" length="41479096" type="application/vnd.android.package-archive" innioasis:download_count="6" innioasis:asset_id="807336461"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261129-0606/rom.zip" title="rom.zip" length="976857437" type="application/zip" innioasis:download_count="2" innioasis:asset_id="807336453"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261129-0606/rom_a5.zip" title="rom_a5.zip" length="319449363" type="application/zip" innioasis:download_count="2" innioasis:asset_id="807336451"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261129-0606/rom_type_b.zip" title="rom_type_b.zip" length="504049703" type="application/zip" innioasis:download_count="2" innioasis:asset_id="807336460"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261129-0606/rom_y2.zip" title="rom_y2.zip" length="637283304" type="application/zip" innioasis:download_count="2" innioasis:asset_id="807336458"/>
+    <content type="text">&gt; **Solar** is a custom firmware and launcher for the Innioasis Y1 — a full interface replacement with podcast downloads, a global quick menu, **Reach** (Deezer + Soulseek), **Stem Player** (stem separation powered by [Lalal.ai](https://www.lalal.ai)), Y1 theme support, and **Rockbox-Y1** on the same ROM (switch without reboot).
+
+### Features
+
+- 🎛️ **Stem Player** — Gen1-style vocal/drums/bass/melody mixing on the wheel; separate local tracks with **Lalal.ai** stem separation (cache local stems; mash up 1–3 songs)
+- 🎵 **Reach** — search, play and download music from Deezer and Soulseek
+- 🎙️ **Podcasts** — search and download episodes to your Y1 over the internet
+- ⚡ **Quick menu** — global context menu for playback, queue, Wi‑Fi, Bluetooth, and more
+- 🎨 **Y1 themes** — install and apply themes from the original Y1 firmware
+- 🔊 **Rockbox-Y1** — co-installed; switch launchers from Settings (no reboot)
+
+## Assets
+
+- `app-release.apk` — signed Solar launcher
+- `rom.zip` — Y1 type A ATA firmware (2.0.0+, MT6572, SP Flash Tool included)
+- `rom_type_b.zip` — Y1 type B ATA firmware (before 2.0.0, MT6572, SP Flash Tool included)
+- `rom_y2.zip` — Y2 ATA firmware (MT6582, desparsed ext4, permissive root)
+- `rom_a5.zip` — Timmkoo A5 ATA firmware (MT6572, A5 keylayouts, family pin, SP Flash Tool included, no Rockbox bake)
+
+## Recent commits
+
+- 613c2cc add android launcher based bluetooth
+- 836e002 Bump stable version for next release.
+- 46b2f00 Merge branch &#x27;main&#x27; of https://github.com/thesolarproject/solar
+- 5f1572b fix
+- d2ec418 Bump stable version for next release.
+- 9dad609 patch
+- 9645d6e Bump stable version for next release.
+- d86ecd9 updates and stuff and stuff and stuff
+- 316771c Bump stable version for next release.
+- 1280e23 fix pdfs looking weird
+</content>
+  </entry>
   <entry>
     <id>tag:innioasis.app,2026:thesolarproject/solar/20261126-1943</id>
     <updated>2026-11-26T19:53:56Z</updated>
@@ -13,13 +109,13 @@
     <link rel="alternate" type="text/html" href="https://github.com/thesolarproject/solar/releases/tag/20261126-1943"/>
     <innioasis:tag_name>20261126-1943</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>40</innioasis:downloads>
+    <innioasis:downloads>44</innioasis:downloads>
     <innioasis:icon_url>https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-1943/app-release.apk" title="app-release.apk" length="41478975" type="application/vnd.android.package-archive" innioasis:download_count="4" innioasis:asset_id="797468399"/>
-    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-1943/rom.zip" title="rom.zip" length="976897898" type="application/zip" innioasis:download_count="21" innioasis:asset_id="797468406"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-1943/app-release.apk" title="app-release.apk" length="41478975" type="application/vnd.android.package-archive" innioasis:download_count="7" innioasis:asset_id="797468399"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-1943/rom.zip" title="rom.zip" length="976897898" type="application/zip" innioasis:download_count="24" innioasis:asset_id="797468406"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-1943/rom_a5.zip" title="rom_a5.zip" length="319442153" type="application/zip" innioasis:download_count="2" innioasis:asset_id="797468400"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-1943/rom_type_b.zip" title="rom_type_b.zip" length="508059937" type="application/zip" innioasis:download_count="3" innioasis:asset_id="797468405"/>
-    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-1943/rom_y2.zip" title="rom_y2.zip" length="637285501" type="application/zip" innioasis:download_count="12" innioasis:asset_id="797468404"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-1943/rom_y2.zip" title="rom_y2.zip" length="637285501" type="application/zip" innioasis:download_count="13" innioasis:asset_id="797468404"/>
     <content type="text">&gt; **Solar** is a custom firmware and launcher for the Innioasis Y1 — a full interface replacement with podcast downloads, a global quick menu, **Reach** (Deezer + Soulseek), **Stem Player** (stem separation powered by [Lalal.ai](https://www.lalal.ai)), Y1 theme support, and **Rockbox-Y1** on the same ROM (switch without reboot).
 
 ### Features
@@ -63,7 +159,7 @@
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>43</innioasis:downloads>
     <innioasis:icon_url>https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-1810/app-release.apk" title="app-release.apk" length="41478558" type="application/vnd.android.package-archive" innioasis:download_count="3" innioasis:asset_id="797155067"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-1810/app-release.apk" title="app-release.apk" length="41478558" type="application/vnd.android.package-archive" innioasis:download_count="4" innioasis:asset_id="797155067"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-1810/rom.zip" title="rom.zip" length="976886120" type="application/zip" innioasis:download_count="5" innioasis:asset_id="797155070"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-1810/rom_a5.zip" title="rom_a5.zip" length="319444423" type="application/zip" innioasis:download_count="2" innioasis:asset_id="797155066"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-1810/rom_type_b.zip" title="rom_type_b.zip" length="503888889" type="application/zip" innioasis:download_count="2" innioasis:asset_id="797155072"/>
@@ -111,7 +207,7 @@
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>37</innioasis:downloads>
     <innioasis:icon_url>https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-1735/app-release.apk" title="app-release.apk" length="41478389" type="application/vnd.android.package-archive" innioasis:download_count="2" innioasis:asset_id="797038441"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-1735/app-release.apk" title="app-release.apk" length="41478389" type="application/vnd.android.package-archive" innioasis:download_count="3" innioasis:asset_id="797038441"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-1735/rom.zip" title="rom.zip" length="976985996" type="application/zip" innioasis:download_count="2" innioasis:asset_id="797038444"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-1735/rom_a5.zip" title="rom_a5.zip" length="319435805" type="application/zip" innioasis:download_count="2" innioasis:asset_id="797038450"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-1735/rom_type_b.zip" title="rom_type_b.zip" length="508388612" type="application/zip" innioasis:download_count="2" innioasis:asset_id="797038442"/>
@@ -159,7 +255,7 @@
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>38</innioasis:downloads>
     <innioasis:icon_url>https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-1624/app-release.apk" title="app-release.apk" length="41477001" type="application/vnd.android.package-archive" innioasis:download_count="5" innioasis:asset_id="796771537"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-1624/app-release.apk" title="app-release.apk" length="41477001" type="application/vnd.android.package-archive" innioasis:download_count="7" innioasis:asset_id="796771537"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-1624/rom.zip" title="rom.zip" length="976933710" type="application/zip" innioasis:download_count="2" innioasis:asset_id="796771528"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-1624/rom_a5.zip" title="rom_a5.zip" length="319444389" type="application/zip" innioasis:download_count="2" innioasis:asset_id="796771541"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-1624/rom_type_b.zip" title="rom_type_b.zip" length="508068721" type="application/zip" innioasis:download_count="2" innioasis:asset_id="796771529"/>
@@ -207,7 +303,7 @@
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>38</innioasis:downloads>
     <innioasis:icon_url>https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-1036/app-release.apk" title="app-release.apk" length="41476734" type="application/vnd.android.package-archive" innioasis:download_count="4" innioasis:asset_id="795436982"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-1036/app-release.apk" title="app-release.apk" length="41476734" type="application/vnd.android.package-archive" innioasis:download_count="5" innioasis:asset_id="795436982"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-1036/rom.zip" title="rom.zip" length="976863673" type="application/zip" innioasis:download_count="2" innioasis:asset_id="795436984"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-1036/rom_a5.zip" title="rom_a5.zip" length="319444859" type="application/zip" innioasis:download_count="2" innioasis:asset_id="795436981"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-1036/rom_type_b.zip" title="rom_type_b.zip" length="504110771" type="application/zip" innioasis:download_count="2" innioasis:asset_id="795436985"/>
@@ -255,7 +351,7 @@
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>36</innioasis:downloads>
     <innioasis:icon_url>https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-0950/app-release.apk" title="app-release.apk" length="41466635" type="application/vnd.android.package-archive" innioasis:download_count="4" innioasis:asset_id="795271626"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-0950/app-release.apk" title="app-release.apk" length="41466635" type="application/vnd.android.package-archive" innioasis:download_count="5" innioasis:asset_id="795271626"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-0950/rom.zip" title="rom.zip" length="976929501" type="application/zip" innioasis:download_count="2" innioasis:asset_id="795271622"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-0950/rom_a5.zip" title="rom_a5.zip" length="319436017" type="application/zip" innioasis:download_count="2" innioasis:asset_id="795271620"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-0950/rom_type_b.zip" title="rom_type_b.zip" length="508095279" type="application/zip" innioasis:download_count="2" innioasis:asset_id="795271625"/>
@@ -303,7 +399,7 @@
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>41</innioasis:downloads>
     <innioasis:icon_url>https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-0856/app-release.apk" title="app-release.apk" length="41465810" type="application/vnd.android.package-archive" innioasis:download_count="7" innioasis:asset_id="795087455"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-0856/app-release.apk" title="app-release.apk" length="41465810" type="application/vnd.android.package-archive" innioasis:download_count="8" innioasis:asset_id="795087455"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-0856/rom.zip" title="rom.zip" length="976959474" type="application/zip" innioasis:download_count="4" innioasis:asset_id="795087451"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-0856/rom_a5.zip" title="rom_a5.zip" length="319431710" type="application/zip" innioasis:download_count="3" innioasis:asset_id="795087456"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-0856/rom_type_b.zip" title="rom_type_b.zip" length="508315458" type="application/zip" innioasis:download_count="3" innioasis:asset_id="795087457"/>
@@ -351,7 +447,7 @@
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>38</innioasis:downloads>
     <innioasis:icon_url>https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-0807/app-release.apk" title="app-release.apk" length="21267257" type="application/vnd.android.package-archive" innioasis:download_count="3" innioasis:asset_id="794911111"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-0807/app-release.apk" title="app-release.apk" length="21267257" type="application/vnd.android.package-archive" innioasis:download_count="6" innioasis:asset_id="794911111"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-0807/rom.zip" title="rom.zip" length="980127755" type="application/zip" innioasis:download_count="2" innioasis:asset_id="794911113"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-0807/rom_a5.zip" title="rom_a5.zip" length="297290753" type="application/zip" innioasis:download_count="2" innioasis:asset_id="794911110"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20261126-0807/rom_type_b.zip" title="rom_type_b.zip" length="486597719" type="application/zip" innioasis:download_count="2" innioasis:asset_id="794911109"/>
@@ -973,9 +1069,9 @@
     <link rel="alternate" type="text/html" href="https://github.com/thesolarproject/solar/releases/tag/y2-base"/>
     <innioasis:tag_name>y2-base</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>104</innioasis:downloads>
+    <innioasis:downloads>106</innioasis:downloads>
     <innioasis:icon_url>https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/y2-base/rom_y2.zip" title="rom_y2.zip" length="635849224" type="application/zip" innioasis:download_count="77" innioasis:asset_id="490538589"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/y2-base/rom_y2.zip" title="rom_y2.zip" length="635849224" type="application/zip" innioasis:download_count="79" innioasis:asset_id="490538589"/>
     <content type="text"></content>
   </entry>
   <entry>
@@ -986,9 +1082,9 @@
     <link rel="alternate" type="text/html" href="https://github.com/thesolarproject/solar/releases/tag/type-a-base"/>
     <innioasis:tag_name>type-a-base</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>138</innioasis:downloads>
+    <innioasis:downloads>140</innioasis:downloads>
     <innioasis:icon_url>https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/type-a-base/rom.zip" title="rom.zip" length="981273156" type="application/zip" innioasis:download_count="103" innioasis:asset_id="480574971"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/type-a-base/rom.zip" title="rom.zip" length="981273156" type="application/zip" innioasis:download_count="105" innioasis:asset_id="480574971"/>
     <content type="text"></content>
   </entry>
   <entry>
@@ -1250,7 +1346,7 @@ Features
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>207</innioasis:downloads>
     <innioasis:icon_url>https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-1236/app-release.apk" title="app-release.apk" length="11917815" type="application/vnd.android.package-archive" innioasis:download_count="16" innioasis:asset_id="462149693"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-1236/app-release.apk" title="app-release.apk" length="11917815" type="application/vnd.android.package-archive" innioasis:download_count="18" innioasis:asset_id="462149693"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-1236/rom.zip" title="rom.zip" length="454811715" type="application/zip" innioasis:download_count="130" innioasis:asset_id="462149692"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-1236/rom_type_b.zip" title="rom_type_b.zip" length="406503923" type="application/zip" innioasis:download_count="24" innioasis:asset_id="462149694"/>
     <content type="text">&gt; **Solar** is a custom firmware and launcher for the [Innioasis Y1](https://github.com/y1-community/InnioasisY1Themes) — a full interface replacement with podcast downloads, a global quick menu, **Reach** (Deezer + Soulseek), Y1 theme support, and **Rockbox-Y1** on the same ROM (switch without reboot).
@@ -1293,7 +1389,7 @@ Features
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>109</innioasis:downloads>
     <innioasis:icon_url>https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-1125/app-release.apk" title="app-release.apk" length="11915122" type="application/vnd.android.package-archive" innioasis:download_count="15" innioasis:asset_id="462100080"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-1125/app-release.apk" title="app-release.apk" length="11915122" type="application/vnd.android.package-archive" innioasis:download_count="16" innioasis:asset_id="462100080"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-1125/rom.zip" title="rom.zip" length="454745977" type="application/zip" innioasis:download_count="30" innioasis:asset_id="462100083"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-1125/rom_type_b.zip" title="rom_type_b.zip" length="406236815" type="application/zip" innioasis:download_count="22" innioasis:asset_id="462100081"/>
     <content type="text">&gt; **Solar** is a custom firmware and launcher for the [Innioasis Y1](https://github.com/y1-community/InnioasisY1Themes) — a full interface replacement with podcast downloads, a global quick menu, **Reach** (Deezer + Soulseek), Y1 theme support, and **Rockbox-Y1** on the same ROM (switch without reboot).
@@ -1336,7 +1432,7 @@ Features
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>113</innioasis:downloads>
     <innioasis:icon_url>https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-1120/app-release.apk" title="app-release.apk" length="11915313" type="application/vnd.android.package-archive" innioasis:download_count="15" innioasis:asset_id="462096230"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-1120/app-release.apk" title="app-release.apk" length="11915313" type="application/vnd.android.package-archive" innioasis:download_count="16" innioasis:asset_id="462096230"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-1120/rom.zip" title="rom.zip" length="454762803" type="application/zip" innioasis:download_count="29" innioasis:asset_id="462096231"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-1120/rom_type_b.zip" title="rom_type_b.zip" length="406224357" type="application/zip" innioasis:download_count="21" innioasis:asset_id="462096232"/>
     <content type="text">&gt; **Solar** is a custom firmware and launcher for the [Innioasis Y1](https://github.com/y1-community/InnioasisY1Themes) — a full interface replacement with podcast downloads, a global quick menu, **Reach** (Deezer + Soulseek), Y1 theme support, and **Rockbox-Y1** on the same ROM (switch without reboot).
@@ -1379,7 +1475,7 @@ Features
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>107</innioasis:downloads>
     <innioasis:icon_url>https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-1110/app-release.apk" title="app-release.apk" length="11914912" type="application/vnd.android.package-archive" innioasis:download_count="15" innioasis:asset_id="462090016"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-1110/app-release.apk" title="app-release.apk" length="11914912" type="application/vnd.android.package-archive" innioasis:download_count="16" innioasis:asset_id="462090016"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-1110/rom.zip" title="rom.zip" length="454750046" type="application/zip" innioasis:download_count="25" innioasis:asset_id="462090018"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-1110/rom_type_b.zip" title="rom_type_b.zip" length="406555908" type="application/zip" innioasis:download_count="22" innioasis:asset_id="462090017"/>
     <content type="text">&gt; **Solar** is a custom firmware and launcher for the [Innioasis Y1](https://github.com/y1-community/InnioasisY1Themes) — a full interface replacement with podcast downloads, a global quick menu, **Reach** (Deezer + Soulseek), Y1 theme support, and **Rockbox-Y1** on the same ROM (switch without reboot).
@@ -1422,7 +1518,7 @@ Features
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>99</innioasis:downloads>
     <innioasis:icon_url>https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-1102/app-release.apk" title="app-release.apk" length="11914613" type="application/vnd.android.package-archive" innioasis:download_count="15" innioasis:asset_id="462084011"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-1102/app-release.apk" title="app-release.apk" length="11914613" type="application/vnd.android.package-archive" innioasis:download_count="16" innioasis:asset_id="462084011"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-1102/rom.zip" title="rom.zip" length="454766683" type="application/zip" innioasis:download_count="24" innioasis:asset_id="462084009"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-1102/rom_type_b.zip" title="rom_type_b.zip" length="411180005" type="application/zip" innioasis:download_count="21" innioasis:asset_id="462084010"/>
     <content type="text">&gt; **Solar** is a custom firmware and launcher for the [Innioasis Y1](https://github.com/y1-community/InnioasisY1Themes) — a full interface replacement with podcast downloads, a global quick menu, **Reach** (Deezer + Soulseek), Y1 theme support, and **Rockbox-Y1** on the same ROM (switch without reboot).
@@ -1465,7 +1561,7 @@ Features
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>101</innioasis:downloads>
     <innioasis:icon_url>https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-1023/app-release.apk" title="app-release.apk" length="11914022" type="application/vnd.android.package-archive" innioasis:download_count="16" innioasis:asset_id="462056534"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-1023/app-release.apk" title="app-release.apk" length="11914022" type="application/vnd.android.package-archive" innioasis:download_count="17" innioasis:asset_id="462056534"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-1023/rom.zip" title="rom.zip" length="454766711" type="application/zip" innioasis:download_count="23" innioasis:asset_id="462056537"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-1023/rom_type_b.zip" title="rom_type_b.zip" length="406239262" type="application/zip" innioasis:download_count="22" innioasis:asset_id="462056535"/>
     <content type="text">&gt; **Solar** is a custom firmware and launcher for the [Innioasis Y1](https://github.com/y1-community/InnioasisY1Themes) — a full interface replacement with podcast downloads, a global quick menu, **Reach** (Deezer + Soulseek), Y1 theme support, and **Rockbox-Y1** on the same ROM (switch without reboot).
@@ -1509,7 +1605,7 @@ Features
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>111</innioasis:downloads>
     <innioasis:icon_url>https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-1005/app-release.apk" title="app-release.apk" length="11913472" type="application/vnd.android.package-archive" innioasis:download_count="18" innioasis:asset_id="462042401"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-1005/app-release.apk" title="app-release.apk" length="11913472" type="application/vnd.android.package-archive" innioasis:download_count="19" innioasis:asset_id="462042401"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-1005/rom.zip" title="rom.zip" length="454750593" type="application/zip" innioasis:download_count="29" innioasis:asset_id="462042399"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-1005/rom_type_b.zip" title="rom_type_b.zip" length="410355530" type="application/zip" innioasis:download_count="24" innioasis:asset_id="462042398"/>
     <content type="text">&gt; **Solar** is a custom firmware and launcher for the [Innioasis Y1](https://github.com/y1-community/InnioasisY1Themes) — a full interface replacement with podcast downloads, a global quick menu, **Reach** (Deezer + Soulseek), Y1 theme support, and **Rockbox-Y1** on the same ROM (switch without reboot).
@@ -1553,7 +1649,7 @@ Features
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>114</innioasis:downloads>
     <innioasis:icon_url>https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-0956/app-release.apk" title="app-release.apk" length="11913474" type="application/vnd.android.package-archive" innioasis:download_count="17" innioasis:asset_id="462035279"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-0956/app-release.apk" title="app-release.apk" length="11913474" type="application/vnd.android.package-archive" innioasis:download_count="18" innioasis:asset_id="462035279"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-0956/rom.zip" title="rom.zip" length="454786607" type="application/zip" innioasis:download_count="26" innioasis:asset_id="462035278"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-0956/rom_type_b.zip" title="rom_type_b.zip" length="407483884" type="application/zip" innioasis:download_count="23" innioasis:asset_id="462035276"/>
     <content type="text">&gt; **Solar** is a custom firmware and launcher for the [Innioasis Y1](https://github.com/y1-community/InnioasisY1Themes) — a full interface replacement with podcast downloads, a global quick menu, **Reach** (Deezer + Soulseek), Y1 theme support, and **Rockbox-Y1** on the same ROM (switch without reboot).
@@ -1597,7 +1693,7 @@ Features
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>109</innioasis:downloads>
     <innioasis:icon_url>https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-0636/app-release.apk" title="app-release.apk" length="11908438" type="application/vnd.android.package-archive" innioasis:download_count="17" innioasis:asset_id="461889816"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-0636/app-release.apk" title="app-release.apk" length="11908438" type="application/vnd.android.package-archive" innioasis:download_count="18" innioasis:asset_id="461889816"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-0636/rom.zip" title="rom.zip" length="454823470" type="application/zip" innioasis:download_count="28" innioasis:asset_id="461889814"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-0636/rom_type_b.zip" title="rom_type_b.zip" length="410330989" type="application/zip" innioasis:download_count="23" innioasis:asset_id="461889813"/>
     <content type="text">&gt; **Solar** is a custom firmware and launcher for the [Innioasis Y1](https://github.com/y1-community/InnioasisY1Themes) — a full interface replacement with podcast downloads, a global quick menu, **Reach** (Deezer + Soulseek), Y1 theme support, and **Rockbox-Y1** on the same ROM (switch without reboot).
@@ -1642,7 +1738,7 @@ Features
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>111</innioasis:downloads>
     <innioasis:icon_url>https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-0550/app-release.apk" title="app-release.apk" length="11906829" type="application/vnd.android.package-archive" innioasis:download_count="17" innioasis:asset_id="461862850"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-0550/app-release.apk" title="app-release.apk" length="11906829" type="application/vnd.android.package-archive" innioasis:download_count="18" innioasis:asset_id="461862850"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-0550/rom.zip" title="rom.zip" length="454788812" type="application/zip" innioasis:download_count="26" innioasis:asset_id="461862851"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260630-0550/rom_type_b.zip" title="rom_type_b.zip" length="407516967" type="application/zip" innioasis:download_count="25" innioasis:asset_id="461862849"/>
     <content type="text">&gt; **Solar** is a custom firmware and launcher for the [Innioasis Y1](https://github.com/y1-community/InnioasisY1Themes) — a full interface replacement with podcast downloads, a global quick menu, **Reach** (Deezer + Soulseek), Y1 theme support, and **Rockbox-Y1** on the same ROM (switch without reboot).
@@ -2758,7 +2854,7 @@ Features
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>208</innioasis:downloads>
     <innioasis:icon_url>https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260628-1014/app-release.apk" title="app-release.apk" length="11815142" type="application/vnd.android.package-archive" innioasis:download_count="21" innioasis:asset_id="459193880"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260628-1014/app-release.apk" title="app-release.apk" length="11815142" type="application/vnd.android.package-archive" innioasis:download_count="23" innioasis:asset_id="459193880"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260628-1014/rom.zip" title="rom.zip" length="454747885" type="application/zip" innioasis:download_count="39" innioasis:asset_id="459193881"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260628-1014/rom_type_b.zip" title="rom_type_b.zip" length="407576004" type="application/zip" innioasis:download_count="29" innioasis:asset_id="459193882"/>
     <content type="text"># Solar 0.2 (9c40a2d) — stable
@@ -2805,7 +2901,7 @@ Features
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>151</innioasis:downloads>
     <innioasis:icon_url>https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260627-0304/app-release.apk" title="app-release.apk" length="11815148" type="application/vnd.android.package-archive" innioasis:download_count="21" innioasis:asset_id="459191506"/>
+    <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260627-0304/app-release.apk" title="app-release.apk" length="11815148" type="application/vnd.android.package-archive" innioasis:download_count="24" innioasis:asset_id="459191506"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260627-0304/rom.zip" title="rom.zip" length="454835631" type="application/zip" innioasis:download_count="45" innioasis:asset_id="459191504"/>
     <link rel="enclosure" href="https://github.com/thesolarproject/solar/releases/download/20260627-0304/rom_type_b.zip" title="rom_type_b.zip" length="407466709" type="application/zip" innioasis:download_count="29" innioasis:asset_id="459191505"/>
     <content type="text"># Solar 0.1 (c6c0bbe) — stable
