@@ -1,5 +1,304 @@
 [
   {
+    "id": 462717795,
+    "tag_name": "20261129-2223",
+    "name": "20261129-2223",
+    "body": "> **Solar** is a custom firmware and launcher for the Innioasis Y1 \u2014 a full interface replacement with podcast downloads, a global quick menu, **Reach** (Deezer + Soulseek), **Stem Player** (stem separation powered by [Lalal.ai](https://www.lalal.ai)), Y1 theme support, and **Rockbox-Y1** on the same ROM (switch without reboot).\n\n### Features\n\n- \ud83c\udf9b\ufe0f **Stem Player** \u2014 Gen1-style vocal/drums/bass/melody mixing on the wheel; separate local tracks with **Lalal.ai** stem separation (cache local stems; mash up 1\u20133 songs)\n- \ud83c\udfb5 **Reach** \u2014 search, play and download music from Deezer and Soulseek\n- \ud83c\udf99\ufe0f **Podcasts** \u2014 search and download episodes to your Y1 over the internet\n- \u26a1 **Quick menu** \u2014 global context menu for playback, queue, Wi\u2011Fi, Bluetooth, and more\n- \ud83c\udfa8 **Y1 themes** \u2014 install and apply themes from the original Y1 firmware\n- \ud83d\udd0a **Rockbox-Y1** \u2014 co-installed; switch launchers from Settings (no reboot)\n\n## Assets\n\n- `app-release.apk` \u2014 signed Solar launcher\n- `rom.zip` \u2014 Y1 type A ATA firmware (2.0.0+, MT6572, SP Flash Tool included)\n- `rom_type_b.zip` \u2014 Y1 type B ATA firmware (before 2.0.0, MT6572, SP Flash Tool included)\n- `rom_y2.zip` \u2014 Y2 ATA firmware (MT6582, desparsed ext4, permissive root)\n- `rom_a5.zip` \u2014 Timmkoo A5 ATA firmware (MT6572, A5 keylayouts, family pin, SP Flash Tool included, no Rockbox bake)\n\n## Recent commits\n\n- da799aa bro\n- c8c64b6 Bump stable version for next release.\n- 00a14c4 Merge origin/main: keep the local version bump on the conflict.\n- 4d69e93 bro\n- 1c57098 bluetooth fix 1\n- 1d4c4b4 Bump stable version for next release.\n- 008e637 fix 1 of issue #90\n- d3dae00 Bump stable version for next release.\n- d22f711 Merge pull request #91 from thesolarproject/feat/es-translation\n- c725f91 Merge pull request #89 from thesolarproject/perf/y1-round3-upstream\n",
+    "draft": false,
+    "prerelease": false,
+    "created_at": "2026-11-29T22:23:13Z",
+    "published_at": "2026-11-29T22:33:41Z",
+    "html_url": "https://github.com/y1-community/solar/releases/tag/20261129-2223",
+    "icon_url": "https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png",
+    "icon_dark_url": "",
+    "assets": [
+      {
+        "id": 810141004,
+        "name": "app-release.apk",
+        "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261129-2223/app-release.apk",
+        "size": 41577362,
+        "download_count": 2,
+        "content_type": "application/vnd.android.package-archive",
+        "created_at": "2026-11-29T22:33:12Z",
+        "updated_at": "2026-11-29T22:33:15Z",
+        "url": "https://api.github.com/repos/y1-community/solar/releases/assets/810141004"
+      },
+      {
+        "id": 810140993,
+        "name": "rom.zip",
+        "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261129-2223/rom.zip",
+        "size": 976708673,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-11-29T22:33:12Z",
+        "updated_at": "2026-11-29T22:33:40Z",
+        "url": "https://api.github.com/repos/y1-community/solar/releases/assets/810140993"
+      },
+      {
+        "id": 810140992,
+        "name": "rom_a5.zip",
+        "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261129-2223/rom_a5.zip",
+        "size": 319485713,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-11-29T22:33:12Z",
+        "updated_at": "2026-11-29T22:33:25Z",
+        "url": "https://api.github.com/repos/y1-community/solar/releases/assets/810140992"
+      },
+      {
+        "id": 810141002,
+        "name": "rom_type_b.zip",
+        "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261129-2223/rom_type_b.zip",
+        "size": 504289543,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-11-29T22:33:12Z",
+        "updated_at": "2026-11-29T22:33:29Z",
+        "url": "https://api.github.com/repos/y1-community/solar/releases/assets/810141002"
+      },
+      {
+        "id": 810141006,
+        "name": "rom_y2.zip",
+        "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261129-2223/rom_y2.zip",
+        "size": 637424845,
+        "download_count": 2,
+        "content_type": "application/zip",
+        "created_at": "2026-11-29T22:33:12Z",
+        "updated_at": "2026-11-29T22:33:40Z",
+        "url": "https://api.github.com/repos/y1-community/solar/releases/assets/810141006"
+      }
+    ],
+    "mirror_downloads": 0,
+    "downloads": 5,
+    "download_breakdown": {
+      "tag": "20261129-2223",
+      "mirrors": "",
+      "firmware": [
+        {
+          "name": "rom.zip",
+          "url": "https://github.com/y1-community/solar/releases/download/20261129-2223/rom.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_a5.zip",
+          "url": "https://github.com/y1-community/solar/releases/download/20261129-2223/rom_a5.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_type_b.zip",
+          "url": "https://github.com/y1-community/solar/releases/download/20261129-2223/rom_type_b.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2.zip",
+          "url": "https://github.com/y1-community/solar/releases/download/20261129-2223/rom_y2.zip",
+          "downloads": 2
+        }
+      ],
+      "portable": []
+    }
+  },
+  {
+    "id": 462688480,
+    "tag_name": "20261129-2132",
+    "name": "20261129-2132",
+    "body": "> **Solar** is a custom firmware and launcher for the Innioasis Y1 \u2014 a full interface replacement with podcast downloads, a global quick menu, **Reach** (Deezer + Soulseek), **Stem Player** (stem separation powered by [Lalal.ai](https://www.lalal.ai)), Y1 theme support, and **Rockbox-Y1** on the same ROM (switch without reboot).\n\n### Features\n\n- \ud83c\udf9b\ufe0f **Stem Player** \u2014 Gen1-style vocal/drums/bass/melody mixing on the wheel; separate local tracks with **Lalal.ai** stem separation (cache local stems; mash up 1\u20133 songs)\n- \ud83c\udfb5 **Reach** \u2014 search, play and download music from Deezer and Soulseek\n- \ud83c\udf99\ufe0f **Podcasts** \u2014 search and download episodes to your Y1 over the internet\n- \u26a1 **Quick menu** \u2014 global context menu for playback, queue, Wi\u2011Fi, Bluetooth, and more\n- \ud83c\udfa8 **Y1 themes** \u2014 install and apply themes from the original Y1 firmware\n- \ud83d\udd0a **Rockbox-Y1** \u2014 co-installed; switch launchers from Settings (no reboot)\n\n## Assets\n\n- `app-release.apk` \u2014 signed Solar launcher\n- `rom.zip` \u2014 Y1 type A ATA firmware (2.0.0+, MT6572, SP Flash Tool included)\n- `rom_type_b.zip` \u2014 Y1 type B ATA firmware (before 2.0.0, MT6572, SP Flash Tool included)\n- `rom_y2.zip` \u2014 Y2 ATA firmware (MT6582, desparsed ext4, permissive root)\n- `rom_a5.zip` \u2014 Timmkoo A5 ATA firmware (MT6572, A5 keylayouts, family pin, SP Flash Tool included, no Rockbox bake)\n\n## Recent commits\n\n- 00a14c4 Merge origin/main: keep the local version bump on the conflict.\n- 4d69e93 bro\n- 1c57098 bluetooth fix 1\n- 1d4c4b4 Bump stable version for next release.\n- 008e637 fix 1 of issue #90\n- d3dae00 Bump stable version for next release.\n- d22f711 Merge pull request #91 from thesolarproject/feat/es-translation\n- c725f91 Merge pull request #89 from thesolarproject/perf/y1-round3-upstream\n- 7e74c9d Bump stable version for next release.\n- 613c2cc add android launcher based bluetooth\n",
+    "draft": false,
+    "prerelease": false,
+    "created_at": "2026-11-29T21:31:37Z",
+    "published_at": "2026-11-29T21:43:21Z",
+    "html_url": "https://github.com/y1-community/solar/releases/tag/20261129-2132",
+    "icon_url": "https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png",
+    "icon_dark_url": "",
+    "assets": [
+      {
+        "id": 809992816,
+        "name": "app-release.apk",
+        "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261129-2132/app-release.apk",
+        "size": 41577521,
+        "download_count": 3,
+        "content_type": "application/vnd.android.package-archive",
+        "created_at": "2026-11-29T21:42:37Z",
+        "updated_at": "2026-11-29T21:42:39Z",
+        "url": "https://api.github.com/repos/y1-community/solar/releases/assets/809992816"
+      },
+      {
+        "id": 809992804,
+        "name": "rom.zip",
+        "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261129-2132/rom.zip",
+        "size": 976727972,
+        "download_count": 2,
+        "content_type": "application/zip",
+        "created_at": "2026-11-29T21:42:37Z",
+        "updated_at": "2026-11-29T21:43:20Z",
+        "url": "https://api.github.com/repos/y1-community/solar/releases/assets/809992804"
+      },
+      {
+        "id": 809992815,
+        "name": "rom_a5.zip",
+        "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261129-2132/rom_a5.zip",
+        "size": 319488797,
+        "download_count": 2,
+        "content_type": "application/zip",
+        "created_at": "2026-11-29T21:42:37Z",
+        "updated_at": "2026-11-29T21:42:51Z",
+        "url": "https://api.github.com/repos/y1-community/solar/releases/assets/809992815"
+      },
+      {
+        "id": 809992811,
+        "name": "rom_type_b.zip",
+        "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261129-2132/rom_type_b.zip",
+        "size": 507801291,
+        "download_count": 2,
+        "content_type": "application/zip",
+        "created_at": "2026-11-29T21:42:37Z",
+        "updated_at": "2026-11-29T21:42:56Z",
+        "url": "https://api.github.com/repos/y1-community/solar/releases/assets/809992811"
+      },
+      {
+        "id": 809992810,
+        "name": "rom_y2.zip",
+        "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261129-2132/rom_y2.zip",
+        "size": 637391169,
+        "download_count": 2,
+        "content_type": "application/zip",
+        "created_at": "2026-11-29T21:42:37Z",
+        "updated_at": "2026-11-29T21:43:00Z",
+        "url": "https://api.github.com/repos/y1-community/solar/releases/assets/809992810"
+      }
+    ],
+    "mirror_downloads": 0,
+    "downloads": 8,
+    "download_breakdown": {
+      "tag": "20261129-2132",
+      "mirrors": "",
+      "firmware": [
+        {
+          "name": "rom.zip",
+          "url": "https://github.com/y1-community/solar/releases/download/20261129-2132/rom.zip",
+          "downloads": 2
+        },
+        {
+          "name": "rom_a5.zip",
+          "url": "https://github.com/y1-community/solar/releases/download/20261129-2132/rom_a5.zip",
+          "downloads": 2
+        },
+        {
+          "name": "rom_type_b.zip",
+          "url": "https://github.com/y1-community/solar/releases/download/20261129-2132/rom_type_b.zip",
+          "downloads": 2
+        },
+        {
+          "name": "rom_y2.zip",
+          "url": "https://github.com/y1-community/solar/releases/download/20261129-2132/rom_y2.zip",
+          "downloads": 2
+        }
+      ],
+      "portable": []
+    }
+  },
+  {
+    "id": 462655907,
+    "tag_name": "20261129-2038",
+    "name": "20261129-2038",
+    "body": "> **Solar** is a custom firmware and launcher for the Innioasis Y1 \u2014 a full interface replacement with podcast downloads, a global quick menu, **Reach** (Deezer + Soulseek), **Stem Player** (stem separation powered by [Lalal.ai](https://www.lalal.ai)), Y1 theme support, and **Rockbox-Y1** on the same ROM (switch without reboot).\n\n### Features\n\n- \ud83c\udf9b\ufe0f **Stem Player** \u2014 Gen1-style vocal/drums/bass/melody mixing on the wheel; separate local tracks with **Lalal.ai** stem separation (cache local stems; mash up 1\u20133 songs)\n- \ud83c\udfb5 **Reach** \u2014 search, play and download music from Deezer and Soulseek\n- \ud83c\udf99\ufe0f **Podcasts** \u2014 search and download episodes to your Y1 over the internet\n- \u26a1 **Quick menu** \u2014 global context menu for playback, queue, Wi\u2011Fi, Bluetooth, and more\n- \ud83c\udfa8 **Y1 themes** \u2014 install and apply themes from the original Y1 firmware\n- \ud83d\udd0a **Rockbox-Y1** \u2014 co-installed; switch launchers from Settings (no reboot)\n\n## Assets\n\n- `app-release.apk` \u2014 signed Solar launcher\n- `rom.zip` \u2014 Y1 type A ATA firmware (2.0.0+, MT6572, SP Flash Tool included)\n- `rom_type_b.zip` \u2014 Y1 type B ATA firmware (before 2.0.0, MT6572, SP Flash Tool included)\n- `rom_y2.zip` \u2014 Y2 ATA firmware (MT6582, desparsed ext4, permissive root)\n- `rom_a5.zip` \u2014 Timmkoo A5 ATA firmware (MT6572, A5 keylayouts, family pin, SP Flash Tool included, no Rockbox bake)\n\n## Recent commits\n\n- 008e637 fix 1 of issue #90\n- d3dae00 Bump stable version for next release.\n- d22f711 Merge pull request #91 from thesolarproject/feat/es-translation\n- c725f91 Merge pull request #89 from thesolarproject/perf/y1-round3-upstream\n- 7e74c9d Bump stable version for next release.\n- 613c2cc add android launcher based bluetooth\n- 90e3a7d feat(i18n): add Spanish (Spain) translation\n- 1f1b795 fix(root): don't exec su paths that don't exist\n- 315c564 fix(power): stop WolfiusTlsService pinning the CPU and WiFi awake\n- 6fce625 fix(ui): fast-scroll letter stuck on screen after switching screens\n",
+    "draft": false,
+    "prerelease": false,
+    "created_at": "2026-11-29T20:37:53Z",
+    "published_at": "2026-11-29T20:48:37Z",
+    "html_url": "https://github.com/y1-community/solar/releases/tag/20261129-2038",
+    "icon_url": "https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png",
+    "icon_dark_url": "",
+    "assets": [
+      {
+        "id": 809833550,
+        "name": "app-release.apk",
+        "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261129-2038/app-release.apk",
+        "size": 41576503,
+        "download_count": 3,
+        "content_type": "application/vnd.android.package-archive",
+        "created_at": "2026-11-29T20:48:01Z",
+        "updated_at": "2026-11-29T20:48:03Z",
+        "url": "https://api.github.com/repos/y1-community/solar/releases/assets/809833550"
+      },
+      {
+        "id": 809833532,
+        "name": "rom.zip",
+        "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261129-2038/rom.zip",
+        "size": 976655112,
+        "download_count": 2,
+        "content_type": "application/zip",
+        "created_at": "2026-11-29T20:48:01Z",
+        "updated_at": "2026-11-29T20:48:36Z",
+        "url": "https://api.github.com/repos/y1-community/solar/releases/assets/809833532"
+      },
+      {
+        "id": 809833548,
+        "name": "rom_a5.zip",
+        "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261129-2038/rom_a5.zip",
+        "size": 319489578,
+        "download_count": 2,
+        "content_type": "application/zip",
+        "created_at": "2026-11-29T20:48:01Z",
+        "updated_at": "2026-11-29T20:48:12Z",
+        "url": "https://api.github.com/repos/y1-community/solar/releases/assets/809833548"
+      },
+      {
+        "id": 809833535,
+        "name": "rom_type_b.zip",
+        "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261129-2038/rom_type_b.zip",
+        "size": 504084718,
+        "download_count": 2,
+        "content_type": "application/zip",
+        "created_at": "2026-11-29T20:48:01Z",
+        "updated_at": "2026-11-29T20:48:23Z",
+        "url": "https://api.github.com/repos/y1-community/solar/releases/assets/809833535"
+      },
+      {
+        "id": 809833529,
+        "name": "rom_y2.zip",
+        "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261129-2038/rom_y2.zip",
+        "size": 637416585,
+        "download_count": 2,
+        "content_type": "application/zip",
+        "created_at": "2026-11-29T20:48:01Z",
+        "updated_at": "2026-11-29T20:48:26Z",
+        "url": "https://api.github.com/repos/y1-community/solar/releases/assets/809833529"
+      }
+    ],
+    "mirror_downloads": 4,
+    "downloads": 12,
+    "download_breakdown": {
+      "tag": "20261129-2038",
+      "mirrors": "y1-community/solar-mirror",
+      "firmware": [
+        {
+          "name": "rom.zip",
+          "url": "https://github.com/y1-community/solar/releases/download/20261129-2038/rom.zip",
+          "downloads": 6,
+          "mirror_downloads": 4,
+          "mirror_unallocated": 4
+        },
+        {
+          "name": "rom_a5.zip",
+          "url": "https://github.com/y1-community/solar/releases/download/20261129-2038/rom_a5.zip",
+          "downloads": 2
+        },
+        {
+          "name": "rom_type_b.zip",
+          "url": "https://github.com/y1-community/solar/releases/download/20261129-2038/rom_type_b.zip",
+          "downloads": 2
+        },
+        {
+          "name": "rom_y2.zip",
+          "url": "https://github.com/y1-community/solar/releases/download/20261129-2038/rom_y2.zip",
+          "downloads": 2
+        }
+      ],
+      "portable": []
+    }
+  },
+  {
     "id": 462135735,
     "tag_name": "20261129-0651",
     "name": "20261129-0651",
@@ -17,7 +316,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261129-0651/app-release.apk",
         "size": 41574904,
-        "download_count": 11,
+        "download_count": 12,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-11-29T07:00:41Z",
         "updated_at": "2026-11-29T07:00:43Z",
@@ -28,7 +327,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261129-0651/rom.zip",
         "size": 976661685,
-        "download_count": 11,
+        "download_count": 12,
         "content_type": "application/zip",
         "created_at": "2026-11-29T07:00:41Z",
         "updated_at": "2026-11-29T07:01:24Z",
@@ -39,7 +338,7 @@
         "name": "rom_a5.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261129-0651/rom_a5.zip",
         "size": 319482649,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-29T07:00:41Z",
         "updated_at": "2026-11-29T07:00:51Z",
@@ -50,7 +349,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261129-0651/rom_type_b.zip",
         "size": 504477826,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-29T07:00:41Z",
         "updated_at": "2026-11-29T07:01:00Z",
@@ -61,7 +360,7 @@
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261129-0651/rom_y2.zip",
         "size": 637397513,
-        "download_count": 4,
+        "download_count": 6,
         "content_type": "application/zip",
         "created_at": "2026-11-29T07:00:41Z",
         "updated_at": "2026-11-29T07:01:02Z",
@@ -69,7 +368,7 @@
       }
     ],
     "mirror_downloads": 28,
-    "downloads": 47,
+    "downloads": 52,
     "download_breakdown": {
       "tag": "20261129-0651",
       "mirrors": "y1-community/solar-mirror",
@@ -77,25 +376,25 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261129-0651/rom.zip",
-          "downloads": 12,
+          "downloads": 13,
           "mirror_downloads": 1
         },
         {
           "name": "rom_a5.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261129-0651/rom_a5.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261129-0651/rom_type_b.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261129-0651/rom_y2.zip",
-          "downloads": 5,
+          "downloads": 7,
           "mirror_downloads": 1
         }
       ],
@@ -289,7 +588,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261129-0606/app-release.apk",
         "size": 41479096,
-        "download_count": 7,
+        "download_count": 8,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-11-29T06:17:12Z",
         "updated_at": "2026-11-29T06:17:14Z",
@@ -300,7 +599,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261129-0606/rom.zip",
         "size": 976857437,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-29T06:17:11Z",
         "updated_at": "2026-11-29T06:17:49Z",
@@ -311,7 +610,7 @@
         "name": "rom_a5.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261129-0606/rom_a5.zip",
         "size": 319449363,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-29T06:17:11Z",
         "updated_at": "2026-11-29T06:17:24Z",
@@ -322,7 +621,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261129-0606/rom_type_b.zip",
         "size": 504049703,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-29T06:17:12Z",
         "updated_at": "2026-11-29T06:17:29Z",
@@ -333,7 +632,7 @@
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261129-0606/rom_y2.zip",
         "size": 637283304,
-        "download_count": 2,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-11-29T06:17:12Z",
         "updated_at": "2026-11-29T06:17:30Z",
@@ -341,7 +640,7 @@
       }
     ],
     "mirror_downloads": 28,
-    "downloads": 36,
+    "downloads": 41,
     "download_breakdown": {
       "tag": "20261129-0606",
       "mirrors": "y1-community/solar-mirror",
@@ -349,25 +648,25 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261129-0606/rom.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_a5.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261129-0606/rom_a5.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261129-0606/rom_type_b.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261129-0606/rom_y2.zip",
-          "downloads": 3,
+          "downloads": 5,
           "mirror_downloads": 1
         }
       ],
@@ -561,7 +860,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-1943/app-release.apk",
         "size": 41478975,
-        "download_count": 8,
+        "download_count": 9,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-11-26T19:53:14Z",
         "updated_at": "2026-11-26T19:53:16Z",
@@ -572,7 +871,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-1943/rom.zip",
         "size": 976897898,
-        "download_count": 24,
+        "download_count": 26,
         "content_type": "application/zip",
         "created_at": "2026-11-26T19:53:15Z",
         "updated_at": "2026-11-26T19:53:55Z",
@@ -583,7 +882,7 @@
         "name": "rom_a5.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-1943/rom_a5.zip",
         "size": 319442153,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-26T19:53:14Z",
         "updated_at": "2026-11-26T19:53:27Z",
@@ -594,7 +893,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-1943/rom_type_b.zip",
         "size": 508059937,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-11-26T19:53:14Z",
         "updated_at": "2026-11-26T19:53:33Z",
@@ -605,7 +904,7 @@
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-1943/rom_y2.zip",
         "size": 637285501,
-        "download_count": 13,
+        "download_count": 14,
         "content_type": "application/zip",
         "created_at": "2026-11-26T19:53:14Z",
         "updated_at": "2026-11-26T19:53:39Z",
@@ -613,7 +912,7 @@
       }
     ],
     "mirror_downloads": 30,
-    "downloads": 72,
+    "downloads": 77,
     "download_breakdown": {
       "tag": "20261126-1943",
       "mirrors": "y1-community/solar-mirror",
@@ -621,25 +920,25 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-1943/rom.zip",
-          "downloads": 25,
+          "downloads": 27,
           "mirror_downloads": 1
         },
         {
           "name": "rom_a5.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-1943/rom_a5.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-1943/rom_type_b.zip",
-          "downloads": 4,
+          "downloads": 5,
           "mirror_downloads": 1
         },
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-1943/rom_y2.zip",
-          "downloads": 14,
+          "downloads": 15,
           "mirror_downloads": 1
         }
       ],
@@ -833,7 +1132,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-1810/app-release.apk",
         "size": 41478558,
-        "download_count": 5,
+        "download_count": 6,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-11-26T18:19:17Z",
         "updated_at": "2026-11-26T18:19:19Z",
@@ -844,7 +1143,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-1810/rom.zip",
         "size": 976886120,
-        "download_count": 5,
+        "download_count": 6,
         "content_type": "application/zip",
         "created_at": "2026-11-26T18:19:17Z",
         "updated_at": "2026-11-26T18:19:47Z",
@@ -855,7 +1154,7 @@
         "name": "rom_a5.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-1810/rom_a5.zip",
         "size": 319444423,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-26T18:19:17Z",
         "updated_at": "2026-11-26T18:19:28Z",
@@ -866,7 +1165,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-1810/rom_type_b.zip",
         "size": 503888889,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-26T18:19:17Z",
         "updated_at": "2026-11-26T18:19:32Z",
@@ -877,7 +1176,7 @@
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-1810/rom_y2.zip",
         "size": 637257683,
-        "download_count": 6,
+        "download_count": 7,
         "content_type": "application/zip",
         "created_at": "2026-11-26T18:19:17Z",
         "updated_at": "2026-11-26T18:19:35Z",
@@ -885,7 +1184,7 @@
       }
     ],
     "mirror_downloads": 28,
-    "downloads": 43,
+    "downloads": 47,
     "download_breakdown": {
       "tag": "20261126-1810",
       "mirrors": "y1-community/solar-mirror",
@@ -893,25 +1192,25 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-1810/rom.zip",
-          "downloads": 6,
+          "downloads": 7,
           "mirror_downloads": 1
         },
         {
           "name": "rom_a5.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-1810/rom_a5.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-1810/rom_type_b.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-1810/rom_y2.zip",
-          "downloads": 7,
+          "downloads": 8,
           "mirror_downloads": 1
         }
       ],
@@ -1105,7 +1404,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-1735/app-release.apk",
         "size": 41478389,
-        "download_count": 4,
+        "download_count": 5,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-11-26T17:45:50Z",
         "updated_at": "2026-11-26T17:45:53Z",
@@ -1116,7 +1415,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-1735/rom.zip",
         "size": 976985996,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-26T17:45:50Z",
         "updated_at": "2026-11-26T17:46:24Z",
@@ -1127,7 +1426,7 @@
         "name": "rom_a5.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-1735/rom_a5.zip",
         "size": 319435805,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-26T17:45:51Z",
         "updated_at": "2026-11-26T17:46:08Z",
@@ -1138,7 +1437,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-1735/rom_type_b.zip",
         "size": 508388612,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-26T17:45:50Z",
         "updated_at": "2026-11-26T17:46:11Z",
@@ -1149,7 +1448,7 @@
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-1735/rom_y2.zip",
         "size": 637283394,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-11-26T17:45:50Z",
         "updated_at": "2026-11-26T17:46:18Z",
@@ -1157,7 +1456,7 @@
       }
     ],
     "mirror_downloads": 28,
-    "downloads": 37,
+    "downloads": 41,
     "download_breakdown": {
       "tag": "20261126-1735",
       "mirrors": "y1-community/solar-mirror",
@@ -1165,25 +1464,25 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-1735/rom.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_a5.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-1735/rom_a5.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-1735/rom_type_b.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-1735/rom_y2.zip",
-          "downloads": 4,
+          "downloads": 5,
           "mirror_downloads": 1
         }
       ],
@@ -1377,7 +1676,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-1624/app-release.apk",
         "size": 41477001,
-        "download_count": 8,
+        "download_count": 9,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-11-26T16:34:42Z",
         "updated_at": "2026-11-26T16:34:45Z",
@@ -1388,7 +1687,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-1624/rom.zip",
         "size": 976933710,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-26T16:34:42Z",
         "updated_at": "2026-11-26T16:35:21Z",
@@ -1399,7 +1698,7 @@
         "name": "rom_a5.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-1624/rom_a5.zip",
         "size": 319444389,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-26T16:34:42Z",
         "updated_at": "2026-11-26T16:34:59Z",
@@ -1410,7 +1709,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-1624/rom_type_b.zip",
         "size": 508068721,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-26T16:34:42Z",
         "updated_at": "2026-11-26T16:35:06Z",
@@ -1421,7 +1720,7 @@
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-1624/rom_y2.zip",
         "size": 637274538,
-        "download_count": 4,
+        "download_count": 5,
         "content_type": "application/zip",
         "created_at": "2026-11-26T16:34:42Z",
         "updated_at": "2026-11-26T16:35:07Z",
@@ -1429,7 +1728,7 @@
       }
     ],
     "mirror_downloads": 28,
-    "downloads": 38,
+    "downloads": 42,
     "download_breakdown": {
       "tag": "20261126-1624",
       "mirrors": "y1-community/solar-mirror",
@@ -1437,25 +1736,25 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-1624/rom.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_a5.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-1624/rom_a5.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-1624/rom_type_b.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-1624/rom_y2.zip",
-          "downloads": 5,
+          "downloads": 6,
           "mirror_downloads": 1
         }
       ],
@@ -1649,7 +1948,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-1036/app-release.apk",
         "size": 41476734,
-        "download_count": 6,
+        "download_count": 7,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-11-26T10:47:32Z",
         "updated_at": "2026-11-26T10:47:35Z",
@@ -1660,7 +1959,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-1036/rom.zip",
         "size": 976863673,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-26T10:47:32Z",
         "updated_at": "2026-11-26T10:47:57Z",
@@ -1671,7 +1970,7 @@
         "name": "rom_a5.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-1036/rom_a5.zip",
         "size": 319444859,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-26T10:47:32Z",
         "updated_at": "2026-11-26T10:47:44Z",
@@ -1682,7 +1981,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-1036/rom_type_b.zip",
         "size": 504110771,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-26T10:47:32Z",
         "updated_at": "2026-11-26T10:47:47Z",
@@ -1693,7 +1992,7 @@
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-1036/rom_y2.zip",
         "size": 637245599,
-        "download_count": 4,
+        "download_count": 5,
         "content_type": "application/zip",
         "created_at": "2026-11-26T10:47:32Z",
         "updated_at": "2026-11-26T10:47:49Z",
@@ -1701,7 +2000,7 @@
       }
     ],
     "mirror_downloads": 28,
-    "downloads": 38,
+    "downloads": 42,
     "download_breakdown": {
       "tag": "20261126-1036",
       "mirrors": "y1-community/solar-mirror",
@@ -1709,25 +2008,25 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-1036/rom.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_a5.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-1036/rom_a5.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-1036/rom_type_b.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-1036/rom_y2.zip",
-          "downloads": 5,
+          "downloads": 6,
           "mirror_downloads": 1
         }
       ],
@@ -1921,7 +2220,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-0950/app-release.apk",
         "size": 41466635,
-        "download_count": 6,
+        "download_count": 7,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-11-26T10:01:10Z",
         "updated_at": "2026-11-26T10:01:12Z",
@@ -1932,7 +2231,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-0950/rom.zip",
         "size": 976929501,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-26T10:01:09Z",
         "updated_at": "2026-11-26T10:01:44Z",
@@ -1943,7 +2242,7 @@
         "name": "rom_a5.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-0950/rom_a5.zip",
         "size": 319436017,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-26T10:01:09Z",
         "updated_at": "2026-11-26T10:01:28Z",
@@ -1954,7 +2253,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-0950/rom_type_b.zip",
         "size": 508095279,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-26T10:01:10Z",
         "updated_at": "2026-11-26T10:01:40Z",
@@ -1965,7 +2264,7 @@
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-0950/rom_y2.zip",
         "size": 637243707,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-26T10:01:09Z",
         "updated_at": "2026-11-26T10:01:40Z",
@@ -1973,7 +2272,7 @@
       }
     ],
     "mirror_downloads": 28,
-    "downloads": 36,
+    "downloads": 40,
     "download_breakdown": {
       "tag": "20261126-0950",
       "mirrors": "y1-community/solar-mirror",
@@ -1981,25 +2280,25 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-0950/rom.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_a5.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-0950/rom_a5.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-0950/rom_type_b.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-0950/rom_y2.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         }
       ],
@@ -2193,7 +2492,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-0856/app-release.apk",
         "size": 41465810,
-        "download_count": 9,
+        "download_count": 10,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-11-26T09:07:42Z",
         "updated_at": "2026-11-26T09:07:44Z",
@@ -2204,7 +2503,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-0856/rom.zip",
         "size": 976959474,
-        "download_count": 4,
+        "download_count": 5,
         "content_type": "application/zip",
         "created_at": "2026-11-26T09:07:42Z",
         "updated_at": "2026-11-26T09:08:26Z",
@@ -2215,7 +2514,7 @@
         "name": "rom_a5.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-0856/rom_a5.zip",
         "size": 319431710,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-11-26T09:07:42Z",
         "updated_at": "2026-11-26T09:07:56Z",
@@ -2226,7 +2525,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-0856/rom_type_b.zip",
         "size": 508315458,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-11-26T09:07:42Z",
         "updated_at": "2026-11-26T09:08:09Z",
@@ -2237,7 +2536,7 @@
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-0856/rom_y2.zip",
         "size": 637245152,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-11-26T09:07:42Z",
         "updated_at": "2026-11-26T09:08:09Z",
@@ -2245,7 +2544,7 @@
       }
     ],
     "mirror_downloads": 28,
-    "downloads": 41,
+    "downloads": 45,
     "download_breakdown": {
       "tag": "20261126-0856",
       "mirrors": "y1-community/solar-mirror",
@@ -2253,25 +2552,25 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-0856/rom.zip",
-          "downloads": 5,
+          "downloads": 6,
           "mirror_downloads": 1
         },
         {
           "name": "rom_a5.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-0856/rom_a5.zip",
-          "downloads": 4,
+          "downloads": 5,
           "mirror_downloads": 1
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-0856/rom_type_b.zip",
-          "downloads": 4,
+          "downloads": 5,
           "mirror_downloads": 1
         },
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-0856/rom_y2.zip",
-          "downloads": 4,
+          "downloads": 5,
           "mirror_downloads": 1
         }
       ],
@@ -2465,7 +2764,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-0807/app-release.apk",
         "size": 21267257,
-        "download_count": 7,
+        "download_count": 8,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-11-26T08:15:46Z",
         "updated_at": "2026-11-26T08:15:47Z",
@@ -2476,7 +2775,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-0807/rom.zip",
         "size": 980127755,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-26T08:15:46Z",
         "updated_at": "2026-11-26T08:16:14Z",
@@ -2487,7 +2786,7 @@
         "name": "rom_a5.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-0807/rom_a5.zip",
         "size": 297290753,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-26T08:15:46Z",
         "updated_at": "2026-11-26T08:16:00Z",
@@ -2498,7 +2797,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-0807/rom_type_b.zip",
         "size": 486597719,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-26T08:15:46Z",
         "updated_at": "2026-11-26T08:16:00Z",
@@ -2509,7 +2808,7 @@
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-0807/rom_y2.zip",
         "size": 639176144,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-11-26T08:15:46Z",
         "updated_at": "2026-11-26T08:16:05Z",
@@ -2517,7 +2816,7 @@
       }
     ],
     "mirror_downloads": 29,
-    "downloads": 38,
+    "downloads": 42,
     "download_breakdown": {
       "tag": "20261126-0807",
       "mirrors": "y1-community/solar-mirror",
@@ -2525,25 +2824,25 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-0807/rom.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_a5.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-0807/rom_a5.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-0807/rom_type_b.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-0807/rom_y2.zip",
-          "downloads": 4,
+          "downloads": 5,
           "mirror_downloads": 1
         }
       ],
@@ -2737,7 +3036,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-0747/app-release.apk",
         "size": 21267295,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-11-26T07:55:42Z",
         "updated_at": "2026-11-26T07:55:43Z",
@@ -2748,7 +3047,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-0747/rom.zip",
         "size": 980017481,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-26T07:55:42Z",
         "updated_at": "2026-11-26T07:56:13Z",
@@ -2759,7 +3058,7 @@
         "name": "rom_a5.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-0747/rom_a5.zip",
         "size": 297296287,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-26T07:55:42Z",
         "updated_at": "2026-11-26T07:55:52Z",
@@ -2770,7 +3069,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-0747/rom_type_b.zip",
         "size": 486413595,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-26T07:55:42Z",
         "updated_at": "2026-11-26T07:55:59Z",
@@ -2781,7 +3080,7 @@
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-0747/rom_y2.zip",
         "size": 639158278,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-26T07:55:42Z",
         "updated_at": "2026-11-26T07:56:01Z",
@@ -2789,7 +3088,7 @@
       }
     ],
     "mirror_downloads": 28,
-    "downloads": 36,
+    "downloads": 40,
     "download_breakdown": {
       "tag": "20261126-0747",
       "mirrors": "y1-community/solar-mirror",
@@ -2797,25 +3096,25 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-0747/rom.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_a5.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-0747/rom_a5.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-0747/rom_type_b.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-0747/rom_y2.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         }
       ],
@@ -3009,7 +3308,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-0247/app-release.apk",
         "size": 21267068,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-11-26T02:57:29Z",
         "updated_at": "2026-11-26T02:57:30Z",
@@ -3020,7 +3319,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-0247/rom.zip",
         "size": 980162775,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-11-26T02:57:29Z",
         "updated_at": "2026-11-26T02:58:03Z",
@@ -3031,7 +3330,7 @@
         "name": "rom_a5.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-0247/rom_a5.zip",
         "size": 297296144,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-26T02:57:29Z",
         "updated_at": "2026-11-26T02:57:41Z",
@@ -3042,7 +3341,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-0247/rom_type_b.zip",
         "size": 486357841,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-26T02:57:29Z",
         "updated_at": "2026-11-26T02:57:51Z",
@@ -3053,7 +3352,7 @@
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-0247/rom_y2.zip",
         "size": 639152952,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-11-26T02:57:29Z",
         "updated_at": "2026-11-26T02:57:56Z",
@@ -3061,7 +3360,7 @@
       }
     ],
     "mirror_downloads": 28,
-    "downloads": 38,
+    "downloads": 42,
     "download_breakdown": {
       "tag": "20261126-0247",
       "mirrors": "y1-community/solar-mirror",
@@ -3069,25 +3368,25 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-0247/rom.zip",
-          "downloads": 4,
+          "downloads": 5,
           "mirror_downloads": 1
         },
         {
           "name": "rom_a5.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-0247/rom_a5.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-0247/rom_type_b.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-0247/rom_y2.zip",
-          "downloads": 4,
+          "downloads": 5,
           "mirror_downloads": 1
         }
       ],
@@ -3281,7 +3580,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-0120/app-release.apk",
         "size": 21267053,
-        "download_count": 4,
+        "download_count": 5,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-11-26T01:32:15Z",
         "updated_at": "2026-11-26T01:32:16Z",
@@ -3292,7 +3591,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-0120/rom.zip",
         "size": 980107525,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-26T01:32:15Z",
         "updated_at": "2026-11-26T01:32:52Z",
@@ -3303,7 +3602,7 @@
         "name": "rom_a5.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-0120/rom_a5.zip",
         "size": 297295912,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-26T01:32:15Z",
         "updated_at": "2026-11-26T01:32:25Z",
@@ -3314,7 +3613,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-0120/rom_type_b.zip",
         "size": 486821665,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-26T01:32:15Z",
         "updated_at": "2026-11-26T01:32:35Z",
@@ -3325,7 +3624,7 @@
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261126-0120/rom_y2.zip",
         "size": 639164909,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-26T01:32:15Z",
         "updated_at": "2026-11-26T01:32:46Z",
@@ -3333,7 +3632,7 @@
       }
     ],
     "mirror_downloads": 30,
-    "downloads": 38,
+    "downloads": 42,
     "download_breakdown": {
       "tag": "20261126-0120",
       "mirrors": "y1-community/solar-mirror",
@@ -3341,25 +3640,25 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-0120/rom.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_a5.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-0120/rom_a5.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-0120/rom_type_b.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261126-0120/rom_y2.zip",
-          "downloads": 4,
+          "downloads": 5,
           "mirror_downloads": 2
         }
       ],
@@ -3553,7 +3852,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261125-2229/app-release.apk",
         "size": 21266935,
-        "download_count": 4,
+        "download_count": 5,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-11-25T22:39:42Z",
         "updated_at": "2026-11-25T22:39:43Z",
@@ -3564,7 +3863,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261125-2229/rom.zip",
         "size": 980060148,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-11-25T22:39:42Z",
         "updated_at": "2026-11-25T22:40:14Z",
@@ -3575,7 +3874,7 @@
         "name": "rom_a5.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261125-2229/rom_a5.zip",
         "size": 297298731,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-25T22:39:42Z",
         "updated_at": "2026-11-25T22:39:54Z",
@@ -3586,7 +3885,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261125-2229/rom_type_b.zip",
         "size": 486530782,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-25T22:39:42Z",
         "updated_at": "2026-11-25T22:40:04Z",
@@ -3597,7 +3896,7 @@
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261125-2229/rom_y2.zip",
         "size": 639160851,
-        "download_count": 4,
+        "download_count": 5,
         "content_type": "application/zip",
         "created_at": "2026-11-25T22:39:42Z",
         "updated_at": "2026-11-25T22:40:10Z",
@@ -3605,7 +3904,7 @@
       }
     ],
     "mirror_downloads": 28,
-    "downloads": 39,
+    "downloads": 43,
     "download_breakdown": {
       "tag": "20261125-2229",
       "mirrors": "y1-community/solar-mirror",
@@ -3613,25 +3912,25 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261125-2229/rom.zip",
-          "downloads": 4,
+          "downloads": 5,
           "mirror_downloads": 1
         },
         {
           "name": "rom_a5.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261125-2229/rom_a5.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261125-2229/rom_type_b.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261125-2229/rom_y2.zip",
-          "downloads": 5,
+          "downloads": 6,
           "mirror_downloads": 1
         }
       ],
@@ -3825,7 +4124,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261125-2054/app-release.apk",
         "size": 21265727,
-        "download_count": 4,
+        "download_count": 5,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-11-25T21:04:47Z",
         "updated_at": "2026-11-25T21:04:49Z",
@@ -3836,7 +4135,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261125-2054/rom.zip",
         "size": 980075921,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-25T21:04:47Z",
         "updated_at": "2026-11-25T21:05:13Z",
@@ -3847,7 +4146,7 @@
         "name": "rom_a5.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261125-2054/rom_a5.zip",
         "size": 297296916,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-25T21:04:47Z",
         "updated_at": "2026-11-25T21:04:58Z",
@@ -3858,7 +4157,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261125-2054/rom_type_b.zip",
         "size": 486742853,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-25T21:04:47Z",
         "updated_at": "2026-11-25T21:05:02Z",
@@ -3869,7 +4168,7 @@
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261125-2054/rom_y2.zip",
         "size": 639152152,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-25T21:04:47Z",
         "updated_at": "2026-11-25T21:05:09Z",
@@ -3877,7 +4176,7 @@
       }
     ],
     "mirror_downloads": 28,
-    "downloads": 36,
+    "downloads": 40,
     "download_breakdown": {
       "tag": "20261125-2054",
       "mirrors": "y1-community/solar-mirror",
@@ -3885,25 +4184,25 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261125-2054/rom.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_a5.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261125-2054/rom_a5.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261125-2054/rom_type_b.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261125-2054/rom_y2.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         }
       ],
@@ -4097,7 +4396,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261125-1956/app-release.apk",
         "size": 19976756,
-        "download_count": 4,
+        "download_count": 5,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-11-25T20:05:09Z",
         "updated_at": "2026-11-25T20:05:11Z",
@@ -4108,7 +4407,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261125-1956/rom.zip",
         "size": 980150536,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-25T20:05:09Z",
         "updated_at": "2026-11-25T20:05:41Z",
@@ -4119,7 +4418,7 @@
         "name": "rom_a5.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261125-1956/rom_a5.zip",
         "size": 296003318,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-25T20:05:09Z",
         "updated_at": "2026-11-25T20:05:26Z",
@@ -4130,7 +4429,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261125-1956/rom_type_b.zip",
         "size": 485568899,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-25T20:05:09Z",
         "updated_at": "2026-11-25T20:05:25Z",
@@ -4141,7 +4440,7 @@
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261125-1956/rom_y2.zip",
         "size": 638479056,
-        "download_count": 4,
+        "download_count": 5,
         "content_type": "application/zip",
         "created_at": "2026-11-25T20:05:09Z",
         "updated_at": "2026-11-25T20:05:32Z",
@@ -4149,7 +4448,7 @@
       }
     ],
     "mirror_downloads": 28,
-    "downloads": 38,
+    "downloads": 42,
     "download_breakdown": {
       "tag": "20261125-1956",
       "mirrors": "y1-community/solar-mirror",
@@ -4157,25 +4456,25 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261125-1956/rom.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_a5.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261125-1956/rom_a5.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261125-1956/rom_type_b.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261125-1956/rom_y2.zip",
-          "downloads": 5,
+          "downloads": 6,
           "mirror_downloads": 1
         }
       ],
@@ -4369,7 +4668,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261125-1803/app-release.apk",
         "size": 19969947,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-11-25T18:12:12Z",
         "updated_at": "2026-11-25T18:12:14Z",
@@ -4380,7 +4679,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261125-1803/rom.zip",
         "size": 978893824,
-        "download_count": 6,
+        "download_count": 7,
         "content_type": "application/zip",
         "created_at": "2026-11-25T18:12:12Z",
         "updated_at": "2026-11-25T18:12:52Z",
@@ -4391,7 +4690,7 @@
         "name": "rom_a5.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261125-1803/rom_a5.zip",
         "size": 296010391,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-25T18:12:12Z",
         "updated_at": "2026-11-25T18:12:24Z",
@@ -4402,7 +4701,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261125-1803/rom_type_b.zip",
         "size": 485944933,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-25T18:12:12Z",
         "updated_at": "2026-11-25T18:12:32Z",
@@ -4413,7 +4712,7 @@
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261125-1803/rom_y2.zip",
         "size": 638472710,
-        "download_count": 5,
+        "download_count": 6,
         "content_type": "application/zip",
         "created_at": "2026-11-25T18:12:12Z",
         "updated_at": "2026-11-25T18:12:37Z",
@@ -4421,7 +4720,7 @@
       }
     ],
     "mirror_downloads": 28,
-    "downloads": 43,
+    "downloads": 47,
     "download_breakdown": {
       "tag": "20261125-1803",
       "mirrors": "y1-community/solar-mirror",
@@ -4429,25 +4728,25 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261125-1803/rom.zip",
-          "downloads": 7,
+          "downloads": 8,
           "mirror_downloads": 1
         },
         {
           "name": "rom_a5.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261125-1803/rom_a5.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261125-1803/rom_type_b.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261125-1803/rom_y2.zip",
-          "downloads": 6,
+          "downloads": 7,
           "mirror_downloads": 1
         }
       ],
@@ -4641,7 +4940,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261124-2250/app-release.apk",
         "size": 19969933,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-11-24T22:59:01Z",
         "updated_at": "2026-11-24T22:59:02Z",
@@ -4652,7 +4951,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261124-2250/rom.zip",
         "size": 978813663,
-        "download_count": 13,
+        "download_count": 14,
         "content_type": "application/zip",
         "created_at": "2026-11-24T22:59:01Z",
         "updated_at": "2026-11-24T22:59:32Z",
@@ -4663,7 +4962,7 @@
         "name": "rom_a5.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261124-2250/rom_a5.zip",
         "size": 296005359,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T22:59:01Z",
         "updated_at": "2026-11-24T22:59:10Z",
@@ -4674,7 +4973,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261124-2250/rom_type_b.zip",
         "size": 485732120,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T22:59:01Z",
         "updated_at": "2026-11-24T22:59:17Z",
@@ -4685,7 +4984,7 @@
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261124-2250/rom_y2.zip",
         "size": 638485114,
-        "download_count": 15,
+        "download_count": 16,
         "content_type": "application/zip",
         "created_at": "2026-11-24T22:59:01Z",
         "updated_at": "2026-11-24T22:59:19Z",
@@ -4693,7 +4992,7 @@
       }
     ],
     "mirror_downloads": 30,
-    "downloads": 62,
+    "downloads": 66,
     "download_breakdown": {
       "tag": "20261124-2250",
       "mirrors": "y1-community/solar-mirror",
@@ -4701,25 +5000,25 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261124-2250/rom.zip",
-          "downloads": 14,
+          "downloads": 15,
           "mirror_downloads": 1
         },
         {
           "name": "rom_a5.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261124-2250/rom_a5.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261124-2250/rom_type_b.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261124-2250/rom_y2.zip",
-          "downloads": 16,
+          "downloads": 17,
           "mirror_downloads": 1
         }
       ],
@@ -4913,7 +5212,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261124-2232/app-release.apk",
         "size": 19969947,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-11-24T22:41:37Z",
         "updated_at": "2026-11-24T22:41:38Z",
@@ -4924,7 +5223,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261124-2232/rom.zip",
         "size": 980131231,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T22:41:36Z",
         "updated_at": "2026-11-24T22:42:17Z",
@@ -4935,7 +5234,7 @@
         "name": "rom_a5.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261124-2232/rom_a5.zip",
         "size": 296004112,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T22:41:36Z",
         "updated_at": "2026-11-24T22:41:47Z",
@@ -4946,7 +5245,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261124-2232/rom_type_b.zip",
         "size": 485629834,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T22:41:37Z",
         "updated_at": "2026-11-24T22:41:55Z",
@@ -4957,7 +5256,7 @@
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261124-2232/rom_y2.zip",
         "size": 638472148,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-11-24T22:41:37Z",
         "updated_at": "2026-11-24T22:42:08Z",
@@ -4965,7 +5264,7 @@
       }
     ],
     "mirror_downloads": 28,
-    "downloads": 37,
+    "downloads": 41,
     "download_breakdown": {
       "tag": "20261124-2232",
       "mirrors": "y1-community/solar-mirror",
@@ -4973,25 +5272,25 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261124-2232/rom.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_a5.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261124-2232/rom_a5.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261124-2232/rom_type_b.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261124-2232/rom_y2.zip",
-          "downloads": 4,
+          "downloads": 5,
           "mirror_downloads": 1
         }
       ],
@@ -5185,7 +5484,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261124-2155/app-release.apk",
         "size": 19969785,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-11-24T22:04:58Z",
         "updated_at": "2026-11-24T22:05:00Z",
@@ -5196,7 +5495,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261124-2155/rom.zip",
         "size": 980042664,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T22:04:58Z",
         "updated_at": "2026-11-24T22:05:42Z",
@@ -5207,7 +5506,7 @@
         "name": "rom_a5.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261124-2155/rom_a5.zip",
         "size": 295998921,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T22:04:58Z",
         "updated_at": "2026-11-24T22:05:08Z",
@@ -5218,7 +5517,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261124-2155/rom_type_b.zip",
         "size": 485591970,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T22:04:58Z",
         "updated_at": "2026-11-24T22:05:19Z",
@@ -5229,7 +5528,7 @@
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261124-2155/rom_y2.zip",
         "size": 638468904,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T22:04:58Z",
         "updated_at": "2026-11-24T22:05:24Z",
@@ -5237,7 +5536,7 @@
       }
     ],
     "mirror_downloads": 28,
-    "downloads": 36,
+    "downloads": 40,
     "download_breakdown": {
       "tag": "20261124-2155",
       "mirrors": "y1-community/solar-mirror",
@@ -5245,25 +5544,25 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261124-2155/rom.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_a5.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261124-2155/rom_a5.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261124-2155/rom_type_b.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261124-2155/rom_y2.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         }
       ],
@@ -5457,7 +5756,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261124-2115/app-release.apk",
         "size": 19969783,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-11-24T21:24:16Z",
         "updated_at": "2026-11-24T21:24:17Z",
@@ -5468,7 +5767,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261124-2115/rom.zip",
         "size": 981587162,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T21:24:16Z",
         "updated_at": "2026-11-24T21:24:51Z",
@@ -5479,7 +5778,7 @@
         "name": "rom_a5.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261124-2115/rom_a5.zip",
         "size": 293680588,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T21:24:16Z",
         "updated_at": "2026-11-24T21:24:27Z",
@@ -5490,7 +5789,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261124-2115/rom_type_b.zip",
         "size": 488364914,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T21:24:16Z",
         "updated_at": "2026-11-24T21:24:35Z",
@@ -5501,7 +5800,7 @@
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261124-2115/rom_y2.zip",
         "size": 640636728,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-11-24T21:24:17Z",
         "updated_at": "2026-11-24T21:24:49Z",
@@ -5509,7 +5808,7 @@
       }
     ],
     "mirror_downloads": 28,
-    "downloads": 37,
+    "downloads": 41,
     "download_breakdown": {
       "tag": "20261124-2115",
       "mirrors": "y1-community/solar-mirror",
@@ -5517,25 +5816,25 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261124-2115/rom.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_a5.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261124-2115/rom_a5.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261124-2115/rom_type_b.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261124-2115/rom_y2.zip",
-          "downloads": 4,
+          "downloads": 5,
           "mirror_downloads": 1
         }
       ],
@@ -5729,7 +6028,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261124-1920/app-release.apk",
         "size": 20001161,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-11-24T19:30:31Z",
         "updated_at": "2026-11-24T19:30:33Z",
@@ -5740,7 +6039,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261124-1920/rom.zip",
         "size": 981546218,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-11-24T19:30:31Z",
         "updated_at": "2026-11-24T19:31:08Z",
@@ -5751,7 +6050,7 @@
         "name": "rom_a5.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261124-1920/rom_a5.zip",
         "size": 293722703,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T19:30:31Z",
         "updated_at": "2026-11-24T19:30:45Z",
@@ -5762,7 +6061,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261124-1920/rom_type_b.zip",
         "size": 488246938,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T19:30:31Z",
         "updated_at": "2026-11-24T19:30:55Z",
@@ -5773,7 +6072,7 @@
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261124-1920/rom_y2.zip",
         "size": 640570378,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T19:30:31Z",
         "updated_at": "2026-11-24T19:30:55Z",
@@ -5781,7 +6080,7 @@
       }
     ],
     "mirror_downloads": 28,
-    "downloads": 37,
+    "downloads": 41,
     "download_breakdown": {
       "tag": "20261124-1920",
       "mirrors": "y1-community/solar-mirror",
@@ -5789,25 +6088,25 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261124-1920/rom.zip",
-          "downloads": 4,
+          "downloads": 5,
           "mirror_downloads": 1
         },
         {
           "name": "rom_a5.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261124-1920/rom_a5.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261124-1920/rom_type_b.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         },
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20261124-1920/rom_y2.zip",
-          "downloads": 3,
+          "downloads": 4,
           "mirror_downloads": 1
         }
       ],
@@ -6001,7 +6300,7 @@
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/y2-base/rom_y2.zip",
         "size": 635849224,
-        "download_count": 79,
+        "download_count": 83,
         "content_type": "application/zip",
         "created_at": "2026-07-26T17:22:46Z",
         "updated_at": "2026-07-26T17:23:58Z",
@@ -6009,7 +6308,7 @@
       }
     ],
     "mirror_downloads": 27,
-    "downloads": 106,
+    "downloads": 110,
     "download_breakdown": {
       "tag": "y2-base",
       "mirrors": "y1-community/solar-mirror",
@@ -6017,7 +6316,7 @@
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/y1-community/solar/releases/download/y2-base/rom_y2.zip",
-          "downloads": 87,
+          "downloads": 91,
           "mirror_downloads": 8
         }
       ],
@@ -6085,7 +6384,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/type-a-base/rom.zip",
         "size": 981273156,
-        "download_count": 105,
+        "download_count": 109,
         "content_type": "application/zip",
         "created_at": "2026-07-17T16:28:52Z",
         "updated_at": "2026-07-17T16:30:36Z",
@@ -6093,7 +6392,7 @@
       }
     ],
     "mirror_downloads": 35,
-    "downloads": 140,
+    "downloads": 144,
     "download_breakdown": {
       "tag": "type-a-base",
       "mirrors": "y1-community/solar-mirror",
@@ -6101,7 +6400,7 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/type-a-base/rom.zip",
-          "downloads": 113,
+          "downloads": 117,
           "mirror_downloads": 8
         }
       ],
@@ -6169,7 +6468,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260716-0131/rom.zip",
         "size": 543852409,
-        "download_count": 835,
+        "download_count": 836,
         "content_type": "application/zip",
         "created_at": "2026-07-16T02:48:19Z",
         "updated_at": "2026-07-16T02:51:21Z",
@@ -6180,7 +6479,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260716-0131/rom_type_b.zip",
         "size": 544709464,
-        "download_count": 37,
+        "download_count": 38,
         "content_type": "application/zip",
         "created_at": "2026-07-16T02:50:01Z",
         "updated_at": "2026-07-16T02:51:00Z",
@@ -6199,7 +6498,7 @@
       }
     ],
     "mirror_downloads": 82,
-    "downloads": 1178,
+    "downloads": 1180,
     "download_breakdown": {
       "tag": "20260716-0131",
       "mirrors": "y1-community/solar-mirror",
@@ -6207,13 +6506,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260716-0131/rom.zip",
-          "downloads": 843,
+          "downloads": 844,
           "mirror_downloads": 8
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260716-0131/rom_type_b.zip",
-          "downloads": 45,
+          "downloads": 46,
           "mirror_downloads": 8
         },
         {
@@ -6370,7 +6669,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260702-1521/app-release.apk",
         "size": 12079527,
-        "download_count": 27,
+        "download_count": 28,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-07-02T15:24:51Z",
         "updated_at": "2026-07-02T15:24:52Z",
@@ -6381,7 +6680,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260702-1521/rom.zip",
         "size": 454799946,
-        "download_count": 339,
+        "download_count": 340,
         "content_type": "application/zip",
         "created_at": "2026-07-02T15:24:51Z",
         "updated_at": "2026-07-02T15:25:07Z",
@@ -6392,7 +6691,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260702-1521/rom_type_b.zip",
         "size": 407592425,
-        "download_count": 29,
+        "download_count": 30,
         "content_type": "application/zip",
         "created_at": "2026-07-02T15:24:52Z",
         "updated_at": "2026-07-02T15:25:05Z",
@@ -6400,7 +6699,7 @@
       }
     ],
     "mirror_downloads": 56,
-    "downloads": 424,
+    "downloads": 426,
     "download_breakdown": {
       "tag": "20260702-1521",
       "mirrors": "y1-community/solar-mirror",
@@ -6408,13 +6707,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260702-1521/rom.zip",
-          "downloads": 347,
+          "downloads": 348,
           "mirror_downloads": 8
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260702-1521/rom_type_b.zip",
-          "downloads": 37,
+          "downloads": 38,
           "mirror_downloads": 8
         }
       ],
@@ -6524,7 +6823,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260702-1512/app-release.apk",
         "size": 12079519,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-07-02T15:16:08Z",
         "updated_at": "2026-07-02T15:16:09Z",
@@ -6558,7 +6857,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260702-1512/app-release.apk",
         "size": 12079451,
-        "download_count": 16,
+        "download_count": 17,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-07-02T15:16:33Z",
         "updated_at": "2026-07-02T15:16:34Z",
@@ -6569,7 +6868,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260702-1512/rom.zip",
         "size": 454787990,
-        "download_count": 77,
+        "download_count": 78,
         "content_type": "application/zip",
         "created_at": "2026-07-02T15:16:33Z",
         "updated_at": "2026-07-02T15:16:49Z",
@@ -6580,7 +6879,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260702-1512/rom_type_b.zip",
         "size": 406268804,
-        "download_count": 21,
+        "download_count": 22,
         "content_type": "application/zip",
         "created_at": "2026-07-02T15:16:33Z",
         "updated_at": "2026-07-02T15:16:47Z",
@@ -6588,7 +6887,7 @@
       }
     ],
     "mirror_downloads": 61,
-    "downloads": 159,
+    "downloads": 161,
     "download_breakdown": {
       "tag": "nightly-20260702-1512",
       "mirrors": "y1-community/solar-mirror",
@@ -6596,13 +6895,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260702-1512/rom.zip",
-          "downloads": 85,
+          "downloads": 86,
           "mirror_downloads": 8
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260702-1512/rom_type_b.zip",
-          "downloads": 29,
+          "downloads": 30,
           "mirror_downloads": 8
         }
       ],
@@ -6712,7 +7011,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260701-1453/app-release.apk",
         "size": 12051734,
-        "download_count": 15,
+        "download_count": 16,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-07-01T14:58:28Z",
         "updated_at": "2026-07-01T14:58:29Z",
@@ -6723,7 +7022,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260701-1453/rom.zip",
         "size": 454747067,
-        "download_count": 136,
+        "download_count": 137,
         "content_type": "application/zip",
         "created_at": "2026-07-01T14:58:28Z",
         "updated_at": "2026-07-01T14:58:50Z",
@@ -6734,7 +7033,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260701-1453/rom_type_b.zip",
         "size": 406261233,
-        "download_count": 24,
+        "download_count": 25,
         "content_type": "application/zip",
         "created_at": "2026-07-01T14:58:28Z",
         "updated_at": "2026-07-01T14:58:42Z",
@@ -6742,7 +7041,7 @@
       }
     ],
     "mirror_downloads": 52,
-    "downloads": 212,
+    "downloads": 214,
     "download_breakdown": {
       "tag": "20260701-1453",
       "mirrors": "y1-community/solar-mirror",
@@ -6750,13 +7049,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260701-1453/rom.zip",
-          "downloads": 144,
+          "downloads": 145,
           "mirror_downloads": 8
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260701-1453/rom_type_b.zip",
-          "downloads": 32,
+          "downloads": 33,
           "mirror_downloads": 8
         }
       ],
@@ -6866,7 +7165,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260701-1454/app-release.apk",
         "size": 12051745,
-        "download_count": 15,
+        "download_count": 16,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-07-01T14:58:27Z",
         "updated_at": "2026-07-01T14:58:28Z",
@@ -6877,7 +7176,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260701-1454/rom.zip",
         "size": 454788528,
-        "download_count": 29,
+        "download_count": 30,
         "content_type": "application/zip",
         "created_at": "2026-07-01T14:58:28Z",
         "updated_at": "2026-07-01T14:58:49Z",
@@ -6888,7 +7187,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260701-1454/rom_type_b.zip",
         "size": 407429266,
-        "download_count": 21,
+        "download_count": 22,
         "content_type": "application/zip",
         "created_at": "2026-07-01T14:58:27Z",
         "updated_at": "2026-07-01T14:58:46Z",
@@ -6896,7 +7195,7 @@
       }
     ],
     "mirror_downloads": 54,
-    "downloads": 104,
+    "downloads": 106,
     "download_breakdown": {
       "tag": "nightly-20260701-1454",
       "mirrors": "y1-community/solar-mirror",
@@ -6904,13 +7203,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260701-1454/rom.zip",
-          "downloads": 37,
+          "downloads": 38,
           "mirror_downloads": 8
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260701-1454/rom_type_b.zip",
-          "downloads": 29,
+          "downloads": 30,
           "mirror_downloads": 8
         }
       ],
@@ -7020,7 +7319,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260630-1236/app-release.apk",
         "size": 11917815,
-        "download_count": 19,
+        "download_count": 20,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-30T12:40:36Z",
         "updated_at": "2026-06-30T12:40:37Z",
@@ -7031,7 +7330,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260630-1236/rom.zip",
         "size": 454811715,
-        "download_count": 130,
+        "download_count": 131,
         "content_type": "application/zip",
         "created_at": "2026-06-30T12:40:36Z",
         "updated_at": "2026-06-30T12:40:57Z",
@@ -7042,7 +7341,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260630-1236/rom_type_b.zip",
         "size": 406503923,
-        "download_count": 24,
+        "download_count": 25,
         "content_type": "application/zip",
         "created_at": "2026-06-30T12:40:36Z",
         "updated_at": "2026-06-30T12:40:50Z",
@@ -7050,7 +7349,7 @@
       }
     ],
     "mirror_downloads": 53,
-    "downloads": 207,
+    "downloads": 209,
     "download_breakdown": {
       "tag": "20260630-1236",
       "mirrors": "y1-community/solar-mirror",
@@ -7058,13 +7357,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260630-1236/rom.zip",
-          "downloads": 138,
+          "downloads": 139,
           "mirror_downloads": 8
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260630-1236/rom_type_b.zip",
-          "downloads": 32,
+          "downloads": 33,
           "mirror_downloads": 8
         }
       ],
@@ -7174,7 +7473,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260630-1125/app-release.apk",
         "size": 11915122,
-        "download_count": 17,
+        "download_count": 18,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-30T11:30:13Z",
         "updated_at": "2026-06-30T11:30:13Z",
@@ -7185,7 +7484,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260630-1125/rom.zip",
         "size": 454745977,
-        "download_count": 30,
+        "download_count": 31,
         "content_type": "application/zip",
         "created_at": "2026-06-30T11:30:13Z",
         "updated_at": "2026-06-30T11:30:31Z",
@@ -7196,7 +7495,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260630-1125/rom_type_b.zip",
         "size": 406236815,
-        "download_count": 22,
+        "download_count": 23,
         "content_type": "application/zip",
         "created_at": "2026-06-30T11:30:13Z",
         "updated_at": "2026-06-30T11:30:27Z",
@@ -7204,7 +7503,7 @@
       }
     ],
     "mirror_downloads": 57,
-    "downloads": 109,
+    "downloads": 111,
     "download_breakdown": {
       "tag": "20260630-1125",
       "mirrors": "y1-community/solar-mirror",
@@ -7212,13 +7511,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260630-1125/rom.zip",
-          "downloads": 38,
+          "downloads": 39,
           "mirror_downloads": 8
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260630-1125/rom_type_b.zip",
-          "downloads": 30,
+          "downloads": 31,
           "mirror_downloads": 8
         }
       ],
@@ -7328,7 +7627,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260630-1120/app-release.apk",
         "size": 11915313,
-        "download_count": 17,
+        "download_count": 18,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-30T11:24:11Z",
         "updated_at": "2026-06-30T11:24:11Z",
@@ -7339,7 +7638,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260630-1120/rom.zip",
         "size": 454762803,
-        "download_count": 29,
+        "download_count": 30,
         "content_type": "application/zip",
         "created_at": "2026-06-30T11:24:11Z",
         "updated_at": "2026-06-30T11:24:22Z",
@@ -7350,7 +7649,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260630-1120/rom_type_b.zip",
         "size": 406224357,
-        "download_count": 21,
+        "download_count": 22,
         "content_type": "application/zip",
         "created_at": "2026-06-30T11:24:11Z",
         "updated_at": "2026-06-30T11:24:22Z",
@@ -7358,7 +7657,7 @@
       }
     ],
     "mirror_downloads": 63,
-    "downloads": 113,
+    "downloads": 115,
     "download_breakdown": {
       "tag": "20260630-1120",
       "mirrors": "y1-community/solar-mirror",
@@ -7366,13 +7665,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260630-1120/rom.zip",
-          "downloads": 37,
+          "downloads": 38,
           "mirror_downloads": 8
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260630-1120/rom_type_b.zip",
-          "downloads": 29,
+          "downloads": 30,
           "mirror_downloads": 8
         }
       ],
@@ -7482,7 +7781,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260630-1110/app-release.apk",
         "size": 11914912,
-        "download_count": 17,
+        "download_count": 18,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-30T11:14:27Z",
         "updated_at": "2026-06-30T11:14:28Z",
@@ -7493,7 +7792,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260630-1110/rom.zip",
         "size": 454750046,
-        "download_count": 25,
+        "download_count": 26,
         "content_type": "application/zip",
         "created_at": "2026-06-30T11:14:27Z",
         "updated_at": "2026-06-30T11:14:44Z",
@@ -7504,7 +7803,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260630-1110/rom_type_b.zip",
         "size": 406555908,
-        "download_count": 22,
+        "download_count": 23,
         "content_type": "application/zip",
         "created_at": "2026-06-30T11:14:27Z",
         "updated_at": "2026-06-30T11:14:40Z",
@@ -7512,7 +7811,7 @@
       }
     ],
     "mirror_downloads": 60,
-    "downloads": 107,
+    "downloads": 109,
     "download_breakdown": {
       "tag": "20260630-1110",
       "mirrors": "y1-community/solar-mirror",
@@ -7520,13 +7819,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260630-1110/rom.zip",
-          "downloads": 33,
+          "downloads": 34,
           "mirror_downloads": 8
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260630-1110/rom_type_b.zip",
-          "downloads": 30,
+          "downloads": 31,
           "mirror_downloads": 8
         }
       ],
@@ -7636,7 +7935,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260630-1102/app-release.apk",
         "size": 11914613,
-        "download_count": 17,
+        "download_count": 18,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-30T11:06:34Z",
         "updated_at": "2026-06-30T11:06:35Z",
@@ -7647,7 +7946,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260630-1102/rom.zip",
         "size": 454766683,
-        "download_count": 24,
+        "download_count": 25,
         "content_type": "application/zip",
         "created_at": "2026-06-30T11:06:34Z",
         "updated_at": "2026-06-30T11:06:50Z",
@@ -7658,7 +7957,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260630-1102/rom_type_b.zip",
         "size": 411180005,
-        "download_count": 21,
+        "download_count": 22,
         "content_type": "application/zip",
         "created_at": "2026-06-30T11:06:34Z",
         "updated_at": "2026-06-30T11:06:50Z",
@@ -7666,7 +7965,7 @@
       }
     ],
     "mirror_downloads": 54,
-    "downloads": 99,
+    "downloads": 101,
     "download_breakdown": {
       "tag": "20260630-1102",
       "mirrors": "y1-community/solar-mirror",
@@ -7674,13 +7973,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260630-1102/rom.zip",
-          "downloads": 32,
+          "downloads": 33,
           "mirror_downloads": 8
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260630-1102/rom_type_b.zip",
-          "downloads": 29,
+          "downloads": 30,
           "mirror_downloads": 8
         }
       ],
@@ -7790,7 +8089,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260630-1023/app-release.apk",
         "size": 11914022,
-        "download_count": 18,
+        "download_count": 19,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-30T10:27:17Z",
         "updated_at": "2026-06-30T10:27:18Z",
@@ -7801,7 +8100,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260630-1023/rom.zip",
         "size": 454766711,
-        "download_count": 23,
+        "download_count": 24,
         "content_type": "application/zip",
         "created_at": "2026-06-30T10:27:17Z",
         "updated_at": "2026-06-30T10:27:32Z",
@@ -7812,7 +8111,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260630-1023/rom_type_b.zip",
         "size": 406239262,
-        "download_count": 22,
+        "download_count": 23,
         "content_type": "application/zip",
         "created_at": "2026-06-30T10:27:17Z",
         "updated_at": "2026-06-30T10:27:33Z",
@@ -7820,7 +8119,7 @@
       }
     ],
     "mirror_downloads": 56,
-    "downloads": 101,
+    "downloads": 103,
     "download_breakdown": {
       "tag": "20260630-1023",
       "mirrors": "y1-community/solar-mirror",
@@ -7828,13 +8127,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260630-1023/rom.zip",
-          "downloads": 31,
+          "downloads": 32,
           "mirror_downloads": 8
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260630-1023/rom_type_b.zip",
-          "downloads": 30,
+          "downloads": 31,
           "mirror_downloads": 8
         }
       ],
@@ -7944,7 +8243,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260630-1005/app-release.apk",
         "size": 11913472,
-        "download_count": 20,
+        "download_count": 21,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-30T10:09:22Z",
         "updated_at": "2026-06-30T10:09:22Z",
@@ -7955,7 +8254,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260630-1005/rom.zip",
         "size": 454750593,
-        "download_count": 29,
+        "download_count": 30,
         "content_type": "application/zip",
         "created_at": "2026-06-30T10:09:22Z",
         "updated_at": "2026-06-30T10:09:35Z",
@@ -7966,7 +8265,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260630-1005/rom_type_b.zip",
         "size": 410355530,
-        "download_count": 24,
+        "download_count": 25,
         "content_type": "application/zip",
         "created_at": "2026-06-30T10:09:21Z",
         "updated_at": "2026-06-30T10:09:34Z",
@@ -7974,7 +8273,7 @@
       }
     ],
     "mirror_downloads": 58,
-    "downloads": 111,
+    "downloads": 113,
     "download_breakdown": {
       "tag": "20260630-1005",
       "mirrors": "y1-community/solar-mirror",
@@ -7982,13 +8281,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260630-1005/rom.zip",
-          "downloads": 37,
+          "downloads": 38,
           "mirror_downloads": 8
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260630-1005/rom_type_b.zip",
-          "downloads": 32,
+          "downloads": 33,
           "mirror_downloads": 8
         }
       ],
@@ -8098,7 +8397,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260630-0956/app-release.apk",
         "size": 11913474,
-        "download_count": 19,
+        "download_count": 20,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-30T10:00:05Z",
         "updated_at": "2026-06-30T10:00:06Z",
@@ -8109,7 +8408,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260630-0956/rom.zip",
         "size": 454786607,
-        "download_count": 26,
+        "download_count": 27,
         "content_type": "application/zip",
         "created_at": "2026-06-30T10:00:05Z",
         "updated_at": "2026-06-30T10:00:20Z",
@@ -8120,7 +8419,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260630-0956/rom_type_b.zip",
         "size": 407483884,
-        "download_count": 23,
+        "download_count": 24,
         "content_type": "application/zip",
         "created_at": "2026-06-30T10:00:05Z",
         "updated_at": "2026-06-30T10:00:18Z",
@@ -8128,7 +8427,7 @@
       }
     ],
     "mirror_downloads": 65,
-    "downloads": 114,
+    "downloads": 116,
     "download_breakdown": {
       "tag": "20260630-0956",
       "mirrors": "y1-community/solar-mirror",
@@ -8136,13 +8435,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260630-0956/rom.zip",
-          "downloads": 34,
+          "downloads": 35,
           "mirror_downloads": 8
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260630-0956/rom_type_b.zip",
-          "downloads": 31,
+          "downloads": 32,
           "mirror_downloads": 8
         }
       ],
@@ -8252,7 +8551,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260630-0636/app-release.apk",
         "size": 11908438,
-        "download_count": 19,
+        "download_count": 20,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-30T06:40:27Z",
         "updated_at": "2026-06-30T06:40:28Z",
@@ -8263,7 +8562,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260630-0636/rom.zip",
         "size": 454823470,
-        "download_count": 28,
+        "download_count": 29,
         "content_type": "application/zip",
         "created_at": "2026-06-30T06:40:27Z",
         "updated_at": "2026-06-30T06:40:41Z",
@@ -8274,7 +8573,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260630-0636/rom_type_b.zip",
         "size": 410330989,
-        "download_count": 23,
+        "download_count": 24,
         "content_type": "application/zip",
         "created_at": "2026-06-30T06:40:27Z",
         "updated_at": "2026-06-30T06:40:42Z",
@@ -8282,7 +8581,7 @@
       }
     ],
     "mirror_downloads": 58,
-    "downloads": 109,
+    "downloads": 111,
     "download_breakdown": {
       "tag": "20260630-0636",
       "mirrors": "y1-community/solar-mirror",
@@ -8290,13 +8589,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260630-0636/rom.zip",
-          "downloads": 36,
+          "downloads": 37,
           "mirror_downloads": 8
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260630-0636/rom_type_b.zip",
-          "downloads": 31,
+          "downloads": 32,
           "mirror_downloads": 8
         }
       ],
@@ -8406,7 +8705,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260630-0550/app-release.apk",
         "size": 11906829,
-        "download_count": 19,
+        "download_count": 20,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-30T05:55:16Z",
         "updated_at": "2026-06-30T05:55:17Z",
@@ -8417,7 +8716,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260630-0550/rom.zip",
         "size": 454788812,
-        "download_count": 26,
+        "download_count": 27,
         "content_type": "application/zip",
         "created_at": "2026-06-30T05:55:16Z",
         "updated_at": "2026-06-30T05:55:37Z",
@@ -8428,7 +8727,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260630-0550/rom_type_b.zip",
         "size": 407516967,
-        "download_count": 25,
+        "download_count": 26,
         "content_type": "application/zip",
         "created_at": "2026-06-30T05:55:16Z",
         "updated_at": "2026-06-30T05:55:35Z",
@@ -8436,7 +8735,7 @@
       }
     ],
     "mirror_downloads": 60,
-    "downloads": 111,
+    "downloads": 113,
     "download_breakdown": {
       "tag": "20260630-0550",
       "mirrors": "y1-community/solar-mirror",
@@ -8444,13 +8743,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260630-0550/rom.zip",
-          "downloads": 34,
+          "downloads": 35,
           "mirror_downloads": 8
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260630-0550/rom_type_b.zip",
-          "downloads": 33,
+          "downloads": 34,
           "mirror_downloads": 8
         }
       ],
@@ -8560,7 +8859,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1236/app-release.apk",
         "size": 11917788,
-        "download_count": 18,
+        "download_count": 19,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-30T12:40:33Z",
         "updated_at": "2026-06-30T12:40:34Z",
@@ -8571,7 +8870,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1236/rom.zip",
         "size": 454826338,
-        "download_count": 31,
+        "download_count": 32,
         "content_type": "application/zip",
         "created_at": "2026-06-30T12:40:33Z",
         "updated_at": "2026-06-30T12:40:50Z",
@@ -8582,7 +8881,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1236/rom_type_b.zip",
         "size": 407522307,
-        "download_count": 26,
+        "download_count": 27,
         "content_type": "application/zip",
         "created_at": "2026-06-30T12:40:33Z",
         "updated_at": "2026-06-30T12:40:48Z",
@@ -8590,7 +8889,7 @@
       }
     ],
     "mirror_downloads": 52,
-    "downloads": 109,
+    "downloads": 111,
     "download_breakdown": {
       "tag": "nightly-20260630-1236",
       "mirrors": "y1-community/solar-mirror",
@@ -8598,13 +8897,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1236/rom.zip",
-          "downloads": 39,
+          "downloads": 40,
           "mirror_downloads": 8
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1236/rom_type_b.zip",
-          "downloads": 34,
+          "downloads": 35,
           "mirror_downloads": 8
         }
       ],
@@ -8714,7 +9013,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1125/app-release.apk",
         "size": 11915115,
-        "download_count": 17,
+        "download_count": 18,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-30T11:29:24Z",
         "updated_at": "2026-06-30T11:29:25Z",
@@ -8725,7 +9024,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1125/rom.zip",
         "size": 454808459,
-        "download_count": 26,
+        "download_count": 27,
         "content_type": "application/zip",
         "created_at": "2026-06-30T11:29:24Z",
         "updated_at": "2026-06-30T11:29:39Z",
@@ -8736,7 +9035,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1125/rom_type_b.zip",
         "size": 407497685,
-        "download_count": 24,
+        "download_count": 25,
         "content_type": "application/zip",
         "created_at": "2026-06-30T11:29:24Z",
         "updated_at": "2026-06-30T11:29:40Z",
@@ -8744,7 +9043,7 @@
       }
     ],
     "mirror_downloads": 55,
-    "downloads": 105,
+    "downloads": 107,
     "download_breakdown": {
       "tag": "nightly-20260630-1125",
       "mirrors": "y1-community/solar-mirror",
@@ -8752,13 +9051,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1125/rom.zip",
-          "downloads": 34,
+          "downloads": 35,
           "mirror_downloads": 8
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1125/rom_type_b.zip",
-          "downloads": 32,
+          "downloads": 33,
           "mirror_downloads": 8
         }
       ],
@@ -8868,7 +9167,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1120/app-release.apk",
         "size": 11915334,
-        "download_count": 17,
+        "download_count": 18,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-30T11:24:00Z",
         "updated_at": "2026-06-30T11:24:00Z",
@@ -8879,7 +9178,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1120/rom.zip",
         "size": 454809965,
-        "download_count": 27,
+        "download_count": 28,
         "content_type": "application/zip",
         "created_at": "2026-06-30T11:24:00Z",
         "updated_at": "2026-06-30T11:24:16Z",
@@ -8890,7 +9189,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1120/rom_type_b.zip",
         "size": 407470325,
-        "download_count": 24,
+        "download_count": 25,
         "content_type": "application/zip",
         "created_at": "2026-06-30T11:24:00Z",
         "updated_at": "2026-06-30T11:24:12Z",
@@ -8898,7 +9197,7 @@
       }
     ],
     "mirror_downloads": 50,
-    "downloads": 101,
+    "downloads": 103,
     "download_breakdown": {
       "tag": "nightly-20260630-1120",
       "mirrors": "y1-community/solar-mirror",
@@ -8906,13 +9205,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1120/rom.zip",
-          "downloads": 35,
+          "downloads": 36,
           "mirror_downloads": 8
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1120/rom_type_b.zip",
-          "downloads": 32,
+          "downloads": 33,
           "mirror_downloads": 8
         }
       ],
@@ -9022,7 +9321,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1110/app-release.apk",
         "size": 11915009,
-        "download_count": 17,
+        "download_count": 18,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-30T11:14:58Z",
         "updated_at": "2026-06-30T11:14:59Z",
@@ -9033,7 +9332,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1110/rom.zip",
         "size": 454784579,
-        "download_count": 26,
+        "download_count": 27,
         "content_type": "application/zip",
         "created_at": "2026-06-30T11:14:58Z",
         "updated_at": "2026-06-30T11:15:14Z",
@@ -9044,7 +9343,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1110/rom_type_b.zip",
         "size": 407593003,
-        "download_count": 24,
+        "download_count": 25,
         "content_type": "application/zip",
         "created_at": "2026-06-30T11:14:58Z",
         "updated_at": "2026-06-30T11:15:12Z",
@@ -9052,7 +9351,7 @@
       }
     ],
     "mirror_downloads": 52,
-    "downloads": 102,
+    "downloads": 104,
     "download_breakdown": {
       "tag": "nightly-20260630-1110",
       "mirrors": "y1-community/solar-mirror",
@@ -9060,13 +9359,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1110/rom.zip",
-          "downloads": 34,
+          "downloads": 35,
           "mirror_downloads": 8
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1110/rom_type_b.zip",
-          "downloads": 32,
+          "downloads": 33,
           "mirror_downloads": 8
         }
       ],
@@ -9176,7 +9475,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1102/app-release.apk",
         "size": 11914620,
-        "download_count": 17,
+        "download_count": 18,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-30T11:07:02Z",
         "updated_at": "2026-06-30T11:07:02Z",
@@ -9187,7 +9486,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1102/rom.zip",
         "size": 454737470,
-        "download_count": 27,
+        "download_count": 28,
         "content_type": "application/zip",
         "created_at": "2026-06-30T11:07:02Z",
         "updated_at": "2026-06-30T11:07:19Z",
@@ -9198,7 +9497,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1102/rom_type_b.zip",
         "size": 406537124,
-        "download_count": 24,
+        "download_count": 25,
         "content_type": "application/zip",
         "created_at": "2026-06-30T11:07:02Z",
         "updated_at": "2026-06-30T11:07:18Z",
@@ -9206,7 +9505,7 @@
       }
     ],
     "mirror_downloads": 48,
-    "downloads": 99,
+    "downloads": 101,
     "download_breakdown": {
       "tag": "nightly-20260630-1102",
       "mirrors": "y1-community/solar-mirror",
@@ -9214,13 +9513,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1102/rom.zip",
-          "downloads": 35,
+          "downloads": 36,
           "mirror_downloads": 8
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1102/rom_type_b.zip",
-          "downloads": 32,
+          "downloads": 33,
           "mirror_downloads": 8
         }
       ],
@@ -9330,7 +9629,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1035/app-release.apk",
         "size": 11914277,
-        "download_count": 17,
+        "download_count": 18,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-30T10:39:43Z",
         "updated_at": "2026-06-30T10:39:44Z",
@@ -9341,7 +9640,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1035/rom.zip",
         "size": 454865325,
-        "download_count": 25,
+        "download_count": 26,
         "content_type": "application/zip",
         "created_at": "2026-06-30T10:39:43Z",
         "updated_at": "2026-06-30T10:40:04Z",
@@ -9352,7 +9651,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1035/rom_type_b.zip",
         "size": 411187212,
-        "download_count": 24,
+        "download_count": 25,
         "content_type": "application/zip",
         "created_at": "2026-06-30T10:39:43Z",
         "updated_at": "2026-06-30T10:39:59Z",
@@ -9360,7 +9659,7 @@
       }
     ],
     "mirror_downloads": 53,
-    "downloads": 102,
+    "downloads": 104,
     "download_breakdown": {
       "tag": "nightly-20260630-1035",
       "mirrors": "y1-community/solar-mirror",
@@ -9368,13 +9667,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1035/rom.zip",
-          "downloads": 33,
+          "downloads": 34,
           "mirror_downloads": 8
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1035/rom_type_b.zip",
-          "downloads": 32,
+          "downloads": 33,
           "mirror_downloads": 8
         }
       ],
@@ -9484,7 +9783,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1024/app-release.apk",
         "size": 11914103,
-        "download_count": 18,
+        "download_count": 19,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-30T10:28:13Z",
         "updated_at": "2026-06-30T10:28:14Z",
@@ -9495,7 +9794,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1024/rom.zip",
         "size": 454738152,
-        "download_count": 28,
+        "download_count": 29,
         "content_type": "application/zip",
         "created_at": "2026-06-30T10:28:13Z",
         "updated_at": "2026-06-30T10:28:30Z",
@@ -9506,7 +9805,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1024/rom_type_b.zip",
         "size": 407541607,
-        "download_count": 25,
+        "download_count": 26,
         "content_type": "application/zip",
         "created_at": "2026-06-30T10:28:13Z",
         "updated_at": "2026-06-30T10:28:28Z",
@@ -9514,7 +9813,7 @@
       }
     ],
     "mirror_downloads": 55,
-    "downloads": 108,
+    "downloads": 110,
     "download_breakdown": {
       "tag": "nightly-20260630-1024",
       "mirrors": "y1-community/solar-mirror",
@@ -9522,13 +9821,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1024/rom.zip",
-          "downloads": 36,
+          "downloads": 37,
           "mirror_downloads": 8
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1024/rom_type_b.zip",
-          "downloads": 33,
+          "downloads": 34,
           "mirror_downloads": 8
         }
       ],
@@ -9638,7 +9937,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1005/app-release.apk",
         "size": 11913510,
-        "download_count": 17,
+        "download_count": 18,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-30T10:10:10Z",
         "updated_at": "2026-06-30T10:10:11Z",
@@ -9649,7 +9948,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1005/rom.zip",
         "size": 456316899,
-        "download_count": 26,
+        "download_count": 27,
         "content_type": "application/zip",
         "created_at": "2026-06-30T10:10:10Z",
         "updated_at": "2026-06-30T10:10:29Z",
@@ -9660,7 +9959,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1005/rom_type_b.zip",
         "size": 406194763,
-        "download_count": 25,
+        "download_count": 26,
         "content_type": "application/zip",
         "created_at": "2026-06-30T10:10:10Z",
         "updated_at": "2026-06-30T10:10:24Z",
@@ -9668,7 +9967,7 @@
       }
     ],
     "mirror_downloads": 59,
-    "downloads": 110,
+    "downloads": 112,
     "download_breakdown": {
       "tag": "nightly-20260630-1005",
       "mirrors": "y1-community/solar-mirror",
@@ -9676,13 +9975,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1005/rom.zip",
-          "downloads": 35,
+          "downloads": 36,
           "mirror_downloads": 9
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-1005/rom_type_b.zip",
-          "downloads": 34,
+          "downloads": 35,
           "mirror_downloads": 9
         }
       ],
@@ -9792,7 +10091,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-0957/app-release.apk",
         "size": 11913516,
-        "download_count": 18,
+        "download_count": 19,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-30T10:01:06Z",
         "updated_at": "2026-06-30T10:01:07Z",
@@ -9803,7 +10102,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-0957/rom.zip",
         "size": 454748168,
-        "download_count": 28,
+        "download_count": 29,
         "content_type": "application/zip",
         "created_at": "2026-06-30T10:01:06Z",
         "updated_at": "2026-06-30T10:01:22Z",
@@ -9814,7 +10113,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-0957/rom_type_b.zip",
         "size": 399998206,
-        "download_count": 25,
+        "download_count": 26,
         "content_type": "application/zip",
         "created_at": "2026-06-30T10:01:06Z",
         "updated_at": "2026-06-30T10:01:21Z",
@@ -9822,7 +10121,7 @@
       }
     ],
     "mirror_downloads": 59,
-    "downloads": 112,
+    "downloads": 114,
     "download_breakdown": {
       "tag": "nightly-20260630-0957",
       "mirrors": "y1-community/solar-mirror",
@@ -9830,13 +10129,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-0957/rom.zip",
-          "downloads": 37,
+          "downloads": 38,
           "mirror_downloads": 9
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-0957/rom_type_b.zip",
-          "downloads": 34,
+          "downloads": 35,
           "mirror_downloads": 9
         }
       ],
@@ -9946,7 +10245,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-0636/app-release.apk",
         "size": 11908449,
-        "download_count": 18,
+        "download_count": 19,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-30T06:40:08Z",
         "updated_at": "2026-06-30T06:40:09Z",
@@ -9957,7 +10256,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-0636/rom.zip",
         "size": 456326463,
-        "download_count": 28,
+        "download_count": 29,
         "content_type": "application/zip",
         "created_at": "2026-06-30T06:40:08Z",
         "updated_at": "2026-06-30T06:40:29Z",
@@ -9968,7 +10267,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-0636/rom_type_b.zip",
         "size": 406305936,
-        "download_count": 25,
+        "download_count": 26,
         "content_type": "application/zip",
         "created_at": "2026-06-30T06:40:08Z",
         "updated_at": "2026-06-30T06:40:23Z",
@@ -9976,7 +10275,7 @@
       }
     ],
     "mirror_downloads": 61,
-    "downloads": 114,
+    "downloads": 116,
     "download_breakdown": {
       "tag": "nightly-20260630-0636",
       "mirrors": "y1-community/solar-mirror",
@@ -9984,13 +10283,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-0636/rom.zip",
-          "downloads": 37,
+          "downloads": 38,
           "mirror_downloads": 9
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-0636/rom_type_b.zip",
-          "downloads": 34,
+          "downloads": 35,
           "mirror_downloads": 9
         }
       ],
@@ -10100,7 +10399,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-0549/app-release.apk",
         "size": 11906835,
-        "download_count": 18,
+        "download_count": 19,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-30T05:54:03Z",
         "updated_at": "2026-06-30T05:54:04Z",
@@ -10111,7 +10410,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-0549/rom.zip",
         "size": 454771254,
-        "download_count": 28,
+        "download_count": 29,
         "content_type": "application/zip",
         "created_at": "2026-06-30T05:54:03Z",
         "updated_at": "2026-06-30T05:54:20Z",
@@ -10122,7 +10421,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-0549/rom_type_b.zip",
         "size": 406484375,
-        "download_count": 25,
+        "download_count": 26,
         "content_type": "application/zip",
         "created_at": "2026-06-30T05:54:03Z",
         "updated_at": "2026-06-30T05:54:18Z",
@@ -10130,7 +10429,7 @@
       }
     ],
     "mirror_downloads": 60,
-    "downloads": 113,
+    "downloads": 115,
     "download_breakdown": {
       "tag": "nightly-20260630-0549",
       "mirrors": "y1-community/solar-mirror",
@@ -10138,13 +10437,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-0549/rom.zip",
-          "downloads": 36,
+          "downloads": 37,
           "mirror_downloads": 8
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260630-0549/rom_type_b.zip",
-          "downloads": 34,
+          "downloads": 35,
           "mirror_downloads": 9
         }
       ],
@@ -10254,7 +10553,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260629-1615/app-release.apk",
         "size": 11855694,
-        "download_count": 20,
+        "download_count": 21,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-29T16:19:58Z",
         "updated_at": "2026-06-29T16:19:59Z",
@@ -10265,7 +10564,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260629-1615/rom.zip",
         "size": 454726051,
-        "download_count": 85,
+        "download_count": 86,
         "content_type": "application/zip",
         "created_at": "2026-06-29T16:19:58Z",
         "updated_at": "2026-06-29T16:20:12Z",
@@ -10276,7 +10575,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260629-1615/rom_type_b.zip",
         "size": 410292538,
-        "download_count": 25,
+        "download_count": 26,
         "content_type": "application/zip",
         "created_at": "2026-06-29T16:19:58Z",
         "updated_at": "2026-06-29T16:20:11Z",
@@ -10284,7 +10583,7 @@
       }
     ],
     "mirror_downloads": 68,
-    "downloads": 178,
+    "downloads": 180,
     "download_breakdown": {
       "tag": "20260629-1615",
       "mirrors": "y1-community/solar-mirror",
@@ -10292,13 +10591,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260629-1615/rom.zip",
-          "downloads": 94,
+          "downloads": 95,
           "mirror_downloads": 9
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260629-1615/rom_type_b.zip",
-          "downloads": 34,
+          "downloads": 35,
           "mirror_downloads": 9
         }
       ],
@@ -10408,7 +10707,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260629-1610/app-release.apk",
         "size": 11855693,
-        "download_count": 18,
+        "download_count": 19,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-29T16:14:20Z",
         "updated_at": "2026-06-29T16:14:21Z",
@@ -10419,7 +10718,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260629-1610/rom.zip",
         "size": 454770853,
-        "download_count": 29,
+        "download_count": 30,
         "content_type": "application/zip",
         "created_at": "2026-06-29T16:14:20Z",
         "updated_at": "2026-06-29T16:14:37Z",
@@ -10430,7 +10729,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260629-1610/rom_type_b.zip",
         "size": 407467592,
-        "download_count": 25,
+        "download_count": 26,
         "content_type": "application/zip",
         "created_at": "2026-06-29T16:14:20Z",
         "updated_at": "2026-06-29T16:14:33Z",
@@ -10438,7 +10737,7 @@
       }
     ],
     "mirror_downloads": 64,
-    "downloads": 118,
+    "downloads": 120,
     "download_breakdown": {
       "tag": "20260629-1610",
       "mirrors": "y1-community/solar-mirror",
@@ -10446,13 +10745,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260629-1610/rom.zip",
-          "downloads": 38,
+          "downloads": 39,
           "mirror_downloads": 9
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260629-1610/rom_type_b.zip",
-          "downloads": 34,
+          "downloads": 35,
           "mirror_downloads": 9
         }
       ],
@@ -10562,7 +10861,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260629-1444/app-release.apk",
         "size": 11855650,
-        "download_count": 19,
+        "download_count": 20,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-29T14:48:28Z",
         "updated_at": "2026-06-29T14:48:29Z",
@@ -10573,7 +10872,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260629-1444/rom.zip",
         "size": 454768809,
-        "download_count": 46,
+        "download_count": 47,
         "content_type": "application/zip",
         "created_at": "2026-06-29T14:48:28Z",
         "updated_at": "2026-06-29T14:48:47Z",
@@ -10584,7 +10883,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260629-1444/rom_type_b.zip",
         "size": 406299468,
-        "download_count": 25,
+        "download_count": 26,
         "content_type": "application/zip",
         "created_at": "2026-06-29T14:48:28Z",
         "updated_at": "2026-06-29T14:48:43Z",
@@ -10592,7 +10891,7 @@
       }
     ],
     "mirror_downloads": 66,
-    "downloads": 137,
+    "downloads": 139,
     "download_breakdown": {
       "tag": "20260629-1444",
       "mirrors": "y1-community/solar-mirror",
@@ -10600,13 +10899,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260629-1444/rom.zip",
-          "downloads": 55,
+          "downloads": 56,
           "mirror_downloads": 9
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260629-1444/rom_type_b.zip",
-          "downloads": 34,
+          "downloads": 35,
           "mirror_downloads": 9
         }
       ],
@@ -10716,7 +11015,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260629-0955/app-release.apk",
         "size": 11849739,
-        "download_count": 18,
+        "download_count": 19,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-29T09:59:23Z",
         "updated_at": "2026-06-29T09:59:24Z",
@@ -10727,7 +11026,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260629-0955/rom.zip",
         "size": 454768720,
-        "download_count": 40,
+        "download_count": 41,
         "content_type": "application/zip",
         "created_at": "2026-06-29T09:59:23Z",
         "updated_at": "2026-06-29T09:59:38Z",
@@ -10738,7 +11037,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260629-0955/rom_type_b.zip",
         "size": 407476085,
-        "download_count": 25,
+        "download_count": 26,
         "content_type": "application/zip",
         "created_at": "2026-06-29T09:59:23Z",
         "updated_at": "2026-06-29T09:59:39Z",
@@ -10746,7 +11045,7 @@
       }
     ],
     "mirror_downloads": 65,
-    "downloads": 130,
+    "downloads": 132,
     "download_breakdown": {
       "tag": "20260629-0955",
       "mirrors": "y1-community/solar-mirror",
@@ -10754,13 +11053,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260629-0955/rom.zip",
-          "downloads": 49,
+          "downloads": 50,
           "mirror_downloads": 9
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260629-0955/rom_type_b.zip",
-          "downloads": 34,
+          "downloads": 35,
           "mirror_downloads": 9
         }
       ],
@@ -10870,7 +11169,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260629-0057/app-release.apk",
         "size": 11839226,
-        "download_count": 19,
+        "download_count": 20,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-29T01:01:37Z",
         "updated_at": "2026-06-29T01:01:38Z",
@@ -10881,7 +11180,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260629-0057/rom.zip",
         "size": 454783983,
-        "download_count": 33,
+        "download_count": 34,
         "content_type": "application/zip",
         "created_at": "2026-06-29T01:01:37Z",
         "updated_at": "2026-06-29T01:01:55Z",
@@ -10892,7 +11191,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260629-0057/rom_type_b.zip",
         "size": 406532147,
-        "download_count": 25,
+        "download_count": 26,
         "content_type": "application/zip",
         "created_at": "2026-06-29T01:01:37Z",
         "updated_at": "2026-06-29T01:01:51Z",
@@ -10900,7 +11199,7 @@
       }
     ],
     "mirror_downloads": 70,
-    "downloads": 128,
+    "downloads": 130,
     "download_breakdown": {
       "tag": "20260629-0057",
       "mirrors": "y1-community/solar-mirror",
@@ -10908,13 +11207,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260629-0057/rom.zip",
-          "downloads": 42,
+          "downloads": 43,
           "mirror_downloads": 9
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260629-0057/rom_type_b.zip",
-          "downloads": 34,
+          "downloads": 35,
           "mirror_downloads": 9
         }
       ],
@@ -11024,7 +11323,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260629-1616/app-release.apk",
         "size": 11855666,
-        "download_count": 19,
+        "download_count": 20,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-29T16:20:50Z",
         "updated_at": "2026-06-29T16:20:51Z",
@@ -11035,7 +11334,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260629-1616/rom.zip",
         "size": 454793599,
-        "download_count": 39,
+        "download_count": 40,
         "content_type": "application/zip",
         "created_at": "2026-06-29T16:20:50Z",
         "updated_at": "2026-06-29T16:21:04Z",
@@ -11046,7 +11345,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260629-1616/rom_type_b.zip",
         "size": 407502082,
-        "download_count": 26,
+        "download_count": 27,
         "content_type": "application/zip",
         "created_at": "2026-06-29T16:20:50Z",
         "updated_at": "2026-06-29T16:21:02Z",
@@ -11054,7 +11353,7 @@
       }
     ],
     "mirror_downloads": 64,
-    "downloads": 129,
+    "downloads": 131,
     "download_breakdown": {
       "tag": "nightly-20260629-1616",
       "mirrors": "y1-community/solar-mirror",
@@ -11062,13 +11361,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260629-1616/rom.zip",
-          "downloads": 49,
+          "downloads": 50,
           "mirror_downloads": 10
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260629-1616/rom_type_b.zip",
-          "downloads": 36,
+          "downloads": 37,
           "mirror_downloads": 10
         }
       ],
@@ -11178,7 +11477,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260629-1609/app-release.apk",
         "size": 11855675,
-        "download_count": 20,
+        "download_count": 21,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-29T16:14:10Z",
         "updated_at": "2026-06-29T16:14:11Z",
@@ -11189,7 +11488,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260629-1609/rom.zip",
         "size": 456316867,
-        "download_count": 28,
+        "download_count": 29,
         "content_type": "application/zip",
         "created_at": "2026-06-29T16:14:10Z",
         "updated_at": "2026-06-29T16:14:33Z",
@@ -11200,7 +11499,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260629-1609/rom_type_b.zip",
         "size": 406514637,
-        "download_count": 26,
+        "download_count": 27,
         "content_type": "application/zip",
         "created_at": "2026-06-29T16:14:10Z",
         "updated_at": "2026-06-29T16:14:25Z",
@@ -11208,7 +11507,7 @@
       }
     ],
     "mirror_downloads": 66,
-    "downloads": 120,
+    "downloads": 122,
     "download_breakdown": {
       "tag": "nightly-20260629-1609",
       "mirrors": "y1-community/solar-mirror",
@@ -11216,13 +11515,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260629-1609/rom.zip",
-          "downloads": 38,
+          "downloads": 39,
           "mirror_downloads": 10
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260629-1609/rom_type_b.zip",
-          "downloads": 36,
+          "downloads": 37,
           "mirror_downloads": 10
         }
       ],
@@ -11332,7 +11631,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260629-1444/app-release.apk",
         "size": 11855679,
-        "download_count": 19,
+        "download_count": 20,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-29T14:48:02Z",
         "updated_at": "2026-06-29T14:48:03Z",
@@ -11343,7 +11642,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260629-1444/rom.zip",
         "size": 454796914,
-        "download_count": 29,
+        "download_count": 30,
         "content_type": "application/zip",
         "created_at": "2026-06-29T14:48:02Z",
         "updated_at": "2026-06-29T14:48:17Z",
@@ -11354,7 +11653,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260629-1444/rom_type_b.zip",
         "size": 407471648,
-        "download_count": 26,
+        "download_count": 27,
         "content_type": "application/zip",
         "created_at": "2026-06-29T14:48:02Z",
         "updated_at": "2026-06-29T14:48:17Z",
@@ -11362,7 +11661,7 @@
       }
     ],
     "mirror_downloads": 65,
-    "downloads": 120,
+    "downloads": 122,
     "download_breakdown": {
       "tag": "nightly-20260629-1444",
       "mirrors": "y1-community/solar-mirror",
@@ -11370,13 +11669,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260629-1444/rom.zip",
-          "downloads": 39,
+          "downloads": 40,
           "mirror_downloads": 10
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260629-1444/rom_type_b.zip",
-          "downloads": 36,
+          "downloads": 37,
           "mirror_downloads": 10
         }
       ],
@@ -11486,7 +11785,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260629-0955/app-release.apk",
         "size": 11849735,
-        "download_count": 19,
+        "download_count": 20,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-29T09:59:08Z",
         "updated_at": "2026-06-29T09:59:10Z",
@@ -11497,7 +11796,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260629-0955/rom.zip",
         "size": 456310239,
-        "download_count": 27,
+        "download_count": 28,
         "content_type": "application/zip",
         "created_at": "2026-06-29T09:59:09Z",
         "updated_at": "2026-06-29T09:59:25Z",
@@ -11508,7 +11807,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260629-0955/rom_type_b.zip",
         "size": 407526348,
-        "download_count": 26,
+        "download_count": 27,
         "content_type": "application/zip",
         "created_at": "2026-06-29T09:59:08Z",
         "updated_at": "2026-06-29T09:59:26Z",
@@ -11516,7 +11815,7 @@
       }
     ],
     "mirror_downloads": 70,
-    "downloads": 123,
+    "downloads": 125,
     "download_breakdown": {
       "tag": "nightly-20260629-0955",
       "mirrors": "y1-community/solar-mirror",
@@ -11524,13 +11823,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260629-0955/rom.zip",
-          "downloads": 37,
+          "downloads": 38,
           "mirror_downloads": 10
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260629-0955/rom_type_b.zip",
-          "downloads": 36,
+          "downloads": 37,
           "mirror_downloads": 10
         }
       ],
@@ -11640,7 +11939,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260629-0926/app-release.apk",
         "size": 11849728,
-        "download_count": 19,
+        "download_count": 20,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-29T09:30:36Z",
         "updated_at": "2026-06-29T09:30:37Z",
@@ -11651,7 +11950,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260629-0926/rom.zip",
         "size": 454818619,
-        "download_count": 30,
+        "download_count": 31,
         "content_type": "application/zip",
         "created_at": "2026-06-29T09:30:36Z",
         "updated_at": "2026-06-29T09:30:53Z",
@@ -11662,7 +11961,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260629-0926/rom_type_b.zip",
         "size": 410283882,
-        "download_count": 26,
+        "download_count": 27,
         "content_type": "application/zip",
         "created_at": "2026-06-29T09:30:36Z",
         "updated_at": "2026-06-29T09:30:51Z",
@@ -11670,7 +11969,7 @@
       }
     ],
     "mirror_downloads": 69,
-    "downloads": 125,
+    "downloads": 127,
     "download_breakdown": {
       "tag": "nightly-20260629-0926",
       "mirrors": "y1-community/solar-mirror",
@@ -11678,13 +11977,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260629-0926/rom.zip",
-          "downloads": 40,
+          "downloads": 41,
           "mirror_downloads": 10
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260629-0926/rom_type_b.zip",
-          "downloads": 36,
+          "downloads": 37,
           "mirror_downloads": 10
         }
       ],
@@ -11794,7 +12093,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260629-0057/app-release.apk",
         "size": 11839341,
-        "download_count": 19,
+        "download_count": 20,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-29T01:01:03Z",
         "updated_at": "2026-06-29T01:01:04Z",
@@ -11805,7 +12104,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260629-0057/rom.zip",
         "size": 454795463,
-        "download_count": 27,
+        "download_count": 28,
         "content_type": "application/zip",
         "created_at": "2026-06-29T01:01:03Z",
         "updated_at": "2026-06-29T01:01:19Z",
@@ -11816,7 +12115,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260629-0057/rom_type_b.zip",
         "size": 407490265,
-        "download_count": 26,
+        "download_count": 27,
         "content_type": "application/zip",
         "created_at": "2026-06-29T01:01:03Z",
         "updated_at": "2026-06-29T01:01:17Z",
@@ -11824,7 +12123,7 @@
       }
     ],
     "mirror_downloads": 73,
-    "downloads": 126,
+    "downloads": 128,
     "download_breakdown": {
       "tag": "nightly-20260629-0057",
       "mirrors": "y1-community/solar-mirror",
@@ -11832,13 +12131,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260629-0057/rom.zip",
-          "downloads": 37,
+          "downloads": 38,
           "mirror_downloads": 10
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260629-0057/rom_type_b.zip",
-          "downloads": 36,
+          "downloads": 37,
           "mirror_downloads": 10
         }
       ],
@@ -11948,7 +12247,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260628-1907/app-release.apk",
         "size": 11821525,
-        "download_count": 20,
+        "download_count": 21,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-28T19:11:46Z",
         "updated_at": "2026-06-28T19:11:47Z",
@@ -11959,7 +12258,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260628-1907/rom.zip",
         "size": 454771450,
-        "download_count": 40,
+        "download_count": 41,
         "content_type": "application/zip",
         "created_at": "2026-06-28T19:11:46Z",
         "updated_at": "2026-06-28T19:12:05Z",
@@ -11970,7 +12269,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260628-1907/rom_type_b.zip",
         "size": 407432917,
-        "download_count": 27,
+        "download_count": 28,
         "content_type": "application/zip",
         "created_at": "2026-06-28T19:11:46Z",
         "updated_at": "2026-06-28T19:12:04Z",
@@ -11978,7 +12277,7 @@
       }
     ],
     "mirror_downloads": 68,
-    "downloads": 135,
+    "downloads": 137,
     "download_breakdown": {
       "tag": "nightly-20260628-1907",
       "mirrors": "y1-community/solar-mirror",
@@ -11986,13 +12285,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260628-1907/rom.zip",
-          "downloads": 50,
+          "downloads": 51,
           "mirror_downloads": 10
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260628-1907/rom_type_b.zip",
-          "downloads": 37,
+          "downloads": 38,
           "mirror_downloads": 10
         }
       ],
@@ -12102,7 +12401,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260628-1014/app-release.apk",
         "size": 11815214,
-        "download_count": 19,
+        "download_count": 20,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-28T10:18:56Z",
         "updated_at": "2026-06-28T10:18:57Z",
@@ -12113,7 +12412,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260628-1014/rom.zip",
         "size": 454727674,
-        "download_count": 28,
+        "download_count": 29,
         "content_type": "application/zip",
         "created_at": "2026-06-28T10:18:56Z",
         "updated_at": "2026-06-28T10:19:11Z",
@@ -12124,7 +12423,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260628-1014/rom_type_b.zip",
         "size": 409809472,
-        "download_count": 26,
+        "download_count": 27,
         "content_type": "application/zip",
         "created_at": "2026-06-28T10:18:56Z",
         "updated_at": "2026-06-28T10:19:13Z",
@@ -12132,7 +12431,7 @@
       }
     ],
     "mirror_downloads": 72,
-    "downloads": 126,
+    "downloads": 128,
     "download_breakdown": {
       "tag": "nightly-20260628-1014",
       "mirrors": "y1-community/solar-mirror",
@@ -12140,13 +12439,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260628-1014/rom.zip",
-          "downloads": 38,
+          "downloads": 39,
           "mirror_downloads": 10
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260628-1014/rom_type_b.zip",
-          "downloads": 36,
+          "downloads": 37,
           "mirror_downloads": 10
         }
       ],
@@ -12256,7 +12555,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260628-1014/app-release.apk",
         "size": 11815142,
-        "download_count": 24,
+        "download_count": 25,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-27T03:14:03Z",
         "updated_at": "2026-06-27T03:14:03Z",
@@ -12267,7 +12566,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260628-1014/rom.zip",
         "size": 454747885,
-        "download_count": 39,
+        "download_count": 40,
         "content_type": "application/zip",
         "created_at": "2026-06-27T03:14:03Z",
         "updated_at": "2026-06-27T03:14:20Z",
@@ -12278,7 +12577,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260628-1014/rom_type_b.zip",
         "size": 407576004,
-        "download_count": 29,
+        "download_count": 30,
         "content_type": "application/zip",
         "created_at": "2026-06-27T03:14:03Z",
         "updated_at": "2026-06-27T03:14:16Z",
@@ -12286,7 +12585,7 @@
       }
     ],
     "mirror_downloads": 140,
-    "downloads": 208,
+    "downloads": 210,
     "download_breakdown": {
       "tag": "20260628-1014",
       "mirrors": "y1-community/solar-mirror",
@@ -12294,13 +12593,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260628-1014/rom.zip",
-          "downloads": 70,
+          "downloads": 71,
           "mirror_downloads": 31
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260628-1014/rom_type_b.zip",
-          "downloads": 56,
+          "downloads": 57,
           "mirror_downloads": 27
         }
       ],
@@ -12410,7 +12709,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260627-0304/app-release.apk",
         "size": 11815148,
-        "download_count": 25,
+        "download_count": 26,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-27T03:08:51Z",
         "updated_at": "2026-06-27T03:08:51Z",
@@ -12421,7 +12720,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260627-0304/rom.zip",
         "size": 454835631,
-        "download_count": 45,
+        "download_count": 46,
         "content_type": "application/zip",
         "created_at": "2026-06-27T03:08:51Z",
         "updated_at": "2026-06-27T03:09:07Z",
@@ -12432,7 +12731,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/20260627-0304/rom_type_b.zip",
         "size": 407466709,
-        "download_count": 29,
+        "download_count": 30,
         "content_type": "application/zip",
         "created_at": "2026-06-27T03:08:51Z",
         "updated_at": "2026-06-27T03:09:03Z",
@@ -12440,7 +12739,7 @@
       }
     ],
     "mirror_downloads": 77,
-    "downloads": 151,
+    "downloads": 153,
     "download_breakdown": {
       "tag": "20260627-0304",
       "mirrors": "y1-community/solar-mirror",
@@ -12448,13 +12747,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260627-0304/rom.zip",
-          "downloads": 55,
+          "downloads": 56,
           "mirror_downloads": 10
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/20260627-0304/rom_type_b.zip",
-          "downloads": 39,
+          "downloads": 40,
           "mirror_downloads": 10
         }
       ],
@@ -12564,7 +12863,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260627-0304/app-release.apk",
         "size": 11815258,
-        "download_count": 20,
+        "download_count": 21,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-27T03:09:06Z",
         "updated_at": "2026-06-27T03:09:07Z",
@@ -12575,7 +12874,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260627-0304/rom.zip",
         "size": 454756660,
-        "download_count": 28,
+        "download_count": 29,
         "content_type": "application/zip",
         "created_at": "2026-06-27T03:09:06Z",
         "updated_at": "2026-06-27T03:09:22Z",
@@ -12586,7 +12885,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260627-0304/rom_type_b.zip",
         "size": 407535818,
-        "download_count": 27,
+        "download_count": 28,
         "content_type": "application/zip",
         "created_at": "2026-06-27T03:09:06Z",
         "updated_at": "2026-06-27T03:09:23Z",
@@ -12594,7 +12893,7 @@
       }
     ],
     "mirror_downloads": 68,
-    "downloads": 123,
+    "downloads": 125,
     "download_breakdown": {
       "tag": "nightly-20260627-0304",
       "mirrors": "y1-community/solar-mirror",
@@ -12602,13 +12901,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260627-0304/rom.zip",
-          "downloads": 38,
+          "downloads": 39,
           "mirror_downloads": 10
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260627-0304/rom_type_b.zip",
-          "downloads": 37,
+          "downloads": 38,
           "mirror_downloads": 10
         }
       ],
@@ -12718,7 +13017,7 @@
         "name": "app-release.apk",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260627-0209/app-release.apk",
         "size": 11815179,
-        "download_count": 19,
+        "download_count": 20,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-06-27T02:14:38Z",
         "updated_at": "2026-06-27T02:14:38Z",
@@ -12729,7 +13028,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260627-0209/rom.zip",
         "size": 457157099,
-        "download_count": 31,
+        "download_count": 32,
         "content_type": "application/zip",
         "created_at": "2026-06-27T02:14:38Z",
         "updated_at": "2026-06-27T02:14:57Z",
@@ -12740,7 +13039,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/y1-community/solar/releases/download/nightly-20260627-0209/rom_type_b.zip",
         "size": 409500889,
-        "download_count": 25,
+        "download_count": 26,
         "content_type": "application/zip",
         "created_at": "2026-06-27T02:14:38Z",
         "updated_at": "2026-06-27T02:14:53Z",
@@ -12748,7 +13047,7 @@
       }
     ],
     "mirror_downloads": 65,
-    "downloads": 121,
+    "downloads": 123,
     "download_breakdown": {
       "tag": "nightly-20260627-0209",
       "mirrors": "y1-community/solar-mirror",
@@ -12756,13 +13055,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260627-0209/rom.zip",
-          "downloads": 41,
+          "downloads": 42,
           "mirror_downloads": 10
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/y1-community/solar/releases/download/nightly-20260627-0209/rom_type_b.zip",
-          "downloads": 35,
+          "downloads": 36,
           "mirror_downloads": 10
         }
       ],

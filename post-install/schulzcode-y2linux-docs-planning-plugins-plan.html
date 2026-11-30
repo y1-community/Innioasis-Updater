@@ -26,17 +26,17 @@
   <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Plugins: one kind of package for everything optional - Innioasis Updater</title>
-  <meta name="description" content="Plugins: one kind of package for everything optional Status: plan, 2026-10-31. Nothing here is built yet. Applies to Y2Linux platform and Y2Reborn. 1. Why, and the owner'">
+  <meta name="description" content="Plugins: one kind of package for everything optional Status: historical proposal 2026-10-31; roadmap status updated 2026-11-29. Not implemented and no longer on the activ">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-planning-plugins-plan.html">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Innioasis Updater">
   <meta property="og:title" content="Plugins: one kind of package for everything optional - Innioasis Updater">
-  <meta property="og:description" content="Plugins: one kind of package for everything optional Status: plan, 2026-10-31. Nothing here is built yet. Applies to Y2Linux platform and Y2Reborn. 1. Why, and the owner'">
+  <meta property="og:description" content="Plugins: one kind of package for everything optional Status: historical proposal 2026-10-31; roadmap status updated 2026-11-29. Not implemented and no longer on the activ">
   <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-planning-plugins-plan.html">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Plugins: one kind of package for everything optional - Innioasis Updater">
-  <meta name="twitter:description" content="Plugins: one kind of package for everything optional Status: plan, 2026-10-31. Nothing here is built yet. Applies to Y2Linux platform and Y2Reborn. 1. Why, and the owner'">
+  <meta name="twitter:description" content="Plugins: one kind of package for everything optional Status: historical proposal 2026-10-31; roadmap status updated 2026-11-29. Not implemented and no longer on the activ">
   <link rel="icon" href="../y1_illustration.png">
   <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
   <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
@@ -51,7 +51,7 @@
 <a class="lumen-skip-link" href="#main">Skip to content</a>
 <div id="nav-root"></div>
 <main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Plugins: one kind of package for everything optional</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="plugins-one-kind-of-package-for-everything-optional">Plugins: one kind of package for everything optional</h1>
-<p>Status: plan, 2026-10-31. Nothing here is built yet. Applies to Y2Linux (platform) and Y2Reborn.</p>
+<p>Status: historical proposal (2026-10-31; roadmap status updated 2026-11-29). Not implemented and no longer on the active roadmap. The original design and decisions below are retained for reference; they are not release commitments. Current direction: document the native platform interfaces and explore SDK-like developer tooling. See the <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fdeveloper%2FREADME.md">developer guide</a>. The runtime-performance concerns below have not been resolved by on-device benchmarks.</p>
 <h2 id="1-why-and-the-owners-decisions">1. Why, and the owner&#x27;s decisions</h2>
 <p>Users asked for Navidrome sync. It does not belong in Y2Linux, Reborn or the platform, and neither do the next ten requests like it. The answer is plugins: optional packages that users install from a store (or build themselves), so the core stays small, stable and testable.</p>
 <p>Decided by the owner (2026-10-31):</p>

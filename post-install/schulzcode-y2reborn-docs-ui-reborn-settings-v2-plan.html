@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reborn Settings v2: places that say what they hold, and every setting explained - Innioasis Updater</title>
+  <meta name="description" content="Reborn Settings v2: places that say what they hold, and every setting explained <!-- knowledge-base-scope: planning -- Planning scope. The owner's request of 2026-11-30 "">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2reborn-docs-ui-reborn-settings-v2-plan.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Reborn Settings v2: places that say what they hold, and every setting explained - Innioasis Updater">
+  <meta property="og:description" content="Reborn Settings v2: places that say what they hold, and every setting explained <!-- knowledge-base-scope: planning -- Planning scope. The owner's request of 2026-11-30 "">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2reborn-docs-ui-reborn-settings-v2-plan.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Reborn Settings v2: places that say what they hold, and every setting explained - Innioasis Updater">
+  <meta name="twitter:description" content="Reborn Settings v2: places that say what they hold, and every setting explained <!-- knowledge-base-scope: planning -- Planning scope. The owner's request of 2026-11-30 "">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2reborn-docs-ui-reborn-settings-v2-plan.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2reborn-docs-ui-reborn-settings-v2-plan.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../post-install/index.html">← All documentation</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Y2Reborn</p><h1>Reborn Settings v2: places that say what they hold, and every setting explained</h1><p class="lumen-lead">Documentation published by SchulzCode/Y2Reborn.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../post-install/index.html">All documentation →</a><a class="lumen-button" href="../post-install/index.html">All documentation</a></div></header><article class="lumen-doc-body"><h1 id="reborn-settings-v2-places-that-say-what-they-hold-and-every-setting-explained">Reborn Settings v2: places that say what they hold, and every setting explained</h1>
+<!-- knowledge-base-scope: planning -->
+> **Planning scope.** The owner's request of 2026-11-30 ("a better navigation within the settings menu that
+> makes sense while using it, and explain each setting more"), the decisions taken and what was built. The
+> resulting tree and the rules for adding a setting are in [REBORN-SETTINGS-MAP.md](REBORN-SETTINGS-MAP.md).
+<h2 id="what-was-wrong">What was wrong</h2>
+<ol><li><strong>Names that did not say what was inside.</strong> Customize (&quot;how Reborn behaves&quot;) held Home&#x27;s order, list<p>behaviour, the buttons, the wheel click, haptics, FM Radio and audiobook series. People look for the click under Sound or the buzz under Buttons, not under Customize.</p></li><li><strong>Things apart that belong together.</strong> Skin was a place while Smooth Scrolling sat in Customize › Browsing;<p>Battery Saver was on Display while the battery itself was only in the hidden service menu; the Bluetooth codecs were only in the service menu; Time Zone and Date &amp; Time were two rows; the player&#x27;s Name hid in About.</p></li><li><strong>Only Customize explained itself.</strong> About fifteen rows had a line (<code>customize::hint</code>); Sound, Display,<p>Library and System had none.</p></li><li><strong>No sense of where you are.</strong> Pages showed their own title only, three levels deep.</li></ol>
+<h2 id="decisions-owner-2026-11-30-no-settings-search-for-now-do-everything-as-you-recommend">Decisions (owner, 2026-11-30: &quot;no settings search for now, do everything as you recommend&quot;)</h2>
+<table><thead><tr><th>Question</th><th>Decision</th></tr></thead><tbody><tr><td>Skin a place of its own, or with the screen?</td><td>With the screen: <strong>Display &amp; Skin</strong>. The freed root row is <strong>Battery</strong>.</td></tr><tr><td>Codec choices for everyone?</td><td>Yes, as Bluetooth › <strong>Sound Quality</strong> (Auto stays the default).</td></tr><tr><td>How to reach the longer explanation?</td><td><strong>Hold Select</strong> on the row (it opened nothing on settings rows).</td></tr><tr><td>Browsing had seven rows with FM Radio</td><td>Smooth Scrolling went to Display &amp; Skin and Lists Wrap Around to Buttons &amp; Wheel, so FM Radio stays in Browsing (Home Menu&#x27;s hold is already &quot;move&quot;, so FM Radio could not go there).</td></tr><tr><td>Settings search</td><td>Not now.</td></tr></tbody></table>
+<h2 id="what-was-built-reborn-for-10-beta-9346">What was built (Reborn, for 1.0 Beta 9.3.46)</h2>
+<ul><li><strong>The tree</strong> (see the map): Bluetooth, Wi-Fi, Sound, Display &amp; Skin, Buttons &amp; Wheel, Library, Battery,<p>System. Buttons &amp; Wheel is <code>Screen::Customize</code> without a filter (Buttons, Hold Time, Wheel Click, Haptics, Lists Wrap Around); Buttons lost Hold Time, Wheel Click and Haptics to it. Library starts with Home Menu and Browsing. System holds Name and Date &amp; Time (with Time Zone as its first row). Battery shows the charge and Battery Saver. The service menu lost the codec rows and Battery. No <code>Screen</code> value is new.</p></li><li><strong>Sound</strong> is a plain page: the Output card became a row (&quot;AirPods Pro · AAC&quot;) to leave room for the line.</li><li><strong>The line under every settings page</strong> (<code>settings_help::hint</code>, filled in by <code>pages::page</code> where a page has<p>nothing of its own to say there): one line under the root&#x27;s places, up to two elsewhere. Root, Display &amp; Skin and Output make room for it; skins get it as <code>{status}</code> as before.</p></li><li><strong>More about a setting</strong>: hold Select → a page with the longer text, &quot;Out of the box: …&quot; and Restore<p>Default while the setting differs (<code>Ui::more_about</code>, not saved). Restore Default goes back to the row and says &quot;Back to how it came.&quot;</p></li><li><strong>Where you are</strong>: the status bar title is &quot;Place › Page&quot; below a place, the page alone when both do not<p>fit beside the status icons. The &quot;more about&quot; page is titled with its page.</p></li><li><strong>Tests</strong>: <code>settings_has_eight_places_and_each_setting_has_one_home</code>, <code>every_settings_row_is_explained</code><p>(every page, every focus, fits), <code>every_longer_text_fits_its_page</code>, <code>holding_select_explains_a_setting_and_restores_its_default</code>; the tests that used old routes follow the new places. Previews 20, 20b, 27, 30, 33c/d, 51c, 51f, 51i–51n.</p></li></ul>
+<h2 id="owed">Owed</h2>
+<ul><li>A tour on the player: the line under each page, the path in the title with the status icons of a real day,<p>hold Select on a few settings and Restore Default, Bluetooth › Sound Quality with real headphones.</p></li><li>Proofreading of the texts on the player by the owner.</li></ul></article><p class="lumen-doc-footer-note">These are Y2Reborn's own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?software=schulzcode-y2reborn">SchulzCode's <em>Y2Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=SchulzCode%2FY2Reborn&amp;software=schulzcode-y2reborn" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

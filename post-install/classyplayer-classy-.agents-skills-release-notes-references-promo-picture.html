@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Release promo picture - Innioasis Updater</title>
+  <meta name="description" content="Release promo picture A 1920x1080 PNG for the release notes, Reddit and Discord. Left: the Classy wordmark, a pill with the channel and tag, a headline, a subtitle, bulle">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/classyplayer-classy-.agents-skills-release-notes-references-promo-picture.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Release promo picture - Innioasis Updater">
+  <meta property="og:description" content="Release promo picture A 1920x1080 PNG for the release notes, Reddit and Discord. Left: the Classy wordmark, a pill with the channel and tag, a headline, a subtitle, bulle">
+  <meta property="og:url" content="https://innioasis.app/post-install/classyplayer-classy-.agents-skills-release-notes-references-promo-picture.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Release promo picture - Innioasis Updater">
+  <meta name="twitter:description" content="Release promo picture A 1920x1080 PNG for the release notes, Reddit and Discord. Left: the Classy wordmark, a pill with the channel and tag, a headline, a subtitle, bulle">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/classyplayer-classy-.agents-skills-release-notes-references-promo-picture.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/classyplayer-classy-.agents-skills-release-notes-references-promo-picture.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=inniclassic-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Classy · Y2</p><h1>Release promo picture</h1><p class="lumen-lead">Classy build for the Innioasis Y2, formerly Inniclassic for Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=inniclassic-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=inniclassic-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="release-promo-picture">Release promo picture</h1>
+<p>A 1920x1080 PNG for the release notes, Reddit and Discord. Left: the Classy wordmark, a pill with the channel and tag, a headline, a subtitle, bullets, chips and a footer. Right: a drawing of the player with a real Classy screenshot on its screen.</p>
+<h2 id="contents">Contents</h2>
+<ul><li>Content rules</li><li>JSON fields</li><li>Screenshot</li><li>Render and check</li><li>Upload and put in the release notes</li></ul>
+<h2 id="content-rules">Content rules</h2>
+<ul><li>Headline: the main theme of the release, one line, ends with a period. Put the important word in <code>*stars*</code> (accent<p>colour). Example: <code>Better support for the *Y1*.</code></p></li><li>Subtitle: one line that tells what the theme brings.</li><li>Bullets: 3 to 5 short user-visible changes of the main theme. No final period.</li><li>Chips: short names of other new features. Do not show small menu moves or label changes.</li><li>Footer: 1 or 2 lines. Line 1: what the user must do to get the main change (for example the ROM to flash), with<p>file names in <code>**bold**</code>. Line 2: the risk of that step, then <code>github.com/ClassyPlayer/Classy/releases</code>.</p></li><li>Every text stays on one line. When the check says that a text is too long, make the text shorter. Do not wrap it<p>and do not make the font smaller.</p></li><li>Facts come from the release notes. Do not add numbers or claims that the notes do not have.</li></ul>
+<h2 id="json-fields">JSON fields</h2>
+<p>Copy <code>assets/promo/example.json</code> (the beta 20261129 picture) to a work folder and change it.</p>
+<table><thead><tr><th style="text-align:left">Field</th><th style="text-align:left">Value</th></tr></thead><tbody><tr><td style="text-align:left"><code>pill</code></td><td style="text-align:left"><code>BETA &lt;date&gt;</code> for a beta, <code>&lt;date&gt;</code> for a stable release. Optional.</td></tr><tr><td style="text-align:left"><code>headline</code></td><td style="text-align:left">Text, <code>*word*</code> for the accent colour.</td></tr><tr><td style="text-align:left"><code>subtitle</code></td><td style="text-align:left">Text. Optional.</td></tr><tr><td style="text-align:left"><code>bullets</code></td><td style="text-align:left">3 to 5 texts.</td></tr><tr><td style="text-align:left"><code>chipsLabel</code></td><td style="text-align:left">Label above the chips. Default <code>Also new on Y1 and Y2</code>.</td></tr><tr><td style="text-align:left"><code>chips</code></td><td style="text-align:left">Texts. Optional.</td></tr><tr><td style="text-align:left"><code>footer</code></td><td style="text-align:left">1 or 2 texts, <code>**word**</code> for bold.</td></tr><tr><td style="text-align:left"><code>device</code></td><td style="text-align:left"><code>y1-black</code>, <code>y1-silver</code>, <code>y2-black</code> or <code>y2-silver</code>. Use the player of the main theme.</td></tr><tr><td style="text-align:left"><code>screen</code></td><td style="text-align:left">Path of a 480x360 PNG, relative to the JSON file.</td></tr><tr><td style="text-align:left"><code>accent</code></td><td style="text-align:left">Optional CSS colour for the pill, the accent word and the bullet dots. Default <code>#5ab0f1</code>.</td></tr></tbody></table>
+<h2 id="screenshot">Screenshot</h2>
+<p>Use a real 480x360 screenshot of Classy that shows the main theme, in the Classic Light theme. On a player: <code>adb shell screencap -p /data/local/tmp/s.png</code>, then <code>adb pull /data/local/tmp/s.png</code> (see AGENTS.md). The screenshots in <code>site/media/*-l.png</code> are also 480x360 Classic Light. Do not use product photos or pictures from other sites: the device is a drawing in <code>assets/promo/promo.html</code>.</p>
+<h2 id="render-and-check">Render and check</h2>
+<pre><code class="language-bash">python3 .agents/skills/release-notes/scripts/render_promo.py &lt;work&gt;/promo.json &lt;work&gt;/promo.png</code></pre>
+<p><code>--device y2-black</code> (or another device) overrides the JSON. The script needs Python 3, Google Chrome or Chromium (set <code>CHROME=/path/to/chrome</code> if it does not find it) and the Internet for the fonts (Google Fonts: EB Garamond and Inter). It renders until two renders are the same (at most three), because headless Chrome can leave an area unpainted in one render; a good render is the same each time.</p>
+<ul><li>Exit 0: PNG written and the layout check is OK.</li><li>Exit 2: PNG written, but a text is too long or the left column is too tall. Fix the JSON from the message and render<p>again.</p></li><li>Exit 1: no PNG. Read the message.</li></ul>
+<p>Then look at the PNG. Check that no text overlaps, the device is fully visible, and the screenshot fills the screen.</p>
+<p>Without the script, the same page renders with Chrome directly, after you put the JSON between the <code>/*PROMO_DATA*/</code> and <code>/*END_PROMO_DATA*/</code> markers of a copy of <code>promo.html</code> (with an absolute <code>file://</code> URL in <code>screen</code>):</p>
+<pre><code class="language-bash"># macOS
+&quot;/Applications/Google Chrome.app/Contents/MacOS/Google Chrome&quot; --headless=new --disable-gpu --hide-scrollbars \
+  --force-device-scale-factor=1 --window-size=1920,1080 --virtual-time-budget=6000 \
+  --screenshot=&quot;$PWD/promo.png&quot; &quot;file://$PWD/promo.html&quot;
+# Linux: the same flags with google-chrome or chromium</code></pre>
+<h2 id="upload-and-put-in-the-release-notes">Upload and put in the release notes</h2>
+<p>Upload the PNG as a GitHub user attachment. Do not commit it and do not add it as a release asset. Do not print the token.</p>
+<pre><code class="language-bash">curl -s -X POST &quot;https://uploads.github.com/user-attachments/assets?name=promo-&lt;TAG&gt;.png&amp;content_type=image/png&amp;repository_id=$(gh api repos/ClassyPlayer/Classy --jq .id)&quot; \
+  -H &quot;Authorization: Bearer $(gh auth token)&quot; -H &quot;Content-Type: image/png&quot; \
+  --data-binary @&lt;work&gt;/promo.png | python3 -c &#x27;import json,sys; print(json.load(sys.stdin)[&quot;url&quot;])&#x27;</code></pre>
+<p>The result is <code>https://github.com/user-attachments/assets/&lt;uuid&gt;</code>. An anonymous fetch of it gives 404; the release page shows it to all. In the release body, put it after the beta line (or first, for a stable release), with the headline as the alt text:</p>
+<pre><code class="language-markdown">![Better support for the Y1](https://github.com/user-attachments/assets/&lt;uuid&gt;)</code></pre></article><p class="lumen-doc-footer-note">These are Classy's own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=inniclassic-y2">ClassyPlayer's <em>Classy</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=ClassyPlayer%2FClassy&amp;software=inniclassic-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

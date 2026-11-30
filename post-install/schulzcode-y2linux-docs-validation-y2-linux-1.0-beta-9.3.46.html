@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Y2Linux 1.0 Beta 9.3.46: settings that say what they hold, and explain every setting - Innioasis Updater</title>
+  <meta name="description" content="Y2Linux 1.0 Beta 9.3.46: settings that say what they hold, and explain every setting Release 1.0.0-beta.9.3.46 , Y2Reborn 1.0.0-beta.9.3.46 , kernel 6.18.56-y2linux-1.0.0">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.46.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Y2Linux 1.0 Beta 9.3.46: settings that say what they hold, and explain every setting - Innioasis Updater">
+  <meta property="og:description" content="Y2Linux 1.0 Beta 9.3.46: settings that say what they hold, and explain every setting Release 1.0.0-beta.9.3.46 , Y2Reborn 1.0.0-beta.9.3.46 , kernel 6.18.56-y2linux-1.0.0">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.46.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Y2Linux 1.0 Beta 9.3.46: settings that say what they hold, and explain every setting - Innioasis Updater">
+  <meta name="twitter:description" content="Y2Linux 1.0 Beta 9.3.46: settings that say what they hold, and explain every setting Release 1.0.0-beta.9.3.46 , Y2Reborn 1.0.0-beta.9.3.46 , kernel 6.18.56-y2linux-1.0.0">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.46.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.46.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Y2Linux 1.0 Beta 9.3.46: settings that say what they hold, and explain every setting</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="y2linux-10-beta-9346-settings-that-say-what-they-hold-and-explain-every-setting">Y2Linux 1.0 Beta 9.3.46: settings that say what they hold, and explain every setting</h1>
+<p>Release <code>1.0.0-beta.9.3.46</code>, Y2Reborn <code>1.0.0-beta.9.3.46</code>, kernel <code>6.18.56-y2linux-1.0.0-beta.9.3.46</code>, update sequence 20300, root <code>2026.08-platform-v1.321</code>. GitHub release <code>baseline-298</code> (build 298). Previous release: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.45.md">Beta 9.3.45</a>.</p>
+<p>This report is written for people who use the player. A short technical appendix is at the end.</p>
+<h2 id="in-one-paragraph">In one paragraph</h2>
+<p>Settings are rearranged into eight places whose names say what is inside, and every setting now explains itself. A line at the bottom of each page says what the row you are on does. Hold the centre button on a setting to read more about it, see how it came, and put it back with <strong>Restore Default</strong>. The title bar shows where you are (&quot;Sound › Playback&quot;). Nothing you set changes: only where it is.</p>
+<h2 id="what-changed">What changed</h2>
+<ul><li><strong>Eight places</strong>: Bluetooth, Wi-Fi, Sound, <strong>Display &amp; Skin</strong>, <strong>Buttons &amp; Wheel</strong>, Library, <strong>Battery</strong> and<p>System. &quot;Customize&quot; is gone; each of its settings moved to the place you would look for it first.</p></li><li><strong>Where things went</strong>:<ul><li>Skin and Smooth Scrolling: <strong>Display &amp; Skin</strong>.</li><li>Buttons, Hold Time, Wheel Click, Haptics and Lists Wrap Around: <strong>Buttons &amp; Wheel</strong>.</li><li>Home Menu and Browsing (Cover Flow, sorting, Audiobook Series, FM Radio): <strong>Library</strong>.</li><li>Battery Saver: <strong>Battery</strong>, which also shows the charge.</li><li>The codec choices (Codec Preference, Quality, Auto Rate), once only in the hidden service menu:<p><strong>Bluetooth › Sound Quality</strong>.</p></li><li>The player&#x27;s Name: <strong>System</strong> (it was inside About). Time Zone: the first row of <strong>Date &amp; Time</strong>.</li></ul></li><li><strong>Every setting explained</strong>: a line under every settings page for the row in focus; hold the centre button on<p>a setting for a longer explanation, &quot;Out of the box: …&quot; and Restore Default while it differs.</p></li><li><strong>Where you are</strong>: below a place, the title bar names the place and the page; when the status icons leave too<p>little room, just the page.</p></li><li><strong>Sound</strong>: the output is a row like the others (&quot;AirPods Pro · AAC&quot;), to leave room for the line under the page.</li></ul>
+<h2 id="how-it-was-tested">How it was tested</h2>
+<ul><li><strong>Tests</strong>: the platform gate, Reborn&#x27;s tests and the 583 tests of the release images passed. New tests: the<p>eight places and where every setting lives; every settings page with every row in focus has its line, and each fits; every longer explanation fits its page; holding the centre button explains a setting, offers Restore Default only while it differs, restores it and returns to its row. Previews of every new page, in Reborn&#x27;s look and the Classic skin.</p></li><li><strong>On the developer&#x27;s player</strong> (build 298, installed over the air, Acknowledged on the first start): Reborn<p>healthy with no errors in its log; the new Library page with its line drawn on the screen.</p></li><li><strong>Not tested on the player yet</strong>: a full tour of every page, hold-to-explain and Restore Default by hand, and<p>Sound Quality with headphones that offer several codecs.</p></li></ul>
+<h2 id="updating">Updating</h2>
+<p>Settings → System → Software Update → <strong>Update Now</strong>. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. <strong>Restore Previous System</strong> (Settings → System → About, tap Version seven times, then Diagnostics) goes back to the version you had.</p>
+<h2 id="known-issues">Known issues</h2>
+<ul><li>In skins whose pages put facts above the rows (Classic and its relatives), Battery leaves a gap between the charge<p>and Battery Saver, as About does.</p></li><li>Everything listed for <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.45.md%23known-issues&amp;anchor=known-issues">Beta 9.3.45</a> still applies.</li></ul>
+<h2 id="technical-appendix">Technical appendix</h2>
+<ul><li>Plan and decisions: Y2Reborn <code>docs/ui/REBORN-SETTINGS-V2-PLAN.md</code>; the tree and the rules for a new setting:<p><code>docs/ui/REBORN-SETTINGS-MAP.md</code>.</p></li><li>Words: <code>reborn_ui::settings_help</code> (<code>HELP</code>, <code>explained</code>, <code>hint</code>, <code>more</code>, <code>restore</code>; <code>Ui::open_more</code>,<p><code>Ui::more_about</code>); <code>pages::page</code> fills a settings page&#x27;s <code>status</code> with the focused row&#x27;s hint.</p></li><li>No new <code>Screen</code> value: Buttons &amp; Wheel is <code>Screen::Customize</code> without a filter, Sound Quality <code>Screen::Bluetooth</code><p>with &quot;codecs&quot;, Battery Saver keeps <code>Screen::SettingsDisplay</code> with &quot;battery_saver&quot;, so a session saved on any page reads in older versions.</p></li><li>Path title: <code>screens::screen_title</code> (&quot;Place › Page&quot;), shortened in <code>components::status_bar</code> by width.</li><li>Commits: Reborn <code>17c7afc</code>; Linux docs <code>ce78829d</code>. Images built from Linux <code>6c1a17fd</code>, Reborn <code>0ad9855</code>.</li></ul></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+
