@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Y2Linux 1.0 Beta 9.3.48: a review of the player's screens: playlist moves, Storage, CJK lyrics and a lighter player - Innioasis Updater</title>
+  <meta name="description" content="Y2Linux 1.0 Beta 9.3.48: a review of the player's screens: playlist moves, Storage, CJK lyrics and a lighter player Release 1.0.0-beta.9.3.48 , Y2Reborn 1.0.0-beta.9.3.48">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.48.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Y2Linux 1.0 Beta 9.3.48: a review of the player's screens: playlist moves, Storage, CJK lyrics and a lighter player - Innioasis Updater">
+  <meta property="og:description" content="Y2Linux 1.0 Beta 9.3.48: a review of the player's screens: playlist moves, Storage, CJK lyrics and a lighter player Release 1.0.0-beta.9.3.48 , Y2Reborn 1.0.0-beta.9.3.48">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.48.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Y2Linux 1.0 Beta 9.3.48: a review of the player's screens: playlist moves, Storage, CJK lyrics and a lighter player - Innioasis Updater">
+  <meta name="twitter:description" content="Y2Linux 1.0 Beta 9.3.48: a review of the player's screens: playlist moves, Storage, CJK lyrics and a lighter player Release 1.0.0-beta.9.3.48 , Y2Reborn 1.0.0-beta.9.3.48">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.48.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.48.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Y2Linux 1.0 Beta 9.3.48: a review of the player&#x27;s screens: playlist moves, Storage, CJK lyrics and a lighter player</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="y2linux-10-beta-9348-a-review-of-the-players-screens-playlist-moves-storage-cjk-lyrics-and-a-lighter-player">Y2Linux 1.0 Beta 9.3.48: a review of the player&#x27;s screens: playlist moves, Storage, CJK lyrics and a lighter player</h1>
+<p>Release <code>1.0.0-beta.9.3.48</code>, Y2Reborn <code>1.0.0-beta.9.3.48</code>, kernel <code>6.18.56-y2linux-1.0.0-beta.9.3.48</code>, update sequence 20500, root <code>2026.08-platform-v1.323</code>. GitHub release <code>baseline-300</code> (build 300). Previous release: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.47.md">Beta 9.3.47</a>.</p>
+<p>This report is written for people who use the player. A short technical appendix is at the end. All of the changes come from a review of Reborn&#x27;s screens by a contributor, <a href="https://github.com/jonasevcik" target="_blank" rel="noopener noreferrer">jonasevcik</a> (<a href="https://github.com/SchulzCode/Y2Reborn/pull/240" target="_blank" rel="noopener noreferrer">Y2Reborn #240</a>); thank you.</p>
+<h2 id="in-one-paragraph">In one paragraph</h2>
+<p>Moving a song in a playlist can no longer carry over to the next playlist you open. The Storage page shows its warnings on every look and its actions no longer run off the screen. Japanese, Chinese and Korean lyrics no longer stay blank after browsing a large library. Reborn Light leaves films alone. And the player does less work on every frame: Home, Now Playing, lists and a running scan redraw less and use less power.</p>
+<h2 id="what-changed">What changed</h2>
+<ul><li><strong>Playlists:</strong> a song being moved ends with its page. Before, leaving the page with Play/Pause held, or by a<p>button&#x27;s command, left the move running: on the next playlist the wheel moved one of <em>its</em> songs and rewrote the file, or the player stopped on a shorter one. New Playlist… and Save Up Next as Playlist… no longer write other songs if a library scan finishes while you type the name. Moving a song no longer copies the whole playlist at every click of the wheel.</p></li><li><strong>Reborn Light:</strong> a film on Now Playing is left alone, as in skins (before, the letterbox turned grey and the<p>subtitles near-black). Round artist pictures on Artists and Search get the focus row&#x27;s colour at their corners.</p></li><li><strong>Storage page:</strong> with three or four actions the lower rows ran off the screen and the wheel could focus a row<p>nobody could see; the actions now scroll like other settings lists. The page&#x27;s warnings (&quot;Storage Almost Full&quot;, &quot;Storage Problem…&quot;) showed only in skins; they are now a banner on every look. &quot;Checking Storage…&quot; replaces an empty bar before the platform&#x27;s first answer.</p></li><li><strong>Skins:</strong> an empty Audiobooks list with Cover Flow takes the same layouts as an empty Albums list; &quot;1 stations&quot;<p>is &quot;1 station&quot; and counts get the thousands space; a translucent circle or pill 54 or 62 px across no longer has a darker 2 px cross; a <code>slice</code> that overflows is refused instead of drawing from outside its place in the texture; <code>gap</code>, <code>dim</code> and <code>charge</code> are now checked like every other field of a skin.</p></li><li><strong>Japanese, Chinese and Korean lyrics:</strong> after browsing a large library in those scripts the shared glyph page<p>was full of small cells and a larger size such as Lyrics could not get room: its characters stayed blank and the player redrew every 34 ms without rest. A size with no room now takes over shelves nothing on screen uses, and a character with no room costs no drawing.</p></li><li><strong>Thirteen smaller fixes</strong> in menus, lists, search and Now Playing:<ul><li>A genre&#x27;s All Songs and Shuffle All tiles show no library-wide count line.</li><li>Select on an empty list without a Scan button no longer starts a scan.</li><li>The Quick Menu&#x27;s Sleep Timer opens on the timer that is set (a quick Select no longer turns it off).</li><li>Play All on an artist plays the albums in the page&#x27;s order.</li><li>The service menu&#x27;s Software Update opens its own page.</li><li>The EQ icon and a skin&#x27;s <code>eq</code> flag follow the EQ playback uses, including an imported headphone profile.</li><li>The wave and Cover Flow shelf recede with the screen when powering off.</li><li>A photo-like station logo no longer has a dark line on its right and bottom edges.</li><li>The search preview says &quot;Playlist&quot;, not &quot;Audiobook&quot;.</li><li>On a search&#x27;s See All page, the Play All menu and Up Next show what was typed, not an internal marker.</li><li>The Play All song count is kept per search, not shared by all searches.</li><li>Search finds an album whose first track is a stale offline copy.</li><li>A button set to Up Next opens it on the song that is playing.</li></ul></li><li><strong>Less work on every frame:</strong> Home and Now Playing no longer search the library for the playing song, or for an<p>audiobook and a film, on every frame while music plays. While a scan, a Bluetooth connection or an update download runs, only a frame that draws a spinner asks for the next one, instead of every screen redrawing about 29 times a second. Videos, book pages, Up Next, genre album grids, the Songs, Albums, Artists and Genres lists and Save Up Next as Playlist stop redoing per-frame or per-library-size work (a library of 120,000 songs was indexed again on the next open of Up Next; Save Up Next as Playlist took seconds for 5,000 queued songs).</p></li></ul>
+<h2 id="how-it-was-tested">How it was tested</h2>
+<ul><li><strong>Tests</strong>: the platform gate, Reborn&#x27;s tests (<code>cargo fmt</code>, <code>clippy</code>, <code>test --workspace</code>, 384 in the interface<p>crate) and the release image tests (583) passed, also after rebasing onto 9.3.47. Every fix has a test that failed before its commit. CJK lyrics were checked on the host with the real Noto Sans CJK font: after browsing about 16,000 Han characters at the list sizes, 0 of 100 lyric characters were drawn after 40 frames on 9.3.47 and the loop kept asking for frames; now all 100 are drawn after 3 frames and it rests.</p></li><li><strong>On a player</strong>: the contributor tried a build of the branch on a player and checked it on its screen, except<p>the CJK lyrics. This release image itself is <strong>not tested on the player yet</strong>.</p></li></ul>
+<h2 id="updating">Updating</h2>
+<p>Settings → System → Software Update → <strong>Update Now</strong>. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. <strong>Restore Previous System</strong> (Settings → System → About, tap Version seven times, then Diagnostics) goes back to the version you had.</p>
+<h2 id="known-issues">Known issues</h2>
+<ul><li>Everything listed for <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.47.md%23known-issues&amp;anchor=known-issues">Beta 9.3.47</a> still applies.</li></ul>
+<h2 id="technical-appendix">Technical appendix</h2>
+<ul><li>Playlists: <code>Playlists::moving</code> is <code>(path, from, to)</code>; <code>Ui::moving_shown</code> ends a move unless its playlist&#x27;s page<p>is on screen and the file still has the song; <code>naming</code> keeps (place, source, path) of songs awaiting a name, <code>found_again</code> finds them after a rescan; <code>carry_moving</code> rotates the cached rows by one detent.</p></li><li>Glyph cache: <code>Slot { key, used }</code> per cell; <code>repurpose</code> merges the stalest run of adjacent unused shelves;<p><code>full</code> per size class per frame; <code>waiting_helps</code> limits <code>pending()</code>; <code>atlas::bounds</code> / <code>coverage_within</code> split measuring from rasterising so a glyph without room costs no rasterising.</p></li><li>Canvas: <code>far_corner</code> keeps the right and bottom corners of a snapped radius from overlapping.</li><li>Storage: banner (<code>BANNER</code> 40 px) over the cards; <code>Spacing::shown</code> and <code>ui.group_window</code> scroll the actions.</li><li>Frame work: <code>home::home_shelves(tracks)</code> replaces <code>Settings::home_shelves</code>; caches <code>shelves</code>, <code>playing_index</code>,<p><code>video_rows</code>, <code>genre_totals</code>, dropped by <code>invalidate_catalog</code>; <code>spinner_drawn</code> limits redraws while <code>spinning</code>.</p></li><li>Commits (Reborn): <code>fe7c624</code>, <code>1a24762</code>, <code>4ec5751</code>, <code>f0a2018</code>, <code>d22e507</code>, <code>58b73ef</code>, <code>d7bcc65</code>, <code>6c0d1a6</code>.<p>Images built from Linux <code>a7a0f532</code>, Reborn <code>0de643c</code>.</p></li></ul></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

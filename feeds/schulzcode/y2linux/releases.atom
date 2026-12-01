@@ -4,7 +4,165 @@
   <title>Release notes from schulzcode/y2linux</title>
   <link rel="alternate" type="text/html" href="https://innioasis.app/firmware.html"/>
   <link rel="self" type="application/atom+xml" href="https://innioasis.app/feeds/schulzcode/y2linux/releases.atom"/>
-  <updated>2026-11-30T00:57:16Z</updated>
+  <updated>2026-11-30T17:51:54Z</updated>
+  <entry>
+    <id>tag:innioasis.app,2026:schulzcode/y2linux/baseline-300</id>
+    <updated>2026-11-30T17:51:54Z</updated>
+    <published>2026-11-30T17:51:54Z</published>
+    <title>Y2Linux 1.0 Beta 9.3.48</title>
+    <link rel="alternate" type="text/html" href="https://github.com/SchulzCode/Y2Linux/releases/tag/baseline-300"/>
+    <innioasis:tag_name>baseline-300</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>46</innioasis:downloads>
+    <innioasis:icon_url>https://innioasis.app/assets/reborn_icon.jpg</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-300/bootimg.img.gz" title="bootimg.img.gz" length="7603844" type="application/gzip" innioasis:download_count="58" innioasis:asset_id="813773307"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-300/linux-6.18.56.tar.xz" title="linux-6.18.56.tar.xz" length="154807564" type="application/x-xz" innioasis:download_count="2" innioasis:asset_id="813773845"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-300/manifest.json" title="manifest.json" length="4266" type="application/json" innioasis:download_count="130" innioasis:asset_id="813774609"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-300/manifest.sig" title="manifest.sig" length="64" type="application/pgp-signature" innioasis:download_count="130" innioasis:asset_id="813774685"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-300/recovery.img.gz" title="recovery.img.gz" length="7603875" type="application/gzip" innioasis:download_count="56" innioasis:asset_id="813774769"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-300/releases.json" title="releases.json" length="303" type="application/json" innioasis:download_count="80" innioasis:asset_id="813775330"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-300/releases.sig" title="releases.sig" length="64" type="application/pgp-signature" innioasis:download_count="80" innioasis:asset_id="813775380"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-300/rootfs.ext4.gz" title="rootfs.ext4.gz" length="57260172" type="application/gzip" innioasis:download_count="57" innioasis:asset_id="813775423"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-300/SHA256SUMS" title="SHA256SUMS" length="945" type="application/octet-stream" innioasis:download_count="3" innioasis:asset_id="813773212"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-300/Y2Linux-1.0.0-beta.9.3.48-first-install.zip" title="Y2Linux-1.0.0-beta.9.3.48-first-install.zip" length="73483209" type="application/zip" innioasis:download_count="37" innioasis:asset_id="813773214"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-300/Y2Linux-1.0.0-beta.9.3.48-sources-buildroot-legal-info.tar" title="Y2Linux-1.0.0-beta.9.3.48-sources-buildroot-legal-info.tar" length="22947840" type="application/x-tar" innioasis:download_count="3" innioasis:asset_id="813773213"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-300/Y2Linux-sources-third-party-716c8829939c.tar" title="Y2Linux-sources-third-party-716c8829939c.tar" length="381696000" type="application/x-tar" innioasis:download_count="2" innioasis:asset_id="813773216"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-300/Y2Linux-sources-toolchain-f7cda4c7d213.tar" title="Y2Linux-sources-toolchain-f7cda4c7d213.tar" length="142807040" type="application/x-tar" innioasis:download_count="2" innioasis:asset_id="813773217"/>
+    <content type="text">**Y2Linux 1.0 Beta 9.3.48**: playlist moves that end with their page, a Storage page that shows its warnings, CJK lyrics that are no longer blank, and a player that does less work on every frame.
+
+## What&#x27;s new
+- **Moving a song in a playlist ends with its page.** Before, leaving the page with Play/Pause held or by a button&#x27;s command left the move running: on the next playlist the wheel moved one of *its* songs and rewrote the file, or the player stopped on a shorter one. New Playlist… and Save Up Next as Playlist… no longer write other songs if a scan finishes while you type the name.
+- **Storage page:** its warnings (&quot;Storage Almost Full&quot;, &quot;Storage Problem…&quot;) now show in a banner in every look, and with three or four actions the lower rows scroll instead of running off the screen.
+- **Japanese, Chinese and Korean lyrics** no longer stay blank after browsing a large library in those scripts, and the player rests again instead of redrawing every 34 ms.
+- **Reborn Light leaves films alone** (no grey letterbox, no near-black subtitles), and round artist pictures get the right corner colour.
+- **Less work on every frame:** Home, Now Playing, long lists, Up Next and a running scan, Bluetooth connection or download redraw less. A 120,000-song library no longer gets indexed again each time Up Next opens.
+- **Skins:** empty Audiobooks with Cover Flow, &quot;1 station&quot;, glass circles without a dark cross, and safer `slice`, `gap`, `dim` and `charge` fields.
+- **Thirteen smaller fixes** in menus, lists, search and Now Playing, such as the Sleep Timer opening on the timer that is set, Play All on an artist in the page&#x27;s order, and search finding an album whose first track is an offline copy. All thanks to **jonasevcik** ([Y2Reborn #240](https://github.com/SchulzCode/Y2Reborn/pull/240)).
+
+## Known issues
+- In Big Type, Gilded Grove and Zune the large list font has no room left for Cyrillic; those rows use Reborn&#x27;s font for it.
+- In skins that put facts above the rows (Classic and its relatives), the Battery page leaves a gap between the charge and Battery Saver.
+- In some films the sound runs slightly ahead of the picture over time, depending on the file (Y2Linux #145). If you see it, please share one such file on the issue.
+- Something wrong? Send an error report (Settings → System → Error Reports). **Restore Previous System** (Settings → System → About, tap Version seven times, then Diagnostics) takes you back to the version you had, with your data kept.
+
+More details in plain words: **[Beta 9.3.48 report](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-9.3.48.md)**.
+
+&lt;!-- github-only --&gt;
+
+## Already running Y2Linux
+Settings → System → Software Update → **Update Now**. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. (On Beta 9.2.8 and older: Settings → About &amp; Updates → Check for Updates → **Update Now**.)
+
+## Install with the Innioasis Updater (easiest)
+The community **Innioasis Updater CE** installs Y2Linux for you, on **Windows, macOS and Linux**. No SP Flash Tool needed.
+
+1. Download Innioasis Updater CE for your computer from [innioasis.app](https://innioasis.app/guide.html#download-updater) and open it.
+2. Choose **Y2**, then **Reborn (Y2Linux)** and the latest release.
+3. Click **Install / Restore**, switch the Y2 off and connect it when the updater asks. Wait until it confirms, then unplug.
+4. Connect the Y2 to the computer and **copy** `system.img` from the Innioasis Y2 firmware package v3.2.0 into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.
+
+Step-by-step guides for each computer: [Reborn (Y2Linux) install guide](https://innioasis.app/guides/reborn-y2linux-y2.html). The way back to stock is in the updater too: choose **Y2** and **Original Software**.
+
+## Install with SP Flash Tool
+You need SP Flash Tool v5.2032, a USB cable, **`Y2Linux-1.0.0-beta.9.3.48-first-install.zip`** below and the **Innioasis Y2 firmware package v3.2.0** from Innioasis (only this version works; it is also your way back to stock).
+
+1. Unpack both.
+2. SP Flash Tool → **Download Only** → load `MT6582_Android_scatter.txt` **from the Y2Linux zip**. Exactly BOOTIMG, RECOVERY, ANDROID and USRDATA are ticked.
+3. Click Download and connect the switched-off Y2; wait for the green tick.
+4. Unplug and press Power: the player sets up its Internal Storage (a few seconds), then Y2Linux and Reborn start, music works.
+5. Connect the Y2 to the computer and **copy** (don&#x27;t move) `system.img` from the Innioasis package into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.
+
+Full guide: [INSTALL](https://github.com/SchulzCode/Y2Linux/blob/main/docs/INSTALL.md) · How updates work: [Recovery and updates](https://github.com/SchulzCode/Y2Linux/blob/main/docs/RECOVERY-AND-UPDATES.md) · Storage: [Storage](https://github.com/SchulzCode/Y2Linux/blob/main/docs/STORAGE.md) · [Videos](https://github.com/SchulzCode/Y2Linux/blob/main/docs/VIDEO.md) · [FM radio](https://github.com/SchulzCode/Y2Linux/blob/main/docs/FM-RADIO.md) · [Wi-Fi Share](https://github.com/SchulzCode/Y2Linux/blob/main/docs/WIFI-SHARE.md) · [Buttons](https://github.com/SchulzCode/Y2Linux/blob/main/docs/BUTTONS.md) · [Audiobooks](https://github.com/SchulzCode/Y2Linux/blob/main/docs/AUDIOBOOKS.md) · Headphone settings: [Headphone output](https://github.com/SchulzCode/Y2Linux/blob/main/docs/HEADPHONE-OUTPUT.md) · [Last.fm](https://github.com/SchulzCode/Y2Linux/blob/main/docs/LASTFM.md) · [Error reports](https://github.com/SchulzCode/Y2Linux/blob/main/docs/ERROR-REPORTS.md) · Skins: [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md)
+
+## How it was tested
+The platform gate, Reborn&#x27;s tests and the release image tests passed. Every fix has a test that failed before it; the CJK lyrics were checked on the host with the real Noto Sans CJK font (0 of 100 lyric characters drawn after 40 frames before, all 100 after 3 frames now). The contributor tried the changes on a player. **This release image is not tested on the player yet.**
+
+## Files
+- `Y2Linux-1.0.0-beta.9.3.48-first-install.zip`: images, scatter files and checksums for SP Flash Tool. The data image has no SSH key (developers: `tools/production/first_owner.py`).
+- `manifest.json`, `manifest.sig`, `rootfs.ext4.gz`, `bootimg.img.gz`, `recovery.img.gz`: the signed over-the-air update (Ed25519 key `platform-v1-release-20261015`, sequence 20500).
+- `releases.json`, `releases.sig`: the signed list of releases players read (which release to install, from which tag, and any release that was withdrawn).
+- `Y2Linux-1.0.0-beta.9.3.48-sources-buildroot-legal-info.tar` (licences, manifests, this project&#x27;s packages) and the third-party, toolchain and Linux sources linked below: corresponding sources. Our own code: Y2Linux and Y2Reborn at tag `baseline-300`. The video chip is driven by this project&#x27;s own driver; no MediaTek video code is on the player. The speaker amplifier driver is Chris Hendrickson&#x27;s GPL-2.0 AW87559 driver. The headphone profiles are AutoEq results (MIT, Jaakko Pasanen); their licence ships with them. The emoji and symbol fonts are Noto fonts under the SIL Open Font License 1.1.
+- `SHA256SUMS` for the attached files.
+
+&lt;!-- /github-only --&gt;
+</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:schulzcode/y2linux/baseline-299</id>
+    <updated>2026-11-30T16:37:34Z</updated>
+    <published>2026-11-30T16:37:34Z</published>
+    <title>Y2Linux 1.0 Beta 9.3.47</title>
+    <link rel="alternate" type="text/html" href="https://github.com/SchulzCode/Y2Linux/releases/tag/baseline-299"/>
+    <innioasis:tag_name>baseline-299</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>20</innioasis:downloads>
+    <innioasis:icon_url>https://innioasis.app/assets/reborn_icon.jpg</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-299/bootimg.img.gz" title="bootimg.img.gz" length="7603706" type="application/gzip" innioasis:download_count="10" innioasis:asset_id="813510812"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-299/linux-6.18.56.tar.xz" title="linux-6.18.56.tar.xz" length="154807564" type="application/x-xz" innioasis:download_count="2" innioasis:asset_id="813511451"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-299/manifest.json" title="manifest.json" length="4265" type="application/json" innioasis:download_count="18" innioasis:asset_id="813512101"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-299/manifest.sig" title="manifest.sig" length="64" type="application/pgp-signature" innioasis:download_count="17" innioasis:asset_id="813512195"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-299/recovery.img.gz" title="recovery.img.gz" length="7603724" type="application/gzip" innioasis:download_count="10" innioasis:asset_id="813512299"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-299/releases.json" title="releases.json" length="303" type="application/json" innioasis:download_count="12" innioasis:asset_id="813512971"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-299/releases.sig" title="releases.sig" length="64" type="application/pgp-signature" innioasis:download_count="10" innioasis:asset_id="813513047"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-299/rootfs.ext4.gz" title="rootfs.ext4.gz" length="57250766" type="application/gzip" innioasis:download_count="10" innioasis:asset_id="813513123"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-299/SHA256SUMS" title="SHA256SUMS" length="945" type="application/octet-stream" innioasis:download_count="3" innioasis:asset_id="813510687"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-299/Y2Linux-1.0.0-beta.9.3.47-first-install.zip" title="Y2Linux-1.0.0-beta.9.3.47-first-install.zip" length="73450072" type="application/zip" innioasis:download_count="13" innioasis:asset_id="813510686"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-299/Y2Linux-1.0.0-beta.9.3.47-sources-buildroot-legal-info.tar" title="Y2Linux-1.0.0-beta.9.3.47-sources-buildroot-legal-info.tar" length="22947840" type="application/x-tar" innioasis:download_count="3" innioasis:asset_id="813510667"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-299/Y2Linux-sources-third-party-716c8829939c.tar" title="Y2Linux-sources-third-party-716c8829939c.tar" length="381696000" type="application/x-tar" innioasis:download_count="2" innioasis:asset_id="813510685"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-299/Y2Linux-sources-toolchain-f7cda4c7d213.tar" title="Y2Linux-sources-toolchain-f7cda4c7d213.tar" length="142807040" type="application/x-tar" innioasis:download_count="2" innioasis:asset_id="813510661"/>
+    <content type="text">**Y2Linux 1.0 Beta 9.3.47**: hold menus that scroll in skins, a low-battery banner that steps aside, and Cyrillic and Greek in your skin&#x27;s font.
+
+## What&#x27;s new
+- **Hold menus in skins scroll again** (Y2Reborn #237): since 9.3.44, in skins other than Reborn&#x27;s own, a menu opened by holding the centre button stood still while its highlight moved, its top row went blank, the list behind it moved and long menus showed rows on top of each other. Each list now scrolls on its own.
+- **The low-battery banner steps aside** (Y2Reborn #238): below 10 % it no longer stays over the song&#x27;s progress once you have dismissed the low-battery message. Each further percent down shows it briefly; it stays only while the player turns itself off.
+- **Cyrillic and Greek in your skin&#x27;s font** (Y2Reborn #221): the skins that come with Reborn now carry Cyrillic and Greek letters, so names in Russian, Ukrainian, Greek and more use the skin&#x27;s own font. Skins you made yourself get them where the font file has them, list fonts first. In Reborn&#x27;s own look these letters are now sharp and **bold** where Latin is, instead of a thinner stand-in.
+
+## Known issues
+- In Big Type, Gilded Grove and Zune the large list font has no room left for Cyrillic; those rows use Reborn&#x27;s font for it.
+- In skins that put facts above the rows (Classic and its relatives), the Battery page leaves a gap between the charge and Battery Saver.
+- In some films the sound runs slightly ahead of the picture over time, depending on the file (Y2Linux #145). If you see it, please share one such file on the issue.
+- Something wrong? Send an error report (Settings → System → Error Reports). **Restore Previous System** (Settings → System → About, tap Version seven times, then Diagnostics) takes you back to the version you had, with your data kept.
+
+More details in plain words: **[Beta 9.3.47 report](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-9.3.47.md)**.
+
+&lt;!-- github-only --&gt;
+
+## Already running Y2Linux
+Settings → System → Software Update → **Update Now**. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. (On Beta 9.2.8 and older: Settings → About &amp; Updates → Check for Updates → **Update Now**.)
+
+## Install with the Innioasis Updater (easiest)
+The community **Innioasis Updater CE** installs Y2Linux for you, on **Windows, macOS and Linux**. No SP Flash Tool needed.
+
+1. Download Innioasis Updater CE for your computer from [innioasis.app](https://innioasis.app/guide.html#download-updater) and open it.
+2. Choose **Y2**, then **Reborn (Y2Linux)** and the latest release.
+3. Click **Install / Restore**, switch the Y2 off and connect it when the updater asks. Wait until it confirms, then unplug.
+4. Connect the Y2 to the computer and **copy** `system.img` from the Innioasis Y2 firmware package v3.2.0 into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.
+
+Step-by-step guides for each computer: [Reborn (Y2Linux) install guide](https://innioasis.app/guides/reborn-y2linux-y2.html). The way back to stock is in the updater too: choose **Y2** and **Original Software**.
+
+## Install with SP Flash Tool
+You need SP Flash Tool v5.2032, a USB cable, **`Y2Linux-1.0.0-beta.9.3.47-first-install.zip`** below and the **Innioasis Y2 firmware package v3.2.0** from Innioasis (only this version works; it is also your way back to stock).
+
+1. Unpack both.
+2. SP Flash Tool → **Download Only** → load `MT6582_Android_scatter.txt` **from the Y2Linux zip**. Exactly BOOTIMG, RECOVERY, ANDROID and USRDATA are ticked.
+3. Click Download and connect the switched-off Y2; wait for the green tick.
+4. Unplug and press Power: the player sets up its Internal Storage (a few seconds), then Y2Linux and Reborn start, music works.
+5. Connect the Y2 to the computer and **copy** (don&#x27;t move) `system.img` from the Innioasis package into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.
+
+Full guide: [INSTALL](https://github.com/SchulzCode/Y2Linux/blob/main/docs/INSTALL.md) · How updates work: [Recovery and updates](https://github.com/SchulzCode/Y2Linux/blob/main/docs/RECOVERY-AND-UPDATES.md) · Storage: [Storage](https://github.com/SchulzCode/Y2Linux/blob/main/docs/STORAGE.md) · [Videos](https://github.com/SchulzCode/Y2Linux/blob/main/docs/VIDEO.md) · [FM radio](https://github.com/SchulzCode/Y2Linux/blob/main/docs/FM-RADIO.md) · [Wi-Fi Share](https://github.com/SchulzCode/Y2Linux/blob/main/docs/WIFI-SHARE.md) · [Buttons](https://github.com/SchulzCode/Y2Linux/blob/main/docs/BUTTONS.md) · [Audiobooks](https://github.com/SchulzCode/Y2Linux/blob/main/docs/AUDIOBOOKS.md) · Headphone settings: [Headphone output](https://github.com/SchulzCode/Y2Linux/blob/main/docs/HEADPHONE-OUTPUT.md) · [Last.fm](https://github.com/SchulzCode/Y2Linux/blob/main/docs/LASTFM.md) · [Error reports](https://github.com/SchulzCode/Y2Linux/blob/main/docs/ERROR-REPORTS.md) · Skins: [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md)
+
+## How it was tested
+The platform gate, Reborn&#x27;s tests and the release image tests passed. New tests check that a hold menu in a skin scrolls apart from the list under it and comes to rest with its top row drawn, that the low-battery banner leaves once its message is dismissed and shows briefly at each lower percent, that a skin&#x27;s small fonts get Cyrillic first when room is short, and that Reborn&#x27;s own fonts carry Cyrillic and Greek at every size in both weights. Previews of a Cyrillic library in Reborn&#x27;s look and in the Winamp skin. **Not tested on the player yet.**
+
+## Files
+- `Y2Linux-1.0.0-beta.9.3.47-first-install.zip`: images, scatter files and checksums for SP Flash Tool. The data image has no SSH key (developers: `tools/production/first_owner.py`).
+- `manifest.json`, `manifest.sig`, `rootfs.ext4.gz`, `bootimg.img.gz`, `recovery.img.gz`: the signed over-the-air update (Ed25519 key `platform-v1-release-20261015`, sequence 20400).
+- `releases.json`, `releases.sig`: the signed list of releases players read (which release to install, from which tag, and any release that was withdrawn).
+- `Y2Linux-1.0.0-beta.9.3.47-sources-buildroot-legal-info.tar` (licences, manifests, this project&#x27;s packages) and the third-party, toolchain and Linux sources linked below: corresponding sources. Our own code: Y2Linux and Y2Reborn at tag `baseline-299`. The video chip is driven by this project&#x27;s own driver; no MediaTek video code is on the player. The speaker amplifier driver is Chris Hendrickson&#x27;s GPL-2.0 AW87559 driver. The headphone profiles are AutoEq results (MIT, Jaakko Pasanen); their licence ships with them. The emoji and symbol fonts are Noto fonts under the SIL Open Font License 1.1.
+- `SHA256SUMS` for the attached files.
+
+&lt;!-- /github-only --&gt;
+</content>
+  </entry>
   <entry>
     <id>tag:innioasis.app,2026:schulzcode/y2linux/baseline-298</id>
     <updated>2026-11-30T00:57:16Z</updated>
@@ -13,18 +171,18 @@
     <link rel="alternate" type="text/html" href="https://github.com/SchulzCode/Y2Linux/releases/tag/baseline-298"/>
     <innioasis:tag_name>baseline-298</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>52</innioasis:downloads>
+    <innioasis:downloads>68</innioasis:downloads>
     <innioasis:icon_url>https://innioasis.app/assets/reborn_icon.jpg</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-298/bootimg.img.gz" title="bootimg.img.gz" length="7603591" type="application/gzip" innioasis:download_count="49" innioasis:asset_id="810521826"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-298/bootimg.img.gz" title="bootimg.img.gz" length="7603591" type="application/gzip" innioasis:download_count="74" innioasis:asset_id="810521826"/>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-298/linux-6.18.56.tar.xz" title="linux-6.18.56.tar.xz" length="154807564" type="application/x-xz" innioasis:download_count="2" innioasis:asset_id="810522053"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-298/manifest.json" title="manifest.json" length="4259" type="application/json" innioasis:download_count="129" innioasis:asset_id="810522475"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-298/manifest.sig" title="manifest.sig" length="64" type="application/pgp-signature" innioasis:download_count="127" innioasis:asset_id="810522520"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-298/recovery.img.gz" title="recovery.img.gz" length="7603618" type="application/gzip" innioasis:download_count="48" innioasis:asset_id="810522582"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-298/releases.json" title="releases.json" length="303" type="application/json" innioasis:download_count="48" innioasis:asset_id="810523057"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-298/releases.sig" title="releases.sig" length="64" type="application/pgp-signature" innioasis:download_count="48" innioasis:asset_id="810523106"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-298/rootfs.ext4.gz" title="rootfs.ext4.gz" length="56274376" type="application/gzip" innioasis:download_count="47" innioasis:asset_id="810523164"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-298/manifest.json" title="manifest.json" length="4259" type="application/json" innioasis:download_count="192" innioasis:asset_id="810522475"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-298/manifest.sig" title="manifest.sig" length="64" type="application/pgp-signature" innioasis:download_count="192" innioasis:asset_id="810522520"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-298/recovery.img.gz" title="recovery.img.gz" length="7603618" type="application/gzip" innioasis:download_count="71" innioasis:asset_id="810522582"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-298/releases.json" title="releases.json" length="303" type="application/json" innioasis:download_count="73" innioasis:asset_id="810523057"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-298/releases.sig" title="releases.sig" length="64" type="application/pgp-signature" innioasis:download_count="71" innioasis:asset_id="810523106"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-298/rootfs.ext4.gz" title="rootfs.ext4.gz" length="56274376" type="application/gzip" innioasis:download_count="70" innioasis:asset_id="810523164"/>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-298/SHA256SUMS" title="SHA256SUMS" length="945" type="application/octet-stream" innioasis:download_count="3" innioasis:asset_id="810521802"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-298/Y2Linux-1.0.0-beta.9.3.46-first-install.zip" title="Y2Linux-1.0.0-beta.9.3.46-first-install.zip" length="72473381" type="application/zip" innioasis:download_count="42" innioasis:asset_id="810521811"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-298/Y2Linux-1.0.0-beta.9.3.46-first-install.zip" title="Y2Linux-1.0.0-beta.9.3.46-first-install.zip" length="72473381" type="application/zip" innioasis:download_count="56" innioasis:asset_id="810521811"/>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-298/Y2Linux-1.0.0-beta.9.3.46-sources-buildroot-legal-info.tar" title="Y2Linux-1.0.0-beta.9.3.46-sources-buildroot-legal-info.tar" length="22947840" type="application/x-tar" innioasis:download_count="5" innioasis:asset_id="810521801"/>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-298/Y2Linux-sources-third-party-716c8829939c.tar" title="Y2Linux-sources-third-party-716c8829939c.tar" length="381696000" type="application/x-tar" innioasis:download_count="2" innioasis:asset_id="810521810"/>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-298/Y2Linux-sources-toolchain-f7cda4c7d213.tar" title="Y2Linux-sources-toolchain-f7cda4c7d213.tar" length="142807040" type="application/x-tar" innioasis:download_count="2" innioasis:asset_id="810521800"/>
@@ -91,18 +249,18 @@ The platform gate, Reborn&#x27;s tests and the 583 tests of the release images p
     <link rel="alternate" type="text/html" href="https://github.com/SchulzCode/Y2Linux/releases/tag/baseline-297"/>
     <innioasis:tag_name>baseline-297</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>18</innioasis:downloads>
+    <innioasis:downloads>19</innioasis:downloads>
     <innioasis:icon_url>https://innioasis.app/assets/reborn_icon.jpg</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-297/bootimg.img.gz" title="bootimg.img.gz" length="7603684" type="application/gzip" innioasis:download_count="19" innioasis:asset_id="810325992"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-297/bootimg.img.gz" title="bootimg.img.gz" length="7603684" type="application/gzip" innioasis:download_count="20" innioasis:asset_id="810325992"/>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-297/linux-6.18.56.tar.xz" title="linux-6.18.56.tar.xz" length="154807564" type="application/x-xz" innioasis:download_count="2" innioasis:asset_id="810326502"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-297/manifest.json" title="manifest.json" length="4258" type="application/json" innioasis:download_count="31" innioasis:asset_id="810326921"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-297/manifest.sig" title="manifest.sig" length="64" type="application/pgp-signature" innioasis:download_count="30" innioasis:asset_id="810326982"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-297/manifest.json" title="manifest.json" length="4258" type="application/json" innioasis:download_count="32" innioasis:asset_id="810326921"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-297/manifest.sig" title="manifest.sig" length="64" type="application/pgp-signature" innioasis:download_count="31" innioasis:asset_id="810326982"/>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-297/recovery.img.gz" title="recovery.img.gz" length="7603707" type="application/gzip" innioasis:download_count="18" innioasis:asset_id="810327036"/>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-297/releases.json" title="releases.json" length="303" type="application/json" innioasis:download_count="16" innioasis:asset_id="810327460"/>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-297/releases.sig" title="releases.sig" length="64" type="application/pgp-signature" innioasis:download_count="15" innioasis:asset_id="810327510"/>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-297/rootfs.ext4.gz" title="rootfs.ext4.gz" length="56266544" type="application/gzip" innioasis:download_count="18" innioasis:asset_id="810327558"/>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-297/SHA256SUMS" title="SHA256SUMS" length="945" type="application/octet-stream" innioasis:download_count="3" innioasis:asset_id="810325887"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-297/Y2Linux-1.0.0-beta.9.3.45-first-install.zip" title="Y2Linux-1.0.0-beta.9.3.45-first-install.zip" length="72457046" type="application/zip" innioasis:download_count="11" innioasis:asset_id="810325873"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-297/Y2Linux-1.0.0-beta.9.3.45-first-install.zip" title="Y2Linux-1.0.0-beta.9.3.45-first-install.zip" length="72457046" type="application/zip" innioasis:download_count="12" innioasis:asset_id="810325873"/>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-297/Y2Linux-1.0.0-beta.9.3.45-sources-buildroot-legal-info.tar" title="Y2Linux-1.0.0-beta.9.3.45-sources-buildroot-legal-info.tar" length="22947840" type="application/x-tar" innioasis:download_count="3" innioasis:asset_id="810325868"/>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-297/Y2Linux-sources-third-party-716c8829939c.tar" title="Y2Linux-sources-third-party-716c8829939c.tar" length="381696000" type="application/x-tar" innioasis:download_count="2" innioasis:asset_id="810325879"/>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-297/Y2Linux-sources-toolchain-f7cda4c7d213.tar" title="Y2Linux-sources-toolchain-f7cda4c7d213.tar" length="142807040" type="application/x-tar" innioasis:download_count="2" innioasis:asset_id="810325869"/>
@@ -652,164 +810,6 @@ The platform&#x27;s full check and Reborn&#x27;s tests passed, and so did the te
 - `Y2Linux-1.0.0-beta.9.3.39-first-install.zip`: images, scatter files and checksums for SP Flash Tool. The data image has no SSH key (developers: `tools/production/first_owner.py`).
 - `manifest.json`, `manifest.sig`, `rootfs.ext4.gz`, `bootimg.img.gz`, `recovery.img.gz`: the signed over-the-air update (Ed25519 key `platform-v1-release-20261015`, sequence 18000).
 - `Y2Linux-1.0.0-beta.9.3.39-sources-buildroot-legal-info.tar` (licences, manifests, this project&#x27;s packages) and the third-party, toolchain and Linux sources linked below: corresponding sources. Our own code: Y2Linux and Y2Reborn at tag `baseline-275`. The video chip is driven by this project&#x27;s own driver; no MediaTek video code is on the player. The speaker amplifier driver is Chris Hendrickson&#x27;s GPL-2.0 AW87559 driver. The headphone profiles are AutoEq results (MIT, Jaakko Pasanen); their licence ships with them.
-- `SHA256SUMS` for the attached files.
-
-Beta software: use at your own risk. Not affiliated with Innioasis, MediaTek, Awinic, Last.fm, AutoEq, Strawberry, MusicBee, HandBrake, FFmpeg or Google. Noto Sans CJK is licensed under the SIL Open Font License 1.1.
-
-&lt;!-- /github-only --&gt;
-
-&lt;!-- github-only --&gt;
-
-## Sources unchanged since an earlier release
-- [`Y2Linux-sources-third-party-c696742fae20.tar`](https://github.com/SchulzCode/Y2Linux/releases/download/baseline-275/Y2Linux-sources-third-party-c696742fae20.tar) (attached to `baseline-275`), SHA-256 `c696742fae203e3ff8806e5c4ea8295a6cfa45f1945c2cfe03a763076780b9f1`
-- [`Y2Linux-sources-toolchain-f7cda4c7d213.tar`](https://github.com/SchulzCode/Y2Linux/releases/download/baseline-294/Y2Linux-sources-toolchain-f7cda4c7d213.tar) (attached to `baseline-294`), SHA-256 `f7cda4c7d2134bed15dacc7afd7e1687621a57412d60e49c725efc3880bf1bc6`
-- [`linux-6.18.56.tar.xz`](https://github.com/SchulzCode/Y2Linux/releases/download/baseline-294/linux-6.18.56.tar.xz) (attached to `baseline-294`), SHA-256 `4633bbda2ab95eaf2a7af4041236451d6759c72e6946265531af4b3aacefbf89`
-
-&lt;!-- /github-only --&gt;
-</content>
-  </entry>
-  <entry>
-    <id>tag:innioasis.app,2026:schulzcode/y2linux/baseline-273</id>
-    <updated>2026-11-22T18:59:08Z</updated>
-    <published>2026-11-22T18:59:08Z</published>
-    <title>Y2Linux 1.0 Beta 9.3.38</title>
-    <link rel="alternate" type="text/html" href="https://github.com/SchulzCode/Y2Linux/releases/tag/baseline-273"/>
-    <innioasis:tag_name>baseline-273</innioasis:tag_name>
-    <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>42</innioasis:downloads>
-    <innioasis:icon_url>https://innioasis.app/assets/reborn_icon.jpg</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-273/bootimg.img.gz" title="bootimg.img.gz" length="7558090" type="application/gzip" innioasis:download_count="30" innioasis:asset_id="780115531"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-273/manifest.json" title="manifest.json" length="4246" type="application/json" innioasis:download_count="62" innioasis:asset_id="780115527"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-273/manifest.sig" title="manifest.sig" length="64" type="application/pgp-signature" innioasis:download_count="58" innioasis:asset_id="780115567"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-273/recovery.img.gz" title="recovery.img.gz" length="7558118" type="application/gzip" innioasis:download_count="30" innioasis:asset_id="780115565"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-273/rootfs.ext4.gz" title="rootfs.ext4.gz" length="53457730" type="application/gzip" innioasis:download_count="30" innioasis:asset_id="780115613"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-273/SHA256SUMS" title="SHA256SUMS" length="945" type="application/octet-stream" innioasis:download_count="4" innioasis:asset_id="780115529"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-273/Y2Linux-1.0.0-beta.9.3.38-first-install.zip" title="Y2Linux-1.0.0-beta.9.3.38-first-install.zip" length="69568066" type="application/zip" innioasis:download_count="33" innioasis:asset_id="780115530"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-273/Y2Linux-1.0.0-beta.9.3.38-sources-buildroot-legal-info.tar" title="Y2Linux-1.0.0-beta.9.3.38-sources-buildroot-legal-info.tar" length="19312640" type="application/x-tar" innioasis:download_count="4" innioasis:asset_id="780115528"/>
-    <content type="text">**Y2Linux 1.0 Beta 9.3.38**: two new skins, and Bluetooth off means off.
-
-## What&#x27;s new
-- **Pixel Quest** (Settings → Skin): a pixel-art adventure at dusk, with a starry sky, a moon and mountains, bevelled windows with gold gems, gold name plates and Now Playing as a dialogue box.
-- **Gilded Grove** (Settings → Skin): a storybook forest, with gold-framed panels, emerald gems, the cover in a glowing gold medallion and elegant serif type.
-
-## Fixed
-- After you turned Bluetooth off, Play could say &quot;Waiting for …&quot; for your headphones for up to 20 seconds ([#136](https://github.com/SchulzCode/Y2Linux/issues/136)). Now it plays right away.
-
-## Known issues
-- When headphones connect the moment Bluetooth turns on, sound can take up to about 10 seconds to reach them: wait a moment or press Play. Something else wrong? Send an error report right after it happens (Settings → System → Error Reports). **Restore Previous System** (Settings → System → About, tap Version seven times, then Diagnostics) takes you back to the version you had, with your data kept.
-
-More details in plain words: **[Beta 9.3.38 report](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-9.3.38.md)**.
-
-&lt;!-- github-only --&gt;
-
-## Already running Y2Linux
-Settings → System → Software Update → **Update Now**. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. (On Beta 9.2.8 and older: Settings → About &amp; Updates → Check for Updates → **Update Now**.)
-
-## Install with the Innioasis Updater (easiest)
-The community **Innioasis Updater CE** installs Y2Linux for you, on **Windows, macOS and Linux**. No SP Flash Tool needed.
-
-1. Download Innioasis Updater CE for your computer from [innioasis.app](https://innioasis.app/guide.html#download-updater) and open it.
-2. Choose **Y2**, then **Reborn (Y2Linux)** and the latest release.
-3. Click **Install / Restore**, switch the Y2 off and connect it when the updater asks. Wait until it confirms, then unplug.
-4. Connect the Y2 to the computer and **copy** `system.img` from the Innioasis Y2 firmware package v3.2.0 into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.
-
-Step-by-step guides for each computer: [Reborn (Y2Linux) install guide](https://innioasis.app/guides/reborn-y2linux-y2.html). The way back to stock is in the updater too: choose **Y2** and **Original Software**.
-
-## Install with SP Flash Tool
-You need SP Flash Tool v5.2032, a USB cable, **`Y2Linux-1.0.0-beta.9.3.38-first-install.zip`** below and the **Innioasis Y2 firmware package v3.2.0** from Innioasis (only this version works; it is also your way back to stock).
-
-1. Unpack both.
-2. SP Flash Tool → **Download Only** → load `MT6582_Android_scatter.txt` **from the Y2Linux zip**. Exactly BOOTIMG, RECOVERY, ANDROID and USRDATA are ticked.
-3. Click Download and connect the switched-off Y2; wait for the green tick.
-4. Unplug and press Power: the player sets up its Internal Storage (a few seconds), then Y2Linux and Reborn start, music works.
-5. Connect the Y2 to the computer and **copy** (don&#x27;t move) `system.img` from the Innioasis package into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.
-
-Full guide: [INSTALL](https://github.com/SchulzCode/Y2Linux/blob/main/docs/INSTALL.md) · How updates work: [Recovery and updates](https://github.com/SchulzCode/Y2Linux/blob/main/docs/RECOVERY-AND-UPDATES.md) · Storage: [Storage](https://github.com/SchulzCode/Y2Linux/blob/main/docs/STORAGE.md) · [Videos](https://github.com/SchulzCode/Y2Linux/blob/main/docs/VIDEO.md) · [FM radio](https://github.com/SchulzCode/Y2Linux/blob/main/docs/FM-RADIO.md) · [Wi-Fi Share](https://github.com/SchulzCode/Y2Linux/blob/main/docs/WIFI-SHARE.md) · [Buttons](https://github.com/SchulzCode/Y2Linux/blob/main/docs/BUTTONS.md) · [Audiobooks](https://github.com/SchulzCode/Y2Linux/blob/main/docs/AUDIOBOOKS.md) · Headphone settings: [Headphone output](https://github.com/SchulzCode/Y2Linux/blob/main/docs/HEADPHONE-OUTPUT.md) · [Error reports](https://github.com/SchulzCode/Y2Linux/blob/main/docs/ERROR-REPORTS.md) · Skins: [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md)
-
-## How it was tested
-The platform&#x27;s full check and Reborn&#x27;s tests passed, and so did the tests of the release images. New tests check that both skins load cleanly with every required screen, and that Bluetooth switched off leaves nothing to wait for. All 226 screens of both skins were rendered on a computer and checked. On the developer&#x27;s player: both skins load; playing on AirPods, Bluetooth off, then Play went on at once on the speaker. **Not tested on a player: how the skins look on the player&#x27;s screen.**
-
-## Files
-- `Y2Linux-1.0.0-beta.9.3.38-first-install.zip`: images, scatter files and checksums for SP Flash Tool. The data image has no SSH key (developers: `tools/production/first_owner.py`).
-- `manifest.json`, `manifest.sig`, `rootfs.ext4.gz`, `bootimg.img.gz`, `recovery.img.gz`: the signed over-the-air update (Ed25519 key `platform-v1-release-20261015`, sequence 17800).
-- `Y2Linux-1.0.0-beta.9.3.38-sources-buildroot-legal-info.tar` (licences, manifests, this project&#x27;s packages) and the third-party, toolchain and Linux sources linked below: corresponding sources. Our own code: Y2Linux and Y2Reborn at tag `baseline-273`. The video chip is driven by this project&#x27;s own driver; no MediaTek video code is on the player. The speaker amplifier driver is Chris Hendrickson&#x27;s GPL-2.0 AW87559 driver. The headphone profiles are AutoEq results (MIT, Jaakko Pasanen); their licence ships with them.
-- `SHA256SUMS` for the attached files.
-
-Beta software: use at your own risk. Not affiliated with Innioasis, MediaTek, Awinic, Last.fm, AutoEq, Strawberry, MusicBee, HandBrake, FFmpeg or Google. Noto Sans CJK is licensed under the SIL Open Font License 1.1.
-
-&lt;!-- /github-only --&gt;
-
-&lt;!-- github-only --&gt;
-
-## Sources unchanged since an earlier release
-- [`Y2Linux-sources-third-party-c696742fae20.tar`](https://github.com/SchulzCode/Y2Linux/releases/download/baseline-275/Y2Linux-sources-third-party-c696742fae20.tar) (attached to `baseline-275`), SHA-256 `c696742fae203e3ff8806e5c4ea8295a6cfa45f1945c2cfe03a763076780b9f1`
-- [`Y2Linux-sources-toolchain-f7cda4c7d213.tar`](https://github.com/SchulzCode/Y2Linux/releases/download/baseline-294/Y2Linux-sources-toolchain-f7cda4c7d213.tar) (attached to `baseline-294`), SHA-256 `f7cda4c7d2134bed15dacc7afd7e1687621a57412d60e49c725efc3880bf1bc6`
-- [`linux-6.18.56.tar.xz`](https://github.com/SchulzCode/Y2Linux/releases/download/baseline-294/linux-6.18.56.tar.xz) (attached to `baseline-294`), SHA-256 `4633bbda2ab95eaf2a7af4041236451d6759c72e6946265531af4b3aacefbf89`
-
-&lt;!-- /github-only --&gt;
-</content>
-  </entry>
-  <entry>
-    <id>tag:innioasis.app,2026:schulzcode/y2linux/baseline-272</id>
-    <updated>2026-11-22T17:40:46Z</updated>
-    <published>2026-11-22T17:40:46Z</published>
-    <title>Y2Linux 1.0 Beta 9.3.37</title>
-    <link rel="alternate" type="text/html" href="https://github.com/SchulzCode/Y2Linux/releases/tag/baseline-272"/>
-    <innioasis:tag_name>baseline-272</innioasis:tag_name>
-    <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>27</innioasis:downloads>
-    <innioasis:icon_url>https://innioasis.app/assets/reborn_icon.jpg</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-272/bootimg.img.gz" title="bootimg.img.gz" length="7557940" type="application/gzip" innioasis:download_count="19" innioasis:asset_id="779895204"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-272/manifest.json" title="manifest.json" length="4245" type="application/json" innioasis:download_count="33" innioasis:asset_id="779895202"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-272/manifest.sig" title="manifest.sig" length="64" type="application/pgp-signature" innioasis:download_count="33" innioasis:asset_id="779895261"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-272/recovery.img.gz" title="recovery.img.gz" length="7557953" type="application/gzip" innioasis:download_count="18" innioasis:asset_id="779895287"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-272/rootfs.ext4.gz" title="rootfs.ext4.gz" length="53220013" type="application/gzip" innioasis:download_count="18" innioasis:asset_id="779895352"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-272/SHA256SUMS" title="SHA256SUMS" length="945" type="application/octet-stream" innioasis:download_count="4" innioasis:asset_id="779895200"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-272/Y2Linux-1.0.0-beta.9.3.37-first-install.zip" title="Y2Linux-1.0.0-beta.9.3.37-first-install.zip" length="69341531" type="application/zip" innioasis:download_count="11" innioasis:asset_id="779895203"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-272/Y2Linux-1.0.0-beta.9.3.37-sources-buildroot-legal-info.tar" title="Y2Linux-1.0.0-beta.9.3.37-sources-buildroot-legal-info.tar" length="19312640" type="application/x-tar" innioasis:download_count="4" innioasis:asset_id="779895206"/>
-    <content type="text">**Y2Linux 1.0 Beta 9.3.37**: the processor wakes far less often while music plays with the screen off.
-
-## What&#x27;s new
-- **Fewer wakeups with the screen off**, on headphones, the speaker and Bluetooth ([Y2Reborn #176](https://github.com/SchulzCode/Y2Reborn/issues/176) follow-up): Reborn looks around less often in the dark, the headphone output and the decoder pass music in bigger pieces, and nothing wakes twice where once is enough. Together with Beta 9.3.36, the processor now wakes about 70 % less often than on Beta 9.3.35 while music plays in the dark. Nothing changes in what you hear, and there is no setting.
-
-## Known issues
-- Music stutters with the screen off, or something else is wrong? Send an error report right after it happens (Settings → System → Error Reports). **Restore Previous System** (Settings → System → About, tap Version seven times, then Diagnostics) takes you back to the version you had, with your data kept.
-
-More details in plain words: **[Beta 9.3.37 report](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-9.3.37.md)**.
-
-&lt;!-- github-only --&gt;
-
-## Already running Y2Linux
-Settings → System → Software Update → **Update Now**. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. (On Beta 9.2.8 and older: Settings → About &amp; Updates → Check for Updates → **Update Now**.)
-
-## Install with the Innioasis Updater (easiest)
-The community **Innioasis Updater CE** installs Y2Linux for you, on **Windows, macOS and Linux**. No SP Flash Tool needed.
-
-1. Download Innioasis Updater CE for your computer from [innioasis.app](https://innioasis.app/guide.html#download-updater) and open it.
-2. Choose **Y2**, then **Reborn (Y2Linux)** and the latest release.
-3. Click **Install / Restore**, switch the Y2 off and connect it when the updater asks. Wait until it confirms, then unplug.
-4. Connect the Y2 to the computer and **copy** `system.img` from the Innioasis Y2 firmware package v3.2.0 into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.
-
-Step-by-step guides for each computer: [Reborn (Y2Linux) install guide](https://innioasis.app/guides/reborn-y2linux-y2.html). The way back to stock is in the updater too: choose **Y2** and **Original Software**.
-
-## Install with SP Flash Tool
-You need SP Flash Tool v5.2032, a USB cable, **`Y2Linux-1.0.0-beta.9.3.37-first-install.zip`** below and the **Innioasis Y2 firmware package v3.2.0** from Innioasis (only this version works; it is also your way back to stock).
-
-1. Unpack both.
-2. SP Flash Tool → **Download Only** → load `MT6582_Android_scatter.txt` **from the Y2Linux zip**. Exactly BOOTIMG, RECOVERY, ANDROID and USRDATA are ticked.
-3. Click Download and connect the switched-off Y2; wait for the green tick.
-4. Unplug and press Power: the player sets up its Internal Storage (a few seconds), then Y2Linux and Reborn start, music works.
-5. Connect the Y2 to the computer and **copy** (don&#x27;t move) `system.img` from the Innioasis package into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.
-
-Full guide: [INSTALL](https://github.com/SchulzCode/Y2Linux/blob/main/docs/INSTALL.md) · How updates work: [Recovery and updates](https://github.com/SchulzCode/Y2Linux/blob/main/docs/RECOVERY-AND-UPDATES.md) · Storage: [Storage](https://github.com/SchulzCode/Y2Linux/blob/main/docs/STORAGE.md) · [Videos](https://github.com/SchulzCode/Y2Linux/blob/main/docs/VIDEO.md) · [FM radio](https://github.com/SchulzCode/Y2Linux/blob/main/docs/FM-RADIO.md) · [Wi-Fi Share](https://github.com/SchulzCode/Y2Linux/blob/main/docs/WIFI-SHARE.md) · [Buttons](https://github.com/SchulzCode/Y2Linux/blob/main/docs/BUTTONS.md) · [Audiobooks](https://github.com/SchulzCode/Y2Linux/blob/main/docs/AUDIOBOOKS.md) · Headphone settings: [Headphone output](https://github.com/SchulzCode/Y2Linux/blob/main/docs/HEADPHONE-OUTPUT.md) · [Error reports](https://github.com/SchulzCode/Y2Linux/blob/main/docs/ERROR-REPORTS.md) · Skins: [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md)
-
-## How it was tested
-The platform&#x27;s full check and Reborn&#x27;s tests passed, and so did the tests of the release images. New tests cover the main loop&#x27;s wait in the dark and near a sleep-timer fade, whole decoder blocks for MP3, AAC and Opus, the decoder woken early on a skip, and the output&#x27;s wait. On the developer&#x27;s player (screen off, one core, about 5 minutes each): on the speaker 912 → 274 context switches a second and 821 → 218 interrupts since Beta 9.3.35; on AirPods (AAC) the audio thread wakes 87 → 44 times a second and the decoder 57 → 25; no stutter. Skipping, seeking, pausing, volume and waking the screen worked. **Not tested: a battery measurement, LDAC, SBC, internet radio and films.**
-
-## Files
-- `Y2Linux-1.0.0-beta.9.3.37-first-install.zip`: images, scatter files and checksums for SP Flash Tool. The data image has no SSH key (developers: `tools/production/first_owner.py`).
-- `manifest.json`, `manifest.sig`, `rootfs.ext4.gz`, `bootimg.img.gz`, `recovery.img.gz`: the signed over-the-air update (Ed25519 key `platform-v1-release-20261015`, sequence 17700).
-- `Y2Linux-1.0.0-beta.9.3.37-sources-buildroot-legal-info.tar` (licences, manifests, this project&#x27;s packages) and the third-party, toolchain and Linux sources linked below: corresponding sources. Our own code: Y2Linux and Y2Reborn at tag `baseline-272`. The video chip is driven by this project&#x27;s own driver; no MediaTek video code is on the player. The speaker amplifier driver is Chris Hendrickson&#x27;s GPL-2.0 AW87559 driver. The headphone profiles are AutoEq results (MIT, Jaakko Pasanen); their licence ships with them.
 - `SHA256SUMS` for the attached files.
 
 Beta software: use at your own risk. Not affiliated with Innioasis, MediaTek, Awinic, Last.fm, AutoEq, Strawberry, MusicBee, HandBrake, FFmpeg or Google. Noto Sans CJK is licensed under the SIL Open Font License 1.1.

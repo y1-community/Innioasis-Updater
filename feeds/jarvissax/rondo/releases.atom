@@ -4,7 +4,66 @@
   <title>Release notes from jarvissax/rondo</title>
   <link rel="alternate" type="text/html" href="https://innioasis.app/firmware.html"/>
   <link rel="self" type="application/atom+xml" href="https://innioasis.app/feeds/jarvissax/rondo/releases.atom"/>
-  <updated>2026-11-30T09:21:27Z</updated>
+  <updated>2026-11-30T12:32:08Z</updated>
+  <entry>
+    <id>tag:innioasis.app,2026:jarvissax/rondo/v4.4.0</id>
+    <updated>2026-11-30T12:32:08Z</updated>
+    <published>2026-11-30T12:32:08Z</published>
+    <title>Rondo 4.4.0</title>
+    <link rel="alternate" type="text/html" href="https://github.com/jarvissax/rondo/releases/tag/v4.4.0"/>
+    <innioasis:tag_name>v4.4.0</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>12</innioasis:downloads>
+    <innioasis:icon_url>https://github.com/jarvissax/rondo/releases/download/v4.4.0/updater.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.4.0/rom.zip" title="rom.zip" length="528918647" type="application/zip" innioasis:download_count="4" innioasis:asset_id="812615703"/>
+    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.4.0/rondo-4.4.0.rondo" title="rondo-4.4.0.rondo" length="18357709" type="application/octet-stream" innioasis:download_count="6" innioasis:asset_id="812608037"/>
+    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.4.0/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="24" innioasis:asset_id="812615701"/>
+    <content type="text">Spotify playlists on YouTube Music, Opus downloads and an artist&#x27;s albums. An update for the 4.0 firmware:
+Settings › System › Software update, the dashboard or the [update page](https://jarvissax.github.io/rondo/).
+It works with Rondo server 3.1.0 or newer; YouTube Music Premium&#x27;s sound and making a Spotify playlist a
+YouTube Music one need Rondo server 3.9.0.
+
+### New
+
+- **YouTube Music downloads are Opus:** a downloaded song is YouTube&#x27;s own Opus (about 130–160 kbps),
+  as it came, nothing re-encoded, in an `.opus` file with its artist, album, year, track, cover and
+  lyrics, instead of its 128 kbps AAC; a song without Opus is still saved as AAC (`.m4a`). Songs
+  downloaded before stay as they are.
+- **YouTube Music Premium&#x27;s sound:** with a Premium account&#x27;s streams (through a server that finds
+  them with that account), songs play and download as Premium&#x27;s Opus (about 256 kbps), and
+  Premium&#x27;s AAC (256 kbps) when there&#x27;s no Opus. Without Premium nothing changes: Rondo stops asking
+  for it after three songs.
+- **Spotify playlists on YouTube Music** (the dashboard&#x27;s Spotify page): paste a public
+  playlist&#x27;s link (its first 100 songs), or open a file exported from Spotify for all of them
+  (Exportify&#x27;s `.csv`, or `Playlist1.json` / `YourLibrary.json` from Spotify&#x27;s own data download).
+  Rondo finds each song on YouTube Music by its title, artists and length, and an official video when
+  the song isn&#x27;t there; karaoke, covers, live and instrumental copies don&#x27;t count. The songs it isn&#x27;t
+  sure of come first, each with what it found and Skip. Then download them to the card as a playlist,
+  or make them a private playlist in your YouTube Music account (needs Rondo server 3.9.0 signed in
+  with cookies, or direct mode signed in).
+- **Synced Bluetooth volume:** headphones that take their volume from the player (AVRCP 1.4 absolute
+  volume) follow the Y1&#x27;s wheel, and their own buttons move the Y1&#x27;s volume: one volume, not two.
+  Headphones without it work as before.
+- **Opus files&#x27; tags:** the dashboard&#x27;s Fill in saves details, covers and lyrics into `.opus` files
+  too, and Now Playing shows the lyrics an `.opus` or `.ogg` file carries.
+- **An artist opens their albums** (Library › Artists and Album artists, and search), as on the iPod:
+  All songs, Shuffle, then the albums, oldest first, each opening its songs in track order
+  ([#9](https://github.com/jarvissax/rondo/issues/9)).
+- **The dashboard&#x27;s top podcasts go to 200:** the next 50 load as you scroll, and every show in the
+  top list and in a search has its cover.
+
+### Changed
+
+- **The dashboard, rebuilt:** the same pages, look and words, now made with Solid 2 and TypeScript
+  (`native/dashboard/`) instead of one hand-written script. Every page loads, fails and retries the
+  same way, lists update in place instead of being redrawn, and your Rondo sends the page compressed:
+  about a third of the bytes over Wi-Fi, so it opens sooner.
+- **Spotify has its own page** on the dashboard, with its own tile, instead of a section of YouTube.
+- **The dashboard&#x27;s sidebar scrolls** in a short window, and the song playing stays in view below it.
+- **Fill in&#x27;s Stop stops at once:** it no longer waits for the album being looked up, which could take
+  minutes on a slow connection.
+</content>
+  </entry>
   <entry>
     <id>tag:innioasis.app,2026:jarvissax/rondo/server-v3.9.0</id>
     <updated>2026-11-30T09:21:27Z</updated>
@@ -26,6 +85,21 @@
 </content>
   </entry>
   <entry>
+    <id>tag:innioasis.app,2026:jarvissax/rondo/server-v3.10.0</id>
+    <updated>2026-11-30T12:21:40Z</updated>
+    <published>2026-11-30T12:21:40Z</published>
+    <title>Rondo server 3.10.0</title>
+    <link rel="alternate" type="text/html" href="https://github.com/jarvissax/rondo/releases/tag/server-v3.10.0"/>
+    <innioasis:tag_name>server-v3.10.0</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>0</innioasis:downloads>
+    <innioasis:icon_url>https://innioasis.app/assets/rondo_icon.jpg</innioasis:icon_url>
+    <content type="text">- **720p for 60 fps videos:** `/s/&lt;id&gt;/298`, the 720p a video made at 60 frames a second has instead
+  of 136 (H.264, 60 fps). Not in the MPD. Rondo doesn&#x27;t ask for it after all: the Y1 shows about 3 of
+  its pictures a second, so a 60 fps video plays its 480p (30 fps) there.
+</content>
+  </entry>
+  <entry>
     <id>tag:innioasis.app,2026:jarvissax/rondo/v4.3.0</id>
     <updated>2026-11-25T12:40:17Z</updated>
     <published>2026-11-25T12:40:17Z</published>
@@ -33,11 +107,11 @@
     <link rel="alternate" type="text/html" href="https://github.com/jarvissax/rondo/releases/tag/v4.3.0"/>
     <innioasis:tag_name>v4.3.0</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>70</innioasis:downloads>
+    <innioasis:downloads>71</innioasis:downloads>
     <innioasis:icon_url>https://github.com/jarvissax/rondo/releases/download/v4.3.0/updater.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.3.0/rom.zip" title="rom.zip" length="528942176" type="application/zip" innioasis:download_count="61" innioasis:asset_id="791516100"/>
+    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.3.0/rom.zip" title="rom.zip" length="528942176" type="application/zip" innioasis:download_count="62" innioasis:asset_id="791516100"/>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.3.0/rondo-4.3.0.rondo" title="rondo-4.3.0.rondo" length="18153191" type="application/octet-stream" innioasis:download_count="4" innioasis:asset_id="791507067"/>
-    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.3.0/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="131" innioasis:asset_id="791516102"/>
+    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.3.0/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="147" innioasis:asset_id="791516102"/>
     <content type="text">Videos pick up where you left off. An update for the 4.0 firmware: Settings › System › Software
 update, the dashboard or the [update page](https://jarvissax.github.io/rondo/). It works with Rondo
 server 3.1.0 or newer; your phone&#x27;s progress through a server needs Rondo server 3.8.1.
@@ -82,7 +156,7 @@ server 3.1.0 or newer; your phone&#x27;s progress through a server needs Rondo s
     <innioasis:icon_url>https://github.com/jarvissax/rondo/releases/download/v4.2.0/updater.png</innioasis:icon_url>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.2.0/rom.zip" title="rom.zip" length="528976494" type="application/zip" innioasis:download_count="4" innioasis:asset_id="791349873"/>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.2.0/rondo-4.2.0.rondo" title="rondo-4.2.0.rondo" length="18122052" type="application/octet-stream" innioasis:download_count="4" innioasis:asset_id="791340703"/>
-    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.2.0/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="56" innioasis:asset_id="791349874"/>
+    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.2.0/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="69" innioasis:asset_id="791349874"/>
     <content type="text">Podcasts: any show with a public feed, on the main menu, and YouTube Music&#x27;s own. An update for the
 4.0 firmware: Settings › System › Software update, the dashboard or the
 [update page](https://jarvissax.github.io/rondo/). It works with Rondo server 3.1.0 or newer;
@@ -253,7 +327,7 @@ than 4.2.0 works with it as before.
     <innioasis:icon_url>https://github.com/jarvissax/rondo/releases/download/v4.1.2/updater.png</innioasis:icon_url>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.1.2/rom.zip" title="rom.zip" length="529387207" type="application/zip" innioasis:download_count="16" innioasis:asset_id="787373672"/>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.1.2/rondo-4.1.2.rondo" title="rondo-4.1.2.rondo" length="17642813" type="application/octet-stream" innioasis:download_count="4" innioasis:asset_id="787364622"/>
-    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.1.2/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="96" innioasis:asset_id="787373673"/>
+    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.1.2/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="108" innioasis:asset_id="787373673"/>
     <content type="text">An update for the 4.0 firmware: Settings › System › Software update, the dashboard or the
 [update page](https://jarvissax.github.io/rondo/). It works with Rondo server 3.1.0 or newer, as
 4.1.1 does; it needs no server update.
@@ -298,7 +372,7 @@ than 4.2.0 works with it as before.
     <innioasis:icon_url>https://github.com/jarvissax/rondo/releases/download/v4.1.1/updater.png</innioasis:icon_url>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.1.1/rom.zip" title="rom.zip" length="529416978" type="application/zip" innioasis:download_count="7" innioasis:asset_id="785988353"/>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.1.1/rondo-4.1.1.rondo" title="rondo-4.1.1.rondo" length="17531339" type="application/octet-stream" innioasis:download_count="5" innioasis:asset_id="785974390"/>
-    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.1.1/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="82" innioasis:asset_id="785988365"/>
+    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.1.1/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="94" innioasis:asset_id="785988365"/>
     <content type="text">An update for the 4.0 firmware: Settings › System › Software update, the dashboard or the
 [update page](https://jarvissax.github.io/rondo/). It works with Rondo server 3.1.0 or newer, as
 4.1.0 does; WhatsApp&#x27;s own words come in your language with server 3.6.1.
@@ -351,7 +425,7 @@ than 4.2.0 works with it as before.
     <innioasis:icon_url>https://github.com/jarvissax/rondo/releases/download/v4.1.0/updater.png</innioasis:icon_url>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.1.0/rom.zip" title="rom.zip" length="529427429" type="application/zip" innioasis:download_count="41" innioasis:asset_id="779513569"/>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.1.0/rondo-4.1.0.rondo" title="rondo-4.1.0.rondo" length="17527612" type="application/octet-stream" innioasis:download_count="5" innioasis:asset_id="779507029"/>
-    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.1.0/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="143" innioasis:asset_id="779513573"/>
+    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.1.0/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="156" innioasis:asset_id="779513573"/>
     <content type="text">An update for the 4.0 firmware: Settings › System › Software update, the dashboard or the
 [update page](https://jarvissax.github.io/rondo/). It works with Rondo server 3.1.0 or newer, as
 4.0.3 does; YouTube through your server comes in your language with server 3.6.0.
@@ -409,7 +483,7 @@ than 4.2.0 works with it as before.
     <innioasis:icon_url>https://github.com/jarvissax/rondo/releases/download/v4.0.3/updater.png</innioasis:icon_url>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.0.3/rom.zip" title="rom.zip" length="529630108" type="application/zip" innioasis:download_count="31" innioasis:asset_id="775943220"/>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.0.3/rondo-4.0.3.rondo" title="rondo-4.0.3.rondo" length="17434834" type="application/octet-stream" innioasis:download_count="5" innioasis:asset_id="775937608"/>
-    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.0.3/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="158" innioasis:asset_id="775943218"/>
+    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.0.3/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="171" innioasis:asset_id="775943218"/>
     <content type="text">An update for the 4.0 firmware: Settings › System › Software update, the dashboard or the
 [update page](https://jarvissax.github.io/rondo/). It works with Rondo server 3.1.0 or newer, as
 4.0.2 does.
@@ -436,7 +510,7 @@ than 4.2.0 works with it as before.
     <innioasis:icon_url>https://github.com/jarvissax/rondo/releases/download/v4.0.2/updater.png</innioasis:icon_url>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.0.2/rom.zip" title="rom.zip" length="529633262" type="application/zip" innioasis:download_count="8" innioasis:asset_id="775815118"/>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.0.2/rondo-4.0.2.rondo" title="rondo-4.0.2.rondo" length="17434913" type="application/octet-stream" innioasis:download_count="6" innioasis:asset_id="775809129"/>
-    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.0.2/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="121" innioasis:asset_id="775815112"/>
+    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.0.2/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="133" innioasis:asset_id="775815112"/>
     <content type="text">
 An update for the 4.0 firmware: Settings › System › Software update, the dashboard or the
 [update page](https://jarvissax.github.io/rondo/). It works with Rondo server 3.1.0 or newer, as
@@ -469,7 +543,7 @@ An update for the 4.0 firmware: Settings › System › Software update, the das
     <innioasis:icon_url>https://github.com/jarvissax/rondo/releases/download/v4.0.1/updater.png</innioasis:icon_url>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.0.1/rom.zip" title="rom.zip" length="529631161" type="application/zip" innioasis:download_count="80" innioasis:asset_id="763323134"/>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.0.1/rondo-4.0.1.rondo" title="rondo-4.0.1.rondo" length="17434265" type="application/octet-stream" innioasis:download_count="8" innioasis:asset_id="763315656"/>
-    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.0.1/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="238" innioasis:asset_id="763323132"/>
+    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.0.1/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="251" innioasis:asset_id="763323132"/>
     <content type="text">
 An update for the 4.0 firmware: Settings › System › Software update, the dashboard or the
 [update page](https://jarvissax.github.io/rondo/). It works with Rondo server 3.1.0 or newer, as
@@ -518,7 +592,7 @@ An update for the 4.0 firmware: Settings › System › Software update, the das
     <innioasis:icon_url>https://github.com/jarvissax/rondo/releases/download/v4.0.0/updater.png</innioasis:icon_url>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.0.0/rom.zip" title="rom.zip" length="529762843" type="application/zip" innioasis:download_count="48" innioasis:asset_id="759019957"/>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.0.0/rondo-4.0.0.rondo" title="rondo-4.0.0.rondo" length="17284286" type="application/octet-stream" innioasis:download_count="6" innioasis:asset_id="759011872"/>
-    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.0.0/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="219" innioasis:asset_id="759019959"/>
+    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.0.0/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="231" innioasis:asset_id="759019959"/>
     <content type="text">For the **Y1, Type A**. A new firmware (number 4): **install it with Innioasis Updater CE**, with **Keep my settings** so your settings, Wi-Fi networks, server connection and paired headphones stay. Software update on 3.x shows 4.0.0 but can&#x27;t install it. Works with Rondo server 3.1.0 or newer.
 
 ### Battery
@@ -550,7 +624,7 @@ An update for the 4.0 firmware: Settings › System › Software update, the das
     <innioasis:icon_url>https://github.com/jarvissax/rondo/releases/download/v3.1.2/updater.png</innioasis:icon_url>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v3.1.2/rom.zip" title="rom.zip" length="529766730" type="application/zip" innioasis:download_count="27" innioasis:asset_id="754776453"/>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v3.1.2/rondo-3.1.2.rondo" title="rondo-3.1.2.rondo" length="17284177" type="application/octet-stream" innioasis:download_count="5" innioasis:asset_id="754769069"/>
-    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v3.1.2/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="242" innioasis:asset_id="754776450"/>
+    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v3.1.2/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="254" innioasis:asset_id="754776450"/>
     <content type="text">
 An update for the 3.0 firmware: Settings › System › Software update, the dashboard or the
 [update page](https://jarvissax.github.io/rondo/). It works with Rondo server 3.1.0 or newer, as
@@ -587,7 +661,7 @@ An update for the 3.0 firmware: Settings › System › Software update, the das
     <innioasis:icon_url>https://github.com/jarvissax/rondo/releases/download/v3.1.1/updater.png</innioasis:icon_url>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v3.1.1/rom.zip" title="rom.zip" length="529764548" type="application/zip" innioasis:download_count="14" innioasis:asset_id="754610065"/>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v3.1.1/rondo-3.1.1.rondo" title="rondo-3.1.1.rondo" length="17283860" type="application/octet-stream" innioasis:download_count="5" innioasis:asset_id="754600778"/>
-    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v3.1.1/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="218" innioasis:asset_id="754610068"/>
+    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v3.1.1/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="230" innioasis:asset_id="754610068"/>
     <content type="text">An update for the 3.0 firmware: Settings › System › Software update, the dashboard or the
 [update page](https://jarvissax.github.io/rondo/). It works with Rondo server 3.1.0 or newer, as
 3.1.0 does; Rondo server 3.5.1 fixes WhatsApp&#x27;s unread counts and shows mentions by name.
@@ -617,7 +691,7 @@ An update for the 3.0 firmware: Settings › System › Software update, the das
     <innioasis:icon_url>https://github.com/jarvissax/rondo/releases/download/v3.1.0/updater.png</innioasis:icon_url>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v3.1.0/rom.zip" title="rom.zip" length="529772302" type="application/zip" innioasis:download_count="13" innioasis:asset_id="754449234"/>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v3.1.0/rondo-3.1.0.rondo" title="rondo-3.1.0.rondo" length="17283396" type="application/octet-stream" innioasis:download_count="5" innioasis:asset_id="754442952"/>
-    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v3.1.0/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="213" innioasis:asset_id="754449229"/>
+    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v3.1.0/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="224" innioasis:asset_id="754449229"/>
     <content type="text">An update for the 3.0 firmware: Settings › System › Software update, the dashboard or the
 [update page](https://jarvissax.github.io/rondo/). It works with Rondo server 3.1.0 or newer, as
 3.0.5 does.
@@ -653,7 +727,7 @@ An update for the 3.0 firmware: Settings › System › Software update, the das
     <innioasis:icon_url>https://github.com/jarvissax/rondo/releases/download/v3.0.5/updater.png</innioasis:icon_url>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v3.0.5/rom.zip" title="rom.zip" length="529770848" type="application/zip" innioasis:download_count="14" innioasis:asset_id="753932986"/>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v3.0.5/rondo-3.0.5.rondo" title="rondo-3.0.5.rondo" length="17281563" type="application/octet-stream" innioasis:download_count="5" innioasis:asset_id="753927084"/>
-    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v3.0.5/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="212" innioasis:asset_id="753932990"/>
+    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v3.0.5/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="226" innioasis:asset_id="753932990"/>
     <content type="text">An update for the 3.0 firmware: Settings › System › Software update, the dashboard or the
 [update page](https://jarvissax.github.io/rondo/). It works with Rondo server 3.1.0 or newer, as
 3.0.4 does; WhatsApp needs your server at 3.3.0, and reacting at 3.4.0. A Rondo still on 3.0.3 gets [3.0.4](https://github.com/jarvissax/rondo/releases/tag/v3.0.4)&#x27;s
@@ -761,7 +835,7 @@ changes with it too (WhatsApp, Settings › Server, colored tiles): the update p
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>9</innioasis:downloads>
     <innioasis:icon_url>https://github.com/jarvissax/rondo/releases/download/v3.0.4/updater.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v3.0.4/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="37" innioasis:asset_id="751564016"/>
+    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v3.0.4/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="38" innioasis:asset_id="751564016"/>
     <content type="text">**For the Innioasis Y1, Type A, on the Rondo 3.0 firmware.** An update you can install over Wi-Fi. It works with Rondo server 3.1.0 or newer; WhatsApp needs your own server at [Rondo server 3.3.0](https://github.com/jarvissax/rondo/releases/tag/server-v3.3.0) or newer (its admin page offers it).
 
 **New**
@@ -813,7 +887,7 @@ The full list is in [CHANGELOG.md](https://github.com/jarvissax/rondo/blob/main/
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>27</innioasis:downloads>
     <innioasis:icon_url>https://github.com/jarvissax/rondo/releases/download/v3.0.3/updater.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v3.0.3/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="141" innioasis:asset_id="748024900"/>
+    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v3.0.3/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="142" innioasis:asset_id="748024900"/>
     <content type="text">**For the Innioasis Y1, Type A, on the Rondo 3.0 firmware.** An update you can install over Wi-Fi. With your own server, update it to [Rondo server 3.2.0](https://github.com/jarvissax/rondo/releases/tag/server-v3.2.0) (its admin page offers it) so YouTube Music downloads get their year and track number; 3.1.0 works for everything else.
 
 **New**
@@ -921,7 +995,7 @@ Files: `rondo-3.0.1.rondo` is the signed update bundle; `rom.zip` (the firmware)
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>45</innioasis:downloads>
     <innioasis:icon_url>https://github.com/jarvissax/rondo/releases/download/v3.0.0/updater.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v3.0.0/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="137" innioasis:asset_id="738545203"/>
+    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v3.0.0/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="140" innioasis:asset_id="738545203"/>
     <content type="text">**For the Innioasis Y1, Type A.** A new firmware without the stock firmware&#x27;s root backdoors.
 
 - **The root backdoors are gone.** Innioasis&#x27;s own firmware, and so every Rondo firmware before this one, ran three programs as root that nothing on the Y1 needs:
@@ -948,7 +1022,7 @@ Files: `rondo-3.0.0.rondo` is the signed update bundle; `rom.zip` (the firmware)
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>42</innioasis:downloads>
     <innioasis:icon_url>https://github.com/jarvissax/rondo/releases/download/v2.0.1/updater.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v2.0.1/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="138" innioasis:asset_id="738392886"/>
+    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v2.0.1/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="140" innioasis:asset_id="738392886"/>
     <content type="text">**For the Innioasis Y1, Type A.** A fix release for Rondo 2.0.
 
 - **Wi-Fi works after a fresh install.** On a Y1 that installed 2.0.0 without keeping its data, Wi-Fi never came on (&quot;Wi-Fi didn&#x27;t start&quot;): Rondo powered the Wi-Fi chip on while its driver was still loading, and the chip stayed stuck until the next restart. Rondo now waits for the driver first (#3).
@@ -1014,7 +1088,7 @@ Images: `ghcr.io/jarvissax/rondo-server:3.1.0` and `ghcr.io/jarvissax/rondo-upda
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>53</innioasis:downloads>
     <innioasis:icon_url>https://github.com/jarvissax/rondo/releases/download/v2.0.0/updater.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v2.0.0/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="173" innioasis:asset_id="735470143"/>
+    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v2.0.0/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="174" innioasis:asset_id="735470143"/>
     <content type="text">**For the Innioasis Y1, Type A.** A new firmware: install `rom.zip` with **Innioasis Updater CE** (choose **Keep Data** to keep your settings when coming from 1.0). After that, Rondo updates itself over Wi-Fi from GitHub.
 
 Rondo 2.0 is rebuilt as a program of its own: Android&#x27;s app layer is gone, the Y1 starts straight into Rondo, and everything runs smoother at 60 frames a second.
@@ -1043,7 +1117,7 @@ Files: `rondo-2.0.0.rondo` is the signed update bundle; `rom.zip` (the firmware)
     <innioasis:icon_url>https://github.com/jarvissax/rondo/releases/download/v1.0.2/updater.png</innioasis:icon_url>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v1.0.2/rom.zip" title="rom.zip" length="528028371" type="application/zip" innioasis:download_count="82" innioasis:asset_id="704945383"/>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v1.0.2/rondo-1.0.2.apk" title="rondo-1.0.2.apk" length="6423022" type="application/vnd.android.package-archive" innioasis:download_count="28" innioasis:asset_id="704898289"/>
-    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v1.0.2/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="488" innioasis:asset_id="704945379"/>
+    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v1.0.2/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="500" innioasis:asset_id="704945379"/>
     <content type="text">Rondo 1.0.2 is about the server: it now updates itself with one click from its admin page. **Nothing changes on the Y1 itself**; it still offers this version as an update so the Y1 and the server stay on the same number.
 
 ## What&#x27;s new
@@ -1090,7 +1164,7 @@ If your Y1 runs Rondo 1.0.1, **Settings › Software update**, **Install** in th
     <innioasis:icon_url>https://github.com/jarvissax/rondo/releases/download/v1.0.1/updater.png</innioasis:icon_url>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v1.0.1/rom.zip" title="rom.zip" length="528031354" type="application/zip" innioasis:download_count="37" innioasis:asset_id="704788605"/>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v1.0.1/rondo-1.0.1.apk" title="rondo-1.0.1.apk" length="6423015" type="application/vnd.android.package-archive" innioasis:download_count="24" innioasis:asset_id="704784362"/>
-    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v1.0.1/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="384" innioasis:asset_id="704788606"/>
+    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v1.0.1/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="396" innioasis:asset_id="704788606"/>
     <content type="text">A small update to Rondo for the **Innioasis Y1, Type A**. If your Y1 already runs Rondo, it installs over the one you have in about a minute, and everything stays: settings, Wi-Fi, server connection, playlists and music.
 
 ## What&#x27;s new
@@ -1138,7 +1212,7 @@ Only for the **Y1 Type A** (players that shipped with software 2.0.0 or later), 
     <innioasis:icon_url>https://github.com/jarvissax/rondo/releases/download/v1.0.0/updater.png</innioasis:icon_url>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v1.0.0/rom.zip" title="rom.zip" length="528038771" type="application/zip" innioasis:download_count="40" innioasis:asset_id="701648157"/>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v1.0.0/rondo-1.0.0.apk" title="rondo-1.0.0.apk" length="6421197" type="application/vnd.android.package-archive" innioasis:download_count="25" innioasis:asset_id="701646360"/>
-    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v1.0.0/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="454" innioasis:asset_id="701647593"/>
+    <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v1.0.0/updater.png" title="updater.png" length="12952" type="image/png" innioasis:download_count="466" innioasis:asset_id="701647593"/>
     <content type="text">Rondo is now a firmware for the Innioasis Y1: the Y1 starts straight into Rondo&#x27;s click-wheel menus, with nothing else on it.
 
 **For the Y1, Type A only** (players that shipped with software 2.0.0 or later). Not for the Type B or the Y2.
