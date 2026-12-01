@@ -67,7 +67,7 @@
 <h3 id="innioasis-updater-ce">권장: Innioasis Updater CE</h3>
 <p><a href="https://innioasis.app/firmware_ko.html?brand=Innioasis&amp;model=Y1&amp;software=nugget-rock8ox-240p-360p-y1&amp;type=A">https://innioasis.app/firmware_ko.html?brand=Innioasis&amp;model=Y1&amp;software=nugget-rock8ox-240p-360p-y1&amp;type=A</a></p>
 <h3>수동 설치 방법</h3>
-<ol><li><code>boot_rockbox.img</code> 및 <code>rockbox_sdcard.zip</code>을 준비합니다.</li><li>다음 도구를 사용하여 <code>boot_rockbox.img</code>를 <code>boot</code> 파티션에 플래시합니다:<ul><li>SP Flash Tool: MT6572 scatter 로드, <code>BOOTIMG</code> 체크, <code>boot_rockbox.img</code> 선택 후 Download 클릭, 볼륨 다운 버튼을 누른 채로 Y1 연결.</li><li>Fastboot / python-mtk:<p><code></code>`bash python mtk.py w boot boot_rockbox.img <code></code>`</p></li></ul></li><li>MicroSD 카드를 FAT32 또는 exFAT 형식으로 포맷합니다.</li><li><code>.rockbox</code> 디렉터리가 최상위 루트에 위치하도록 <code>rockbox_sdcard.zip</code> 압축을 카드 루트에 직접 풉니다.</li><li>MicroSD 카드를 Y1에 삽입하고 전원을 켭니다.</li></ol>
+<ol><li><code>boot_rockbox.img</code> 및 <code>rockbox_sdcard.zip</code>을 준비합니다.</li><li>다음 도구를 사용하여 <code>boot_rockbox.img</code>를 <code>boot</code> 파티션에 플래시합니다:<ul><li>SP Flash Tool: MT6572 scatter 로드, <code>BOOTIMG</code> 체크, <code>boot_rockbox.img</code> 선택 후 Download 클릭, 기기 하단의 리셋 핀홀을 한 번 누른 뒤(Y1에는 물리 전원/볼륨 버튼이 없습니다) USB로 PC에 연결.</li><li>Fastboot / python-mtk:<p><code></code>`bash python mtk.py w boot boot_rockbox.img <code></code>`</p></li></ul></li><li>MicroSD 카드를 FAT32 또는 exFAT 형식으로 포맷합니다.</li><li><code>.rockbox</code> 디렉터리가 최상위 루트에 위치하도록 <code>rockbox_sdcard.zip</code> 압축을 카드 루트에 직접 풉니다.</li><li>MicroSD 카드를 Y1에 삽입하고 전원을 켭니다.</li></ol>
 <hr>
 <h2>소스 코드 빌드</h2>
 <h3 id="ubuntu--debian--wsl">사전 필수 패키지 (Ubuntu / Debian / WSL)</h3>

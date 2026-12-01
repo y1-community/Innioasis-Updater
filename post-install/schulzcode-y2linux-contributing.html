@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contributing to Y2Linux and Y2Reborn - Innioasis Updater</title>
+  <meta name="description" content="Contributing to Y2Linux and Y2Reborn Thank you for wanting to help. Reborn is an offline, music-first player : your own music, found quickly and played well, with a batte">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-contributing.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Contributing to Y2Linux and Y2Reborn - Innioasis Updater">
+  <meta property="og:description" content="Contributing to Y2Linux and Y2Reborn Thank you for wanting to help. Reborn is an offline, music-first player : your own music, found quickly and played well, with a batte">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-contributing.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Contributing to Y2Linux and Y2Reborn - Innioasis Updater">
+  <meta name="twitter:description" content="Contributing to Y2Linux and Y2Reborn Thank you for wanting to help. Reborn is an offline, music-first player : your own music, found quickly and played well, with a batte">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-contributing.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-contributing.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Contributing to Y2Linux and Y2Reborn</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="contributing-to-y2linux-and-y2reborn">Contributing to Y2Linux and Y2Reborn</h1>
+<p>Thank you for wanting to help. Reborn is an <strong>offline, music-first player</strong>: your own music, found quickly and played well, with a battery that lasts. Y2Linux and Reborn are in <strong>beta</strong>: until 1.0 the work is making what the player already does reliable, fast and frugal with the battery. One maintainer reviews every change and tests on real players, so the rules below keep reviews small enough to read every line. They apply to both repositories.</p>
+<h2 id="the-short-version">The short version</h2>
+<ol><li><strong>Ask first.</strong> Open an issue (the <strong>Propose a change</strong> form, or the bug report you want to fix) and say what<p>you want to change and how. Wait until the maintainer adds the <strong><code>approved</code></strong> label.</p></li><li><strong>One pull request, one change.</strong> Link the approved issue in the description (<code>Fixes #123</code>, or<p><code>Y2Reborn #123</code> for the other repository).</p></li><li><strong>Keep it small:</strong> at most <strong>400 changed lines</strong> (recorded test outputs, vendored code, lock files, Markdown and skin folders<p>are not counted). Larger work is split into steps agreed in the issue.</p></li><li><strong>Stay inside the <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2FFEATURE-BASELINE.md">feature baseline</a>.</strong> New features wait until after 1.0.</li></ol>
+<p>A pull request that skips this is <strong>closed automatically</strong> with a comment saying what is missing. It opens again by itself when it passes: once the issue it links gets <code>approved</code> (in the same repository), or after you edit the description to link an approved issue. Typo fixes and other changes of at most 20 lines need no issue.</p>
+<h2 id="what-is-welcome-now">What is welcome now</h2>
+<ul><li><strong>Fixes:</strong> crashes, hangs, wrong values, playback faults, things that work differently from the guides.</li><li><strong>Battery:</strong> less drain awake and asleep, with numbers measured on a Y2 before and after.</li><li><strong>Bluetooth and Wi-Fi:</strong> steadier connections, faster reconnects, fewer drops.</li><li><strong>Speed:</strong> scanning, browsing, large libraries, work per frame.</li><li><strong>Skins:</strong> new skins as skin folders, and fixes to existing ones (<a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSchulzCode%2FY2Reborn%2Fblob%2Fmain%2Fdocs%2Fskins.md">how to make one</a>).</li><li><strong>Documentation and tests</strong> for what is already there.</li></ul>
+<h2 id="what-is-not-taken-until-10">What is not taken until 1.0</h2>
+<ul><li>Changes to the <strong>sound path</strong>: wired output stays 16-bit, 44.1 kHz; no 24-bit, 48 kHz or bit-perfect modes,<p>not even as an experimental setting. Some players fail with them (#52, #54), and nobody can test every player.</p></li><li>New features and integrations: media servers (Navidrome, Jellyfin, Subsonic, Plex), sync, SDKs and APIs for<p>other software, plugins, new video features, podcasts, prototype or hidden screens.</p></li><li>New settings, new defaults, kernel, charging, sleep and update changes, unless the maintainer asked for them in<p>an issue.</p></li></ul>
+<p>The full list, and why, is the <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2FFEATURE-BASELINE.md">feature baseline</a>. Ideas that won&#x27;t be built at all are in <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2FNOT-PLANNED.md">NOT-PLANNED.md</a>.</p>
+<h2 id="what-a-pull-request-needs">What a pull request needs</h2>
+<ul><li><strong>Passes CI</strong> (formatting, clippy without a warning, the tests, and the platform gate: <code>tools/development/platform-gate.sh</code> prints <code>GATE OK</code>).</li><li>Follows the <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2FCODING-STANDARD.md">coding standard</a>; a new setting follows Reborn&#x27;s<p><a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSchulzCode%2FY2Reborn%2Fblob%2Fmain%2Fdocs%2Fui%2FREBORN-SETTINGS-MAP.md">settings map</a>.</p></li><li><strong>Tested on a Y2</strong> for anything that touches the hardware, sound, power, radios or storage: which build, what you<p>did, what you saw (and for battery work the current before and after). Host tests alone do not prove device behaviour.</p></li><li>A description that says what changed, why, and how you tested it (the template asks).</li><li>Changes in both repositories are <strong>one</strong> change: link the two pull requests to each other; their sizes add up.</li></ul>
+<h2 id="ai-tools">AI tools</h2>
+<p>Using AI tools is fine. You are the author: you have read every line, you can explain why it is there, and you answer review questions yourself. Say in the pull request that you used one. Pull requests that look generated and unreviewed (unrelated changes, invented APIs, untested claims) are closed.</p>
+<h2 id="trusted-contributors">Trusted contributors</h2>
+<p>After several good pull requests the maintainer may add your GitHub login to <code>.github/trusted-contributors.txt</code>. You then need no approved issue for a Fix or Improve; the size limit and the feature baseline still apply.</p></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

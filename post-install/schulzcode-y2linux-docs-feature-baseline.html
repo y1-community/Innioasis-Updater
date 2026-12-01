@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Feature baseline until 1.0 - Innioasis Updater</title>
+  <meta name="description" content="Feature baseline until 1.0 Y2Linux and Reborn are in beta. Until 1.0 the goal is to make what is already there reliable , not to add more. This page fixes the feature set">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-feature-baseline.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Feature baseline until 1.0 - Innioasis Updater">
+  <meta property="og:description" content="Feature baseline until 1.0 Y2Linux and Reborn are in beta. Until 1.0 the goal is to make what is already there reliable , not to add more. This page fixes the feature set">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-feature-baseline.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Feature baseline until 1.0 - Innioasis Updater">
+  <meta name="twitter:description" content="Feature baseline until 1.0 Y2Linux and Reborn are in beta. Until 1.0 the goal is to make what is already there reliable , not to add more. This page fixes the feature set">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-feature-baseline.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-feature-baseline.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Feature baseline until 1.0</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="feature-baseline-until-10">Feature baseline until 1.0</h1>
+<p>Y2Linux and Reborn are in beta. Until 1.0 the goal is to make what is already there <strong>reliable</strong>, not to add more. This page fixes the feature set at <strong>1.0 Beta 9.3.48 (<code>baseline-300</code>)</strong>: what the player does, what must not change, and what waits until after 1.0. Contributions are measured against it; how to send one is in <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2FCONTRIBUTING.md">CONTRIBUTING.md</a> (every change starts as an issue the maintainer approves).</p>
+<h2 id="what-reborn-is">What Reborn is</h2>
+<p><strong>An offline, music-first player for the click wheel.</strong> Your own music files on the player, found quickly and played well, with a battery that lasts. Everything else (radio, audiobooks, Last.fm, video, skins) serves that or stays out of its way. A feature belongs in Reborn when it makes listening to your own library better for most people, works without a network, and costs no battery while it is not used. Things only some people want are for skins now and for plugins after 1.0 (<a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fplanning%2FPLUGINS-PLAN.md">plugins plan</a>), not for the core.</p>
+<h2 id="the-four-kinds-of-change">The four kinds of change</h2>
+<table><thead><tr><th>Kind</th><th>What it means</th><th>How to contribute it</th></tr></thead><tbody><tr><td><strong>Fix</strong></td><td>Something in the baseline does not work as described here or in the guides: a crash, a hang, a wrong value, drain, a dropped connection, a skin that draws wrongly.</td><td>Propose it in an issue; after <code>approved</code>, open the pull request.</td></tr><tr><td><strong>Improve</strong></td><td>A feature in the baseline gets faster, uses less battery, holds its connection better or reads more clearly, <strong>without</strong> a new setting, a new file format or a different default.</td><td>Propose it in an issue; after <code>approved</code>, open the pull request with what you measured before and after.</td></tr><tr><td><strong>Change</strong></td><td>A feature in the baseline behaves differently by default, gets a new setting, or touches anything under <a href="#frozen-until-10">Frozen</a>.</td><td>Propose it in an issue; usually the answer is &quot;after 1.0&quot;, unless the maintainer asked for it.</td></tr><tr><td><strong>New</strong></td><td>Anything not in the <a href="#the-feature-set">feature set</a> below.</td><td>Not now. It goes on <a href="#after-10">After 1.0</a> if the maintainer agrees it fits.</td></tr></tbody></table>
+<p>If you are unsure which kind yours is, it is a Change: ask in an issue first.</p>
+<h2 id="frozen-until-10">Frozen until 1.0</h2>
+<p>These are the parts where a change can break playback, charging, sleep or updates for players the developer cannot test. They stay as they are; only Fixes for a proven fault are accepted, with evidence from a real Y2.</p>
+<p><strong>Sound path</strong></p>
+<ul><li>Wired output (headphone jack and speaker): <strong>16-bit, 44.1 kHz only</strong>, as on the stock firmware. Every source is<p>converted to 44.1 kHz. The DAC&#x27;s crystal clocks 44.1 kHz directly; other rates need the codec&#x27;s PLL, which stock never runs and which stops the crystal on some players (Y2Linux #52, #54). No 24-bit, 32-bit, 48 kHz, bit-perfect or &quot;hi-res&quot; modes, not even behind an experimental switch.</p></li><li>Bluetooth output: 44.1 kHz, codecs <strong>SBC, AAC and LDAC</strong>, picked as they are now. No new codecs (aptX, LC3, …).</li><li>The DAC start-up sequence, crystal start, headphone levels, safe-volume warning and DAC filters.</li><li>The audio formats played (list below). No new decoders or containers.</li></ul>
+<p><strong>Platform</strong></p>
+<ul><li>Kernel, device tree, drivers, PMIC and charging values, sleep and wake, watchdog, partitions.</li><li>Install, update, recovery and Restore Previous System: image format, signing, sequence numbers, rollback.</li><li>The platform API (<code>docs/architecture/platform-api-v1.md</code> and its siblings): additions only with the maintainer&#x27;s<p>yes; nothing removed or renamed.</p></li></ul>
+<p><strong>Data the player keeps</strong></p>
+<ul><li>Everything in <code>/data/reborn</code> (settings, session, library database, state), the playlist files and the skin<p>format must stay readable by the version before, so that <strong>Restore Previous System</strong> keeps working. Schema changes only with a migration and the maintainer&#x27;s yes.</p></li><li>Skins: existing skins keep drawing the same. The skin format may only grow (new optional keys).</li></ul>
+<p><strong>Shape of the player</strong></p>
+<ul><li>The eight Settings places and the rules in Reborn&#x27;s <code>docs/ui/REBORN-SETTINGS-MAP.md</code> (at most six rows a page,<p>every row explained). A new setting is a Change, not an Improve.</p></li><li>The places on Home, the Quick Menu&#x27;s six tiles, the button and wheel defaults (Reborn Default layout).</li></ul>
+<h2 id="the-feature-set">The feature set</h2>
+<p>What 1.0 is: these features, working well. Everything here is open for Fixes and Improves. <strong>Early</strong> marks features that are in releases but tried on few players; they get Fixes, not growth.</p>
+<p><strong>Library and browsing</strong></p>
+<ul><li>Music from Internal Storage and the microSD card (FAT32, exFAT, ext4); automatic quick scans and Scan for Music;<p>libraries up to 120 000 songs.</p></li><li>Artists, albums, songs, genres, folders; Cover Flow or grid; covers from the folder or the file; sort orders as<p>in Settings → Library → Browsing; fast scrolling by speed and by letter.</p></li><li>Search with live results and See All.</li><li>Up Next (Play Next, Add to Queue, move, remove, history).</li><li>Playlists (<code>.m3u</code>/<code>.m3u8</code>), made on the player or copied, written back to the file; Favorites.</li><li>CJK, Cyrillic and Greek text.</li></ul>
+<p><strong>Playback</strong></p>
+<ul><li>FLAC, ALAC, MP3, AAC/M4A, Opus, Ogg Vorbis, WAV, AIFF, APE, WavPack.</li><li>Gapless, crossfade (up to 12 s), shuffle by song or album, repeat, sleep timer, lyrics (<code>.lrc</code> and tags).</li><li>Five-band equalizer with presets, 48 AutoEq profiles and own <code>ParametricEQ.txt</code>, one equalizer per output;<p>Normalize Volume (ReplayGain), balance, three headphone levels, DAC filter.</p></li><li>Internal speaker when nothing is plugged in; the music moves to headphones when they are.</li><li>Audiobooks: place per book, chapters, speed per book (0.5–2×), series.</li></ul>
+<p><strong>Wireless</strong></p>
+<ul><li>Bluetooth headphones and speakers (SBC, AAC, LDAC), reconnect after sleep, absolute volume, the player&#x27;s name.</li><li>Wi-Fi: networks, Other Network, time zone from the network.</li><li>Internet radio from radio-browser.info, favorites, own <code>.m3u</code>/<code>.pls</code> lists.</li><li>FM radio on players whose hardware receives it (<strong>Early</strong>).</li><li>Last.fm scrobbling with QR sign-in and an offline queue.</li><li>Wi-Fi Share (file browser on the home network).</li><li>Software Update over Wi-Fi, update notifications, What&#x27;s New.</li><li>Error reports.</li></ul>
+<p><strong>Everyday</strong></p>
+<ul><li>USB music transfer (MTP) while charging; SD card as a USB stick (<strong>Early</strong>).</li><li>Deep sleep when the screen turns off; Power wakes it; Battery Saver; charging and power-off on a charger.</li><li>Quick Menu (hold Power).</li><li>Videos from storage with subtitles (<strong>Early</strong>: Fixes only; no new sources, apps or import paths).</li></ul>
+<p><strong>Look and feel</strong></p>
+<ul><li>The shipped skins, Reborn&#x27;s own look and Reborn Light; skins copied into <code>Skins</code>.</li><li>Home order, Cover Flow on/off, wrap-around lists, wheel click, haptic ticks, button layouts (In Menus, On Now<p>Playing, Screen Off), Hold Time, Smooth Scrolling, brightness and Screen Off After.</p></li></ul>
+<p><strong>Always welcome</strong> (still proposed in an issue first, see CONTRIBUTING.md)</p>
+<ul><li>Fixes and Improves as defined above, especially: battery drain awake and asleep, Bluetooth and Wi-Fi<p>reliability, scan and browsing speed, memory and CPU per frame.</p></li><li>New skins as skin folders that need no engine change, and fixes to existing skins.</li><li>Documentation, translations of guides, tests for existing behaviour.</li></ul>
+<h2 id="after-10">After 1.0</h2>
+<p>Not rejected, just not now. Issues for these stay open with the label <code>after-1.0</code>; pull requests for them are closed with a link here, so keep the branch in your fork. Each needs the maintainer&#x27;s yes before work on it starts again, and most of it is meant for plugins rather than the core.</p>
+<table><thead><tr><th>Area</th><th>What waits</th><th>Open issues and pull requests</th></tr></thead><tbody><tr><td>Sound path</td><td>24-bit, 48 kHz or higher, bit-perfect, USB DAC output, headphone measurement</td><td><a href="https://github.com/SchulzCode/Y2Linux/issues/162" target="_blank" rel="noopener noreferrer">Y2Linux #162</a>, <a href="https://github.com/SchulzCode/Y2Linux/issues/163" target="_blank" rel="noopener noreferrer">Y2Linux #163</a> (PR), <a href="https://github.com/SchulzCode/Y2Reborn/issues/232" target="_blank" rel="noopener noreferrer">Y2Reborn #232</a> (PR), <a href="https://github.com/SchulzCode/Y2Reborn/issues/167" target="_blank" rel="noopener noreferrer">Y2Reborn #167</a> (PR)</td></tr><tr><td>Media servers and network sources</td><td>Navidrome, Jellyfin, Plex, Subsonic, Audiobookshelf, network shares, any cloud</td><td><a href="https://github.com/SchulzCode/Y2Reborn/issues/190" target="_blank" rel="noopener noreferrer">Y2Reborn #190</a>, <a href="https://github.com/SchulzCode/Y2Reborn/issues/227" target="_blank" rel="noopener noreferrer">Y2Reborn #227</a>, <a href="https://github.com/SchulzCode/Y2Reborn/issues/127" target="_blank" rel="noopener noreferrer">Y2Reborn #127</a> (PR)</td></tr><tr><td>Other software on the player</td><td>SDKs, sockets, import APIs, apps, plugins</td><td><a href="https://github.com/SchulzCode/Y2Linux/issues/168" target="_blank" rel="noopener noreferrer">Y2Linux #168</a> (PR), <a href="https://github.com/SchulzCode/Y2Reborn/issues/243" target="_blank" rel="noopener noreferrer">Y2Reborn #243</a> (PR), <a href="https://github.com/SchulzCode/Y2Reborn/issues/226" target="_blank" rel="noopener noreferrer">Y2Reborn #226</a></td></tr><tr><td>Video beyond what plays today</td><td>Downloads, streaming, new sources</td><td><a href="https://github.com/SchulzCode/Y2Reborn/issues/230" target="_blank" rel="noopener noreferrer">Y2Reborn #230</a> (PR)</td></tr><tr><td>New listening services</td><td>ListenBrainz and other scrobblers, podcasts</td><td><a href="https://github.com/SchulzCode/Y2Reborn/issues/211" target="_blank" rel="noopener noreferrer">Y2Reborn #211</a>, <a href="https://github.com/SchulzCode/Y2Reborn/issues/19" target="_blank" rel="noopener noreferrer">Y2Reborn #19</a></td></tr><tr><td>New library features</td><td>Ratings, smart mixes and suggestions, CUE sheets</td><td><a href="https://github.com/SchulzCode/Y2Reborn/issues/184" target="_blank" rel="noopener noreferrer">Y2Reborn #184</a>, <a href="https://github.com/SchulzCode/Y2Reborn/issues/229" target="_blank" rel="noopener noreferrer">Y2Reborn #229</a>, <a href="https://github.com/SchulzCode/Y2Reborn/issues/136" target="_blank" rel="noopener noreferrer">Y2Reborn #136</a></td></tr><tr><td>Beyond music</td><td>E-books</td><td><a href="https://github.com/SchulzCode/Y2Linux/issues/151" target="_blank" rel="noopener noreferrer">Y2Linux #151</a></td></tr><tr><td>Translations of the player&#x27;s own text</td><td>A Language setting (Czech first)</td><td><a href="https://github.com/SchulzCode/Y2Reborn/issues/146" target="_blank" rel="noopener noreferrer">Y2Reborn #146</a></td></tr><tr><td>Developer access</td><td>SSH over Wi-Fi</td><td><a href="https://github.com/SchulzCode/Y2Linux/issues/159" target="_blank" rel="noopener noreferrer">Y2Linux #159</a></td></tr><tr><td>Radio</td><td>HLS-only stations (BBC and others): a known gap; ask in the issue before working on it</td><td><a href="https://github.com/SchulzCode/Y2Linux/issues/137" target="_blank" rel="noopener noreferrer">Y2Linux #137</a></td></tr></tbody></table>
+<p>Smaller requests for new settings or different defaults (volume step, auto shutdown, sleep timer on start, colours, sort options, letter scrolling, Wi-Fi Share password and similar) are <strong>Changes</strong>: the maintainer decides each one in its issue; until then no pull request.</p>
+<p>Ideas that will not be built at all are in <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2FNOT-PLANNED.md">NOT-PLANNED.md</a>.</p>
+<h2 id="when-this-page-changes">When this page changes</h2>
+<p>The maintainer moves the baseline at a release, never inside a pull request. Moving an item from After 1.0 into the feature set is a maintainer decision, written here first.</p></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

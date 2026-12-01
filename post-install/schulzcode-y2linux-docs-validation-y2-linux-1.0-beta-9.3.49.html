@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Y2Linux 1.0 Beta 9.3.49: Shuffle All on artists, the queue place on Now Playing, a large Install ID, skin errors in full - Innioasis Updater</title>
+  <meta name="description" content="Y2Linux 1.0 Beta 9.3.49: Shuffle All on artists, the queue place on Now Playing, a large Install ID, skin errors in full Release 1.0.0-beta.9.3.49 , Y2Reborn 1.0.0-beta.9">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.49.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Y2Linux 1.0 Beta 9.3.49: Shuffle All on artists, the queue place on Now Playing, a large Install ID, skin errors in full - Innioasis Updater">
+  <meta property="og:description" content="Y2Linux 1.0 Beta 9.3.49: Shuffle All on artists, the queue place on Now Playing, a large Install ID, skin errors in full Release 1.0.0-beta.9.3.49 , Y2Reborn 1.0.0-beta.9">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.49.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Y2Linux 1.0 Beta 9.3.49: Shuffle All on artists, the queue place on Now Playing, a large Install ID, skin errors in full - Innioasis Updater">
+  <meta name="twitter:description" content="Y2Linux 1.0 Beta 9.3.49: Shuffle All on artists, the queue place on Now Playing, a large Install ID, skin errors in full Release 1.0.0-beta.9.3.49 , Y2Reborn 1.0.0-beta.9">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.49.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.49.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Y2Linux 1.0 Beta 9.3.49: Shuffle All on artists, the queue place on Now Playing, a large Install ID, skin errors in full</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="y2linux-10-beta-9349-shuffle-all-on-artists-the-queue-place-on-now-playing-a-large-install-id-skin-errors-in-full">Y2Linux 1.0 Beta 9.3.49: Shuffle All on artists, the queue place on Now Playing, a large Install ID, skin errors in full</h1>
+<p>Release <code>1.0.0-beta.9.3.49</code>, Y2Reborn <code>1.0.0-beta.9.3.49</code>, kernel <code>6.18.56-y2linux-1.0.0-beta.9.3.49</code>, update sequence 20600, root <code>2026.08-platform-v1.324</code>. GitHub release <code>baseline-301</code> (build 301). Previous release: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.48.md">Beta 9.3.48</a>.</p>
+<p>This report is written for people who use the player. A short technical appendix is at the end. It is the first release after the <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2FFEATURE-BASELINE.md">feature baseline</a>: four small improvements to what the player already does, each asked for in an issue.</p>
+<h2 id="in-one-paragraph">In one paragraph</h2>
+<p>An artist&#x27;s page has Shuffle All beside Play All. Reborn&#x27;s own Now Playing shows the song&#x27;s place in the queue (&quot;3 of 12&quot;). Holding the centre button on the Install ID shows it large. And a skin that can&#x27;t be used tells you why in full, with the size of a picture that is too large instead of an FFmpeg error number.</p>
+<h2 id="what-changed">What changed</h2>
+<ul><li><strong>Shuffle All on an artist&#x27;s page</strong> (<a href="https://github.com/SchulzCode/Y2Reborn/issues/245" target="_blank" rel="noopener noreferrer">Y2Reborn #245</a>): beside<p>Play All; it plays all of the artist&#x27;s songs shuffled song by song (Shuffle Albums stays in the hold menu).</p></li><li><strong>The queue place on Now Playing</strong> (<a href="https://github.com/SchulzCode/Y2Reborn/issues/188" target="_blank" rel="noopener noreferrer">Y2Reborn #188</a>): Reborn&#x27;s<p>own look shows &quot;3 of 12&quot; at the right of the quality line when the queue holds more than one song, as skins already could with <code>{queue_index}</code> and <code>{queue_length}</code>. Radio and audiobooks don&#x27;t show it.</p></li><li><strong>A large Install ID</strong> (<a href="https://github.com/SchulzCode/Y2Linux/issues/153" target="_blank" rel="noopener noreferrer">Y2Linux #153</a>): on Settings → System →<p>Error Reports, holding the centre button on Install ID opens a page with the ID alone in large letters. A short press still offers a new ID, as before.</p></li><li><strong>Skin errors in full</strong> (<a href="https://github.com/SchulzCode/Y2Linux/issues/161" target="_blank" rel="noopener noreferrer">Y2Linux #161</a>): a skin that can&#x27;t be<p>used was greyed out with its reason cut to one line, and the message when choosing it was cut off too. It now stays selectable with &quot;Can&#x27;t be used · Select for why&quot;, and selecting it shows the whole reason. A picture refused for its size names it (&quot;it is 960 x 120, larger than 480 x 360&quot;) instead of &quot;FFmpeg -34: Numerical result out of range&quot;, and the message and the <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSchulzCode%2FY2Reborn%2Fblob%2Fmain%2Fdocs%2Fskins.md">skin guide</a> say that a sprite sheet&#x27;s frames side by side count as one picture: four frames of 120 pixels fit, eight do not.</p></li></ul>
+<h2 id="how-it-was-tested">How it was tested</h2>
+<ul><li><strong>Tests</strong>: the platform gate, Reborn&#x27;s tests (<code>cargo fmt</code>, <code>clippy</code>, <code>test --workspace</code>, 386 in the interface<p>crate) and the release image tests (583) passed. Each change has a test: Shuffle All on an artist plays the page&#x27;s songs shuffled; &quot;2 of 3&quot; is drawn on Now Playing and nothing for one song; holding Select on Install ID opens the large page without asking for a new ID; selecting a skin that can&#x27;t be used shows its whole reason.</p></li><li><strong>Previews</strong>: the artist page, Now Playing and the new Install ID page were checked in Reborn&#x27;s preview renderer.</li><li><strong>The skin from #161</strong> was loaded on the host: it is refused with the new message naming <code>vinyl_spin.png</code> at<p>960 x 120; with that sheet cut to 480 x 120 the whole skin loads.</p></li><li><strong>On a player</strong>: this release image is <strong>not tested on the player yet</strong>.</li></ul>
+<h2 id="updating">Updating</h2>
+<p>Settings → System → Software Update → <strong>Update Now</strong>. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. <strong>Restore Previous System</strong> (Settings → System → About, tap Version seven times, then Diagnostics) goes back to the version you had.</p>
+<h2 id="known-issues">Known issues</h2>
+<ul><li>Everything listed for <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.48.md%23known-issues&amp;anchor=known-issues">Beta 9.3.48</a> still applies.</li></ul>
+<h2 id="technical-appendix">Technical appendix</h2>
+<ul><li>Artist page: <code>play_options::header_rows(Screen::Artist)</code> has Play All and Shuffle All; <code>views_library::ARTIST_HEAD</code><p>(2) offsets the album covers.</p></li><li>Now Playing: <code>views_playing::queue_place</code> (&quot;n of m&quot; when the queue has more than one song), drawn right-aligned<p>at x 458 on the info line.</p></li><li>Install ID: <code>settings_help::open_install_id</code> (hold on <code>confirm:report_new_id</code>), <code>Ui::showing_install_id</code>,<p><code>views_system::install_id</code> (S36), shared <code>detail_buttons</code>; preview state <code>33j-install-id</code>.</p></li><li>Skins: the theme picker keeps a skin with a <code>problem</code> enabled; <code>theme_set:</code> on it opens <code>Screen::ValueDetail</code><p>with the whole reason; <code>runtime/themes.rs</code> flashes &quot;Couldn&#x27;t use X. Select it to see why.&quot;. <code>media.c</code> returns the frame size with <code>AVERROR(ERANGE)</code>, <code>decode_image</code> turns it into &quot;it is W x H, larger than MW x MH&quot;.</p></li><li>Commits (Reborn): <code>7a86812</code>, bump <code>fa0fe5a</code>. Images built from Linux <code>02b2d3b0</code>, Reborn <code>fa0fe5a</code>.</li></ul></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+
