@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Y2Linux 1.0 Beta 9.3.52: Bluetooth headphones get the music back after a quick drop - Innioasis Updater</title>
+  <meta name="description" content="Y2Linux 1.0 Beta 9.3.52: Bluetooth headphones get the music back after a quick drop Release 1.0.0-beta.9.3.52 , Y2Reborn 1.0.0-beta.9.3.52 , kernel 6.18.56-y2linux-1.0.0-">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.52.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Y2Linux 1.0 Beta 9.3.52: Bluetooth headphones get the music back after a quick drop - Innioasis Updater">
+  <meta property="og:description" content="Y2Linux 1.0 Beta 9.3.52: Bluetooth headphones get the music back after a quick drop Release 1.0.0-beta.9.3.52 , Y2Reborn 1.0.0-beta.9.3.52 , kernel 6.18.56-y2linux-1.0.0-">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.52.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Y2Linux 1.0 Beta 9.3.52: Bluetooth headphones get the music back after a quick drop - Innioasis Updater">
+  <meta name="twitter:description" content="Y2Linux 1.0 Beta 9.3.52: Bluetooth headphones get the music back after a quick drop Release 1.0.0-beta.9.3.52 , Y2Reborn 1.0.0-beta.9.3.52 , kernel 6.18.56-y2linux-1.0.0-">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.52.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.52.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Y2Linux 1.0 Beta 9.3.52: Bluetooth headphones get the music back after a quick drop</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="y2linux-10-beta-9352-bluetooth-headphones-get-the-music-back-after-a-quick-drop">Y2Linux 1.0 Beta 9.3.52: Bluetooth headphones get the music back after a quick drop</h1>
+<p>Release <code>1.0.0-beta.9.3.52</code>, Y2Reborn <code>1.0.0-beta.9.3.52</code>, kernel <code>6.18.56-y2linux-1.0.0-beta.9.3.52</code>, update sequence 20900, root <code>2026.08-platform-v1.327</code>. GitHub release <code>baseline-304</code> (build 304). Previous release: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.51.md">Beta 9.3.51</a>.</p>
+<p>This report is written for people who use the player. A short technical appendix is at the end.</p>
+<h2 id="in-one-paragraph">In one paragraph</h2>
+<p>Two rare ways for Bluetooth headphones to show as connected while the music played on the player&#x27;s speaker are closed: a drop and reconnect that came in together, and a switch to the headphones that failed after it had started. Error reports now also say why connected headphones are not the output, so any case that is left can be found.</p>
+<h2 id="what-changed">What changed</h2>
+<ul><li><strong>A quick drop and reconnect</strong> (<a href="https://github.com/SchulzCode/Y2Reborn/pull/200" target="_blank" rel="noopener noreferrer">Y2Reborn PR #200</a> by<p>@jonasevcik): when the headphones dropped and came back before the player looked again (most likely right after waking), the music went to the speaker and the player never moved it back, because it still counted the headphones as switched to. It now notices every drop and switches back when they return.</p></li><li><strong>A switch that did not hold</strong> (same PR): a switch to the headphones counted as done when it began. If opening<p>the stream then failed (headphones can take up to 8 s to answer), the music went back to the speaker and stayed there. The headphones now count as the output only once the music really plays on them; a failed start is tried again, up to five times, as a refused switch already was.</p></li><li>Headphones you switch away from by hand still stay away until they reconnect, and working Bluetooth sound is<p>never moved.</p></li><li><strong>Error reports</strong>: new rows say why connected headphones are not the output (the rule that held them back, the<p>stream&#x27;s codec, rate and channels, a switch that did not hold), and the Bluetooth connect and disconnect counters now count.</p></li></ul>
+<h2 id="how-it-was-tested">How it was tested</h2>
+<ul><li><strong>Tests</strong>: the platform gate, Reborn&#x27;s tests (<code>cargo fmt</code>, <code>clippy</code>, <code>test --workspace</code>) and the release image<p>tests passed. Seven new tests cover both faults and the cases that must not change (a hand-picked jack sticks, a working Bluetooth output stays, failed starts give up after the same five tries).</p></li><li><strong>On a player</strong>: neither fault was reproduced on a player; both follow from the code. **This release image is not<p>tested on the player yet.**</p></li></ul>
+<h2 id="updating">Updating</h2>
+<p>Settings → System → Software Update → <strong>Update Now</strong>. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. <strong>Restore Previous System</strong> (Settings → System → About, tap Version seven times, then Diagnostics) goes back to the version you had.</p>
+<h2 id="known-issues">Known issues</h2>
+<ul><li>Everything listed for <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.51.md%23known-issues&amp;anchor=known-issues">Beta 9.3.51</a> still applies.</li></ul>
+<h2 id="technical-appendix">Technical appendix</h2>
+<ul><li><code>outputs.rs</code> <code>AutoOutput</code>: <code>observe</code> runs on every snapshot of a pass (not only the last), <code>forget</code> clears a lost<p>selected peer, <code>started</code> parks an accepted switch in <code>in_flight</code>, <code>settle</code> moves it to <code>routed</code> when the output is on the peer once no reconfiguration is pending, else counts it as failed (<code>AUTO_OUTPUT_TRIES</code> 5, <code>AUTO_OUTPUT_RETRY</code> 2 s).</p></li><li>Log rows: <code>peer_state</code>, <code>snapshots_coalesced</code>, <code>output_automatic_rolled_back</code>, <code>auto_output_held</code> (reasons<p><code>switch_starting</code>, <code>routed_but_output_is_not_it</code>, <code>resting_after_failure</code>, <code>not_ready: …</code>, <code>eligible</code>), <code>output_rolled_back</code>, <code>play_on_wired_with_peer</code>; counters <code>bluetooth_connects</code> / <code>bluetooth_disconnects</code>.</p></li><li>Merge Reborn <code>0fa44fa</code>. Images built from Linux <code>e96ffbd8</code>, Reborn <code>cf397d2</code>.</li></ul></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

@@ -72,7 +72,7 @@
         "name": "rom-windows.zip",
         "browser_download_url": "https://github.com/y1-community/y1-linux-rom-mirror/releases/download/0.0.1/rom-windows.zip",
         "size": 446040842,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:07:31Z",
         "updated_at": "2026-11-22T22:07:43Z",
@@ -90,19 +90,19 @@
         "url": "https://api.github.com/repos/y1-community/y1-linux-rom-mirror/releases/assets/733018829"
       },
       {
-        "id": 817200410,
+        "id": 821822047,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y1-linux-rom-mirror/releases/download/0.0.1/stats.txt",
         "size": 3853,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-01T11:51:45Z",
-        "updated_at": "2026-12-01T11:51:45Z",
-        "url": "https://api.github.com/repos/y1-community/y1-linux-rom-mirror/releases/assets/817200410"
+        "created_at": "2026-12-02T10:53:40Z",
+        "updated_at": "2026-12-02T10:53:40Z",
+        "url": "https://api.github.com/repos/y1-community/y1-linux-rom-mirror/releases/assets/821822047"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 4,
+    "downloads": 5,
     "download_breakdown": {
       "tag": "0.0.1",
       "mirrors": "",
@@ -135,7 +135,7 @@
         {
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/y1-linux-rom-mirror/releases/download/0.0.1/rom-windows.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom.zip",

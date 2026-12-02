@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Y2Linux 1.0 Beta 9.3.51: sleep that no longer fails for a whole night, Bluetooth headphones that connect by themselves, PIN pairing for cars - Innioasis Updater</title>
+  <meta name="description" content="Y2Linux 1.0 Beta 9.3.51: sleep that no longer fails for a whole night, Bluetooth headphones that connect by themselves, PIN pairing for cars Release 1.0.0-beta.9.3.51 , Y">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.51.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Y2Linux 1.0 Beta 9.3.51: sleep that no longer fails for a whole night, Bluetooth headphones that connect by themselves, PIN pairing for cars - Innioasis Updater">
+  <meta property="og:description" content="Y2Linux 1.0 Beta 9.3.51: sleep that no longer fails for a whole night, Bluetooth headphones that connect by themselves, PIN pairing for cars Release 1.0.0-beta.9.3.51 , Y">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.51.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Y2Linux 1.0 Beta 9.3.51: sleep that no longer fails for a whole night, Bluetooth headphones that connect by themselves, PIN pairing for cars - Innioasis Updater">
+  <meta name="twitter:description" content="Y2Linux 1.0 Beta 9.3.51: sleep that no longer fails for a whole night, Bluetooth headphones that connect by themselves, PIN pairing for cars Release 1.0.0-beta.9.3.51 , Y">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.51.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.51.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Y2Linux 1.0 Beta 9.3.51: sleep that no longer fails for a whole night, Bluetooth headphones that connect by themselves, PIN pairing for cars</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="y2linux-10-beta-9351-sleep-that-no-longer-fails-for-a-whole-night-bluetooth-headphones-that-connect-by-themselves-pin-pairing-for-cars">Y2Linux 1.0 Beta 9.3.51: sleep that no longer fails for a whole night, Bluetooth headphones that connect by themselves, PIN pairing for cars</h1>
+<p>Release <code>1.0.0-beta.9.3.51</code>, Y2Reborn <code>1.0.0-beta.9.3.51</code>, kernel <code>6.18.56-y2linux-1.0.0-beta.9.3.51</code>, update sequence 20800, root <code>2026.08-platform-v1.326</code>. GitHub release <code>baseline-303</code> (build 303). Previous release: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.49.md">Beta 9.3.49</a>. Beta 9.3.50 (build 302) was a test build and was not published; its change is part of this release.</p>
+<p>This report is written for people who use the player. A short technical appendix is at the end.</p>
+<h2 id="in-one-paragraph">In one paragraph</h2>
+<p>On some starts the player could not go to sleep at all, so a night in your pocket cost about half the battery and the back got warm. It now waits for the sleep handshake as long as the original firmware does. Headphones that connect by themselves (case lid open, switched on) now get normal stereo sound at full speed on the first connect, instead of one ear, stutter, or sound from the speaker. And an older car radio that asks for a PIN can pair: the player shows a code to type on the car.</p>
+<h2 id="what-changed">What changed</h2>
+<ul><li><strong>Sleep on every start</strong> (<a href="https://github.com/SchulzCode/Y2Linux/issues/169" target="_blank" rel="noopener noreferrer">Y2Linux #169</a>): before sleeping,<p>the player asks the chip to switch off the serial port&#x27;s clock and waits for its answer. The original firmware waits up to 2.5 ms; Y2Linux waited 0.1 ms. On some starts the answer always came later, so every sleep was refused until the next restart, and the player stayed awake in the dark all night (about 70 mA instead of 2 to 9 mA). The player now waits as long as the original, records how long the answer took for error reports, and pauses its idle saving for ten minutes if the answer keeps not coming.</p></li><li><strong>Headphones that connect by themselves get stereo</strong> (Y2Linux PR #165 by @jonasevcik): the player offered AAC<p>with 5.1 and 7.1 surround as well. Some headphones that connect on their own picked 7.1, so the player sent eight channels to headphones that play two: sound in one ear, the stream falling behind, or the music staying on the speaker while the headphones showed as connected. The player now offers AAC as stereo only and reads any surround choice as stereo.</p></li><li><strong>Full Bluetooth speed on those links</strong> (Y2Linux PR #166 by @jonasevcik): a connection the headphones open<p>stayed on Bluetooth&#x27;s slow basic packets, which carry only about 60 % of an AAC stream with Wi-Fi on; the music played a second, paused, played a second. The player now asks for the fast packets on such a connection, as it already used them on connections it opens itself.</p></li><li><strong>PIN pairing for older car radios</strong> (<a href="https://github.com/SchulzCode/Y2Reborn/issues/239" target="_blank" rel="noopener noreferrer">Y2Reborn #239</a>,<p>Y2Linux PR #167 by @jonasevcik): a car that asks for a PIN was refused silently. The player now shows &quot;Type PIN 1234&quot; (a new random code each time); select Yes and type the same code on the car. A car that only shows a fixed PIN of its own and can&#x27;t take one can&#x27;t pair yet.</p></li></ul>
+<h2 id="how-it-was-tested">How it was tested</h2>
+<ul><li><strong>Tests</strong>: the platform gate (format, lints, unit tests, the code-quality ratchet) and the release image tests<p>passed. The PIN pairing has a new scenario against a simulated BlueZ (PIN shown and answered, No refused, typing a code on the player refused). The packet-type request&#x27;s message building and answer reading have unit tests. The BlueALSA patch series applies in order to BlueALSA 5.0.0.</p></li><li><strong>On players</strong>: the contributor checked the two Bluetooth changes on their player with Niceboy Beans 4 (AAC):<p>before, the headphones chose 7.1 and got an eight-channel stream with no sound; after, stereo on the first connect in three rounds, and the stalls dropped from 73 per 10 s to none. The sleep fix was built as test build 302; the report that showed the problem came from a player we don&#x27;t have.</p></li><li><strong>This release image is not tested on the player yet.</strong> The PIN pairing is untested with a real car.</li></ul>
+<h2 id="updating">Updating</h2>
+<p>Settings → System → Software Update → <strong>Update Now</strong>. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. <strong>Restore Previous System</strong> (Settings → System → About, tap Version seven times, then Diagnostics) goes back to the version you had.</p>
+<h2 id="known-issues">Known issues</h2>
+<ul><li>A car radio that shows its own fixed PIN and has no way to type one can&#x27;t pair yet.</li><li>Headphones that only play mono AAC fall back to another codec.</li><li>Everything listed for <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.49.md%23known-issues&amp;anchor=known-issues">Beta 9.3.49</a> still applies.</li></ul>
+<h2 id="technical-appendix">Technical appendix</h2>
+<ul><li>Sleep: both UART clock-off ACK waits (<code>kernel/platform/spm-uart-policy.h</code>, <code>spm-suspend-policy.h</code>) poll every<p>10 us up to the stock 2.5 ms (stock <code>spm_request_uart_to_sleep</code>, FM kernel 0xc0033180: ten <code>udelay(250)</code>). DORMANT records <code>uart_ack_us</code>, <code>uart_ack_us_max</code>, <code>uart_slow_acks</code> and pauses its handshake for ten minutes after 32 timeouts in a row (<code>uart_pauses</code>); <code>summary.py</code> prints a &quot;kernel sleep&quot; line. Commits <code>0ed9b2d0</code>, <code>d0848897</code>.</p></li><li>AAC: <code>buildroot/patches/bluez-alsa/0011-y2-aac-offer-stereo-only.patch</code> (source endpoint <code>channel_mode</code> =<p>stereo); <code>0006-y2-aac-a2dp13-channel-bits.patch</code> maps any configuration with the 5.1 or 7.1 bit to stereo (Niceboy Beans 4 <code>0x01</code>, AirPods Pro <code>0x07</code>). Merge <code>74d0f313</code>, follow-up <code>a07a0b9e</code>.</p></li><li>Packet types: <code>y2p-core::hci::allow_packet_types</code> sends HCI Change Connection Packet Type with the adapter&#x27;s ACL<p>types (<code>0xcc18</code> on the player) on an incoming ACL link; mainline Linux does this only for controllers older than Bluetooth 2.0. 300 ms limit for the whole wait, filter on Command Status and Packet Type Changed. Journal events <code>packet_types</code> / <code>packet_types_failed</code>. Four reviewed <code>unsafe</code> blocks. Merge <code>d4ebdba8</code>, follow-up <code>b4ce22aa</code>.</p></li><li>PIN: <code>y2-radiod</code> agent answers <code>RequestPinCode</code> with a random 4-digit PIN after the owner&#x27;s yes; shows<p><code>DisplayPinCode</code> / <code>DisplayPasskey</code>; refuses <code>RequestPasskey</code> and journals <code>agent_refused</code>. Merge <code>795c3a04</code>.</p></li><li>Images built from Linux <code>2a343692</code>, Reborn <code>f34ec60</code>.</li></ul></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+
