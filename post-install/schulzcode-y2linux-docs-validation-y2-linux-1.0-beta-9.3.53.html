@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Y2Linux 1.0 Beta 9.3.53: the screen no longer comes on by itself while the player sleeps - Innioasis Updater</title>
+  <meta name="description" content="Y2Linux 1.0 Beta 9.3.53: the screen no longer comes on by itself while the player sleeps Release 1.0.0-beta.9.3.53 , Y2Reborn 1.0.0-beta.9.3.53 , kernel 6.18.56-y2linux-1">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.53.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Y2Linux 1.0 Beta 9.3.53: the screen no longer comes on by itself while the player sleeps - Innioasis Updater">
+  <meta property="og:description" content="Y2Linux 1.0 Beta 9.3.53: the screen no longer comes on by itself while the player sleeps Release 1.0.0-beta.9.3.53 , Y2Reborn 1.0.0-beta.9.3.53 , kernel 6.18.56-y2linux-1">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.53.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Y2Linux 1.0 Beta 9.3.53: the screen no longer comes on by itself while the player sleeps - Innioasis Updater">
+  <meta name="twitter:description" content="Y2Linux 1.0 Beta 9.3.53: the screen no longer comes on by itself while the player sleeps Release 1.0.0-beta.9.3.53 , Y2Reborn 1.0.0-beta.9.3.53 , kernel 6.18.56-y2linux-1">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.53.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.53.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Y2Linux 1.0 Beta 9.3.53: the screen no longer comes on by itself while the player sleeps</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="y2linux-10-beta-9353-the-screen-no-longer-comes-on-by-itself-while-the-player-sleeps">Y2Linux 1.0 Beta 9.3.53: the screen no longer comes on by itself while the player sleeps</h1>
+<p>Release <code>1.0.0-beta.9.3.53</code>, Y2Reborn <code>1.0.0-beta.9.3.53</code>, kernel <code>6.18.56-y2linux-1.0.0-beta.9.3.53</code>, update sequence 21000, root <code>2026.08-platform-v1.328</code>. GitHub release <code>baseline-305</code> (build 305). Previous release: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.52.md">Beta 9.3.52</a>.</p>
+<p>This report is written for people who use the player. A short technical appendix is at the end.</p>
+<h2 id="in-one-paragraph">In one paragraph</h2>
+<p>While it sleeps, the player wakes briefly every 30 minutes or more to check the battery, then goes back to sleep with the screen off. On the developer&#x27;s player one of these checks turned the screen, Wi-Fi and Bluetooth on as if Power had been pressed, although nobody touched it. The player now turns the screen on only when the Power button was really pressed.</p>
+<h2 id="what-changed">What changed</h2>
+<ul><li><strong>A battery check that looked like a Power press</strong>: the player decided &quot;someone pressed Power&quot; by counting the<p>Power button&#x27;s signals from the power chip. On 2 December 2026 that count went up by two during a 30-minute check although the chip itself said the timer had woken the player, and the screen came on for a minute. The player now also listens to the Power button itself while it sleeps: only a real press turns the screen on. A signal with no press behind it is noted in the sleep record and the player sleeps on.</p></li><li>A real Power press, an alarm, a cable and anything the player cannot be sure about still wake it as before.</li></ul>
+<h2 id="how-it-was-tested">How it was tested</h2>
+<ul><li><strong>Tests</strong>: the platform gate and the release image tests passed. Two new tests replay the night of 2 December<p>(two Power signals, no press: the player stays dark and sleeps on) and a real press at the same moment (the screen comes on); the first of them fails on the old code.</p></li><li><strong>On a player</strong>: the fault was found in the developer&#x27;s player&#x27;s sleep record (Beta 9.3.46). It is rare and cannot<p>be triggered on purpose, so the fix itself is shown by the tests, not on a player. The release image is installed on the developer&#x27;s player (update Acknowledged, Reborn started, the Power key&#x27;s input device <code>mtk-pmic-keys</code> present where the helper looks for it); a night asleep on it is still owed.</p></li></ul>
+<h2 id="updating">Updating</h2>
+<p>Settings → System → Software Update → <strong>Update Now</strong>. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. <strong>Restore Previous System</strong> (Settings → System → About, tap Version seven times, then Diagnostics) goes back to the version you had.</p>
+<h2 id="known-issues">Known issues</h2>
+<ul><li>Everything listed for <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.52.md%23known-issues&amp;anchor=known-issues">Beta 9.3.52</a> still applies.</li></ul>
+<h2 id="technical-appendix">Technical appendix</h2>
+<ul><li>Evidence (boot <code>50b4e131</code>, 9.3.46): <code>Y2SPM: suspend result=0 resumes=30 wake=0x1 ticks32k=58982535</code> (1800 s),<p><code>timer_wake=1</code>, receipt <code>wake_irqs_before {power: 16}</code> → <code>wake_irqs_after {power: 18}</code>, <code>wake_reason: &quot;power&quot;</code>, stages <code>kernel_resumed</code> → <code>screen_restoring</code>; the 16 timer wakes of the same boot before it re-entered dark. The two new counts were serviced on CPU3, all earlier Power IRQs on CPU0.</p></li><li><code>suspend/helper/power_key.rs</code>: the helper opens the <code>mtk-pmic-keys</code> evdev node (<code>O_NONBLOCK</code>) before each kernel<p>entry; after the return it drains the queued <code>input_event</code>s. <code>timer_only(…, pressed)</code> accepts a changed Power count only when that drain proves no <code>KEY_POWER</code> down (<code>Some(false)</code>); no device, a read error or <code>SYN_DROPPED</code> keep the old count rule. The driver reports a key down only when the debounced PMIC state says pressed, so an IRQ without a press leaves no down event. Progress row <code>power_irq_without_press</code> marks such a return.</p></li><li>Images built from Linux <code>25f572b1</code> (fix <code>8ca63463</code>), Reborn <code>5b5dc96</code>.</li></ul></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+
