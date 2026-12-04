@@ -54,7 +54,7 @@
     <div class="lumen-release-tag-row"><span>Y1</span></div>
     <div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../guides/better-y-y1.html">Open the Better-Y guide</a><a class="lumen-button" href="../firmware.html?model=Y1&amp;software=better-y-y1">Install with Updater CE</a><a class="lumen-button" href="../better-y-benefits.html">Why Better-Y?</a></div>
   </header>
-  <section class="lumen-firmware-stats" aria-label="Project statistics"><div class="lumen-stat"><span class="lumen-stat-label">Downloads from Firmware Archive</span><strong class="lumen-stat-value" data-stat="downloads">944</strong></div></section>
+  <section class="lumen-firmware-stats" aria-label="Project statistics"><div class="lumen-stat"><span class="lumen-stat-label">Downloads from Firmware Archive</span><strong class="lumen-stat-value" data-stat="downloads">962</strong></div></section>
   <p class="lumen-meta" id="fi-stats-note"></p>
   <article class="lumen-doc-body lumen-firmware-readme" id="fi-body"><div align="center">
 <p><img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/plus_logo.png" alt="Logo" loading="lazy" decoding="async"></p>
@@ -63,6 +63,305 @@
 </div>
 <h2 id="what-it-adds">What it adds</h2>
 <blockquote><p>[!NOTE] There&#x27;s a &quot;<a href="https://innioasis.app/firmware.html?model=Y1&amp;software=better-y-y1">better-Y</a>&quot; tab inside the Options menu — adjust the settings marked with ⚙️ to suit your needs. <br> Within this tab press and hold the top button on the desired option to display its description and how it works.</p></blockquote>
+<h3 id="system">System</h3>
+<details>
+<summary>⚙️ <b>Customizable screensaver</b></summary>
+<div>
+<p></p>
+<p>When the Sleep time that you set in settings runs out, a screensaver appears.</p>
+<ul><li>Settings with live preview: <ul><li>Style (Clock / Clock &amp; Date / Currently playing song) — on the left, in the center or on the right</li><li>Brightness</li><li>Background (Light / Dark / Theme background / Custom background)</li><li>Background tint (Light / Dark / Theme color)</li><li>Clock and text colors (Light / Dark / Theme color)</li></ul></li><li>To set a Custom background (does not change when you switch themes): <ul><li>Photos → Select an image → Set as → Screensaver</li><li>Settings → Wallpaper → Screensaver </li></ul></li><li>To set a Theme background (changes automatically when you switch themes) see the &quot;Extended theme support&quot; section below</li></ul>
+<table border="0" style="border-collapse: collapse; border: none; margin: 0; width: auto;">
+  <!-- ВЕРХНИЙ РЯД: ДВЕ КАРТИНКИ -->
+  <tr style="border: none; background: transparent; vertical-align: top;">
+    <!-- Первая колонка (без отступа слева) -->
+    <td width="400" align="center" valign="top" style="border: none; padding: 0 15px 0 0; width: 1px;">
+      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/1.2.0/screensaver_clock_date.png" alt="Screensaver Clock & Date" width="373" style="display: block; max-width: none; margin: 0;">
+      <div align="center" style="padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;">
+        Clock & Date, center
+      </div>
+    </td>
+    <!-- Вторая колонка -->
+    <td width="400" align="center" valign="top" style="border: none; padding: 0 0 0 15px; width: 1px;">
+      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/1.2.0/screensaver_song.png" alt="Screensaver Playing song" width="373" style="display: block; max-width: none; margin: 0;">
+      <div align="center" style="padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;">
+        Currently playing song, right
+      </div>
+    </td>
+  </tr>
+  <!-- ОТСТУП МЕЖДУ РЯДАМИ -->
+  <tr style="border: none; background: transparent; height: 20px;">
+    <td colspan="2" valign="top" style="border: none; padding: 0;"></td>
+  </tr>
+  <!-- НИЖНИЙ РЯД: ТРЕТЬЯ И ЧЕТВЕРТАЯ КАРТИНКИ РЯДОМ -->
+  <tr style="border: none; background: transparent; vertical-align: top;">
+    <!-- Третья картинка -->
+    <td width="400" align="center" valign="top" style="border: none; padding: 0 15px 0 0; width: 1px;">
+      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/1.2.0/screensaver_clock.png" alt="Screensaver Clock center" width="373" style="display: block; max-width: none; margin: 0;">
+      <div align="center" style="padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;">
+        Clock, center
+      </div>
+    </td>
+    <!-- Четвертая картинка -->
+    <td width="400" align="center" valign="top" style="border: none; padding: 0 0 0 15px; width: 1px;">
+      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/1.2.0/screensaver_clock2.png" alt="Screensaver Clock left" width="373" style="display: block; max-width: none; margin: 0;">
+      <div align="center" style="padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;">
+        Clock, left, dark text
+      </div>
+    </td>
+  </tr>
+</table>
+</div>
+</details>
+<details>
+<summary>⚙️ <b>.m3u/.m3u8 playlists import/export</b></summary>
+<div>
+<p></p>
+<ul><li><strong>Import</strong>: <a href="https://innioasis.app/firmware.html?model=Y1&amp;software=better-y-y1">better-Y</a> → Tools → &quot;Import M3U playlists&quot; - it reads the <code>.m3u</code> and <code>.m3u8</code> files from <code>\Playlists\</code> on the SD card. A song is found by its path, or by its file name when the path leads nowhere. If a playlist with that name exists on the player, you can replace it, add the missing songs or create a new one. Songs that were not found are listed at the end.</li><li><strong>Export</strong>: hold the top button on a playlist (or on several selected ones) and pick &quot;Export to m3u&quot;. Favorites exported this way is imported back into Favorites.</li><li>You can specify the music folder that you use on your PC during the import or by editing <code>\better-Y\music_path.txt</code>. That way, exported playlists will open from anywhere on your computer. The folder on the PC must have the same structure as <code>\Music\</code> on the player.</li></ul>
+</div>
+</details>
+<details>
+<summary>⚙️ <b>Favorites system</b></summary>
+<div>
+<p></p>
+<table border="0" style="border-collapse: collapse; border: none; width: max-content;">
+  <!-- Первая строка: Картинки и их отдельные подписи -->
+  <tr style="border: none; background: transparent; vertical-align: top;">
+        <!-- Первая колонка -->
+    <td width="400" align="center" valign="top" style="border: none; padding: 0 15px 0 0; width: 1px;">
+      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/favorites_1.png" alt="Now Playing with the song added to Favorites" width="373" style="display: block; max-width: none; margin: 0 auto;">
+      <div align="center" style="padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;">
+        You can add and remove songs from your favorites by tapping the heart icon in Now Playing
+      </div>
+    </td>
+    <!-- Вторая колонка -->
+    <td width="400" align="center" valign="top" style="border: none; padding: 0 0 0 15px; width: 1px;">
+      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/favorites_2.png" alt="Context menu with the Add to Favorites item" width="373" style="display: block; max-width: none; margin: 0 auto;">
+      <div align="center" style="padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;">
+        Alternatively, you can add songs to the "Favorites" playlist just as you would to any other playlist; the likes will be added or removed automatically
+      </div>
+    </td>
+  </tr>
+  <!-- Вторая строка: Общий текст по центру -->
+  <tr style="border: none; background: transparent;">
+    <td colspan="2" align="center" valign="top" style="border: none; padding-top: 20px; text-align: center; font-size: 15px; line-height: 1.5;">
+      When you turn off this setting, the playlist and the likes you've given aren't deleted - they're simply hidden
+    </td>
+  </tr>
+</table>
+</div>
+</details>
+<details>
+<summary>⚙️ <b>After deleting a song also delete the folder it was stored in</b> — only if it is empty</summary>
+<div>
+<p></p>
+<p>When songs or albums are deleted, the folders that held them are deleted as well, if they are left empty.</p>
+<p>A folder holding nothing but external covers (<code>cover.*</code> and <code>folder.*</code>), lyrics (<code>*.lrc</code>) and empty folders counts as empty and goes too.</p>
+<p>This does not apply to the Folders section, where deleting works as usual.</p>
+</div>
+</details>
+<details>
+<summary>⚙️ <b>Better keyboard and typing</b> — case switch, caps lock, three layouts</summary>
+<div>
+<p></p>
+<table border="0" style="border-collapse: collapse; border: none; width: max-content;">
+  <!-- Первая строка: Картинки и их отдельные подписи -->
+  <tr style="border: none; background: transparent; vertical-align: top;">
+        <!-- Первая колонка -->
+    <td width="400" align="center" valign="top" style="border: none; padding: 0 15px 0 0; width: 1px;">
+      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/keyboard_1.png" alt="On-screen keyboard on the Latin layout, its EN badge shown" width="373" style="display: block; max-width: none; margin: 0 auto;">
+    </td>
+    <!-- Вторая колонка -->
+    <td width="400" align="center" valign="top" style="border: none; padding: 0 0 0 15px; width: 1px;">
+      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/keyboard_2.png" alt="On-screen keyboard on the punctuation and digits layout" width="373" style="display: block; max-width: none; margin: 0 auto;">
+    </td>
+</table>
+<br>
+<ul><li>Top button hold — change the keyboard layout</li><li>Play button press — switch between uppercase/lowercase letters</li><li>Play button hold — CapsLock</li></ul>
+</div>
+</details>
+<details>
+<summary><b>⚙️ Data backup</b> — settings, likes, playlists, bookmarks and reading progress</summary>
+<div>
+<p></p>
+<p>Updating the firmware with an updater wipes the app data, but not the SD card. &quot;Data backup&quot; saves your data to <code>/better-Y/backup/</code> on the SD card and loads it back.</p>
+<p>Along with the <a href="https://innioasis.app/firmware.html?model=Y1&amp;software=better-y-y1">better-Y</a> settings, the archive keeps the theme, the stock settings, the library with playlists, bookmarks and audiobook progress. Bluetooth devices can&#x27;t be saved.</p>
+<p>The five newest archives are kept. After loading one the player restarts.</p>
+</div>
+</details>
+<p>&#9679;&ensp;⚙️ <b>Disable auto screen lock while reading lyrics and books</b></p>
+<p>&#9679;&ensp;⚙️ <b>Hold center button for 5 seconds to shut down</b> — releasing the button while a notice is visible cancels the shutdown process</p>
+<details>
+<summary><b>Cover Flow</b> — with iPod-like animations and customization</summary>
+<div>
+<p></p>
+<ul><li>Pressing the bottom button twice takes you to the currently playing album.</li><li>To change the cover art displayed in the album list, open the track list, select a song with the desired cover art, open the context menu, and select &quot;Set as album cover&quot;. To revert the change, open the context menu on the album and select &quot;Reset cover&quot;. The changes you make will appear in the Albums as well as in Cover Flow, and vice versa.</li></ul>
+<table border="0" style="border-collapse: collapse; border: none; margin: 0; width: auto;">
+  <!-- ВЕРХНИЙ РЯД: ДВЕ КАРТИНКИ -->
+  <tr style="border: none; background: transparent; vertical-align: top;">
+    <!-- Первая колонка (без отступа слева) -->
+    <td width="400" align="center" valign="top" style="border: none; padding: 0 15px 0 0; width: 1px;">
+      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/1.2.0/cover_flow_1.png" alt="Cover Flow 1" width="373" style="display: block; max-width: none; margin: 0;">
+      <div align="center" style="padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;">
+              Cover Flow with 5 albums on screen
+      </div>
+    </td>
+    <!-- Вторая колонка -->
+    <td width="400" align="center" valign="top" style="border: none; padding: 0 0 0 15px; width: 1px;">
+      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/1.2.0/cover_flow_2.png" alt="Cover Flow 2" width="373" style="display: block; max-width: none; margin: 0;">
+      <div align="center" style="padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;">
+        Album tracklist
+      </div>
+    </td>
+  </tr>
+  <!-- ОТСТУП МЕЖДУ РЯДАМИ -->
+  <tr style="border: none; background: transparent; height: 20px;">
+    <td colspan="2" valign="top" style="border: none; padding: 0;"></td>
+  </tr>
+  <!-- НИЖНИЙ РЯД: ТРЕТЬЯ И ЧЕТВЕРТАЯ КАРТИНКИ РЯДОМ -->
+  <tr style="border: none; background: transparent; vertical-align: top;">
+    <!-- Третья картинка -->
+    <td width="400" align="center" valign="top" style="border: none; padding: 0 15px 0 0; width: 1px;">
+      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/1.2.0/cover_flow_3.png" alt="Cover Flow 3" width="373" style="display: block; max-width: none; margin: 0;">
+      <div align="center" style="padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;">
+        Press and hold the top button to open the context menu
+      </div>
+    </td>
+    <!-- Четвертая картинка -->
+    <td width="400" align="center" valign="top" style="border: none; padding: 0 0 0 15px; width: 1px;">
+      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/1.2.0/cover_flow_4.png" alt="Cover Flow 4" width="373" style="display: block; max-width: none; margin: 0;">
+      <div align="center" style="padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;">
+        Available settings
+      </div>
+    </td>
+  </tr>
+</table>
+</div>
+</details>
+<details>
+<summary><b>Custom scroll wheel sounds</b> — in the new Key Tone menu, along with the ability to turn the sound on and off and adjust the volume</summary>
+<div>
+<p></p>
+<ul><li>Global sounds (which will appear in Key tone section for all themes) are stored in <code>/better-Y/key-tone/</code>: any name, mp3/ogg/wav.</li><li>To add Theme sounds (changes automatically when you switch themes):</li></ul>
+<ol><li>Place your sound with the name <code>key-tone.*</code> in the theme folder. <code>*mp3/ogg/wav</code></li><li>Go to the Key tone section and switch Sound to Theme</li><li>Go to Themes, select a theme, hold the top button, and click Save config</li></ol>
+</div>
+</details>
+<details>
+<summary><b>Play queue implementation</b></summary>
+<div>
+<p></p>
+<table border="0" style="border-collapse: collapse; border: none;">
+  <tr style="border: none; background: transparent; vertical-align: top;">
+    <!-- Первая колонка -->
+    <td width="400" align="center" valign="top" style="border: none; padding: 0 15px 0 0; width: 1px;">
+      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/queue_1.png" alt="Queue screen listing what plays next" width="373" style="display: block; max-width: none; margin: 0 auto;">
+      <div align="center" style="padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;">
+        Depending on your settings, you can open the queue by pressing the top button in "Now Playing" screen or by using the corresponding interactive button
+      </div>
+    </td>
+    <!-- Вторая колонка -->
+    <td width="400" align="center" valign="top" style="border: none; padding: 0 0 0 15px; width: 1px;">
+      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/queue_2.png" alt="Context menu with the Add to queue item" width="373" style="display: block; max-width: none; margin: 0 auto;">
+      <div align="center" style="padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;">
+        You can add a song to the queue using the 'Add to Queue' button in the context menu, which appears almost everywhere. A queued track slots in right after the current song
+      </div>
+    </td>
+  </tr>
+</table>
+</div>
+</details>
+<details>
+<summary><b>Extended theme support</b> — themes work as usual, plus: screens that were previously hardcoded now use the theme designs and everything new adapts to them; themes can now store their own screensaver, USB connection screen and Cover Flow backgrounds and <a href="https://innioasis.app/firmware.html?model=Y1&amp;software=better-y-y1">better-Y</a> icon</b></summary>
+<div>
+<p></p>
+<p><img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/themes_support.png" alt="Queue screen with custom themes"></p>
+<blockquote><p>[!NOTE] In the future, you won&#x27;t have to do this manually. Support for <a href="https://innioasis.app/firmware.html?model=Y1&amp;software=better-y-y1">better-Y</a> will be added to the <a href="https://github.com/Leska1337/better-Y/blob/HEAD/themes.innioasis.app/studio-test/">theme editor</a>.</p></blockquote>
+<p>To add images exclusive to <a href="https://innioasis.app/firmware.html?model=Y1&amp;software=better-y-y1">better-Y</a>:</p>
+<ol><li>Place the images you want to add into the theme folder</li><li>Go to Themes, select your theme, hold down the top button, and click Save config. A file named <a href="https://innioasis.app/firmware.html?model=Y1&amp;software=better-y-y1">better-Y</a>.json will be created in the theme folder</li><li>Open it on your PC, find the lines in the &quot;images&quot; section, and enter the names of your files inside quotation marks</li><li>Save the changes and reapply your theme</li></ol>
+<blockquote><p>[!TIP]</p>
+<table border="0" style="border-collapse: collapse; border: none; width: max-content;">
+  <!-- Первая строка: Картинки и их отдельные подписи -->
+  <tr style="border: none; background: transparent; vertical-align: top;">
+        <!-- Первая колонка -->
+    <td width="400" align="center" valign="top" style="border: none; padding: 0 15px 0 0; width: 1px;">
+      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/1.2.0/themes_config_1.png" alt="Config tip 1" width="373" style="display: block; max-width: none; margin: 0 auto;">
+      <div align="center" style="padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;">
+        Each new background takes up memory. By default, the theme’s "Global Wallpaper" is used, which does not take up any additional memory. If you’re satisfied with how the screens look with it, don’t add backgrounds.
+      </div>
+    </td>
+    <!-- Вторая колонка -->
+    <td width="400" align="center" valign="top" style="border: none; padding: 0 0 0 15px; width: 1px;">
+      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/1.2.0/themes_config_2.png" alt="Config tip 2" width="373" style="display: block; max-width: none; margin: 0 auto;">
+      <div align="center" style="padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;">
+        You can use a single image for multiple screens, and it will be reused without consuming additional memory: do not duplicate and rename the same image for different screens
+      </div>
+    </td>
+</table></blockquote>
+</div>
+</details>
+<details>
+<summary><b>Theme configs</b> — <a href="https://innioasis.app/firmware.html?model=Y1&amp;software=better-y-y1">better-Y</a> settings saved inside a theme</summary>
+<div>
+<p></p>
+<ul><li>You can save your current settings to the <code>better-Y.json</code> file, which will appear in the selected theme&#x27;s folder and will be loaded when you switch themes.</li><li>To do this, press and hold the top button on the desired theme and select Save config. A theme with a saved config will be marked with the <a href="https://innioasis.app/firmware.html?model=Y1&amp;software=better-y-y1">better-Y</a> icon.</li><li>The following settings are saved:<ul><li>Now Playing: style (except for &quot;tilt the cover&quot;).</li><li>Menu: style.</li><li>Status bar: style and text color.</li><li>Screensaver: style (except for &quot;brightness&quot;).</li><li>Key tone: sound.</li></ul></li></ul>
+</div>
+</details>
+<details>
+<summary><b>Rockbox support</b> — a previously hidden menu item has been added that allows you to switch between <a href="https://innioasis.app/firmware.html?model=Y1&amp;software=better-y-y1">better-Y</a> and rockbox-y1 v0.6+</summary>
+<div>
+<p></p>
+<table border="0" style="border-collapse: collapse; border: none;">
+  <tr style="border: none; background: transparent; vertical-align: top;">
+    <!-- Первая колонка -->
+    <td width="400" align="center" valign="top" style="border: none; padding: 0 15px 0 0; width: 1px;">
+      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/1.2.0/rockbox_switch.png" alt="Rockbox switch" width="373" style="display: block; max-width: none; margin: 0 auto;">
+      <div align="center" style="padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;">
+        It is located in the Settings and supports custom themes
+      </div>
+    </td>
+</table>
+</div>
+</details>
+<details>
+<summary><b>A proper cache system</b> — no more text and images blinking, system works faster</summary>
+<div>
+<p></p>
+<table border="0" style="border-collapse: collapse; border: none;">
+  <tr style="border: none; background: transparent; vertical-align: top;">
+    <!-- Первая колонка -->
+    <td width="400" align="center" valign="top" style="border: none; padding: 0 15px 0 0; width: 1px;">
+      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/cache_1.png" alt="better-Y menu with the Cache library dialog open" width="373" style="display: block; max-width: none; margin: 0 auto;">
+      <div align="center" style="padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;">
+        The cache builds itself as you use the player, and "Cache library" button does the whole library in one go
+      </div>
+    </td>
+    <!-- Вторая колонка -->
+    <td width="400" align="center" valign="top" style="border: none; padding: 0 0 0 15px; width: 1px;">
+      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/cache_2.png" alt="Clear cache dialog with the size of every category" width="373" style="display: block; max-width: none; margin: 0 auto;">
+      <div align="center" style="padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;">
+        It costs roughly 4 MB per 1000 songs. It may be larger even with the same number of songs, depending on the number of albums
+      </div>
+    </td>
+  </tr>
+</table>
+</div>
+</details>
+<details>
+<summary><b>Existing song navigation logic changes</b></summary>
+<div>
+<p></p>
+<p>The track-switching functionality, repeat and shuffle behavior have been updated. <br> Also, selecting a currently playing song from the list no longer starts it from the beginning</p>
+</div>
+</details>
+<p>&#9679;&ensp;<b>Based on 3.1.2 firmware</b> — AirPods fix included</p>
+<p>&#9679;&ensp;<b>.opus, .ogg/oga and .m4b support</b> — chapters of .m4b are not supported yet</p>
+<p>&#9679;&ensp;<b>Scroll and overall optimizations</b> — every menu is faster and more responsive, the library scans quicker</p>
+<p>&#9679;&ensp;<b>Double press of the play button opens "Now Playing"</b> — from everywhere</p>
+<p>&#9679;&ensp;<b>"Update library"</b> — re-reads metadata and cover art for songs already in the library if you have changed it</p>
+<p>&#9679;&ensp;<b>Scroll wheel is silent while the screen is off</b> — the player no longer clicks in a pocket when Key lock is off</p>
+<p>&#9679;&ensp;<b>Force reboot</b> — press and hold the top + bottom buttons</p>
+<p>&#9679;&ensp;<b>Improved support for text encodings</b> — for Cyrillic, Greek, Hebrew and Thai</p>
+<p>&#9679;&ensp;<b>Russian now supports fonts from custom themes</b></p>
+<p>&#9679;&ensp;<b>And A LOT fixes and corrections</b></p>
 <h3 id="metadata">Metadata</h3>
 <details>
 <summary>⚙️ <b>Track numbers from metadata</b> — inside albums</summary>
@@ -101,13 +400,6 @@ Indie Rock/Acoustic</code></pre>
 </details>
 <p>&#9679;&ensp;⚙️ <b>Song titles from metadata</b> — instead of file names</p>
 <details>
-<summary><b>Album artist metadata tag support</b></summary>
-<div>
-<p></p>
-<p>Shown under the album names. If empty — the Artist tag is used instead.</p>
-</div>
-</details>
-<details>
 <summary><b>External covers support</b> — <code>cover.*</code> and <code>folder.*</code></summary>
 <div>
 <p></p>
@@ -142,6 +434,8 @@ Indie Rock/Acoustic</code></pre>
 </table>
 </div>
 </details>
+<p>&#9679;&ensp;<b>Album Artist metadata tag support</b> — with the Album Artists section in Music</p>
+<p>&#9679;&ensp;<b>Embedded lyrics support</b> — priority: <code>.lrc</code> > embedded lyrics</p>
 <h3 id="now-playing">Now Playing</h3>
 <details>
 <summary>⚙️ <b>Interactive buttons</b> — Like, Shuffle, Repeat, Lyrics, AB Loop, Queue; Bookmark, Playback speed, Sleep timer</summary>
@@ -208,62 +502,46 @@ Indie Rock/Acoustic</code></pre>
 </div>
 </details>
 <details>
-<summary>⚙️ <b>A clean Now Playing screen</b> — hide artists and move them into the title</summary>
+<summary>⚙️ <b>Customizable Now Playing screen</b> — сhange the appearance of the player on a live preview</summary>
 <div>
 <p></p>
-<p>Two separate options: &quot;Show only the first artist&quot; and &quot;Move hidden artists to the title&quot; (the latter can be enabled only when the former is).</p>
+<ul><li>Left and right buttons switch the category, the scroll wheel picks the value, exit to save.</li></ul>
+<p><img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/1.2.0/now_playing_style.png" alt="Now Playing style live preview"></p>
+</div>
+</details>
+<details>
+<summary>⚙️ <b>Show only the first artist</b> — hides everything after the first comma in the artist tag, leaving only the first artist</summary>
+<div>
+<p></p>
+<p>This setting has a sub-option: ⚙️ <strong>Move hidden artists to the title</strong>. It&#x27;s available only when the main setting is turned on.<br></p>
+<br>
+For example:
 <pre><code>Tree, Shelf Nunny, Lena Kuhn — People</code></pre>
-<p>with &quot;Move hidden artists&quot; <strong>Off</strong> becomes</p>
+<p>with Move hidden artists <strong>Off</strong> becomes:</p>
 <pre><code>Tree — People</code></pre>
-<p>with &quot;Move hidden artists&quot; <strong>On</strong> becomes</p>
+<p>with Move hidden artists <strong>On</strong> becomes:</p>
 <pre><code>Tree — People (feat. Shelf Nunny, Lena Kuhn)</code></pre>
 <p>Very convenient: that way you can have separated artists in the Artists tab and a clean Now Playing screen at the same time, without compromises and without editing metadata.</p>
 </div>
 </details>
 <details>
-<summary>⚙️ <b>Option to change text and lyrics color</b> — Light / Dark / Theme color</summary>
+<summary>⚙️ <b>Show Album Artists instead of Artists</b> — the artist line shows the album artist instead of the song's own artists</summary>
 <div>
 <p></p>
-<table border="0" style="border-collapse: collapse; border: none; margin: 0; width: auto;">
-  <!-- ВЕРХНИЙ РЯД: ДВЕ КАРТИНКИ -->
-  <tr style="border: none; background: transparent; vertical-align: top;">
-    <!-- Первая колонка (без отступа слева) -->
-    <td width="400" align="center" valign="top" style="border: none; padding: 0 15px 0 0; width: 1px;">
-      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/color_change_1.png" alt="Icons and text color changed to `Light`" width="373" style="display: block; max-width: none; margin: 0;">
-      <div align="center" style="padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;">
-        Icons and text color changed to `Light`
-      </div>
-    </td>
-    <!-- Вторая колонка -->
-    <td width="400" align="center" valign="top" style="border: none; padding: 0 0 0 15px; width: 1px;">
-      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/color_change_2.png" alt="Icons and text color changed to `Theme color`" width="373" style="display: block; max-width: none; margin: 0;">
-      <div align="center" style="padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;">
-        Icons and text color changed to `Theme color`
-      </div>
-    </td>
-  </tr>
-  <!-- ОТСТУП МЕЖДУ РЯДАМИ -->
-  <tr style="border: none; background: transparent; height: 20px;">
-    <td colspan="2" valign="top" style="border: none; padding: 0;"></td>
-  </tr>
-  <!-- НИЖНИЙ РЯД: ТРЕТЬЯ КАРТИНКА ПО ЦЕНТРУ ПЕРВЫХ ДВУХ -->
-  <tr style="border: none; background: transparent; vertical-align: top;">
-    <td colspan="2" align="center" valign="top" style="border: none; padding: 0; text-align: center;">
-      <div style="display: inline-block; text-align: center;">
-        <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/color_change_3.png" alt="Lyrics color changed to `Theme color`" width="373" style="display: block; max-width: none; margin: 0 auto;">
-        <div align="center" style="padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;">
-          Lyrics color changed to `Theme color`
-        </div>
-      </div>
-    </td>
-  </tr>
-</table>
+<ul><li>It works as an alternative to ⚙️ <strong>Show only the first artist</strong>: turning one on turns the other off.</li><li>This setting has the following sub-options, available only when the main setting is turned on:<ul><li>⚙️ <strong>Replace &quot;Various Artists&quot; with an artist</strong> — on a compilation, shows the song&#x27;s first artist</li><li>⚙️ <strong>Move featured artists to the title</strong> — moves the artists hidden by &quot;Show Album Artists instead of Artists&quot; into the song title, after a &quot;feat.&quot;</li></ul></li></ul>
 </div>
 </details>
 <p>&#9679;&ensp;⚙️ <b>Top button hold to open Lyrics / Queue / Bookmark / AB Loop</b></p>
 <p>&#9679;&ensp;⚙️ <b>Long artists/albums/titles scroll</b></p>
 <p>&#9679;&ensp;<b>Lyrics fix</b> — long lines no longer extend beyond the edges of the screen</p>
 <h3 id="menu">Menu</h3>
+<details>
+<summary>⚙️ <b>Smooth scroll animations</b></summary>
+<div>
+<p></p>
+<ul><li>The selection bar slides from row to row instead of jumping, with a soft start and stop.</li><li>At the edge of a list the selection bounces back a little instead of stopping dead.</li></ul>
+</div>
+</details>
 <details>
 <summary>⚙️ <b>Alphabetical scroll</b></summary>
 <div>
@@ -314,41 +592,27 @@ Indie Rock/Acoustic</code></pre>
 </div>
 </details>
 <details>
-<summary>⚙️ <b>Main menu and Settings margins fixes</b></summary>
+<summary>⚙️ <b>Customizable menu</b> — сhange the appearance of the menu on a live preview, hide the rows you do not use</summary>
 <div>
 <p></p>
-<table border="0" style="border-collapse: collapse; border: none; width: max-content;">
-  <!-- Первая строка: Картинки и их отдельные подписи -->
-  <tr style="border: none; background: transparent; vertical-align: top;">
-        <!-- Первая колонка -->
-    <td width="400" align="center" valign="top" style="border: none; padding: 0 15px 0 0; width: 1px;">
-      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/fixed_margins_1.png" alt="Main menu with the fixed margins" width="373" style="display: block; max-width: none; margin: 0 auto;">
-      <div align="center" style="padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;">
-        On, fixed margins
-      </div>
-    </td>
-    <!-- Вторая колонка -->
-    <td width="400" align="center" valign="top" style="border: none; padding: 0 0 0 15px; width: 1px;">
-      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/fixed_margins_2.png" alt="Main menu with the stock margins" width="373" style="display: block; max-width: none; margin: 0 auto;">
-      <div align="center" style="padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;">
-        Off, stock margins
-      </div>
-    </td>
-  </tr>
-  <!-- Вторая строка: Общий текст по центру -->
-  <tr style="border: none; background: transparent;">
-    <td colspan="2" align="center" valign="top" style="border: none; padding-top: 20px; text-align: center; font-size: 15px; line-height: 1.5;">
-      Worth turning off with themes whose backgrounds are drawn for stock margins — bundled Melody Munchkin, for example.
-    </td>
-  </tr>
-</table>
+<ul><li>Left and right buttons switch the category, the scroll wheel picks the value, exit to save.</li></ul>
+<p><img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/1.2.0/menu_style.png" alt="Menu style live preview"></p>
+<blockquote><p>[!TIP] <code>Margins: Default</code> is worth turning on with themes whose backgrounds are drawn for stock margins — bundled Melody Munchkin, for example.</p></blockquote>
 </div>
 </details>
 <details>
 <summary>⚙️ <b>Release year in album names</b></summary>
 <div>
 <p></p>
-<img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/cover_set_1.png" alt="Album list with the release year in every album name" width="373">
+<img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/release_years.png" alt="Album list with the release year in every album name" width="373">
+</div>
+</details>
+<details>
+<summary><b>Playlists as a grid of covers</b></summary>
+<div>
+<p></p>
+<ul><li>Switch the view between List and Grid in the context menu.</li><li>The cover for the playlist will automatically be set based on the first song you add. To manually set a cover:<ul><li>Photos → Select an image → Set as → Playlist cover </li><li>Open a playlist → Select a song with the cover you want → Set as playlist cover</li></ul></li><li>To reset the cover art, select a playlist and choose &quot;Reset cover&quot;.</li><li>The covers are kept on the SD card and survive a firmware update.</li></ul>
+<p><img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/1.2.0/playlists_grid.png" alt="Playlists grid"></p>
 </div>
 </details>
 <details>
@@ -427,20 +691,7 @@ Indie Rock/Acoustic</code></pre>
 </div>
 </details>
 <details>
-<summary><b>Library has been moved to its own section in E-books</b></summary>
-<div>
-<p></p>
-<table border="0" style="border-collapse: collapse; border: none; width: max-content;">
-  <tr style="border: none; background: transparent; vertical-align: top;">
-        <!-- Первая колонка -->
-    <td width="400" align="center" valign="top" style="border: none; padding: 0 15px 0 0; width: 1px;">
-      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/ebook_library.png" alt="E-books section with Continue reading, Local files and Library" width="373" style="display: block; max-width: none; margin: 0 auto;">
-    </td>
-</table>
-</div>
-</details>
-<details>
-<summary><b>Manual album thumbnail selection</b></summary>
+<summary><b>Manual album cover selection</b></summary>
 <div>
 <p></p>
 <table border="0" style="border-collapse: collapse; border: none; margin: 0; width: auto;">
@@ -483,166 +734,37 @@ Indie Rock/Acoustic</code></pre>
     </td>
   </tr>
 </table>
+<blockquote><p>[!TIP] You can do the same thing in Cover Flow. The album covers set in one section will also appear in the other.</p></blockquote>
+</div>
+</details>
+<details>
+<summary><b>Library has been moved to its own section in E-books</b></summary>
+<div>
+<p></p>
+<table border="0" style="border-collapse: collapse; border: none; width: max-content;">
+  <tr style="border: none; background: transparent; vertical-align: top;">
+        <!-- Первая колонка -->
+    <td width="400" align="center" valign="top" style="border: none; padding: 0 15px 0 0; width: 1px;">
+      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/ebook_library.png" alt="E-books section with Continue reading, Local files and Library" width="373" style="display: block; max-width: none; margin: 0 auto;">
+    </td>
+</table>
 </div>
 </details>
 <p>&#9679;&ensp;<b>Optimized album cover previews</b> — no more crashes, no need to resize covers manually</p>
+<p>&#9679;&ensp;<b>Big libraries support</b> — tested on 25,000 songs</p>
 <p>&#9679;&ensp;<b>"Open album", "Open artist", "Open source" buttons in context menu</b></p>
 <p>&#9679;&ensp;<b>"Sort by Date added"</b> — for songs within playlists</p>
 <p>&#9679;&ensp;<b>"Sort by Release year"</b> — for albums</p>
 <p>&#9679;&ensp;<b>Reboot button</b></p>
 <p>&#9679;&ensp;<b>/Music/ and /Videos/ are opened by default in Folders</b> — instead of the SD card root</p>
 <p>&#9679;&ensp;<b>Genres and Search menu rework</b> — revised to reflect the changes and align with the other sections</p>
-<h3 id="system">System</h3>
-<details>
-<summary>⚙️ <b>Favorites system</b></summary>
-<div>
-<p></p>
-<table border="0" style="border-collapse: collapse; border: none; width: max-content;">
-  <!-- Первая строка: Картинки и их отдельные подписи -->
-  <tr style="border: none; background: transparent; vertical-align: top;">
-        <!-- Первая колонка -->
-    <td width="400" align="center" valign="top" style="border: none; padding: 0 15px 0 0; width: 1px;">
-      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/favorites_1.png" alt="Now Playing with the song added to Favorites" width="373" style="display: block; max-width: none; margin: 0 auto;">
-      <div align="center" style="padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;">
-        You can add and remove songs from your favorites by tapping the heart icon in Now Playing
-      </div>
-    </td>
-    <!-- Вторая колонка -->
-    <td width="400" align="center" valign="top" style="border: none; padding: 0 0 0 15px; width: 1px;">
-      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/favorites_2.png" alt="Context menu with the Add to Favorites item" width="373" style="display: block; max-width: none; margin: 0 auto;">
-      <div align="center" style="padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;">
-        Alternatively, you can add songs to the "Favorites" playlist just as you would to any other playlist; the likes will be added or removed automatically
-      </div>
-    </td>
-  </tr>
-  <!-- Вторая строка: Общий текст по центру -->
-  <tr style="border: none; background: transparent;">
-    <td colspan="2" align="center" valign="top" style="border: none; padding-top: 20px; text-align: center; font-size: 15px; line-height: 1.5;">
-      When you turn off this setting, the playlist and the likes you've given aren't deleted - they're simply hidden
-    </td>
-  </tr>
-</table>
-</div>
-</details>
-<details>
-<summary>⚙️ <b>After deleting a song also delete the folder it was stored in</b> — only if it is empty</summary>
-<div>
-<p></p>
-<p>When songs or albums are deleted, the folders that held them are deleted as well, if they are left empty.</p>
-<p>A folder holding nothing but external covers (<code>cover.*</code> and <code>folder.*</code>), lyrics (<code>*.lrc</code>) and empty folders counts as empty and goes too.</p>
-<p>This does not apply to the Folders section, where deleting works as usual.</p>
-</div>
-</details>
-<details>
-<summary>⚙️ <b>Better keyboard and typing</b> — case switch, caps lock, three layouts</summary>
-<div>
-<p></p>
-<table border="0" style="border-collapse: collapse; border: none; width: max-content;">
-  <!-- Первая строка: Картинки и их отдельные подписи -->
-  <tr style="border: none; background: transparent; vertical-align: top;">
-        <!-- Первая колонка -->
-    <td width="400" align="center" valign="top" style="border: none; padding: 0 15px 0 0; width: 1px;">
-      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/keyboard_1.png" alt="On-screen keyboard on the Latin layout, its EN badge shown" width="373" style="display: block; max-width: none; margin: 0 auto;">
-    </td>
-    <!-- Вторая колонка -->
-    <td width="400" align="center" valign="top" style="border: none; padding: 0 0 0 15px; width: 1px;">
-      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/keyboard_2.png" alt="On-screen keyboard on the punctuation and digits layout" width="373" style="display: block; max-width: none; margin: 0 auto;">
-    </td>
-</table>
-<br>
-<ul><li>Top button hold — change the keyboard layout</li><li>Play button press — switch between uppercase/lowercase letters</li><li>Play button hold — CapsLock</li></ul>
-</div>
-</details>
-<details>
-<summary><b>⚙️ Data backup</b> — settings, likes, playlists, bookmarks and reading progress</summary>
-<div>
-<p></p>
-<p>Updating the firmware with an updater wipes the app data, but not the SD card. &quot;Data backup&quot; saves your data to <code>/better-Y/backup/</code> on the SD card and loads it back.</p>
-<p>Along with the <a href="https://innioasis.app/firmware.html?model=Y1&amp;software=better-y-y1">better-Y</a> settings, the archive keeps the theme, the stock settings, the library with playlists, bookmarks and audiobook progress. Bluetooth devices can&#x27;t be saved.</p>
-<p>The five newest archives are kept. After loading one the player restarts.</p>
-</div>
-</details>
-<p>&#9679;&ensp;⚙️ <b>Disable auto screen lock while reading lyrics and books</b></p>
-<details>
-<summary><b>Play queue implementation</b></summary>
-<div>
-<p></p>
-<table border="0" style="border-collapse: collapse; border: none;">
-  <tr style="border: none; background: transparent; vertical-align: top;">
-    <!-- Первая колонка -->
-    <td width="400" align="center" valign="top" style="border: none; padding: 0 15px 0 0; width: 1px;">
-      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/queue_1.png" alt="Queue screen listing what plays next" width="373" style="display: block; max-width: none; margin: 0 auto;">
-      <div align="center" style="padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;">
-        Depending on your settings, you can open the queue by pressing the top button in "Now Playing" screen or by using the corresponding interactive button
-      </div>
-    </td>
-    <!-- Вторая колонка -->
-    <td width="400" align="center" valign="top" style="border: none; padding: 0 0 0 15px; width: 1px;">
-      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/queue_2.png" alt="Context menu with the Add to queue item" width="373" style="display: block; max-width: none; margin: 0 auto;">
-      <div align="center" style="padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;">
-        You can add a song to the queue using the 'Add to Queue' button in the context menu, which appears almost everywhere. A queued track slots in right after the current song
-      </div>
-    </td>
-  </tr>
-</table>
-</div>
-</details>
-<details>
-<summary><b>Extended themes support</b> — themes work as usual, plus screens that were previously hardcoded now use the theme designs and everything new adapts to them</b></summary>
-<div>
-<p></p>
-<p><img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/themes_support.png" alt="Queue screen with custom themes"></p>
-</div>
-</details>
-<details>
-<summary><b>A proper cache system</b> — no more text and images blinking, system works faster</summary>
-<div>
-<p></p>
-<table border="0" style="border-collapse: collapse; border: none;">
-  <tr style="border: none; background: transparent; vertical-align: top;">
-    <!-- Первая колонка -->
-    <td width="400" align="center" valign="top" style="border: none; padding: 0 15px 0 0; width: 1px;">
-      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/cache_1.png" alt="better-Y menu with the Cache library dialog open" width="373" style="display: block; max-width: none; margin: 0 auto;">
-      <div align="center" style="padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;">
-        The cache builds itself as you use the player, and "Cache library" button does the whole library in one go
-      </div>
-    </td>
-    <!-- Вторая колонка -->
-    <td width="400" align="center" valign="top" style="border: none; padding: 0 0 0 15px; width: 1px;">
-      <img src="https://raw.githubusercontent.com/Leska1337/better-Y/HEAD/screenshots/cache_2.png" alt="Clear cache dialog with the size of every category" width="373" style="display: block; max-width: none; margin: 0 auto;">
-      <div align="center" style="padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;">
-        It costs roughly 4 MB per 1000 songs. It may be larger even with the same number of songs, depending on the number of albums
-      </div>
-    </td>
-  </tr>
-</table>
-</div>
-</details>
-<details>
-<summary><b>Existing song navigation logic changes</b></summary>
-<div>
-<p></p>
-<p>The track-switching functionality, repeat and shuffle behavior have been updated. <br> Also, selecting a currently playing song from the list no longer starts it from the beginning</p>
-</div>
-</details>
-<p>&#9679;&ensp;<b>Based on 3.1.2 firmware</b> — AirPods fix included</p>
-<p>&#9679;&ensp;<b>Scroll and overall optimizations</b> — every menu is faster and more responsive, the library scans quicker</p>
-<p>&#9679;&ensp;<b>Double press of the play button opens "Now Playing"</b> — from everywhere</p>
-<p>&#9679;&ensp;<b>"Update library"</b> — re-reads metadata and cover art for songs already in the library if you have changed it</p>
-<p>&#9679;&ensp;<b>Scroll wheel is silent while the screen is off</b> — the player no longer clicks in a pocket when Key lock is off</p>
-<p>&#9679;&ensp;<b>Force reboot</b> — press and hold the top + bottom buttons</p>
-<p>&#9679;&ensp;<b>"File extensions" setting fix</b> — folder names are no longer erased after a dot</p>
-<p>&#9679;&ensp;<b>UI, translations and text fixes</b></p>
-<p>&#9679;&ensp;<b>Improved support for text encodings</b> — for Cyrillic, Greek, Hebrew and Thai</p>
-<p>&#9679;&ensp;<b>Russian now supports fonts from custom themes</b></p>
-<p>&#9679;&ensp;<b>And a lot of other minor fixes and corrections</b></p>
 <hr>
 <h2 id="before-you-install">Before you install</h2>
-<ul><li><strong>Innioasis Y1, Type A only</strong> <br></li><li><strong>If you have used any other custom firmware, a clean install is recommended</strong></li></ul>
+<ul><li><strong>Innioasis Y1, Type A and Type B only</strong> <br></li><li><strong>If you have used any other custom firmware, a clean install is recommended</strong></li><li><strong>You can try installing <a href="https://innioasis.app/firmware.html?model=Y1&amp;software=better-y-y1">better-Y</a> 1.2.1+ APK on the Y2 if you know how to do it. The scroll wheel and navigation should work but I&#x27;m not sure about everything else - I&#x27;d appreciate some feedback.</strong></li></ul>
 <h2 id="install">Install</h2>
-<ul><li><strong>Options A, B and C (without step 4) write the whole firmware, <code>usrdata</code> included</strong>: settings, playlists, likes, reading progress, bookmarks will be lost. Your files on the SD card are untouched.</li><li>If you have stock 3.0.7 or 3.1.2 firmware installed (anything lower wasn&#x27;t tested) and want to keep your <code>usrdata</code> - use Option C with step 4.</li></ul>
+<ul><li><strong>Options A (without the &quot;Keep my settings&quot; checkbox during install), B and C (without step 4) write the whole firmware, <code>usrdata</code> included</strong>: settings, playlists, likes, reading progress, bookmarks will be lost. Your files on the SD card are untouched.</li><li>If you have stock 3.0.7 or 3.1.2 firmware installed (anything lower wasn&#x27;t tested) and want to keep your <code>usrdata</code> - use Option A with &quot;Keep my settings&quot; box checked or Option C with step 4.</li></ul>
 <h3 id="option-a--updater-cehttpsinnioasisapp-by-ryan-specter">Option A — <a href="https://innioasis.app/">Updater CE</a> by Ryan Specter</h3>
-<p>Install Updater CE, then select <a href="https://innioasis.app/firmware.html?model=Y1&amp;software=better-y-y1">better-Y</a> from the Software drop down menu and select &quot;Install/Restore&quot; to be guided through the install process.</p>
+<p>Install Updater CE, then select <a href="https://innioasis.app/firmware.html?model=Y1&amp;software=better-y-y1">better-Y</a> from the Software drop down menu and select &quot;Install&quot; to be guided through the install process. If you have stock firmware v3.0.7 or v3.1.2 installed, check the &quot;Keep my settings&quot; box during installation.</p>
 <h3 id="option-b--official-innioasis-updaterhttpswwwredditcomrinnioasiscomments1v9vsvjcommentp0nfp8gutmsourceshareutmmediumweb3xutmnameweb3xcssutmterm1utmcontentsharebutton-romzip">Option B — <a href="https://www.reddit.com/r/innioasis/comments/1v9vsvj/comment/p0nfp8g/?utm_source=share&amp;utm_medium=web3x&amp;utm_name=web3xcss&amp;utm_term=1&amp;utm_content=share_button/" target="_blank" rel="noopener noreferrer">Official Innioasis Updater</a> (<code>rom.zip</code>)</h3>
 <p>Download <code>rom.zip</code> from the Releases page, open the updater, press &quot;Choose Package&quot;, choose the archive, press &quot;Start Flash&quot; and follow instructions on screen.</p>
 <blockquote><p>[!NOTE] If you&#x27;ve ever flashed a ROM using the Official Innioasis Updater, make sure there isn&#x27;t a <code>.rom_extracted</code> folder next to the <code>rom.zip</code> file. Otherwise, the old files from that folder will be flashed instead of the new ones from <code>rom.zip</code>.</p></blockquote>
@@ -650,20 +772,22 @@ Indie Rock/Acoustic</code></pre>
 <ol><li>Download <code>rom.zip</code> from the Releases page, extract it</li><li>Open the SP Flash Tool, press &quot;choose&quot; and locate Scatter-loading File (<code>MT6572_Android_scatter.txt</code>)</li><li>Make sure that &quot;Download Only&quot; is set</li><li>(Optional, if you already have stock 3.0.7 or 3.1.2 installed) Uncheck everything except for ANDROID (<code>system.img</code>)</li><li>Disconnect the player from the PC (if it&#x27;s connected), then turn it off</li><li>Press Download</li><li>Connect the player to the PC and wait for the installation to complete</li></ol>
 <h2 id="update">Update</h2>
 <blockquote><p>[!NOTE] To move to a newer <a href="https://innioasis.app/firmware.html?model=Y1&amp;software=better-y-y1">better-Y</a> version with all of your settings, playlists, likes, reading progress and bookmarks, use one of the two options below.</p></blockquote>
-<h3 id="option-1--updater-ce--official-innioasis-updater--sp-flash-tool">Option 1 — Updater CE / Official Innioasis Updater / SP Flash Tool</h3>
+<h3 id="option-1--updater-ce">Option 1 — Updater CE</h3>
+<p>Go to <a href="#install">Install</a> and follow the steps in Option A, and be sure to check the &quot;Keep my settings&quot; box during installation.</p>
+<h3 id="option-2--data-backup">Option 2 — Data backup</h3>
 <ul><li>Available starting with version 1.1.0.</li></ul>
 <ol><li>Before installing a new version, use the <code>Data backup</code> button in the <a href="https://innioasis.app/firmware.html?model=Y1&amp;software=better-y-y1">better-Y</a> menu to save your data</li><li>Install a new version using any option you prefer from the <a href="#install">Install section</a></li><li>After a successful installation, use this same button to restore your settings from the saved backup</li></ol>
-<h3 id="option-2--adb-install-better-y312versionapk">Option 2 — adb install (<code>better-Y_3.1.2_&lt;version&gt;.apk</code>)</h3>
+<h3 id="option-3--adb-install-better-y312versionapk">Option 3 — adb install (<code>better-Y_3.1.2_&lt;version&gt;.apk</code>)</h3>
 <ol><li>Download <a href="https://developer.android.com/tools/releases/platform-tools" target="_blank" rel="noopener noreferrer">platform-tools</a> and extract the files to a folder</li><li>Place <code>better-Y_3.1.2_&lt;version&gt;.apk</code> in that same folder</li><li>Connect the player to your PC and open a terminal in that folder</li><li>Run the following command:</li></ol>
 <pre><code>adb install -r better-Y_3.1.2_&lt;version&gt;.apk &amp;&amp; adb reboot</code></pre>
 <p>If you&#x27;re using PowerShell, use this one instead:</p>
 <pre><code>./adb install -r better-Y_3.1.2_&lt;version&gt;.apk; ./adb reboot</code></pre>
-<h3 id="option-3--sp-flash-tool-systemimg-only">Option 3 — SP Flash Tool (<code>system.img</code> only)</h3>
+<h3 id="option-4--sp-flash-tool-systemimg-only">Option 4 — SP Flash Tool (<code>system.img</code> only)</h3>
 <p>Go to <a href="#install">Install</a> and follow all of the Option C steps (including 4).</p>
-<blockquote><p>[!WARNING] If you have ever updated with Option 2, switching to Option 3 <strong>deletes your user data</strong> - your settings, playlists, likes, reading progress and bookmarks are lost. Your files on the SD card are untouched.</p>
-<p>Going the other way is OK: after updating with Option 3 you may keep updating with Option 2.</p></blockquote>
+<blockquote><p>[!WARNING] If you have ever updated with Option 3, switching to Option 4 <strong>deletes your user data</strong> - your settings, playlists, likes, reading progress and bookmarks are lost. Your files on the SD card are untouched.</p>
+<p>Going the other way is OK: after updating with Option 4 you may keep updating with Option 3.</p></blockquote>
 <h2 id="reporting-a-bug">Reporting a bug</h2>
-<ul><li>After the bug occurs, open &quot;<a href="https://innioasis.app/firmware.html?model=Y1&amp;software=better-y-y1">better-Y</a>&quot; → [Tools] → &quot;Save diagnostic log&quot;. Create an issue, describe the bug and attach the log file. If possible, include the steps to reproduce it. </li></ul>
+<ul><li>After a bug occurs, open &quot;<a href="https://innioasis.app/firmware.html?model=Y1&amp;software=better-y-y1">better-Y</a>&quot; → [Tools] → &quot;Save diagnostic log&quot;. Create an issue, describe the bug and attach the log file. If possible, include the steps to reproduce it. </li></ul>
 <h2 id="building-it-yourself">Building it yourself</h2>
 <h3 id="step-1--collect-the-inputs">Step 1 — collect the inputs</h3>
 <ul><li><code>com.innioasis.y1_3.1.2.apk</code> from your own device or from stock 3.1.2 firmware (<code>/system/app/</code>) —<p>MD5 <code>C342B4A8DEAEF2700FE8EBBB2C299F5C</code>, 58 997 249 bytes;</p></li><li><strong>apktool 2.11.1</strong> exactly — a unified diff only applies to an identically decompiled tree;</li><li>a JDK, plus <code>zipalign</code> and <code>apksigner</code> from any Android build-tools;</li><li>the AOSP platform testkey <code>platform.pk8</code> and <code>platform.x509.pem</code>, into <code>build/keys/</code>. </li><li><a href="https://innioasis.app/release_notes.html?author=y1-community&amp;project=y1-stock-rom&amp;version=Latest-3.1.2&amp;software=original-y1">the stock 3.1.2 firmware archive</a>, in <code>ROM/</code> under exactly this name:<p><code>y1-community_y1-stock-rom_Latest-3.1.2.zip</code> — the same one Updater  CE installs as clean firmware;</p></li><li>a Linux userland for the image work — <code>python3</code>, <code>simg2img</code>, <code>debugfs</code> and <code>e2fsck</code>. On Windows,<p>WSL covers it.</p></li></ul>
@@ -688,6 +812,7 @@ Indie Rock/Acoustic</code></pre>
 <h2 id="license">License</h2>
 <p><a href="https://innioasis.app/firmware.html?model=Y1&amp;software=better-y-y1">better-Y</a> is released under the <a href="https://github.com/Leska1337/better-Y/blob/HEAD/LICENSE" target="_blank" rel="noopener noreferrer">MIT License</a>, Copyright (c) 2026 <a href="https://innioasis.app/firmware.html?model=Y1&amp;software=better-y-y1">better-Y</a> Team. That license covers <strong>only what was written for this project</strong> — the code and resources added to the launcher, and the build scripts here.</p>
 <p>Everything else keeps its own. The Innioasis Y1 launcher and the firmware it ships with are proprietary software of INNIOASIS; <strong>all rights in that code belong to its authors</strong>, this project only modifies it, and no license of ours applies to any of it. The same goes for the third-party libraries inside the launcher, which carry the licenses of their own authors. <code>LICENSE</code> says in full which part is which. No affiliation with or endorsement by INNIOASIS is claimed.</p>
+<p>The layout of the Cover Flow row follows <a href="https://github.com/ariya/pictureflow" target="_blank" rel="noopener noreferrer">PictureFlow</a> by Ariya Hidayat. Only the layout is taken, not the code.</p>
 <p><strong>The software is provided &quot;as is&quot;, without warranty of any kind.</strong> Installing it means replacing your device&#x27;s system partition, and you do so at your own risk: in no event are the authors liable for any damage, data loss or bricked hardware arising from it.</p></article>
 </main>
 <div id="footer-root"></div><div id="support-toolbar-slot"></div>
