@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Y2Linux 1.0 Beta 9.3.54: fast scrolling you can tune, lists without stray rows, radios that rest - Innioasis Updater</title>
+  <meta name="description" content="Y2Linux 1.0 Beta 9.3.54: fast scrolling you can tune, lists without stray rows, radios that rest Release 1.0.0-beta.9.3.54 , Y2Reborn 1.0.0-beta.9.3.54 , kernel 6.18.56-y">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.54.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Y2Linux 1.0 Beta 9.3.54: fast scrolling you can tune, lists without stray rows, radios that rest - Innioasis Updater">
+  <meta property="og:description" content="Y2Linux 1.0 Beta 9.3.54: fast scrolling you can tune, lists without stray rows, radios that rest Release 1.0.0-beta.9.3.54 , Y2Reborn 1.0.0-beta.9.3.54 , kernel 6.18.56-y">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.54.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Y2Linux 1.0 Beta 9.3.54: fast scrolling you can tune, lists without stray rows, radios that rest - Innioasis Updater">
+  <meta name="twitter:description" content="Y2Linux 1.0 Beta 9.3.54: fast scrolling you can tune, lists without stray rows, radios that rest Release 1.0.0-beta.9.3.54 , Y2Reborn 1.0.0-beta.9.3.54 , kernel 6.18.56-y">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.54.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.54.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Y2Linux 1.0 Beta 9.3.54: fast scrolling you can tune, lists without stray rows, radios that rest</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="y2linux-10-beta-9354-fast-scrolling-you-can-tune-lists-without-stray-rows-radios-that-rest">Y2Linux 1.0 Beta 9.3.54: fast scrolling you can tune, lists without stray rows, radios that rest</h1>
+<p>Release <code>1.0.0-beta.9.3.54</code>, Y2Reborn <code>1.0.0-beta.9.3.54</code>, kernel <code>6.18.56-y2linux-1.0.0-beta.9.3.54</code>, update sequence 21200, root <code>2026.08-platform-v1.330</code>. GitHub release <code>baseline-307</code> (build 307). Previous release: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.53.md">Beta 9.3.53</a>.</p>
+<p>This report is written for people who use the player. A short technical appendix is at the end.</p>
+<h2 id="in-one-paragraph">In one paragraph</h2>
+<p>Fast scrolling, the way a quick spin through a long list jumps from letter to letter, now has settings of its own: how fast you have to spin before the letters come, how long they stay after you stop, and whether Albums and Cover Flow jump by letter at all. People spin the wheel very differently, so the player no longer guesses one speed for everyone. Lists also no longer show a stray row over the title or the status bar with Smooth Scrolling off, and the player rests Wi-Fi and an unused Bluetooth radio while the screen is off, to save battery.</p>
+<h2 id="what-changed">What changed</h2>
+<ul><li><strong>Fast Scrolling settings</strong> (Settings → Buttons &amp; Wheel → Fast Scrolling;<p><a href="https://github.com/SchulzCode/Y2Reborn/issues/256" target="_blank" rel="noopener noreferrer">Y2Reborn #256</a>, <a href="https://github.com/SchulzCode/Y2Reborn/issues/171" target="_blank" rel="noopener noreferrer">#171</a>): - <strong>Letters Start</strong>, a slider from Easiest to Hardest: how quick and how long a spin has to be before Songs, Artists, Albums and Folders jump by letter. Easier brings the letters with a gentle spin; Harder needs a quick, long one, so a fast turn still moves row by row. Normal is exactly how it was before. - <strong>Letters Stay</strong>, a slider from 0.5 to 2.0 seconds (0.7 s as before): how long the letter stays after the last step. While it shows, each step goes to the next or the previous letter, so a longer time gives you more room to turn back when you went past the letter you wanted. - <strong>Letters in Album Views</strong>, a switch (on as before): off, Albums and Cover Flow never jump by letter, and a fast spin moves at most two albums at a time, so you can browse by the covers. - Select on a slider, turn the wheel (the change works at once), Select again to keep it. Holding Select on a setting explains it and puts it back to how it came.</p></li><li><strong>No stray rows with Smooth Scrolling off</strong><p>(<a href="https://github.com/SchulzCode/Y2Reborn/issues/248" target="_blank" rel="noopener noreferrer">Y2Reborn #248</a>): a list draws one extra row above and below so it can slide in. With Smooth Scrolling off those rows were never hidden and showed over the title and the status bar, in Reborn&#x27;s look and in skins. They stay hidden now.</p></li><li><strong>Radios that rest while the screen is off</strong>: during music from the player&#x27;s own storage with the screen off,<p>Wi-Fi turns off after a few minutes (an internet radio station keeps it, and a station started in the dark brings it back). Last.fm scrobbles wait and are sent later; Now Playing isn&#x27;t sent meanwhile. A Bluetooth radio that is on but not used (nothing connected, music on the headphone jack or the speaker) turns off after 10 minutes with the screen off on battery, and comes back when the screen turns on; your Bluetooth switch stays as you set it. Headphones switched on while it rests connect after you turn the screen on.</p></li><li><strong>Better battery reports</strong>: an error report now says why a dark player was awake, and a player that drains 10 mA<p>or more over three hours of sleep sends one report about it (once per start), so such nights can be found.</p></li></ul>
+<h2 id="how-it-was-tested">How it was tested</h2>
+<ul><li><strong>Tests</strong>: the platform gate and the release image tests passed. New tests: a list with Smooth Scrolling off looks<p>exactly like one without any animation (it fails on the old code); the wheel&#x27;s letter speed for each Letters Start level, including that the hardest level also holds back the fastest row speed; the Fast Scrolling page, its sliders and limits; Letters Stay&#x27;s time; Albums without letters.</p></li><li><strong>On a player</strong>: the release image is installed on the developer&#x27;s player (update Acknowledged, Reborn started).<p>With Smooth Scrolling off, a long list scrolled down and up shows no stray rows. Fast Scrolling was tried with wheel spins of a set speed: at 55 ms per step Normal brings the letters and Hardest keeps rows; at 95 ms per step Easiest brings the letters where Normal keeps rows. The sliders, their limits and the help lines were checked on the screen. Letters in Album Views and the resting radios were tested on the computer only; a night asleep on this release is still owed.</p></li></ul>
+<h2 id="updating">Updating</h2>
+<p>Settings → System → Software Update → <strong>Update Now</strong>. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay; Fast Scrolling starts as it was before. <strong>Restore Previous System</strong> (Settings → System → About, tap Version seven times, then Diagnostics) goes back to the version you had.</p>
+<h2 id="known-issues">Known issues</h2>
+<ul><li>Bluetooth headphones switched on while the screen has been off for more than 10 minutes on battery (with nothing<p>connected) connect only once you turn the screen on.</p></li><li>Everything listed for <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.52.md%23known-issues&amp;anchor=known-issues">Beta 9.3.52</a> still applies.</li></ul>
+<h2 id="technical-appendix">Technical appendix</h2>
+<ul><li>#248: <code>motion::apply</code> skipped <code>Moving::List/Rows/Scroll</code> entirely when <code>smooth_scrolling</code> was off, but lists still<p>draw one row above and below while <code>ui_motion</code> is on. The list now lands at once (<code>motion.reset(key, target)</code>) and the rows outside are still hidden; only <code>Moving::Focus</code> is skipped. Reborn <code>145d689</code>.</p></li><li>Fast Scrolling: <code>reborn_core::FastScroll</code> (<code>letters_start</code> 0–6, <code>letters_stay_ms</code> 500–2000, <code>album_views</code>),<p><code>Effect::SetFastScroll</code>. Letters Start maps to the wheel driver&#x27;s gate (smoothed interval, detents of one rotation): (110 ms, 4), (95, 5), (80, 5), <strong>(70, 6)</strong>, (60, 7), (52, 8), (45, 10); <code>InputManager::set_letter_gate</code> is set per event next to the hold time, and the 4-step needs the gate too. Album views off: <code>Screen::Albums</code> is not lettered and the suggestion is capped at 2. Reborn <code>fb4b75b</code>.</p></li><li>Power plan 2026-12 (<a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fplanning%2FPOWER-PLAN-2026-12.md">plan</a>): Linux <code>1cfb9335</code> (energy.json awake reasons and<p>sleep runs, <code>sleep_failure</code> &quot;sleep drain&quot; trigger, entry-state rows), Reborn <code>32342af</code> (awake.json, Wi-Fi off in dark local playback, Bluetooth <code>IdlePower(false)</code> after 10 dark minutes on battery, crossfade&#x27;s heavy class only around a track change).</p></li><li>Images built from Linux <code>b8f9bc99</code>, Reborn <code>fb4b75b</code>.</li></ul></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

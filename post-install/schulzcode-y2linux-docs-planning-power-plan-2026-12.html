@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Power plan 2026-12: field drain from the error reports - Innioasis Updater</title>
+  <meta name="description" content="Power plan 2026-12: field drain from the error reports Owner question 2026-12-03 users say battery life is worse than stock and request "do all the points now". Entry aud">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-planning-power-plan-2026-12.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Power plan 2026-12: field drain from the error reports - Innioasis Updater">
+  <meta property="og:description" content="Power plan 2026-12: field drain from the error reports Owner question 2026-12-03 users say battery life is worse than stock and request "do all the points now". Entry aud">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-planning-power-plan-2026-12.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Power plan 2026-12: field drain from the error reports - Innioasis Updater">
+  <meta name="twitter:description" content="Power plan 2026-12: field drain from the error reports Owner question 2026-12-03 users say battery life is worse than stock and request "do all the points now". Entry aud">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-planning-power-plan-2026-12.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-planning-power-plan-2026-12.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Power plan 2026-12: field drain from the error reports</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="power-plan-2026-12-field-drain-from-the-error-reports">Power plan 2026-12: field drain from the error reports</h1>
+<p>Owner question 2026-12-03 (users say battery life is worse than stock) and request (&quot;do all the points now&quot;). Entry audit: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fplanning%2Froadmap-gap-audit.md%23power-plan-2026-12-entry-audit--2026-12-03&amp;anchor=power-plan-2026-12-entry-audit--2026-12-03">roadmap-gap-audit.md</a>. Follows <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fplanning%2FPOWER-PLAN-2026-11.md">POWER-PLAN-2026-11.md</a>.</p>
+<h2 id="evidence-that-started-it">Evidence that started it</h2>
+<p>Every uploaded error report from 9.3.40 (sequence 18300, the first with a working <code>energy.json</code>) to 9.3.53: 59 reports, 31 players, 77 energy records, 1502 five-minute power-journal intervals (≈370 h awake, ≈650 h asleep). Awake drain is the stock OAM model ((OCV(SOC) − V) / R) integrated by the power daemon; no current sensor, so absolute values may be 20–30 % off while comparisons between states hold. Cross-check: report d539e0ce (#169, a boot that never slept) reads ≈71 mA and its reporter saw 50 % overnight.</p>
+<p>Interval labels come from the snapshot&#x27;s runtime PM (display <code>14007000.ovl</code>, audio <code>11220000.audio-controller</code>, connectivity <code>18070000.connectivity</code>), cores online and cpuidle times. Medians:</p>
+<table><thead><tr><th>State</th><th>Drain</th></tr></thead><tbody><tr><td>Asleep, good boot</td><td>1–6 mA</td></tr><tr><td>Asleep, bad boot (≈ 20 % of boots)</td><td>25–36 mA</td></tr><tr><td>Awake, dark, nothing on</td><td>55–70 mA</td></tr><tr><td>Dark, Bluetooth powered</td><td>62 mA (one core), 78 mA (four)</td></tr><tr><td>Dark, wired playback</td><td>≈ 103 mA radios off, ≈ 118 mA radios on</td></tr><tr><td>Screen lit</td><td>≈ 150–160 mA</td></tr></tbody></table>
+<p>Findings:</p>
+<ol><li><strong>Bad-sleep boots.</strong> Sleep is bimodal; the same players flip from boot to boot (8249dac0: 1.7 / 1.8 / 15 /<p>36 mA; 144fd315: 1.9 / 26.9; 19ab4c3a: 0.7 / 29). Real voltage falls (98b17ad4: 3906 → 3762 mV in 12 h with 13 s awake), not post-charge relaxation. Every logged sleep field (SPM power, INFRA, PMIC sleep, lp_sel, panel, VGP2, wheel) is the same on good and bad boots of one player; settings and output do not separate them.</p></li><li><strong>Awake dark floor 55–70 mA.</strong> DORMANT covered 3 % of 370 awake hours (SLIDLE 12.5 %), refused by online<p>cores, the CONN power domain (<code>domain_blockers</code> bit 1) and the APDMA/BTIF clocks (<code>peri_blockers</code> 0x100800) whenever Bluetooth is on, and by any playback lease. Intervals with DORMANT &gt; 50 % still read ≈ 55 mA, so most of the floor is outside the CPU (memory, rails, clocks); only a meter can split it.</p></li><li><strong>Wired playback +40 mA</strong> over the floor; a powered radio adds ≈ 15 mA; four cores instead of one ≈ 10–15 mA.<p><code>deep_idle_audio</code> (32) shows no measurable gain (101 vs 104 mA).</p></li><li><strong>Bluetooth powered alone costs no more than nothing</strong> (62 vs 55–70 mA): STP PSM (plan 2026-11, phase 7)<p>stays off; it is not the lever it looked like.</p></li></ol>
+<h2 id="phases-and-state">Phases and state</h2>
+<table><thead><tr><th>#</th><th>Phase</th><th>State</th></tr></thead><tbody><tr><td>1a</td><td>Why the dark player is awake</td><td>DONE in source: Reborn writes <code>/run/y2/awake.json</code> (<code>y2p_contract::sleep::Awake</code>: screen_on, playing, busy, headset_pause, charger_hold, recent_activity, retry_wait, requested; and the output) on a change; <code>energy.json</code> adds <code>awake_seconds</code> / <code>awake_gauge_mah</code> per reason, <code>output_seconds</code> (dark playback per output), <code>cores_seconds</code>, and <code>radio_seconds</code> <code>bluetooth_connected</code> / <code>bluetooth_streaming</code>; each power-journal snapshot adds the connectivity line, radiod&#x27;s radios in use, the awake record and <code>dormant_playback</code>; <code>summary.py</code> prints them</td></tr><tr><td>1b</td><td>Bad sleeps report themselves</td><td>DONE in source: <code>energy.json</code> <code>sleep_runs</code> (sleeps with ≤ 180 s awake between them, their hours, gauge mAh and mA, last 8); a run of ≥ 3 h at ≥ 10 mA fires <code>sleep_failure</code> &quot;sleep drain … mA over … h&quot; once per boot (the receiver&#x27;s trigger set is unchanged, no Worker deploy)</td></tr><tr><td>1c</td><td>Board state at sleep entry</td><td>DONE in source: the <code>kernel_suspend</code> diagnostic row adds <code>entry_state</code>: <code>/sys/kernel/debug/gpio</code> (requested lines: amplifier, DAC, radio chip, backlight enables), the regulator summary, the connectivity line, backlight brightness, and sha256 fingerprints of <code>pinmux-pins</code> / <code>pinconf-pins</code></td></tr><tr><td>2</td><td>Fix the bad-sleep boots</td><td>WAITING for 1b/1c reports from a bad boot; then the differing component is powered down in the suspend path behind a switch. Suspects by size: the radio chip not in low power, the AW87559 left enabled, the backlight boost, the SD card</td></tr><tr><td>3a</td><td>Crossfade&#x27;s heavy class only around a change</td><td>DONE in source (Reborn): <code>Settings::playback_heavy_at</code>: the last <code>crossfade_ms</code> + 15 s of a song and its first 5 s; never for a stream or an audiobook part. Underruns keep their 5-min hold</td></tr><tr><td>3b</td><td>Wi-Fi off during dark local playback</td><td>DONE in source (Reborn): <code>wifi_idle_power_down</code> now refuses only for a stream (internet radio) or a task; a station started while dark brings Wi-Fi back; scrobbles wait in their durable queue, Now Playing is not sent while off</td></tr><tr><td>3c</td><td>An unused Bluetooth radio off while dark</td><td>DONE in source (Reborn): after 10 dark minutes on battery, with the output not Bluetooth, nothing connected, awaited, pairing or scanning, <code>IdlePower(false)</code> (radiod <code>BluetoothPower { persist: false }</code>); the screen wake powers it up. Headphones switched on meanwhile connect after the next wake</td></tr><tr><td>3d</td><td>DAC after a pause</td><td>DROPPED on evidence: dark, the 180-s wired hold already ends at automatic sleep (60 s); lit, it is an attended pause, and a shorter hold restarts the crystal more often (#52/#54)</td></tr><tr><td>4a</td><td>DORMANT during dark playback</td><td>DONE in source, OFF: <code>workload.dormant_playback</code> (0644, default N): PlaybackNormal no longer blocks DORMANT; for an A/B night with <code>echo Y &gt; /sys/module/workload/parameters/dormant_playback</code></td></tr><tr><td>4b</td><td>STP PSM</td><td>Unchanged, off by default (finding 4)</td></tr><tr><td>4c</td><td>The dark floor</td><td>WAITING: a battery-line meter (plan 2026-11 phase 1, <code>power-profile.json</code>)</td></tr></tbody></table>
+<p>Each phase: <code>GATE OK</code> before commit, a test build on the owner&#x27;s player before anything is published.</p>
+<h2 id="device-checks-owed">Device checks owed</h2>
+<ul><li>1a: <code>energy.json</code> after a dark wired session shows <code>awake_seconds.playing</code>, <code>output_seconds.wired</code>,<p><code>cores_seconds</code>; <code>/run/y2/awake.json</code> follows pause (<code>recent_activity</code> → <code>requested</code>) and a Bluetooth pause (<code>headset_pause</code>).</p></li><li>1b: a night shows one open run with its mA; <code>summary.py</code> prints <code>sleep runs:</code>.</li><li>1c: a <code>kernel_suspend</code> row carries <code>entry_state</code> with a non-empty <code>gpio</code> and <code>regulators</code> (debugfs mounted).</li><li>3a: crossfade on, screen dark: the lease is <code>PlaybackNormal</code> mid-song and <code>PlaybackHeavy</code> near the end; no xruns<p>or audible change at the crossfade.</p></li><li>3b: dark wired playback: Wi-Fi off after 5 min (<code>wifi idle_power_down</code> with <code>playing:true</code>), back at the<p>screen wake; internet radio keeps it; a queued station started dark brings it back; scrobbles sent after.</p></li><li>3c: dark wired playback with Bluetooth on and no headphones: <code>bluetooth idle_power_down</code> after 10 min,<p>Bluetooth on again at the screen wake; the saved switch unchanged after a restart; AirPods reconnect after wake.</p></li><li>4a: A/B night or session with the switch: <code>dormant_entries</code> during playback, Reborn <code>audio_xruns</code> 0.</li></ul></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+
