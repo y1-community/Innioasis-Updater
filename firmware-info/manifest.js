@@ -48,10 +48,10 @@ window.INNIOASIS_README_PAGES = {
     ]
   },
   "norocoral/nugget-y1": {
-    "name": "Nugget (Rock8ox 240p + 360p)",
+    "name": "Rockbox (240p - recommended)",
     "page": "firmware-info/norocoral-nugget-y1.html",
     "slugs": [
-      "nugget-rock8ox-240p-360p-y1"
+      "rockbox-240p-recommended-y1"
     ]
   },
   "rockbox-y1/rockbox": {

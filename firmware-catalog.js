@@ -805,7 +805,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.jpg",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/updater.jpg",
           "size": 30612,
-          "download_count": 13840,
+          "download_count": 13841,
           "content_type": "image/jpeg"
         }
       ]
@@ -892,7 +892,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.jpg",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.0.7/updater.jpg",
           "size": 30612,
-          "download_count": 11655,
+          "download_count": 11656,
           "content_type": "image/jpeg"
         }
       ]
@@ -5137,7 +5137,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.png",
           "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v4.3.0/updater.png",
           "size": 12952,
-          "download_count": 187,
+          "download_count": 188,
           "content_type": "image/png"
         }
       ]
@@ -7022,7 +7022,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png",
       "icon_dark_url": "",
       "body": "",
-      "downloads": 2360,
+      "downloads": 2361,
       "mirror_downloads": 189,
       "download_breakdown": {
         "tag": "stable-v0.6.1",
@@ -7031,7 +7031,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom.zip",
             "url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6.1/rom.zip",
-            "downloads": 1986,
+            "downloads": 1987,
             "mirror_downloads": 4
           },
           {
@@ -7148,7 +7148,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom.zip",
           "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6.1/rom.zip",
           "size": 581693789,
-          "download_count": 1982,
+          "download_count": 1983,
           "content_type": "application/zip"
         },
         {
@@ -37328,7 +37328,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://norocoral.github.io/y1/inupdater/icn.png",
       "icon_dark_url": "",
       "body": "**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1...2.1.1\r\n\r\nAdd debugging mode.\r\nAccess in Bootpicker menu -> Debug Info.\r\nYou may use it for attaching when creating issues.",
-      "downloads": 107,
+      "downloads": 109,
       "mirror_downloads": 0,
       "download_breakdown": {
         "tag": "2.1.1",
@@ -37337,12 +37337,12 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "liby1-sdk.zip",
             "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.1/liby1-sdk.zip",
-            "downloads": 54
+            "downloads": 55
           },
           {
             "name": "rockbox_sdcard.zip",
             "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.1/rockbox_sdcard.zip",
-            "downloads": 53
+            "downloads": 54
           }
         ],
         "portable": []
@@ -37361,7 +37361,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "liby1-sdk.zip",
           "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.1/liby1-sdk.zip",
           "size": 99696,
-          "download_count": 54,
+          "download_count": 55,
           "content_type": "application/x-zip-compressed"
         },
         {
@@ -37369,7 +37369,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rockbox_sdcard.zip",
           "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.1/rockbox_sdcard.zip",
           "size": 7742810,
-          "download_count": 53,
+          "download_count": 54,
           "content_type": "application/x-zip-compressed"
         },
         {
@@ -37392,7 +37392,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://norocoral.github.io/y1/inupdater/icn.png",
       "icon_dark_url": "",
       "body": "- iPod sync support\r\n- Battery improvement \r\n- Bluetooth improvement\r\n- USB 2.0 high speed fixes\r\n\r\n**Full Changelog**: https://github.com/norocoral/nugget-y1/commits/2.1",
-      "downloads": 107,
+      "downloads": 109,
       "mirror_downloads": 0,
       "download_breakdown": {
         "tag": "2.1",
@@ -37401,12 +37401,12 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "liby1-sdk.zip",
             "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1/liby1-sdk.zip",
-            "downloads": 50
+            "downloads": 51
           },
           {
             "name": "rockbox_sdcard.zip",
             "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1/rockbox_sdcard.zip",
-            "downloads": 57
+            "downloads": 58
           }
         ],
         "portable": []
@@ -37425,7 +37425,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "liby1-sdk.zip",
           "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1/liby1-sdk.zip",
           "size": 99696,
-          "download_count": 50,
+          "download_count": 51,
           "content_type": "application/x-zip-compressed"
         },
         {
@@ -37433,7 +37433,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rockbox_sdcard.zip",
           "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1/rockbox_sdcard.zip",
           "size": 7649904,
-          "download_count": 57,
+          "download_count": 58,
           "content_type": "application/x-zip-compressed"
         },
         {
@@ -37456,7 +37456,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://norocoral.github.io/y1/inupdater/icn.png",
       "icon_dark_url": "",
       "body": "**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/1.31...1.33\r\n\r\nVarious updates\r\n\r\n- Improved battery life\r\n- Rockpod features\r\n  - Dynamic colors\r\n  - Cover flow\r\n- View transitions\r\n- Keyclick settings\r\n- Custom sounds\r\n- Bluetooth Receiver (experimental) \r\n- Faster boot times\r\n- USB charge only mode",
-      "downloads": 58,
+      "downloads": 59,
       "mirror_downloads": 0,
       "download_breakdown": {
         "tag": "1.33",
@@ -37465,7 +37465,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rockbox_sdcard.zip",
             "url": "https://github.com/norocoral/nugget-y1/releases/download/1.33/rockbox_sdcard.zip",
-            "downloads": 58
+            "downloads": 59
           }
         ],
         "portable": []
@@ -37492,7 +37492,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rockbox_sdcard.zip",
           "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/1.33/rockbox_sdcard.zip",
           "size": 6499219,
-          "download_count": 58,
+          "download_count": 59,
           "content_type": "application/x-zip-compressed"
         }
       ]
@@ -37507,7 +37507,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://norocoral.github.io/y1/inupdater/icn.png",
       "icon_dark_url": "",
       "body": "**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/1.3...1.31\r\n\r\nPatch release to support the Nugget installer",
-      "downloads": 53,
+      "downloads": 54,
       "mirror_downloads": 0,
       "download_breakdown": {
         "tag": "1.31",
@@ -37516,7 +37516,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rockbox_sdcard.zip",
             "url": "https://github.com/norocoral/nugget-y1/releases/download/1.31/rockbox_sdcard.zip",
-            "downloads": 53
+            "downloads": 54
           }
         ],
         "portable": []
@@ -37543,7 +37543,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rockbox_sdcard.zip",
           "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/1.31/rockbox_sdcard.zip",
           "size": 14575873,
-          "download_count": 53,
+          "download_count": 54,
           "content_type": "application/x-zip-compressed"
         }
       ]
@@ -37558,7 +37558,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://norocoral.github.io/y1/inupdater/icn.png",
       "icon_dark_url": "",
       "body": "**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/1.2...1.3\r\n\r\n# New Architecture\r\n\r\nThe BOOTIMG is the bootstrap for the hosted Linux system, not the Rockbox application. It still contains the Linux kernel and a small initramfs with PID 1, hardware startup support, and the runtime libraries needed to start the SD-card executable.\r\n\r\n<img width=\"565\" height=\"859\" alt=\"image\" src=\"https://github.com/user-attachments/assets/23fa1437-e4bb-45b7-b58b-4664e70cced2\" />\r\n\r\nThe Rockbox executable is packaged as .rockbox/rockbox in rockbox_sdcard.zip, alongside the usual codecs, plugins, themes, and other Rockbox files. Startup requires that executable to be present and executable on the mounted physical MicroSD; a copy on internal storage or another partition won\u2019t satisfy the check. Missing files keep the device in the wait screen instead of starting Rockbox.\r\n\r\nbuild.sh prepares the SD archive and stages its contents outside the initramfs. build.py checks that the archive contains the executable, and the initramfs packer rejects any rockbox executable or .rockbox tree so they can\u2019t accidentally end up in BOOTIMG.\r\n\r\nThe BOOTIMG is not a literal bare-metal bootloader: Linux and its minimal startup/runtime support still live there. Rockbox itself and its user-facing system files run from the SD card.\r\n\r\n",
-      "downloads": 50,
+      "downloads": 51,
       "mirror_downloads": 0,
       "download_breakdown": {
         "tag": "1.3",
@@ -37567,7 +37567,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rockbox_sdcard.zip",
             "url": "https://github.com/norocoral/nugget-y1/releases/download/1.3/rockbox_sdcard.zip",
-            "downloads": 50
+            "downloads": 51
           }
         ],
         "portable": []
@@ -37594,7 +37594,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rockbox_sdcard.zip",
           "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/1.3/rockbox_sdcard.zip",
           "size": 14575832,
-          "download_count": 50,
+          "download_count": 51,
           "content_type": "application/x-zip-compressed"
         }
       ]
@@ -37609,7 +37609,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://norocoral.github.io/y1/inupdater/icn.png",
       "icon_dark_url": "",
       "body": "**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/1.0...1.2\r\n\r\n- Bluetooth support",
-      "downloads": 50,
+      "downloads": 51,
       "mirror_downloads": 0,
       "download_breakdown": {
         "tag": "1.2",
@@ -37618,7 +37618,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rockbox_sdcard.zip",
             "url": "https://github.com/norocoral/nugget-y1/releases/download/1.2/rockbox_sdcard.zip",
-            "downloads": 50
+            "downloads": 51
           }
         ],
         "portable": []
@@ -37645,7 +37645,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rockbox_sdcard.zip",
           "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/1.2/rockbox_sdcard.zip",
           "size": 14636478,
-          "download_count": 50,
+          "download_count": 51,
           "content_type": "application/x-zip-compressed"
         }
       ]
@@ -37660,7 +37660,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://norocoral.github.io/y1/inupdater/icn.png",
       "icon_dark_url": "",
       "body": "# Warning: Experimental\r\n\r\n# Nugget for Innioasis Y1 - Release v1.0.0\r\n\r\n**Nugget for Y1** is a custom firmware for the **Innioasis Y1** (MediaTek MT6572) that completely eliminates Android in favor of a lean, optimized downstream Linux kernel and native Hosted Rockbox.\r\n\r\n---\r\n\r\n## Highlights & Features\r\n\r\n- \ud83d\udd0b **2.5x Battery Life:** Up to ~50 hours of continuous audio playback (compared to ~20 hours on Rockbox-for-Android and ~30 hours on stock Android firmware).\r\n- \u26a1 **Instant Boot:** Powers on directly into Rockbox in under 10 seconds.\r\n- \ud83c\udfb5 **High-Fidelity Lossless Audio:**\r\n  - Direct hardware PCM sink via MT6572 `/dev/eac` and MT6323 PMIC DAC.\r\n  - Dynamic sample rate switching: bit-perfect native playback for both **44.1 kHz** and **48 kHz** tracks without pitch or speed distortion.\r\n  - Real-time audio thread priority (`SCHED_FIFO` 80) and 4-byte frame alignment preventing jitter, underruns, or channel phase slips.\r\n  - Authentic Rockbox logarithmic volume scale (-74 dB to +6 dB in 1 dB steps) with digital clipping protection ($\\le 0\\text{ dB}$) and full +12dB hardware analog headphone amplifier gain.\r\n- \ud83d\udda5\ufe0f **Dual Screen Resolutions:**\r\n  - **Normal (480x360):** Native 1:1 hardware resolution.\r\n  - **Classic (320x240 stretched):** Nearest-neighbor full-screen scaling for native iPod Classic Rockbox themes.\r\n  - Configurable in `Settings -> General Settings -> System -> Screen Resolution` (applies on next manual reboot).\r\n- \ud83d\udd12 **Automatic HOLD Mode & Advanced Key Lock:**\r\n  - **Auto-Hold:** Whenever the backlight turns off (via timeout or pressing the Power button), the device automatically enters HOLD mode.\r\n  - **Advanced Key Lock:** Settings in `Settings -> General Settings -> System -> Advanced Key Lock` are applied while the screen is off (e.g. keep Volume or Play/Pause buttons active in your pocket). All other buttons are silently blocked without waking the screen.\r\n  - **Instant Unhold:** Simply press the **Center button** to unhold and wake up the screen. The wake press is cleanly swallowed to avoid unintended clicks.\r\n  - **Context Menu:** Long-pressing Center for ~1s opens the Context Menu smoothly when awake.\r\n- \ud83d\udcbe **MicroSD & USB Storage:**\r\n  - Exclusive physical MicroSD card discovery (`mmcblk1`), excluding Android eMMC clutter.\r\n  - Supports FAT32, exFAT (SDXC 256GB+), NTFS, and ext4, including multi-partition cards.\r\n  - MicroSD mounted as `/` (`PIVOT_ROOT`) for full `.rock` plugin and game compatibility.\r\n  - Built-in USB Mass Storage gadget allows drag-and-drop music and theme transfer directly from Windows, Mac, or Linux.\r\n- \ud83d\uddbc\ufe0f **Hardware Status Screens:**\r\n  - `boot.png` hardware bootscreen on startup.\r\n  - `sdcard.png` alert if MicroSD card or `.rockbox` directory is missing (with USB Mass Storage active to add files).\r\n  - Native Rockbox USB screen during file transfer.\r\n  - Automatic continuation once issues are resolved.\r\n\r\n---\r\n\r\n## Release Assets\r\n\r\n| File | Size | Description |\r\n| :--- | :--- | :--- |\r\n| `boot_rockbox.img` | 6,092,800 bytes | Flashable boot image (kernel + initramfs) for the `boot` (`BOOTIMG`) partition. Fits within 6MB partition limit. |\r\n| `rockbox_sdcard.zip` | ~14.4 MB | SD card root files (`.rockbox` directory with all audio codecs, plugins, fonts, themes, and screen assets). |\r\n| `SHA256SUMS.txt` | Text | SHA-256 verification checksums for all release binaries. |\r\n\r\n### SHA-256 Checksums\r\n```text\r\n484ad91d5ecc9760c391179b141978a314c02af01934fea874c9f9096adccccd  boot_rockbox.img\r\n225c5ca7f1ee5eebc414514024cc2c947ac604777f37197d3b140c1e1c66562d  rockbox_sdcard.zip\r\n```\r\n\r\n---\r\n\r\n## Quick Installation Guide\r\n\r\n### Step 1: Flash the Boot Image\r\n1. Power off your Innioasis Y1 completely.\r\n2. Flash `boot_rockbox.img` to the `boot` partition using either:\r\n   - **Innioasis Updater CE:** Select *Nugget for Y1* and follow on-screen instructions.\r\n   - **SP Flash Tool:** Load your MT6572 scatter file, check only `boot` (or `BOOTIMG`), select `boot_rockbox.img`, click **Download**, and connect the powered-off device while holding Volume Down.\r\n   - **Fastboot / python-mtk / mtkclient:**\r\n     ```bash\r\n     python mtk.py w boot boot_rockbox.img\r\n     ```\r\n\r\n### Step 2: Prepare Your MicroSD Card\r\n1. Format your MicroSD card as **FAT32** or **exFAT**.\r\n2. Extract `rockbox_sdcard.zip` directly to the root of the MicroSD card so that `.rockbox` is located at:\r\n   ```text\r\n   (MicroSD Root)/\r\n   \u251c\u2500\u2500 .rockbox/\r\n   \u2502   \u251c\u2500\u2500 codecs/\r\n   \u2502   \u251c\u2500\u2500 rocks/\r\n   \u2502   \u251c\u2500\u2500 fonts/\r\n   \u2502   \u251c\u2500\u2500 themes/\r\n   \u2502   \u2514\u2500\u2500 ...\r\n   \u2514\u2500\u2500 Music/\r\n   ```\r\n3. Insert the card into your Innioasis Y1.\r\n\r\n### Step 3: Power On & Enjoy\r\n1. Power on your Innioasis Y1. The Nugget bootscreen will appear and load into Rockbox in ~8 seconds.\r\n2. Connect USB to your PC anytime to manage your music and themes via USB Mass Storage.\r\n\r\n---\r\n\r\n## Keypad & Button Reference\r\n\r\n| Action | Control | Notes |\r\n| :--- | :--- | :--- |\r\n| **Scroll / Navigate** | Click Wheel | Clockwise = Next/Down, Counter-Clockwise = Prev/Up |\r\n| **Select / OK** | Center Button (Short Press) | Activates selected menu item / opens folder |\r\n| **Context Menu** | Center Button (Hold ~1s) | Opens track/file context menu |\r\n| **HOLD Mode (Lock)** | Center Button (Hold 5s) | Locks keypad with `Key lock on` notification |\r\n| **UNHOLD Mode (Unlock)** | Center (Hold 5s) $\\to$ Click Center | Prompts `Click Center to unlock`, then 1 click to unlock |\r\n| **Wake Screen** | Any Button | Turns backlight ON without triggering actions |\r\n| **Back / Menu** | Top Menu Button (Short Press) | Navigates back / returns to parent menu |\r\n| **Quick Screen** | Top Menu Button (Long Press) | Opens Rockbox Quick Screen settings |\r\n| **Play / Pause** | Bottom Play Button (Short Press) | Toggles playback |\r\n| **Stop Playback** | Bottom Play Button (Long Press) | Stops audio playback |\r\n| **Previous / Skip Back** | Left Button | Skip to previous track / seek back |\r\n| **Next / Skip Forward** | Right Button | Skip to next track / seek forward |\r\n| **Volume Up / Down** | Side Volume Buttons | 1 dB steps (-74 dB to +6 dB) |\r\n| **Power Off / Sleep** | Power Button | Native power management / auto-sleep timers |\r\n\r\n",
-      "downloads": 50,
+      "downloads": 51,
       "mirror_downloads": 0,
       "download_breakdown": {
         "tag": "1.0",
@@ -37669,7 +37669,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rockbox_sdcard.zip",
             "url": "https://github.com/norocoral/nugget-y1/releases/download/1.0/rockbox_sdcard.zip",
-            "downloads": 50
+            "downloads": 51
           }
         ],
         "portable": []
@@ -37688,7 +37688,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rockbox_sdcard.zip",
           "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/1.0/rockbox_sdcard.zip",
           "size": 14436481,
-          "download_count": 50,
+          "download_count": 51,
           "content_type": "application/x-zip-compressed"
         },
         {
@@ -37907,7 +37907,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-24T05:36:51Z"
   },
   "jarvissax/rondo": {
-    "downloads": 6086,
+    "downloads": 6087,
     "forks": 1,
     "release_count": 40,
     "stars": 5,
@@ -37928,14 +37928,14 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-15T07:13:47Z"
   },
   "norocoral/nugget-y1": {
-    "downloads": 1226,
+    "downloads": 1235,
     "forks": 1,
     "release_count": 16,
     "stars": 8,
     "updated_at": "2026-12-04T17:49:34Z"
   },
   "rockbox-y1/rockbox": {
-    "downloads": 57450,
+    "downloads": 57451,
     "forks": 23,
     "release_count": 31,
     "stars": 87,
@@ -38040,7 +38040,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-12T15:54:16Z"
   },
   "y1-community/innioasis-updater": {
-    "downloads": 72895,
+    "downloads": 72896,
     "forks": 16,
     "release_count": 75,
     "stars": 56,
@@ -38173,7 +38173,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-12T13:41:34Z"
   },
   "y1-community/y1-stock-rom": {
-    "downloads": 90386,
+    "downloads": 90388,
     "forks": 0,
     "release_count": 11,
     "stars": 7,

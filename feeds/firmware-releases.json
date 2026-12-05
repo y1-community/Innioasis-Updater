@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T10:56:10Z",
+  "generated_at": "2026-12-05T11:00:33Z",
   "manifest_url": "https://innioasis.app/slidia_manifest.xml",
   "firmware_list_url": "https://innioasis.app/firmware-list.html",
   "feed_urls": {
@@ -22,7 +22,7 @@
       "icon": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg"
     },
     {
-      "name": "Nugget (Rock8ox 240p + 360p)",
+      "name": "Rockbox (240p - recommended)",
       "brand": "Innioasis",
       "repo": "norocoral/nugget-y1",
       "is_240p_themes": "true",
@@ -36,7 +36,21 @@
       "description": "Nugget for Y1 makes your Innioasis Y1 last longer, be faster and easier to use with Rockbox. Based on Linux, running Rockbox, it's stable and open."
     },
     {
-      "name": "Rockbox",
+      "name": "Nugget",
+      "brand": "Innioasis",
+      "repo": "norocoral/nugget-y1",
+      "is_240p_themes": "true",
+      "portable_zips": "y1-community/nugget-y1-mirror",
+      "device": "Y1",
+      "url": "https://github.com/norocoral/nugget-y1",
+      "type": "img",
+      "handler": "Custom Firmware",
+      "post_install": "https://norocoral.github.io/y1/inupdater/ftu/index.html",
+      "icon": "https://norocoral.github.io/y1/inupdater/icn.png",
+      "description": "Nugget for Y1 makes your Innioasis Y1 last longer, be faster and easier to use with Rockbox. Based on Linux, running Rockbox, it's stable and open."
+    },
+    {
+      "name": "Rockbox (360p)",
       "brand": "Innioasis",
       "repo": "rockbox-y1/rockbox",
       "is_rockbox_android_port": "true",
@@ -811,7 +825,7 @@
             "name": "updater.jpg",
             "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/updater.jpg",
             "size": 30612,
-            "download_count": 13840,
+            "download_count": 13841,
             "content_type": "image/jpeg",
             "created_at": "2026-10-10T09:19:27Z",
             "updated_at": "2026-10-10T09:19:27Z",
@@ -906,7 +920,7 @@
             "name": "updater.jpg",
             "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.0.7/updater.jpg",
             "size": 30612,
-            "download_count": 11655,
+            "download_count": 11656,
             "content_type": "image/jpeg",
             "created_at": "2026-10-10T09:18:17Z",
             "updated_at": "2026-10-10T09:18:17Z",
@@ -5820,7 +5834,7 @@
             "name": "updater.png",
             "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v4.3.0/updater.png",
             "size": 12952,
-            "download_count": 187,
+            "download_count": 188,
             "content_type": "image/png",
             "created_at": "2026-11-25T12:42:22Z",
             "updated_at": "2026-11-25T12:42:22Z",
@@ -8009,7 +8023,7 @@
             "name": "rom.zip",
             "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6.1/rom.zip",
             "size": 581693789,
-            "download_count": 1982,
+            "download_count": 1983,
             "content_type": "application/zip",
             "created_at": "2026-11-12T13:10:11Z",
             "updated_at": "2026-11-12T13:10:42Z",
@@ -8039,7 +8053,7 @@
           }
         ],
         "mirror_downloads": 189,
-        "downloads": 2360,
+        "downloads": 2361,
         "download_breakdown": {
           "tag": "stable-v0.6.1",
           "mirrors": "y1-community/rockbox-mirror",
@@ -8047,7 +8061,7 @@
             {
               "name": "rom.zip",
               "url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6.1/rom.zip",
-              "downloads": 1986,
+              "downloads": 1987,
               "mirror_downloads": 4
             },
             {
@@ -42840,7 +42854,7 @@
             "name": "liby1-sdk.zip",
             "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.1/liby1-sdk.zip",
             "size": 99696,
-            "download_count": 54,
+            "download_count": 55,
             "content_type": "application/x-zip-compressed",
             "created_at": "2026-11-19T18:27:53Z",
             "updated_at": "2026-11-19T18:27:54Z",
@@ -42851,7 +42865,7 @@
             "name": "rockbox_sdcard.zip",
             "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.1/rockbox_sdcard.zip",
             "size": 7742810,
-            "download_count": 53,
+            "download_count": 54,
             "content_type": "application/x-zip-compressed",
             "created_at": "2026-11-19T18:27:54Z",
             "updated_at": "2026-11-19T18:27:55Z",
@@ -42870,7 +42884,7 @@
           }
         ],
         "mirror_downloads": 0,
-        "downloads": 107,
+        "downloads": 109,
         "download_breakdown": {
           "tag": "2.1.1",
           "mirrors": "",
@@ -42878,12 +42892,12 @@
             {
               "name": "liby1-sdk.zip",
               "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.1/liby1-sdk.zip",
-              "downloads": 54
+              "downloads": 55
             },
             {
               "name": "rockbox_sdcard.zip",
               "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.1/rockbox_sdcard.zip",
-              "downloads": 53
+              "downloads": 54
             }
           ],
           "portable": []
@@ -42918,7 +42932,7 @@
             "name": "liby1-sdk.zip",
             "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1/liby1-sdk.zip",
             "size": 99696,
-            "download_count": 50,
+            "download_count": 51,
             "content_type": "application/x-zip-compressed",
             "created_at": "2026-11-18T21:31:54Z",
             "updated_at": "2026-11-18T21:31:55Z",
@@ -42929,7 +42943,7 @@
             "name": "rockbox_sdcard.zip",
             "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1/rockbox_sdcard.zip",
             "size": 7649904,
-            "download_count": 57,
+            "download_count": 58,
             "content_type": "application/x-zip-compressed",
             "created_at": "2026-11-18T21:31:55Z",
             "updated_at": "2026-11-18T21:32:12Z",
@@ -42948,7 +42962,7 @@
           }
         ],
         "mirror_downloads": 0,
-        "downloads": 107,
+        "downloads": 109,
         "download_breakdown": {
           "tag": "2.1",
           "mirrors": "",
@@ -42956,12 +42970,12 @@
             {
               "name": "liby1-sdk.zip",
               "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1/liby1-sdk.zip",
-              "downloads": 50
+              "downloads": 51
             },
             {
               "name": "rockbox_sdcard.zip",
               "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1/rockbox_sdcard.zip",
-              "downloads": 57
+              "downloads": 58
             }
           ],
           "portable": []
@@ -43007,7 +43021,7 @@
             "name": "rockbox_sdcard.zip",
             "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/1.33/rockbox_sdcard.zip",
             "size": 6499219,
-            "download_count": 58,
+            "download_count": 59,
             "content_type": "application/x-zip-compressed",
             "created_at": "2026-10-26T20:58:54Z",
             "updated_at": "2026-10-26T20:58:55Z",
@@ -43015,7 +43029,7 @@
           }
         ],
         "mirror_downloads": 0,
-        "downloads": 58,
+        "downloads": 59,
         "download_breakdown": {
           "tag": "1.33",
           "mirrors": "",
@@ -43023,7 +43037,7 @@
             {
               "name": "rockbox_sdcard.zip",
               "url": "https://github.com/norocoral/nugget-y1/releases/download/1.33/rockbox_sdcard.zip",
-              "downloads": 58
+              "downloads": 59
             }
           ],
           "portable": []
@@ -43069,7 +43083,7 @@
             "name": "rockbox_sdcard.zip",
             "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/1.31/rockbox_sdcard.zip",
             "size": 14575873,
-            "download_count": 53,
+            "download_count": 54,
             "content_type": "application/x-zip-compressed",
             "created_at": "2026-10-20T13:11:34Z",
             "updated_at": "2026-10-20T13:11:35Z",
@@ -43077,7 +43091,7 @@
           }
         ],
         "mirror_downloads": 0,
-        "downloads": 53,
+        "downloads": 54,
         "download_breakdown": {
           "tag": "1.31",
           "mirrors": "",
@@ -43085,7 +43099,7 @@
             {
               "name": "rockbox_sdcard.zip",
               "url": "https://github.com/norocoral/nugget-y1/releases/download/1.31/rockbox_sdcard.zip",
-              "downloads": 53
+              "downloads": 54
             }
           ],
           "portable": []
@@ -43131,7 +43145,7 @@
             "name": "rockbox_sdcard.zip",
             "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/1.3/rockbox_sdcard.zip",
             "size": 14575832,
-            "download_count": 50,
+            "download_count": 51,
             "content_type": "application/x-zip-compressed",
             "created_at": "2026-10-20T12:37:50Z",
             "updated_at": "2026-10-20T12:37:51Z",
@@ -43139,7 +43153,7 @@
           }
         ],
         "mirror_downloads": 0,
-        "downloads": 50,
+        "downloads": 51,
         "download_breakdown": {
           "tag": "1.3",
           "mirrors": "",
@@ -43147,7 +43161,7 @@
             {
               "name": "rockbox_sdcard.zip",
               "url": "https://github.com/norocoral/nugget-y1/releases/download/1.3/rockbox_sdcard.zip",
-              "downloads": 50
+              "downloads": 51
             }
           ],
           "portable": []
@@ -43193,7 +43207,7 @@
             "name": "rockbox_sdcard.zip",
             "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/1.2/rockbox_sdcard.zip",
             "size": 14636478,
-            "download_count": 50,
+            "download_count": 51,
             "content_type": "application/x-zip-compressed",
             "created_at": "2026-10-19T19:38:49Z",
             "updated_at": "2026-10-19T19:38:50Z",
@@ -43201,7 +43215,7 @@
           }
         ],
         "mirror_downloads": 0,
-        "downloads": 50,
+        "downloads": 51,
         "download_breakdown": {
           "tag": "1.2",
           "mirrors": "",
@@ -43209,7 +43223,7 @@
             {
               "name": "rockbox_sdcard.zip",
               "url": "https://github.com/norocoral/nugget-y1/releases/download/1.2/rockbox_sdcard.zip",
-              "downloads": 50
+              "downloads": 51
             }
           ],
           "portable": []
@@ -43244,7 +43258,7 @@
             "name": "rockbox_sdcard.zip",
             "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/1.0/rockbox_sdcard.zip",
             "size": 14436481,
-            "download_count": 50,
+            "download_count": 51,
             "content_type": "application/x-zip-compressed",
             "created_at": "2026-10-18T20:16:06Z",
             "updated_at": "2026-10-18T20:16:07Z",
@@ -43263,7 +43277,7 @@
           }
         ],
         "mirror_downloads": 0,
-        "downloads": 50,
+        "downloads": 51,
         "download_breakdown": {
           "tag": "1.0",
           "mirrors": "",
@@ -43271,7 +43285,7 @@
             {
               "name": "rockbox_sdcard.zip",
               "url": "https://github.com/norocoral/nugget-y1/releases/download/1.0/rockbox_sdcard.zip",
-              "downloads": 50
+              "downloads": 51
             }
           ],
           "portable": []
@@ -145416,7 +145430,7 @@
             "name": "Innioasis.Updater.for.Mac.dmg",
             "browser_download_url": "https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/Innioasis.Updater.for.Mac.dmg",
             "size": 109258325,
-            "download_count": 723,
+            "download_count": 724,
             "content_type": "application/x-diskcopy",
             "created_at": "2026-11-22T20:38:05Z",
             "updated_at": "2026-11-22T20:38:29Z",
@@ -150009,7 +150023,7 @@
       "forks_count": 16,
       "open_issues_count": 5,
       "updated_at": "2026-11-18T23:37:51Z",
-      "pushed_at": "2026-12-05T10:56:31Z",
+      "pushed_at": "2026-12-05T11:00:15Z",
       "license": "GPL-3.0"
     }
   },
@@ -196177,7 +196191,7 @@
             "name": "Innioasis.Updater.for.Mac.dmg",
             "browser_download_url": "https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/Innioasis.Updater.for.Mac.dmg",
             "size": 109258325,
-            "download_count": 723,
+            "download_count": 724,
             "content_type": "application/x-diskcopy",
             "created_at": "2026-11-22T20:38:05Z",
             "updated_at": "2026-11-22T20:38:29Z",

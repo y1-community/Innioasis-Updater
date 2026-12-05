@@ -4,14 +4,15 @@
   <title>Innioasis and Timmkoo firmware releases</title>
   <link rel="alternate" type="text/html" href="https://innioasis.app/firmware-list.html"/>
   <link rel="self" type="application/atom+xml" href="https://innioasis.app/feeds/firmware-feed.xml"/>
-  <updated>2026-12-05T10:56:10Z</updated>
+  <updated>2026-12-05T11:00:33Z</updated>
   <inni:schema_version>2</inni:schema_version>
   <inni:manifest_url>https://innioasis.app/slidia_manifest.xml</inni:manifest_url>
   <inni:firmware_list_url>https://innioasis.app/firmware-list.html</inni:firmware_list_url>
   <inni:packages>
     <inni:package name="Original Software" brand="Innioasis" repo="y1-community/y1-stock-rom" portable_zips="y1-community/y1-stock-rom-mirror" device="Y1" url="https://github.com/y1-community/y1-stock-rom" type="img" handler="Custom Firmware" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg"/>
-    <inni:package name="Nugget (Rock8ox 240p + 360p)" brand="Innioasis" repo="norocoral/nugget-y1" is_240p_themes="true" portable_zips="y1-community/nugget-y1-mirror" device="Y1" url="https://github.com/norocoral/nugget-y1" type="img" handler="Custom Firmware" post_install="https://norocoral.github.io/y1/inupdater/ftu/index.html" icon="https://norocoral.github.io/y1/inupdater/icn.png" description="Nugget for Y1 makes your Innioasis Y1 last longer, be faster and easier to use with Rockbox. Based on Linux, running Rockbox, it&#x27;s stable and open."/>
-    <inni:package name="Rockbox" brand="Innioasis" repo="rockbox-y1/rockbox" is_rockbox_android_port="true" portable_zips="y1-community/rockbox-mirror" device="Y1" url="https://github.com/rockbox-y1/rockbox" type="img" icon="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" handler="Custom Firmware"/>
+    <inni:package name="Rockbox (240p - recommended)" brand="Innioasis" repo="norocoral/nugget-y1" is_240p_themes="true" portable_zips="y1-community/nugget-y1-mirror" device="Y1" url="https://github.com/norocoral/nugget-y1" type="img" handler="Custom Firmware" post_install="https://norocoral.github.io/y1/inupdater/ftu/index.html" icon="https://norocoral.github.io/y1/inupdater/icn.png" description="Nugget for Y1 makes your Innioasis Y1 last longer, be faster and easier to use with Rockbox. Based on Linux, running Rockbox, it&#x27;s stable and open."/>
+    <inni:package name="Nugget" brand="Innioasis" repo="norocoral/nugget-y1" is_240p_themes="true" portable_zips="y1-community/nugget-y1-mirror" device="Y1" url="https://github.com/norocoral/nugget-y1" type="img" handler="Custom Firmware" post_install="https://norocoral.github.io/y1/inupdater/ftu/index.html" icon="https://norocoral.github.io/y1/inupdater/icn.png" description="Nugget for Y1 makes your Innioasis Y1 last longer, be faster and easier to use with Rockbox. Based on Linux, running Rockbox, it&#x27;s stable and open."/>
+    <inni:package name="Rockbox (360p)" brand="Innioasis" repo="rockbox-y1/rockbox" is_rockbox_android_port="true" portable_zips="y1-community/rockbox-mirror" device="Y1" url="https://github.com/rockbox-y1/rockbox" type="img" icon="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" handler="Custom Firmware"/>
     <inni:package name="Original Software" brand="Innioasis" repo="y1-community/y1-stock-rom" portable_zips="y1-community/y1-stock-rom-mirror" device="Y2" url="https://github.com/y1-community/y1-stock-rom" type="img" handler="Custom Firmware" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg"/>
     <inni:package name="Original Software" brand="Innioasis" repo="y1-community/g1-stock-rom" device="G1" url="https://github.com/y1-community/g1-stock-rom" type="img" handler="Custom Firmware" package_name="rom_g1.zip" portable_zips="y1-community/g1-stock-rom-mirror" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg"/>
     <inni:package name="Original Software" brand="Innioasis" repo="y1-community/g3-stock-rom" device="G3" url="https://github.com/y1-community/g3-stock-rom" type="img" handler="Custom Firmware" package_name="rom_g3.zip" portable_zips="y1-community/g3-stock-rom-mirror" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg"/>
@@ -11488,7 +11489,7 @@ The firmware is built with [`firmware/build.sh`](https://github.com/jarvissax/ro
     <inni:repo>rockbox-y1/rockbox</inni:repo>
     <inni:tag_name>stable-v0.6.1</inni:tag_name>
     <inni:name> Rockbox-Y1 v0.6.1</inni:name>
-    <inni:downloads>2360</inni:downloads>
+    <inni:downloads>2361</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6.1/rockbox.apk" title="rockbox.apk" length="16533880" type="application/vnd.android.package-archive"/>
@@ -22228,7 +22229,7 @@ Fix some issues relating to the idle wake up audio silence.</content>
     <inni:repo>norocoral/nugget-y1</inni:repo>
     <inni:tag_name>2.1.1</inni:tag_name>
     <inni:name>2.1.1</inni:name>
-    <inni:downloads>107</inni:downloads>
+    <inni:downloads>109</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.1/boot_nugget.img" title="boot_nugget.img" length="5974016" type="image/img"/>
@@ -22250,7 +22251,7 @@ You may use it for attaching when creating issues.</content>
     <inni:repo>norocoral/nugget-y1</inni:repo>
     <inni:tag_name>2.1</inni:tag_name>
     <inni:name>2.1</inni:name>
-    <inni:downloads>107</inni:downloads>
+    <inni:downloads>109</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1/boot_nugget.img" title="boot_nugget.img" length="5969920" type="image/img"/>
@@ -22273,7 +22274,7 @@ You may use it for attaching when creating issues.</content>
     <inni:repo>norocoral/nugget-y1</inni:repo>
     <inni:tag_name>1.33</inni:tag_name>
     <inni:name>1.33</inni:name>
-    <inni:downloads>58</inni:downloads>
+    <inni:downloads>59</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.33/boot_rockbox.img" title="boot_rockbox.img" length="5750784" type="image/img"/>
@@ -22303,7 +22304,7 @@ Various updates
     <inni:repo>norocoral/nugget-y1</inni:repo>
     <inni:tag_name>1.31</inni:tag_name>
     <inni:name>1.31</inni:name>
-    <inni:downloads>53</inni:downloads>
+    <inni:downloads>54</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.31/boot_rockbox.img" title="boot_rockbox.img" length="5718016" type="image/img"/>
@@ -22322,7 +22323,7 @@ Patch release to support the Nugget installer</content>
     <inni:repo>norocoral/nugget-y1</inni:repo>
     <inni:tag_name>1.3</inni:tag_name>
     <inni:name>1.3</inni:name>
-    <inni:downloads>50</inni:downloads>
+    <inni:downloads>51</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.3/boot_rockbox.img" title="boot_rockbox.img" length="5718016" type="image/img"/>
@@ -22353,7 +22354,7 @@ The BOOTIMG is not a literal bare-metal bootloader: Linux and its minimal startu
     <inni:repo>norocoral/nugget-y1</inni:repo>
     <inni:tag_name>1.2</inni:tag_name>
     <inni:name>1.2</inni:name>
-    <inni:downloads>50</inni:downloads>
+    <inni:downloads>51</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.2/boot_rockbox.img" title="boot_rockbox.img" length="6266880" type="image/img"/>
@@ -22372,7 +22373,7 @@ The BOOTIMG is not a literal bare-metal bootloader: Linux and its minimal startu
     <inni:repo>norocoral/nugget-y1</inni:repo>
     <inni:tag_name>1.0</inni:tag_name>
     <inni:name>1.0</inni:name>
-    <inni:downloads>50</inni:downloads>
+    <inni:downloads>51</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.0/boot_rockbox.img" title="boot_rockbox.img" length="6092800" type="image/img"/>
