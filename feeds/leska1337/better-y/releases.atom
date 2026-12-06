@@ -13,10 +13,10 @@
     <link rel="alternate" type="text/html" href="https://github.com/Leska1337/better-Y/releases/tag/v1.2.1"/>
     <innioasis:tag_name>v1.2.1</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>59</innioasis:downloads>
+    <innioasis:downloads>70</innioasis:downloads>
     <innioasis:icon_url>https://github.com/Leska1337/better-Y/raw/main/screenshots/plus_logo.png</innioasis:icon_url>
     <link rel="enclosure" href="https://github.com/Leska1337/better-Y/releases/download/v1.2.1/better-Y_3.1.2_v1.2.1.apk" title="better-Y_3.1.2_v1.2.1.apk" length="59897592" type="application/vnd.android.package-archive" innioasis:download_count="6" innioasis:asset_id="832746253"/>
-    <link rel="enclosure" href="https://github.com/Leska1337/better-Y/releases/download/v1.2.1/rom.zip" title="rom.zip" length="180919261" type="application/x-zip-compressed" innioasis:download_count="39" innioasis:asset_id="832745198"/>
+    <link rel="enclosure" href="https://github.com/Leska1337/better-Y/releases/download/v1.2.1/rom.zip" title="rom.zip" length="180919261" type="application/x-zip-compressed" innioasis:download_count="49" innioasis:asset_id="832745198"/>
     <link rel="enclosure" href="https://github.com/Leska1337/better-Y/releases/download/v1.2.1/rom_type_b.zip" title="rom_type_b.zip" length="180938879" type="application/x-zip-compressed" innioasis:download_count="4" innioasis:asset_id="832744014"/>
     <content type="text">![Image](https://github.com/Leska1337/better-Y/blob/main/screenshots/1.2.0/1.2.0-header.png &quot;Header&quot;)
 
@@ -337,7 +337,7 @@ Type B is a Y1 that shipped from the factory with an OS older than 2.0.0. On suc
 &lt;/details&gt;
 
 &lt;details&gt;
-&lt;summary&gt;⚙️ &lt;b&gt;Status bar customization&lt;/b&gt;&lt;/summary&gt;
+&lt;summary&gt;⚙️ &lt;b&gt;Status bar customization&lt;/b&gt; — change the text color, choose between standard and centered styles, and hide icons you don&#x27;t need&lt;/summary&gt;
 &lt;div&gt;
 &lt;p&gt;&lt;/p&gt;
 
@@ -393,6 +393,8 @@ Type B is a Y1 that shipped from the factory with an OS older than 2.0.0. On suc
 &lt;/details&gt;
 
 &lt;p&gt;&amp;#9679;&amp;ensp;⚙️ &lt;b&gt;Main menu customization&lt;/b&gt; — hide the rows you do not use&lt;/p&gt;
+
+&lt;p&gt;&amp;#9679;&amp;ensp;⚙️ &lt;b&gt;List wraparound&lt;/b&gt; — when reaching the end or the beginning of a list, the selection loops back to the opposite side&lt;/p&gt;
 
 &lt;details&gt;
 &lt;summary&gt;&lt;b&gt;Playlists as a grid of covers&lt;/b&gt;&lt;/summary&gt;
@@ -497,8 +499,8 @@ Type B is a Y1 that shipped from the factory with an OS older than 2.0.0. On suc
 &lt;p&gt;&amp;#9679;&amp;ensp;&lt;b&gt;If an album contains tracks with different release dates, the album&#x27;s release year is now displayed as a range of two dates, from the earliest to the latest&lt;/b&gt;&lt;/p&gt;
 
 &gt; [!TIP]
-&gt; If you&#x27;re updating from version 1.0.0 or 1.1.0 and don&#x27;t want to lose your user data (settings, likes, playlists, bookmarks and reading progress), there are instructions in the Update section on how to update without losing your user data.
-&gt; After installation, caching the library is recommended (Settings &gt; better-Y &gt; Tools &gt; Cache library). If you&#x27;ve used better-Y before, clear the existing cache first (Settings &gt; Clear cache).
+&gt; **If you&#x27;re updating from version 1.0.0 or 1.1.0 and don&#x27;t want to lose your user data** (settings, likes, playlists, bookmarks and reading progress), there are instructions in the Update section on how to update without losing your user data.
+&gt; **After installation, caching the library is recommended** (Settings &gt; better-Y &gt; Tools &gt; Cache library). If you&#x27;ve used better-Y before, clear the existing cache first (Settings &gt; Clear cache).
 </content>
   </entry>
   <entry>
