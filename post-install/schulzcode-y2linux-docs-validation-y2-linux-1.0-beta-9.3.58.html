@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Y2Linux 1.0 Beta 9.3.58: Bluetooth at the screen wake, fast scrolling - Innioasis Updater</title>
+  <meta name="description" content="Y2Linux 1.0 Beta 9.3.58: Bluetooth at the screen wake, fast scrolling Release 1.0.0-beta.9.3.58 , Y2Reborn 1.0.0-beta.9.3.58 , kernel 6.18.56-y2linux-1.0.0-beta.9.3.58 ,">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.58.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Y2Linux 1.0 Beta 9.3.58: Bluetooth at the screen wake, fast scrolling - Innioasis Updater">
+  <meta property="og:description" content="Y2Linux 1.0 Beta 9.3.58: Bluetooth at the screen wake, fast scrolling Release 1.0.0-beta.9.3.58 , Y2Reborn 1.0.0-beta.9.3.58 , kernel 6.18.56-y2linux-1.0.0-beta.9.3.58 ,">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.58.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Y2Linux 1.0 Beta 9.3.58: Bluetooth at the screen wake, fast scrolling - Innioasis Updater">
+  <meta name="twitter:description" content="Y2Linux 1.0 Beta 9.3.58: Bluetooth at the screen wake, fast scrolling Release 1.0.0-beta.9.3.58 , Y2Reborn 1.0.0-beta.9.3.58 , kernel 6.18.56-y2linux-1.0.0-beta.9.3.58 ,">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.58.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.58.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Y2Linux 1.0 Beta 9.3.58: Bluetooth at the screen wake, fast scrolling</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="y2linux-10-beta-9358-bluetooth-at-the-screen-wake-fast-scrolling">Y2Linux 1.0 Beta 9.3.58: Bluetooth at the screen wake, fast scrolling</h1>
+<p>Release <code>1.0.0-beta.9.3.58</code>, Y2Reborn <code>1.0.0-beta.9.3.58</code>, kernel <code>6.18.56-y2linux-1.0.0-beta.9.3.58</code>, update sequence 21600, root <code>2026.08-platform-v1.334</code>. GitHub release <code>baseline-311</code> (build 311). Previous release: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.56.md">Beta 9.3.56</a> (9.3.57 was a test build only and was not published).</p>
+<p>This report is written for people who use the player. A short technical appendix is at the end.</p>
+<h2 id="in-one-paragraph">In one paragraph</h2>
+<p>Since Beta 9.3.54 the player switched Wi-Fi off after five minutes of music with the screen off and back on when the screen came on. Wi-Fi and Bluetooth share one radio chip: switching Wi-Fi on held up the music to Bluetooth headphones for about half a second, and some headphones dropped out each time the screen came on (<a href="https://github.com/SchulzCode/Y2Reborn/issues/265" target="_blank" rel="noopener noreferrer">Y2Reborn #265</a>). While music plays to Bluetooth headphones, Wi-Fi now stays on, as it did before 9.3.54. This release also makes fast scrolling with the wheel easier to control (<a href="https://github.com/SchulzCode/Y2Linux/issues/64" target="_blank" rel="noopener noreferrer">Y2Linux #64</a>, <a href="https://github.com/SchulzCode/Y2Reborn/issues/256" target="_blank" rel="noopener noreferrer">Y2Reborn #256</a>).</p>
+<h2 id="what-changed">What changed</h2>
+<ul><li><strong>No Bluetooth dropout when the screen comes on</strong>: with Bluetooth headphones playing, Wi-Fi is no longer switched<p>off while the screen is dark. With wired headphones or the speaker it still switches off after five minutes, as in 9.3.54 to 9.3.56, which saves battery. Internet radio keeps Wi-Fi on as before.</p></li><li><strong>Fast scrolling you can control</strong>: the wheel sends its clicks on a 10-ms grid and a fast spin has a short hitch<p>every few clicks. The player now takes the spin&#x27;s speed from the middle three of the last five clicks, which ignores the hitch and the quickest click. Letters Start (Settings → Buttons &amp; Wheel → Fast Scrolling) keeps its 13 levels, now spaced so that each one behaves differently. In letter mode a fast spin moves one letter per 150 ms instead of racing through the alphabet, and two rows per click only come on a quick turn (under 66 ms a click). Your saved level stays.</p></li></ul>
+<h2 id="how-it-was-tested">How it was tested</h2>
+<ul><li><strong>Tests</strong>: the Reborn tests, clippy, the platform gate and the release image tests passed.</li><li><strong>On a player</strong>: the release image is installed on the developer&#x27;s player (update Acknowledged, Reborn started).<p>180 wheel spins of six kinds (careful, quick rows, fast, flat-out, overshoot and back, spin then step) were sent to the player at five Letters Start levels; where the list stopped matched the computed result in all 180.</p></li></ul>
+<table><thead><tr><th>Letters Start</th><th>careful</th><th>quick rows</th><th>fast</th><th>flat-out</th></tr></thead><tbody><tr><td>Easiest</td><td>never</td><td>6 of 6, 5th click</td><td>6 of 6, 5th</td><td>6 of 6, 5th</td></tr><tr><td>-3</td><td>never</td><td>2 of 6, 11th</td><td>6 of 6, 5th</td><td>6 of 6, 5th</td></tr><tr><td>Normal</td><td>never</td><td>never</td><td>5 of 6, 7th</td><td>6 of 6, 7th</td></tr><tr><td>+3</td><td>never</td><td>never</td><td>5 of 6, 16th</td><td>6 of 6, 8th</td></tr><tr><td>Hardest</td><td>never</td><td>never</td><td>1 of 6, 13th</td><td>5 of 6, 15th</td></tr></tbody></table>
+<ul><li><strong>Bluetooth</strong>: the cause was found in error reports (see the appendix); the fix was not yet checked on a player<p>with headphones playing for more than five minutes with the screen off.</p></li></ul>
+<h2 id="updating">Updating</h2>
+<p>Settings → System → Software Update → <strong>Update Now</strong>. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. <strong>Restore Previous System</strong> (Settings → System → About, tap Version seven times, then Diagnostics) goes back to the version you had.</p>
+<h2 id="known-issues">Known issues</h2>
+<ul><li>If music was paused long enough for Wi-Fi to switch off and you then start it from the headphones with the<p>screen off, turning the screen on can still cause one short Bluetooth dropout.</p></li><li>Everything listed for <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.54.md%23known-issues&amp;anchor=known-issues">Beta 9.3.54</a> still applies.</li></ul>
+<h2 id="technical-appendix">Technical appendix</h2>
+<ul><li>Finding F84 (report f438f6e5, install 9fddc85b, 9.3.56): all five BlueALSA `Y2 stall: stream N ms behind real<p>time<code>warnings (440–685 ms) sit next to the kernel&#x27;s</code> send Wi-Fi Start command`; wakes of a parked system without a Wi-Fi start (11:37:49, 11:55:14) did not stall, and a Wi-Fi start without a wake gave an ALSA xrun. Fleet reports since 2026-11-20 (deduplicated): stalls next to a Wi-Fi start 1–2 per release up to 9.3.53, 28 on 9.3.55, 36 on 9.3.56; stalls after a screen wake without a Wi-Fi start 0 on 9.3.55/9.3.56, so core parking is not the cause.</p></li><li>Cause: Reborn <code>32342af</code> (power plan 2026-12, 3b, Beta 9.3.54) let <code>wifi_idle_power_down</code> run during dark local<p>playback; the screen wake&#x27;s <code>wifi_idle_restore</code> then powers the radio up under a running A2DP stream. Fix Reborn <code>5d2089e</code>: <code>wifi_idle_tick</code> passes <code>streaming || headphones</code> (playing to <code>AudioOutput::Bluetooth</code>) as <code>in_use</code>. While headphones stream, their link keeps the BTIF clock and deep idle busy anyway.</p></li><li>Wheel: Reborn <code>4901779</code> (9.3.57: median of five, 13 levels, <code>LETTER_PACE</code> 150 ms, <code>WHEEL_DOUBLE_STEP_US</code> 66 ms) and<p><code>5d278f2</code> (spin speed = mean of the middle three of the last five gaps; ladder (80,4) (64,4) (60,4) (56,4) (54,4) (54,5) (54,6) (50,6) (50,7) (46,7) (46,10) (44,10) (36,10) ms/detents, Normal (54,6)). Evidence: Y2Reborn <code>docs/ui/REBORN-WHEEL-CADENCE.md</code>. Device replay on build 311: <code>/dev/input/event3</code> over SSH, 36 synthetic spins × 5 levels, Letters Stay 0.7 s, 180/180 end focus equal to the model.</p></li><li>Images built from Linux <code>e9a1fc8f</code>, Reborn <code>376aa2d</code>.</li></ul></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

@@ -39,7 +39,7 @@
         "name": "rom-linux.zip",
         "browser_download_url": "https://github.com/y1-community/y1-linux-rom-mirror/releases/download/0.0.1/rom-linux.zip",
         "size": 557978080,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/zip",
         "created_at": "2026-11-24T17:47:04Z",
         "updated_at": "2026-11-24T17:47:21Z",
@@ -90,19 +90,19 @@
         "url": "https://api.github.com/repos/y1-community/y1-linux-rom-mirror/releases/assets/733018829"
       },
       {
-        "id": 839959349,
+        "id": 841809480,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y1-linux-rom-mirror/releases/download/0.0.1/stats.txt",
         "size": 3856,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-06T07:32:37Z",
-        "updated_at": "2026-12-06T07:32:37Z",
-        "url": "https://api.github.com/repos/y1-community/y1-linux-rom-mirror/releases/assets/839959349"
+        "created_at": "2026-12-06T17:09:39Z",
+        "updated_at": "2026-12-06T17:09:39Z",
+        "url": "https://api.github.com/repos/y1-community/y1-linux-rom-mirror/releases/assets/841809480"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 6,
+    "downloads": 7,
     "download_breakdown": {
       "tag": "0.0.1",
       "mirrors": "",
@@ -120,7 +120,7 @@
         {
           "name": "rom-linux.zip",
           "url": "https://github.com/y1-community/y1-linux-rom-mirror/releases/download/0.0.1/rom-linux.zip",
-          "downloads": 1
+          "downloads": 2
         },
         {
           "name": "rom-macos.zip",
