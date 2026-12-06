@@ -1,5 +1,331 @@
 [
   {
+    "id": 470600191,
+    "tag_name": "y2-2.1.8-04",
+    "name": "Portable Flashing Package: (Y2) EXPERIMENTAL 2.1.8 04",
+    "body": "<p align=\"center\">\n  <a href=\"https://innioasis.app/guide.html?repo=norocoral%2Fnugget-y1&amp;tag=y2-2.1.8-04#download-updater\"><img src=\"https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-updater.svg\" width=\"400\" alt=\"Get it on Updater CE - with guided install\"></a>\n</p>\n\n### Downloads\n\n**Y2 \u00b7 Stock**\n\n<p align=\"center\">\n  <a href=\"https://innioasis.app/firmware.html?repo=norocoral%2Fnugget-y1&amp;tag=y2-2.1.8-04&amp;asset=rom_y2.zip&amp;platform=windows&amp;mirror=y1-community%2Fnugget-y1-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-windows.svg\" width=\"400\" alt=\"Download .zip for Windows for Y2 \u00b7 Stock - x86-64 \u00b7 portable package\"></a>\n  <a href=\"https://innioasis.app/firmware.html?repo=norocoral%2Fnugget-y1&amp;tag=y2-2.1.8-04&amp;asset=rom_y2.zip&amp;platform=windows-legacy&amp;mirror=y1-community%2Fnugget-y1-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-windows-legacy.svg\" width=\"400\" alt=\"Download .zip for Windows 7 for Y2 \u00b7 Stock - XP/7/8.1 \u00b7 SP Flash Tool guide\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://innioasis.app/firmware.html?repo=norocoral%2Fnugget-y1&amp;tag=y2-2.1.8-04&amp;asset=rom_y2.zip&amp;platform=linux&amp;mirror=y1-community%2Fnugget-y1-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-linux.svg\" width=\"400\" alt=\"Download .zip for Linux for Y2 \u00b7 Stock - x86-64 \u00b7 portable package\"></a>\n  <a href=\"https://innioasis.app/firmware.html?repo=norocoral%2Fnugget-y1&amp;tag=y2-2.1.8-04&amp;asset=rom_y2.zip&amp;platform=linux-arm64&amp;mirror=y1-community%2Fnugget-y1-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-linux-arm64.svg\" width=\"400\" alt=\"Download .zip for Linux arm64 for Y2 \u00b7 Stock - portable package\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://innioasis.app/firmware.html?repo=norocoral%2Fnugget-y1&amp;tag=y2-2.1.8-04&amp;asset=rom_y2.zip&amp;platform=linux-legacy&amp;mirror=y1-community%2Fnugget-y1-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-linux-legacy.svg\" width=\"400\" alt=\"Download .zip for 32-bit Linux for Y2 \u00b7 Stock - pre-AppImage \u00b7 SP Flash Tool\"></a>\n  <a href=\"https://innioasis.app/firmware.html?repo=norocoral%2Fnugget-y1&amp;tag=y2-2.1.8-04&amp;asset=rom_y2.zip&amp;platform=macos&amp;mirror=y1-community%2Fnugget-y1-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-macos.svg\" width=\"400\" alt=\"Download .zip for macOS 12+ for Y2 \u00b7 Stock - Intel + Apple silicon\"></a>\n</p>\n\n---\n\nAdd logging by reborn\n\n<!-- portable-mirror:{\"assets\":[{\"model\":\"Y2\",\"name\":\"rom_y2-windows.zip\",\"platform\":\"windows\",\"sha256\":\"e82195a7ae295407954f38564a9eb7cb78236143de418f26ba9e1fd915740221\",\"size\":264861217,\"source_asset\":\"rom_y2.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"rom_y2-windows-legacy.zip\",\"platform\":\"windows-legacy\",\"sha256\":\"4e8016235b199076e871700f2186656c5cbc2c557db9f3f056cb0eceb3b68d72\",\"size\":149954309,\"source_asset\":\"rom_y2.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"rom_y2-linux.zip\",\"platform\":\"linux\",\"sha256\":\"a2a049282720ef69e93bd4c6834189c7ff73edc34a14ff8a5fd8e73cfa6b7631\",\"size\":376798501,\"source_asset\":\"rom_y2.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"rom_y2-linux-arm64.zip\",\"platform\":\"linux-arm64\",\"sha256\":\"2f41cf7e707dd848a3ac951388e54bc679062cf221b6b16ecfc04dce54bceabb\",\"size\":201701571,\"source_asset\":\"rom_y2.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"rom_y2-linux-legacy.zip\",\"platform\":\"linux-legacy\",\"sha256\":\"ca186c27fe7a59d20e6cf182cb0babb1b9a2fdb3c88057dd0de01476ec768876\",\"size\":148368638,\"source_asset\":\"rom_y2.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"rom_y2-macos.zip\",\"platform\":\"macos\",\"sha256\":\"a2001d91cffa9abf1b348ee80cb6ace4d1a3316479b6b34d5a970e0c0993ee3a\",\"size\":184371263,\"source_asset\":\"rom_y2.zip\",\"type\":\"Stock\"}],\"built_at\":\"2026-12-05T19:31:30Z\",\"button_assets\":[{\"name\":\"release-button-updater.svg\",\"size\":1540},{\"name\":\"release-button-windows.svg\",\"size\":1522},{\"name\":\"release-button-windows-legacy.svg\",\"size\":1536},{\"name\":\"release-button-linux.svg\",\"size\":1518},{\"name\":\"release-button-linux-arm64.svg\",\"size\":1510},{\"name\":\"release-button-linux-legacy.svg\",\"size\":1538},{\"name\":\"release-button-macos.svg\",\"size\":1516}],\"failures\":[],\"fingerprint\":\"f3ef0aece6ad2a80222a92a6e0a6b4dc8185e94eb1846214d4a739a8f83ae734\",\"original_asset_sizes\":{\"rockbox_sdcard.zip\":4555931,\"rom_y2.zip\":75062912},\"original_assets\":[\"rockbox_sdcard.zip\",\"rom_y2.zip\"],\"platforms\":{\"linux\":\"7114ad03045c23ce910237ab649c1be90192349545064506f09287dcfa53dcbe\",\"linux-arm64\":\"dcb5c0ef9c62445b06c9ea746df87036cb3e603bd974a2ed27d5fe9605ba3f58\",\"linux-legacy\":\"b4b6fe48b9e3c0362e845bd2f97aef3383e8ec98282c55c7618f247f4a3655ef\",\"macos\":\"3167732d711eaba39e36077f5403fd70d3a952e4b9a1e34d109555ad6100122c\",\"windows\":\"4967a4f65757aa19e0748444ad1a0cafa144ba969c7e3386b4c11da24ddb6aac\",\"windows-legacy\":\"28d6ffe9fb0f0673815b2b330076b8d768f94563c435c701dc10c794fb92e966\"},\"skipped\":[{\"name\":\"rockbox_sdcard.zip\",\"reason\":\"no scatter file\"}],\"source_fingerprint\":\"ccf06437e686ea27579e2b3bd38d793f72074c3d6e819fa84ef678b318c97c5a\",\"stats\":{\"baseline\":{},\"generated_at\":\"2026-12-05T19:31:30Z\",\"retired\":{}},\"updater\":{\"linux\":{\"driver\":null,\"name\":\"UpdaterCE-Linux-Portable.zip\",\"size\":304397377,\"tag\":\"2.5.6.5\"},\"linux-arm64\":{\"driver\":null,\"name\":\"UpdaterCE-Linux-Portable-arm64.zip\",\"size\":128413832,\"tag\":\"2.5.6.5\"},\"linux-legacy\":{\"driver\":null,\"name\":\"flash_tool_linux.zip\",\"size\":73234593,\"tag\":\"flash_tool\"},\"macos\":{\"driver\":null,\"name\":\"Innioasis.Updater.for.Mac.dmg\",\"size\":109258325,\"tag\":\"2.5.6.5\"},\"windows\":{\"driver\":null,\"name\":\"UpdaterCE-Windows-Portable.zip\",\"size\":189956744,\"tag\":\"2.5.6.5\"},\"windows-legacy\":{\"driver\":{\"digest\":\"sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98\",\"id\":735816514,\"name\":\"1.Install.Driver.First.and.Reboot.PC.exe\",\"repo\":\"y1-community/innioasis-updater\",\"size\":9534578,\"tag\":\"flash_tool\",\"updated_at\":\"2026-11-11T14:32:21Z\",\"url\":\"https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe\"},\"name\":\"flash_tool_windows.zip\",\"size\":65386356,\"tag\":\"flash_tool\"}},\"v\":17} -->\n",
+    "draft": false,
+    "prerelease": false,
+    "created_at": "2026-12-05T13:36:41Z",
+    "published_at": "2026-12-05T19:31:32Z",
+    "html_url": "https://github.com/y1-community/nugget-y1-mirror/releases/tag/y2-2.1.8-04",
+    "icon_url": "",
+    "icon_dark_url": "",
+    "assets": [
+      {
+        "id": 837954190,
+        "name": "rockbox_sdcard.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-04/rockbox_sdcard.zip",
+        "size": 4555931,
+        "download_count": 2,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T19:31:45Z",
+        "updated_at": "2026-12-05T19:31:45Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837954190"
+      },
+      {
+        "id": 837953662,
+        "name": "rom_y2-linux-arm64.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-04/rom_y2-linux-arm64.zip",
+        "size": 201701571,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T19:31:33Z",
+        "updated_at": "2026-12-05T19:31:45Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837953662"
+      },
+      {
+        "id": 837953661,
+        "name": "rom_y2-linux-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-04/rom_y2-linux-legacy.zip",
+        "size": 148368638,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T19:31:33Z",
+        "updated_at": "2026-12-05T19:31:43Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837953661"
+      },
+      {
+        "id": 837953656,
+        "name": "rom_y2-linux.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-04/rom_y2-linux.zip",
+        "size": 376798501,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T19:31:33Z",
+        "updated_at": "2026-12-05T19:31:52Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837953656"
+      },
+      {
+        "id": 837954134,
+        "name": "rom_y2-macos.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-04/rom_y2-macos.zip",
+        "size": 184371263,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T19:31:43Z",
+        "updated_at": "2026-12-05T19:31:51Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837954134"
+      },
+      {
+        "id": 837953657,
+        "name": "rom_y2-windows-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-04/rom_y2-windows-legacy.zip",
+        "size": 149954309,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T19:31:33Z",
+        "updated_at": "2026-12-05T19:31:44Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837953657"
+      },
+      {
+        "id": 837953654,
+        "name": "rom_y2-windows.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-04/rom_y2-windows.zip",
+        "size": 264861217,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T19:31:33Z",
+        "updated_at": "2026-12-05T19:31:48Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837953654"
+      },
+      {
+        "id": 837954245,
+        "name": "rom_y2.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-04/rom_y2.zip",
+        "size": 75062912,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T19:31:45Z",
+        "updated_at": "2026-12-05T19:31:49Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837954245"
+      },
+      {
+        "id": 839040389,
+        "name": "stats.txt",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-04/stats.txt",
+        "size": 4290,
+        "download_count": 0,
+        "content_type": "text/plain; charset=utf-8",
+        "created_at": "2026-12-06T01:45:07Z",
+        "updated_at": "2026-12-06T01:45:07Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/839040389"
+      }
+    ],
+    "mirror_downloads": 0,
+    "downloads": 9,
+    "download_breakdown": {
+      "tag": "y2-2.1.8-04",
+      "mirrors": "",
+      "firmware": [
+        {
+          "name": "rockbox_sdcard.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-04/rockbox_sdcard.zip",
+          "downloads": 2
+        },
+        {
+          "name": "rom_y2-linux-arm64.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-04/rom_y2-linux-arm64.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-linux-legacy.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-04/rom_y2-linux-legacy.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-linux.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-04/rom_y2-linux.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-macos.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-04/rom_y2-macos.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-windows-legacy.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-04/rom_y2-windows-legacy.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-windows.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-04/rom_y2-windows.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-04/rom_y2.zip",
+          "downloads": 1
+        }
+      ],
+      "portable": []
+    }
+  },
+  {
+    "id": 470598377,
+    "tag_name": "y2-2.1.8-03",
+    "name": "Portable Flashing Package: (Y2) EXPERIMENTAL 2.1.8 03",
+    "body": "<p align=\"center\">\n  <a href=\"https://innioasis.app/guide.html?repo=norocoral%2Fnugget-y1&amp;tag=y2-2.1.8-03#download-updater\"><img src=\"https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-updater.svg\" width=\"400\" alt=\"Get it on Updater CE - with guided install\"></a>\n</p>\n\n### Downloads\n\n**Y2 \u00b7 Stock**\n\n<p align=\"center\">\n  <a href=\"https://innioasis.app/firmware.html?repo=norocoral%2Fnugget-y1&amp;tag=y2-2.1.8-03&amp;asset=rom_y2.zip&amp;platform=windows&amp;mirror=y1-community%2Fnugget-y1-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-windows.svg\" width=\"400\" alt=\"Download .zip for Windows for Y2 \u00b7 Stock - x86-64 \u00b7 portable package\"></a>\n  <a href=\"https://innioasis.app/firmware.html?repo=norocoral%2Fnugget-y1&amp;tag=y2-2.1.8-03&amp;asset=rom_y2.zip&amp;platform=windows-legacy&amp;mirror=y1-community%2Fnugget-y1-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-windows-legacy.svg\" width=\"400\" alt=\"Download .zip for Windows 7 for Y2 \u00b7 Stock - XP/7/8.1 \u00b7 SP Flash Tool guide\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://innioasis.app/firmware.html?repo=norocoral%2Fnugget-y1&amp;tag=y2-2.1.8-03&amp;asset=rom_y2.zip&amp;platform=linux&amp;mirror=y1-community%2Fnugget-y1-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-linux.svg\" width=\"400\" alt=\"Download .zip for Linux for Y2 \u00b7 Stock - x86-64 \u00b7 portable package\"></a>\n  <a href=\"https://innioasis.app/firmware.html?repo=norocoral%2Fnugget-y1&amp;tag=y2-2.1.8-03&amp;asset=rom_y2.zip&amp;platform=linux-arm64&amp;mirror=y1-community%2Fnugget-y1-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-linux-arm64.svg\" width=\"400\" alt=\"Download .zip for Linux arm64 for Y2 \u00b7 Stock - portable package\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://innioasis.app/firmware.html?repo=norocoral%2Fnugget-y1&amp;tag=y2-2.1.8-03&amp;asset=rom_y2.zip&amp;platform=linux-legacy&amp;mirror=y1-community%2Fnugget-y1-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-linux-legacy.svg\" width=\"400\" alt=\"Download .zip for 32-bit Linux for Y2 \u00b7 Stock - pre-AppImage \u00b7 SP Flash Tool\"></a>\n  <a href=\"https://innioasis.app/firmware.html?repo=norocoral%2Fnugget-y1&amp;tag=y2-2.1.8-03&amp;asset=rom_y2.zip&amp;platform=macos&amp;mirror=y1-community%2Fnugget-y1-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-macos.svg\" width=\"400\" alt=\"Download .zip for macOS 12+ for Y2 \u00b7 Stock - Intel + Apple silicon\"></a>\n</p>\n\n---\n\nAdded logs\n\n<!-- portable-mirror:{\"assets\":[{\"model\":\"Y2\",\"name\":\"rom_y2-windows.zip\",\"platform\":\"windows\",\"sha256\":\"e44ac4df95f7f1ddd7a584de839f6435380b9a4ccf3c4ae99c0c2fd2d6f4a322\",\"size\":264781783,\"source_asset\":\"rom_y2.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"rom_y2-windows-legacy.zip\",\"platform\":\"windows-legacy\",\"sha256\":\"eff9ff8a970836ac1d87a95fb85e9e26e677193f0b72b8708e7be62ef90b17ab\",\"size\":149874875,\"source_asset\":\"rom_y2.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"rom_y2-linux.zip\",\"platform\":\"linux\",\"sha256\":\"1259e352816edccf144640473108db80cf487c49b0c903b3e3556af123048ff4\",\"size\":376719067,\"source_asset\":\"rom_y2.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"rom_y2-linux-arm64.zip\",\"platform\":\"linux-arm64\",\"sha256\":\"49ff5e636a94d3e0c1df1b36726ad3a050a716893c2eac72c126148b1f88df8d\",\"size\":201622137,\"source_asset\":\"rom_y2.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"rom_y2-linux-legacy.zip\",\"platform\":\"linux-legacy\",\"sha256\":\"40fe8d07728ebdf08f610cdf34b32866e44b4da83cc1631ab28e9e9001eb93e9\",\"size\":148289204,\"source_asset\":\"rom_y2.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"rom_y2-macos.zip\",\"platform\":\"macos\",\"sha256\":\"aaf855c8f978545f1359f60c0ac6ab48554823804b7ee760b78d4d890c20712a\",\"size\":184291829,\"source_asset\":\"rom_y2.zip\",\"type\":\"Stock\"}],\"built_at\":\"2026-12-05T19:28:39Z\",\"button_assets\":[{\"name\":\"release-button-updater.svg\",\"size\":1540},{\"name\":\"release-button-windows.svg\",\"size\":1522},{\"name\":\"release-button-windows-legacy.svg\",\"size\":1536},{\"name\":\"release-button-linux.svg\",\"size\":1518},{\"name\":\"release-button-linux-arm64.svg\",\"size\":1510},{\"name\":\"release-button-linux-legacy.svg\",\"size\":1538},{\"name\":\"release-button-macos.svg\",\"size\":1516}],\"failures\":[],\"fingerprint\":\"8656d43b902015ecdf79e830f914c1a94e9f3782b00f553840e2f069104ce777\",\"original_asset_sizes\":{\"rockbox_sdcard.zip\":4555758,\"rom_y2.zip\":74983479},\"original_assets\":[\"rockbox_sdcard.zip\",\"rom_y2.zip\"],\"platforms\":{\"linux\":\"c3638c060b48da55b99bacdbb675070e1b55a78910043e260147dc2d39901f02\",\"linux-arm64\":\"7e4e70c7d0a0a23b84549e957ca94d9142bbe9f7b88c631878f06c843df1f1bc\",\"linux-legacy\":\"2c035862b53902e6d6a8ae4b1f49a65255230c226a0e7813990472d139fe3918\",\"macos\":\"92d5e19d35d51a3095c03dc0b6027f0316feb02e74ffcd077abc4a5eb5508f70\",\"windows\":\"381375bfb791526ef00492fdf4c745426847362aa569c6c55a26df8d52f5a7cc\",\"windows-legacy\":\"062c930ac9d428209b2a79834e6b0e8964a6dc98e089744586028f42f6139a09\"},\"skipped\":[{\"name\":\"rockbox_sdcard.zip\",\"reason\":\"no scatter file\"}],\"source_fingerprint\":\"7c7e788661cf3e7a53312688f30c44c3c2032860b230265bbb8110b9412295af\",\"stats\":{\"baseline\":{},\"generated_at\":\"2026-12-05T19:28:39Z\",\"retired\":{}},\"updater\":{\"linux\":{\"driver\":null,\"name\":\"UpdaterCE-Linux-Portable.zip\",\"size\":304397377,\"tag\":\"2.5.6.5\"},\"linux-arm64\":{\"driver\":null,\"name\":\"UpdaterCE-Linux-Portable-arm64.zip\",\"size\":128413832,\"tag\":\"2.5.6.5\"},\"linux-legacy\":{\"driver\":null,\"name\":\"flash_tool_linux.zip\",\"size\":73234593,\"tag\":\"flash_tool\"},\"macos\":{\"driver\":null,\"name\":\"Innioasis.Updater.for.Mac.dmg\",\"size\":109258325,\"tag\":\"2.5.6.5\"},\"windows\":{\"driver\":null,\"name\":\"UpdaterCE-Windows-Portable.zip\",\"size\":189956744,\"tag\":\"2.5.6.5\"},\"windows-legacy\":{\"driver\":{\"digest\":\"sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98\",\"id\":735816514,\"name\":\"1.Install.Driver.First.and.Reboot.PC.exe\",\"repo\":\"y1-community/innioasis-updater\",\"size\":9534578,\"tag\":\"flash_tool\",\"updated_at\":\"2026-11-11T14:32:21Z\",\"url\":\"https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe\"},\"name\":\"flash_tool_windows.zip\",\"size\":65386356,\"tag\":\"flash_tool\"}},\"v\":17} -->\n",
+    "draft": false,
+    "prerelease": false,
+    "created_at": "2026-12-05T13:36:41Z",
+    "published_at": "2026-12-05T19:28:40Z",
+    "html_url": "https://github.com/y1-community/nugget-y1-mirror/releases/tag/y2-2.1.8-03",
+    "icon_url": "",
+    "icon_dark_url": "",
+    "assets": [
+      {
+        "id": 837945083,
+        "name": "rockbox_sdcard.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-03/rockbox_sdcard.zip",
+        "size": 4555758,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T19:28:53Z",
+        "updated_at": "2026-12-05T19:28:54Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837945083"
+      },
+      {
+        "id": 837944486,
+        "name": "rom_y2-linux-arm64.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-03/rom_y2-linux-arm64.zip",
+        "size": 201622137,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T19:28:42Z",
+        "updated_at": "2026-12-05T19:28:56Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837944486"
+      },
+      {
+        "id": 837944484,
+        "name": "rom_y2-linux-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-03/rom_y2-linux-legacy.zip",
+        "size": 148289204,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T19:28:42Z",
+        "updated_at": "2026-12-05T19:28:52Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837944484"
+      },
+      {
+        "id": 837944487,
+        "name": "rom_y2-linux.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-03/rom_y2-linux.zip",
+        "size": 376719067,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T19:28:42Z",
+        "updated_at": "2026-12-05T19:29:07Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837944487"
+      },
+      {
+        "id": 837945063,
+        "name": "rom_y2-macos.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-03/rom_y2-macos.zip",
+        "size": 184291829,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T19:28:53Z",
+        "updated_at": "2026-12-05T19:29:04Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837945063"
+      },
+      {
+        "id": 837944475,
+        "name": "rom_y2-windows-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-03/rom_y2-windows-legacy.zip",
+        "size": 149874875,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T19:28:42Z",
+        "updated_at": "2026-12-05T19:28:53Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837944475"
+      },
+      {
+        "id": 837944474,
+        "name": "rom_y2-windows.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-03/rom_y2-windows.zip",
+        "size": 264781783,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T19:28:42Z",
+        "updated_at": "2026-12-05T19:29:04Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837944474"
+      },
+      {
+        "id": 837945125,
+        "name": "rom_y2.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-03/rom_y2.zip",
+        "size": 74983479,
+        "download_count": 0,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T19:28:54Z",
+        "updated_at": "2026-12-05T19:29:01Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837945125"
+      },
+      {
+        "id": 839040292,
+        "name": "stats.txt",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-03/stats.txt",
+        "size": 4230,
+        "download_count": 0,
+        "content_type": "text/plain; charset=utf-8",
+        "created_at": "2026-12-06T01:45:05Z",
+        "updated_at": "2026-12-06T01:45:05Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/839040292"
+      }
+    ],
+    "mirror_downloads": 0,
+    "downloads": 7,
+    "download_breakdown": {
+      "tag": "y2-2.1.8-03",
+      "mirrors": "",
+      "firmware": [
+        {
+          "name": "rockbox_sdcard.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-03/rockbox_sdcard.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-linux-arm64.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-03/rom_y2-linux-arm64.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-linux-legacy.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-03/rom_y2-linux-legacy.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-linux.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-03/rom_y2-linux.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-macos.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-03/rom_y2-macos.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-windows-legacy.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-03/rom_y2-windows-legacy.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-windows.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-03/rom_y2-windows.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-03/rom_y2.zip",
+          "downloads": 0
+        }
+      ],
+      "portable": []
+    }
+  },
+  {
     "id": 470596814,
     "tag_name": "y2-2.1.8-02",
     "name": "Portable Flashing Package: (Y2) EXPERIMENTAL 2.1.8 02",
@@ -11,13 +337,154 @@
     "html_url": "https://github.com/y1-community/nugget-y1-mirror/releases/tag/y2-2.1.8-02",
     "icon_url": "",
     "icon_dark_url": "",
-    "assets": [],
+    "assets": [
+      {
+        "id": 837936768,
+        "name": "rockbox_sdcard.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-02/rockbox_sdcard.zip",
+        "size": 4555251,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T19:26:01Z",
+        "updated_at": "2026-12-05T19:26:02Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837936768"
+      },
+      {
+        "id": 837936402,
+        "name": "rom_y2-linux-arm64.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-02/rom_y2-linux-arm64.zip",
+        "size": 201622137,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T19:25:52Z",
+        "updated_at": "2026-12-05T19:26:03Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837936402"
+      },
+      {
+        "id": 837936400,
+        "name": "rom_y2-linux-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-02/rom_y2-linux-legacy.zip",
+        "size": 148289204,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T19:25:52Z",
+        "updated_at": "2026-12-05T19:26:00Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837936400"
+      },
+      {
+        "id": 837936403,
+        "name": "rom_y2-linux.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-02/rom_y2-linux.zip",
+        "size": 376719067,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T19:25:52Z",
+        "updated_at": "2026-12-05T19:26:15Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837936403"
+      },
+      {
+        "id": 837936746,
+        "name": "rom_y2-macos.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-02/rom_y2-macos.zip",
+        "size": 184291829,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T19:26:01Z",
+        "updated_at": "2026-12-05T19:26:12Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837936746"
+      },
+      {
+        "id": 837936398,
+        "name": "rom_y2-windows-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-02/rom_y2-windows-legacy.zip",
+        "size": 149874875,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T19:25:52Z",
+        "updated_at": "2026-12-05T19:26:01Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837936398"
+      },
+      {
+        "id": 837936394,
+        "name": "rom_y2-windows.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-02/rom_y2-windows.zip",
+        "size": 264781783,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T19:25:52Z",
+        "updated_at": "2026-12-05T19:26:07Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837936394"
+      },
+      {
+        "id": 837936826,
+        "name": "rom_y2.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-02/rom_y2.zip",
+        "size": 74983479,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T19:26:02Z",
+        "updated_at": "2026-12-05T19:26:08Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837936826"
+      },
+      {
+        "id": 839040165,
+        "name": "stats.txt",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-02/stats.txt",
+        "size": 4290,
+        "download_count": 0,
+        "content_type": "text/plain; charset=utf-8",
+        "created_at": "2026-12-06T01:45:02Z",
+        "updated_at": "2026-12-06T01:45:03Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/839040165"
+      }
+    ],
     "mirror_downloads": 0,
-    "downloads": 0,
+    "downloads": 8,
     "download_breakdown": {
       "tag": "y2-2.1.8-02",
       "mirrors": "",
-      "firmware": [],
+      "firmware": [
+        {
+          "name": "rockbox_sdcard.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-02/rockbox_sdcard.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-linux-arm64.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-02/rom_y2-linux-arm64.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-linux-legacy.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-02/rom_y2-linux-legacy.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-linux.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-02/rom_y2-linux.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-macos.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-02/rom_y2-macos.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-windows-legacy.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-02/rom_y2-windows-legacy.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-windows.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-02/rom_y2-windows.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-02/rom_y2.zip",
+          "downloads": 1
+        }
+      ],
       "portable": []
     }
   },
@@ -35,72 +502,6 @@
     "icon_dark_url": "",
     "assets": [
       {
-        "id": 837928525,
-        "name": "rom_y2-linux.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-linux.zip",
-        "size": 376724092,
-        "download_count": 0,
-        "content_type": "application/zip",
-        "created_at": "2026-12-05T19:23:08Z",
-        "updated_at": "2026-12-05T19:23:25Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837928525"
-      },
-      {
-        "id": 837928526,
-        "name": "rom_y2-windows-legacy.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-windows-legacy.zip",
-        "size": 149879900,
-        "download_count": 0,
-        "content_type": "application/zip",
-        "created_at": "2026-12-05T19:23:08Z",
-        "updated_at": "2026-12-05T19:23:16Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837928526"
-      },
-      {
-        "id": 837928528,
-        "name": "rom_y2-windows.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-windows.zip",
-        "size": 264786808,
-        "download_count": 0,
-        "content_type": "application/zip",
-        "created_at": "2026-12-05T19:23:08Z",
-        "updated_at": "2026-12-05T19:23:23Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837928528"
-      },
-      {
-        "id": 837928530,
-        "name": "rom_y2-linux-arm64.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-linux-arm64.zip",
-        "size": 201627162,
-        "download_count": 0,
-        "content_type": "application/zip",
-        "created_at": "2026-12-05T19:23:08Z",
-        "updated_at": "2026-12-05T19:23:19Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837928530"
-      },
-      {
-        "id": 837928533,
-        "name": "rom_y2-linux-legacy.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-linux-legacy.zip",
-        "size": 148294229,
-        "download_count": 0,
-        "content_type": "application/zip",
-        "created_at": "2026-12-05T19:23:08Z",
-        "updated_at": "2026-12-05T19:23:17Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837928533"
-      },
-      {
-        "id": 837928966,
-        "name": "rom_y2-macos.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-macos.zip",
-        "size": 184296854,
-        "download_count": 0,
-        "content_type": "application/zip",
-        "created_at": "2026-12-05T19:23:17Z",
-        "updated_at": "2026-12-05T19:23:24Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837928966"
-      },
-      {
         "id": 837928997,
         "name": "rockbox_sdcard.zip",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rockbox_sdcard.zip",
@@ -112,73 +513,139 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837928997"
       },
       {
+        "id": 837928530,
+        "name": "rom_y2-linux-arm64.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-linux-arm64.zip",
+        "size": 201627162,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T19:23:08Z",
+        "updated_at": "2026-12-05T19:23:19Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837928530"
+      },
+      {
+        "id": 837928533,
+        "name": "rom_y2-linux-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-linux-legacy.zip",
+        "size": 148294229,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T19:23:08Z",
+        "updated_at": "2026-12-05T19:23:17Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837928533"
+      },
+      {
+        "id": 837928525,
+        "name": "rom_y2-linux.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-linux.zip",
+        "size": 376724092,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T19:23:08Z",
+        "updated_at": "2026-12-05T19:23:25Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837928525"
+      },
+      {
+        "id": 837928966,
+        "name": "rom_y2-macos.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-macos.zip",
+        "size": 184296854,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T19:23:17Z",
+        "updated_at": "2026-12-05T19:23:24Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837928966"
+      },
+      {
+        "id": 837928526,
+        "name": "rom_y2-windows-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-windows-legacy.zip",
+        "size": 149879900,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T19:23:08Z",
+        "updated_at": "2026-12-05T19:23:16Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837928526"
+      },
+      {
+        "id": 837928528,
+        "name": "rom_y2-windows.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-windows.zip",
+        "size": 264786808,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T19:23:08Z",
+        "updated_at": "2026-12-05T19:23:23Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837928528"
+      },
+      {
         "id": 837929043,
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2.zip",
         "size": 74988504,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-12-05T19:23:18Z",
         "updated_at": "2026-12-05T19:23:21Z",
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837929043"
       },
       {
-        "id": 837929108,
+        "id": 839040056,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/stats.txt",
-        "size": 2658,
+        "size": 4231,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-05T19:23:19Z",
-        "updated_at": "2026-12-05T19:23:19Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837929108"
+        "created_at": "2026-12-06T01:45:00Z",
+        "updated_at": "2026-12-06T01:45:01Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/839040056"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 0,
+    "downloads": 7,
     "download_breakdown": {
       "tag": "y2-2.1.8-01",
       "mirrors": "",
       "firmware": [
-        {
-          "name": "rom_y2-linux.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-linux.zip",
-          "downloads": 0
-        },
-        {
-          "name": "rom_y2-windows-legacy.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-windows-legacy.zip",
-          "downloads": 0
-        },
-        {
-          "name": "rom_y2-windows.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-windows.zip",
-          "downloads": 0
-        },
-        {
-          "name": "rom_y2-linux-arm64.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-linux-arm64.zip",
-          "downloads": 0
-        },
-        {
-          "name": "rom_y2-linux-legacy.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-linux-legacy.zip",
-          "downloads": 0
-        },
-        {
-          "name": "rom_y2-macos.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-macos.zip",
-          "downloads": 0
-        },
         {
           "name": "rockbox_sdcard.zip",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rockbox_sdcard.zip",
           "downloads": 0
         },
         {
+          "name": "rom_y2-linux-arm64.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-linux-arm64.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-linux-legacy.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-linux-legacy.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-linux.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-linux.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-macos.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-macos.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-windows-legacy.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-windows-legacy.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-windows.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2-windows.zip",
+          "downloads": 1
+        },
+        {
           "name": "rom_y2.zip",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-01/rom_y2.zip",
-          "downloads": 0
+          "downloads": 1
         }
       ],
       "portable": []
@@ -198,15 +665,15 @@
     "icon_dark_url": "",
     "assets": [
       {
-        "id": 836826029,
-        "name": "rom_y2-linux.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8/rom_y2-linux.zip",
-        "size": 376699167,
-        "download_count": 1,
+        "id": 836826355,
+        "name": "rockbox_sdcard.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8/rockbox_sdcard.zip",
+        "size": 4554500,
+        "download_count": 2,
         "content_type": "application/zip",
-        "created_at": "2026-12-05T13:36:25Z",
-        "updated_at": "2026-12-05T13:36:40Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/836826029"
+        "created_at": "2026-12-05T13:36:32Z",
+        "updated_at": "2026-12-05T13:36:32Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/836826355"
       },
       {
         "id": 836826030,
@@ -231,6 +698,28 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/836826031"
       },
       {
+        "id": 836826029,
+        "name": "rom_y2-linux.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8/rom_y2-linux.zip",
+        "size": 376699167,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T13:36:25Z",
+        "updated_at": "2026-12-05T13:36:40Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/836826029"
+      },
+      {
+        "id": 836826332,
+        "name": "rom_y2-macos.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8/rom_y2-macos.zip",
+        "size": 184271931,
+        "download_count": 2,
+        "content_type": "application/zip",
+        "created_at": "2026-12-05T13:36:31Z",
+        "updated_at": "2026-12-05T13:36:38Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/836826332"
+      },
+      {
         "id": 836826032,
         "name": "rom_y2-windows-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8/rom_y2-windows-legacy.zip",
@@ -253,28 +742,6 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/836826034"
       },
       {
-        "id": 836826332,
-        "name": "rom_y2-macos.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8/rom_y2-macos.zip",
-        "size": 184271931,
-        "download_count": 2,
-        "content_type": "application/zip",
-        "created_at": "2026-12-05T13:36:31Z",
-        "updated_at": "2026-12-05T13:36:38Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/836826332"
-      },
-      {
-        "id": 836826355,
-        "name": "rockbox_sdcard.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8/rockbox_sdcard.zip",
-        "size": 4554500,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-12-05T13:36:32Z",
-        "updated_at": "2026-12-05T13:36:32Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/836826355"
-      },
-      {
         "id": 836826387,
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8/rom_y2.zip",
@@ -286,27 +753,27 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/836826387"
       },
       {
-        "id": 837920309,
+        "id": 839039953,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8/stats.txt",
         "size": 4288,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-05T19:20:30Z",
-        "updated_at": "2026-12-05T19:20:31Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837920309"
+        "created_at": "2026-12-06T01:44:58Z",
+        "updated_at": "2026-12-06T01:44:58Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/839039953"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 10,
+    "downloads": 11,
     "download_breakdown": {
       "tag": "y2-2.1.8",
       "mirrors": "",
       "firmware": [
         {
-          "name": "rom_y2-linux.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8/rom_y2-linux.zip",
-          "downloads": 1
+          "name": "rockbox_sdcard.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8/rockbox_sdcard.zip",
+          "downloads": 2
         },
         {
           "name": "rom_y2-linux-arm64.zip",
@@ -319,13 +786,8 @@
           "downloads": 2
         },
         {
-          "name": "rom_y2-windows-legacy.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8/rom_y2-windows-legacy.zip",
-          "downloads": 1
-        },
-        {
-          "name": "rom_y2-windows.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8/rom_y2-windows.zip",
+          "name": "rom_y2-linux.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8/rom_y2-linux.zip",
           "downloads": 1
         },
         {
@@ -334,8 +796,13 @@
           "downloads": 2
         },
         {
-          "name": "rockbox_sdcard.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8/rockbox_sdcard.zip",
+          "name": "rom_y2-windows-legacy.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8/rom_y2-windows-legacy.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-windows.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8/rom_y2-windows.zip",
           "downloads": 1
         },
         {
@@ -360,72 +827,6 @@
     "icon_url": "",
     "icon_dark_url": "",
     "assets": [
-      {
-        "id": 833584140,
-        "name": "rom-windows-legacy.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom-windows-legacy.zip",
-        "size": 81107119,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-12-04T19:12:56Z",
-        "updated_at": "2026-12-04T19:13:02Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/833584140"
-      },
-      {
-        "id": 833584142,
-        "name": "rom-linux-arm64.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom-linux-arm64.zip",
-        "size": 132854379,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-12-04T19:12:56Z",
-        "updated_at": "2026-12-04T19:13:03Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/833584142"
-      },
-      {
-        "id": 833584145,
-        "name": "rom-windows.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom-windows.zip",
-        "size": 196014025,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-12-04T19:12:56Z",
-        "updated_at": "2026-12-04T19:13:06Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/833584145"
-      },
-      {
-        "id": 833584146,
-        "name": "rom-linux.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom-linux.zip",
-        "size": 307951309,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-12-04T19:12:56Z",
-        "updated_at": "2026-12-04T19:13:13Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/833584146"
-      },
-      {
-        "id": 833584147,
-        "name": "rom-linux-legacy.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom-linux-legacy.zip",
-        "size": 79521448,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-12-04T19:12:56Z",
-        "updated_at": "2026-12-04T19:13:01Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/833584147"
-      },
-      {
-        "id": 833584403,
-        "name": "rom-macos.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom-macos.zip",
-        "size": 115524109,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-12-04T19:13:01Z",
-        "updated_at": "2026-12-04T19:13:05Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/833584403"
-      },
       {
         "id": 833584430,
         "name": "boot_nugget.img",
@@ -464,33 +865,77 @@
         "name": "rockbox_sdcard.zip",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rockbox_sdcard.zip",
         "size": 39908064,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/zip",
         "created_at": "2026-12-04T19:13:04Z",
         "updated_at": "2026-12-04T19:13:05Z",
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/833584503"
       },
       {
-        "id": 833585007,
-        "name": "sha256sums.txt",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/sha256sums.txt",
-        "size": 321,
+        "id": 833584142,
+        "name": "rom-linux-arm64.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom-linux-arm64.zip",
+        "size": 132854379,
         "download_count": 1,
-        "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-04T19:13:14Z",
-        "updated_at": "2026-12-04T19:13:14Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/833585007"
+        "content_type": "application/zip",
+        "created_at": "2026-12-04T19:12:56Z",
+        "updated_at": "2026-12-04T19:13:03Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/833584142"
       },
       {
-        "id": 833585009,
-        "name": "VERSION.txt",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/VERSION.txt",
-        "size": 8,
+        "id": 833584147,
+        "name": "rom-linux-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom-linux-legacy.zip",
+        "size": 79521448,
         "download_count": 1,
-        "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-04T19:13:14Z",
-        "updated_at": "2026-12-04T19:13:14Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/833585009"
+        "content_type": "application/zip",
+        "created_at": "2026-12-04T19:12:56Z",
+        "updated_at": "2026-12-04T19:13:01Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/833584147"
+      },
+      {
+        "id": 833584146,
+        "name": "rom-linux.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom-linux.zip",
+        "size": 307951309,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-04T19:12:56Z",
+        "updated_at": "2026-12-04T19:13:13Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/833584146"
+      },
+      {
+        "id": 833584403,
+        "name": "rom-macos.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom-macos.zip",
+        "size": 115524109,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-04T19:13:01Z",
+        "updated_at": "2026-12-04T19:13:05Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/833584403"
+      },
+      {
+        "id": 833584140,
+        "name": "rom-windows-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom-windows-legacy.zip",
+        "size": 81107119,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-04T19:12:56Z",
+        "updated_at": "2026-12-04T19:13:02Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/833584140"
+      },
+      {
+        "id": 833584145,
+        "name": "rom-windows.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom-windows.zip",
+        "size": 196014025,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-04T19:12:56Z",
+        "updated_at": "2026-12-04T19:13:06Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/833584145"
       },
       {
         "id": 833585010,
@@ -504,53 +949,45 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/833585010"
       },
       {
-        "id": 837920202,
+        "id": 833585007,
+        "name": "sha256sums.txt",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/sha256sums.txt",
+        "size": 321,
+        "download_count": 1,
+        "content_type": "text/plain; charset=utf-8",
+        "created_at": "2026-12-04T19:13:14Z",
+        "updated_at": "2026-12-04T19:13:14Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/833585007"
+      },
+      {
+        "id": 839039789,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/stats.txt",
-        "size": 5235,
+        "size": 5239,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-05T19:20:28Z",
-        "updated_at": "2026-12-05T19:20:28Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837920202"
+        "created_at": "2026-12-06T01:44:56Z",
+        "updated_at": "2026-12-06T01:44:56Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/839039789"
+      },
+      {
+        "id": 833585009,
+        "name": "VERSION.txt",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/VERSION.txt",
+        "size": 8,
+        "download_count": 1,
+        "content_type": "text/plain; charset=utf-8",
+        "created_at": "2026-12-04T19:13:14Z",
+        "updated_at": "2026-12-04T19:13:14Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/833585009"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 11,
+    "downloads": 12,
     "download_breakdown": {
       "tag": "2.1.7.3",
       "mirrors": "",
       "firmware": [
-        {
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom-windows-legacy.zip",
-          "downloads": 1
-        },
-        {
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom-linux-arm64.zip",
-          "downloads": 1
-        },
-        {
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom-windows.zip",
-          "downloads": 1
-        },
-        {
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom-linux.zip",
-          "downloads": 1
-        },
-        {
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom-linux-legacy.zip",
-          "downloads": 1
-        },
-        {
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom-macos.zip",
-          "downloads": 1
-        },
         {
           "name": "liby1-sdk.zip",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/liby1-sdk.zip",
@@ -559,6 +996,36 @@
         {
           "name": "rockbox_sdcard.zip",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rockbox_sdcard.zip",
+          "downloads": 2
+        },
+        {
+          "name": "rom-linux-arm64.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom-linux-arm64.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom-linux-legacy.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom-linux-legacy.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom-linux.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom-linux.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom-macos.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom-macos.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom-windows-legacy.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom-windows-legacy.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom-windows.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom-windows.zip",
           "downloads": 1
         },
         {
@@ -583,72 +1050,6 @@
     "icon_url": "",
     "icon_dark_url": "",
     "assets": [
-      {
-        "id": 830989752,
-        "name": "rom-linux-arm64.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/rom-linux-arm64.zip",
-        "size": 132855336,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-12-04T07:24:48Z",
-        "updated_at": "2026-12-04T07:24:54Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/830989752"
-      },
-      {
-        "id": 830989753,
-        "name": "rom-windows.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/rom-windows.zip",
-        "size": 196014982,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-12-04T07:24:48Z",
-        "updated_at": "2026-12-04T07:24:57Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/830989753"
-      },
-      {
-        "id": 830989754,
-        "name": "rom-linux.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/rom-linux.zip",
-        "size": 307952266,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-12-04T07:24:48Z",
-        "updated_at": "2026-12-04T07:25:00Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/830989754"
-      },
-      {
-        "id": 830989758,
-        "name": "rom-windows-legacy.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/rom-windows-legacy.zip",
-        "size": 81108076,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-12-04T07:24:48Z",
-        "updated_at": "2026-12-04T07:24:52Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/830989758"
-      },
-      {
-        "id": 830989760,
-        "name": "rom-linux-legacy.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/rom-linux-legacy.zip",
-        "size": 79522405,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-12-04T07:24:49Z",
-        "updated_at": "2026-12-04T07:24:52Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/830989760"
-      },
-      {
-        "id": 830990011,
-        "name": "rom-macos.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/rom-macos.zip",
-        "size": 115525068,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-12-04T07:24:53Z",
-        "updated_at": "2026-12-04T07:24:57Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/830990011"
-      },
       {
         "id": 830990023,
         "name": "boot_nugget.img",
@@ -694,15 +1095,70 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/830990138"
       },
       {
-        "id": 830990468,
-        "name": "sha256sums.txt",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/sha256sums.txt",
-        "size": 321,
+        "id": 830989752,
+        "name": "rom-linux-arm64.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/rom-linux-arm64.zip",
+        "size": 132855336,
         "download_count": 1,
-        "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-04T07:25:01Z",
-        "updated_at": "2026-12-04T07:25:01Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/830990468"
+        "content_type": "application/zip",
+        "created_at": "2026-12-04T07:24:48Z",
+        "updated_at": "2026-12-04T07:24:54Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/830989752"
+      },
+      {
+        "id": 830989760,
+        "name": "rom-linux-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/rom-linux-legacy.zip",
+        "size": 79522405,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-04T07:24:49Z",
+        "updated_at": "2026-12-04T07:24:52Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/830989760"
+      },
+      {
+        "id": 830989754,
+        "name": "rom-linux.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/rom-linux.zip",
+        "size": 307952266,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-04T07:24:48Z",
+        "updated_at": "2026-12-04T07:25:00Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/830989754"
+      },
+      {
+        "id": 830990011,
+        "name": "rom-macos.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/rom-macos.zip",
+        "size": 115525068,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-04T07:24:53Z",
+        "updated_at": "2026-12-04T07:24:57Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/830990011"
+      },
+      {
+        "id": 830989758,
+        "name": "rom-windows-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/rom-windows-legacy.zip",
+        "size": 81108076,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-04T07:24:48Z",
+        "updated_at": "2026-12-04T07:24:52Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/830989758"
+      },
+      {
+        "id": 830989753,
+        "name": "rom-windows.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/rom-windows.zip",
+        "size": 196014982,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-04T07:24:48Z",
+        "updated_at": "2026-12-04T07:24:57Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/830989753"
       },
       {
         "id": 830990469,
@@ -716,15 +1172,26 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/830990469"
       },
       {
-        "id": 837920083,
+        "id": 830990468,
+        "name": "sha256sums.txt",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/sha256sums.txt",
+        "size": 321,
+        "download_count": 1,
+        "content_type": "text/plain; charset=utf-8",
+        "created_at": "2026-12-04T07:25:01Z",
+        "updated_at": "2026-12-04T07:25:01Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/830990468"
+      },
+      {
+        "id": 839039700,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/stats.txt",
         "size": 5113,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-05T19:20:26Z",
-        "updated_at": "2026-12-05T19:20:26Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837920083"
+        "created_at": "2026-12-06T01:44:54Z",
+        "updated_at": "2026-12-06T01:44:54Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/839039700"
       }
     ],
     "mirror_downloads": 0,
@@ -734,23 +1201,18 @@
       "mirrors": "",
       "firmware": [
         {
+          "name": "liby1-sdk.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/liby1-sdk.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rockbox_sdcard.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/rockbox_sdcard.zip",
+          "downloads": 1
+        },
+        {
           "name": "rom-linux-arm64.zip",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/rom-linux-arm64.zip",
-          "downloads": 1
-        },
-        {
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/rom-windows.zip",
-          "downloads": 1
-        },
-        {
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/rom-linux.zip",
-          "downloads": 1
-        },
-        {
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/rom-windows-legacy.zip",
           "downloads": 1
         },
         {
@@ -759,18 +1221,23 @@
           "downloads": 1
         },
         {
+          "name": "rom-linux.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/rom-linux.zip",
+          "downloads": 1
+        },
+        {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/rom-macos.zip",
           "downloads": 1
         },
         {
-          "name": "liby1-sdk.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/liby1-sdk.zip",
+          "name": "rom-windows-legacy.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/rom-windows-legacy.zip",
           "downloads": 1
         },
         {
-          "name": "rockbox_sdcard.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/rockbox_sdcard.zip",
+          "name": "rom-windows.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/rom-windows.zip",
           "downloads": 1
         },
         {
@@ -795,72 +1262,6 @@
     "icon_url": "",
     "icon_dark_url": "",
     "assets": [
-      {
-        "id": 826899984,
-        "name": "rom-windows-legacy.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-windows-legacy.zip",
-        "size": 81107477,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-12-03T11:31:38Z",
-        "updated_at": "2026-12-03T11:31:42Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/826899984"
-      },
-      {
-        "id": 826899986,
-        "name": "rom-linux.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-linux.zip",
-        "size": 307951673,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-12-03T11:31:38Z",
-        "updated_at": "2026-12-03T11:31:53Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/826899986"
-      },
-      {
-        "id": 826899990,
-        "name": "rom-windows.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-windows.zip",
-        "size": 196014389,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-12-03T11:31:38Z",
-        "updated_at": "2026-12-03T11:31:46Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/826899990"
-      },
-      {
-        "id": 826899991,
-        "name": "rom-linux-arm64.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-linux-arm64.zip",
-        "size": 132854743,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-12-03T11:31:38Z",
-        "updated_at": "2026-12-03T11:31:44Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/826899991"
-      },
-      {
-        "id": 826899992,
-        "name": "rom-linux-legacy.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-linux-legacy.zip",
-        "size": 79521808,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-12-03T11:31:38Z",
-        "updated_at": "2026-12-03T11:31:43Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/826899992"
-      },
-      {
-        "id": 826900307,
-        "name": "rom-macos.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-macos.zip",
-        "size": 115524474,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-12-03T11:31:43Z",
-        "updated_at": "2026-12-03T11:31:48Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/826900307"
-      },
       {
         "id": 826900316,
         "name": "boot_nugget.img",
@@ -906,6 +1307,72 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/826900447"
       },
       {
+        "id": 826899991,
+        "name": "rom-linux-arm64.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-linux-arm64.zip",
+        "size": 132854743,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-03T11:31:38Z",
+        "updated_at": "2026-12-03T11:31:44Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/826899991"
+      },
+      {
+        "id": 826899992,
+        "name": "rom-linux-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-linux-legacy.zip",
+        "size": 79521808,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-03T11:31:38Z",
+        "updated_at": "2026-12-03T11:31:43Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/826899992"
+      },
+      {
+        "id": 826899986,
+        "name": "rom-linux.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-linux.zip",
+        "size": 307951673,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-03T11:31:38Z",
+        "updated_at": "2026-12-03T11:31:53Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/826899986"
+      },
+      {
+        "id": 826900307,
+        "name": "rom-macos.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-macos.zip",
+        "size": 115524474,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-03T11:31:43Z",
+        "updated_at": "2026-12-03T11:31:48Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/826900307"
+      },
+      {
+        "id": 826899984,
+        "name": "rom-windows-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-windows-legacy.zip",
+        "size": 81107477,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-03T11:31:38Z",
+        "updated_at": "2026-12-03T11:31:42Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/826899984"
+      },
+      {
+        "id": 826899990,
+        "name": "rom-windows.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-windows.zip",
+        "size": 196014389,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-03T11:31:38Z",
+        "updated_at": "2026-12-03T11:31:46Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/826899990"
+      },
+      {
         "id": 826901009,
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom.zip",
@@ -928,15 +1395,15 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/826901010"
       },
       {
-        "id": 837919954,
+        "id": 839039610,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/stats.txt",
         "size": 5111,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-05T19:20:23Z",
-        "updated_at": "2026-12-05T19:20:23Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837919954"
+        "created_at": "2026-12-06T01:44:51Z",
+        "updated_at": "2026-12-06T01:44:52Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/839039610"
       }
     ],
     "mirror_downloads": 0,
@@ -946,18 +1413,13 @@
       "mirrors": "",
       "firmware": [
         {
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-windows-legacy.zip",
-          "downloads": 1
+          "name": "liby1-sdk.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/liby1-sdk.zip",
+          "downloads": 2
         },
         {
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-linux.zip",
-          "downloads": 1
-        },
-        {
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-windows.zip",
+          "name": "rockbox_sdcard.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rockbox_sdcard.zip",
           "downloads": 1
         },
         {
@@ -971,18 +1433,23 @@
           "downloads": 1
         },
         {
+          "name": "rom-linux.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-linux.zip",
+          "downloads": 1
+        },
+        {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-macos.zip",
           "downloads": 1
         },
         {
-          "name": "liby1-sdk.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/liby1-sdk.zip",
-          "downloads": 2
+          "name": "rom-windows-legacy.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-windows-legacy.zip",
+          "downloads": 1
         },
         {
-          "name": "rockbox_sdcard.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rockbox_sdcard.zip",
+          "name": "rom-windows.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-windows.zip",
           "downloads": 1
         },
         {
@@ -1007,72 +1474,6 @@
     "icon_url": "",
     "icon_dark_url": "",
     "assets": [
-      {
-        "id": 821497830,
-        "name": "rom-linux-arm64.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/rom-linux-arm64.zip",
-        "size": 132854811,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-12-02T09:20:31Z",
-        "updated_at": "2026-12-02T09:20:40Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/821497830"
-      },
-      {
-        "id": 821497834,
-        "name": "rom-linux-legacy.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/rom-linux-legacy.zip",
-        "size": 79521880,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-12-02T09:20:31Z",
-        "updated_at": "2026-12-02T09:20:38Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/821497834"
-      },
-      {
-        "id": 821497835,
-        "name": "rom-windows-legacy.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/rom-windows-legacy.zip",
-        "size": 81107551,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-12-02T09:20:31Z",
-        "updated_at": "2026-12-02T09:20:39Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/821497835"
-      },
-      {
-        "id": 821497837,
-        "name": "rom-windows.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/rom-windows.zip",
-        "size": 196014457,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-12-02T09:20:31Z",
-        "updated_at": "2026-12-02T09:20:47Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/821497837"
-      },
-      {
-        "id": 821497838,
-        "name": "rom-linux.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/rom-linux.zip",
-        "size": 307951741,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-12-02T09:20:31Z",
-        "updated_at": "2026-12-02T09:20:48Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/821497838"
-      },
-      {
-        "id": 821498279,
-        "name": "rom-macos.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/rom-macos.zip",
-        "size": 115524543,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-12-02T09:20:39Z",
-        "updated_at": "2026-12-02T09:20:46Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/821498279"
-      },
       {
         "id": 821498333,
         "name": "boot_nugget.img",
@@ -1118,15 +1519,70 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/821498442"
       },
       {
-        "id": 821498910,
-        "name": "sha256sums.txt",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/sha256sums.txt",
-        "size": 321,
+        "id": 821497830,
+        "name": "rom-linux-arm64.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/rom-linux-arm64.zip",
+        "size": 132854811,
         "download_count": 1,
-        "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-02T09:20:49Z",
-        "updated_at": "2026-12-02T09:20:50Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/821498910"
+        "content_type": "application/zip",
+        "created_at": "2026-12-02T09:20:31Z",
+        "updated_at": "2026-12-02T09:20:40Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/821497830"
+      },
+      {
+        "id": 821497834,
+        "name": "rom-linux-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/rom-linux-legacy.zip",
+        "size": 79521880,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-02T09:20:31Z",
+        "updated_at": "2026-12-02T09:20:38Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/821497834"
+      },
+      {
+        "id": 821497838,
+        "name": "rom-linux.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/rom-linux.zip",
+        "size": 307951741,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-02T09:20:31Z",
+        "updated_at": "2026-12-02T09:20:48Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/821497838"
+      },
+      {
+        "id": 821498279,
+        "name": "rom-macos.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/rom-macos.zip",
+        "size": 115524543,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-02T09:20:39Z",
+        "updated_at": "2026-12-02T09:20:46Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/821498279"
+      },
+      {
+        "id": 821497835,
+        "name": "rom-windows-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/rom-windows-legacy.zip",
+        "size": 81107551,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-02T09:20:31Z",
+        "updated_at": "2026-12-02T09:20:39Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/821497835"
+      },
+      {
+        "id": 821497837,
+        "name": "rom-windows.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/rom-windows.zip",
+        "size": 196014457,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-02T09:20:31Z",
+        "updated_at": "2026-12-02T09:20:47Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/821497837"
       },
       {
         "id": 821498913,
@@ -1140,15 +1596,26 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/821498913"
       },
       {
-        "id": 837919840,
+        "id": 821498910,
+        "name": "sha256sums.txt",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/sha256sums.txt",
+        "size": 321,
+        "download_count": 1,
+        "content_type": "text/plain; charset=utf-8",
+        "created_at": "2026-12-02T09:20:49Z",
+        "updated_at": "2026-12-02T09:20:50Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/821498910"
+      },
+      {
+        "id": 839039520,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/stats.txt",
-        "size": 5112,
+        "size": 5113,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-05T19:20:21Z",
-        "updated_at": "2026-12-05T19:20:21Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837919840"
+        "created_at": "2026-12-06T01:44:50Z",
+        "updated_at": "2026-12-06T01:44:50Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/839039520"
       }
     ],
     "mirror_downloads": 0,
@@ -1158,6 +1625,16 @@
       "mirrors": "",
       "firmware": [
         {
+          "name": "liby1-sdk.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/liby1-sdk.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rockbox_sdcard.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/rockbox_sdcard.zip",
+          "downloads": 1
+        },
+        {
           "name": "rom-linux-arm64.zip",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/rom-linux-arm64.zip",
           "downloads": 1
@@ -1165,16 +1642,6 @@
         {
           "name": "rom-linux-legacy.zip",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/rom-linux-legacy.zip",
-          "downloads": 1
-        },
-        {
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/rom-windows-legacy.zip",
-          "downloads": 1
-        },
-        {
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/rom-windows.zip",
           "downloads": 1
         },
         {
@@ -1188,13 +1655,13 @@
           "downloads": 1
         },
         {
-          "name": "liby1-sdk.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/liby1-sdk.zip",
+          "name": "rom-windows-legacy.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/rom-windows-legacy.zip",
           "downloads": 1
         },
         {
-          "name": "rockbox_sdcard.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/rockbox_sdcard.zip",
+          "name": "rom-windows.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/rom-windows.zip",
           "downloads": 1
         },
         {
@@ -1219,72 +1686,6 @@
     "icon_url": "",
     "icon_dark_url": "",
     "assets": [
-      {
-        "id": 802216659,
-        "name": "rom-windows-legacy.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/rom-windows-legacy.zip",
-        "size": 81061734,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-11-27T22:02:33Z",
-        "updated_at": "2026-11-27T22:02:36Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/802216659"
-      },
-      {
-        "id": 802216660,
-        "name": "rom-linux-legacy.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/rom-linux-legacy.zip",
-        "size": 79476065,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-11-27T22:02:33Z",
-        "updated_at": "2026-11-27T22:02:36Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/802216660"
-      },
-      {
-        "id": 802216663,
-        "name": "rom-linux.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/rom-linux.zip",
-        "size": 307905930,
-        "download_count": 2,
-        "content_type": "application/zip",
-        "created_at": "2026-11-27T22:02:33Z",
-        "updated_at": "2026-11-27T22:02:51Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/802216663"
-      },
-      {
-        "id": 802216664,
-        "name": "rom-windows.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/rom-windows.zip",
-        "size": 195968646,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-11-27T22:02:33Z",
-        "updated_at": "2026-11-27T22:02:39Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/802216664"
-      },
-      {
-        "id": 802216666,
-        "name": "rom-linux-arm64.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/rom-linux-arm64.zip",
-        "size": 132809000,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-11-27T22:02:33Z",
-        "updated_at": "2026-11-27T22:02:37Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/802216666"
-      },
-      {
-        "id": 802216795,
-        "name": "rom-macos.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/rom-macos.zip",
-        "size": 115478731,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-11-27T22:02:36Z",
-        "updated_at": "2026-11-27T22:02:39Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/802216795"
-      },
       {
         "id": 802216799,
         "name": "boot_nugget.img",
@@ -1330,6 +1731,72 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/802216853"
       },
       {
+        "id": 802216666,
+        "name": "rom-linux-arm64.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/rom-linux-arm64.zip",
+        "size": 132809000,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-11-27T22:02:33Z",
+        "updated_at": "2026-11-27T22:02:37Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/802216666"
+      },
+      {
+        "id": 802216660,
+        "name": "rom-linux-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/rom-linux-legacy.zip",
+        "size": 79476065,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-11-27T22:02:33Z",
+        "updated_at": "2026-11-27T22:02:36Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/802216660"
+      },
+      {
+        "id": 802216663,
+        "name": "rom-linux.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/rom-linux.zip",
+        "size": 307905930,
+        "download_count": 2,
+        "content_type": "application/zip",
+        "created_at": "2026-11-27T22:02:33Z",
+        "updated_at": "2026-11-27T22:02:51Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/802216663"
+      },
+      {
+        "id": 802216795,
+        "name": "rom-macos.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/rom-macos.zip",
+        "size": 115478731,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-11-27T22:02:36Z",
+        "updated_at": "2026-11-27T22:02:39Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/802216795"
+      },
+      {
+        "id": 802216659,
+        "name": "rom-windows-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/rom-windows-legacy.zip",
+        "size": 81061734,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-11-27T22:02:33Z",
+        "updated_at": "2026-11-27T22:02:36Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/802216659"
+      },
+      {
+        "id": 802216664,
+        "name": "rom-windows.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/rom-windows.zip",
+        "size": 195968646,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-11-27T22:02:33Z",
+        "updated_at": "2026-11-27T22:02:39Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/802216664"
+      },
+      {
         "id": 802217456,
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/rom.zip",
@@ -1352,15 +1819,15 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/802217458"
       },
       {
-        "id": 837919734,
+        "id": 839039433,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/stats.txt",
         "size": 5116,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-05T19:20:18Z",
-        "updated_at": "2026-12-05T19:20:19Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837919734"
+        "created_at": "2026-12-06T01:44:47Z",
+        "updated_at": "2026-12-06T01:44:48Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/839039433"
       }
     ],
     "mirror_downloads": 0,
@@ -1370,8 +1837,18 @@
       "mirrors": "",
       "firmware": [
         {
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/rom-windows-legacy.zip",
+          "name": "liby1-sdk.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/liby1-sdk.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rockbox_sdcard.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/rockbox_sdcard.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom-linux-arm64.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/rom-linux-arm64.zip",
           "downloads": 1
         },
         {
@@ -1385,28 +1862,18 @@
           "downloads": 2
         },
         {
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/rom-windows.zip",
-          "downloads": 1
-        },
-        {
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/rom-linux-arm64.zip",
-          "downloads": 1
-        },
-        {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/rom-macos.zip",
           "downloads": 1
         },
         {
-          "name": "liby1-sdk.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/liby1-sdk.zip",
+          "name": "rom-windows-legacy.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/rom-windows-legacy.zip",
           "downloads": 1
         },
         {
-          "name": "rockbox_sdcard.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/rockbox_sdcard.zip",
+          "name": "rom-windows.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/rom-windows.zip",
           "downloads": 1
         },
         {
@@ -1431,50 +1898,6 @@
     "icon_url": "",
     "icon_dark_url": "",
     "assets": [
-      {
-        "id": 785269060,
-        "name": "rom-windows-legacy.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom-windows-legacy.zip",
-        "size": 80915262,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-11-24T01:40:37Z",
-        "updated_at": "2026-11-24T01:40:43Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/785269060"
-      },
-      {
-        "id": 785269062,
-        "name": "rom-windows.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom-windows.zip",
-        "size": 195822168,
-        "download_count": 2,
-        "content_type": "application/zip",
-        "created_at": "2026-11-24T01:40:37Z",
-        "updated_at": "2026-11-24T01:40:48Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/785269062"
-      },
-      {
-        "id": 785269064,
-        "name": "rom-linux-legacy.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom-linux-legacy.zip",
-        "size": 79329591,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-11-24T01:40:37Z",
-        "updated_at": "2026-11-24T01:40:43Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/785269064"
-      },
-      {
-        "id": 785269336,
-        "name": "rom-macos.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom-macos.zip",
-        "size": 115332254,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-11-24T01:40:43Z",
-        "updated_at": "2026-11-24T01:40:48Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/785269336"
-      },
       {
         "id": 785269351,
         "name": "boot_nugget.img",
@@ -1520,6 +1943,72 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/785269486"
       },
       {
+        "id": 788955984,
+        "name": "rom-linux-arm64.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom-linux-arm64.zip",
+        "size": 132662522,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-11-24T21:39:00Z",
+        "updated_at": "2026-11-24T21:39:08Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/788955984"
+      },
+      {
+        "id": 785269064,
+        "name": "rom-linux-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom-linux-legacy.zip",
+        "size": 79329591,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-11-24T01:40:37Z",
+        "updated_at": "2026-11-24T01:40:43Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/785269064"
+      },
+      {
+        "id": 788955974,
+        "name": "rom-linux.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom-linux.zip",
+        "size": 307759452,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-11-24T21:39:00Z",
+        "updated_at": "2026-11-24T21:39:16Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/788955974"
+      },
+      {
+        "id": 785269336,
+        "name": "rom-macos.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom-macos.zip",
+        "size": 115332254,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-11-24T01:40:43Z",
+        "updated_at": "2026-11-24T01:40:48Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/785269336"
+      },
+      {
+        "id": 785269060,
+        "name": "rom-windows-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom-windows-legacy.zip",
+        "size": 80915262,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-11-24T01:40:37Z",
+        "updated_at": "2026-11-24T01:40:43Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/785269060"
+      },
+      {
+        "id": 785269062,
+        "name": "rom-windows.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom-windows.zip",
+        "size": 195822168,
+        "download_count": 2,
+        "content_type": "application/zip",
+        "created_at": "2026-11-24T01:40:37Z",
+        "updated_at": "2026-11-24T01:40:48Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/785269062"
+      },
+      {
         "id": 785269794,
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom.zip",
@@ -1542,37 +2031,15 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/785269799"
       },
       {
-        "id": 788955974,
-        "name": "rom-linux.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom-linux.zip",
-        "size": 307759452,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-11-24T21:39:00Z",
-        "updated_at": "2026-11-24T21:39:16Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/788955974"
-      },
-      {
-        "id": 788955984,
-        "name": "rom-linux-arm64.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom-linux-arm64.zip",
-        "size": 132662522,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-11-24T21:39:00Z",
-        "updated_at": "2026-11-24T21:39:08Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/788955984"
-      },
-      {
-        "id": 837919613,
+        "id": 839039321,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/stats.txt",
         "size": 5118,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-05T19:20:16Z",
-        "updated_at": "2026-12-05T19:20:16Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837919613"
+        "created_at": "2026-12-06T01:44:45Z",
+        "updated_at": "2026-12-06T01:44:45Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/839039321"
       }
     ],
     "mirror_downloads": 0,
@@ -1581,26 +2048,6 @@
       "tag": "2.1.4.1",
       "mirrors": "",
       "firmware": [
-        {
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom-windows-legacy.zip",
-          "downloads": 1
-        },
-        {
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom-windows.zip",
-          "downloads": 2
-        },
-        {
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom-linux-legacy.zip",
-          "downloads": 1
-        },
-        {
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom-macos.zip",
-          "downloads": 1
-        },
         {
           "name": "liby1-sdk.zip",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/liby1-sdk.zip",
@@ -1612,8 +2059,13 @@
           "downloads": 1
         },
         {
-          "name": "rom.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom.zip",
+          "name": "rom-linux-arm64.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom-linux-arm64.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom-linux-legacy.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom-linux-legacy.zip",
           "downloads": 1
         },
         {
@@ -1622,8 +2074,23 @@
           "downloads": 1
         },
         {
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom-linux-arm64.zip",
+          "name": "rom-macos.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom-macos.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom-windows-legacy.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom-windows-legacy.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom-windows.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom-windows.zip",
+          "downloads": 2
+        },
+        {
+          "name": "rom.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom.zip",
           "downloads": 1
         }
       ],
@@ -1643,50 +2110,6 @@
     "icon_url": "",
     "icon_dark_url": "",
     "assets": [
-      {
-        "id": 780602341,
-        "name": "rom-windows-legacy.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom-windows-legacy.zip",
-        "size": 80916631,
-        "download_count": 2,
-        "content_type": "application/zip",
-        "created_at": "2026-11-22T22:02:11Z",
-        "updated_at": "2026-11-22T22:02:14Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/780602341"
-      },
-      {
-        "id": 780602342,
-        "name": "rom-windows.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom-windows.zip",
-        "size": 195823543,
-        "download_count": 3,
-        "content_type": "application/zip",
-        "created_at": "2026-11-22T22:02:11Z",
-        "updated_at": "2026-11-22T22:02:17Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/780602342"
-      },
-      {
-        "id": 780602344,
-        "name": "rom-linux-legacy.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom-linux-legacy.zip",
-        "size": 79330962,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-11-22T22:02:11Z",
-        "updated_at": "2026-11-22T22:02:14Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/780602344"
-      },
-      {
-        "id": 780602572,
-        "name": "rom-macos.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom-macos.zip",
-        "size": 115333628,
-        "download_count": 2,
-        "content_type": "application/zip",
-        "created_at": "2026-11-22T22:02:15Z",
-        "updated_at": "2026-11-22T22:02:18Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/780602572"
-      },
       {
         "id": 780602582,
         "name": "boot_nugget.img",
@@ -1732,6 +2155,72 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/780602653"
       },
       {
+        "id": 788948407,
+        "name": "rom-linux-arm64.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom-linux-arm64.zip",
+        "size": 132663897,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-11-24T21:36:32Z",
+        "updated_at": "2026-11-24T21:37:05Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/788948407"
+      },
+      {
+        "id": 780602344,
+        "name": "rom-linux-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom-linux-legacy.zip",
+        "size": 79330962,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-11-22T22:02:11Z",
+        "updated_at": "2026-11-22T22:02:14Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/780602344"
+      },
+      {
+        "id": 788948411,
+        "name": "rom-linux.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom-linux.zip",
+        "size": 307760827,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-11-24T21:36:32Z",
+        "updated_at": "2026-11-24T21:37:29Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/788948411"
+      },
+      {
+        "id": 780602572,
+        "name": "rom-macos.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom-macos.zip",
+        "size": 115333628,
+        "download_count": 2,
+        "content_type": "application/zip",
+        "created_at": "2026-11-22T22:02:15Z",
+        "updated_at": "2026-11-22T22:02:18Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/780602572"
+      },
+      {
+        "id": 780602341,
+        "name": "rom-windows-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom-windows-legacy.zip",
+        "size": 80916631,
+        "download_count": 2,
+        "content_type": "application/zip",
+        "created_at": "2026-11-22T22:02:11Z",
+        "updated_at": "2026-11-22T22:02:14Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/780602341"
+      },
+      {
+        "id": 780602342,
+        "name": "rom-windows.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom-windows.zip",
+        "size": 195823543,
+        "download_count": 3,
+        "content_type": "application/zip",
+        "created_at": "2026-11-22T22:02:11Z",
+        "updated_at": "2026-11-22T22:02:17Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/780602342"
+      },
+      {
         "id": 780603243,
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom.zip",
@@ -1754,37 +2243,15 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/780603244"
       },
       {
-        "id": 788948407,
-        "name": "rom-linux-arm64.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom-linux-arm64.zip",
-        "size": 132663897,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-11-24T21:36:32Z",
-        "updated_at": "2026-11-24T21:37:05Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/788948407"
-      },
-      {
-        "id": 788948411,
-        "name": "rom-linux.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom-linux.zip",
-        "size": 307760827,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-11-24T21:36:32Z",
-        "updated_at": "2026-11-24T21:37:29Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/788948411"
-      },
-      {
-        "id": 837919453,
+        "id": 839039228,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/stats.txt",
         "size": 5112,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-05T19:20:12Z",
-        "updated_at": "2026-12-05T19:20:13Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837919453"
+        "created_at": "2026-12-06T01:44:43Z",
+        "updated_at": "2026-12-06T01:44:43Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/839039228"
       }
     ],
     "mirror_downloads": 0,
@@ -1793,26 +2260,6 @@
       "tag": "2.1.4",
       "mirrors": "",
       "firmware": [
-        {
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom-windows-legacy.zip",
-          "downloads": 2
-        },
-        {
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom-windows.zip",
-          "downloads": 3
-        },
-        {
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom-linux-legacy.zip",
-          "downloads": 1
-        },
-        {
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom-macos.zip",
-          "downloads": 2
-        },
         {
           "name": "liby1-sdk.zip",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/liby1-sdk.zip",
@@ -1824,18 +2271,38 @@
           "downloads": 1
         },
         {
-          "name": "rom.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom.zip",
-          "downloads": 1
-        },
-        {
           "name": "rom-linux-arm64.zip",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom-linux-arm64.zip",
           "downloads": 1
         },
         {
+          "name": "rom-linux-legacy.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom-linux-legacy.zip",
+          "downloads": 1
+        },
+        {
           "name": "rom-linux.zip",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom-linux.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom-macos.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom-macos.zip",
+          "downloads": 2
+        },
+        {
+          "name": "rom-windows-legacy.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom-windows-legacy.zip",
+          "downloads": 2
+        },
+        {
+          "name": "rom-windows.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom-windows.zip",
+          "downloads": 3
+        },
+        {
+          "name": "rom.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom.zip",
           "downloads": 1
         }
       ],
@@ -1889,6 +2356,72 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/777167751"
       },
       {
+        "id": 788942297,
+        "name": "rom-linux-arm64.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom-linux-arm64.zip",
+        "size": 132576862,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-11-24T21:34:43Z",
+        "updated_at": "2026-11-24T21:34:51Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/788942297"
+      },
+      {
+        "id": 780598549,
+        "name": "rom-linux-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom-linux-legacy.zip",
+        "size": 79243927,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-11-22T22:00:37Z",
+        "updated_at": "2026-11-22T22:00:40Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/780598549"
+      },
+      {
+        "id": 788942290,
+        "name": "rom-linux.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom-linux.zip",
+        "size": 307673792,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-11-24T21:34:43Z",
+        "updated_at": "2026-11-24T21:35:01Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/788942290"
+      },
+      {
+        "id": 780598697,
+        "name": "rom-macos.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom-macos.zip",
+        "size": 115246603,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-11-22T22:00:41Z",
+        "updated_at": "2026-11-22T22:00:44Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/780598697"
+      },
+      {
+        "id": 780598548,
+        "name": "rom-windows-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom-windows-legacy.zip",
+        "size": 80829596,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-11-22T22:00:37Z",
+        "updated_at": "2026-11-22T22:00:40Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/780598548"
+      },
+      {
+        "id": 780598550,
+        "name": "rom-windows.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom-windows.zip",
+        "size": 195736508,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-11-22T22:00:37Z",
+        "updated_at": "2026-11-22T22:00:47Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/780598550"
+      },
+      {
         "id": 777167764,
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom.zip",
@@ -1911,81 +2444,15 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/777168133"
       },
       {
-        "id": 780598548,
-        "name": "rom-windows-legacy.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom-windows-legacy.zip",
-        "size": 80829596,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-11-22T22:00:37Z",
-        "updated_at": "2026-11-22T22:00:40Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/780598548"
-      },
-      {
-        "id": 780598549,
-        "name": "rom-linux-legacy.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom-linux-legacy.zip",
-        "size": 79243927,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-11-22T22:00:37Z",
-        "updated_at": "2026-11-22T22:00:40Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/780598549"
-      },
-      {
-        "id": 780598550,
-        "name": "rom-windows.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom-windows.zip",
-        "size": 195736508,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-11-22T22:00:37Z",
-        "updated_at": "2026-11-22T22:00:47Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/780598550"
-      },
-      {
-        "id": 780598697,
-        "name": "rom-macos.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom-macos.zip",
-        "size": 115246603,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-11-22T22:00:41Z",
-        "updated_at": "2026-11-22T22:00:44Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/780598697"
-      },
-      {
-        "id": 788942290,
-        "name": "rom-linux.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom-linux.zip",
-        "size": 307673792,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-11-24T21:34:43Z",
-        "updated_at": "2026-11-24T21:35:01Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/788942290"
-      },
-      {
-        "id": 788942297,
-        "name": "rom-linux-arm64.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom-linux-arm64.zip",
-        "size": 132576862,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-11-24T21:34:43Z",
-        "updated_at": "2026-11-24T21:34:51Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/788942297"
-      },
-      {
-        "id": 837919355,
+        "id": 839039157,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/stats.txt",
         "size": 4996,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-05T19:20:10Z",
-        "updated_at": "2026-12-05T19:20:10Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837919355"
+        "created_at": "2026-12-06T01:44:41Z",
+        "updated_at": "2026-12-06T01:44:41Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/839039157"
       }
     ],
     "mirror_downloads": 0,
@@ -2005,13 +2472,8 @@
           "downloads": 1
         },
         {
-          "name": "rom.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom.zip",
-          "downloads": 1
-        },
-        {
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom-windows-legacy.zip",
+          "name": "rom-linux-arm64.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom-linux-arm64.zip",
           "downloads": 1
         },
         {
@@ -2020,8 +2482,8 @@
           "downloads": 1
         },
         {
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom-windows.zip",
+          "name": "rom-linux.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom-linux.zip",
           "downloads": 1
         },
         {
@@ -2030,13 +2492,18 @@
           "downloads": 1
         },
         {
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom-linux.zip",
+          "name": "rom-windows-legacy.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom-windows-legacy.zip",
           "downloads": 1
         },
         {
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom-linux-arm64.zip",
+          "name": "rom-windows.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom-windows.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom.zip",
           "downloads": 1
         }
       ],
@@ -2090,6 +2557,72 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/775430630"
       },
       {
+        "id": 788936784,
+        "name": "rom-linux-arm64.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/rom-linux-arm64.zip",
+        "size": 132576737,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-11-24T21:32:51Z",
+        "updated_at": "2026-11-24T21:33:07Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/788936784"
+      },
+      {
+        "id": 780595000,
+        "name": "rom-linux-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/rom-linux-legacy.zip",
+        "size": 79243800,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-11-22T21:59:06Z",
+        "updated_at": "2026-11-22T21:59:09Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/780595000"
+      },
+      {
+        "id": 788936791,
+        "name": "rom-linux.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/rom-linux.zip",
+        "size": 307673667,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-11-24T21:32:51Z",
+        "updated_at": "2026-11-24T21:33:13Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/788936791"
+      },
+      {
+        "id": 780595119,
+        "name": "rom-macos.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/rom-macos.zip",
+        "size": 115246479,
+        "download_count": 3,
+        "content_type": "application/zip",
+        "created_at": "2026-11-22T21:59:10Z",
+        "updated_at": "2026-11-22T21:59:15Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/780595119"
+      },
+      {
+        "id": 780594998,
+        "name": "rom-windows-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/rom-windows-legacy.zip",
+        "size": 80829471,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-11-22T21:59:06Z",
+        "updated_at": "2026-11-22T21:59:09Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/780594998"
+      },
+      {
+        "id": 780595003,
+        "name": "rom-windows.zip",
+        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/rom-windows.zip",
+        "size": 195736383,
+        "download_count": 3,
+        "content_type": "application/zip",
+        "created_at": "2026-11-22T21:59:06Z",
+        "updated_at": "2026-11-22T21:59:13Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/780595003"
+      },
+      {
         "id": 775430651,
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/rom.zip",
@@ -2112,81 +2645,15 @@
         "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/775431074"
       },
       {
-        "id": 780594998,
-        "name": "rom-windows-legacy.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/rom-windows-legacy.zip",
-        "size": 80829471,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-11-22T21:59:06Z",
-        "updated_at": "2026-11-22T21:59:09Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/780594998"
-      },
-      {
-        "id": 780595000,
-        "name": "rom-linux-legacy.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/rom-linux-legacy.zip",
-        "size": 79243800,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-11-22T21:59:06Z",
-        "updated_at": "2026-11-22T21:59:09Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/780595000"
-      },
-      {
-        "id": 780595003,
-        "name": "rom-windows.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/rom-windows.zip",
-        "size": 195736383,
-        "download_count": 3,
-        "content_type": "application/zip",
-        "created_at": "2026-11-22T21:59:06Z",
-        "updated_at": "2026-11-22T21:59:13Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/780595003"
-      },
-      {
-        "id": 780595119,
-        "name": "rom-macos.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/rom-macos.zip",
-        "size": 115246479,
-        "download_count": 3,
-        "content_type": "application/zip",
-        "created_at": "2026-11-22T21:59:10Z",
-        "updated_at": "2026-11-22T21:59:15Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/780595119"
-      },
-      {
-        "id": 788936784,
-        "name": "rom-linux-arm64.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/rom-linux-arm64.zip",
-        "size": 132576737,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-11-24T21:32:51Z",
-        "updated_at": "2026-11-24T21:33:07Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/788936784"
-      },
-      {
-        "id": 788936791,
-        "name": "rom-linux.zip",
-        "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/rom-linux.zip",
-        "size": 307673667,
-        "download_count": 1,
-        "content_type": "application/zip",
-        "created_at": "2026-11-24T21:32:51Z",
-        "updated_at": "2026-11-24T21:33:13Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/788936791"
-      },
-      {
-        "id": 837919190,
+        "id": 839039088,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/stats.txt",
         "size": 4993,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-05T19:20:08Z",
-        "updated_at": "2026-12-05T19:20:08Z",
-        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/837919190"
+        "created_at": "2026-12-06T01:44:39Z",
+        "updated_at": "2026-12-06T01:44:39Z",
+        "url": "https://api.github.com/repos/y1-community/nugget-y1-mirror/releases/assets/839039088"
       }
     ],
     "mirror_downloads": 0,
@@ -2206,13 +2673,8 @@
           "downloads": 1
         },
         {
-          "name": "rom.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/rom.zip",
-          "downloads": 1
-        },
-        {
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/rom-windows-legacy.zip",
+          "name": "rom-linux-arm64.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/rom-linux-arm64.zip",
           "downloads": 1
         },
         {
@@ -2221,9 +2683,9 @@
           "downloads": 1
         },
         {
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/rom-windows.zip",
-          "downloads": 3
+          "name": "rom-linux.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/rom-linux.zip",
+          "downloads": 1
         },
         {
           "name": "rom-macos.zip",
@@ -2231,13 +2693,18 @@
           "downloads": 3
         },
         {
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/rom-linux-arm64.zip",
+          "name": "rom-windows-legacy.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/rom-windows-legacy.zip",
           "downloads": 1
         },
         {
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/rom-linux.zip",
+          "name": "rom-windows.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/rom-windows.zip",
+          "downloads": 3
+        },
+        {
+          "name": "rom.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/rom.zip",
           "downloads": 1
         }
       ],

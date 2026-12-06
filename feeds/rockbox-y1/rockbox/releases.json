@@ -1,5 +1,61 @@
 [
   {
+    "id": 470778250,
+    "tag_name": "nightly-6b7d301",
+    "name": " Rockbox-Y1 Nightly-12-06-2026",
+    "body": "A soft-launch of something I worked on for a few months.\r\n\r\nNew:\r\n- Native Rockbox FM Radio + Voice Recording function\r\n- Keylock/Hold: press BACK + PLAY\r\n- A lot of refactoring to be able to submit this fork to upstream Rockbox, soon :tm: \r\n- Stability improvements\r\n- Y1 Helm\r\n\r\nY1 Helm: ([see also](https://github.com/rockbox-y1/y1-base-image))\r\n- Generic launcher and settings app for the Y1\r\n- Configurable default app, by default it launches into Rockbox at boot\r\n- Includes newest better-Y\r\n- Includes settings for date/time + shortcuts for bluetooth etc.\r\n- Includes a scrobble upload plugin that reads the Rockbox playback log directly (just enable it in the Rockbox settings)\r\n- Allows app-specific button remapping for any apps that were not made for the Y1\r\n- A better system-update feature\r\n\r\nA few notes:\r\n- While Y1 Helm will launch Rockbox by default, Rockbox is not a launcher anymore, and neither is better-Y (in this ROM). If you want to switch between the two or any other app, just press \"BACK\" in the main menu of either.\r\n- If any app ever gets stuck, the \"NEXT+PREV for 15s\" combination brings you back to Y1 Helm. Press and hold CENTER in the Apps menu if you need to kill or uninstall an app.\r\n- Shutdown in Y1 Helm: Press and hold the center button until something happens. Or do the same in Rockbox.",
+    "draft": false,
+    "prerelease": false,
+    "created_at": "2026-12-05T19:32:05Z",
+    "published_at": "2026-12-06T00:58:33Z",
+    "html_url": "https://github.com/rockbox-y1/rockbox/releases/tag/nightly-6b7d301",
+    "icon_url": "https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png",
+    "icon_dark_url": "",
+    "assets": [
+      {
+        "id": 838868430,
+        "name": "rom.zip",
+        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-6b7d301/rom.zip",
+        "size": 515531604,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-06T00:44:12Z",
+        "updated_at": "2026-12-06T00:45:40Z",
+        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/838868430"
+      },
+      {
+        "id": 838865154,
+        "name": "rom_type_b.zip",
+        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-6b7d301/rom_type_b.zip",
+        "size": 474875278,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-06T00:42:50Z",
+        "updated_at": "2026-12-06T00:44:12Z",
+        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/838865154"
+      }
+    ],
+    "mirror_downloads": 0,
+    "downloads": 2,
+    "download_breakdown": {
+      "tag": "nightly-6b7d301",
+      "mirrors": "",
+      "firmware": [
+        {
+          "name": "rom.zip",
+          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-6b7d301/rom.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_type_b.zip",
+          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-6b7d301/rom_type_b.zip",
+          "downloads": 1
+        }
+      ],
+      "portable": []
+    }
+  },
+  {
     "id": 442964318,
     "tag_name": "stable-v0.6.1",
     "name": " Rockbox-Y1 v0.6.1",
@@ -28,7 +84,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6.1/rom.zip",
         "size": 581693789,
-        "download_count": 1999,
+        "download_count": 2017,
         "content_type": "application/zip",
         "created_at": "2026-11-12T13:10:11Z",
         "updated_at": "2026-11-12T13:10:42Z",
@@ -39,7 +95,7 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6.1/rom_type_b.zip",
         "size": 495537505,
-        "download_count": 130,
+        "download_count": 132,
         "content_type": "application/zip",
         "created_at": "2026-11-12T13:10:43Z",
         "updated_at": "2026-11-12T13:10:59Z",
@@ -57,8 +113,8 @@
         "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/739536543"
       }
     ],
-    "mirror_downloads": 190,
-    "downloads": 2383,
+    "mirror_downloads": 191,
+    "downloads": 2404,
     "download_breakdown": {
       "tag": "stable-v0.6.1",
       "mirrors": "y1-community/rockbox-mirror",
@@ -66,13 +122,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6.1/rom.zip",
-          "downloads": 2003,
+          "downloads": 2021,
           "mirror_downloads": 4
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6.1/rom_type_b.zip",
-          "downloads": 133,
+          "downloads": 135,
           "mirror_downloads": 3
         },
         {
@@ -88,7 +144,7 @@
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom-windows.zip",
           "size": 712119168,
-          "downloads": 87
+          "downloads": 88
         },
         {
           "platform": "windows-legacy",
@@ -370,7 +426,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6/rom.zip",
         "size": 588795445,
-        "download_count": 1109,
+        "download_count": 1111,
         "content_type": "application/zip",
         "created_at": "2026-10-29T00:50:36Z",
         "updated_at": "2026-10-29T00:50:56Z",
@@ -400,7 +456,7 @@
       }
     ],
     "mirror_downloads": 155,
-    "downloads": 1416,
+    "downloads": 1418,
     "download_breakdown": {
       "tag": "stable-v0.6",
       "mirrors": "y1-community/rockbox-mirror",
@@ -408,7 +464,7 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6/rom.zip",
-          "downloads": 1112,
+          "downloads": 1114,
           "mirror_downloads": 3
         },
         {
@@ -4237,7 +4293,7 @@
         "name": "voices.zip",
         "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/voices-22511894870/voices.zip",
         "size": 76500020,
-        "download_count": 94,
+        "download_count": 95,
         "content_type": "application/zip",
         "created_at": "2026-02-28T03:30:40Z",
         "updated_at": "2026-02-28T03:30:43Z",
@@ -4245,7 +4301,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 94,
+    "downloads": 95,
     "download_breakdown": {
       "tag": "voices-22511894870",
       "mirrors": "",
@@ -4253,7 +4309,7 @@
         {
           "name": "voices.zip",
           "url": "https://github.com/rockbox-y1/rockbox/releases/download/voices-22511894870/voices.zip",
-          "downloads": 94
+          "downloads": 95
         }
       ],
       "portable": []
@@ -4582,7 +4638,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/type-a-base/rom.zip",
         "size": 456613744,
-        "download_count": 8933,
+        "download_count": 8934,
         "content_type": "application/zip",
         "created_at": "2026-05-06T22:34:59Z",
         "updated_at": "2026-05-06T22:36:18Z",
@@ -4590,7 +4646,7 @@
       }
     ],
     "mirror_downloads": 39,
-    "downloads": 8972,
+    "downloads": 8973,
     "download_breakdown": {
       "tag": "type-a-base",
       "mirrors": "y1-community/rockbox-mirror",
@@ -4598,7 +4654,7 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/rockbox-y1/rockbox/releases/download/type-a-base/rom.zip",
-          "downloads": 8936,
+          "downloads": 8937,
           "mirror_downloads": 3
         }
       ],
@@ -4666,7 +4722,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/type-b-base/rom.zip",
         "size": 399460715,
-        "download_count": 8528,
+        "download_count": 8529,
         "content_type": "application/zip",
         "created_at": "2025-11-17T00:20:24Z",
         "updated_at": "2025-11-17T00:46:58Z",
@@ -4674,7 +4730,7 @@
       }
     ],
     "mirror_downloads": 46,
-    "downloads": 8574,
+    "downloads": 8575,
     "download_breakdown": {
       "tag": "type-b-base",
       "mirrors": "y1-community/rockbox-mirror",
@@ -4682,7 +4738,7 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/rockbox-y1/rockbox/releases/download/type-b-base/rom.zip",
-          "downloads": 8541,
+          "downloads": 8542,
           "mirror_downloads": 13
         }
       ],
@@ -4806,7 +4862,7 @@
         "name": "libs.zip",
         "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/16761617720/libs.zip",
         "size": 3996666,
-        "download_count": 142,
+        "download_count": 143,
         "content_type": "application/zip",
         "created_at": "2025-08-05T21:26:14Z",
         "updated_at": "2025-08-05T21:26:15Z",
@@ -4825,7 +4881,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 142,
+    "downloads": 143,
     "download_breakdown": {
       "tag": "16761617720",
       "mirrors": "",
@@ -4833,7 +4889,7 @@
         {
           "name": "libs.zip",
           "url": "https://github.com/rockbox-y1/rockbox/releases/download/16761617720/libs.zip",
-          "downloads": 142
+          "downloads": 143
         }
       ],
       "portable": []
@@ -4857,7 +4913,7 @@
         "name": "voices.zip",
         "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/016733367579/voices.zip",
         "size": 76155485,
-        "download_count": 212,
+        "download_count": 213,
         "content_type": "application/zip",
         "created_at": "2025-08-04T20:57:06Z",
         "updated_at": "2025-08-04T20:57:08Z",
@@ -4865,7 +4921,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 212,
+    "downloads": 213,
     "download_breakdown": {
       "tag": "016733367579",
       "mirrors": "",
@@ -4873,7 +4929,7 @@
         {
           "name": "voices.zip",
           "url": "https://github.com/rockbox-y1/rockbox/releases/download/016733367579/voices.zip",
-          "downloads": 212
+          "downloads": 213
         }
       ],
       "portable": []
