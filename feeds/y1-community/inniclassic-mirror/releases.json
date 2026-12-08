@@ -28,7 +28,7 @@
         "name": "rom-linux-arm64.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.2/rom-linux-arm64.zip",
         "size": 589643241,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/zip",
         "created_at": "2026-11-24T21:52:04Z",
         "updated_at": "2026-11-24T21:52:41Z",
@@ -39,7 +39,7 @@
         "name": "rom-linux-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.2/rom-linux-legacy.zip",
         "size": 536310190,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/zip",
         "created_at": "2026-11-24T21:52:04Z",
         "updated_at": "2026-11-24T21:52:34Z",
@@ -50,7 +50,7 @@
         "name": "rom-linux.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.2/rom-linux.zip",
         "size": 764740171,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/zip",
         "created_at": "2026-11-24T21:52:04Z",
         "updated_at": "2026-11-24T21:52:54Z",
@@ -61,7 +61,7 @@
         "name": "rom-macos.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.2/rom-macos.zip",
         "size": 572312853,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T21:52:35Z",
         "updated_at": "2026-11-24T21:52:58Z",
@@ -72,7 +72,7 @@
         "name": "rom-windows-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.2/rom-windows-legacy.zip",
         "size": 537895905,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/zip",
         "created_at": "2026-11-24T21:52:04Z",
         "updated_at": "2026-11-24T21:52:35Z",
@@ -83,7 +83,7 @@
         "name": "rom-windows.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.2/rom-windows.zip",
         "size": 652802933,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-11-24T21:52:04Z",
         "updated_at": "2026-11-24T21:52:39Z",
@@ -101,19 +101,19 @@
         "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/788996809"
       },
       {
-        "id": 844561717,
+        "id": 847544571,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.2/stats.txt",
-        "size": 4032,
+        "size": 4033,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-07T08:15:54Z",
-        "updated_at": "2026-12-07T08:15:54Z",
-        "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/844561717"
+        "created_at": "2026-12-07T21:57:48Z",
+        "updated_at": "2026-12-07T21:57:48Z",
+        "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/847544571"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 10,
+    "downloads": 16,
     "download_breakdown": {
       "tag": "v1.5.2",
       "mirrors": "",
@@ -121,32 +121,32 @@
         {
           "name": "rom-linux-arm64.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.2/rom-linux-arm64.zip",
-          "downloads": 1
+          "downloads": 2
         },
         {
           "name": "rom-linux-legacy.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.2/rom-linux-legacy.zip",
-          "downloads": 1
+          "downloads": 2
         },
         {
           "name": "rom-linux.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.2/rom-linux.zip",
-          "downloads": 1
+          "downloads": 2
         },
         {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.2/rom-macos.zip",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "name": "rom-windows-legacy.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.2/rom-windows-legacy.zip",
-          "downloads": 1
+          "downloads": 2
         },
         {
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.2/rom-windows.zip",
-          "downloads": 3
+          "downloads": 4
         },
         {
           "name": "rom.zip",
@@ -186,7 +186,7 @@
         "name": "rom-linux-arm64.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.1/rom-linux-arm64.zip",
         "size": 589641318,
-        "download_count": 1,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T21:46:48Z",
         "updated_at": "2026-11-24T21:47:18Z",
@@ -197,7 +197,7 @@
         "name": "rom-linux-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.1/rom-linux-legacy.zip",
         "size": 536308265,
-        "download_count": 1,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T00:57:50Z",
         "updated_at": "2026-11-24T00:58:15Z",
@@ -208,7 +208,7 @@
         "name": "rom-linux.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.1/rom-linux.zip",
         "size": 764738248,
-        "download_count": 1,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T21:46:48Z",
         "updated_at": "2026-11-24T21:47:23Z",
@@ -219,7 +219,7 @@
         "name": "rom-macos.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.1/rom-macos.zip",
         "size": 572310930,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/zip",
         "created_at": "2026-11-24T00:58:15Z",
         "updated_at": "2026-11-24T00:58:44Z",
@@ -230,7 +230,7 @@
         "name": "rom-windows-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.1/rom-windows-legacy.zip",
         "size": 537893982,
-        "download_count": 1,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T00:57:50Z",
         "updated_at": "2026-11-24T00:58:18Z",
@@ -241,7 +241,7 @@
         "name": "rom-windows.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.1/rom-windows.zip",
         "size": 652801010,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T00:57:50Z",
         "updated_at": "2026-11-24T00:58:16Z",
@@ -259,19 +259,19 @@
         "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/785168300"
       },
       {
-        "id": 844561546,
+        "id": 847544420,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.1/stats.txt",
         "size": 4027,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-07T08:15:51Z",
-        "updated_at": "2026-12-07T08:15:51Z",
-        "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/844561546"
+        "created_at": "2026-12-07T21:57:45Z",
+        "updated_at": "2026-12-07T21:57:45Z",
+        "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/847544420"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 8,
+    "downloads": 18,
     "download_breakdown": {
       "tag": "v1.5.1",
       "mirrors": "",
@@ -279,32 +279,32 @@
         {
           "name": "rom-linux-arm64.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.1/rom-linux-arm64.zip",
-          "downloads": 1
+          "downloads": 3
         },
         {
           "name": "rom-linux-legacy.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.1/rom-linux-legacy.zip",
-          "downloads": 1
+          "downloads": 3
         },
         {
           "name": "rom-linux.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.1/rom-linux.zip",
-          "downloads": 1
+          "downloads": 3
         },
         {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.1/rom-macos.zip",
-          "downloads": 1
+          "downloads": 2
         },
         {
           "name": "rom-windows-legacy.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.1/rom-windows-legacy.zip",
-          "downloads": 1
+          "downloads": 3
         },
         {
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.1/rom-windows.zip",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "name": "rom.zip",
@@ -355,7 +355,7 @@
         "name": "rom-linux-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.5/rom-linux-legacy.zip",
         "size": 536151869,
-        "download_count": 5,
+        "download_count": 7,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:54:35Z",
         "updated_at": "2026-11-22T22:55:22Z",
@@ -366,7 +366,7 @@
         "name": "rom-linux.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.5/rom-linux.zip",
         "size": 764581850,
-        "download_count": 1,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T21:44:02Z",
         "updated_at": "2026-11-24T21:44:36Z",
@@ -377,7 +377,7 @@
         "name": "rom-macos.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.5/rom-macos.zip",
         "size": 572154532,
-        "download_count": 4,
+        "download_count": 6,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:55:22Z",
         "updated_at": "2026-11-22T22:55:46Z",
@@ -388,7 +388,7 @@
         "name": "rom-windows-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.5/rom-windows-legacy.zip",
         "size": 537737584,
-        "download_count": 4,
+        "download_count": 6,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:54:35Z",
         "updated_at": "2026-11-22T22:55:21Z",
@@ -417,19 +417,19 @@
         "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/733154599"
       },
       {
-        "id": 844561373,
+        "id": 847544287,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.5/stats.txt",
         "size": 4043,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-07T08:15:48Z",
-        "updated_at": "2026-12-07T08:15:48Z",
-        "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/844561373"
+        "created_at": "2026-12-07T21:57:42Z",
+        "updated_at": "2026-12-07T21:57:43Z",
+        "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/847544287"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 21,
+    "downloads": 29,
     "download_breakdown": {
       "tag": "v1.4.5",
       "mirrors": "",
@@ -442,22 +442,22 @@
         {
           "name": "rom-linux-legacy.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.5/rom-linux-legacy.zip",
-          "downloads": 5
+          "downloads": 7
         },
         {
           "name": "rom-linux.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.5/rom-linux.zip",
-          "downloads": 1
+          "downloads": 3
         },
         {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.5/rom-macos.zip",
-          "downloads": 4
+          "downloads": 6
         },
         {
           "name": "rom-windows-legacy.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.5/rom-windows-legacy.zip",
-          "downloads": 4
+          "downloads": 6
         },
         {
           "name": "rom-windows.zip",
@@ -502,7 +502,7 @@
         "name": "rom-linux-arm64.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.4/rom-linux-arm64.zip",
         "size": 589476053,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/zip",
         "created_at": "2026-11-24T21:41:19Z",
         "updated_at": "2026-11-24T21:41:47Z",
@@ -513,7 +513,7 @@
         "name": "rom-linux-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.4/rom-linux-legacy.zip",
         "size": 536143000,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:48:21Z",
         "updated_at": "2026-11-22T22:49:08Z",
@@ -535,7 +535,7 @@
         "name": "rom-macos.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.4/rom-macos.zip",
         "size": 572145664,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:49:07Z",
         "updated_at": "2026-11-22T22:49:27Z",
@@ -546,7 +546,7 @@
         "name": "rom-windows-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.4/rom-windows-legacy.zip",
         "size": 537728715,
-        "download_count": 1,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:48:21Z",
         "updated_at": "2026-11-22T22:49:07Z",
@@ -557,7 +557,7 @@
         "name": "rom-windows.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.4/rom-windows.zip",
         "size": 652635745,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:48:21Z",
         "updated_at": "2026-11-22T22:49:10Z",
@@ -575,19 +575,19 @@
         "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/733139078"
       },
       {
-        "id": 844561182,
+        "id": 847544136,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.4/stats.txt",
         "size": 4039,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-07T08:15:45Z",
-        "updated_at": "2026-12-07T08:15:45Z",
-        "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/844561182"
+        "created_at": "2026-12-07T21:57:39Z",
+        "updated_at": "2026-12-07T21:57:40Z",
+        "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/847544136"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 8,
+    "downloads": 14,
     "download_breakdown": {
       "tag": "v1.4.4",
       "mirrors": "",
@@ -595,12 +595,12 @@
         {
           "name": "rom-linux-arm64.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.4/rom-linux-arm64.zip",
-          "downloads": 1
+          "downloads": 2
         },
         {
           "name": "rom-linux-legacy.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.4/rom-linux-legacy.zip",
-          "downloads": 1
+          "downloads": 2
         },
         {
           "name": "rom-linux.zip",
@@ -610,17 +610,17 @@
         {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.4/rom-macos.zip",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "name": "rom-windows-legacy.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.4/rom-windows-legacy.zip",
-          "downloads": 1
+          "downloads": 3
         },
         {
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.4/rom-windows.zip",
-          "downloads": 1
+          "downloads": 2
         },
         {
           "name": "rom.zip",
@@ -660,7 +660,7 @@
         "name": "rom-linux-arm64.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.3/rom-linux-arm64.zip",
         "size": 589482186,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/zip",
         "created_at": "2026-11-24T21:37:33Z",
         "updated_at": "2026-11-24T21:38:34Z",
@@ -671,7 +671,7 @@
         "name": "rom-linux-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.3/rom-linux-legacy.zip",
         "size": 536149133,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:41:52Z",
         "updated_at": "2026-11-22T22:42:49Z",
@@ -682,7 +682,7 @@
         "name": "rom-linux.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.3/rom-linux.zip",
         "size": 764579116,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/zip",
         "created_at": "2026-11-24T21:37:33Z",
         "updated_at": "2026-11-24T21:39:02Z",
@@ -693,7 +693,7 @@
         "name": "rom-macos.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.3/rom-macos.zip",
         "size": 572151798,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:42:45Z",
         "updated_at": "2026-11-22T22:43:12Z",
@@ -704,7 +704,7 @@
         "name": "rom-windows-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.3/rom-windows-legacy.zip",
         "size": 537734848,
-        "download_count": 1,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:41:52Z",
         "updated_at": "2026-11-22T22:42:44Z",
@@ -733,19 +733,19 @@
         "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/733124104"
       },
       {
-        "id": 844560978,
+        "id": 847543968,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.3/stats.txt",
         "size": 4042,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-07T08:15:41Z",
-        "updated_at": "2026-12-07T08:15:42Z",
-        "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/844560978"
+        "created_at": "2026-12-07T21:57:36Z",
+        "updated_at": "2026-12-07T21:57:37Z",
+        "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/847543968"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 9,
+    "downloads": 15,
     "download_breakdown": {
       "tag": "v1.4.3",
       "mirrors": "",
@@ -753,27 +753,27 @@
         {
           "name": "rom-linux-arm64.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.3/rom-linux-arm64.zip",
-          "downloads": 1
+          "downloads": 2
         },
         {
           "name": "rom-linux-legacy.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.3/rom-linux-legacy.zip",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "name": "rom-linux.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.3/rom-linux.zip",
-          "downloads": 1
+          "downloads": 2
         },
         {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.3/rom-macos.zip",
-          "downloads": 1
+          "downloads": 2
         },
         {
           "name": "rom-windows-legacy.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.3/rom-windows-legacy.zip",
-          "downloads": 1
+          "downloads": 3
         },
         {
           "name": "rom-windows.zip",
@@ -818,7 +818,7 @@
         "name": "rom-linux-arm64.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.2/rom-linux-arm64.zip",
         "size": 589620850,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/zip",
         "created_at": "2026-11-24T21:34:33Z",
         "updated_at": "2026-11-24T21:35:03Z",
@@ -829,7 +829,7 @@
         "name": "rom-linux-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.2/rom-linux-legacy.zip",
         "size": 536287797,
-        "download_count": 5,
+        "download_count": 6,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:35:38Z",
         "updated_at": "2026-11-22T22:36:26Z",
@@ -840,7 +840,7 @@
         "name": "rom-linux.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.2/rom-linux.zip",
         "size": 764717780,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/zip",
         "created_at": "2026-11-24T21:34:33Z",
         "updated_at": "2026-11-24T21:35:19Z",
@@ -851,7 +851,7 @@
         "name": "rom-macos.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.2/rom-macos.zip",
         "size": 572290462,
-        "download_count": 5,
+        "download_count": 6,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:36:27Z",
         "updated_at": "2026-11-22T22:36:45Z",
@@ -862,7 +862,7 @@
         "name": "rom-windows-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.2/rom-windows-legacy.zip",
         "size": 537873512,
-        "download_count": 5,
+        "download_count": 6,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:35:38Z",
         "updated_at": "2026-11-22T22:36:28Z",
@@ -873,7 +873,7 @@
         "name": "rom-windows.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.2/rom-windows.zip",
         "size": 652780542,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:35:38Z",
         "updated_at": "2026-11-22T22:36:31Z",
@@ -891,19 +891,19 @@
         "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/733108756"
       },
       {
-        "id": 844560803,
+        "id": 847543802,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.2/stats.txt",
         "size": 4042,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-07T08:15:39Z",
-        "updated_at": "2026-12-07T08:15:39Z",
-        "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/844560803"
+        "created_at": "2026-12-07T21:57:33Z",
+        "updated_at": "2026-12-07T21:57:34Z",
+        "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/847543802"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 20,
+    "downloads": 26,
     "download_breakdown": {
       "tag": "v1.4.2",
       "mirrors": "",
@@ -911,32 +911,32 @@
         {
           "name": "rom-linux-arm64.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.2/rom-linux-arm64.zip",
-          "downloads": 1
+          "downloads": 2
         },
         {
           "name": "rom-linux-legacy.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.2/rom-linux-legacy.zip",
-          "downloads": 5
+          "downloads": 6
         },
         {
           "name": "rom-linux.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.2/rom-linux.zip",
-          "downloads": 1
+          "downloads": 2
         },
         {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.2/rom-macos.zip",
-          "downloads": 5
+          "downloads": 6
         },
         {
           "name": "rom-windows-legacy.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.2/rom-windows-legacy.zip",
-          "downloads": 5
+          "downloads": 6
         },
         {
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.2/rom-windows.zip",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "name": "rom.zip",
@@ -976,7 +976,7 @@
         "name": "rom-linux-arm64.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.1/rom-linux-arm64.zip",
         "size": 589620376,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/zip",
         "created_at": "2026-11-24T21:31:49Z",
         "updated_at": "2026-11-24T21:32:15Z",
@@ -987,7 +987,7 @@
         "name": "rom-linux-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.1/rom-linux-legacy.zip",
         "size": 536287323,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:29:28Z",
         "updated_at": "2026-11-22T22:30:12Z",
@@ -1049,19 +1049,19 @@
         "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/733094971"
       },
       {
-        "id": 844560617,
+        "id": 847543636,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.1/stats.txt",
         "size": 4043,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-07T08:15:36Z",
-        "updated_at": "2026-12-07T08:15:36Z",
-        "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/844560617"
+        "created_at": "2026-12-07T21:57:30Z",
+        "updated_at": "2026-12-07T21:57:30Z",
+        "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/847543636"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 16,
+    "downloads": 18,
     "download_breakdown": {
       "tag": "v1.4.1",
       "mirrors": "",
@@ -1069,12 +1069,12 @@
         {
           "name": "rom-linux-arm64.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.1/rom-linux-arm64.zip",
-          "downloads": 1
+          "downloads": 2
         },
         {
           "name": "rom-linux-legacy.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.1/rom-linux-legacy.zip",
-          "downloads": 3
+          "downloads": 4
         },
         {
           "name": "rom-linux.zip",
@@ -1134,7 +1134,7 @@
         "name": "rom-linux-arm64.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.2/rom-linux-arm64.zip",
         "size": 589714763,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/zip",
         "created_at": "2026-11-24T21:28:56Z",
         "updated_at": "2026-11-24T21:29:18Z",
@@ -1145,7 +1145,7 @@
         "name": "rom-linux-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.2/rom-linux-legacy.zip",
         "size": 536381710,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:23:11Z",
         "updated_at": "2026-11-22T22:23:54Z",
@@ -1156,7 +1156,7 @@
         "name": "rom-linux.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.2/rom-linux.zip",
         "size": 764811693,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/zip",
         "created_at": "2026-11-24T21:28:56Z",
         "updated_at": "2026-11-24T21:29:32Z",
@@ -1167,7 +1167,7 @@
         "name": "rom-macos.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.2/rom-macos.zip",
         "size": 572384375,
-        "download_count": 4,
+        "download_count": 5,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:23:55Z",
         "updated_at": "2026-11-22T22:24:21Z",
@@ -1178,7 +1178,7 @@
         "name": "rom-windows-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.2/rom-windows-legacy.zip",
         "size": 537967425,
-        "download_count": 5,
+        "download_count": 6,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:23:12Z",
         "updated_at": "2026-11-22T22:23:58Z",
@@ -1207,19 +1207,19 @@
         "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/733081696"
       },
       {
-        "id": 844560414,
+        "id": 847543465,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.2/stats.txt",
         "size": 4042,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-07T08:15:33Z",
-        "updated_at": "2026-12-07T08:15:33Z",
-        "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/844560414"
+        "created_at": "2026-12-07T21:57:27Z",
+        "updated_at": "2026-12-07T21:57:27Z",
+        "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/847543465"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 16,
+    "downloads": 21,
     "download_breakdown": {
       "tag": "v1.3.2",
       "mirrors": "",
@@ -1227,27 +1227,27 @@
         {
           "name": "rom-linux-arm64.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.2/rom-linux-arm64.zip",
-          "downloads": 1
+          "downloads": 2
         },
         {
           "name": "rom-linux-legacy.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.2/rom-linux-legacy.zip",
-          "downloads": 1
+          "downloads": 2
         },
         {
           "name": "rom-linux.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.2/rom-linux.zip",
-          "downloads": 1
+          "downloads": 2
         },
         {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.2/rom-macos.zip",
-          "downloads": 4
+          "downloads": 5
         },
         {
           "name": "rom-windows-legacy.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.2/rom-windows-legacy.zip",
-          "downloads": 5
+          "downloads": 6
         },
         {
           "name": "rom-windows.zip",
@@ -1303,7 +1303,7 @@
         "name": "rom-linux-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.1/rom-linux-legacy.zip",
         "size": 536381645,
-        "download_count": 4,
+        "download_count": 5,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:17:04Z",
         "updated_at": "2026-11-22T22:17:47Z",
@@ -1314,7 +1314,7 @@
         "name": "rom-linux.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.1/rom-linux.zip",
         "size": 764811628,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/zip",
         "created_at": "2026-11-24T21:26:08Z",
         "updated_at": "2026-11-24T21:26:37Z",
@@ -1325,7 +1325,7 @@
         "name": "rom-macos.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.1/rom-macos.zip",
         "size": 572384310,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:17:48Z",
         "updated_at": "2026-11-22T22:18:08Z",
@@ -1336,7 +1336,7 @@
         "name": "rom-windows-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.1/rom-windows-legacy.zip",
         "size": 537967362,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:17:04Z",
         "updated_at": "2026-11-22T22:17:52Z",
@@ -1347,7 +1347,7 @@
         "name": "rom-windows.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.1/rom-windows.zip",
         "size": 652874390,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:17:04Z",
         "updated_at": "2026-11-22T22:17:57Z",
@@ -1365,19 +1365,19 @@
         "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/733066859"
       },
       {
-        "id": 844560257,
+        "id": 847543283,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.1/stats.txt",
         "size": 4042,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-07T08:15:30Z",
-        "updated_at": "2026-12-07T08:15:30Z",
-        "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/844560257"
+        "created_at": "2026-12-07T21:57:24Z",
+        "updated_at": "2026-12-07T21:57:24Z",
+        "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/847543283"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 10,
+    "downloads": 15,
     "download_breakdown": {
       "tag": "v1.3.1",
       "mirrors": "",
@@ -1390,27 +1390,27 @@
         {
           "name": "rom-linux-legacy.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.1/rom-linux-legacy.zip",
-          "downloads": 4
+          "downloads": 5
         },
         {
           "name": "rom-linux.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.1/rom-linux.zip",
-          "downloads": 1
+          "downloads": 2
         },
         {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.1/rom-macos.zip",
-          "downloads": 1
+          "downloads": 2
         },
         {
           "name": "rom-windows-legacy.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.1/rom-windows-legacy.zip",
-          "downloads": 1
+          "downloads": 2
         },
         {
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.1/rom-windows.zip",
-          "downloads": 1
+          "downloads": 2
         },
         {
           "name": "rom.zip",
@@ -1450,7 +1450,7 @@
         "name": "rom-linux-arm64.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.0/rom-linux-arm64.zip",
         "size": 589720018,
-        "download_count": 1,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T21:23:23Z",
         "updated_at": "2026-11-24T21:23:44Z",
@@ -1461,7 +1461,7 @@
         "name": "rom-linux-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.0/rom-linux-legacy.zip",
         "size": 536386965,
-        "download_count": 4,
+        "download_count": 6,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:10:48Z",
         "updated_at": "2026-11-22T22:11:35Z",
@@ -1472,7 +1472,7 @@
         "name": "rom-linux.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.0/rom-linux.zip",
         "size": 764816948,
-        "download_count": 1,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T21:23:23Z",
         "updated_at": "2026-11-24T21:23:54Z",
@@ -1483,7 +1483,7 @@
         "name": "rom-macos.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.0/rom-macos.zip",
         "size": 572389630,
-        "download_count": 1,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:11:36Z",
         "updated_at": "2026-11-22T22:11:55Z",
@@ -1494,7 +1494,7 @@
         "name": "rom-windows-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.0/rom-windows-legacy.zip",
         "size": 537972682,
-        "download_count": 1,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:10:48Z",
         "updated_at": "2026-11-22T22:11:38Z",
@@ -1505,7 +1505,7 @@
         "name": "rom-windows.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.0/rom-windows.zip",
         "size": 652879710,
-        "download_count": 1,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:10:48Z",
         "updated_at": "2026-11-22T22:11:38Z",
@@ -1523,19 +1523,19 @@
         "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/733053514"
       },
       {
-        "id": 844560084,
+        "id": 847543146,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.0/stats.txt",
-        "size": 4040,
+        "size": 4042,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-07T08:15:27Z",
-        "updated_at": "2026-12-07T08:15:27Z",
-        "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/844560084"
+        "created_at": "2026-12-07T21:57:21Z",
+        "updated_at": "2026-12-07T21:57:21Z",
+        "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/847543146"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 10,
+    "downloads": 22,
     "download_breakdown": {
       "tag": "v1.3.0",
       "mirrors": "",
@@ -1543,32 +1543,32 @@
         {
           "name": "rom-linux-arm64.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.0/rom-linux-arm64.zip",
-          "downloads": 1
+          "downloads": 3
         },
         {
           "name": "rom-linux-legacy.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.0/rom-linux-legacy.zip",
-          "downloads": 4
+          "downloads": 6
         },
         {
           "name": "rom-linux.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.0/rom-linux.zip",
-          "downloads": 1
+          "downloads": 3
         },
         {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.0/rom-macos.zip",
-          "downloads": 1
+          "downloads": 3
         },
         {
           "name": "rom-windows-legacy.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.0/rom-windows-legacy.zip",
-          "downloads": 1
+          "downloads": 3
         },
         {
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.0/rom-windows.zip",
-          "downloads": 1
+          "downloads": 3
         },
         {
           "name": "rom.zip",
@@ -1608,7 +1608,7 @@
         "name": "rom-linux-arm64.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.2.0/rom-linux-arm64.zip",
         "size": 589460261,
-        "download_count": 1,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T21:20:29Z",
         "updated_at": "2026-11-24T21:20:59Z",
@@ -1619,7 +1619,7 @@
         "name": "rom-linux-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.2.0/rom-linux-legacy.zip",
         "size": 536127208,
-        "download_count": 1,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:04:33Z",
         "updated_at": "2026-11-22T22:05:24Z",
@@ -1630,7 +1630,7 @@
         "name": "rom-linux.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.2.0/rom-linux.zip",
         "size": 764557191,
-        "download_count": 1,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T21:20:29Z",
         "updated_at": "2026-11-24T21:21:07Z",
@@ -1641,7 +1641,7 @@
         "name": "rom-macos.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.2.0/rom-macos.zip",
         "size": 572129873,
-        "download_count": 4,
+        "download_count": 6,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:05:19Z",
         "updated_at": "2026-11-22T22:05:38Z",
@@ -1652,7 +1652,7 @@
         "name": "rom-windows-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.2.0/rom-windows-legacy.zip",
         "size": 537712923,
-        "download_count": 5,
+        "download_count": 7,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:04:33Z",
         "updated_at": "2026-11-22T22:05:19Z",
@@ -1663,7 +1663,7 @@
         "name": "rom-windows.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.2.0/rom-windows.zip",
         "size": 652619953,
-        "download_count": 2,
+        "download_count": 5,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:04:33Z",
         "updated_at": "2026-11-22T22:05:24Z",
@@ -1681,19 +1681,19 @@
         "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/733040134"
       },
       {
-        "id": 844559918,
+        "id": 847542960,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.2.0/stats.txt",
-        "size": 4042,
+        "size": 4043,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-07T08:15:24Z",
-        "updated_at": "2026-12-07T08:15:25Z",
-        "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/844559918"
+        "created_at": "2026-12-07T21:57:18Z",
+        "updated_at": "2026-12-07T21:57:18Z",
+        "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/847542960"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 15,
+    "downloads": 28,
     "download_breakdown": {
       "tag": "v1.2.0",
       "mirrors": "",
@@ -1701,32 +1701,32 @@
         {
           "name": "rom-linux-arm64.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.2.0/rom-linux-arm64.zip",
-          "downloads": 1
+          "downloads": 3
         },
         {
           "name": "rom-linux-legacy.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.2.0/rom-linux-legacy.zip",
-          "downloads": 1
+          "downloads": 3
         },
         {
           "name": "rom-linux.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.2.0/rom-linux.zip",
-          "downloads": 1
+          "downloads": 3
         },
         {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.2.0/rom-macos.zip",
-          "downloads": 4
+          "downloads": 6
         },
         {
           "name": "rom-windows-legacy.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.2.0/rom-windows-legacy.zip",
-          "downloads": 5
+          "downloads": 7
         },
         {
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.2.0/rom-windows.zip",
-          "downloads": 2
+          "downloads": 5
         },
         {
           "name": "rom.zip",
@@ -1839,15 +1839,15 @@
         "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/733027759"
       },
       {
-        "id": 844559765,
+        "id": 847542766,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.1.2/stats.txt",
         "size": 4039,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-07T08:15:22Z",
-        "updated_at": "2026-12-07T08:15:22Z",
-        "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/844559765"
+        "created_at": "2026-12-07T21:57:15Z",
+        "updated_at": "2026-12-07T21:57:15Z",
+        "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/847542766"
       }
     ],
     "mirror_downloads": 0,
@@ -1924,7 +1924,7 @@
         "name": "rom-linux-arm64.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.1.1/rom-linux-arm64.zip",
         "size": 583623187,
-        "download_count": 1,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T21:15:06Z",
         "updated_at": "2026-11-24T21:15:26Z",
@@ -1935,7 +1935,7 @@
         "name": "rom-linux-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.1.1/rom-linux-legacy.zip",
         "size": 530290128,
-        "download_count": 4,
+        "download_count": 6,
         "content_type": "application/zip",
         "created_at": "2026-11-22T21:51:58Z",
         "updated_at": "2026-11-22T21:52:46Z",
@@ -1946,7 +1946,7 @@
         "name": "rom-linux.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.1.1/rom-linux.zip",
         "size": 758720117,
-        "download_count": 1,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T21:15:05Z",
         "updated_at": "2026-11-24T21:15:32Z",
@@ -1957,7 +1957,7 @@
         "name": "rom-macos.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.1.1/rom-macos.zip",
         "size": 566292774,
-        "download_count": 4,
+        "download_count": 6,
         "content_type": "application/zip",
         "created_at": "2026-11-22T21:52:46Z",
         "updated_at": "2026-11-22T21:53:08Z",
@@ -1968,7 +1968,7 @@
         "name": "rom-windows-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.1.1/rom-windows-legacy.zip",
         "size": 531875845,
-        "download_count": 4,
+        "download_count": 6,
         "content_type": "application/zip",
         "created_at": "2026-11-22T21:51:58Z",
         "updated_at": "2026-11-22T21:52:46Z",
@@ -1979,7 +1979,7 @@
         "name": "rom-windows.zip",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.1.1/rom-windows.zip",
         "size": 646782879,
-        "download_count": 1,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-22T21:51:58Z",
         "updated_at": "2026-11-22T21:52:48Z",
@@ -1997,19 +1997,19 @@
         "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/733012967"
       },
       {
-        "id": 844559567,
+        "id": 847542587,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.1.1/stats.txt",
-        "size": 4039,
+        "size": 4040,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-07T08:15:19Z",
-        "updated_at": "2026-12-07T08:15:19Z",
-        "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/844559567"
+        "created_at": "2026-12-07T21:57:12Z",
+        "updated_at": "2026-12-07T21:57:12Z",
+        "url": "https://api.github.com/repos/y1-community/inniclassic-mirror/releases/assets/847542587"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 16,
+    "downloads": 28,
     "download_breakdown": {
       "tag": "v1.1.1",
       "mirrors": "",
@@ -2017,32 +2017,32 @@
         {
           "name": "rom-linux-arm64.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.1.1/rom-linux-arm64.zip",
-          "downloads": 1
+          "downloads": 3
         },
         {
           "name": "rom-linux-legacy.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.1.1/rom-linux-legacy.zip",
-          "downloads": 4
+          "downloads": 6
         },
         {
           "name": "rom-linux.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.1.1/rom-linux.zip",
-          "downloads": 1
+          "downloads": 3
         },
         {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.1.1/rom-macos.zip",
-          "downloads": 4
+          "downloads": 6
         },
         {
           "name": "rom-windows-legacy.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.1.1/rom-windows-legacy.zip",
-          "downloads": 4
+          "downloads": 6
         },
         {
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.1.1/rom-windows.zip",
-          "downloads": 1
+          "downloads": 3
         },
         {
           "name": "rom.zip",
