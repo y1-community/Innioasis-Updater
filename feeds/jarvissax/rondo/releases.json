@@ -17,7 +17,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v4.4.1/rom.zip",
         "size": 528888419,
-        "download_count": 63,
+        "download_count": 77,
         "content_type": "application/zip",
         "created_at": "2026-12-01T12:43:39Z",
         "updated_at": "2026-12-01T12:43:57Z",
@@ -39,15 +39,15 @@
         "name": "updater.png",
         "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v4.4.1/updater.png",
         "size": 12952,
-        "download_count": 160,
+        "download_count": 176,
         "content_type": "image/png",
         "created_at": "2026-12-01T12:43:39Z",
         "updated_at": "2026-12-01T12:43:39Z",
         "url": "https://api.github.com/repos/jarvissax/rondo/releases/assets/817389366"
       }
     ],
-    "mirror_downloads": 12,
-    "downloads": 75,
+    "mirror_downloads": 31,
+    "downloads": 108,
     "download_breakdown": {
       "tag": "v4.4.1",
       "mirrors": "y1-community/rondo-mirror",
@@ -55,8 +55,8 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/jarvissax/rondo/releases/download/v4.4.1/rom.zip",
-          "downloads": 64,
-          "mirror_downloads": 1
+          "downloads": 80,
+          "mirror_downloads": 3
         }
       ],
       "portable": [
@@ -65,28 +65,28 @@
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/rondo-mirror/releases/download/v4.4.1/rom-windows.zip",
           "size": 647348748,
-          "downloads": 3
+          "downloads": 8
         },
         {
           "platform": "windows-legacy",
           "name": "rom-windows-legacy.zip",
           "url": "https://github.com/y1-community/rondo-mirror/releases/download/v4.4.1/rom-windows-legacy.zip",
           "size": 532441708,
-          "downloads": 1
+          "downloads": 4
         },
         {
           "platform": "linux",
           "name": "rom-linux.zip",
           "url": "https://github.com/y1-community/rondo-mirror/releases/download/v4.4.1/rom-linux.zip",
           "size": 768794266,
-          "downloads": 2
+          "downloads": 7
         },
         {
           "platform": "linux-arm64",
           "name": "rom-linux-arm64.zip",
           "url": "https://github.com/y1-community/rondo-mirror/releases/download/v4.4.1/rom-linux-arm64.zip",
           "size": 593697336,
-          "downloads": 1
+          "downloads": 5
         },
         {
           "platform": "linux-legacy",
@@ -167,7 +167,7 @@
         "name": "updater.png",
         "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v4.4.0/updater.png",
         "size": 12952,
-        "download_count": 127,
+        "download_count": 137,
         "content_type": "image/png",
         "created_at": "2026-11-30T12:33:57Z",
         "updated_at": "2026-11-30T12:33:57Z",
@@ -317,7 +317,7 @@
         "name": "updater.png",
         "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v4.3.0/updater.png",
         "size": 12952,
-        "download_count": 221,
+        "download_count": 230,
         "content_type": "image/png",
         "created_at": "2026-11-25T12:42:22Z",
         "updated_at": "2026-11-25T12:42:22Z",
@@ -423,7 +423,7 @@
         "name": "updater.png",
         "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v4.2.0/updater.png",
         "size": 12952,
-        "download_count": 140,
+        "download_count": 148,
         "content_type": "image/png",
         "created_at": "2026-11-25T11:52:03Z",
         "updated_at": "2026-11-25T11:52:03Z",
@@ -595,7 +595,7 @@
         "name": "updater.png",
         "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v4.1.2/updater.png",
         "size": 12952,
-        "download_count": 178,
+        "download_count": 186,
         "content_type": "image/png",
         "created_at": "2026-11-24T13:45:23Z",
         "updated_at": "2026-11-24T13:45:23Z",
@@ -701,7 +701,7 @@
         "name": "updater.png",
         "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v4.1.1/updater.png",
         "size": 12952,
-        "download_count": 162,
+        "download_count": 169,
         "content_type": "image/png",
         "created_at": "2026-11-24T06:27:10Z",
         "updated_at": "2026-11-24T06:27:10Z",
@@ -829,7 +829,7 @@
         "name": "updater.png",
         "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v4.1.0/updater.png",
         "size": 12952,
-        "download_count": 228,
+        "download_count": 235,
         "content_type": "image/png",
         "created_at": "2026-11-22T15:32:44Z",
         "updated_at": "2026-11-22T15:32:44Z",
@@ -957,7 +957,7 @@
         "name": "updater.png",
         "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v4.0.3/updater.png",
         "size": 12952,
-        "download_count": 240,
+        "download_count": 247,
         "content_type": "image/png",
         "created_at": "2026-11-21T15:08:11Z",
         "updated_at": "2026-11-21T15:08:12Z",
@@ -1063,7 +1063,7 @@
         "name": "updater.png",
         "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v4.0.2/updater.png",
         "size": 12952,
-        "download_count": 203,
+        "download_count": 210,
         "content_type": "image/png",
         "created_at": "2026-11-21T14:20:47Z",
         "updated_at": "2026-11-21T14:20:47Z",
@@ -1169,15 +1169,15 @@
         "name": "updater.png",
         "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v4.0.1/updater.png",
         "size": 12952,
-        "download_count": 320,
+        "download_count": 327,
         "content_type": "image/png",
         "created_at": "2026-11-18T12:28:24Z",
         "updated_at": "2026-11-18T12:28:24Z",
         "url": "https://api.github.com/repos/jarvissax/rondo/releases/assets/763323132"
       }
     ],
-    "mirror_downloads": 33,
-    "downloads": 113,
+    "mirror_downloads": 34,
+    "downloads": 114,
     "download_breakdown": {
       "tag": "v4.0.1",
       "mirrors": "y1-community/rondo-mirror",
@@ -1209,7 +1209,7 @@
           "name": "rom-linux.zip",
           "url": "https://github.com/y1-community/rondo-mirror/releases/download/v4.0.1/rom-linux.zip",
           "size": 769539904,
-          "downloads": 7
+          "downloads": 8
         },
         {
           "platform": "linux-arm64",
@@ -1275,7 +1275,7 @@
         "name": "updater.png",
         "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v4.0.0/updater.png",
         "size": 12952,
-        "download_count": 298,
+        "download_count": 305,
         "content_type": "image/png",
         "created_at": "2026-11-17T12:40:28Z",
         "updated_at": "2026-11-17T12:40:28Z",
@@ -1381,7 +1381,7 @@
         "name": "updater.png",
         "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v3.1.2/updater.png",
         "size": 12952,
-        "download_count": 324,
+        "download_count": 331,
         "content_type": "image/png",
         "created_at": "2026-11-16T12:30:14Z",
         "updated_at": "2026-11-16T12:30:14Z",
@@ -1487,7 +1487,7 @@
         "name": "updater.png",
         "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v3.1.1/updater.png",
         "size": 12952,
-        "download_count": 301,
+        "download_count": 308,
         "content_type": "image/png",
         "created_at": "2026-11-16T11:33:26Z",
         "updated_at": "2026-11-16T11:33:26Z",
@@ -1593,7 +1593,7 @@
         "name": "updater.png",
         "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v3.1.0/updater.png",
         "size": 12952,
-        "download_count": 290,
+        "download_count": 297,
         "content_type": "image/png",
         "created_at": "2026-11-16T10:39:58Z",
         "updated_at": "2026-11-16T10:39:58Z",
@@ -1699,7 +1699,7 @@
         "name": "updater.png",
         "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v3.0.5/updater.png",
         "size": 12952,
-        "download_count": 295,
+        "download_count": 302,
         "content_type": "image/png",
         "created_at": "2026-11-16T07:41:00Z",
         "updated_at": "2026-11-16T07:41:01Z",
@@ -2197,7 +2197,7 @@
         "name": "updater.png",
         "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v1.0.2/updater.png",
         "size": 12952,
-        "download_count": 569,
+        "download_count": 576,
         "content_type": "image/png",
         "created_at": "2026-11-03T08:52:51Z",
         "updated_at": "2026-11-03T08:52:51Z",
@@ -2303,7 +2303,7 @@
         "name": "updater.png",
         "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v1.0.1/updater.png",
         "size": 12952,
-        "download_count": 467,
+        "download_count": 475,
         "content_type": "image/png",
         "created_at": "2026-11-03T07:54:15Z",
         "updated_at": "2026-11-03T07:54:16Z",
@@ -2409,7 +2409,7 @@
         "name": "updater.png",
         "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v1.0.0/updater.png",
         "size": 12952,
-        "download_count": 539,
+        "download_count": 546,
         "content_type": "image/png",
         "created_at": "2026-11-02T12:15:19Z",
         "updated_at": "2026-11-02T12:15:19Z",
