@@ -17,7 +17,7 @@
         "name": "boot_nugget.img",
         "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8.2/boot_nugget.img",
         "size": 6162432,
-        "download_count": 2,
+        "download_count": 4,
         "content_type": "image/img",
         "created_at": "2026-12-07T20:03:37Z",
         "updated_at": "2026-12-07T20:03:38Z",
@@ -50,7 +50,7 @@
         "name": "rockbox_sdcard.zip",
         "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8.2/rockbox_sdcard.zip",
         "size": 40036184,
-        "download_count": 17,
+        "download_count": 27,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-12-07T20:03:34Z",
         "updated_at": "2026-12-07T20:03:36Z",
@@ -61,7 +61,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8.2/rom.zip",
         "size": 6214676,
-        "download_count": 46,
+        "download_count": 102,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-12-07T20:03:36Z",
         "updated_at": "2026-12-07T20:03:37Z",
@@ -79,8 +79,8 @@
         "url": "https://api.github.com/repos/norocoral/nugget-y1/releases/assets/847159517"
       }
     ],
-    "mirror_downloads": 11,
-    "downloads": 76,
+    "mirror_downloads": 12,
+    "downloads": 143,
     "download_breakdown": {
       "tag": "2.1.8.2",
       "mirrors": "y1-community/nugget-y1-mirror",
@@ -94,13 +94,13 @@
         {
           "name": "rockbox_sdcard.zip",
           "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8.2/rockbox_sdcard.zip",
-          "downloads": 18,
+          "downloads": 28,
           "mirror_downloads": 1
         },
         {
           "name": "rom.zip",
           "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8.2/rom.zip",
-          "downloads": 48,
+          "downloads": 104,
           "mirror_downloads": 2
         }
       ],
@@ -110,7 +110,7 @@
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.2/rom-windows.zip",
           "size": 196014613,
-          "downloads": 1
+          "downloads": 2
         },
         {
           "platform": "windows-legacy",
@@ -212,7 +212,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8/rom.zip",
         "size": 6214264,
-        "download_count": 195,
+        "download_count": 199,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-12-06T09:25:06Z",
         "updated_at": "2026-12-06T09:25:07Z",
@@ -231,7 +231,7 @@
       }
     ],
     "mirror_downloads": 15,
-    "downloads": 276,
+    "downloads": 280,
     "download_breakdown": {
       "tag": "2.1.8",
       "mirrors": "y1-community/nugget-y1-mirror",
@@ -251,7 +251,7 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8/rom.zip",
-          "downloads": 197,
+          "downloads": 201,
           "mirror_downloads": 2
         }
       ],
@@ -464,7 +464,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.7.3/rom.zip",
         "size": 6214126,
-        "download_count": 137,
+        "download_count": 139,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-12-04T17:48:05Z",
         "updated_at": "2026-12-04T17:48:06Z",
@@ -494,7 +494,7 @@
       }
     ],
     "mirror_downloads": 12,
-    "downloads": 187,
+    "downloads": 189,
     "download_breakdown": {
       "tag": "2.1.7.3",
       "mirrors": "y1-community/nugget-y1-mirror",
@@ -514,7 +514,7 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.7.3/rom.zip",
-          "downloads": 139,
+          "downloads": 141,
           "mirror_downloads": 2
         }
       ],
@@ -626,7 +626,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.7.2/rom.zip",
         "size": 6215143,
-        "download_count": 45,
+        "download_count": 46,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-12-03T19:23:17Z",
         "updated_at": "2026-12-03T19:23:18Z",
@@ -645,7 +645,7 @@
       }
     ],
     "mirror_downloads": 10,
-    "downloads": 72,
+    "downloads": 73,
     "download_breakdown": {
       "tag": "2.1.7.2",
       "mirrors": "y1-community/nugget-y1-mirror",
@@ -665,7 +665,7 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.7.2/rom.zip",
-          "downloads": 47,
+          "downloads": 48,
           "mirror_downloads": 2
         }
       ],
@@ -777,7 +777,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.7/rom.zip",
         "size": 6214528,
-        "download_count": 37,
+        "download_count": 38,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-12-02T21:01:18Z",
         "updated_at": "2026-12-02T21:01:19Z",
@@ -796,7 +796,7 @@
       }
     ],
     "mirror_downloads": 11,
-    "downloads": 66,
+    "downloads": 67,
     "download_breakdown": {
       "tag": "2.1.7",
       "mirrors": "y1-community/nugget-y1-mirror",
@@ -816,7 +816,7 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.7/rom.zip",
-          "downloads": 39,
+          "downloads": 40,
           "mirror_downloads": 2
         }
       ],
@@ -1079,7 +1079,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.5/rom.zip",
         "size": 6168913,
-        "download_count": 98,
+        "download_count": 99,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-11-27T20:51:08Z",
         "updated_at": "2026-11-27T20:51:09Z",
@@ -1098,7 +1098,7 @@
       }
     ],
     "mirror_downloads": 10,
-    "downloads": 139,
+    "downloads": 140,
     "download_breakdown": {
       "tag": "2.1.5",
       "mirrors": "y1-community/nugget-y1-mirror",
@@ -1118,7 +1118,7 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.5/rom.zip",
-          "downloads": 99,
+          "downloads": 100,
           "mirror_downloads": 1
         }
       ],
@@ -1661,7 +1661,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.2/rom.zip",
         "size": 5936242,
-        "download_count": 33,
+        "download_count": 34,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-11-21T08:10:51Z",
         "updated_at": "2026-11-21T08:10:53Z",
@@ -1680,7 +1680,7 @@
       }
     ],
     "mirror_downloads": 24,
-    "downloads": 84,
+    "downloads": 85,
     "download_breakdown": {
       "tag": "2.1.2",
       "mirrors": "y1-community/nugget-y1-mirror",
@@ -1700,7 +1700,7 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.2/rom.zip",
-          "downloads": 35,
+          "downloads": 36,
           "mirror_downloads": 2
         }
       ],
