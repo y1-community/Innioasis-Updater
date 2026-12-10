@@ -50,7 +50,7 @@
         "name": "rom-macos.zip",
         "browser_download_url": "https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom-macos.zip",
         "size": 565219455,
-        "download_count": 1,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:08:18Z",
         "updated_at": "2026-11-22T22:08:37Z",
@@ -167,19 +167,19 @@
         "url": "https://api.github.com/repos/y1-community/y1-ata-rom-mirror/releases/assets/733029718"
       },
       {
-        "id": 853926845,
+        "id": 857213413,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/stats.txt",
         "size": 5721,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-09T05:42:58Z",
-        "updated_at": "2026-12-09T05:42:59Z",
-        "url": "https://api.github.com/repos/y1-community/y1-ata-rom-mirror/releases/assets/853926845"
+        "created_at": "2026-12-09T20:55:09Z",
+        "updated_at": "2026-12-09T20:55:09Z",
+        "url": "https://api.github.com/repos/y1-community/y1-ata-rom-mirror/releases/assets/857213413"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 7,
+    "downloads": 9,
     "download_breakdown": {
       "tag": "0.1",
       "mirrors": "",
@@ -202,7 +202,7 @@
         {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom-macos.zip",
-          "downloads": 1
+          "downloads": 3
         },
         {
           "name": "rom-windows-legacy.zip",

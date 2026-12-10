@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Y2Linux 1.0 Beta 9.3.64: skipping songs no longer keeps all four processor cores awake - Innioasis Updater</title>
+  <meta name="description" content="Y2Linux 1.0 Beta 9.3.64: skipping songs no longer keeps all four processor cores awake Release 1.0.0-beta.9.3.64 , Y2Reborn 1.0.0-beta.9.3.64 , kernel 6.18.56-y2linux-1.0">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.64.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Y2Linux 1.0 Beta 9.3.64: skipping songs no longer keeps all four processor cores awake - Innioasis Updater">
+  <meta property="og:description" content="Y2Linux 1.0 Beta 9.3.64: skipping songs no longer keeps all four processor cores awake Release 1.0.0-beta.9.3.64 , Y2Reborn 1.0.0-beta.9.3.64 , kernel 6.18.56-y2linux-1.0">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.64.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Y2Linux 1.0 Beta 9.3.64: skipping songs no longer keeps all four processor cores awake - Innioasis Updater">
+  <meta name="twitter:description" content="Y2Linux 1.0 Beta 9.3.64: skipping songs no longer keeps all four processor cores awake Release 1.0.0-beta.9.3.64 , Y2Reborn 1.0.0-beta.9.3.64 , kernel 6.18.56-y2linux-1.0">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.64.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.64.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Y2Linux 1.0 Beta 9.3.64: skipping songs no longer keeps all four processor cores awake</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="y2linux-10-beta-9364-skipping-songs-no-longer-keeps-all-four-processor-cores-awake">Y2Linux 1.0 Beta 9.3.64: skipping songs no longer keeps all four processor cores awake</h1>
+<p>Release <code>1.0.0-beta.9.3.64</code>, Y2Reborn <code>1.0.0-beta.9.3.64</code>, kernel <code>6.18.56-y2linux-1.0.0-beta.9.3.64</code>, update sequence 22200, root <code>2026.08-platform-v1.340</code>. GitHub release <code>baseline-317</code> (build 317). Previous release: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.63.md">Beta 9.3.63</a>.</p>
+<p>This report is written for people who use the player. A short technical appendix is at the end.</p>
+<h2 id="in-one-paragraph">In one paragraph</h2>
+<p>While music plays with the screen off, the player normally switches three of its four processor cores off and plays on one. If the sound ever runs dry for a moment (an &quot;underrun&quot;), the player takes that as a sign that one core is too few. It then keeps all four cores on, at a higher minimum speed, for five minutes. But skipping songs quickly also causes short underruns, because each new song has to fill its buffer first. More cores don&#x27;t help with that. One player in the error reports skipped about one song a second at times, and spent 5.1 of its 9.3 hours of screen-off playback on four cores. Now an underrun in the first 2 seconds of a song no longer counts.</p>
+<h2 id="what-happened-on-that-player">What happened on that player</h2>
+<ul><li>47 of its 50 underruns came less than 2 seconds after a new song started, during fast skipping.</li><li>44 of them happened with all four cores already on, so more cores could not have prevented them.</li><li>Each one kept four cores on for another five minutes. The cores went off and on again 247 times in one day.</li><li>Four cores on also stops the first core from using its deepest idle states (SLIDLE and DORMANT). So that player<p>also spent only 0.1 % of its idle time in DORMANT.</p></li></ul>
+<p>Most players are not affected. In the median of 88 reported days with at least half an hour of screen-off music, the four-core mode never came on, and the player played on one core 65 % of the time. In 7 of the 88 it covered more than a quarter of the screen-off music. Only the one above was caused by skipping.</p>
+<p>An underrun in the middle of a song still turns on four cores for five minutes, as before.</p>
+<h2 id="how-it-was-tested">How it was tested</h2>
+<ul><li>The platform gate, the Reborn tests and the 589 release image tests passed.</li><li>A new test skips once a second for a minute, with an underrun on every second skip: four cores never come on.<p>One underrun 30 s into a song still turns them on.</p></li><li>On the developer&#x27;s player, the release is installed. With the screen off, 60 skips (118 song starts)<p>in a minute left it on one core, in the normal playback mode, and it stayed on one core afterwards. That player had no underruns during the test, so the new rule was not triggered on the device; the test above covers it.</p></li></ul>
+<h2 id="updating">Updating</h2>
+<p>Settings → System → Software Update → <strong>Update Now</strong>. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. <strong>Restore Previous System</strong> (Settings → System → About, tap Version seven times, then Diagnostics) goes back to the version you had.</p>
+<h2 id="known-issues">Known issues</h2>
+<ul><li>Everything listed for <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.63.md%23known-issues&amp;anchor=known-issues">Beta 9.3.63</a> still applies.</li></ul>
+<h2 id="technical-appendix">Technical appendix</h2>
+<ul><li>Y2Reborn <code>18235bd</code>: <code>XrunGuard::heavy(xruns, starts, now)</code> in <code>crates/reborn-platform/src/workload.rs</code> also<p>reads the <code>playback_tracks_started</code> metric (sampled once a second in <code>main_loop.rs</code>). An <code>audio_xruns</code> increase within <code>STREAM_START_GRACE</code> (2 s) of a start increase no longer sets <code>XRUN_HEAVY</code> (300 s of <code>PlaybackHeavy</code>: four cores restored, 747.5 MHz floor, 1 ms CPU latency QoS). Test: <code>underruns_while_skipping_are_no_shortage_of_cores</code>.</p></li><li>Evidence: report 6ac2f379 (9.3.58): <code>lease_seconds.PlaybackHeavy</code> 5.1 h of <code>dark_playing</code> 9.3 h, <code>park_count</code><p>247, cpu0 DORMANT 72.6 s of about 16 h idle. Fleet: 88 boots with ≥ 0.5 h <code>dark_playing</code>.</p></li><li>Images built from Linux <code>925d7f82</code>, Reborn <code>93f6aa0</code>.</li></ul></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

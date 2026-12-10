@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Y2Linux 1.0 Beta 9.3.63: the first sleep after a restart is a real sleep, and no more false battery reports - Innioasis Updater</title>
+  <meta name="description" content="Y2Linux 1.0 Beta 9.3.63: the first sleep after a restart is a real sleep, and no more false battery reports Release 1.0.0-beta.9.3.63 , Y2Reborn 1.0.0-beta.9.3.63 , kerne">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.63.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Y2Linux 1.0 Beta 9.3.63: the first sleep after a restart is a real sleep, and no more false battery reports - Innioasis Updater">
+  <meta property="og:description" content="Y2Linux 1.0 Beta 9.3.63: the first sleep after a restart is a real sleep, and no more false battery reports Release 1.0.0-beta.9.3.63 , Y2Reborn 1.0.0-beta.9.3.63 , kerne">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.63.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Y2Linux 1.0 Beta 9.3.63: the first sleep after a restart is a real sleep, and no more false battery reports - Innioasis Updater">
+  <meta name="twitter:description" content="Y2Linux 1.0 Beta 9.3.63: the first sleep after a restart is a real sleep, and no more false battery reports Release 1.0.0-beta.9.3.63 , Y2Reborn 1.0.0-beta.9.3.63 , kerne">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.63.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.63.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Y2Linux 1.0 Beta 9.3.63: the first sleep after a restart is a real sleep, and no more false battery reports</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="y2linux-10-beta-9363-the-first-sleep-after-a-restart-is-a-real-sleep-and-no-more-false-battery-reports">Y2Linux 1.0 Beta 9.3.63: the first sleep after a restart is a real sleep, and no more false battery reports</h1>
+<p>Release <code>1.0.0-beta.9.3.63</code>, Y2Reborn <code>1.0.0-beta.9.3.63</code>, kernel <code>6.18.56-y2linux-1.0.0-beta.9.3.63</code>, update sequence 22100, root <code>2026.08-platform-v1.339</code>. GitHub release <code>baseline-316</code> (build 316). Previous release: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.62.md">Beta 9.3.62</a>.</p>
+<p>This report is written for people who use the player. A short technical appendix is at the end.</p>
+<h2 id="in-one-paragraph">In one paragraph</h2>
+<p>Since Beta 9.3.55 the player sends an error report when a night&#x27;s sleep uses too much battery, and many of you have sent one. They pointed to two bugs, both fixed here. First: after every start or restart, **the first sleep kept the screen powered**. It was dark, but it was not switched off, and it drew about 28 mA instead of about 1 mA until you woke the player. This bug goes back to Beta 8 at least. Second: about a third of the reports were <strong>false alarms</strong>. The player counted time it was awake, or a correction of its own battery estimate, as battery used in sleep.</p>
+<h2 id="thank-you">Thank you</h2>
+<p><strong>Thank you for your error reports.</strong> I went through all 328 reports that were waiting, 161 of them from Beta 9.3.55 onwards. Each one carries the player&#x27;s own logs of the night, and only side by side did they show what no single player could: that the bad night was always the first one after a restart. Your reports are how I find bugs like these two and make the software better for everyone, so please keep sending them (Settings → System → Error Reports).</p>
+<h2 id="the-two-bugs">The two bugs</h2>
+<h3 id="1-the-first-sleep-after-a-restart-kept-the-screen-powered">1. The first sleep after a restart kept the screen powered</h3>
+<p>When the player starts, the screen is already on: the start-up screen lit it. Linux takes it over less than a second after starting. The setting that allows the screen to be switched off fully is turned on only once the player&#x27;s menus have appeared, about 20 seconds later. Until then the screen driver would not take charge of the lit screen, so Linux treated it as &quot;never switched on&quot;. The first time the screen went dark, Linux saw nothing to switch off and only turned the backlight off. The screen itself stayed powered all night, until you next woke the player. From then on every sleep was fine, until the next restart.</p>
+<p>What it cost, measured from the sleep times the system itself logs in your error reports:</p>
+<table><thead><tr><th>Screen type</th><th>First sleep, screen still powered</th><th>Sleep with the screen switched off</th></tr></thead><tbody><tr><td>GC9503V (most players)</td><td><strong>28.1 mA</strong> (23 nights)</td><td><strong>0.9 mA</strong></td></tr><tr><td>ST7701S</td><td>about <strong>9 mA</strong></td><td><strong>1.7 mA</strong></td></tr></tbody></table>
+<p>With the 1300 mAh battery, an 8-hour night after a restart cost about <strong>17 %</strong> of the battery on a GC9503V player, instead of under <strong>1 %</strong>. At that rate a full battery would have lasted about two days asleep instead of weeks. On an ST7701S player the same night cost about 5 % instead of 1 %.</p>
+<p>Now the screen driver takes charge of the lit screen at once, without sending it anything (the picture stays as it is). When the screen goes dark, it is switched off the same way as on every later sleep.</p>
+<h3 id="2-false-sleep-drain-reports">2. False &quot;sleep drain&quot; reports</h3>
+<p>Of the 161 error reports from Beta 9.3.55 to 9.3.62, <strong>139</strong> were sleep-drain reports. In <strong>46</strong> of them the player had counted awake time as sleep. The system reads two clocks, one that stops during sleep and one that doesn&#x27;t, one after the other. The microseconds between the two readings looked like a tiny sleep, again and again, so the player believed it was still in a run of sleeps while it played music with the screen on. The battery used for that music was then booked as &quot;sleep drain&quot;.</p>
+<p>Two smaller errors made the figure too high in other reports:</p>
+<ul><li>After a restart the battery percentage starts from the value saved before. The first long sleep then moves it<p>to what the battery voltage really says, and that step was counted as drain. In one report the estimate fell from 85 % to 43 % while the voltage stayed the same (3.712 V before, 3.717 V after). That looked like a heavy drain but was only a correction.</p></li><li>While asleep, the percentage only ever goes down. Small voltage dips at each wake therefore added up: about<p>4 mA by the estimate where the voltage itself says about 1.4 mA.</p></li></ul>
+<p>Now a sleep counts only if it lasts at least a second. The drain of a night is worked out from the battery voltage itself: the voltage at two quiet moments, each just before the player goes back to sleep, converted to charge with the battery&#x27;s own curve. A report needs at least three hours measured this way. A night with the screen still powered (28 mA) is still reported; normal nights are not.</p>
+<h2 id="how-it-was-tested">How it was tested</h2>
+<ul><li><strong>Tests</strong>: the platform gate, the Reborn tests and the 589 release image tests passed. New tests run the real<p>screen driver on a computer through a start, a screen-off, a wake and a second screen-off, for both screen types and for a screen the start-up screen could not identify. They fail on the old driver. Further tests replay each false-report pattern: the tiny &quot;sleeps&quot; between clock readings, and the estimate dropping at the first long sleep.</p></li><li><strong>On a player</strong>: the release is installed on the developer&#x27;s player (ST7701S screen; update Acknowledged). After<p>the restart, the first screen-off no longer logs &quot;Skipping unprepare of already unprepared panel&quot;, the message that marked the bug. The next wake ran the screen&#x27;s full start-up, which happens only after a real switch-off, and the picture came back. A second screen-off and wake behaved the same.</p></li><li>The GC9503V screen was tested by the tests above; the developer&#x27;s player has the other screen type.</li></ul>
+<h2 id="updating">Updating</h2>
+<p>Settings → System → Software Update → <strong>Update Now</strong>. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. <strong>Restore Previous System</strong> (Settings → System → About, tap Version seven times, then Diagnostics) goes back to the version you had.</p>
+<h2 id="known-issues">Known issues</h2>
+<ul><li>A sleep-drain report from a version before 9.3.63 may be a false alarm; there is no need to send another one.</li><li>Everything listed for <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.62.md%23known-issues&amp;anchor=known-issues">Beta 9.3.62</a> still applies.</li></ul>
+<h2 id="technical-appendix">Technical appendix</h2>
+<ul><li>Ledger F86 (Linux <code>d56374d0</code>): <code>gc9503v_prepare()</code> returned <code>-EOPNOTSUPP</code> for LK&#x27;s lit panel while the<p><code>panel.power_down</code> parameter was still off. The first modeset is at 0.7 s; the platform arms <code>power_down</code> for the two confirmed panels at Reborn&#x27;s first frame. <code>drm_panel_prepare()</code> therefore left <code>panel-&gt;prepared</code> false, and <code>drm_panel_unprepare()</code> skipped the first screen-off. Now prepare keeps the LK panel without DCS writes and returns 0. Unprepare reads <code>power_down</code> at each screen-off, and before any command it identifies the panel (LK&#x27;s <code>lcm=</code>, the platform&#x27;s record, or the GC9503V ID read). An unidentified panel stays lit, as before. Fleet figures come from <code>Y2SPM: suspend result=0 … ticks32k</code> in the kernel logs of 113 classified sleep runs. Test: <code>tests/test_power_final_27.py</code> <code>FirstSleepAfterBoot</code> compiles <code>kernel/platform/panel.c</code> against stub headers and drm_panel.c&#x27;s prepared bookkeeping.</p></li><li>Ledger F85 (Linux <code>f4c2a871</code>, found on <a href="https://github.com/SchulzCode/Y2Reborn/issues/262" target="_blank" rel="noopener noreferrer">Y2Reborn #262</a>):<p><code>energy.rs</code> derived asleep = Δboottime − Δmonotonic, and read skew made it a few µs on awake samples. Each one restarted the run&#x27;s 180-s awake limit. A sleep is now ≥ 1 s (<code>MIN_SLEEP_S</code>). <code>SleepRun.ma</code> is now curve(V before the 2nd sleep) − curve(V before the latest sleep), × 1300 mAh, over <code>measured_seconds</code>. The estimate&#x27;s fall stays in <code>gauge_mah</code>. The sleep-drain trigger needs <code>measured_hours() ≥ 3</code> and ≥ 10 mA. Maintenance wakes come every 30 minutes (median) to 4 hours.</p></li><li>Images built from Linux <code>0699ce9d</code>, Reborn <code>497bbe7</code>.</li></ul></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+
