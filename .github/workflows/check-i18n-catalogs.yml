@@ -1,0 +1,32 @@
+name: Check translation catalogs
+
+# Reports per-locale coverage. Fails only when a catalog is not valid JSON,
+# a value is not a string, or a translation drops or rewrites a placeholder,
+# URL, or markup token. Missing translations do not fail the job.
+#
+# No secrets, no third-party translation API, contents: read only.
+
+on:
+  pull_request:
+  schedule:
+    - cron: "41 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  catalogs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check catalogs
+        run: python3 scripts/i18n/check_catalogs.py
