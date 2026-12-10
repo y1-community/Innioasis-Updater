@@ -1,5 +1,153 @@
 [
   {
+    "id": 476930864,
+    "tag_name": "2.1.8.3",
+    "name": "2.1.8.3",
+    "body": "**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.2...2.1.8.3\r\n\r\n- FM radio support\r\n- Microphone/Recording support\r\n- Support for 64bit clock",
+    "draft": false,
+    "prerelease": false,
+    "created_at": "2026-12-10T15:58:08Z",
+    "published_at": "2026-12-10T15:59:04Z",
+    "html_url": "https://github.com/norocoral/nugget-y1/releases/tag/2.1.8.3",
+    "icon_url": "https://norocoral.github.io/y1/inupdater/icn.png",
+    "icon_dark_url": "",
+    "assets": [
+      {
+        "id": 861120080,
+        "name": "boot_nugget.img",
+        "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8.3/boot_nugget.img",
+        "size": 6045696,
+        "download_count": 1,
+        "content_type": "image/img",
+        "created_at": "2026-12-10T15:58:32Z",
+        "updated_at": "2026-12-10T15:58:34Z",
+        "url": "https://api.github.com/repos/norocoral/nugget-y1/releases/assets/861120080"
+      },
+      {
+        "id": 861120205,
+        "name": "liby1-sdk.zip",
+        "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8.3/liby1-sdk.zip",
+        "size": 551161,
+        "download_count": 2,
+        "content_type": "application/x-zip-compressed",
+        "created_at": "2026-12-10T15:58:34Z",
+        "updated_at": "2026-12-10T15:58:34Z",
+        "url": "https://api.github.com/repos/norocoral/nugget-y1/releases/assets/861120205"
+      },
+      {
+        "id": 861120235,
+        "name": "logo.bin",
+        "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8.3/logo.bin",
+        "size": 98733,
+        "download_count": 0,
+        "content_type": "application/octet-stream",
+        "created_at": "2026-12-10T15:58:34Z",
+        "updated_at": "2026-12-10T15:58:34Z",
+        "url": "https://api.github.com/repos/norocoral/nugget-y1/releases/assets/861120235"
+      },
+      {
+        "id": 861120265,
+        "name": "rockbox_sdcard.zip",
+        "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8.3/rockbox_sdcard.zip",
+        "size": 39184287,
+        "download_count": 19,
+        "content_type": "application/x-zip-compressed",
+        "created_at": "2026-12-10T15:58:34Z",
+        "updated_at": "2026-12-10T15:58:37Z",
+        "url": "https://api.github.com/repos/norocoral/nugget-y1/releases/assets/861120265"
+      },
+      {
+        "id": 861120400,
+        "name": "rom.zip",
+        "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8.3/rom.zip",
+        "size": 6100724,
+        "download_count": 25,
+        "content_type": "application/x-zip-compressed",
+        "created_at": "2026-12-10T15:58:37Z",
+        "updated_at": "2026-12-10T15:58:37Z",
+        "url": "https://api.github.com/repos/norocoral/nugget-y1/releases/assets/861120400"
+      },
+      {
+        "id": 861120477,
+        "name": "sha256sums.txt",
+        "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8.3/sha256sums.txt",
+        "size": 321,
+        "download_count": 5,
+        "content_type": "text/plain",
+        "created_at": "2026-12-10T15:58:37Z",
+        "updated_at": "2026-12-10T15:58:38Z",
+        "url": "https://api.github.com/repos/norocoral/nugget-y1/releases/assets/861120477"
+      }
+    ],
+    "mirror_downloads": 0,
+    "downloads": 46,
+    "download_breakdown": {
+      "tag": "2.1.8.3",
+      "mirrors": "y1-community/nugget-y1-mirror",
+      "firmware": [
+        {
+          "name": "liby1-sdk.zip",
+          "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8.3/liby1-sdk.zip",
+          "downloads": 2
+        },
+        {
+          "name": "rockbox_sdcard.zip",
+          "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8.3/rockbox_sdcard.zip",
+          "downloads": 19
+        },
+        {
+          "name": "rom.zip",
+          "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8.3/rom.zip",
+          "downloads": 25
+        }
+      ],
+      "portable": [
+        {
+          "platform": "windows",
+          "name": "rom-windows.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/rom-windows.zip",
+          "size": 195900478,
+          "downloads": 0
+        },
+        {
+          "platform": "windows-legacy",
+          "name": "rom-windows-legacy.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/rom-windows-legacy.zip",
+          "size": 80993572,
+          "downloads": 0
+        },
+        {
+          "platform": "linux",
+          "name": "rom-linux.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/rom-linux.zip",
+          "size": 307837762,
+          "downloads": 0
+        },
+        {
+          "platform": "linux-arm64",
+          "name": "rom-linux-arm64.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/rom-linux-arm64.zip",
+          "size": 132740832,
+          "downloads": 0
+        },
+        {
+          "platform": "linux-legacy",
+          "name": "rom-linux-legacy.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/rom-linux-legacy.zip",
+          "size": 79407901,
+          "downloads": 0
+        },
+        {
+          "platform": "macos",
+          "name": "rom-macos.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/rom-macos.zip",
+          "size": 115410562,
+          "downloads": 0
+        }
+      ]
+    }
+  },
+  {
     "id": 472820022,
     "tag_name": "2.1.8.2",
     "name": "2.1.8.2",
@@ -17,7 +165,7 @@
         "name": "boot_nugget.img",
         "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8.2/boot_nugget.img",
         "size": 6162432,
-        "download_count": 6,
+        "download_count": 7,
         "content_type": "image/img",
         "created_at": "2026-12-07T20:03:37Z",
         "updated_at": "2026-12-07T20:03:38Z",
@@ -28,7 +176,7 @@
         "name": "liby1-sdk.zip",
         "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8.2/liby1-sdk.zip",
         "size": 541989,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-12-07T20:03:38Z",
         "updated_at": "2026-12-07T20:03:38Z",
@@ -39,7 +187,7 @@
         "name": "logo.bin",
         "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8.2/logo.bin",
         "size": 98733,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/octet-stream",
         "created_at": "2026-12-07T20:03:33Z",
         "updated_at": "2026-12-07T20:03:34Z",
@@ -50,7 +198,7 @@
         "name": "rockbox_sdcard.zip",
         "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8.2/rockbox_sdcard.zip",
         "size": 40036184,
-        "download_count": 58,
+        "download_count": 70,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-12-07T20:03:34Z",
         "updated_at": "2026-12-07T20:03:36Z",
@@ -61,7 +209,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8.2/rom.zip",
         "size": 6214676,
-        "download_count": 243,
+        "download_count": 279,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-12-07T20:03:36Z",
         "updated_at": "2026-12-07T20:03:37Z",
@@ -80,7 +228,7 @@
       }
     ],
     "mirror_downloads": 12,
-    "downloads": 315,
+    "downloads": 364,
     "download_breakdown": {
       "tag": "2.1.8.2",
       "mirrors": "y1-community/nugget-y1-mirror",
@@ -88,19 +236,19 @@
         {
           "name": "liby1-sdk.zip",
           "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8.2/liby1-sdk.zip",
-          "downloads": 4,
+          "downloads": 5,
           "mirror_downloads": 2
         },
         {
           "name": "rockbox_sdcard.zip",
           "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8.2/rockbox_sdcard.zip",
-          "downloads": 59,
+          "downloads": 71,
           "mirror_downloads": 1
         },
         {
           "name": "rom.zip",
           "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8.2/rom.zip",
-          "downloads": 245,
+          "downloads": 281,
           "mirror_downloads": 2
         }
       ],
@@ -212,7 +360,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8/rom.zip",
         "size": 6214264,
-        "download_count": 206,
+        "download_count": 212,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-12-06T09:25:06Z",
         "updated_at": "2026-12-06T09:25:07Z",
@@ -231,7 +379,7 @@
       }
     ],
     "mirror_downloads": 15,
-    "downloads": 287,
+    "downloads": 293,
     "download_breakdown": {
       "tag": "2.1.8",
       "mirrors": "y1-community/nugget-y1-mirror",
@@ -251,7 +399,7 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8/rom.zip",
-          "downloads": 208,
+          "downloads": 214,
           "mirror_downloads": 2
         }
       ],
@@ -1779,7 +1927,7 @@
         "name": "liby1-sdk.zip",
         "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.1/liby1-sdk.zip",
         "size": 99696,
-        "download_count": 70,
+        "download_count": 71,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-11-19T18:27:53Z",
         "updated_at": "2026-11-19T18:27:54Z",
@@ -1790,7 +1938,7 @@
         "name": "rockbox_sdcard.zip",
         "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.1/rockbox_sdcard.zip",
         "size": 7742810,
-        "download_count": 69,
+        "download_count": 70,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-11-19T18:27:54Z",
         "updated_at": "2026-11-19T18:27:55Z",
@@ -1809,7 +1957,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 139,
+    "downloads": 141,
     "download_breakdown": {
       "tag": "2.1.1",
       "mirrors": "",
@@ -1817,12 +1965,12 @@
         {
           "name": "liby1-sdk.zip",
           "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.1/liby1-sdk.zip",
-          "downloads": 70
+          "downloads": 71
         },
         {
           "name": "rockbox_sdcard.zip",
           "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.1/rockbox_sdcard.zip",
-          "downloads": 69
+          "downloads": 70
         }
       ],
       "portable": []
@@ -1857,7 +2005,7 @@
         "name": "liby1-sdk.zip",
         "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1/liby1-sdk.zip",
         "size": 99696,
-        "download_count": 66,
+        "download_count": 67,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-11-18T21:31:54Z",
         "updated_at": "2026-11-18T21:31:55Z",
@@ -1868,7 +2016,7 @@
         "name": "rockbox_sdcard.zip",
         "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1/rockbox_sdcard.zip",
         "size": 7649904,
-        "download_count": 74,
+        "download_count": 75,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-11-18T21:31:55Z",
         "updated_at": "2026-11-18T21:32:12Z",
@@ -1887,7 +2035,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 140,
+    "downloads": 142,
     "download_breakdown": {
       "tag": "2.1",
       "mirrors": "",
@@ -1895,12 +2043,12 @@
         {
           "name": "liby1-sdk.zip",
           "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1/liby1-sdk.zip",
-          "downloads": 66
+          "downloads": 67
         },
         {
           "name": "rockbox_sdcard.zip",
           "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1/rockbox_sdcard.zip",
-          "downloads": 74
+          "downloads": 75
         }
       ],
       "portable": []
@@ -1946,7 +2094,7 @@
         "name": "rockbox_sdcard.zip",
         "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/1.33/rockbox_sdcard.zip",
         "size": 6499219,
-        "download_count": 74,
+        "download_count": 75,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-10-26T20:58:54Z",
         "updated_at": "2026-10-26T20:58:55Z",
@@ -1954,7 +2102,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 74,
+    "downloads": 75,
     "download_breakdown": {
       "tag": "1.33",
       "mirrors": "",
@@ -1962,7 +2110,7 @@
         {
           "name": "rockbox_sdcard.zip",
           "url": "https://github.com/norocoral/nugget-y1/releases/download/1.33/rockbox_sdcard.zip",
-          "downloads": 74
+          "downloads": 75
         }
       ],
       "portable": []
@@ -2008,7 +2156,7 @@
         "name": "rockbox_sdcard.zip",
         "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/1.31/rockbox_sdcard.zip",
         "size": 14575873,
-        "download_count": 69,
+        "download_count": 70,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-10-20T13:11:34Z",
         "updated_at": "2026-10-20T13:11:35Z",
@@ -2016,7 +2164,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 69,
+    "downloads": 70,
     "download_breakdown": {
       "tag": "1.31",
       "mirrors": "",
@@ -2024,7 +2172,7 @@
         {
           "name": "rockbox_sdcard.zip",
           "url": "https://github.com/norocoral/nugget-y1/releases/download/1.31/rockbox_sdcard.zip",
-          "downloads": 69
+          "downloads": 70
         }
       ],
       "portable": []
@@ -2070,7 +2218,7 @@
         "name": "rockbox_sdcard.zip",
         "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/1.3/rockbox_sdcard.zip",
         "size": 14575832,
-        "download_count": 66,
+        "download_count": 67,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-10-20T12:37:50Z",
         "updated_at": "2026-10-20T12:37:51Z",
@@ -2078,7 +2226,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 66,
+    "downloads": 67,
     "download_breakdown": {
       "tag": "1.3",
       "mirrors": "",
@@ -2086,7 +2234,7 @@
         {
           "name": "rockbox_sdcard.zip",
           "url": "https://github.com/norocoral/nugget-y1/releases/download/1.3/rockbox_sdcard.zip",
-          "downloads": 66
+          "downloads": 67
         }
       ],
       "portable": []
@@ -2132,7 +2280,7 @@
         "name": "rockbox_sdcard.zip",
         "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/1.2/rockbox_sdcard.zip",
         "size": 14636478,
-        "download_count": 66,
+        "download_count": 67,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-10-19T19:38:49Z",
         "updated_at": "2026-10-19T19:38:50Z",
@@ -2140,7 +2288,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 66,
+    "downloads": 67,
     "download_breakdown": {
       "tag": "1.2",
       "mirrors": "",
@@ -2148,7 +2296,7 @@
         {
           "name": "rockbox_sdcard.zip",
           "url": "https://github.com/norocoral/nugget-y1/releases/download/1.2/rockbox_sdcard.zip",
-          "downloads": 66
+          "downloads": 67
         }
       ],
       "portable": []
@@ -2183,7 +2331,7 @@
         "name": "rockbox_sdcard.zip",
         "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/1.0/rockbox_sdcard.zip",
         "size": 14436481,
-        "download_count": 66,
+        "download_count": 67,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-10-18T20:16:06Z",
         "updated_at": "2026-10-18T20:16:07Z",
@@ -2202,7 +2350,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 66,
+    "downloads": 67,
     "download_breakdown": {
       "tag": "1.0",
       "mirrors": "",
@@ -2210,7 +2358,7 @@
         {
           "name": "rockbox_sdcard.zip",
           "url": "https://github.com/norocoral/nugget-y1/releases/download/1.0/rockbox_sdcard.zip",
-          "downloads": 66
+          "downloads": 67
         }
       ],
       "portable": []
