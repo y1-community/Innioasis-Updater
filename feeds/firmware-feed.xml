@@ -4,7 +4,7 @@
   <title>Innioasis and Timmkoo firmware releases</title>
   <link rel="alternate" type="text/html" href="https://innioasis.app/firmware-list.html"/>
   <link rel="self" type="application/atom+xml" href="https://innioasis.app/feeds/firmware-feed.xml"/>
-  <updated>2026-12-10T19:57:16Z</updated>
+  <updated>2026-12-11T10:26:53Z</updated>
   <inni:schema_version>2</inni:schema_version>
   <inni:manifest_url>https://innioasis.app/slidia_manifest.xml</inni:manifest_url>
   <inni:firmware_list_url>https://innioasis.app/firmware-list.html</inni:firmware_list_url>
@@ -41,7 +41,7 @@
     <inni:mirror repo="y1-community/better-y-mirror" source_repo="Leska1337/better-Y" updated_at="2026-12-06T13:40:20Z">
       <inni:release tag="v1.2.1" original_tag="v1.2.1" mirror_tag="v1.2.1" release_name="Portable Flashing Package: Version v1.2.1" published_at="2026-12-04T15:37:41Z">
         <inni:mirror_asset name="rom.zip" tag="v1.2.1" original_url="" original_size="180919261" mirror_original_url="https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom.zip">
-          <inni:package platform="windows" name="rom-windows.zip" url="https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom-windows.zip" size="370724576" downloads="9"/>
+          <inni:package platform="windows" name="rom-windows.zip" url="https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom-windows.zip" size="370724576" downloads="10"/>
           <inni:package platform="windows-legacy" name="rom-windows-legacy.zip" url="https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom-windows-legacy.zip" size="255817548" downloads="1"/>
           <inni:package platform="linux" name="rom-linux.zip" url="https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom-linux.zip" size="482661814" downloads="10"/>
           <inni:package platform="linux-arm64" name="rom-linux-arm64.zip" url="https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom-linux-arm64.zip" size="307564884" downloads="1"/>
@@ -1929,7 +1929,7 @@
     <inni:mirror repo="y1-community/g3-stock-rom-mirror" source_repo="y1-community/g3-stock-rom" updated_at="2026-11-24T22:07:51Z">
       <inni:release tag="MX3-G3-EN-WM-V6.01-20260805" original_tag="MX3-G3-EN-WM-V6.01-20260805" mirror_tag="MX3-G3-EN-WM-V6.01-20260805" release_name="Portable Flashing Package: MX3-G3-EN-WM-V6.01-20260805" published_at="2026-11-05T05:45:56Z">
         <inni:mirror_asset name="rom_g3.zip" tag="MX3-G3-EN-WM-V6.01-20260805" original_url="" original_size="1646117102" mirror_original_url="https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3.zip">
-          <inni:package platform="windows" name="rom_g3-windows.zip" url="https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3-windows.zip" size="1835891799" downloads="23"/>
+          <inni:package platform="windows" name="rom_g3-windows.zip" url="https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3-windows.zip" size="1835891799" downloads="27"/>
           <inni:package platform="windows-legacy" name="rom_g3-windows-legacy.zip" url="https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3-windows-legacy.zip" size="1720984795" downloads="3"/>
           <inni:package platform="linux" name="rom_g3-linux.zip" url="https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3-linux.zip" size="1947829037" downloads="8"/>
           <inni:package platform="linux-arm64" name="rom_g3-linux-arm64.zip" url="https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3-linux-arm64.zip" size="1772732107" downloads="3"/>
@@ -1949,7 +1949,7 @@
       </inni:release>
       <inni:release tag="MX3-9_G3_MULTI-V4.03-20260826" original_tag="MX3-9_G3_MULTI-V4.03-20260826" mirror_tag="MX3-9_G3_MULTI-V4.03-20260826" release_name="Portable Flashing Package: MX3-9_G3_MULTI-V4.03-20260826" published_at="2026-11-05T05:32:29Z">
         <inni:mirror_asset name="rom_g3.zip" tag="MX3-9_G3_MULTI-V4.03-20260826" original_url="" original_size="1573503257" mirror_original_url="https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.03-20260826/rom_g3.zip">
-          <inni:package platform="windows" name="rom_g3-windows.zip" url="https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.03-20260826/rom_g3-windows.zip" size="1763277956" downloads="19"/>
+          <inni:package platform="windows" name="rom_g3-windows.zip" url="https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.03-20260826/rom_g3-windows.zip" size="1763277956" downloads="21"/>
           <inni:package platform="windows-legacy" name="rom_g3-windows-legacy.zip" url="https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.03-20260826/rom_g3-windows-legacy.zip" size="1648370952" downloads="6"/>
           <inni:package platform="linux" name="rom_g3-linux.zip" url="https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.03-20260826/rom_g3-linux.zip" size="1875215194" downloads="6"/>
           <inni:package platform="linux-arm64" name="rom_g3-linux-arm64.zip" url="https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.03-20260826/rom_g3-linux-arm64.zip" size="1700118264" downloads="4"/>
@@ -1988,7 +1988,7 @@
         </inni:mirror_asset>
       </inni:release>
     </inni:mirror>
-    <inni:mirror repo="y1-community/g5-stock-rom-mirror" source_repo="y1-community/g5-stock-rom" updated_at="2026-12-10T06:07:14Z">
+    <inni:mirror repo="y1-community/g5-stock-rom-mirror" source_repo="y1-community/g5-stock-rom" updated_at="2026-12-10T23:18:16Z">
       <inni:release tag="MX4_EN-V1.11-20260727" original_tag="MX4_EN-V1.11-20260727" mirror_tag="MX4_EN-V1.11-20260727" release_name="Portable Flashing Package: MX4_EN-V1.11-20260727" published_at="2026-11-05T04:21:06Z">
         <inni:mirror_asset name="rom_g5.zip" tag="MX4_EN-V1.11-20260727" original_url="" original_size="2048654340" mirror_original_url="https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5.zip">
           <inni:package platform="windows-legacy" name="rom_g5-windows-legacy.zip" url="https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-windows-legacy.zip" size="2123522079" downloads="4"/>
@@ -2158,15 +2158,51 @@
     </inni:mirror>
     <inni:mirror repo="y1-community/lithium-mirror" source_repo="NoahDomingues/Lithium" updated_at="2026-11-14T04:58:18Z">
     </inni:mirror>
-    <inni:mirror repo="y1-community/nugget-y1-mirror" source_repo="norocoral/nugget-y1" updated_at="2026-12-10T19:55:23Z">
+    <inni:mirror repo="y1-community/nugget-y1-mirror" source_repo="norocoral/nugget-y1" updated_at="2026-12-11T10:22:59Z">
+      <inni:release tag="2.1.8.4.1" original_tag="2.1.8.4.1" mirror_tag="2.1.8.4.1" release_name="Portable Flashing Package: 2.1.8.4.1" published_at="2026-12-11T07:55:14Z">
+        <inni:mirror_asset name="rom.zip" tag="2.1.8.4.1" original_url="" original_size="6172016" mirror_original_url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/rom.zip">
+          <inni:package platform="windows" name="rom-windows.zip" url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/rom-windows.zip" size="195970651" downloads="0"/>
+          <inni:package platform="windows-legacy" name="rom-windows-legacy.zip" url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/rom-windows-legacy.zip" size="81063753" downloads="0"/>
+          <inni:package platform="linux" name="rom-linux.zip" url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/rom-linux.zip" size="307907935" downloads="0"/>
+          <inni:package platform="linux-arm64" name="rom-linux-arm64.zip" url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/rom-linux-arm64.zip" size="132811005" downloads="0"/>
+          <inni:package platform="linux-legacy" name="rom-linux-legacy.zip" url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/rom-linux-legacy.zip" size="79478082" downloads="0"/>
+          <inni:package platform="macos" name="rom-macos.zip" url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/rom-macos.zip" size="115480737" downloads="0"/>
+        </inni:mirror_asset>
+        <inni:mirror_asset name="boot_nugget.img" tag="2.1.8.4.1" original_url="" original_size="6117376" mirror_original_url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/boot_nugget.img">
+        </inni:mirror_asset>
+        <inni:mirror_asset name="liby1-sdk.zip" tag="2.1.8.4.1" original_url="" original_size="549587" mirror_original_url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/liby1-sdk.zip">
+        </inni:mirror_asset>
+        <inni:mirror_asset name="logo.bin" tag="2.1.8.4.1" original_url="" original_size="98733" mirror_original_url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/logo.bin">
+        </inni:mirror_asset>
+        <inni:mirror_asset name="rockbox_sdcard.zip" tag="2.1.8.4.1" original_url="" original_size="39147517" mirror_original_url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/rockbox_sdcard.zip">
+        </inni:mirror_asset>
+      </inni:release>
+      <inni:release tag="2.1.8.4" original_tag="2.1.8.4" mirror_tag="2.1.8.4" release_name="Portable Flashing Package: 2.1.8.4" published_at="2026-12-10T21:06:14Z">
+        <inni:mirror_asset name="rom.zip" tag="2.1.8.4" original_url="" original_size="6170859" mirror_original_url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/rom.zip">
+          <inni:package platform="windows" name="rom-windows.zip" url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/rom-windows.zip" size="195969494" downloads="1"/>
+          <inni:package platform="windows-legacy" name="rom-windows-legacy.zip" url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/rom-windows-legacy.zip" size="81062588" downloads="1"/>
+          <inni:package platform="linux" name="rom-linux.zip" url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/rom-linux.zip" size="307906778" downloads="1"/>
+          <inni:package platform="linux-arm64" name="rom-linux-arm64.zip" url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/rom-linux-arm64.zip" size="132809848" downloads="1"/>
+          <inni:package platform="linux-legacy" name="rom-linux-legacy.zip" url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/rom-linux-legacy.zip" size="79476917" downloads="1"/>
+          <inni:package platform="macos" name="rom-macos.zip" url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/rom-macos.zip" size="115479578" downloads="1"/>
+        </inni:mirror_asset>
+        <inni:mirror_asset name="boot_nugget.img" tag="2.1.8.4" original_url="" original_size="6117376" mirror_original_url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/boot_nugget.img">
+        </inni:mirror_asset>
+        <inni:mirror_asset name="liby1-sdk.zip" tag="2.1.8.4" original_url="" original_size="549587" mirror_original_url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/liby1-sdk.zip">
+        </inni:mirror_asset>
+        <inni:mirror_asset name="logo.bin" tag="2.1.8.4" original_url="" original_size="98733" mirror_original_url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/logo.bin">
+        </inni:mirror_asset>
+        <inni:mirror_asset name="rockbox_sdcard.zip" tag="2.1.8.4" original_url="" original_size="39147507" mirror_original_url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/rockbox_sdcard.zip">
+        </inni:mirror_asset>
+      </inni:release>
       <inni:release tag="2.1.8.3" original_tag="2.1.8.3" mirror_tag="2.1.8.3" release_name="Portable Flashing Package: 2.1.8.3" published_at="2026-12-10T15:59:04Z">
         <inni:mirror_asset name="rom.zip" tag="2.1.8.3" original_url="" original_size="6101843" mirror_original_url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/rom.zip">
-          <inni:package platform="windows" name="rom-windows.zip" url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/rom-windows.zip" size="195900478" downloads="0"/>
-          <inni:package platform="windows-legacy" name="rom-windows-legacy.zip" url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/rom-windows-legacy.zip" size="80993572" downloads="0"/>
-          <inni:package platform="linux" name="rom-linux.zip" url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/rom-linux.zip" size="307837762" downloads="0"/>
-          <inni:package platform="linux-arm64" name="rom-linux-arm64.zip" url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/rom-linux-arm64.zip" size="132740832" downloads="0"/>
-          <inni:package platform="linux-legacy" name="rom-linux-legacy.zip" url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/rom-linux-legacy.zip" size="79407901" downloads="0"/>
-          <inni:package platform="macos" name="rom-macos.zip" url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/rom-macos.zip" size="115410562" downloads="0"/>
+          <inni:package platform="windows" name="rom-windows.zip" url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/rom-windows.zip" size="195900478" downloads="1"/>
+          <inni:package platform="windows-legacy" name="rom-windows-legacy.zip" url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/rom-windows-legacy.zip" size="80993572" downloads="1"/>
+          <inni:package platform="linux" name="rom-linux.zip" url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/rom-linux.zip" size="307837762" downloads="1"/>
+          <inni:package platform="linux-arm64" name="rom-linux-arm64.zip" url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/rom-linux-arm64.zip" size="132740832" downloads="1"/>
+          <inni:package platform="linux-legacy" name="rom-linux-legacy.zip" url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/rom-linux-legacy.zip" size="79407901" downloads="1"/>
+          <inni:package platform="macos" name="rom-macos.zip" url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/rom-macos.zip" size="115410562" downloads="1"/>
         </inni:mirror_asset>
         <inni:mirror_asset name="boot_nugget.img" tag="2.1.8.3" original_url="" original_size="6045696" mirror_original_url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/boot_nugget.img">
         </inni:mirror_asset>
@@ -2517,7 +2553,7 @@
       </inni:release>
       <inni:release tag="stable-v0.6.1" original_tag="stable-v0.6.1" mirror_tag="stable-v0.6.1" release_name="Portable Flashing Package: Rockbox-Y1 v0.6.1" published_at="2026-11-12T13:11:00Z">
         <inni:mirror_asset name="rom.zip" tag="stable-v0.6.1" original_url="" original_size="580899192" mirror_original_url="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom.zip">
-          <inni:package platform="windows" name="rom-windows.zip" url="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom-windows.zip" size="712119168" downloads="104"/>
+          <inni:package platform="windows" name="rom-windows.zip" url="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom-windows.zip" size="712119168" downloads="107"/>
           <inni:package platform="windows-legacy" name="rom-windows-legacy.zip" url="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom-windows-legacy.zip" size="597212140" downloads="12"/>
           <inni:package platform="linux" name="rom-linux.zip" url="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom-linux.zip" size="824056406" downloads="35"/>
           <inni:package platform="linux-arm64" name="rom-linux-arm64.zip" url="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom-linux-arm64.zip" size="648959476" downloads="8"/>
@@ -5125,12 +5161,12 @@
     <inni:mirror repo="y1-community/y1-stock-rom-mirror" source_repo="y1-community/y1-stock-rom" updated_at="2026-11-28T01:59:31Z">
       <inni:release tag="3.2.8-fm" original_tag="3.2.8-fm" mirror_tag="3.2.8-fm" release_name="Portable Flashing Package: System Software 3.2.8 for Innioasis Y2" published_at="2026-11-27T11:39:40Z">
         <inni:mirror_asset name="rom_y2.zip" tag="3.2.8-fm" original_url="" original_size="343322575" mirror_original_url="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2.zip">
-          <inni:package platform="windows" name="rom_y2-windows.zip" url="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-windows.zip" size="533097158" downloads="59"/>
+          <inni:package platform="windows" name="rom_y2-windows.zip" url="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-windows.zip" size="533097158" downloads="64"/>
           <inni:package platform="windows-legacy" name="rom_y2-windows-legacy.zip" url="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-windows-legacy.zip" size="418190158" downloads="7"/>
           <inni:package platform="linux" name="rom_y2-linux.zip" url="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-linux.zip" size="645034396" downloads="17"/>
           <inni:package platform="linux-arm64" name="rom_y2-linux-arm64.zip" url="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-linux-arm64.zip" size="469937466" downloads="1"/>
           <inni:package platform="linux-legacy" name="rom_y2-linux-legacy.zip" url="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-linux-legacy.zip" size="416604443" downloads="1"/>
-          <inni:package platform="macos" name="rom_y2-macos.zip" url="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-macos.zip" size="452606972" downloads="23"/>
+          <inni:package platform="macos" name="rom_y2-macos.zip" url="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-macos.zip" size="452606972" downloads="24"/>
         </inni:mirror_asset>
       </inni:release>
       <inni:release tag="3.2.4-fm" original_tag="3.2.4-fm" mirror_tag="3.2.4-fm" release_name="Portable Flashing Package: Original System Software 3.2.4 for Innioasis Y2" published_at="2026-11-13T23:34:58Z">
@@ -5592,10 +5628,32 @@
         </inni:mirror_asset>
       </inni:release>
     </inni:mirror>
-    <inni:mirror repo="y1-community/y2linux-mirror" source_repo="schulzcode/y2linux" updated_at="2026-12-10T07:43:02Z">
+    <inni:mirror repo="y1-community/y2linux-mirror" source_repo="schulzcode/y2linux" updated_at="2026-12-11T00:43:12Z">
+      <inni:release tag="baseline-318" original_tag="baseline-318" mirror_tag="baseline-318" release_name="Portable Flashing Package: Y2Linux 1.0 Beta 9.3.65" published_at="2026-12-10T23:31:33Z">
+        <inni:mirror_asset name="Y2Linux-1.0.0-beta.9.3.65-first-install.zip" tag="baseline-318" original_url="" original_size="73687076" mirror_original_url="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/Y2Linux-1.0.0-beta.9.3.65-first-install.zip">
+          <inni:package platform="windows" name="Y2Linux-1.0.0-beta.9.3.65-first-install-windows.zip" url="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/Y2Linux-1.0.0-beta.9.3.65-first-install-windows.zip" size="263382968" downloads="1"/>
+          <inni:package platform="windows-legacy" name="Y2Linux-1.0.0-beta.9.3.65-first-install-windows-legacy.zip" url="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/Y2Linux-1.0.0-beta.9.3.65-first-install-windows-legacy.zip" size="148476028" downloads="1"/>
+          <inni:package platform="linux" name="Y2Linux-1.0.0-beta.9.3.65-first-install-linux.zip" url="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/Y2Linux-1.0.0-beta.9.3.65-first-install-linux.zip" size="375320253" downloads="1"/>
+          <inni:package platform="linux-arm64" name="Y2Linux-1.0.0-beta.9.3.65-first-install-linux-arm64.zip" url="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/Y2Linux-1.0.0-beta.9.3.65-first-install-linux-arm64.zip" size="200223323" downloads="1"/>
+          <inni:package platform="linux-legacy" name="Y2Linux-1.0.0-beta.9.3.65-first-install-linux-legacy.zip" url="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/Y2Linux-1.0.0-beta.9.3.65-first-install-linux-legacy.zip" size="146890354" downloads="1"/>
+          <inni:package platform="macos" name="Y2Linux-1.0.0-beta.9.3.65-first-install-macos.zip" url="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/Y2Linux-1.0.0-beta.9.3.65-first-install-macos.zip" size="182892963" downloads="2"/>
+        </inni:mirror_asset>
+        <inni:mirror_asset name="bootimg.img.gz" tag="baseline-318" original_url="" original_size="7603635" mirror_original_url="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/bootimg.img.gz">
+        </inni:mirror_asset>
+        <inni:mirror_asset name="recovery.img.gz" tag="baseline-318" original_url="" original_size="7603666" mirror_original_url="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/recovery.img.gz">
+        </inni:mirror_asset>
+        <inni:mirror_asset name="rootfs.ext4.gz" tag="baseline-318" original_url="" original_size="57662022" mirror_original_url="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/rootfs.ext4.gz">
+        </inni:mirror_asset>
+        <inni:mirror_asset name="Y2Linux-1.0.0-beta.9.3.65-sources-buildroot-legal-info.tar" tag="baseline-318" original_url="" original_size="22947840" mirror_original_url="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/Y2Linux-1.0.0-beta.9.3.65-sources-buildroot-legal-info.tar">
+        </inni:mirror_asset>
+        <inni:mirror_asset name="Y2Linux-sources-third-party-8b306cd5181e.tar" tag="baseline-318" original_url="" original_size="381706240" mirror_original_url="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/Y2Linux-sources-third-party-8b306cd5181e.tar">
+        </inni:mirror_asset>
+        <inni:mirror_asset name="Y2Linux-sources-toolchain-f7cda4c7d213.tar" tag="baseline-318" original_url="" original_size="142807040" mirror_original_url="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/Y2Linux-sources-toolchain-f7cda4c7d213.tar">
+        </inni:mirror_asset>
+      </inni:release>
       <inni:release tag="baseline-317" original_tag="baseline-317" mirror_tag="baseline-317" release_name="Portable Flashing Package: Y2Linux 1.0 Beta 9.3.64" published_at="2026-12-09T22:42:52Z">
         <inni:mirror_asset name="Y2Linux-1.0.0-beta.9.3.64-first-install.zip" tag="baseline-317" original_url="" original_size="73346448" mirror_original_url="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-317/Y2Linux-1.0.0-beta.9.3.64-first-install.zip">
-          <inni:package platform="windows" name="Y2Linux-1.0.0-beta.9.3.64-first-install-windows.zip" url="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-317/Y2Linux-1.0.0-beta.9.3.64-first-install-windows.zip" size="263042344" downloads="2"/>
+          <inni:package platform="windows" name="Y2Linux-1.0.0-beta.9.3.64-first-install-windows.zip" url="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-317/Y2Linux-1.0.0-beta.9.3.64-first-install-windows.zip" size="263042344" downloads="3"/>
           <inni:package platform="windows-legacy" name="Y2Linux-1.0.0-beta.9.3.64-first-install-windows-legacy.zip" url="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-317/Y2Linux-1.0.0-beta.9.3.64-first-install-windows-legacy.zip" size="148135406" downloads="1"/>
           <inni:package platform="linux" name="Y2Linux-1.0.0-beta.9.3.64-first-install-linux.zip" url="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-317/Y2Linux-1.0.0-beta.9.3.64-first-install-linux.zip" size="374979629" downloads="2"/>
           <inni:package platform="linux-arm64" name="Y2Linux-1.0.0-beta.9.3.64-first-install-linux-arm64.zip" url="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-317/Y2Linux-1.0.0-beta.9.3.64-first-install-linux-arm64.zip" size="199882699" downloads="1"/>
@@ -5732,7 +5790,7 @@
           <inni:package platform="linux" name="Y2Linux-1.0.0-beta.9.3.54-first-install-linux.zip" url="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-307/Y2Linux-1.0.0-beta.9.3.54-first-install-linux.zip" size="374968070" downloads="3"/>
           <inni:package platform="linux-arm64" name="Y2Linux-1.0.0-beta.9.3.54-first-install-linux-arm64.zip" url="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-307/Y2Linux-1.0.0-beta.9.3.54-first-install-linux-arm64.zip" size="199871140" downloads="3"/>
           <inni:package platform="linux-legacy" name="Y2Linux-1.0.0-beta.9.3.54-first-install-linux-legacy.zip" url="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-307/Y2Linux-1.0.0-beta.9.3.54-first-install-linux-legacy.zip" size="146538171" downloads="3"/>
-          <inni:package platform="macos" name="Y2Linux-1.0.0-beta.9.3.54-first-install-macos.zip" url="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-307/Y2Linux-1.0.0-beta.9.3.54-first-install-macos.zip" size="182540779" downloads="3"/>
+          <inni:package platform="macos" name="Y2Linux-1.0.0-beta.9.3.54-first-install-macos.zip" url="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-307/Y2Linux-1.0.0-beta.9.3.54-first-install-macos.zip" size="182540779" downloads="4"/>
         </inni:mirror_asset>
         <inni:mirror_asset name="bootimg.img.gz" tag="baseline-307" original_url="" original_size="7603854" mirror_original_url="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-307/bootimg.img.gz">
         </inni:mirror_asset>
@@ -6085,7 +6143,7 @@
       </inni:release>
       <inni:release tag="baseline-269" original_tag="baseline-269" mirror_tag="baseline-269" release_name="Portable Flashing Package: Y2Linux 1.0 Beta 9.3.36" published_at="2026-11-22T14:44:10Z">
         <inni:mirror_asset name="Y2Linux-1.0.0-beta.9.3.36-first-install.zip" tag="baseline-269" original_url="" original_size="69173505" mirror_original_url="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-269/Y2Linux-1.0.0-beta.9.3.36-first-install.zip">
-          <inni:package platform="windows" name="Y2Linux-1.0.0-beta.9.3.36-first-install-windows.zip" url="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-269/Y2Linux-1.0.0-beta.9.3.36-first-install-windows.zip" size="258869873" downloads="6"/>
+          <inni:package platform="windows" name="Y2Linux-1.0.0-beta.9.3.36-first-install-windows.zip" url="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-269/Y2Linux-1.0.0-beta.9.3.36-first-install-windows.zip" size="258869873" downloads="9"/>
           <inni:package platform="windows-legacy" name="Y2Linux-1.0.0-beta.9.3.36-first-install-windows-legacy.zip" url="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-269/Y2Linux-1.0.0-beta.9.3.36-first-install-windows-legacy.zip" size="143962933" downloads="2"/>
           <inni:package platform="linux" name="Y2Linux-1.0.0-beta.9.3.36-first-install-linux.zip" url="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-269/Y2Linux-1.0.0-beta.9.3.36-first-install-linux.zip" size="370807158" downloads="3"/>
           <inni:package platform="linux-arm64" name="Y2Linux-1.0.0-beta.9.3.36-first-install-linux-arm64.zip" url="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-269/Y2Linux-1.0.0-beta.9.3.36-first-install-linux-arm64.zip" size="195710228" downloads="3"/>
@@ -8100,7 +8158,7 @@
     <inni:repo>y1-community/y1-stock-rom</inni:repo>
     <inni:tag_name>3.2.8-fm</inni:tag_name>
     <inni:name>System Software 3.2.8 for Innioasis Y2</inni:name>
-    <inni:downloads>1618</inni:downloads>
+    <inni:downloads>1680</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.8-fm/rom_y2.zip" title="rom_y2.zip" length="343937239" type="application/zip"/>
@@ -8148,7 +8206,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
     <inni:repo>y1-community/y1-stock-rom</inni:repo>
     <inni:tag_name>3.2.4-fm</inni:tag_name>
     <inni:name>Original System Software 3.2.4 for Innioasis Y2</inni:name>
-    <inni:downloads>1158</inni:downloads>
+    <inni:downloads>1159</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/rom_y2.zip" title="rom_y2.zip" length="343742697" type="application/zip"/>
@@ -8200,7 +8258,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
     <inni:repo>y1-community/y1-stock-rom</inni:repo>
     <inni:tag_name>3.2.1</inni:tag_name>
     <inni:name>System Software 3.2.1 for Innioasis Y2</inni:name>
-    <inni:downloads>2620</inni:downloads>
+    <inni:downloads>2621</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.2.1/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.1/rom_y2.zip" title="rom_y2.zip" length="355560849" type="application/zip"/>
@@ -8242,7 +8300,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
     <inni:repo>y1-community/y1-stock-rom</inni:repo>
     <inni:tag_name>3.2.0-fm</inni:tag_name>
     <inni:name>System Software 3.2.0 for Innioasis Y2 with FM Radio</inni:name>
-    <inni:downloads>1221</inni:downloads>
+    <inni:downloads>1235</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/rom_y2.zip" title="rom_y2.zip" length="355558382" type="application/zip"/>
@@ -8295,7 +8353,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
     <inni:repo>y1-community/y1-stock-rom</inni:repo>
     <inni:tag_name>3.1.7</inni:tag_name>
     <inni:name>Original System Software 3.1.7 for Innioasis Y2</inni:name>
-    <inni:downloads>1819</inni:downloads>
+    <inni:downloads>1821</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.1.7/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.7/rom_y2.zip" title="rom_y2.zip" length="354780496" type="application/zip"/>
@@ -8349,7 +8407,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
     <inni:repo>y1-community/y1-stock-rom</inni:repo>
     <inni:tag_name>3.1.2</inni:tag_name>
     <inni:name>Original System Software 3.1.2 for Innioasis Y1</inni:name>
-    <inni:downloads>11783</inni:downloads>
+    <inni:downloads>11837</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/rom.zip" title="rom.zip" length="250125316" type="application/zip"/>
@@ -8399,7 +8457,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
     <inni:repo>y1-community/y1-stock-rom</inni:repo>
     <inni:tag_name>3.0.7</inni:tag_name>
     <inni:name>System Software 3.0.7 for Innioasis Y1</inni:name>
-    <inni:downloads>8671</inni:downloads>
+    <inni:downloads>8673</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.0.7/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/y1-stock-rom/releases/download/3.0.7/rom.zip" title="rom.zip" length="249544334" type="application/x-zip-compressed"/>
@@ -8445,7 +8503,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
     <inni:repo>y1-community/y1-stock-rom</inni:repo>
     <inni:tag_name>3.0.2</inni:tag_name>
     <inni:name>System Software 3.0.2</inni:name>
-    <inni:downloads>11196</inni:downloads>
+    <inni:downloads>11197</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.0.2/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/y1-stock-rom/releases/download/3.0.2/rom.zip" title="rom.zip" length="259502414" type="application/x-zip-compressed"/>
@@ -8566,7 +8624,7 @@ Downloads, notes and guides: https://innioasis.app/firmware.html?model=Y1&amp;so
     <inni:repo>y1-community/y1-stock-rom</inni:repo>
     <inni:tag_name>type-b-1.7.6</inni:tag_name>
     <inni:name>System Software Update 1.7.6 (for type B Y1)</inni:name>
-    <inni:downloads>1285</inni:downloads>
+    <inni:downloads>1293</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/type-b-1.7.6/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/y1-stock-rom/releases/download/type-b-1.7.6/rom_type_b.zip" title="rom_type_b.zip" length="176318503" type="application/zip"/>
@@ -8656,7 +8714,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
     <inni:repo>y1-community/g1-stock-rom</inni:repo>
     <inni:tag_name>MX3-G1-EN-WM-V5.01-20260805</inni:tag_name>
     <inni:name>MX3-G1-EN-WM-V5.01-20260805</inni:name>
-    <inni:downloads>383</inni:downloads>
+    <inni:downloads>405</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/g1-stock-rom/releases/download/MX3-G1-EN-WM-V5.01-20260805/rom_g1.zip" title="rom_g1.zip" length="1645800503" type="application/octet-stream"/>
@@ -8812,7 +8870,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=G1&gt;</content>
     <inni:repo>y1-community/g1-stock-rom</inni:repo>
     <inni:tag_name>MX3-9_EN-V1.04-20260805</inni:tag_name>
     <inni:name>MX3-9_EN-V1.04-20260805</inni:name>
-    <inni:downloads>129</inni:downloads>
+    <inni:downloads>136</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/g1-stock-rom/releases/download/MX3-9_EN-V1.04-20260805/rom_g1.zip" title="rom_g1.zip" length="1645347061" type="application/octet-stream"/>
@@ -8851,7 +8909,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=G1&gt;</content>
     <inni:repo>y1-community/g1-stock-rom</inni:repo>
     <inni:tag_name>MX3-9_EN-V1.03-20260707</inni:tag_name>
     <inni:name>MX3-9_EN-V1.03-20260707</inni:name>
-    <inni:downloads>106</inni:downloads>
+    <inni:downloads>107</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/g1-stock-rom/releases/download/MX3-9_EN-V1.03-20260707/rom_g1.zip" title="rom_g1.zip" length="1645380249" type="application/octet-stream"/>
@@ -8890,7 +8948,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=G1&gt;</content>
     <inni:repo>y1-community/g3-stock-rom</inni:repo>
     <inni:tag_name>MX3-G3-EN-WM-V6.01-20260805</inni:tag_name>
     <inni:name>MX3-G3-EN-WM-V6.01-20260805</inni:name>
-    <inni:downloads>219</inni:downloads>
+    <inni:downloads>226</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/g3-stock-rom/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3.zip" title="rom_g3.zip" length="1646117102" type="application/octet-stream"/>
@@ -8968,7 +9026,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=G3&gt;</content>
     <inni:repo>y1-community/g3-stock-rom</inni:repo>
     <inni:tag_name>MX3-9_G3_MULTI-V4.03-20260826</inni:tag_name>
     <inni:name>MX3-9_G3_MULTI-V4.03-20260826</inni:name>
-    <inni:downloads>101</inni:downloads>
+    <inni:downloads>103</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/g3-stock-rom/releases/download/MX3-9_G3_MULTI-V4.03-20260826/rom_g3.zip" title="rom_g3.zip" length="1573503257" type="application/octet-stream"/>
@@ -9007,7 +9065,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=G3&gt;</content>
     <inni:repo>y1-community/g3-stock-rom</inni:repo>
     <inni:tag_name>MX3-9_G3_MULTI-V4.02-20260720</inni:tag_name>
     <inni:name>MX3-9_G3_MULTI-V4.02-20260720</inni:name>
-    <inni:downloads>68</inni:downloads>
+    <inni:downloads>69</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/g3-stock-rom/releases/download/MX3-9_G3_MULTI-V4.02-20260720/rom_g3.zip" title="rom_g3.zip" length="1573498618" type="application/octet-stream"/>
@@ -9046,7 +9104,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=G3&gt;</content>
     <inni:repo>y1-community/g3-stock-rom</inni:repo>
     <inni:tag_name>MX3-9_EN_G3-V2.04-20260805</inni:tag_name>
     <inni:name>MX3-9_EN_G3-V2.04-20260805</inni:name>
-    <inni:downloads>90</inni:downloads>
+    <inni:downloads>91</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/g3-stock-rom/releases/download/MX3-9_EN_G3-V2.04-20260805/rom_g3.zip" title="rom_g3.zip" length="1645622491" type="application/octet-stream"/>
@@ -9124,7 +9182,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=G3&gt;</content>
     <inni:repo>y1-community/g5-stock-rom</inni:repo>
     <inni:tag_name>MX4_EN-V1.11-20260727</inni:tag_name>
     <inni:name>MX4_EN-V1.11-20260727</inni:name>
-    <inni:downloads>242</inni:downloads>
+    <inni:downloads>244</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/g5-stock-rom/releases/download/MX4_EN-V1.11-20260727/rom_g5.zip" title="rom_g5.zip" length="2048654340" type="application/octet-stream"/>
@@ -9360,7 +9418,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=Q3&gt;</content>
     <inni:repo>y1-community/q3-stock-rom</inni:repo>
     <inni:tag_name>MX2-ES-WV4.01-20250619</inni:tag_name>
     <inni:name>MX2-ES-WV4.01-20250619</inni:name>
-    <inni:downloads>82</inni:downloads>
+    <inni:downloads>83</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://innioasis.app/assets/timmkoo_icon.jpeg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/q3-stock-rom/releases/download/MX2-ES-WV4.01-20250619/rom_q3.zip" title="rom_q3.zip" length="282112139" type="application/octet-stream"/>
@@ -9399,7 +9457,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=Q3&gt;</content>
     <inni:repo>y1-community/q5-stock-rom</inni:repo>
     <inni:tag_name>MX2D_Q5D-WV3.28-20250619</inni:tag_name>
     <inni:name>MX2D_Q5D-WV3.28-20250619</inni:name>
-    <inni:downloads>160</inni:downloads>
+    <inni:downloads>161</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://innioasis.app/assets/timmkoo_icon.jpeg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/q5-stock-rom/releases/download/MX2D_Q5D-WV3.28-20250619/rom_q5.zip" title="rom_q5.zip" length="337730694" type="application/octet-stream"/>
@@ -9438,7 +9496,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=Q5&gt;</content>
     <inni:repo>y1-community/q5-stock-rom</inni:repo>
     <inni:tag_name>MX2-WVGA_TM-WV3.27-20250528</inni:tag_name>
     <inni:name>MX2-WVGA_TM-WV3.27-20250528</inni:name>
-    <inni:downloads>121</inni:downloads>
+    <inni:downloads>122</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://innioasis.app/assets/timmkoo_icon.jpeg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/q5-stock-rom/releases/download/MX2-WVGA_TM-WV3.27-20250528/rom_q5.zip" title="rom_q5.zip" length="344107791" type="application/octet-stream"/>
@@ -9477,7 +9535,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=Q5&gt;</content>
     <inni:repo>y1-community/q5-stock-rom</inni:repo>
     <inni:tag_name>MX2-ES_Q5-WV5.02-20250619</inni:tag_name>
     <inni:name>MX2-ES_Q5-WV5.02-20250619</inni:name>
-    <inni:downloads>125</inni:downloads>
+    <inni:downloads>126</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://innioasis.app/assets/timmkoo_icon.jpeg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/q5-stock-rom/releases/download/MX2-ES_Q5-WV5.02-20250619/rom_q5.zip" title="rom_q5.zip" length="344010052" type="application/octet-stream"/>
@@ -9508,6 +9566,94 @@ This wipes the player. Back up music and recordings first.
 Full archive: &lt;https://innioasis.app/firmware.html?model=Q5&gt;</content>
   </entry>
   <entry>
+    <id>tag:innioasis.app,2026:schulzcode/y2linux/baseline-318</id>
+    <updated>2026-12-10T23:31:33Z</updated>
+    <published>2026-12-10T23:31:33Z</published>
+    <title>Y2Linux 1.0 Beta 9.3.65</title>
+    <link rel="alternate" type="text/html" href="https://github.com/SchulzCode/Y2Linux/releases/tag/baseline-318"/>
+    <inni:repo>schulzcode/y2linux</inni:repo>
+    <inni:tag_name>baseline-318</inni:tag_name>
+    <inni:name>Y2Linux 1.0 Beta 9.3.65</inni:name>
+    <inni:downloads>45</inni:downloads>
+    <inni:prerelease>false</inni:prerelease>
+    <inni:icon_url>https://innioasis.app/assets/reborn_icon.jpg</inni:icon_url>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-318/bootimg.img.gz" title="bootimg.img.gz" length="7603635" type="application/gzip"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-318/linux-6.18.56.tar.xz" title="linux-6.18.56.tar.xz" length="154807564" type="application/x-xz"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-318/manifest.json" title="manifest.json" length="4267" type="application/json"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-318/manifest.sig" title="manifest.sig" length="64" type="application/pgp-signature"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-318/recovery.img.gz" title="recovery.img.gz" length="7603666" type="application/gzip"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-318/releases.json" title="releases.json" length="303" type="application/json"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-318/releases.sig" title="releases.sig" length="64" type="application/pgp-signature"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-318/rootfs.ext4.gz" title="rootfs.ext4.gz" length="57662022" type="application/gzip"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-318/SHA256SUMS" title="SHA256SUMS" length="945" type="application/octet-stream"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-318/Y2Linux-1.0.0-beta.9.3.65-first-install.zip" title="Y2Linux-1.0.0-beta.9.3.65-first-install.zip" length="73878944" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-318/Y2Linux-1.0.0-beta.9.3.65-sources-buildroot-legal-info.tar" title="Y2Linux-1.0.0-beta.9.3.65-sources-buildroot-legal-info.tar" length="22947840" type="application/x-tar"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-318/Y2Linux-sources-third-party-8b306cd5181e.tar" title="Y2Linux-sources-third-party-8b306cd5181e.tar" length="381706240" type="application/x-tar"/>
+    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-318/Y2Linux-sources-toolchain-f7cda4c7d213.tar" title="Y2Linux-sources-toolchain-f7cda4c7d213.tar" length="142807040" type="application/x-tar"/>
+    <content type="text">**Y2Linux 1.0 Beta 9.3.65**: four click-wheel skins, long titles that move instead of being cut, and covers that drift in skins.
+
+## What&#x27;s new
+- **Four skins after the click-wheel players from 2004 to 2009**, one look each: **Mono** (the grey screen, with a pixel font), **Colour** (the first colour screens), **Video** (the 2005 players) and a new **Classic**. Classic is the design **Monty Anderson** made in his fork [y2k](https://github.com/montyanderson/y2k). Thank you! Album pages show each song&#x27;s length, and Now Playing shows where the sound goes.
+- **Long titles move** (Y2Reborn #165, #125). In these four skins, a title, artist, album or highlighted menu entry that is too long now slides along to show the rest instead of ending in &quot;…&quot;.
+- **Covers that drift.** On Classic&#x27;s Home screen the cover pans slowly, as in a slideshow.
+- **For skin makers:** `scroll` for moving text, `pan` and `&quot;source&quot;: &quot;focused&quot;` for covers, `{row_duration}` for song lengths, and a seek screen (`scrub`: assign **Scrub Track** to a button, turn the wheel, press Select). Also a Storage Usage page (`storage_usage`). And a skin made for a newer Reborn now loads: names this version doesn&#x27;t know are left out with a warning instead of refusing the whole skin. See the [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md).
+
+## Known issues
+- A skin that uses the new parts is greyed out on a player older than 9.3.65; update first.
+- Moving text and a drifting cover redraw the screen while they move, like a spinning cover does. They stop when the screen goes dark.
+- A sleep-drain report from a version before 9.3.63 may be a false alarm; there is no need to send another one.
+- If music was paused long enough for Wi-Fi to switch off and you then start it again from the headphones with the screen off, turning the screen on can still cause one short Bluetooth dropout.
+- Bluetooth headphones switched on while the screen has been off for more than 10 minutes on battery (with nothing connected) connect once you turn the screen on.
+- A car radio that shows its own fixed PIN and can&#x27;t take one can&#x27;t pair yet.
+- In some films the sound runs slightly ahead of the picture over time, depending on the file (Y2Linux #145). If you see it, please share one such file on the issue.
+- Something wrong? Send an error report (Settings → System → Error Reports). **Restore Previous System** (Settings → System → About, tap Version seven times, then Diagnostics) takes you back to the version you had, with your data kept.
+
+More details in plain words: **[Beta 9.3.65 report](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-9.3.65.md)**.
+
+&lt;!-- github-only --&gt;
+
+## More known issues
+- In Big Type, Gilded Grove and Zune the large list font has no room left for Cyrillic; those rows use Reborn&#x27;s font for it.
+- In skins that put facts above the rows (Classic and its relatives), the Battery page leaves a gap between the charge and Battery Saver.
+
+## Already running Y2Linux
+Settings → System → Software Update → **Update Now**. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. (On Beta 9.2.8 and older: Settings → About &amp; Updates → Check for Updates → **Update Now**.)
+
+## Install with the Innioasis Updater (easiest)
+The community **Innioasis Updater CE** installs Y2Linux for you, on **Windows, macOS and Linux**. No SP Flash Tool needed.
+
+1. Download Innioasis Updater CE for your computer from [innioasis.app](https://innioasis.app/guide.html#download-updater) and open it.
+2. Choose **Y2**, then **Reborn (Y2Linux)** and the latest release.
+3. Click **Install / Restore**, switch the Y2 off and connect it when the updater asks. Wait until it confirms, then unplug.
+4. Connect the Y2 to the computer and **copy** `system.img` from the Innioasis Y2 firmware package v3.2.0 into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.
+
+Step-by-step guides for each computer: [Reborn (Y2Linux) install guide](https://innioasis.app/guides/reborn-y2linux-y2.html). The way back to stock is in the updater too: choose **Y2** and **Original Software**.
+
+## Install with SP Flash Tool
+You need SP Flash Tool v5.2032, a USB cable, **`Y2Linux-1.0.0-beta.9.3.65-first-install.zip`** below and the **Innioasis Y2 firmware package v3.2.0** from Innioasis (only this version works; it is also your way back to stock).
+
+1. Unpack both.
+2. SP Flash Tool → **Download Only** → load `MT6582_Android_scatter.txt` **from the Y2Linux zip**. Exactly BOOTIMG, RECOVERY, ANDROID and USRDATA are ticked.
+3. Click Download and connect the switched-off Y2; wait for the green tick.
+4. Unplug and press Power: the player sets up its Internal Storage (a few seconds), then Y2Linux and Reborn start, music works.
+5. Connect the Y2 to the computer and **copy** (don&#x27;t move) `system.img` from the Innioasis package into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.
+
+Full guide: [INSTALL](https://github.com/SchulzCode/Y2Linux/blob/main/docs/INSTALL.md) · How updates work: [Recovery and updates](https://github.com/SchulzCode/Y2Linux/blob/main/docs/RECOVERY-AND-UPDATES.md) · Storage: [Storage](https://github.com/SchulzCode/Y2Linux/blob/main/docs/STORAGE.md) · [Videos](https://github.com/SchulzCode/Y2Linux/blob/main/docs/VIDEO.md) · [FM radio](https://github.com/SchulzCode/Y2Linux/blob/main/docs/FM-RADIO.md) · [Wi-Fi Share](https://github.com/SchulzCode/Y2Linux/blob/main/docs/WIFI-SHARE.md) · [Buttons](https://github.com/SchulzCode/Y2Linux/blob/main/docs/BUTTONS.md) · [Audiobooks](https://github.com/SchulzCode/Y2Linux/blob/main/docs/AUDIOBOOKS.md) · Headphone settings: [Headphone output](https://github.com/SchulzCode/Y2Linux/blob/main/docs/HEADPHONE-OUTPUT.md) · [Last.fm](https://github.com/SchulzCode/Y2Linux/blob/main/docs/LASTFM.md) · [Error reports](https://github.com/SchulzCode/Y2Linux/blob/main/docs/ERROR-REPORTS.md) · Skins: [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md)
+
+## How it was tested
+The platform gate, the Reborn tests and the release image tests passed. New tests cover moving text (it stays inside its box; a line that fits stays still), the drifting cover, the cover following the highlight, the seek screen, and a skin with unknown names loading with warnings. The release is installed on the developer&#x27;s player. All 22 skins load with no problems. Long titles move and are cut cleanly at their box, and Classic&#x27;s Home cover drifts. The seek screen wasn&#x27;t tried on a player.
+
+## Files
+- `Y2Linux-1.0.0-beta.9.3.65-first-install.zip`: images, scatter files and checksums for SP Flash Tool. The data image has no SSH key (developers: `tools/production/first_owner.py`).
+- `manifest.json`, `manifest.sig`, `rootfs.ext4.gz`, `bootimg.img.gz`, `recovery.img.gz`: the signed over-the-air update (Ed25519 key `platform-v1-release-20261015`, sequence 22300).
+- `releases.json`, `releases.sig`: the signed list of releases players read (which release to install, from which tag, and any release that was withdrawn).
+- `Y2Linux-1.0.0-beta.9.3.65-sources-buildroot-legal-info.tar` (licences, manifests, this project&#x27;s packages) and the third-party, toolchain and Linux sources linked below: corresponding sources. Our own code: Y2Linux and Y2Reborn at tag `baseline-318`. The video chip is driven by this project&#x27;s own driver; no MediaTek video code is on the player. The speaker amplifier driver is Chris Hendrickson&#x27;s GPL-2.0 AW87559 driver. The headphone profiles are AutoEq results (MIT, Jaakko Pasanen); their licence ships with them. The emoji and symbol fonts are Noto fonts under the SIL Open Font License 1.1.
+- `SHA256SUMS` for the attached files.
+
+&lt;!-- /github-only --&gt;
+</content>
+  </entry>
+  <entry>
     <id>tag:innioasis.app,2026:schulzcode/y2linux/baseline-317</id>
     <updated>2026-12-09T22:42:52Z</updated>
     <published>2026-12-09T22:42:52Z</published>
@@ -9516,7 +9662,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=Q5&gt;</content>
     <inni:repo>schulzcode/y2linux</inni:repo>
     <inni:tag_name>baseline-317</inni:tag_name>
     <inni:name>Y2Linux 1.0 Beta 9.3.64</inni:name>
-    <inni:downloads>188</inni:downloads>
+    <inni:downloads>227</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://innioasis.app/assets/reborn_icon.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-317/bootimg.img.gz" title="bootimg.img.gz" length="7604357" type="application/gzip"/>
@@ -9604,7 +9750,7 @@ The platform gate, the Reborn tests and the 589 release image tests passed. A ne
     <inni:repo>schulzcode/y2linux</inni:repo>
     <inni:tag_name>baseline-316</inni:tag_name>
     <inni:name>Y2Linux 1.0 Beta 9.3.63</inni:name>
-    <inni:downloads>36</inni:downloads>
+    <inni:downloads>39</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://innioasis.app/assets/reborn_icon.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-316/bootimg.img.gz" title="bootimg.img.gz" length="7603880" type="application/gzip"/>
@@ -9786,7 +9932,7 @@ The platform gate, the Reborn tests and the 584 release image tests passed. The 
     <inni:repo>schulzcode/y2linux</inni:repo>
     <inni:tag_name>baseline-311</inni:tag_name>
     <inni:name>Y2Linux 1.0 Beta 9.3.58</inni:name>
-    <inni:downloads>338</inni:downloads>
+    <inni:downloads>339</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://innioasis.app/assets/reborn_icon.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-311/bootimg.img.gz" title="bootimg.img.gz" length="7603634" type="application/gzip"/>
@@ -9867,7 +10013,7 @@ The platform gate, the Reborn tests and the release image tests passed. The rele
     <inni:repo>schulzcode/y2linux</inni:repo>
     <inni:tag_name>baseline-309</inni:tag_name>
     <inni:name>Y2Linux 1.0 Beta 9.3.56</inni:name>
-    <inni:downloads>129</inni:downloads>
+    <inni:downloads>130</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://innioasis.app/assets/reborn_icon.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-309/bootimg.img.gz" title="bootimg.img.gz" length="7603597" type="application/gzip"/>
@@ -10028,7 +10174,7 @@ The platform gate and the release image tests passed; a new scan test with a `.T
     <inni:repo>schulzcode/y2linux</inni:repo>
     <inni:tag_name>baseline-307</inni:tag_name>
     <inni:name>Y2Linux 1.0 Beta 9.3.54</inni:name>
-    <inni:downloads>45</inni:downloads>
+    <inni:downloads>46</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://innioasis.app/assets/reborn_icon.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-307/bootimg.img.gz" title="bootimg.img.gz" length="7603854" type="application/gzip"/>
@@ -10266,87 +10412,6 @@ The platform gate, Reborn&#x27;s tests and the release image tests passed; seven
 </content>
   </entry>
   <entry>
-    <id>tag:innioasis.app,2026:schulzcode/y2linux/baseline-303</id>
-    <updated>2026-12-02T12:30:47Z</updated>
-    <published>2026-12-02T12:30:47Z</published>
-    <title>Y2Linux 1.0 Beta 9.3.51</title>
-    <link rel="alternate" type="text/html" href="https://github.com/SchulzCode/Y2Linux/releases/tag/baseline-303"/>
-    <inni:repo>schulzcode/y2linux</inni:repo>
-    <inni:tag_name>baseline-303</inni:tag_name>
-    <inni:name>Y2Linux 1.0 Beta 9.3.51</inni:name>
-    <inni:downloads>13</inni:downloads>
-    <inni:prerelease>false</inni:prerelease>
-    <inni:icon_url>https://innioasis.app/assets/reborn_icon.jpg</inni:icon_url>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-303/bootimg.img.gz" title="bootimg.img.gz" length="7603843" type="application/gzip"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-303/linux-6.18.56.tar.xz" title="linux-6.18.56.tar.xz" length="154807564" type="application/x-xz"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-303/manifest.json" title="manifest.json" length="4266" type="application/json"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-303/manifest.sig" title="manifest.sig" length="64" type="application/pgp-signature"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-303/recovery.img.gz" title="recovery.img.gz" length="7603873" type="application/gzip"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-303/releases.json" title="releases.json" length="303" type="application/json"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-303/releases.sig" title="releases.sig" length="64" type="application/pgp-signature"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-303/rootfs.ext4.gz" title="rootfs.ext4.gz" length="57283893" type="application/gzip"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-303/SHA256SUMS" title="SHA256SUMS" length="945" type="application/octet-stream"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-303/Y2Linux-1.0.0-beta.9.3.51-first-install.zip" title="Y2Linux-1.0.0-beta.9.3.51-first-install.zip" length="73490327" type="application/zip"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-303/Y2Linux-1.0.0-beta.9.3.51-sources-buildroot-legal-info.tar" title="Y2Linux-1.0.0-beta.9.3.51-sources-buildroot-legal-info.tar" length="22947840" type="application/x-tar"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-303/Y2Linux-sources-third-party-8b306cd5181e.tar" title="Y2Linux-sources-third-party-8b306cd5181e.tar" length="381706240" type="application/x-tar"/>
-    <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-303/Y2Linux-sources-toolchain-f7cda4c7d213.tar" title="Y2Linux-sources-toolchain-f7cda4c7d213.tar" length="142807040" type="application/x-tar"/>
-    <content type="text">**Y2Linux 1.0 Beta 9.3.51**: sleep on every start again, stereo at full speed for headphones that connect by themselves, and PIN pairing for older car radios.
-
-## What&#x27;s new
-- **No more half the battery gone overnight:** on some starts the player could not go to sleep at all and stayed awake in the dark all night, with a warm back. It now waits for the chip&#x27;s sleep handshake as long as the original firmware does ([Y2Linux #169](https://github.com/SchulzCode/Y2Linux/issues/169)).
-- **Headphones that connect by themselves get stereo:** some picked 7.1 surround from the player&#x27;s AAC offer and got sound in one ear, a stream falling behind, or the music stayed on the speaker. AAC is now offered as stereo only (PR #165 by @jonasevcik).
-- **Full Bluetooth speed on those connections:** a connection the headphones open used slow basic packets, so music played a second, paused, played a second. The player now asks for the fast ones (PR #166 by @jonasevcik).
-- **PIN pairing for older car radios:** a car that asks for a PIN now gets one. The player shows &quot;Type PIN 1234&quot;; select Yes and type the same code on the car ([Y2Reborn #239](https://github.com/SchulzCode/Y2Reborn/issues/239), PR #167 by @jonasevcik).
-
-## Known issues
-- A car radio that shows its own fixed PIN and can&#x27;t take one can&#x27;t pair yet.
-- In Big Type, Gilded Grove and Zune the large list font has no room left for Cyrillic; those rows use Reborn&#x27;s font for it.
-- In skins that put facts above the rows (Classic and its relatives), the Battery page leaves a gap between the charge and Battery Saver.
-- In some films the sound runs slightly ahead of the picture over time, depending on the file (Y2Linux #145). If you see it, please share one such file on the issue.
-- Something wrong? Send an error report (Settings → System → Error Reports). **Restore Previous System** (Settings → System → About, tap Version seven times, then Diagnostics) takes you back to the version you had, with your data kept.
-
-More details in plain words: **[Beta 9.3.51 report](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-9.3.51.md)**.
-
-&lt;!-- github-only --&gt;
-
-## Already running Y2Linux
-Settings → System → Software Update → **Update Now**. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. (On Beta 9.2.8 and older: Settings → About &amp; Updates → Check for Updates → **Update Now**.)
-
-## Install with the Innioasis Updater (easiest)
-The community **Innioasis Updater CE** installs Y2Linux for you, on **Windows, macOS and Linux**. No SP Flash Tool needed.
-
-1. Download Innioasis Updater CE for your computer from [innioasis.app](https://innioasis.app/guide.html#download-updater) and open it.
-2. Choose **Y2**, then **Reborn (Y2Linux)** and the latest release.
-3. Click **Install / Restore**, switch the Y2 off and connect it when the updater asks. Wait until it confirms, then unplug.
-4. Connect the Y2 to the computer and **copy** `system.img` from the Innioasis Y2 firmware package v3.2.0 into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.
-
-Step-by-step guides for each computer: [Reborn (Y2Linux) install guide](https://innioasis.app/guides/reborn-y2linux-y2.html). The way back to stock is in the updater too: choose **Y2** and **Original Software**.
-
-## Install with SP Flash Tool
-You need SP Flash Tool v5.2032, a USB cable, **`Y2Linux-1.0.0-beta.9.3.51-first-install.zip`** below and the **Innioasis Y2 firmware package v3.2.0** from Innioasis (only this version works; it is also your way back to stock).
-
-1. Unpack both.
-2. SP Flash Tool → **Download Only** → load `MT6582_Android_scatter.txt` **from the Y2Linux zip**. Exactly BOOTIMG, RECOVERY, ANDROID and USRDATA are ticked.
-3. Click Download and connect the switched-off Y2; wait for the green tick.
-4. Unplug and press Power: the player sets up its Internal Storage (a few seconds), then Y2Linux and Reborn start, music works.
-5. Connect the Y2 to the computer and **copy** (don&#x27;t move) `system.img` from the Innioasis package into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.
-
-Full guide: [INSTALL](https://github.com/SchulzCode/Y2Linux/blob/main/docs/INSTALL.md) · How updates work: [Recovery and updates](https://github.com/SchulzCode/Y2Linux/blob/main/docs/RECOVERY-AND-UPDATES.md) · Storage: [Storage](https://github.com/SchulzCode/Y2Linux/blob/main/docs/STORAGE.md) · [Videos](https://github.com/SchulzCode/Y2Linux/blob/main/docs/VIDEO.md) · [FM radio](https://github.com/SchulzCode/Y2Linux/blob/main/docs/FM-RADIO.md) · [Wi-Fi Share](https://github.com/SchulzCode/Y2Linux/blob/main/docs/WIFI-SHARE.md) · [Buttons](https://github.com/SchulzCode/Y2Linux/blob/main/docs/BUTTONS.md) · [Audiobooks](https://github.com/SchulzCode/Y2Linux/blob/main/docs/AUDIOBOOKS.md) · Headphone settings: [Headphone output](https://github.com/SchulzCode/Y2Linux/blob/main/docs/HEADPHONE-OUTPUT.md) · [Last.fm](https://github.com/SchulzCode/Y2Linux/blob/main/docs/LASTFM.md) · [Error reports](https://github.com/SchulzCode/Y2Linux/blob/main/docs/ERROR-REPORTS.md) · Skins: [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md)
-
-## How it was tested
-The platform gate and the release image tests passed; the PIN pairing has a new test against a simulated Bluetooth stack. The contributor checked both Bluetooth changes on a player with Niceboy Beans 4: stereo on the first connect and no more stalls. **This release image is not tested on the player yet**, and the PIN pairing is untested with a real car.
-
-## Files
-- `Y2Linux-1.0.0-beta.9.3.51-first-install.zip`: images, scatter files and checksums for SP Flash Tool. The data image has no SSH key (developers: `tools/production/first_owner.py`).
-- `manifest.json`, `manifest.sig`, `rootfs.ext4.gz`, `bootimg.img.gz`, `recovery.img.gz`: the signed over-the-air update (Ed25519 key `platform-v1-release-20261015`, sequence 20800).
-- `releases.json`, `releases.sig`: the signed list of releases players read (which release to install, from which tag, and any release that was withdrawn).
-- `Y2Linux-1.0.0-beta.9.3.51-sources-buildroot-legal-info.tar` (licences, manifests, this project&#x27;s packages) and the third-party, toolchain and Linux sources linked below: corresponding sources. Our own code: Y2Linux and Y2Reborn at tag `baseline-303`. The video chip is driven by this project&#x27;s own driver; no MediaTek video code is on the player. The speaker amplifier driver is Chris Hendrickson&#x27;s GPL-2.0 AW87559 driver. The headphone profiles are AutoEq results (MIT, Jaakko Pasanen); their licence ships with them. The emoji and symbol fonts are Noto fonts under the SIL Open Font License 1.1.
-- `SHA256SUMS` for the attached files.
-
-&lt;!-- /github-only --&gt;
-</content>
-  </entry>
-  <entry>
     <id>tag:innioasis.app,2026:jarvissax/rondo/v4.4.1</id>
     <updated>2026-12-01T12:41:36Z</updated>
     <published>2026-12-01T12:41:36Z</published>
@@ -10355,7 +10420,7 @@ The platform gate and the release image tests passed; the PIN pairing has a new 
     <inni:repo>jarvissax/rondo</inni:repo>
     <inni:tag_name>v4.4.1</inni:tag_name>
     <inni:name>Rondo 4.4.1</inni:name>
-    <inni:downloads>114</inni:downloads>
+    <inni:downloads>115</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/jarvissax/rondo/releases/download/v4.4.1/updater.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.4.1/rom.zip" title="rom.zip" length="528888419" type="application/zip"/>
@@ -11802,7 +11867,7 @@ A few notes:
     <inni:repo>rockbox-y1/rockbox</inni:repo>
     <inni:tag_name>stable-v0.6.1</inni:tag_name>
     <inni:name> Rockbox-Y1 v0.6.1</inni:name>
-    <inni:downloads>2695</inni:downloads>
+    <inni:downloads>2723</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6.1/rockbox.apk" title="rockbox.apk" length="16533880" type="application/vnd.android.package-archive"/>
@@ -11838,7 +11903,7 @@ A few notes:
     <inni:repo>rockbox-y1/rockbox</inni:repo>
     <inni:tag_name>stable-v0.6</inni:tag_name>
     <inni:name>Rockbox-Y1 v0.6</inni:name>
-    <inni:downloads>1446</inni:downloads>
+    <inni:downloads>1449</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6/rockbox.apk" title="rockbox.apk" length="16537976" type="application/vnd.android.package-archive"/>
@@ -12309,7 +12374,7 @@ Also:
     <inni:repo>rockbox-y1/rockbox</inni:repo>
     <inni:tag_name>voices-22511894870</inni:tag_name>
     <inni:name>Voice Files (latest) - 453d02bb2a2759079cb06e2b724330c0a6fa2aa3</inni:name>
-    <inni:downloads>106</inni:downloads>
+    <inni:downloads>107</inni:downloads>
     <inni:prerelease>true</inni:prerelease>
     <inni:icon_url>https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/rockbox-y1/rockbox/releases/download/voices-22511894870/voices.zip" title="voices.zip" length="76500020" type="application/zip"/>
@@ -12381,7 +12446,7 @@ And many bug fixes and general UI/UX improvements. A big thanks to all the contr
     <inni:repo>rockbox-y1/rockbox</inni:repo>
     <inni:tag_name>type-a-base</inni:tag_name>
     <inni:name>Rockbox-Y1 Base ROM - Type A</inni:name>
-    <inni:downloads>9004</inni:downloads>
+    <inni:downloads>9007</inni:downloads>
     <inni:prerelease>true</inni:prerelease>
     <inni:icon_url>https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/rockbox-y1/rockbox/releases/download/type-a-base/rom.zip" title="rom.zip" length="456613744" type="application/zip"/>
@@ -12396,7 +12461,7 @@ And many bug fixes and general UI/UX improvements. A big thanks to all the contr
     <inni:repo>rockbox-y1/rockbox</inni:repo>
     <inni:tag_name>type-b-base</inni:tag_name>
     <inni:name>Rockbox-Y1 Base ROM - Type B</inni:name>
-    <inni:downloads>8600</inni:downloads>
+    <inni:downloads>8603</inni:downloads>
     <inni:prerelease>true</inni:prerelease>
     <inni:icon_url>https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/rockbox-y1/rockbox/releases/download/type-b-base/rom.zip" title="rom.zip" length="399460715" type="application/zip"/>
@@ -12430,7 +12495,7 @@ And many bug fixes and general UI/UX improvements. A big thanks to all the contr
     <inni:repo>rockbox-y1/rockbox</inni:repo>
     <inni:tag_name>16761617720</inni:tag_name>
     <inni:name>Rockbox-Y1 v0.2</inni:name>
-    <inni:downloads>154</inni:downloads>
+    <inni:downloads>155</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/rockbox-y1/rockbox/releases/download/16761617720/libs.zip" title="libs.zip" length="3996666" type="application/zip"/>
@@ -12476,7 +12541,7 @@ And many bug fixes and general UI/UX improvements. A big thanks to all the contr
     <inni:repo>rockbox-y1/rockbox</inni:repo>
     <inni:tag_name>016733367579</inni:tag_name>
     <inni:name>Voice Files v0.2</inni:name>
-    <inni:downloads>224</inni:downloads>
+    <inni:downloads>225</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/rockbox-y1/rockbox/releases/download/016733367579/voices.zip" title="voices.zip" length="76155485" type="application/zip"/>
@@ -12560,7 +12625,7 @@ Includes these languages:
     <inni:repo>spycemagic/y2-rockbox</inni:repo>
     <inni:tag_name>v0.2.5-beta</inni:tag_name>
     <inni:name>V2.5</inni:name>
-    <inni:downloads>2760</inni:downloads>
+    <inni:downloads>2794</inni:downloads>
     <inni:prerelease>true</inni:prerelease>
     <inni:icon_url>https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/INSTALL-GUIDE.md" title="INSTALL-GUIDE.md" length="4237" type="application/octet-stream"/>
@@ -12708,7 +12773,7 @@ polish, and database/playlist presentation controls.
     <inni:repo>spycemagic/y2-rockbox</inni:repo>
     <inni:tag_name>v0.1.0-beta</inni:tag_name>
     <inni:name>Y2 Rockbox Beta v0.1.0</inni:name>
-    <inni:downloads>1429</inni:downloads>
+    <inni:downloads>1437</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.1.0-beta/InnioasisUpdater_Setup_1.1.2.exe" title="InnioasisUpdater_Setup_1.1.2.exe" length="76812094" type="application/x-msdownload"/>
@@ -12765,7 +12830,7 @@ The release includes the complete corresponding source, GPL license, and project
     <inni:repo>thesolarproject/solar</inni:repo>
     <inni:tag_name>20261201-0314</inni:tag_name>
     <inni:name>20261201-0314</inni:name>
-    <inni:downloads>205</inni:downloads>
+    <inni:downloads>210</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/solar/releases/download/20261201-0314/app-release.apk" title="app-release.apk" length="41582150" type="application/vnd.android.package-archive"/>
@@ -13415,7 +13480,7 @@ The release includes the complete corresponding source, GPL license, and project
     <inni:repo>thesolarproject/solar</inni:repo>
     <inni:tag_name>20261126-0856</inni:tag_name>
     <inni:name>20261126-0856</inni:name>
-    <inni:downloads>48</inni:downloads>
+    <inni:downloads>49</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/solar/releases/download/20261126-0856/app-release.apk" title="app-release.apk" length="41465810" type="application/vnd.android.package-archive"/>
@@ -15982,7 +16047,7 @@ Features
     <inni:repo>thesolarproject/solar</inni:repo>
     <inni:tag_name>20260628-1014</inni:tag_name>
     <inni:name>Solar 20260628-1014 (9c40a2d)</inni:name>
-    <inni:downloads>211</inni:downloads>
+    <inni:downloads>212</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/solar/releases/download/20260628-1014/app-release.apk" title="app-release.apk" length="11815142" type="application/vnd.android.package-archive"/>
@@ -16235,7 +16300,7 @@ Features
     <inni:repo>ismileblue/y1_launcher</inni:repo>
     <inni:tag_name>launcher-v0.11.6</inni:tag_name>
     <inni:name>JJ Launcher ROM v0.11.6</inni:name>
-    <inni:downloads>1415</inni:downloads>
+    <inni:downloads>1416</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/ismileblue/y1_launcher/releases/download/launcher-v0.11.6/rom.zip" title="rom.zip" length="456271826" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/ismileblue/y1_launcher/releases/download/launcher-v0.11.6/rom_type_b.zip" title="rom_type_b.zip" length="399777849" type="application/zip"/>
@@ -16342,7 +16407,7 @@ Features
     <inni:repo>ismileblue/y1_launcher</inni:repo>
     <inni:tag_name>launcher-v0.8</inni:tag_name>
     <inni:name>JJ Launcher ROM v0.8</inni:name>
-    <inni:downloads>158</inni:downloads>
+    <inni:downloads>159</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/ismileblue/y1_launcher/releases/download/launcher-v0.8/rom.zip" title="rom.zip" length="456604601" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/ismileblue/y1_launcher/releases/download/launcher-v0.8/rom_type_b.zip" title="rom_type_b.zip" length="399538066" type="application/zip"/>
@@ -16660,7 +16725,7 @@ Please continue to show your interest and support. Thank you! :D</content>
     <inni:repo>ismileblue/y1_launcher</inni:repo>
     <inni:tag_name>launcher-v0.1</inni:tag_name>
     <inni:name>JJ Launcher ROM v0.1</inni:name>
-    <inni:downloads>135</inni:downloads>
+    <inni:downloads>136</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/ismileblue/y1_launcher/releases/download/launcher-v0.1/rom.zip" title="rom.zip" length="456596207" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/ismileblue/y1_launcher/releases/download/launcher-v0.1/rom_type_b.zip" title="rom_type_b.zip" length="399646396" type="application/zip"/>
@@ -16899,7 +16964,7 @@ Please continue to show your interest and support. Thank you! :D</content>
     <inni:repo>ismileblue/y1_launcher</inni:repo>
     <inni:tag_name>v0.8</inni:tag_name>
     <inni:name>alpha v0.8</inni:name>
-    <inni:downloads>98</inni:downloads>
+    <inni:downloads>99</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/ismileblue/y1_launcher/releases/download/v0.8/app-release.apk" title="app-release.apk" length="1250544" type="application/vnd.android.package-archive"/>
     <link rel="enclosure" href="https://github.com/ismileblue/y1_launcher/releases/download/v0.8/Y1_Themes.zip" title="Y1_Themes.zip" length="819854" type="application/x-zip-compressed"/>
@@ -16988,7 +17053,7 @@ adb shell pm grant com.themoon.y1 android.permission.WRITE_SECURE_SETTINGS</cont
     <inni:repo>ismileblue/y1_launcher</inni:repo>
     <inni:tag_name>v0.5</inni:tag_name>
     <inni:name>alpha v0.5</inni:name>
-    <inni:downloads>97</inni:downloads>
+    <inni:downloads>98</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/ismileblue/y1_launcher/releases/download/v0.5/app-release_0.5.apk" title="app-release_0.5.apk" length="406717" type="application/vnd.android.package-archive"/>
     <link rel="enclosure" href="https://github.com/ismileblue/y1_launcher/releases/download/v0.5/Y1_Themes.zip" title="Y1_Themes.zip" length="339264" type="application/x-zip-compressed"/>
@@ -17571,7 +17636,7 @@ See [CHANGELOG.md](https://github.com/FabianZettl/jj-launcher-classic/blob/maste
     <inni:repo>ClassyPlayer/Classy</inni:repo>
     <inni:tag_name>20261202-beta</inni:tag_name>
     <inni:name>Classy 20261202 (beta)</inni:name>
-    <inni:downloads>339</inni:downloads>
+    <inni:downloads>349</inni:downloads>
     <inni:prerelease>true</inni:prerelease>
     <inni:icon_url>https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261202-beta/Classy-20261202-beta-y1.apk" title="Classy-20261202-beta-y1.apk" length="25762896" type="application/vnd.android.package-archive"/>
@@ -17971,7 +18036,7 @@ Full changelog: https://github.com/ClassyPlayer/Classy/compare/20261122-beta...2
     <inni:repo>ClassyPlayer/Classy</inni:repo>
     <inni:tag_name>20261122-beta</inni:tag_name>
     <inni:name>Classy 20261122 (beta)</inni:name>
-    <inni:downloads>155</inni:downloads>
+    <inni:downloads>157</inni:downloads>
     <inni:prerelease>true</inni:prerelease>
     <inni:icon_url>https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261122-beta/Classy-20261122-beta-y1.apk" title="Classy-20261122-beta-y1.apk" length="25542699" type="application/vnd.android.package-archive"/>
@@ -18410,7 +18475,7 @@ Full changelog: https://github.com/ClassyPlayer/Classy/compare/20261112...202611
     <inni:repo>ClassyPlayer/Classy</inni:repo>
     <inni:tag_name>20261112</inni:tag_name>
     <inni:name>Classy 20261112</inni:name>
-    <inni:downloads>226</inni:downloads>
+    <inni:downloads>227</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261112/Classy-20261112.apk" title="Classy-20261112.apk" length="25226865" type="application/vnd.android.package-archive"/>
@@ -19189,7 +19254,7 @@ Full changelog: https://github.com/JonaszPotoniec/inniclassic-y2/compare/v1.5.0.
     <inni:repo>schulzcode/Y2Player</inni:repo>
     <inni:tag_name>Release2.5</inni:tag_name>
     <inni:name>Y2Player V2.5</inni:name>
-    <inni:downloads>1481</inni:downloads>
+    <inni:downloads>1489</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Player/releases/download/Release2.5/rom_y2.zip" title="rom_y2.zip" length="296365314" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Player/releases/download/Release2.5/system.img" title="system.img" length="369235868" type="application/octet-stream"/>
@@ -19856,7 +19921,7 @@ Thank you to everyone who reported the queue, metadata, audiobook, browsing, and
     <inni:repo>schulzcode/Y2Player</inni:repo>
     <inni:tag_name>ReleaseV2.2</inni:tag_name>
     <inni:name>Y2Player V2.2</inni:name>
-    <inni:downloads>139</inni:downloads>
+    <inni:downloads>140</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Player/releases/download/ReleaseV2.2/system.zip" title="system.zip" length="225481335" type="application/x-zip-compressed"/>
     <content type="text"># Y2Player v2.2 - Interface Redesign, Audiobooks, and Library Browsing
@@ -19984,7 +20049,7 @@ Y2Player can now export your listening history, making it easy to keep a record 
     <inni:repo>schulzcode/Y2Player</inni:repo>
     <inni:tag_name>ReleaseV2.1</inni:tag_name>
     <inni:name>Y2Player V2.1</inni:name>
-    <inni:downloads>140</inni:downloads>
+    <inni:downloads>141</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Player/releases/download/ReleaseV2.1/system.zip" title="system.zip" length="225469939" type="application/x-zip-compressed"/>
     <content type="text"># Y2Player v2.1 — Library Scanner and Media Engine Improvements
@@ -20215,7 +20280,7 @@ Feedback from real-world libraries is especially useful. If you have a large col
     <inni:repo>schulzcode/Y2Player</inni:repo>
     <inni:tag_name>ReleaseV2.0</inni:tag_name>
     <inni:name>Y2Player 2.0 Complete Media Engine Rewrite</inni:name>
-    <inni:downloads>129</inni:downloads>
+    <inni:downloads>130</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Player/releases/download/ReleaseV2.0/system.zip" title="system.zip" length="329753589" type="application/x-zip-compressed"/>
     <content type="text">---
@@ -20329,7 +20394,7 @@ With FFmpeg at its core, Y2Player now has a modern, future-proof media foundatio
     <inni:repo>schulzcode/Y2Player</inni:repo>
     <inni:tag_name>ReleaseV1.2</inni:tag_name>
     <inni:name>Y2Player V1.2</inni:name>
-    <inni:downloads>135</inni:downloads>
+    <inni:downloads>136</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Player/releases/download/ReleaseV1.2/system.zip" title="system.zip" length="330410840" type="application/x-zip-compressed"/>
     <content type="text"># Changelog
@@ -20431,7 +20496,7 @@ so it is not planned.
     <inni:repo>schulzcode/Y2Player</inni:repo>
     <inni:tag_name>ReleaseV1.1</inni:tag_name>
     <inni:name>Release V1.1</inni:name>
-    <inni:downloads>112</inni:downloads>
+    <inni:downloads>113</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Player/releases/download/ReleaseV1.1/system.zip" title="system.zip" length="330412470" type="application/x-zip-compressed"/>
     <content type="text"># Changelog
@@ -20480,7 +20545,7 @@ so it is not planned.
     <inni:repo>schulzcode/Y2Player</inni:repo>
     <inni:tag_name>Release</inni:tag_name>
     <inni:name>Y2Player V1.0</inni:name>
-    <inni:downloads>130</inni:downloads>
+    <inni:downloads>131</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Player/releases/download/Release/system.zip" title="system.zip" length="330410980" type="application/x-zip-compressed"/>
     <content type="text">---
@@ -20655,7 +20720,7 @@ adb shell rm -rf /data/data/com.innioasis.y1/code_cache/secondary-dexes/
     <inni:repo>Leska1337/better-Y</inni:repo>
     <inni:tag_name>v1.2.1</inni:tag_name>
     <inni:name>Version v1.2.1</inni:name>
-    <inni:downloads>174</inni:downloads>
+    <inni:downloads>185</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/Leska1337/better-Y/raw/main/screenshots/plus_logo.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/Leska1337/better-Y/releases/download/v1.2.1/better-Y_3.1.2_v1.2.1.apk" title="better-Y_3.1.2_v1.2.1.apk" length="59897592" type="application/vnd.android.package-archive"/>
@@ -21386,7 +21451,7 @@ it re-reads every MP3 whose tag is over the limit, even if the file has not chan
     <inni:repo>y1-community/y2-ata-rom</inni:repo>
     <inni:tag_name>y2-ata</inni:tag_name>
     <inni:name>Engineering Firmware for Innioasis Y2 (Android 4.4 AOSP base - MT6582))</inni:name>
-    <inni:downloads>408</inni:downloads>
+    <inni:downloads>409</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/y1-community/y2-ata-rom/releases/download/y2-ata/rom_y2.zip" title="rom_y2.zip" length="662798399" type="application/zip"/>
     <content type="text"># This is a bare android firmware for modifications to the Innioasis Y2 - it includes flash_tool.exe to install it from Windows systems
@@ -21410,7 +21475,7 @@ Connect your Y2 and wait for install to finish.</content>
     <inni:repo>y1-community/y1-linux-rom</inni:repo>
     <inni:tag_name>0.0.1</inni:tag_name>
     <inni:name>Linux ROM for Y1 Developers / Modders</inni:name>
-    <inni:downloads>195</inni:downloads>
+    <inni:downloads>196</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/y1-community/y1-linux-rom/releases/download/0.0.1/rom.zip" title="rom.zip" length="270175226" type="application/zip"/>
     <content type="text">This is a release of Linux for the Innioasis Y1 intended for developers to create novel experiences on the Innioasis Y1 audio player.
@@ -21426,7 +21491,7 @@ Credit to @palutenfan123 for building this.</content>
     <inni:repo>y1-community/y1-stock-rom-mirror</inni:repo>
     <inni:tag_name>3.2.8-fm</inni:tag_name>
     <inni:name>Portable Flashing Package: System Software 3.2.8 for Innioasis Y2</inni:name>
-    <inni:downloads>109</inni:downloads>
+    <inni:downloads>116</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-linux-arm64.zip" title="rom_y2-linux-arm64.zip" length="469937466" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-linux-legacy.zip" title="rom_y2-linux-legacy.zip" length="416604443" type="application/zip"/>
@@ -21507,7 +21572,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
     <inni:repo>y1-community/y1-stock-rom-mirror</inni:repo>
     <inni:tag_name>3.2.4-fm</inni:tag_name>
     <inni:name>Portable Flashing Package: Original System Software 3.2.4 for Innioasis Y2</inni:name>
-    <inni:downloads>47</inni:downloads>
+    <inni:downloads>48</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.4-fm/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.4-fm/rom_y2-linux-arm64.zip" title="rom_y2-linux-arm64.zip" length="469917735" type="application/zip"/>
@@ -21593,7 +21658,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
     <inni:repo>y1-community/y1-stock-rom-mirror</inni:repo>
     <inni:tag_name>3.2.1</inni:tag_name>
     <inni:name>Portable Flashing Package: System Software 3.2.1 for Innioasis Y2</inni:name>
-    <inni:downloads>25</inni:downloads>
+    <inni:downloads>26</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.1/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.1/rom_y2-linux-arm64.zip" title="rom_y2-linux-arm64.zip" length="469618788" type="application/zip"/>
@@ -21669,7 +21734,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
     <inni:repo>y1-community/y1-stock-rom-mirror</inni:repo>
     <inni:tag_name>3.2.0-fm</inni:tag_name>
     <inni:name>Portable Flashing Package: System Software 3.2.0 for Innioasis Y2 with FM Radio</inni:name>
-    <inni:downloads>55</inni:downloads>
+    <inni:downloads>56</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.0-fm/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.0-fm/rom_y2-linux-arm64.zip" title="rom_y2-linux-arm64.zip" length="469618851" type="application/zip"/>
@@ -21756,7 +21821,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
     <inni:repo>y1-community/y1-stock-rom-mirror</inni:repo>
     <inni:tag_name>3.1.7</inni:tag_name>
     <inni:name>Portable Flashing Package: Original System Software 3.1.7 for Innioasis Y2</inni:name>
-    <inni:downloads>199</inni:downloads>
+    <inni:downloads>200</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.7/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.7/rom_y2-linux-arm64.zip" title="rom_y2-linux-arm64.zip" length="526932126" type="application/zip"/>
@@ -22305,6 +22370,50 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
 </content>
   </entry>
   <entry>
+    <id>tag:innioasis.app,2026:norocoral/nugget-y1/2.1.8.4.1</id>
+    <updated>2026-12-11T07:55:14Z</updated>
+    <published>2026-12-11T07:55:14Z</published>
+    <title>2.1.8.4.1</title>
+    <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/2.1.8.4.1"/>
+    <inni:repo>norocoral/nugget-y1</inni:repo>
+    <inni:tag_name>2.1.8.4.1</inni:tag_name>
+    <inni:name>2.1.8.4.1</inni:name>
+    <inni:downloads>16</inni:downloads>
+    <inni:prerelease>false</inni:prerelease>
+    <inni:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</inni:icon_url>
+    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.4.1/boot_nugget.img" title="boot_nugget.img" length="6117376" type="image/img"/>
+    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.4.1/liby1-sdk.zip" title="liby1-sdk.zip" length="551161" type="application/x-zip-compressed"/>
+    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.4.1/logo.bin" title="logo.bin" length="98733" type="application/octet-stream"/>
+    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.4.1/rockbox_sdcard.zip" title="rockbox_sdcard.zip" length="39255114" type="application/x-zip-compressed"/>
+    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.4.1/rom.zip" title="rom.zip" length="6170881" type="application/x-zip-compressed"/>
+    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.4.1/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain"/>
+    <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.4...2.1.8.4.1
+
+- Fixed updating USB.</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:norocoral/nugget-y1/2.1.8.4</id>
+    <updated>2026-12-10T21:06:14Z</updated>
+    <published>2026-12-10T21:06:14Z</published>
+    <title>2.1.8.4</title>
+    <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/2.1.8.4"/>
+    <inni:repo>norocoral/nugget-y1</inni:repo>
+    <inni:tag_name>2.1.8.4</inni:tag_name>
+    <inni:name>2.1.8.4</inni:name>
+    <inni:downloads>85</inni:downloads>
+    <inni:prerelease>false</inni:prerelease>
+    <inni:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</inni:icon_url>
+    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.4/boot_nugget.img" title="boot_nugget.img" length="6117376" type="image/img"/>
+    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.4/liby1-sdk.zip" title="liby1-sdk.zip" length="551161" type="application/x-zip-compressed"/>
+    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.4/logo.bin" title="logo.bin" length="98733" type="application/octet-stream"/>
+    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.4/rockbox_sdcard.zip" title="rockbox_sdcard.zip" length="39255119" type="application/x-zip-compressed"/>
+    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.4/rom.zip" title="rom.zip" length="6169819" type="application/x-zip-compressed"/>
+    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.4/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain"/>
+    <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.2...2.1.8.4
+
+- Add support for new setup. </content>
+  </entry>
+  <entry>
     <id>tag:innioasis.app,2026:norocoral/nugget-y1/2.1.8.3</id>
     <updated>2026-12-10T15:59:04Z</updated>
     <published>2026-12-10T15:59:04Z</published>
@@ -22313,7 +22422,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
     <inni:repo>norocoral/nugget-y1</inni:repo>
     <inni:tag_name>2.1.8.3</inni:tag_name>
     <inni:name>2.1.8.3</inni:name>
-    <inni:downloads>46</inni:downloads>
+    <inni:downloads>73</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.3/boot_nugget.img" title="boot_nugget.img" length="6045696" type="image/img"/>
@@ -22588,7 +22697,7 @@ Fix some issues relating to the idle wake up audio silence.</content>
     <inni:repo>norocoral/nugget-y1</inni:repo>
     <inni:tag_name>2.1.3</inni:tag_name>
     <inni:name>2.1.3</inni:name>
-    <inni:downloads>109</inni:downloads>
+    <inni:downloads>111</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.3/boot_nugget.img" title="boot_nugget.img" length="5976064" type="image/img"/>
@@ -22636,7 +22745,7 @@ Fix some issues relating to the idle wake up audio silence.</content>
     <inni:repo>norocoral/nugget-y1</inni:repo>
     <inni:tag_name>2.1.1</inni:tag_name>
     <inni:name>2.1.1</inni:name>
-    <inni:downloads>141</inni:downloads>
+    <inni:downloads>145</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.1/boot_nugget.img" title="boot_nugget.img" length="5974016" type="image/img"/>
@@ -22658,7 +22767,7 @@ You may use it for attaching when creating issues.</content>
     <inni:repo>norocoral/nugget-y1</inni:repo>
     <inni:tag_name>2.1</inni:tag_name>
     <inni:name>2.1</inni:name>
-    <inni:downloads>142</inni:downloads>
+    <inni:downloads>146</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1/boot_nugget.img" title="boot_nugget.img" length="5969920" type="image/img"/>
@@ -22681,7 +22790,7 @@ You may use it for attaching when creating issues.</content>
     <inni:repo>norocoral/nugget-y1</inni:repo>
     <inni:tag_name>1.33</inni:tag_name>
     <inni:name>1.33</inni:name>
-    <inni:downloads>75</inni:downloads>
+    <inni:downloads>77</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.33/boot_rockbox.img" title="boot_rockbox.img" length="5750784" type="image/img"/>
@@ -22711,7 +22820,7 @@ Various updates
     <inni:repo>norocoral/nugget-y1</inni:repo>
     <inni:tag_name>1.31</inni:tag_name>
     <inni:name>1.31</inni:name>
-    <inni:downloads>70</inni:downloads>
+    <inni:downloads>72</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.31/boot_rockbox.img" title="boot_rockbox.img" length="5718016" type="image/img"/>
@@ -22730,7 +22839,7 @@ Patch release to support the Nugget installer</content>
     <inni:repo>norocoral/nugget-y1</inni:repo>
     <inni:tag_name>1.3</inni:tag_name>
     <inni:name>1.3</inni:name>
-    <inni:downloads>67</inni:downloads>
+    <inni:downloads>69</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.3/boot_rockbox.img" title="boot_rockbox.img" length="5718016" type="image/img"/>
@@ -22761,7 +22870,7 @@ The BOOTIMG is not a literal bare-metal bootloader: Linux and its minimal startu
     <inni:repo>norocoral/nugget-y1</inni:repo>
     <inni:tag_name>1.2</inni:tag_name>
     <inni:name>1.2</inni:name>
-    <inni:downloads>67</inni:downloads>
+    <inni:downloads>69</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.2/boot_rockbox.img" title="boot_rockbox.img" length="6266880" type="image/img"/>
@@ -22780,7 +22889,7 @@ The BOOTIMG is not a literal bare-metal bootloader: Linux and its minimal startu
     <inni:repo>norocoral/nugget-y1</inni:repo>
     <inni:tag_name>1.0</inni:tag_name>
     <inni:name>1.0</inni:name>
-    <inni:downloads>67</inni:downloads>
+    <inni:downloads>69</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.0/boot_rockbox.img" title="boot_rockbox.img" length="6092800" type="image/img"/>
@@ -22896,6 +23005,118 @@ The BOOTIMG is not a literal bare-metal bootloader: Linux and its minimal startu
 </content>
   </entry>
   <entry>
+    <id>tag:innioasis.app,2026:y1-community/nugget-y1-mirror/2.1.8.4.1</id>
+    <updated>2026-12-11T10:22:44Z</updated>
+    <published>2026-12-11T10:22:44Z</published>
+    <title>Portable Flashing Package: 2.1.8.4.1</title>
+    <link rel="alternate" type="text/html" href="https://github.com/y1-community/nugget-y1-mirror/releases/tag/2.1.8.4.1"/>
+    <inni:repo>y1-community/nugget-y1-mirror</inni:repo>
+    <inni:tag_name>2.1.8.4.1</inni:tag_name>
+    <inni:name>Portable Flashing Package: 2.1.8.4.1</inni:name>
+    <inni:downloads>0</inni:downloads>
+    <inni:prerelease>false</inni:prerelease>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/boot_nugget.img" title="boot_nugget.img" length="6117376" type="application/vnd.efi.img"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/liby1-sdk.zip" title="liby1-sdk.zip" length="549587" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/logo.bin" title="logo.bin" length="98733" type="application/octet-stream"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/rockbox_sdcard.zip" title="rockbox_sdcard.zip" length="39147517" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/rom-linux-arm64.zip" title="rom-linux-arm64.zip" length="132811005" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/rom-linux-legacy.zip" title="rom-linux-legacy.zip" length="79478082" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/rom-linux.zip" title="rom-linux.zip" length="307907935" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/rom-macos.zip" title="rom-macos.zip" length="115480737" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/rom-windows-legacy.zip" title="rom-windows-legacy.zip" length="81063753" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/rom-windows.zip" title="rom-windows.zip" length="195970651" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/rom.zip" title="rom.zip" length="6172016" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain; charset=utf-8"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/stats.txt" title="stats.txt" length="3135" type="text/plain; charset=utf-8"/>
+    <content type="text">&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/guide.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.8.4.1#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+### Downloads
+
+**Y1 · Type A**
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.8.4.1&amp;amp;asset=rom.zip&amp;amp;platform=windows&amp;amp;mirror=y1-community%2Fnugget-y1-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-windows.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Windows for Y1 · Type A - x86-64 · portable package&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.8.4.1&amp;amp;asset=rom.zip&amp;amp;platform=windows-legacy&amp;amp;mirror=y1-community%2Fnugget-y1-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-windows-legacy.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Windows 7 for Y1 · Type A - XP/7/8.1 · SP Flash Tool guide&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.8.4.1&amp;amp;asset=rom.zip&amp;amp;platform=linux&amp;amp;mirror=y1-community%2Fnugget-y1-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-linux.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Linux for Y1 · Type A - x86-64 · portable package&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.8.4.1&amp;amp;asset=rom.zip&amp;amp;platform=linux-arm64&amp;amp;mirror=y1-community%2Fnugget-y1-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-linux-arm64.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Linux arm64 for Y1 · Type A - portable package&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.8.4.1&amp;amp;asset=rom.zip&amp;amp;platform=linux-legacy&amp;amp;mirror=y1-community%2Fnugget-y1-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-linux-legacy.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for 32-bit Linux for Y1 · Type A - pre-AppImage · SP Flash Tool&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.8.4.1&amp;amp;asset=rom.zip&amp;amp;platform=macos&amp;amp;mirror=y1-community%2Fnugget-y1-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-macos.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for macOS 12+ for Y1 · Type A - Intel + Apple silicon&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+---
+
+**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.4...2.1.8.4.1
+
+- Fixed updating USB.
+
+&lt;!-- portable-mirror:{&quot;assets&quot;:[{&quot;model&quot;:&quot;Y1&quot;,&quot;name&quot;:&quot;rom-windows.zip&quot;,&quot;platform&quot;:&quot;windows&quot;,&quot;sha256&quot;:&quot;bb73b12f9c85b64acf6d187f2a91d50fc3e9fd036ba034698b16e43071c32944&quot;,&quot;size&quot;:195970651,&quot;source_asset&quot;:&quot;rom.zip&quot;,&quot;type&quot;:&quot;Type A&quot;},{&quot;model&quot;:&quot;Y1&quot;,&quot;name&quot;:&quot;rom-windows-legacy.zip&quot;,&quot;platform&quot;:&quot;windows-legacy&quot;,&quot;sha256&quot;:&quot;ac379055c7d4c5fd77df10b8305cfea99998792af768e36df44fa03530e985ca&quot;,&quot;size&quot;:81063753,&quot;source_asset&quot;:&quot;rom.zip&quot;,&quot;type&quot;:&quot;Type A&quot;},{&quot;model&quot;:&quot;Y1&quot;,&quot;name&quot;:&quot;rom-linux.zip&quot;,&quot;platform&quot;:&quot;linux&quot;,&quot;sha256&quot;:&quot;033d319482dfa66497261c91c611350f6741b412da08243de834ec69d1b59d5c&quot;,&quot;size&quot;:307907935,&quot;source_asset&quot;:&quot;rom.zip&quot;,&quot;type&quot;:&quot;Type A&quot;},{&quot;model&quot;:&quot;Y1&quot;,&quot;name&quot;:&quot;rom-linux-arm64.zip&quot;,&quot;platform&quot;:&quot;linux-arm64&quot;,&quot;sha256&quot;:&quot;c67653682aa11a5f9d1b7206b80001cc68f0d0fc29f08b652d240c499aa73af6&quot;,&quot;size&quot;:132811005,&quot;source_asset&quot;:&quot;rom.zip&quot;,&quot;type&quot;:&quot;Type A&quot;},{&quot;model&quot;:&quot;Y1&quot;,&quot;name&quot;:&quot;rom-linux-legacy.zip&quot;,&quot;platform&quot;:&quot;linux-legacy&quot;,&quot;sha256&quot;:&quot;7e81472331f48dfb09f9563a3264ca6ee0d45fe71a28df70cbb5d80cce75830f&quot;,&quot;size&quot;:79478082,&quot;source_asset&quot;:&quot;rom.zip&quot;,&quot;type&quot;:&quot;Type A&quot;},{&quot;model&quot;:&quot;Y1&quot;,&quot;name&quot;:&quot;rom-macos.zip&quot;,&quot;platform&quot;:&quot;macos&quot;,&quot;sha256&quot;:&quot;e70cd773a6d1b17cb8115f35b5a94b8902159f6e41a01a5f387b06772b1b23f9&quot;,&quot;size&quot;:115480737,&quot;source_asset&quot;:&quot;rom.zip&quot;,&quot;type&quot;:&quot;Type A&quot;}],&quot;built_at&quot;:&quot;2026-12-11T10:22:42Z&quot;,&quot;button_assets&quot;:[{&quot;name&quot;:&quot;release-button-updater.svg&quot;,&quot;size&quot;:1540},{&quot;name&quot;:&quot;release-button-windows.svg&quot;,&quot;size&quot;:1522},{&quot;name&quot;:&quot;release-button-windows-legacy.svg&quot;,&quot;size&quot;:1536},{&quot;name&quot;:&quot;release-button-linux.svg&quot;,&quot;size&quot;:1518},{&quot;name&quot;:&quot;release-button-linux-arm64.svg&quot;,&quot;size&quot;:1510},{&quot;name&quot;:&quot;release-button-linux-legacy.svg&quot;,&quot;size&quot;:1538},{&quot;name&quot;:&quot;release-button-macos.svg&quot;,&quot;size&quot;:1516}],&quot;failures&quot;:[],&quot;fingerprint&quot;:&quot;8eaeead2f59609cafd3ece2e4bee0dbc03140b42995edb01c8b8912f83674e05&quot;,&quot;original_asset_sizes&quot;:{&quot;boot_nugget.img&quot;:6117376,&quot;liby1-sdk.zip&quot;:549587,&quot;logo.bin&quot;:98733,&quot;rockbox_sdcard.zip&quot;:39147517,&quot;rom.zip&quot;:6172016,&quot;sha256sums.txt&quot;:321},&quot;original_assets&quot;:[&quot;boot_nugget.img&quot;,&quot;liby1-sdk.zip&quot;,&quot;logo.bin&quot;,&quot;rockbox_sdcard.zip&quot;,&quot;rom.zip&quot;,&quot;sha256sums.txt&quot;],&quot;platforms&quot;:{&quot;linux&quot;:&quot;c8a2c40fc5788de65a6838ecc58ea0b1bdcec29ce80ea0fc0abf882585882ce8&quot;,&quot;linux-arm64&quot;:&quot;012ad0572bdf3345c348872a61ede17a41382eb40c6c93d046fcb6adef6e928a&quot;,&quot;linux-legacy&quot;:&quot;af1645e86f9e2918e895588c809d598b87f5e10219f6a48c3545f75e650241b2&quot;,&quot;macos&quot;:&quot;380d50ae09f40fc8e12694b9f2f11c49c3b27a075c136478abdcb53160114d5f&quot;,&quot;windows&quot;:&quot;10a2a198ea9b1b17ab35e6f918d1c42ce3d36da1b12c043c0b679c73bda13506&quot;,&quot;windows-legacy&quot;:&quot;4de464da2b58b02c8b2de5236883659349e27dcab91b37a3bbc6eda7a1a68358&quot;},&quot;skipped&quot;:[{&quot;name&quot;:&quot;liby1-sdk.zip&quot;,&quot;reason&quot;:&quot;no scatter file&quot;},{&quot;name&quot;:&quot;rockbox_sdcard.zip&quot;,&quot;reason&quot;:&quot;no scatter file&quot;}],&quot;source_fingerprint&quot;:&quot;d593d0edd92a8c57393a7777a520c98bf2f8a62bbf5137fab9789bcf46adce77&quot;,&quot;stats&quot;:{&quot;baseline&quot;:{},&quot;generated_at&quot;:&quot;2026-12-11T10:22:42Z&quot;,&quot;retired&quot;:{}},&quot;updater&quot;:{&quot;linux&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable.zip&quot;,&quot;size&quot;:304397377,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-arm64&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable-arm64.zip&quot;,&quot;size&quot;:128413832,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-legacy&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;flash_tool_linux.zip&quot;,&quot;size&quot;:73234593,&quot;tag&quot;:&quot;flash_tool&quot;},&quot;macos&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;Innioasis.Updater.for.Mac.dmg&quot;,&quot;size&quot;:109258325,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Windows-Portable.zip&quot;,&quot;size&quot;:189956744,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows-legacy&quot;:{&quot;driver&quot;:{&quot;digest&quot;:&quot;sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98&quot;,&quot;id&quot;:735816514,&quot;name&quot;:&quot;1.Install.Driver.First.and.Reboot.PC.exe&quot;,&quot;repo&quot;:&quot;y1-community/innioasis-updater&quot;,&quot;size&quot;:9534578,&quot;tag&quot;:&quot;flash_tool&quot;,&quot;updated_at&quot;:&quot;2026-11-11T14:32:21Z&quot;,&quot;url&quot;:&quot;https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe&quot;},&quot;name&quot;:&quot;flash_tool_windows.zip&quot;,&quot;size&quot;:65386356,&quot;tag&quot;:&quot;flash_tool&quot;}},&quot;v&quot;:17} --&gt;
+</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:y1-community/nugget-y1-mirror/2.1.8.4</id>
+    <updated>2026-12-11T00:41:10Z</updated>
+    <published>2026-12-11T00:41:10Z</published>
+    <title>Portable Flashing Package: 2.1.8.4</title>
+    <link rel="alternate" type="text/html" href="https://github.com/y1-community/nugget-y1-mirror/releases/tag/2.1.8.4"/>
+    <inni:repo>y1-community/nugget-y1-mirror</inni:repo>
+    <inni:tag_name>2.1.8.4</inni:tag_name>
+    <inni:name>Portable Flashing Package: 2.1.8.4</inni:name>
+    <inni:downloads>9</inni:downloads>
+    <inni:prerelease>false</inni:prerelease>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/boot_nugget.img" title="boot_nugget.img" length="6117376" type="application/vnd.efi.img"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/liby1-sdk.zip" title="liby1-sdk.zip" length="549587" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/logo.bin" title="logo.bin" length="98733" type="application/octet-stream"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/rockbox_sdcard.zip" title="rockbox_sdcard.zip" length="39147507" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/rom-linux-arm64.zip" title="rom-linux-arm64.zip" length="132809848" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/rom-linux-legacy.zip" title="rom-linux-legacy.zip" length="79476917" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/rom-linux.zip" title="rom-linux.zip" length="307906778" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/rom-macos.zip" title="rom-macos.zip" length="115479578" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/rom-windows-legacy.zip" title="rom-windows-legacy.zip" length="81062588" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/rom-windows.zip" title="rom-windows.zip" length="195969494" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/rom.zip" title="rom.zip" length="6170859" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain; charset=utf-8"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/stats.txt" title="stats.txt" length="5113" type="text/plain; charset=utf-8"/>
+    <content type="text">&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/guide.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.8.4#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+### Downloads
+
+**Y1 · Type A**
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.8.4&amp;amp;asset=rom.zip&amp;amp;platform=windows&amp;amp;mirror=y1-community%2Fnugget-y1-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-windows.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Windows for Y1 · Type A - x86-64 · portable package&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.8.4&amp;amp;asset=rom.zip&amp;amp;platform=windows-legacy&amp;amp;mirror=y1-community%2Fnugget-y1-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-windows-legacy.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Windows 7 for Y1 · Type A - XP/7/8.1 · SP Flash Tool guide&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.8.4&amp;amp;asset=rom.zip&amp;amp;platform=linux&amp;amp;mirror=y1-community%2Fnugget-y1-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-linux.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Linux for Y1 · Type A - x86-64 · portable package&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.8.4&amp;amp;asset=rom.zip&amp;amp;platform=linux-arm64&amp;amp;mirror=y1-community%2Fnugget-y1-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-linux-arm64.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Linux arm64 for Y1 · Type A - portable package&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.8.4&amp;amp;asset=rom.zip&amp;amp;platform=linux-legacy&amp;amp;mirror=y1-community%2Fnugget-y1-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-linux-legacy.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for 32-bit Linux for Y1 · Type A - pre-AppImage · SP Flash Tool&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.8.4&amp;amp;asset=rom.zip&amp;amp;platform=macos&amp;amp;mirror=y1-community%2Fnugget-y1-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-macos.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for macOS 12+ for Y1 · Type A - Intel + Apple silicon&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+---
+
+**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.2...2.1.8.4
+
+- Add support for new setup.
+
+&lt;!-- portable-mirror:{&quot;assets&quot;:[{&quot;model&quot;:&quot;Y1&quot;,&quot;name&quot;:&quot;rom-windows.zip&quot;,&quot;platform&quot;:&quot;windows&quot;,&quot;sha256&quot;:&quot;a6a6107c69b5828e468eaf12b836423a8b2567fcfbee44014e89ef30aed0fc98&quot;,&quot;size&quot;:195969494,&quot;source_asset&quot;:&quot;rom.zip&quot;,&quot;type&quot;:&quot;Type A&quot;},{&quot;model&quot;:&quot;Y1&quot;,&quot;name&quot;:&quot;rom-windows-legacy.zip&quot;,&quot;platform&quot;:&quot;windows-legacy&quot;,&quot;sha256&quot;:&quot;536eb0a76bf4aec37eb202105be727c822d61a4fd8a1eff6d4346ee3dd595e92&quot;,&quot;size&quot;:81062588,&quot;source_asset&quot;:&quot;rom.zip&quot;,&quot;type&quot;:&quot;Type A&quot;},{&quot;model&quot;:&quot;Y1&quot;,&quot;name&quot;:&quot;rom-linux.zip&quot;,&quot;platform&quot;:&quot;linux&quot;,&quot;sha256&quot;:&quot;61ac63fabcfd80cb9bc56029c921b6a5966bb1e03454b57c57f8fcf4db914491&quot;,&quot;size&quot;:307906778,&quot;source_asset&quot;:&quot;rom.zip&quot;,&quot;type&quot;:&quot;Type A&quot;},{&quot;model&quot;:&quot;Y1&quot;,&quot;name&quot;:&quot;rom-linux-arm64.zip&quot;,&quot;platform&quot;:&quot;linux-arm64&quot;,&quot;sha256&quot;:&quot;a2f9fb058ca3e47ca7e1eca2e781aa3e8ec05451386382ea86a78277507517fd&quot;,&quot;size&quot;:132809848,&quot;source_asset&quot;:&quot;rom.zip&quot;,&quot;type&quot;:&quot;Type A&quot;},{&quot;model&quot;:&quot;Y1&quot;,&quot;name&quot;:&quot;rom-linux-legacy.zip&quot;,&quot;platform&quot;:&quot;linux-legacy&quot;,&quot;sha256&quot;:&quot;aa7c68a3e29c40fdb573b8aa0f47244fb4b33484b96a16e90690c8cf0363dd5e&quot;,&quot;size&quot;:79476917,&quot;source_asset&quot;:&quot;rom.zip&quot;,&quot;type&quot;:&quot;Type A&quot;},{&quot;model&quot;:&quot;Y1&quot;,&quot;name&quot;:&quot;rom-macos.zip&quot;,&quot;platform&quot;:&quot;macos&quot;,&quot;sha256&quot;:&quot;5dcf2d599617124ef52df2aea06be593eac2d821195d8993cd7d91f94e2300a5&quot;,&quot;size&quot;:115479578,&quot;source_asset&quot;:&quot;rom.zip&quot;,&quot;type&quot;:&quot;Type A&quot;}],&quot;built_at&quot;:&quot;2026-12-11T00:41:08Z&quot;,&quot;button_assets&quot;:[{&quot;name&quot;:&quot;release-button-updater.svg&quot;,&quot;size&quot;:1540},{&quot;name&quot;:&quot;release-button-windows.svg&quot;,&quot;size&quot;:1522},{&quot;name&quot;:&quot;release-button-windows-legacy.svg&quot;,&quot;size&quot;:1536},{&quot;name&quot;:&quot;release-button-linux.svg&quot;,&quot;size&quot;:1518},{&quot;name&quot;:&quot;release-button-linux-arm64.svg&quot;,&quot;size&quot;:1510},{&quot;name&quot;:&quot;release-button-linux-legacy.svg&quot;,&quot;size&quot;:1538},{&quot;name&quot;:&quot;release-button-macos.svg&quot;,&quot;size&quot;:1516}],&quot;failures&quot;:[],&quot;fingerprint&quot;:&quot;5aa60ff0d6035115291dae4621ee1db2c4bc25f90772b4cd5255e62df158adb7&quot;,&quot;original_asset_sizes&quot;:{&quot;boot_nugget.img&quot;:6117376,&quot;liby1-sdk.zip&quot;:549587,&quot;logo.bin&quot;:98733,&quot;rockbox_sdcard.zip&quot;:39147507,&quot;rom.zip&quot;:6170859,&quot;sha256sums.txt&quot;:321},&quot;original_assets&quot;:[&quot;boot_nugget.img&quot;,&quot;liby1-sdk.zip&quot;,&quot;logo.bin&quot;,&quot;rockbox_sdcard.zip&quot;,&quot;rom.zip&quot;,&quot;sha256sums.txt&quot;],&quot;platforms&quot;:{&quot;linux&quot;:&quot;5cb8405ef374da24fad417e2f30b60bf031fc0394b8fed6d51d5ceba7ebb6444&quot;,&quot;linux-arm64&quot;:&quot;ff08ad1d9e610450fd582904b5cfaeb786f895298f4512f715b04df03ea0cc32&quot;,&quot;linux-legacy&quot;:&quot;790753efcb93678a958ceaf3f8ac04debec840c7c7c01f7d719bc84b6409fd97&quot;,&quot;macos&quot;:&quot;7f102070f7e9d5b8e6554f6a63827b584c4ca8477d31f43efeab46e6d327fa76&quot;,&quot;windows&quot;:&quot;9845bdae11f27bcbe7d889f01adc0ba6dfd98b996f1f615c206654b9eddde0b7&quot;,&quot;windows-legacy&quot;:&quot;76ff13c569ef4c702fa5e86abb71ee612f143241c32e407c04f68684eadd52c4&quot;},&quot;skipped&quot;:[{&quot;name&quot;:&quot;liby1-sdk.zip&quot;,&quot;reason&quot;:&quot;no scatter file&quot;},{&quot;name&quot;:&quot;rockbox_sdcard.zip&quot;,&quot;reason&quot;:&quot;no scatter file&quot;}],&quot;source_fingerprint&quot;:&quot;c80596b6723d9682a0b2ebd5f68e43160b45a6f09d12778c26b9b27050995c3f&quot;,&quot;stats&quot;:{&quot;baseline&quot;:{},&quot;generated_at&quot;:&quot;2026-12-11T00:41:08Z&quot;,&quot;retired&quot;:{}},&quot;updater&quot;:{&quot;linux&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable.zip&quot;,&quot;size&quot;:304397377,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-arm64&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable-arm64.zip&quot;,&quot;size&quot;:128413832,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-legacy&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;flash_tool_linux.zip&quot;,&quot;size&quot;:73234593,&quot;tag&quot;:&quot;flash_tool&quot;},&quot;macos&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;Innioasis.Updater.for.Mac.dmg&quot;,&quot;size&quot;:109258325,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Windows-Portable.zip&quot;,&quot;size&quot;:189956744,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows-legacy&quot;:{&quot;driver&quot;:{&quot;digest&quot;:&quot;sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98&quot;,&quot;id&quot;:735816514,&quot;name&quot;:&quot;1.Install.Driver.First.and.Reboot.PC.exe&quot;,&quot;repo&quot;:&quot;y1-community/innioasis-updater&quot;,&quot;size&quot;:9534578,&quot;tag&quot;:&quot;flash_tool&quot;,&quot;updated_at&quot;:&quot;2026-11-11T14:32:21Z&quot;,&quot;url&quot;:&quot;https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe&quot;},&quot;name&quot;:&quot;flash_tool_windows.zip&quot;,&quot;size&quot;:65386356,&quot;tag&quot;:&quot;flash_tool&quot;}},&quot;v&quot;:17} --&gt;
+</content>
+  </entry>
+  <entry>
     <id>tag:innioasis.app,2026:y1-community/nugget-y1-mirror/2.1.8.3</id>
     <updated>2026-12-10T19:55:06Z</updated>
     <published>2026-12-10T19:55:06Z</published>
@@ -22904,7 +23125,7 @@ The BOOTIMG is not a literal bare-metal bootloader: Linux and its minimal startu
     <inni:repo>y1-community/nugget-y1-mirror</inni:repo>
     <inni:tag_name>2.1.8.3</inni:tag_name>
     <inni:name>Portable Flashing Package: 2.1.8.3</inni:name>
-    <inni:downloads>0</inni:downloads>
+    <inni:downloads>9</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/boot_nugget.img" title="boot_nugget.img" length="6045696" type="application/vnd.efi.img"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/liby1-sdk.zip" title="liby1-sdk.zip" length="549587" type="application/zip"/>
@@ -22918,7 +23139,7 @@ The BOOTIMG is not a literal bare-metal bootloader: Linux and its minimal startu
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/rom-windows.zip" title="rom-windows.zip" length="195900478" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/rom.zip" title="rom.zip" length="6101843" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain; charset=utf-8"/>
-    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/stats.txt" title="stats.txt" length="3137" type="text/plain; charset=utf-8"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/stats.txt" title="stats.txt" length="5113" type="text/plain; charset=utf-8"/>
     <content type="text">&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.8.3#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;
@@ -23964,7 +24185,7 @@ A few notes:
     <inni:repo>y1-community/rockbox-mirror</inni:repo>
     <inni:tag_name>stable-v0.6.1</inni:tag_name>
     <inni:name>Portable Flashing Package: Rockbox-Y1 v0.6.1</inni:name>
-    <inni:downloads>73</inni:downloads>
+    <inni:downloads>76</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rockbox.apk" title="rockbox.apk" length="16533880" type="application/vnd.android.package-archive"/>
     <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom-linux-arm64.zip" title="rom-linux-arm64.zip" length="648959476" type="application/zip"/>
@@ -26385,7 +26606,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=G1&gt;
     <inni:repo>y1-community/g3-stock-rom-mirror</inni:repo>
     <inni:tag_name>MX3-G3-EN-WM-V6.01-20260805</inni:tag_name>
     <inni:name>Portable Flashing Package: MX3-G3-EN-WM-V6.01-20260805</inni:name>
-    <inni:downloads>11</inni:downloads>
+    <inni:downloads>15</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3-linux-arm64.zip" title="rom_g3-linux-arm64.zip" length="1772732107" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3-linux-legacy.zip" title="rom_g3-linux-legacy.zip" length="1719399080" type="application/zip"/>
@@ -26531,7 +26752,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=G3&gt;
     <inni:repo>y1-community/g3-stock-rom-mirror</inni:repo>
     <inni:tag_name>MX3-9_G3_MULTI-V4.03-20260826</inni:tag_name>
     <inni:name>Portable Flashing Package: MX3-9_G3_MULTI-V4.03-20260826</inni:name>
-    <inni:downloads>22</inni:downloads>
+    <inni:downloads>24</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.03-20260826/rom_g3-linux-arm64.zip" title="rom_g3-linux-arm64.zip" length="1700118264" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.03-20260826/rom_g3-linux-legacy.zip" title="rom_g3-linux-legacy.zip" length="1646785235" type="application/zip"/>
@@ -26873,7 +27094,7 @@ This wipes the player. Back up music and recordings first.
 
 Full archive: &lt;https://innioasis.app/firmware.html?model=G5&gt;
 
-&lt;!-- portable-mirror:{&quot;assets&quot;:[{&quot;model&quot;:&quot;G5&quot;,&quot;name&quot;:&quot;rom_g5-windows-legacy.zip&quot;,&quot;platform&quot;:&quot;windows-legacy&quot;,&quot;sha256&quot;:&quot;4c4fa008d0729e08827737eab71ae4c8e62609b4993e816ded322aac11dfcd65&quot;,&quot;size&quot;:2123522079,&quot;source_asset&quot;:&quot;rom_g5.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;G5&quot;,&quot;name&quot;:&quot;rom_g5-linux-legacy.zip&quot;,&quot;platform&quot;:&quot;linux-legacy&quot;,&quot;sha256&quot;:&quot;c6e3a87f07a7a02ccd1107ff3936c53e1394fc4d5e462bab742f1eed039d5de8&quot;,&quot;size&quot;:2121936364,&quot;source_asset&quot;:&quot;rom_g5.zip&quot;,&quot;type&quot;:&quot;Stock&quot;}],&quot;built_at&quot;:&quot;2026-12-10T06:05:14Z&quot;,&quot;button_assets&quot;:[{&quot;name&quot;:&quot;release-button-updater.svg&quot;,&quot;size&quot;:1540},{&quot;name&quot;:&quot;release-button-windows-legacy.svg&quot;,&quot;size&quot;:1536},{&quot;name&quot;:&quot;release-button-linux-legacy.svg&quot;,&quot;size&quot;:1538}],&quot;failures&quot;:[&quot;rom_g5-windows.zip is 2238429281 bytes, over the 2147483648 byte GitHub asset limit&quot;,&quot;rom_g5-linux.zip is 2350366519 bytes, over the 2147483648 byte GitHub asset limit&quot;,&quot;rom_g5-linux-arm64.zip is 2175269577 bytes, over the 2147483648 byte GitHub asset limit&quot;,&quot;rom_g5-macos.zip is 2157939026 bytes, over the 2147483648 byte GitHub asset limit&quot;],&quot;fingerprint&quot;:&quot;7e6562938340e55e933009f473f6c0f780271ce14231c6e2da92eaf2d2fb3e74&quot;,&quot;original_asset_sizes&quot;:{&quot;SHA256SUMS.MX4_EN-V1.11-20260727&quot;:78,&quot;rom_g5.zip&quot;:2048654340},&quot;original_assets&quot;:[&quot;rom_g5.zip&quot;,&quot;SHA256SUMS.MX4_EN-V1.11-20260727&quot;],&quot;platforms&quot;:{&quot;linux&quot;:&quot;652374f52d39633e1ee65a857c259399a23c1c8b72a6c0ae1abd8c6a5d1f580e&quot;,&quot;linux-arm64&quot;:&quot;afdfb2a33b75b7e8986a685d20da5cc995584a9241df796f8a855edba2a5c99a&quot;,&quot;linux-legacy&quot;:&quot;ab4aba51d03d9037dcf8957f7ddb93969fb2372d7ac7da359d788d7a10946e03&quot;,&quot;macos&quot;:&quot;3722d1a73d601c9e5c8a7261153546ad8235d15e82d31117c41b8149d61e91e9&quot;,&quot;windows&quot;:&quot;736db53f566f286e4843feaaa7a9a35e8b3ee72eaaff0ac6e8f75750c36a6342&quot;,&quot;windows-legacy&quot;:&quot;5e74870d6ce4708e17bfb09241573b7e34d076c0b4c172946d90da69186fe0dd&quot;},&quot;skipped&quot;:[],&quot;source_fingerprint&quot;:&quot;a76e4ac59ce08f4940af21440c08140a5853ade478cf23734f744c6cc1be05e3&quot;,&quot;stats&quot;:{&quot;baseline&quot;:{&quot;SHA256SUMS.MX4_EN-V1.11-20260727&quot;:3,&quot;rom_g5-linux-legacy.zip&quot;:3,&quot;rom_g5-linux.zip&quot;:4,&quot;rom_g5-macos.zip&quot;:4,&quot;rom_g5-windows-legacy.zip&quot;:4,&quot;rom_g5-windows.zip&quot;:2,&quot;rom_g5.zip&quot;:3},&quot;generated_at&quot;:&quot;2026-12-10T06:05:14Z&quot;,&quot;retired&quot;:{}},&quot;updater&quot;:{&quot;linux&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable.zip&quot;,&quot;size&quot;:304397377,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-arm64&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable-arm64.zip&quot;,&quot;size&quot;:128413832,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-legacy&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;flash_tool_linux.zip&quot;,&quot;size&quot;:73234593,&quot;tag&quot;:&quot;flash_tool&quot;},&quot;macos&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;Innioasis.Updater.for.Mac.dmg&quot;,&quot;size&quot;:109258325,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Windows-Portable.zip&quot;,&quot;size&quot;:189956744,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows-legacy&quot;:{&quot;driver&quot;:{&quot;digest&quot;:&quot;sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98&quot;,&quot;id&quot;:735816514,&quot;name&quot;:&quot;1.Install.Driver.First.and.Reboot.PC.exe&quot;,&quot;repo&quot;:&quot;y1-community/innioasis-updater&quot;,&quot;size&quot;:9534578,&quot;tag&quot;:&quot;flash_tool&quot;,&quot;updated_at&quot;:&quot;2026-11-11T14:32:21Z&quot;,&quot;url&quot;:&quot;https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe&quot;},&quot;name&quot;:&quot;flash_tool_windows.zip&quot;,&quot;size&quot;:65386356,&quot;tag&quot;:&quot;flash_tool&quot;}},&quot;v&quot;:17} --&gt;
+&lt;!-- portable-mirror:{&quot;assets&quot;:[{&quot;model&quot;:&quot;G5&quot;,&quot;name&quot;:&quot;rom_g5-windows-legacy.zip&quot;,&quot;platform&quot;:&quot;windows-legacy&quot;,&quot;sha256&quot;:&quot;a4d9d4fc016a9b2fc22f6344febdc52a581c2b86ce02519d27d7c0c854d5c093&quot;,&quot;size&quot;:2123522079,&quot;source_asset&quot;:&quot;rom_g5.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;G5&quot;,&quot;name&quot;:&quot;rom_g5-linux-legacy.zip&quot;,&quot;platform&quot;:&quot;linux-legacy&quot;,&quot;sha256&quot;:&quot;3dc59419da4448247fc341e3549a39c3572a50a3f42ee03ce4be35f38264a391&quot;,&quot;size&quot;:2121936364,&quot;source_asset&quot;:&quot;rom_g5.zip&quot;,&quot;type&quot;:&quot;Stock&quot;}],&quot;built_at&quot;:&quot;2026-12-10T23:16:40Z&quot;,&quot;button_assets&quot;:[{&quot;name&quot;:&quot;release-button-updater.svg&quot;,&quot;size&quot;:1540},{&quot;name&quot;:&quot;release-button-windows-legacy.svg&quot;,&quot;size&quot;:1536},{&quot;name&quot;:&quot;release-button-linux-legacy.svg&quot;,&quot;size&quot;:1538}],&quot;failures&quot;:[&quot;rom_g5-windows.zip is 2238429281 bytes, over the 2147483648 byte GitHub asset limit&quot;,&quot;rom_g5-linux.zip is 2350366519 bytes, over the 2147483648 byte GitHub asset limit&quot;,&quot;rom_g5-linux-arm64.zip is 2175269577 bytes, over the 2147483648 byte GitHub asset limit&quot;,&quot;rom_g5-macos.zip is 2157939026 bytes, over the 2147483648 byte GitHub asset limit&quot;],&quot;fingerprint&quot;:&quot;7e6562938340e55e933009f473f6c0f780271ce14231c6e2da92eaf2d2fb3e74&quot;,&quot;original_asset_sizes&quot;:{&quot;SHA256SUMS.MX4_EN-V1.11-20260727&quot;:78,&quot;rom_g5.zip&quot;:2048654340},&quot;original_assets&quot;:[&quot;rom_g5.zip&quot;,&quot;SHA256SUMS.MX4_EN-V1.11-20260727&quot;],&quot;platforms&quot;:{&quot;linux&quot;:&quot;652374f52d39633e1ee65a857c259399a23c1c8b72a6c0ae1abd8c6a5d1f580e&quot;,&quot;linux-arm64&quot;:&quot;afdfb2a33b75b7e8986a685d20da5cc995584a9241df796f8a855edba2a5c99a&quot;,&quot;linux-legacy&quot;:&quot;ab4aba51d03d9037dcf8957f7ddb93969fb2372d7ac7da359d788d7a10946e03&quot;,&quot;macos&quot;:&quot;3722d1a73d601c9e5c8a7261153546ad8235d15e82d31117c41b8149d61e91e9&quot;,&quot;windows&quot;:&quot;736db53f566f286e4843feaaa7a9a35e8b3ee72eaaff0ac6e8f75750c36a6342&quot;,&quot;windows-legacy&quot;:&quot;5e74870d6ce4708e17bfb09241573b7e34d076c0b4c172946d90da69186fe0dd&quot;},&quot;skipped&quot;:[],&quot;source_fingerprint&quot;:&quot;a76e4ac59ce08f4940af21440c08140a5853ade478cf23734f744c6cc1be05e3&quot;,&quot;stats&quot;:{&quot;baseline&quot;:{&quot;SHA256SUMS.MX4_EN-V1.11-20260727&quot;:3,&quot;rom_g5-linux-legacy.zip&quot;:3,&quot;rom_g5-linux.zip&quot;:4,&quot;rom_g5-macos.zip&quot;:4,&quot;rom_g5-windows-legacy.zip&quot;:4,&quot;rom_g5-windows.zip&quot;:2,&quot;rom_g5.zip&quot;:3},&quot;generated_at&quot;:&quot;2026-12-10T23:16:40Z&quot;,&quot;retired&quot;:{}},&quot;updater&quot;:{&quot;linux&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable.zip&quot;,&quot;size&quot;:304397377,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-arm64&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable-arm64.zip&quot;,&quot;size&quot;:128413832,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-legacy&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;flash_tool_linux.zip&quot;,&quot;size&quot;:73234593,&quot;tag&quot;:&quot;flash_tool&quot;},&quot;macos&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;Innioasis.Updater.for.Mac.dmg&quot;,&quot;size&quot;:109258325,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Windows-Portable.zip&quot;,&quot;size&quot;:189956744,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows-legacy&quot;:{&quot;driver&quot;:{&quot;digest&quot;:&quot;sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98&quot;,&quot;id&quot;:735816514,&quot;name&quot;:&quot;1.Install.Driver.First.and.Reboot.PC.exe&quot;,&quot;repo&quot;:&quot;y1-community/innioasis-updater&quot;,&quot;size&quot;:9534578,&quot;tag&quot;:&quot;flash_tool&quot;,&quot;updated_at&quot;:&quot;2026-11-11T14:32:21Z&quot;,&quot;url&quot;:&quot;https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe&quot;},&quot;name&quot;:&quot;flash_tool_windows.zip&quot;,&quot;size&quot;:65386356,&quot;tag&quot;:&quot;flash_tool&quot;}},&quot;v&quot;:17} --&gt;
 </content>
   </entry>
   <entry>
@@ -27104,7 +27325,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=Q3&gt;
     <inni:repo>NoahDomingues/Lithium</inni:repo>
     <inni:tag_name>v7.1.06.13.25</inni:tag_name>
     <inni:name>Lithium 7 Beta</inni:name>
-    <inni:downloads>1349</inni:downloads>
+    <inni:downloads>1354</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://innioasis.app/assets/lithium_icon.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/NoahDomingues/Lithium/releases/download/v7.1.06.13.25/Lithium.Beta.v7.1.06.13.25.zip" title="Lithium.Beta.v7.1.06.13.25.zip" length="307094451" type="application/x-zip-compressed"/>
@@ -27136,7 +27357,7 @@ If you have any issues, feel free to join the **[discussion](https://github.com/
     <inni:repo>NoahDomingues/Lithium</inni:repo>
     <inni:tag_name>v7.1.06.09.25</inni:tag_name>
     <inni:name>Lithium 7 Beta</inni:name>
-    <inni:downloads>207</inni:downloads>
+    <inni:downloads>208</inni:downloads>
     <inni:prerelease>true</inni:prerelease>
     <inni:icon_url>https://innioasis.app/assets/lithium_icon.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/NoahDomingues/Lithium/releases/download/v7.1.06.09.25/Lithium.7.v7.1.06.09.25.zip" title="Lithium.7.v7.1.06.09.25.zip" length="328910851" type="application/x-zip-compressed"/>
@@ -27477,6 +27698,127 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=Q5&gt;
 </content>
   </entry>
   <entry>
+    <id>tag:innioasis.app,2026:y1-community/y2linux-mirror/baseline-318</id>
+    <updated>2026-12-11T00:42:47Z</updated>
+    <published>2026-12-11T00:42:47Z</published>
+    <title>Portable Flashing Package: Y2Linux 1.0 Beta 9.3.65</title>
+    <link rel="alternate" type="text/html" href="https://github.com/y1-community/y2linux-mirror/releases/tag/baseline-318"/>
+    <inni:repo>y1-community/y2linux-mirror</inni:repo>
+    <inni:tag_name>baseline-318</inni:tag_name>
+    <inni:name>Portable Flashing Package: Y2Linux 1.0 Beta 9.3.65</inni:name>
+    <inni:downloads>8</inni:downloads>
+    <inni:prerelease>false</inni:prerelease>
+    <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/bootimg.img.gz" title="bootimg.img.gz" length="7603635" type="application/gzip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/linux-6.18.56.tar.xz" title="linux-6.18.56.tar.xz" length="154807564" type="application/x-xz"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/manifest.json" title="manifest.json" length="4267" type="application/json"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/manifest.sig" title="manifest.sig" length="64" type="application/pgp-signature"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/recovery.img.gz" title="recovery.img.gz" length="7603666" type="application/gzip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/releases.json" title="releases.json" length="303" type="application/json"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/releases.sig" title="releases.sig" length="64" type="application/pgp-signature"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/rootfs.ext4.gz" title="rootfs.ext4.gz" length="57662022" type="application/gzip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/SHA256SUMS" title="SHA256SUMS" length="945" type="application/octet-stream"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/stats.txt" title="stats.txt" length="5721" type="text/plain; charset=utf-8"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/Y2Linux-1.0.0-beta.9.3.65-first-install-linux-arm64.zip" title="Y2Linux-1.0.0-beta.9.3.65-first-install-linux-arm64.zip" length="200223323" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/Y2Linux-1.0.0-beta.9.3.65-first-install-linux-legacy.zip" title="Y2Linux-1.0.0-beta.9.3.65-first-install-linux-legacy.zip" length="146890354" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/Y2Linux-1.0.0-beta.9.3.65-first-install-linux.zip" title="Y2Linux-1.0.0-beta.9.3.65-first-install-linux.zip" length="375320253" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/Y2Linux-1.0.0-beta.9.3.65-first-install-macos.zip" title="Y2Linux-1.0.0-beta.9.3.65-first-install-macos.zip" length="182892963" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/Y2Linux-1.0.0-beta.9.3.65-first-install-windows-legacy.zip" title="Y2Linux-1.0.0-beta.9.3.65-first-install-windows-legacy.zip" length="148476028" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/Y2Linux-1.0.0-beta.9.3.65-first-install-windows.zip" title="Y2Linux-1.0.0-beta.9.3.65-first-install-windows.zip" length="263382968" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/Y2Linux-1.0.0-beta.9.3.65-first-install.zip" title="Y2Linux-1.0.0-beta.9.3.65-first-install.zip" length="73687076" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/Y2Linux-1.0.0-beta.9.3.65-sources-buildroot-legal-info.tar" title="Y2Linux-1.0.0-beta.9.3.65-sources-buildroot-legal-info.tar" length="22947840" type="application/x-tar"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/Y2Linux-sources-third-party-8b306cd5181e.tar" title="Y2Linux-sources-third-party-8b306cd5181e.tar" length="381706240" type="application/x-tar"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/Y2Linux-sources-toolchain-f7cda4c7d213.tar" title="Y2Linux-sources-toolchain-f7cda4c7d213.tar" length="142807040" type="application/x-tar"/>
+    <content type="text">&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/guide.html?repo=schulzcode%2Fy2linux&amp;amp;tag=baseline-318#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+### Downloads
+
+**Y2 · Stock**
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=schulzcode%2Fy2linux&amp;amp;tag=baseline-318&amp;amp;asset=Y2Linux-1.0.0-beta.9.3.65-first-install.zip&amp;amp;platform=windows&amp;amp;mirror=y1-community%2Fy2linux-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-windows.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Windows for Y2 · Stock - x86-64 · portable package&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=schulzcode%2Fy2linux&amp;amp;tag=baseline-318&amp;amp;asset=Y2Linux-1.0.0-beta.9.3.65-first-install.zip&amp;amp;platform=windows-legacy&amp;amp;mirror=y1-community%2Fy2linux-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-windows-legacy.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Windows 7 for Y2 · Stock - XP/7/8.1 · SP Flash Tool guide&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=schulzcode%2Fy2linux&amp;amp;tag=baseline-318&amp;amp;asset=Y2Linux-1.0.0-beta.9.3.65-first-install.zip&amp;amp;platform=linux&amp;amp;mirror=y1-community%2Fy2linux-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-linux.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Linux for Y2 · Stock - x86-64 · portable package&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=schulzcode%2Fy2linux&amp;amp;tag=baseline-318&amp;amp;asset=Y2Linux-1.0.0-beta.9.3.65-first-install.zip&amp;amp;platform=linux-arm64&amp;amp;mirror=y1-community%2Fy2linux-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-linux-arm64.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Linux arm64 for Y2 · Stock - portable package&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=schulzcode%2Fy2linux&amp;amp;tag=baseline-318&amp;amp;asset=Y2Linux-1.0.0-beta.9.3.65-first-install.zip&amp;amp;platform=linux-legacy&amp;amp;mirror=y1-community%2Fy2linux-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-linux-legacy.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for 32-bit Linux for Y2 · Stock - pre-AppImage · SP Flash Tool&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=schulzcode%2Fy2linux&amp;amp;tag=baseline-318&amp;amp;asset=Y2Linux-1.0.0-beta.9.3.65-first-install.zip&amp;amp;platform=macos&amp;amp;mirror=y1-community%2Fy2linux-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-macos.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for macOS 12+ for Y2 · Stock - Intel + Apple silicon&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+---
+
+**Y2Linux 1.0 Beta 9.3.65**: four click-wheel skins, long titles that move instead of being cut, and covers that drift in skins.
+
+## What&#x27;s new
+- **Four skins after the click-wheel players from 2004 to 2009**, one look each: **Mono** (the grey screen, with a pixel font), **Colour** (the first colour screens), **Video** (the 2005 players) and a new **Classic**. Classic is the design **Monty Anderson** made in his fork [y2k](https://github.com/montyanderson/y2k). Thank you! Album pages show each song&#x27;s length, and Now Playing shows where the sound goes.
+- **Long titles move** (Y2Reborn #165, #125). In these four skins, a title, artist, album or highlighted menu entry that is too long now slides along to show the rest instead of ending in &quot;…&quot;.
+- **Covers that drift.** On Classic&#x27;s Home screen the cover pans slowly, as in a slideshow.
+- **For skin makers:** `scroll` for moving text, `pan` and `&quot;source&quot;: &quot;focused&quot;` for covers, `{row_duration}` for song lengths, and a seek screen (`scrub`: assign **Scrub Track** to a button, turn the wheel, press Select). Also a Storage Usage page (`storage_usage`). And a skin made for a newer Reborn now loads: names this version doesn&#x27;t know are left out with a warning instead of refusing the whole skin. See the [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md).
+
+## Known issues
+- A skin that uses the new parts is greyed out on a player older than 9.3.65; update first.
+- Moving text and a drifting cover redraw the screen while they move, like a spinning cover does. They stop when the screen goes dark.
+- A sleep-drain report from a version before 9.3.63 may be a false alarm; there is no need to send another one.
+- If music was paused long enough for Wi-Fi to switch off and you then start it again from the headphones with the screen off, turning the screen on can still cause one short Bluetooth dropout.
+- Bluetooth headphones switched on while the screen has been off for more than 10 minutes on battery (with nothing connected) connect once you turn the screen on.
+- A car radio that shows its own fixed PIN and can&#x27;t take one can&#x27;t pair yet.
+- In some films the sound runs slightly ahead of the picture over time, depending on the file (Y2Linux #145). If you see it, please share one such file on the issue.
+- Something wrong? Send an error report (Settings → System → Error Reports). **Restore Previous System** (Settings → System → About, tap Version seven times, then Diagnostics) takes you back to the version you had, with your data kept.
+
+More details in plain words: **[Beta 9.3.65 report](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-9.3.65.md)**.
+
+&lt;!-- github-only --&gt;
+
+## More known issues
+- In Big Type, Gilded Grove and Zune the large list font has no room left for Cyrillic; those rows use Reborn&#x27;s font for it.
+- In skins that put facts above the rows (Classic and its relatives), the Battery page leaves a gap between the charge and Battery Saver.
+
+## Already running Y2Linux
+Settings → System → Software Update → **Update Now**. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. (On Beta 9.2.8 and older: Settings → About &amp; Updates → Check for Updates → **Update Now**.)
+
+## Install with the Innioasis Updater (easiest)
+The community **Innioasis Updater CE** installs Y2Linux for you, on **Windows, macOS and Linux**. No SP Flash Tool needed.
+
+1. Download Innioasis Updater CE for your computer from [innioasis.app](https://innioasis.app/guide.html#download-updater) and open it.
+2. Choose **Y2**, then **Reborn (Y2Linux)** and the latest release.
+3. Click **Install / Restore**, switch the Y2 off and connect it when the updater asks. Wait until it confirms, then unplug.
+4. Connect the Y2 to the computer and **copy** `system.img` from the Innioasis Y2 firmware package v3.2.0 into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.
+
+Step-by-step guides for each computer: [Reborn (Y2Linux) install guide](https://innioasis.app/guides/reborn-y2linux-y2.html). The way back to stock is in the updater too: choose **Y2** and **Original Software**.
+
+## Install with SP Flash Tool
+You need SP Flash Tool v5.2032, a USB cable, **`Y2Linux-1.0.0-beta.9.3.65-first-install.zip`** below and the **Innioasis Y2 firmware package v3.2.0** from Innioasis (only this version works; it is also your way back to stock).
+
+1. Unpack both.
+2. SP Flash Tool → **Download Only** → load `MT6582_Android_scatter.txt` **from the Y2Linux zip**. Exactly BOOTIMG, RECOVERY, ANDROID and USRDATA are ticked.
+3. Click Download and connect the switched-off Y2; wait for the green tick.
+4. Unplug and press Power: the player sets up its Internal Storage (a few seconds), then Y2Linux and Reborn start, music works.
+5. Connect the Y2 to the computer and **copy** (don&#x27;t move) `system.img` from the Innioasis package into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.
+
+Full guide: [INSTALL](https://github.com/SchulzCode/Y2Linux/blob/main/docs/INSTALL.md) · How updates work: [Recovery and updates](https://github.com/SchulzCode/Y2Linux/blob/main/docs/RECOVERY-AND-UPDATES.md) · Storage: [Storage](https://github.com/SchulzCode/Y2Linux/blob/main/docs/STORAGE.md) · [Videos](https://github.com/SchulzCode/Y2Linux/blob/main/docs/VIDEO.md) · [FM radio](https://github.com/SchulzCode/Y2Linux/blob/main/docs/FM-RADIO.md) · [Wi-Fi Share](https://github.com/SchulzCode/Y2Linux/blob/main/docs/WIFI-SHARE.md) · [Buttons](https://github.com/SchulzCode/Y2Linux/blob/main/docs/BUTTONS.md) · [Audiobooks](https://github.com/SchulzCode/Y2Linux/blob/main/docs/AUDIOBOOKS.md) · Headphone settings: [Headphone output](https://github.com/SchulzCode/Y2Linux/blob/main/docs/HEADPHONE-OUTPUT.md) · [Last.fm](https://github.com/SchulzCode/Y2Linux/blob/main/docs/LASTFM.md) · [Error reports](https://github.com/SchulzCode/Y2Linux/blob/main/docs/ERROR-REPORTS.md) · Skins: [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md)
+
+## How it was tested
+The platform gate, the Reborn tests and the release image tests passed. New tests cover moving text (it stays inside its box; a line that fits stays still), the drifting cover, the cover following the highlight, the seek screen, and a skin with unknown names loading with warnings. The release is installed on the developer&#x27;s player. All 22 skins load with no problems. Long titles move and are cut cleanly at their box, and Classic&#x27;s Home cover drifts. The seek screen wasn&#x27;t tried on a player.
+
+## Files
+- `Y2Linux-1.0.0-beta.9.3.65-first-install.zip`: images, scatter files and checksums for SP Flash Tool. The data image has no SSH key (developers: `tools/production/first_owner.py`).
+- `manifest.json`, `manifest.sig`, `rootfs.ext4.gz`, `bootimg.img.gz`, `recovery.img.gz`: the signed over-the-air update (Ed25519 key `platform-v1-release-20261015`, sequence 22300).
+- `releases.json`, `releases.sig`: the signed list of releases players read (which release to install, from which tag, and any release that was withdrawn).
+- `Y2Linux-1.0.0-beta.9.3.65-sources-buildroot-legal-info.tar` (licences, manifests, this project&#x27;s packages) and the third-party, toolchain and Linux sources linked below: corresponding sources. Our own code: Y2Linux and Y2Reborn at tag `baseline-318`. The video chip is driven by this project&#x27;s own driver; no MediaTek video code is on the player. The speaker amplifier driver is Chris Hendrickson&#x27;s GPL-2.0 AW87559 driver. The headphone profiles are AutoEq results (MIT, Jaakko Pasanen); their licence ships with them. The emoji and symbol fonts are Noto fonts under the SIL Open Font License 1.1.
+- `SHA256SUMS` for the attached files.
+
+&lt;!-- /github-only --&gt;
+
+&lt;!-- portable-mirror:{&quot;assets&quot;:[{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2Linux-1.0.0-beta.9.3.65-first-install-windows.zip&quot;,&quot;platform&quot;:&quot;windows&quot;,&quot;sha256&quot;:&quot;d9bf71a6324b56b38db4dff48025124c13a182cfe98ca56f86c8194b1e66d0cc&quot;,&quot;size&quot;:263382968,&quot;source_asset&quot;:&quot;Y2Linux-1.0.0-beta.9.3.65-first-install.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2Linux-1.0.0-beta.9.3.65-first-install-windows-legacy.zip&quot;,&quot;platform&quot;:&quot;windows-legacy&quot;,&quot;sha256&quot;:&quot;a2402e8dcddc9e87453cba8fa746a11e1a61da4c3379b23b7c8cca64a526dd84&quot;,&quot;size&quot;:148476028,&quot;source_asset&quot;:&quot;Y2Linux-1.0.0-beta.9.3.65-first-install.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2Linux-1.0.0-beta.9.3.65-first-install-linux.zip&quot;,&quot;platform&quot;:&quot;linux&quot;,&quot;sha256&quot;:&quot;25752f225a4b100450492cfa652b4ead0299ddd9b6456c61678bdd8c2a6e8eb4&quot;,&quot;size&quot;:375320253,&quot;source_asset&quot;:&quot;Y2Linux-1.0.0-beta.9.3.65-first-install.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2Linux-1.0.0-beta.9.3.65-first-install-linux-arm64.zip&quot;,&quot;platform&quot;:&quot;linux-arm64&quot;,&quot;sha256&quot;:&quot;d2da351a1c58a0fb52da8bca0fe3c45bbf70d541332a7e2afd447942b617f8f0&quot;,&quot;size&quot;:200223323,&quot;source_asset&quot;:&quot;Y2Linux-1.0.0-beta.9.3.65-first-install.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2Linux-1.0.0-beta.9.3.65-first-install-linux-legacy.zip&quot;,&quot;platform&quot;:&quot;linux-legacy&quot;,&quot;sha256&quot;:&quot;397c4a59037364c789ed067def7c99a16be638aaef0c084079ccf38d97a31bdf&quot;,&quot;size&quot;:146890354,&quot;source_asset&quot;:&quot;Y2Linux-1.0.0-beta.9.3.65-first-install.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2Linux-1.0.0-beta.9.3.65-first-install-macos.zip&quot;,&quot;platform&quot;:&quot;macos&quot;,&quot;sha256&quot;:&quot;6ac2323de628079980c3e98833607f801967243498b2a26ccb62d0aed725ac95&quot;,&quot;size&quot;:182892963,&quot;source_asset&quot;:&quot;Y2Linux-1.0.0-beta.9.3.65-first-install.zip&quot;,&quot;type&quot;:&quot;Stock&quot;}],&quot;built_at&quot;:&quot;2026-12-11T00:42:46Z&quot;,&quot;button_assets&quot;:[{&quot;name&quot;:&quot;release-button-updater.svg&quot;,&quot;size&quot;:1540},{&quot;name&quot;:&quot;release-button-windows.svg&quot;,&quot;size&quot;:1522},{&quot;name&quot;:&quot;release-button-windows-legacy.svg&quot;,&quot;size&quot;:1536},{&quot;name&quot;:&quot;release-button-linux.svg&quot;,&quot;size&quot;:1518},{&quot;name&quot;:&quot;release-button-linux-arm64.svg&quot;,&quot;size&quot;:1510},{&quot;name&quot;:&quot;release-button-linux-legacy.svg&quot;,&quot;size&quot;:1538},{&quot;name&quot;:&quot;release-button-macos.svg&quot;,&quot;size&quot;:1516}],&quot;failures&quot;:[],&quot;fingerprint&quot;:&quot;674f1866246bcefcffb369bba5037a2a6e908b2797579a1f2f3681cc27302f89&quot;,&quot;original_asset_sizes&quot;:{&quot;SHA256SUMS&quot;:945,&quot;Y2Linux-1.0.0-beta.9.3.65-first-install.zip&quot;:73687076,&quot;Y2Linux-1.0.0-beta.9.3.65-sources-buildroot-legal-info.tar&quot;:22947840,&quot;Y2Linux-sources-third-party-8b306cd5181e.tar&quot;:381706240,&quot;Y2Linux-sources-toolchain-f7cda4c7d213.tar&quot;:142807040,&quot;bootimg.img.gz&quot;:7603635,&quot;linux-6.18.56.tar.xz&quot;:154807564,&quot;manifest.json&quot;:4267,&quot;manifest.sig&quot;:64,&quot;recovery.img.gz&quot;:7603666,&quot;releases.json&quot;:303,&quot;releases.sig&quot;:64,&quot;rootfs.ext4.gz&quot;:57662022},&quot;original_assets&quot;:[&quot;bootimg.img.gz&quot;,&quot;linux-6.18.56.tar.xz&quot;,&quot;manifest.json&quot;,&quot;manifest.sig&quot;,&quot;recovery.img.gz&quot;,&quot;releases.json&quot;,&quot;releases.sig&quot;,&quot;rootfs.ext4.gz&quot;,&quot;SHA256SUMS&quot;,&quot;Y2Linux-1.0.0-beta.9.3.65-first-install.zip&quot;,&quot;Y2Linux-1.0.0-beta.9.3.65-sources-buildroot-legal-info.tar&quot;,&quot;Y2Linux-sources-third-party-8b306cd5181e.tar&quot;,&quot;Y2Linux-sources-toolchain-f7cda4c7d213.tar&quot;],&quot;platforms&quot;:{&quot;linux&quot;:&quot;080c28b6b1a5dcf9f484b1acac75fac75535b03a28dfa82e43c9bcfc8c99c035&quot;,&quot;linux-arm64&quot;:&quot;3de1ea84ba48239bc3f204691f1584c76e7d7310a69bca3bf47b06dba937a2c5&quot;,&quot;linux-legacy&quot;:&quot;3f918a628d64abaf2493f449c66f4d4aebc42c2a3a18b2357e7d2b0f1cd63320&quot;,&quot;macos&quot;:&quot;c295154c04339d2be74d14d3e7bc2d1798c6ab460c9540a64b37ef273af7fb36&quot;,&quot;windows&quot;:&quot;eb22b6d3bfdc2c7681c3e5660e71b9ed4ad235e9b330ea46c00d7eb88106ae36&quot;,&quot;windows-legacy&quot;:&quot;27004d64debfb9a83bba5de895d25e5ef155b41f8363a7aa03da9b4a3abf1c0f&quot;},&quot;skipped&quot;:[],&quot;source_fingerprint&quot;:&quot;e0bc0cd832d667f69551a8723178928166220c91ab21bb31739ec54885022995&quot;,&quot;stats&quot;:{&quot;baseline&quot;:{},&quot;generated_at&quot;:&quot;2026-12-11T00:42:46Z&quot;,&quot;retired&quot;:{}},&quot;updater&quot;:{&quot;linux&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable.zip&quot;,&quot;size&quot;:304397377,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-arm64&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable-arm64.zip&quot;,&quot;size&quot;:128413832,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-legacy&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;flash_tool_linux.zip&quot;,&quot;size&quot;:73234593,&quot;tag&quot;:&quot;flash_tool&quot;},&quot;macos&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;Innioasis.Updater.for.Mac.dmg&quot;,&quot;size&quot;:109258325,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Windows-Portable.zip&quot;,&quot;size&quot;:189956744,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows-legacy&quot;:{&quot;driver&quot;:{&quot;digest&quot;:&quot;sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98&quot;,&quot;id&quot;:735816514,&quot;name&quot;:&quot;1.Install.Driver.First.and.Reboot.PC.exe&quot;,&quot;repo&quot;:&quot;y1-community/innioasis-updater&quot;,&quot;size&quot;:9534578,&quot;tag&quot;:&quot;flash_tool&quot;,&quot;updated_at&quot;:&quot;2026-11-11T14:32:21Z&quot;,&quot;url&quot;:&quot;https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe&quot;},&quot;name&quot;:&quot;flash_tool_windows.zip&quot;,&quot;size&quot;:65386356,&quot;tag&quot;:&quot;flash_tool&quot;}},&quot;v&quot;:17} --&gt;
+</content>
+  </entry>
+  <entry>
     <id>tag:innioasis.app,2026:y1-community/y2linux-mirror/baseline-317</id>
     <updated>2026-12-10T07:42:35Z</updated>
     <published>2026-12-10T07:42:35Z</published>
@@ -27485,7 +27827,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=Q5&gt;
     <inni:repo>y1-community/y2linux-mirror</inni:repo>
     <inni:tag_name>baseline-317</inni:tag_name>
     <inni:name>Portable Flashing Package: Y2Linux 1.0 Beta 9.3.64</inni:name>
-    <inni:downloads>10</inni:downloads>
+    <inni:downloads>11</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-317/bootimg.img.gz" title="bootimg.img.gz" length="7604357" type="application/gzip"/>
     <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-317/linux-6.18.56.tar.xz" title="linux-6.18.56.tar.xz" length="154807564" type="application/x-xz"/>
@@ -27496,7 +27838,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=Q5&gt;
     <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-317/releases.sig" title="releases.sig" length="64" type="application/pgp-signature"/>
     <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-317/rootfs.ext4.gz" title="rootfs.ext4.gz" length="57331409" type="application/gzip"/>
     <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-317/SHA256SUMS" title="SHA256SUMS" length="945" type="application/octet-stream"/>
-    <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-317/stats.txt" title="stats.txt" length="5724" type="text/plain; charset=utf-8"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-317/stats.txt" title="stats.txt" length="5727" type="text/plain; charset=utf-8"/>
     <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-317/Y2Linux-1.0.0-beta.9.3.64-first-install-linux-arm64.zip" title="Y2Linux-1.0.0-beta.9.3.64-first-install-linux-arm64.zip" length="199882699" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-317/Y2Linux-1.0.0-beta.9.3.64-first-install-linux-legacy.zip" title="Y2Linux-1.0.0-beta.9.3.64-first-install-linux-legacy.zip" length="146549732" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-317/Y2Linux-1.0.0-beta.9.3.64-first-install-linux.zip" title="Y2Linux-1.0.0-beta.9.3.64-first-install-linux.zip" length="374979629" type="application/zip"/>
@@ -28195,7 +28537,7 @@ The platform gate and the release image tests passed; a new scan test with a `.T
     <inni:repo>y1-community/y2linux-mirror</inni:repo>
     <inni:tag_name>baseline-307</inni:tag_name>
     <inni:name>Portable Flashing Package: Y2Linux 1.0 Beta 9.3.54</inni:name>
-    <inni:downloads>19</inni:downloads>
+    <inni:downloads>20</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-307/bootimg.img.gz" title="bootimg.img.gz" length="7603854" type="application/gzip"/>
     <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-307/linux-6.18.56.tar.xz" title="linux-6.18.56.tar.xz" length="154807564" type="application/x-xz"/>
@@ -30167,7 +30509,7 @@ Beta software: use at your own risk. Not affiliated with Innioasis, MediaTek, Aw
     <inni:repo>y1-community/y2linux-mirror</inni:repo>
     <inni:tag_name>baseline-269</inni:tag_name>
     <inni:name>Portable Flashing Package: Y2Linux 1.0 Beta 9.3.36</inni:name>
-    <inni:downloads>11</inni:downloads>
+    <inni:downloads>14</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-269/bootimg.img.gz" title="bootimg.img.gz" length="7557474" type="application/gzip"/>
     <link rel="enclosure" href="https://github.com/y1-community/y2linux-mirror/releases/download/baseline-269/manifest.json" title="manifest.json" length="4246" type="application/json"/>
@@ -55590,7 +55932,7 @@ Full changelog: https://github.com/ClassyPlayer/Classy/compare/20261122-beta...2
     <inni:repo>y1-community/classy-mirror</inni:repo>
     <inni:tag_name>20261122-beta</inni:tag_name>
     <inni:name>Portable Flashing Package: Classy 20261122 (beta)</inni:name>
-    <inni:downloads>48</inni:downloads>
+    <inni:downloads>50</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/y1-community/classy-mirror/releases/download/20261122-beta/Classy-20261122-beta-y1.apk" title="Classy-20261122-beta-y1.apk" length="25542699" type="application/vnd.android.package-archive"/>
     <link rel="enclosure" href="https://github.com/y1-community/classy-mirror/releases/download/20261122-beta/Classy-20261122-beta.apk" title="Classy-20261122-beta.apk" length="25536554" type="application/vnd.android.package-archive"/>
@@ -59396,7 +59738,7 @@ Thank you to everyone who submitted issues, tested builds, provided diagnostics,
     <inni:repo>y1-community/better-y-mirror</inni:repo>
     <inni:tag_name>v1.2.1</inni:tag_name>
     <inni:name>Portable Flashing Package: Version v1.2.1</inni:name>
-    <inni:downloads>32</inni:downloads>
+    <inni:downloads>33</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/better-Y_3.1.2_v1.2.1.apk" title="better-Y_3.1.2_v1.2.1.apk" length="59897592" type="application/vnd.android.package-archive"/>
     <link rel="enclosure" href="https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom-linux-arm64.zip" title="rom-linux-arm64.zip" length="307564884" type="application/zip"/>
@@ -59413,7 +59755,7 @@ Thank you to everyone who submitted issues, tested builds, provided diagnostics,
     <link rel="enclosure" href="https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom_type_b-windows-legacy.zip" title="rom_type_b-windows-legacy.zip" length="255837184" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom_type_b-windows.zip" title="rom_type_b-windows.zip" length="370744194" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom_type_b.zip" title="rom_type_b.zip" length="180938879" type="application/zip"/>
-    <link rel="enclosure" href="https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/stats.txt" title="stats.txt" length="5885" type="text/plain; charset=utf-8"/>
+    <link rel="enclosure" href="https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/stats.txt" title="stats.txt" length="5888" type="text/plain; charset=utf-8"/>
     <content type="text">&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=Leska1337%2Fbetter-Y&amp;amp;tag=v1.2.1#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/better-y-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;
@@ -60368,7 +60710,7 @@ Connect your Y2 and wait for install to finish.
     <link rel="enclosure" href="https://github.com/y1-community/y1-linux-rom-mirror/releases/download/0.0.1/rom-windows-legacy.zip" title="rom-windows-legacy.zip" length="331133872" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/y1-community/y1-linux-rom-mirror/releases/download/0.0.1/rom-windows.zip" title="rom-windows.zip" length="446040842" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/y1-community/y1-linux-rom-mirror/releases/download/0.0.1/rom.zip" title="rom.zip" length="269864762" type="application/zip"/>
-    <link rel="enclosure" href="https://github.com/y1-community/y1-linux-rom-mirror/releases/download/0.0.1/stats.txt" title="stats.txt" length="3856" type="text/plain; charset=utf-8"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y1-linux-rom-mirror/releases/download/0.0.1/stats.txt" title="stats.txt" length="3858" type="text/plain; charset=utf-8"/>
     <content type="text">&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=y1-community%2Fy1-linux-rom&amp;amp;tag=0.0.1#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/y1-linux-rom-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;
@@ -60411,7 +60753,7 @@ Credit to @palutenfan123 for building this.
     <inni:repo>y1-community/updater-ce-neo</inni:repo>
     <inni:tag_name>2.5.6.5</inni:tag_name>
     <inni:name>Updater CE 2.5.6.5</inni:name>
-    <inni:downloads>686</inni:downloads>
+    <inni:downloads>707</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/installer.exe" title="installer.exe" length="98323238" type="application/x-msdownload"/>
     <link rel="enclosure" href="https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/Innioasis.Updater.for.Mac.dmg" title="Innioasis.Updater.for.Mac.dmg" length="109258325" type="application/octet-stream"/>
@@ -60939,7 +61281,7 @@ curl -fsSL https://innioasis.app/run_linux.sh | bash
     <inni:repo>y1-community/Innioasis-Updater</inni:repo>
     <inni:tag_name>flash_tool</inni:tag_name>
     <inni:name>flash_tool</inni:name>
-    <inni:downloads>1334</inni:downloads>
+    <inni:downloads>1349</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe" title="1.Install.Driver.First.and.Reboot.PC.exe" length="9534578" type="application/octet-stream"/>
     <link rel="enclosure" href="https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/flash_tool_linux.zip" title="flash_tool_linux.zip" length="73234593" type="application/zip"/>
