@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Y2Linux 1.0 Beta 9.3.66: the player sleeps after starting on an Apple or "fast" phone charger - Innioasis Updater</title>
+  <meta name="description" content="Y2Linux 1.0 Beta 9.3.66: the player sleeps after starting on an Apple or "fast" phone charger Release 1.0.0-beta.9.3.66 , Y2Reborn 1.0.0-beta.9.3.66 , kernel 6.18.56-y2li">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.66.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Y2Linux 1.0 Beta 9.3.66: the player sleeps after starting on an Apple or "fast" phone charger - Innioasis Updater">
+  <meta property="og:description" content="Y2Linux 1.0 Beta 9.3.66: the player sleeps after starting on an Apple or "fast" phone charger Release 1.0.0-beta.9.3.66 , Y2Reborn 1.0.0-beta.9.3.66 , kernel 6.18.56-y2li">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.66.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Y2Linux 1.0 Beta 9.3.66: the player sleeps after starting on an Apple or "fast" phone charger - Innioasis Updater">
+  <meta name="twitter:description" content="Y2Linux 1.0 Beta 9.3.66: the player sleeps after starting on an Apple or "fast" phone charger Release 1.0.0-beta.9.3.66 , Y2Reborn 1.0.0-beta.9.3.66 , kernel 6.18.56-y2li">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.66.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.66.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Y2Linux 1.0 Beta 9.3.66: the player sleeps after starting on an Apple or &quot;fast&quot; phone charger</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="y2linux-10-beta-9366-the-player-sleeps-after-starting-on-an-apple-or-fast-phone-charger">Y2Linux 1.0 Beta 9.3.66: the player sleeps after starting on an Apple or &quot;fast&quot; phone charger</h1>
+<p>Release <code>1.0.0-beta.9.3.66</code>, Y2Reborn <code>1.0.0-beta.9.3.66</code>, kernel <code>6.18.56-y2linux-1.0.0-beta.9.3.66</code>, update sequence 22400, root <code>2026.08-platform-v1.342</code>. GitHub release <code>baseline-319</code> (build 319). Previous release: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.65.md">Beta 9.3.65</a>.</p>
+<p>This report is written for people who use the player. A short technical appendix is at the end.</p>
+<h2 id="in-one-paragraph">In one paragraph</h2>
+<p>Some players lost half their battery or more overnight while &quot;asleep&quot; (Y2Linux #169, #179). They never really slept: every time, the processor refused to go to sleep and the player stayed awake in the dark, at about 60–70 mA instead of 1–3 mA. It happened only when the player had been <strong>started while on certain chargers</strong>: Apple chargers and many &quot;fast&quot; phone chargers. That&#x27;s also why it often came right after an update, which restarts the player while it charges. When the Y2 starts, the original MediaTek start-up code checks the USB connector for a serial cable used in the factory. These chargers look like one to it, so it connects the processor&#x27;s serial port to the USB socket. Y2Linux undid only part of that, and the serial port then never agreed to sleep. Y2Linux now undoes all of it when it starts.</p>
+<h2 id="what-the-error-reports-showed">What the error reports showed</h2>
+<ul><li>On the player in #179 and #169, all seven starts that never slept were made on a charger of this kind, and every<p>start on battery slept normally.</p></li><li>Across all 656 error reports: of the starts on an Apple charger, 2 of 3 never slept. On &quot;nonstandard&quot; chargers it<p>was 4 of 14. On ordinary wall chargers (0 of 87), computer USB ports (0 of 31) and battery (1 of 509, another cause) it practically never happened.</p></li><li>Every start that never slept for this reason had inherited the same USB settings from the start-up code. That&#x27;s<p>the mode for a factory serial cable.</p></li><li>Beta 9.3.50&#x27;s change (waiting longer for the serial port&#x27;s answer) did not help, and now we know why: the answer<p>never came at all.</p></li></ul>
+<h2 id="how-it-was-tested">How it was tested</h2>
+<ul><li>The platform gate, the Reborn tests and the 589 release image tests passed. New tests check that the switch is<p>undone in full and that normal starts are left untouched.</p></li><li>On the developer&#x27;s player, with this release, the one setting the start-up code makes was set by hand: 3 of 3<p>sleeps were refused, with the same log lines as in the reports. With the setting cleared again, the player slept right away (278 s in the hardware sleep state, same start).</p></li><li>Not tested on a device: a real start on one of these chargers. Starting on one doesn&#x27;t always trigger the mode<p>(2 of 3 and 4 of 14 above). Error reports now show whether a start began in this mode and what was undone.</p></li></ul>
+<h2 id="updating">Updating</h2>
+<p>Settings → System → Software Update → <strong>Update Now</strong>. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. <strong>Restore Previous System</strong> (Settings → System → About, tap Version seven times, then Diagnostics) goes back to the version you had.</p>
+<h2 id="known-issues">Known issues</h2>
+<ul><li>Everything listed for <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.65.md%23known-issues&amp;anchor=known-issues">Beta 9.3.65</a> still applies.</li></ul>
+<h2 id="technical-appendix">Technical appendix</h2>
+<ul><li>F47, Y2Linux <code>eafe44a1</code>: the stock preloader (<code>fm-preloader.elf</code> 0x20b024, &quot;Prolific/FTDI UART cable inserted!&quot;,<p>&quot;Switch to UART Mode&quot;) sets USB PHY 0x6b |= 0x5c, 0x6e |= 0x07, 0x22 |= 0x02, 0x68 |= 0x08, 0x6a |= 0x04 and UART0 (0x11002000) + 0x90 = 1. <code>kernel/usb/recover.h</code> cleared only 0x6b bit 2 and 0x6e bit 0, so the SPM&#x27;s UART clock-off ACK (R13 bit 20) never came and every suspend and DORMANT entry of that boot was refused (<code>UART_BUSY</code>). New <code>kernel/usb/uart-switch.h</code> runs in <code>y2_collect_usb</code> before <code>y2_usb_recover</code>: UART0 + 0x90 = 0, then the PHY UART-mode bits cleared when 0x6b has 0x5c. Record: <code>/sys/devices/platform/11200000.usb/uart_switch</code> (<code>inherited_select</code>, <code>phy_6b</code>, <code>phy_6e</code>, <code>result</code>; writing 1/0 sets UART0 + 0x90 for reproduction), now in error reports. The SPM UART-busy dump prints <code>usb_select=</code>. <code>tools/reports/summary.py</code> names boots that started in UART-over-USB mode from <code>initial_1121086b</code>.</p></li><li>Evidence: report 140174a6 (fae53a8f, 9.3.62): 0 of 10 suspends, idle UART ACK 0 of 73, dark idle ≈63 mA,<p><code>initial_1121086b=5e</code>. Fleet: PHY 0x6b=0x5e at boot on 5 of 5 boots that never slept (installs fae53a8f, 97584135, 4c912279), 0x02 on 314 of 316 that slept.</p></li><li>Device check (developer&#x27;s player, build 319): <code>uart_switch</code> = 1 → <code>suspend_uart_busy</code> 3, <code>usb_select=0x1</code>,<p><code>lsr=0xe1</code>; <code>uart_switch</code> = 0 → <code>suspend result=0 resumes=1</code>, ticks32k 9 121 252.</p></li><li>Images built from Linux <code>838334ce</code>, Reborn <code>b35455b</code>.</li></ul></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

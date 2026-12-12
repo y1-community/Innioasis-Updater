@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Y2Linux 1.0 Beta 9.3.67: Wi-Fi and Bluetooth setup and long USB copies - Innioasis Updater</title>
+  <meta name="description" content="Y2Linux 1.0 Beta 9.3.67: Wi-Fi and Bluetooth setup and long USB copies Release 1.0.0-beta.9.3.67 , Y2Reborn 1.0.0-beta.9.3.67 , kernel 6.18.56-y2linux-1.0.0-beta.9.3.67 ,">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.67.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Y2Linux 1.0 Beta 9.3.67: Wi-Fi and Bluetooth setup and long USB copies - Innioasis Updater">
+  <meta property="og:description" content="Y2Linux 1.0 Beta 9.3.67: Wi-Fi and Bluetooth setup and long USB copies Release 1.0.0-beta.9.3.67 , Y2Reborn 1.0.0-beta.9.3.67 , kernel 6.18.56-y2linux-1.0.0-beta.9.3.67 ,">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.67.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Y2Linux 1.0 Beta 9.3.67: Wi-Fi and Bluetooth setup and long USB copies - Innioasis Updater">
+  <meta name="twitter:description" content="Y2Linux 1.0 Beta 9.3.67: Wi-Fi and Bluetooth setup and long USB copies Release 1.0.0-beta.9.3.67 , Y2Reborn 1.0.0-beta.9.3.67 , kernel 6.18.56-y2linux-1.0.0-beta.9.3.67 ,">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.67.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.67.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Y2Linux 1.0 Beta 9.3.67: Wi-Fi and Bluetooth setup and long USB copies</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="y2linux-10-beta-9367-wi-fi-and-bluetooth-setup-and-long-usb-copies">Y2Linux 1.0 Beta 9.3.67: Wi-Fi and Bluetooth setup and long USB copies</h1>
+<p>Release <code>1.0.0-beta.9.3.67</code>, Y2Reborn <code>1.0.0-beta.9.3.67</code>, kernel <code>6.18.56-y2linux-1.0.0-beta.9.3.67</code>, update sequence 22500, root <code>2026.08-platform-v1.343</code>. GitHub release <code>baseline-320</code> (build 320). Previous release: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.66.md">Beta 9.3.66</a>.</p>
+<p>This report is written for people who use the player. A short technical appendix is at the end.</p>
+<h2 id="in-short">In short</h2>
+<ul><li><strong>system.img was ignored</strong> (Y2Linux #180). On a new install the player&#x27;s clock starts at the date the release<p>was built, because it can&#x27;t get the time from the internet without Wi-Fi. A <code>system.img</code> copied later carries the computer&#x27;s date, so it looked like it came from the future. The player then thought the copy was still being written and waited forever. It now takes the copy as soon as it stops changing, whatever its date.</p></li><li><strong>Wi-Fi and Bluetooth stayed off on some new players</strong> (Y2Reborn #286). A Y2 from a recent batch has factory data<p>in a storage area that was empty on every earlier player. Y2Linux didn&#x27;t know that data and refused to start the radios rather than guess. Now they start with the same standard settings every other player uses. The factory data is left exactly as it is (Y2Linux only ever reads it), and its layout is noted in the log so it can be understood later.</p></li><li><strong>Long USB copies broke off</strong> (Y2Linux #117). During a big copy the player sometimes dropped the connection and the<p>computer lost the drive. For each copy the player needs a 64 KB piece of free memory in one block. When the memory was full of recently copied files, there was briefly none, and the copy program gave up. It now waits a moment and tries again. Nothing from the computer is lost by waiting.</p></li></ul>
+<h2 id="how-it-was-tested">How it was tested</h2>
+<ul><li>The platform gate, the Reborn tests and the 589 release image tests passed. New tests: a copy dated 33 hours ahead<p>is taken on the second look; a filled factory area starts the radios, stays unchanged, and only its layout is logged.</p></li><li>On the developer&#x27;s player, with this release:<ul><li>a stock <code>system.img</code> dated 33 hours ahead of the player&#x27;s clock, put in the Firmware folder, was judged and<p>removed on the second look.</p></li><li>a 518 MB copy over USB (MTP) from Linux finished in 25 s.</li><li>Wi-Fi and Bluetooth started as before.</li></ul></li><li>Not tested on a device: the moment the memory runs out during a copy (it can&#x27;t be caused on demand), and a player<p>with filled factory data (the developer&#x27;s player doesn&#x27;t have it).</p></li></ul>
+<h2 id="updating">Updating</h2>
+<p>Settings → System → Software Update → <strong>Update Now</strong>. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. <strong>Restore Previous System</strong> (Settings → System → About, tap Version seven times, then Diagnostics) goes back to the version you had.</p>
+<p>A player without Wi-Fi yet can&#x27;t update over the air: install this release with the Innioasis Updater CE or SP Flash Tool, then copy <code>system.img</code> again.</p>
+<h2 id="known-issues">Known issues</h2>
+<ul><li>Everything listed for <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.65.md%23known-issues&amp;anchor=known-issues">Beta 9.3.65</a> still applies.</li><li>A player with filled factory data runs its radios on standard settings, not its own factory calibration, until<p>that format is decoded.</p></li></ul>
+<h2 id="technical-appendix">Technical appendix</h2>
+<ul><li>#180, Linux <code>aed2c98f</code>: <code>radiofw/copy.rs</code> <code>seen()</code> counted <code>now - mtime &lt; 5 s</code> as arriving, which is always true<p>for an mtime ahead of the clock (clock <code>build_floor</code>, copy dated by the computer). Arriving is now <code>0 ≤ age &lt; 5 s</code>; the unchanged <code>[size, mtime]</code> between two passes still gates the scan. Evidence: reports 425a8884/10aea8be (9.3.64): <code>radio-firmware.json</code> <code>Missing</code> with <code>seen</code> = 859 832 320 bytes at 2026-12-11 07:53 UTC, clock 2026-12-09 22:40 (<code>build_floor</code>). Test: <code>a_copy_dated_ahead_of_the_player_clock_is_taken_on_the_second_pass</code>.</p></li><li>#117, Linux <code>23c62e9f</code>, <code>buildroot/package/y2-mtp/0008-y2-mtp-wait-for-memory.patch</code>: FunctionFS <code>ffs_epfile_io</code><p>allocates the read bounce buffer (<code>slot_size</code>, 64 KiB, order 4) before <code>usb_ep_queue</code>, so <code>-ENOMEM</code> consumes nothing. <code>y2_rx</code> retries the same size every 20 ms for up to 15 s instead of setting <code>failed</code>; a shorter read would end a known-size SendObject (<code>length &lt; capacity</code>). Evidence: <code>y2_rx: page allocation failure: order:4</code> then <code>gadget_unbound</code> on 552e2b34 (9.3.65); the failure appears on 6 installs, 9.3.30–9.3.65 (0e2c6817 on 9.3.30).</p></li><li>Y2Reborn #286, Linux <code>e1d8fb6c</code>: <code>tools/connectivity/factory.c</code> no longer fails on a nonempty NVRAM backup. It<p>uses <code>WIFI.defaults</code>/<code>BT.defaults</code>, writes <code>factory_backup=unknown_unused</code> to the provider status and logs <code>NVRAM backup not empty and not decoded</code> with runs of nonzero 512-byte sectors and a run&#x27;s first four bytes only when they are <code>[A-Za-z0-9_]</code>. Evidence: report c60854cd (7be2f864, 9.3.65): `nonempty/unknown factory backup: records must be mapped first`, radio core never activated.</p></li><li>Images built from Linux <code>f95ab003</code>, Reborn <code>f50be32</code>.</li></ul></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+
