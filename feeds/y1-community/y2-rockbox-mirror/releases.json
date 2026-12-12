@@ -167,15 +167,15 @@
         "url": "https://api.github.com/repos/y1-community/y2-rockbox-mirror/releases/assets/706116543"
       },
       {
-        "id": 866221871,
+        "id": 869320709,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.5-beta/stats.txt",
         "size": 5053,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-11T16:30:32Z",
-        "updated_at": "2026-12-11T16:30:32Z",
-        "url": "https://api.github.com/repos/y1-community/y2-rockbox-mirror/releases/assets/866221871"
+        "created_at": "2026-12-12T08:49:27Z",
+        "updated_at": "2026-12-12T08:49:27Z",
+        "url": "https://api.github.com/repos/y1-community/y2-rockbox-mirror/releases/assets/869320709"
       },
       {
         "id": 706114042,
@@ -358,22 +358,22 @@
         "url": "https://api.github.com/repos/y1-community/y2-rockbox-mirror/releases/assets/706230074"
       },
       {
-        "id": 866221684,
+        "id": 869320617,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/stats.txt",
         "size": 7770,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-11T16:30:30Z",
-        "updated_at": "2026-12-11T16:30:30Z",
-        "url": "https://api.github.com/repos/y1-community/y2-rockbox-mirror/releases/assets/866221684"
+        "created_at": "2026-12-12T08:49:25Z",
+        "updated_at": "2026-12-12T08:49:25Z",
+        "url": "https://api.github.com/repos/y1-community/y2-rockbox-mirror/releases/assets/869320617"
       },
       {
         "id": 706230077,
         "name": "UPDATE-ONLY-MANIFEST.json",
         "browser_download_url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/UPDATE-ONLY-MANIFEST.json",
         "size": 1304,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/json",
         "created_at": "2026-11-03T16:12:19Z",
         "updated_at": "2026-11-03T16:12:19Z",
@@ -742,7 +742,7 @@
         "name": "rom_y2-linux.zip",
         "browser_download_url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.1.0-beta/rom_y2-linux.zip",
         "size": 663730755,
-        "download_count": 4,
+        "download_count": 5,
         "content_type": "application/zip",
         "created_at": "2026-11-24T21:34:55Z",
         "updated_at": "2026-11-24T21:35:33Z",
@@ -804,15 +804,15 @@
         "url": "https://api.github.com/repos/y1-community/y2-rockbox-mirror/releases/assets/706215317"
       },
       {
-        "id": 866221536,
+        "id": 869320512,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.1.0-beta/stats.txt",
         "size": 6947,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-11T16:30:27Z",
-        "updated_at": "2026-12-11T16:30:28Z",
-        "url": "https://api.github.com/repos/y1-community/y2-rockbox-mirror/releases/assets/866221536"
+        "created_at": "2026-12-12T08:49:22Z",
+        "updated_at": "2026-12-12T08:49:23Z",
+        "url": "https://api.github.com/repos/y1-community/y2-rockbox-mirror/releases/assets/869320512"
       },
       {
         "id": 706215320,
@@ -863,7 +863,7 @@
         "name": "Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-linux.zip",
         "browser_download_url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.1.0-beta/Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-linux.zip",
         "size": 663730755,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-11-24T21:34:56Z",
         "updated_at": "2026-11-24T21:35:28Z",
@@ -915,7 +915,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 62,
+    "downloads": 64,
     "download_breakdown": {
       "tag": "v0.1.0-beta",
       "mirrors": "",
@@ -933,7 +933,7 @@
         {
           "name": "rom_y2-linux.zip",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.1.0-beta/rom_y2-linux.zip",
-          "downloads": 4
+          "downloads": 5
         },
         {
           "name": "rom_y2-macos.zip",
@@ -968,7 +968,7 @@
         {
           "name": "Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-linux.zip",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.1.0-beta/Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-linux.zip",
-          "downloads": 3
+          "downloads": 4
         },
         {
           "name": "Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-macos.zip",

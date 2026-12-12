@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Y2Linux 1.0 Beta 9.3.69: no more freezes after start, skin fixes - Innioasis Updater</title>
+  <meta name="description" content="Y2Linux 1.0 Beta 9.3.69: no more freezes after start, skin fixes Release 1.0.0-beta.9.3.69 , Y2Reborn 1.0.0-beta.9.3.69 , kernel 6.18.56-y2linux-1.0.0-beta.9.3.69 , updat">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.69.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Y2Linux 1.0 Beta 9.3.69: no more freezes after start, skin fixes - Innioasis Updater">
+  <meta property="og:description" content="Y2Linux 1.0 Beta 9.3.69: no more freezes after start, skin fixes Release 1.0.0-beta.9.3.69 , Y2Reborn 1.0.0-beta.9.3.69 , kernel 6.18.56-y2linux-1.0.0-beta.9.3.69 , updat">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.69.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Y2Linux 1.0 Beta 9.3.69: no more freezes after start, skin fixes - Innioasis Updater">
+  <meta name="twitter:description" content="Y2Linux 1.0 Beta 9.3.69: no more freezes after start, skin fixes Release 1.0.0-beta.9.3.69 , Y2Reborn 1.0.0-beta.9.3.69 , kernel 6.18.56-y2linux-1.0.0-beta.9.3.69 , updat">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.69.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.69.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Y2Linux 1.0 Beta 9.3.69: no more freezes after start, skin fixes</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="y2linux-10-beta-9369-no-more-freezes-after-start-skin-fixes">Y2Linux 1.0 Beta 9.3.69: no more freezes after start, skin fixes</h1>
+<p>Release <code>1.0.0-beta.9.3.69</code>, Y2Reborn <code>1.0.0-beta.9.3.69</code>, kernel <code>6.18.56-y2linux-1.0.0-beta.9.3.69</code>, update sequence 22700, root <code>2026.08-platform-v1.345</code>. GitHub release <code>baseline-322</code> (build 322). Previous release: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.67.md">Beta 9.3.67</a>. Version 9.3.68 was a test build only (build 321); everything in it is in this release.</p>
+<p>This report is written for people who use the player. A short technical appendix is at the end.</p>
+<h2 id="in-short">In short</h2>
+<ul><li><strong>Some players froze and restarted soon after starting</strong> (since 9.3.63). On some starts the screen&#x27;s connection<p>answers slowly, and the player then reads everything from it twice. On those starts the first time the screen went dark, the player sent the screen its &quot;turn off&quot; commands while the connection couldn&#x27;t take them, and on players with one of the two screen types the whole player froze until it restarted itself, often two or three times in a row. Error reports showed it on 19 of 28 players running 9.3.63 to 9.3.67. Now, on such a start, the player switches the screen off by holding it in reset instead, without sending it anything, and the next screen-on starts it fresh. If a freeze still happens, the next error report now says where it hung.</p></li><li><strong>Classic&#x27;s Home cover</strong> (Y2Linux #181) drifts smoothly instead of jumping a couple of pixels every third of a<p>second, fills the right half of the screen, and no longer flashes the grey note between two songs. The song restored after a restart shows its cover again.</p></li><li><strong>Fast Scrolling letters in Albums</strong> (Y2Reborn #288). With <strong>Letters in Album Views</strong> off (Settings → Buttons &amp;<p>Wheel → Fast Scrolling), a fast spin through Cover Flow still showed a letter, and it was the album title&#x27;s letter even when the albums are sorted by artist, so it jumped around. With the setting off, no letter shows now. Turn it on to get the artist&#x27;s letters.</p></li><li><strong>A skin&#x27;s &quot;no cover&quot; picture everywhere</strong> (Y2Reborn #289). A skin&#x27;s own picture for a song without a cover was<p>only used on Now Playing. It now also stands in Cover Flow, the song and album lists, the album grid and an artist&#x27;s page. A cover that is still loading keeps the plain tile, so the picture never flashes over real covers.</p></li><li><strong>A skin&#x27;s Play All and Shuffle All pictures in Cover Flow</strong> (Y2Reborn #290), for example on a genre&#x27;s albums.<p>They were a plain colour there.</p></li><li><strong>Moving text moves together</strong> (Y2Reborn #291). Long titles, artists and albums now rest together, set off<p>together, and a shorter line waits at its start until the longest has come round, instead of each line keeping its own rhythm.</p></li></ul>
+<h2 id="how-it-was-tested">How it was tested</h2>
+<ul><li>The platform gate, the Reborn tests and the release image tests passed. New tests: the panel ends dark and wakes<p>lit when the first screen-off refuses the panel commands; with album letters off a fast spin shows no letter; Cover Flow and the song list draw the skin&#x27;s &quot;no cover&quot;, Play All and Shuffle All pictures, and keep the plain tile while a cover loads; two moving lines of different lengths start together and the shorter waits.</p></li><li>On the developer&#x27;s player, with this release:<ul><li>the first start after installing was one of the slow-reading starts. At the first screen-off the panel commands<p>were skipped as planned, the screen went to reset and came back on, and the player kept running (it has the other screen type, so it never froze before either).</p></li><li>with a test skin, a genre&#x27;s Cover Flow showed the skin&#x27;s Shuffle All picture and its &quot;no cover&quot; picture for an<p>album without a cover; the Songs list showed the &quot;no cover&quot; picture for songs without one, real covers as before.</p></li></ul></li><li>Not tried on a player: a slow-reading start on the screen type that froze (the developer&#x27;s player doesn&#x27;t have<p>it), the album letters with the setting off, and moving text in sync (both covered by tests).</p></li></ul>
+<h2 id="updating">Updating</h2>
+<p>Settings → System → Software Update → <strong>Update Now</strong>. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. <strong>Restore Previous System</strong> (Settings → System → About, tap Version seven times, then Diagnostics) goes back to the version you had.</p>
+<h2 id="known-issues">Known issues</h2>
+<ul><li>Everything listed for <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.67.md%23known-issues&amp;anchor=known-issues">Beta 9.3.67</a> still applies.</li><li>On a genre&#x27;s albums the <strong>All Songs</strong> tile in Cover Flow is still a plain colour: it opens the songs rather than<p>playing them, so it has no skin picture.</p></li><li>A skin&#x27;s &quot;no cover&quot; picture shows for a song once the player has looked for its cover and found none, so on the<p>first visit after a start a few tiles turn into the picture a moment later.</p></li></ul>
+<h2 id="technical-appendix">Technical appendix</h2>
+<ul><li>F89, Linux <code>c059a2ac</code> (<code>kernel/patches/0017-mt6582-dsi.patch</code>): on <code>y2_dsi_twice</code> boots <code>host_transfer</code> fails at<p>once in video mode (&quot;DCS 0x.. skipped: video mode on a double-read boot; panel goes to reset low&quot;), so <code>gc9503v_unprepare</code>/ST7701S fall back to reset low without DSI traffic; a timed-out cmd-mode switch sets <code>y2_cmd_stuck</code> until the next power-on. Soft-lockup reports (no panic) and a buddy hard-lockup panic put a stack in pstore. Cause: d56374d0 (F86, 9.3.63) made the first screen-off run the panel power-down; 22 of 26 double-read boots on 9.3.63–9.3.67 froze against 2 of 24 normal ones (26 <code>unclean_restart</code> reports, 19 of 28 installs). Test: <code>FirstSleepAfterBoot</code> in <code>tests/test_power_final_27.py</code>. Device: boot 2026-12-12 on ST7701S, 9.3.69, double-read, DCS 0x03/0x01/0x28 skipped at 68.7 s and 0x28 at 180.8 s, relit both times.</p></li><li>Y2Linux #181, Reborn <code>31579dd</code>: float crop source through the C ABI (<code>rb_graphics_quad</code>/<code>quad_warp</code>), <code>hold_art</code><p>keeps the old cover until the new picture, an empty Artwork event or 3 s, restored-song cover waits on <code>AppModel::current_is_stub()</code>; Classic 2.2 art at x180 y0 size 360.</p></li><li>Y2Reborn #288, Reborn <code>81d920a5</code>: <code>actions.rs</code> no longer sets <code>fast_scroll_until</code> when <code>albums_by_row</code> (Letters in<p>Album Views off); <code>letter_bubble</code> had fallen back to <code>initial(row.label)</code>. Evidence: report from 1D665332 (9.3.67): <code>album_order</code> artist, <code>fast_scroll.album_views</code> false.</p></li><li>Y2Reborn #289 #290 #291, Reborn <code>e90359a5</code>: <code>Ui::covers_missing</code> (filled from thumbnail replies without a cover),<p><code>Ui::skin_no_cover</code>, <code>Ui::skin_header_picture</code>, used by <code>components::cover_rounded</code> and Cover Flow&#x27;s warps (<code>Tex::Skin</code> with the picture&#x27;s source); moving texts share one round (<code>Marquees</code> in <code>skin/draw.rs</code>: the newest text&#x27;s start, as long as the longest travel; each line clamps at its own travel).</p></li><li>Images built from Linux <code>eca587bd</code>, Reborn <code>db91c21b</code>.</li></ul></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

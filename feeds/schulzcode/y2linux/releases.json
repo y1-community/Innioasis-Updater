@@ -1,5 +1,177 @@
 [
   {
+    "id": 479535672,
+    "tag_name": "baseline-322",
+    "name": "Y2Linux 1.0 Beta 9.3.69",
+    "body": "**Y2Linux 1.0 Beta 9.3.69**: no more freezes soon after starting on some players, and skin fixes.\n\n## Fixed\n- **Freezes and restarts soon after starting** (since 9.3.63). On some starts the player froze the first time the screen went dark and restarted itself, often two or three times in a row. It now switches the screen off safely on those starts. If a freeze still happens, the next error report says where it hung.\n- **Classic's Home cover** (Y2Linux #181) drifts smoothly, fills the right half and no longer flashes the grey note between songs.\n- **Letters in Albums** (Y2Reborn #288). With Settings \u2192 Buttons & Wheel \u2192 Fast Scrolling \u2192 **Letters in Album Views** off, a fast spin no longer shows a jumping letter. Turn it on for the artist's letters.\n- **A skin's \"no cover\" picture everywhere** (Y2Reborn #289): in Cover Flow, the song and album lists and an artist's page, not only on Now Playing.\n- **A skin's Play All and Shuffle All pictures in Cover Flow** (Y2Reborn #290), for example on a genre's albums.\n- **Moving text moves together** (Y2Reborn #291): long lines rest and set off together instead of each keeping its own rhythm.\n\n## Known issues\n- On a genre's albums the **All Songs** tile in Cover Flow stays a plain colour (it opens the songs, it doesn't play them).\n- A skin that uses the new parts from 9.3.65 is greyed out on older players; update first.\n- A player without Wi-Fi yet can't update over the air: install this release with the Innioasis Updater CE, then copy `system.img` again.\n- On a player from the recent batch with factory data, Wi-Fi and Bluetooth use standard settings rather than the player's own factory calibration for now.\n- If music was paused long enough for Wi-Fi to switch off and you then start it again from the headphones with the screen off, turning the screen on can still cause one short Bluetooth dropout.\n- A car radio that shows its own fixed PIN and can't take one can't pair yet.\n- In some films the sound runs slightly ahead of the picture over time, depending on the file (Y2Linux #145). If you see it, please share one such file on the issue.\n- Something wrong? Send an error report (Settings \u2192 System \u2192 Error Reports). **Restore Previous System** (Settings \u2192 System \u2192 About, tap Version seven times, then Diagnostics) takes you back to the version you had, with your data kept.\n\nMore details in plain words: **[Beta 9.3.69 report](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-9.3.69.md)**.\n\n<!-- github-only -->\n\n## More known issues\n- In Big Type, Gilded Grove and Zune the large list font has no room left for Cyrillic; those rows use Reborn's font for it.\n- In skins that put facts above the rows (Classic and its relatives), the Battery page leaves a gap between the charge and Battery Saver.\n\n## Already running Y2Linux\nSettings \u2192 System \u2192 Software Update \u2192 **Update Now**. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. (On Beta 9.2.8 and older: Settings \u2192 About & Updates \u2192 Check for Updates \u2192 **Update Now**.)\n\n## Install with the Innioasis Updater (easiest)\nThe community **Innioasis Updater CE** installs Y2Linux for you, on **Windows, macOS and Linux**. No SP Flash Tool needed.\n\n1. Download Innioasis Updater CE for your computer from [innioasis.app](https://innioasis.app/guide.html#download-updater) and open it.\n2. Choose **Y2**, then **Reborn (Y2Linux)** and the latest release.\n3. Click **Install / Restore**, switch the Y2 off and connect it when the updater asks. Wait until it confirms, then unplug.\n4. Connect the Y2 to the computer and **copy** `system.img` from the Innioasis Y2 firmware package v3.2.0 into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nStep-by-step guides for each computer: [Reborn (Y2Linux) install guide](https://innioasis.app/guides/reborn-y2linux-y2.html). The way back to stock is in the updater too: choose **Y2** and **Original Software**.\n\n## Install with SP Flash Tool\nYou need SP Flash Tool v5.2032, a USB cable, **`Y2Linux-1.0.0-beta.9.3.69-first-install.zip`** below and the **Innioasis Y2 firmware package v3.2.0** from Innioasis (only this version works; it is also your way back to stock).\n\n1. Unpack both.\n2. SP Flash Tool \u2192 **Download Only** \u2192 load `MT6582_Android_scatter.txt` **from the Y2Linux zip**. Exactly BOOTIMG, RECOVERY, ANDROID and USRDATA are ticked.\n3. Click Download and connect the switched-off Y2; wait for the green tick.\n4. Unplug and press Power: the player sets up its Internal Storage (a few seconds), then Y2Linux and Reborn start, music works.\n5. Connect the Y2 to the computer and **copy** (don't move) `system.img` from the Innioasis package into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nFull guide: [INSTALL](https://github.com/SchulzCode/Y2Linux/blob/main/docs/INSTALL.md) \u00b7 How updates work: [Recovery and updates](https://github.com/SchulzCode/Y2Linux/blob/main/docs/RECOVERY-AND-UPDATES.md) \u00b7 Storage: [Storage](https://github.com/SchulzCode/Y2Linux/blob/main/docs/STORAGE.md) \u00b7 [Videos](https://github.com/SchulzCode/Y2Linux/blob/main/docs/VIDEO.md) \u00b7 [FM radio](https://github.com/SchulzCode/Y2Linux/blob/main/docs/FM-RADIO.md) \u00b7 [Wi-Fi Share](https://github.com/SchulzCode/Y2Linux/blob/main/docs/WIFI-SHARE.md) \u00b7 [Buttons](https://github.com/SchulzCode/Y2Linux/blob/main/docs/BUTTONS.md) \u00b7 [Audiobooks](https://github.com/SchulzCode/Y2Linux/blob/main/docs/AUDIOBOOKS.md) \u00b7 Headphone settings: [Headphone output](https://github.com/SchulzCode/Y2Linux/blob/main/docs/HEADPHONE-OUTPUT.md) \u00b7 [Last.fm](https://github.com/SchulzCode/Y2Linux/blob/main/docs/LASTFM.md) \u00b7 [Error reports](https://github.com/SchulzCode/Y2Linux/blob/main/docs/ERROR-REPORTS.md) \u00b7 Skins: [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md)\n\n## How it was tested\nThe platform gate, the Reborn tests and the release image tests passed. New tests cover the screen switching off when the panel refuses its commands, album letters with the setting off, a skin's pictures in Cover Flow and the song list, and moving lines of different lengths. The release is installed on the developer's player: its first start was one of the starts that froze other players, and the screen went dark and came back on as planned. With a test skin, Cover Flow and the Songs list showed the skin's \"no cover\" and Shuffle All pictures. A start that froze before couldn't be tried on the screen type it happened on.\n\n## Files\n- `Y2Linux-1.0.0-beta.9.3.69-first-install.zip`: images, scatter files and checksums for SP Flash Tool. The data image has no SSH key (developers: `tools/production/first_owner.py`).\n- `manifest.json`, `manifest.sig`, `rootfs.ext4.gz`, `bootimg.img.gz`, `recovery.img.gz`: the signed over-the-air update (Ed25519 key `platform-v1-release-20261015`, sequence 22700).\n- `releases.json`, `releases.sig`: the signed list of releases players read (which release to install, from which tag, and any release that was withdrawn).\n- `Y2Linux-1.0.0-beta.9.3.69-sources-buildroot-legal-info.tar` (licences, manifests, this project's packages) and the third-party, toolchain and Linux sources linked below: corresponding sources. Our own code: Y2Linux and Y2Reborn at tag `baseline-322`. The video chip is driven by this project's own driver; no MediaTek video code is on the player. The speaker amplifier driver is Chris Hendrickson's GPL-2.0 AW87559 driver. The headphone profiles are AutoEq results (MIT, Jaakko Pasanen); their licence ships with them. The emoji and symbol fonts are Noto fonts under the SIL Open Font License 1.1.\n- `SHA256SUMS` for the attached files.\n\n<!-- /github-only -->\n",
+    "draft": false,
+    "prerelease": false,
+    "created_at": "2026-12-12T14:21:56Z",
+    "published_at": "2026-12-12T14:24:48Z",
+    "html_url": "https://github.com/SchulzCode/Y2Linux/releases/tag/baseline-322",
+    "icon_url": "https://innioasis.app/assets/reborn_icon.jpg",
+    "icon_dark_url": "",
+    "assets": [
+      {
+        "id": 870404501,
+        "name": "bootimg.img.gz",
+        "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-322/bootimg.img.gz",
+        "size": 7608318,
+        "download_count": 57,
+        "content_type": "application/gzip",
+        "created_at": "2026-12-12T14:22:01Z",
+        "updated_at": "2026-12-12T14:22:10Z",
+        "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/870404501"
+      },
+      {
+        "id": 870405074,
+        "name": "linux-6.18.56.tar.xz",
+        "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-322/linux-6.18.56.tar.xz",
+        "size": 154807564,
+        "download_count": 1,
+        "content_type": "application/x-xz",
+        "created_at": "2026-12-12T14:22:11Z",
+        "updated_at": "2026-12-12T14:23:55Z",
+        "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/870405074"
+      },
+      {
+        "id": 870405759,
+        "name": "manifest.json",
+        "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-322/manifest.json",
+        "size": 4268,
+        "download_count": 141,
+        "content_type": "application/json",
+        "created_at": "2026-12-12T14:22:24Z",
+        "updated_at": "2026-12-12T14:22:24Z",
+        "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/870405759"
+      },
+      {
+        "id": 870405844,
+        "name": "manifest.sig",
+        "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-322/manifest.sig",
+        "size": 64,
+        "download_count": 138,
+        "content_type": "application/pgp-signature",
+        "created_at": "2026-12-12T14:22:25Z",
+        "updated_at": "2026-12-12T14:22:25Z",
+        "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/870405844"
+      },
+      {
+        "id": 870405899,
+        "name": "recovery.img.gz",
+        "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-322/recovery.img.gz",
+        "size": 7608338,
+        "download_count": 55,
+        "content_type": "application/gzip",
+        "created_at": "2026-12-12T14:22:26Z",
+        "updated_at": "2026-12-12T14:22:34Z",
+        "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/870405899"
+      },
+      {
+        "id": 870406378,
+        "name": "releases.json",
+        "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-322/releases.json",
+        "size": 303,
+        "download_count": 141,
+        "content_type": "application/json",
+        "created_at": "2026-12-12T14:22:35Z",
+        "updated_at": "2026-12-12T14:22:35Z",
+        "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/870406378"
+      },
+      {
+        "id": 870406449,
+        "name": "releases.sig",
+        "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-322/releases.sig",
+        "size": 64,
+        "download_count": 142,
+        "content_type": "application/pgp-signature",
+        "created_at": "2026-12-12T14:22:36Z",
+        "updated_at": "2026-12-12T14:22:37Z",
+        "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/870406449"
+      },
+      {
+        "id": 870406546,
+        "name": "rootfs.ext4.gz",
+        "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-322/rootfs.ext4.gz",
+        "size": 57661279,
+        "download_count": 52,
+        "content_type": "application/gzip",
+        "created_at": "2026-12-12T14:22:38Z",
+        "updated_at": "2026-12-12T14:23:27Z",
+        "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/870406546"
+      },
+      {
+        "id": 870404426,
+        "name": "SHA256SUMS",
+        "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-322/SHA256SUMS",
+        "size": 945,
+        "download_count": 2,
+        "content_type": "application/octet-stream",
+        "created_at": "2026-12-12T14:22:00Z",
+        "updated_at": "2026-12-12T14:22:01Z",
+        "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/870404426"
+      },
+      {
+        "id": 870404424,
+        "name": "Y2Linux-1.0.0-beta.9.3.69-first-install.zip",
+        "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-322/Y2Linux-1.0.0-beta.9.3.69-first-install.zip",
+        "size": 73894622,
+        "download_count": 52,
+        "content_type": "application/zip",
+        "created_at": "2026-12-12T14:22:00Z",
+        "updated_at": "2026-12-12T14:23:12Z",
+        "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/870404424"
+      },
+      {
+        "id": 870404425,
+        "name": "Y2Linux-1.0.0-beta.9.3.69-sources-buildroot-legal-info.tar",
+        "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-322/Y2Linux-1.0.0-beta.9.3.69-sources-buildroot-legal-info.tar",
+        "size": 22947840,
+        "download_count": 2,
+        "content_type": "application/x-tar",
+        "created_at": "2026-12-12T14:22:00Z",
+        "updated_at": "2026-12-12T14:22:23Z",
+        "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/870404425"
+      },
+      {
+        "id": 870404421,
+        "name": "Y2Linux-sources-third-party-8b306cd5181e.tar",
+        "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-322/Y2Linux-sources-third-party-8b306cd5181e.tar",
+        "size": 381706240,
+        "download_count": 1,
+        "content_type": "application/x-tar",
+        "created_at": "2026-12-12T14:22:00Z",
+        "updated_at": "2026-12-12T14:24:47Z",
+        "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/870404421"
+      },
+      {
+        "id": 870404429,
+        "name": "Y2Linux-sources-toolchain-f7cda4c7d213.tar",
+        "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-322/Y2Linux-sources-toolchain-f7cda4c7d213.tar",
+        "size": 142807040,
+        "download_count": 1,
+        "content_type": "application/x-tar",
+        "created_at": "2026-12-12T14:22:00Z",
+        "updated_at": "2026-12-12T14:23:58Z",
+        "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/870404429"
+      }
+    ],
+    "mirror_downloads": 0,
+    "downloads": 52,
+    "download_breakdown": {
+      "tag": "baseline-322",
+      "mirrors": "",
+      "firmware": [
+        {
+          "name": "Y2Linux-1.0.0-beta.9.3.69-first-install.zip",
+          "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-322/Y2Linux-1.0.0-beta.9.3.69-first-install.zip",
+          "downloads": 52
+        }
+      ],
+      "portable": []
+    }
+  },
+  {
     "id": 478697806,
     "tag_name": "baseline-320",
     "name": "Y2Linux 1.0 Beta 9.3.67",
@@ -17,7 +189,7 @@
         "name": "bootimg.img.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-320/bootimg.img.gz",
         "size": 7604741,
-        "download_count": 71,
+        "download_count": 116,
         "content_type": "application/gzip",
         "created_at": "2026-12-11T18:54:50Z",
         "updated_at": "2026-12-11T18:54:58Z",
@@ -39,7 +211,7 @@
         "name": "manifest.json",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-320/manifest.json",
         "size": 4267,
-        "download_count": 202,
+        "download_count": 327,
         "content_type": "application/json",
         "created_at": "2026-12-11T18:55:13Z",
         "updated_at": "2026-12-11T18:55:14Z",
@@ -50,7 +222,7 @@
         "name": "manifest.sig",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-320/manifest.sig",
         "size": 64,
-        "download_count": 202,
+        "download_count": 327,
         "content_type": "application/pgp-signature",
         "created_at": "2026-12-11T18:55:15Z",
         "updated_at": "2026-12-11T18:55:15Z",
@@ -61,7 +233,7 @@
         "name": "recovery.img.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-320/recovery.img.gz",
         "size": 7604753,
-        "download_count": 68,
+        "download_count": 113,
         "content_type": "application/gzip",
         "created_at": "2026-12-11T18:55:16Z",
         "updated_at": "2026-12-11T18:55:27Z",
@@ -72,7 +244,7 @@
         "name": "releases.json",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-320/releases.json",
         "size": 303,
-        "download_count": 207,
+        "download_count": 325,
         "content_type": "application/json",
         "created_at": "2026-12-11T18:55:28Z",
         "updated_at": "2026-12-11T18:55:28Z",
@@ -83,7 +255,7 @@
         "name": "releases.sig",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-320/releases.sig",
         "size": 64,
-        "download_count": 203,
+        "download_count": 318,
         "content_type": "application/pgp-signature",
         "created_at": "2026-12-11T18:55:29Z",
         "updated_at": "2026-12-11T18:55:29Z",
@@ -94,7 +266,7 @@
         "name": "rootfs.ext4.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-320/rootfs.ext4.gz",
         "size": 57664404,
-        "download_count": 68,
+        "download_count": 110,
         "content_type": "application/gzip",
         "created_at": "2026-12-11T18:55:31Z",
         "updated_at": "2026-12-11T18:56:17Z",
@@ -105,7 +277,7 @@
         "name": "SHA256SUMS",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-320/SHA256SUMS",
         "size": 945,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/octet-stream",
         "created_at": "2026-12-11T18:54:49Z",
         "updated_at": "2026-12-11T18:54:49Z",
@@ -116,7 +288,7 @@
         "name": "Y2Linux-1.0.0-beta.9.3.67-first-install.zip",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-320/Y2Linux-1.0.0-beta.9.3.67-first-install.zip",
         "size": 73879585,
-        "download_count": 75,
+        "download_count": 133,
         "content_type": "application/zip",
         "created_at": "2026-12-11T18:54:49Z",
         "updated_at": "2026-12-11T18:56:01Z",
@@ -156,8 +328,8 @@
         "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/866773660"
       }
     ],
-    "mirror_downloads": 7,
-    "downloads": 82,
+    "mirror_downloads": 8,
+    "downloads": 141,
     "download_breakdown": {
       "tag": "baseline-320",
       "mirrors": "y1-community/y2linux-mirror",
@@ -165,7 +337,7 @@
         {
           "name": "Y2Linux-1.0.0-beta.9.3.67-first-install.zip",
           "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-320/Y2Linux-1.0.0-beta.9.3.67-first-install.zip",
-          "downloads": 76,
+          "downloads": 134,
           "mirror_downloads": 1
         }
       ],
@@ -189,7 +361,7 @@
           "name": "Y2Linux-1.0.0-beta.9.3.67-first-install-linux.zip",
           "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-320/Y2Linux-1.0.0-beta.9.3.67-first-install-linux.zip",
           "size": 375322645,
-          "downloads": 1
+          "downloads": 2
         },
         {
           "platform": "linux-arm64",
@@ -332,7 +504,7 @@
         "name": "Y2Linux-1.0.0-beta.9.3.66-first-install.zip",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-319/Y2Linux-1.0.0-beta.9.3.66-first-install.zip",
         "size": 73881130,
-        "download_count": 11,
+        "download_count": 16,
         "content_type": "application/zip",
         "created_at": "2026-12-11T18:24:42Z",
         "updated_at": "2026-12-11T18:25:53Z",
@@ -373,7 +545,7 @@
       }
     ],
     "mirror_downloads": 7,
-    "downloads": 18,
+    "downloads": 23,
     "download_breakdown": {
       "tag": "baseline-319",
       "mirrors": "y1-community/y2linux-mirror",
@@ -381,7 +553,7 @@
         {
           "name": "Y2Linux-1.0.0-beta.9.3.66-first-install.zip",
           "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-319/Y2Linux-1.0.0-beta.9.3.66-first-install.zip",
-          "downloads": 12,
+          "downloads": 17,
           "mirror_downloads": 1
         }
       ],
@@ -449,7 +621,7 @@
         "name": "bootimg.img.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-318/bootimg.img.gz",
         "size": 7603635,
-        "download_count": 135,
+        "download_count": 136,
         "content_type": "application/gzip",
         "created_at": "2026-12-10T23:28:44Z",
         "updated_at": "2026-12-10T23:28:53Z",
@@ -471,7 +643,7 @@
         "name": "manifest.json",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-318/manifest.json",
         "size": 4267,
-        "download_count": 333,
+        "download_count": 334,
         "content_type": "application/json",
         "created_at": "2026-12-10T23:29:06Z",
         "updated_at": "2026-12-10T23:29:06Z",
@@ -482,7 +654,7 @@
         "name": "manifest.sig",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-318/manifest.sig",
         "size": 64,
-        "download_count": 331,
+        "download_count": 332,
         "content_type": "application/pgp-signature",
         "created_at": "2026-12-10T23:29:07Z",
         "updated_at": "2026-12-10T23:29:08Z",
@@ -493,7 +665,7 @@
         "name": "recovery.img.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-318/recovery.img.gz",
         "size": 7603666,
-        "download_count": 135,
+        "download_count": 136,
         "content_type": "application/gzip",
         "created_at": "2026-12-10T23:29:09Z",
         "updated_at": "2026-12-10T23:29:17Z",
@@ -526,7 +698,7 @@
         "name": "rootfs.ext4.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-318/rootfs.ext4.gz",
         "size": 57662022,
-        "download_count": 129,
+        "download_count": 130,
         "content_type": "application/gzip",
         "created_at": "2026-12-10T23:29:21Z",
         "updated_at": "2026-12-10T23:30:07Z",
@@ -548,7 +720,7 @@
         "name": "Y2Linux-1.0.0-beta.9.3.65-first-install.zip",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-318/Y2Linux-1.0.0-beta.9.3.65-first-install.zip",
         "size": 73878944,
-        "download_count": 115,
+        "download_count": 127,
         "content_type": "application/zip",
         "created_at": "2026-12-10T23:28:43Z",
         "updated_at": "2026-12-10T23:29:52Z",
@@ -559,7 +731,7 @@
         "name": "Y2Linux-1.0.0-beta.9.3.65-sources-buildroot-legal-info.tar",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-318/Y2Linux-1.0.0-beta.9.3.65-sources-buildroot-legal-info.tar",
         "size": 22947840,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/x-tar",
         "created_at": "2026-12-10T23:28:43Z",
         "updated_at": "2026-12-10T23:29:05Z",
@@ -588,8 +760,8 @@
         "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/862809087"
       }
     ],
-    "mirror_downloads": 13,
-    "downloads": 128,
+    "mirror_downloads": 16,
+    "downloads": 143,
     "download_breakdown": {
       "tag": "baseline-318",
       "mirrors": "y1-community/y2linux-mirror",
@@ -597,7 +769,7 @@
         {
           "name": "Y2Linux-1.0.0-beta.9.3.65-first-install.zip",
           "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-318/Y2Linux-1.0.0-beta.9.3.65-first-install.zip",
-          "downloads": 116,
+          "downloads": 128,
           "mirror_downloads": 1
         }
       ],
@@ -607,7 +779,7 @@
           "name": "Y2Linux-1.0.0-beta.9.3.65-first-install-windows.zip",
           "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/Y2Linux-1.0.0-beta.9.3.65-first-install-windows.zip",
           "size": 263382968,
-          "downloads": 4
+          "downloads": 5
         },
         {
           "platform": "windows-legacy",
@@ -621,7 +793,7 @@
           "name": "Y2Linux-1.0.0-beta.9.3.65-first-install-linux.zip",
           "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/Y2Linux-1.0.0-beta.9.3.65-first-install-linux.zip",
           "size": 375320253,
-          "downloads": 2
+          "downloads": 3
         },
         {
           "platform": "linux-arm64",
@@ -635,7 +807,7 @@
           "name": "Y2Linux-1.0.0-beta.9.3.65-first-install-linux-legacy.zip",
           "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/Y2Linux-1.0.0-beta.9.3.65-first-install-linux-legacy.zip",
           "size": 146890354,
-          "downloads": 1
+          "downloads": 2
         },
         {
           "platform": "macos",
@@ -665,7 +837,7 @@
         "name": "bootimg.img.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-317/bootimg.img.gz",
         "size": 7604357,
-        "download_count": 125,
+        "download_count": 126,
         "content_type": "application/gzip",
         "created_at": "2026-12-09T22:40:07Z",
         "updated_at": "2026-12-09T22:40:15Z",
@@ -687,7 +859,7 @@
         "name": "manifest.json",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-317/manifest.json",
         "size": 4265,
-        "download_count": 373,
+        "download_count": 374,
         "content_type": "application/json",
         "created_at": "2026-12-09T22:40:27Z",
         "updated_at": "2026-12-09T22:40:28Z",
@@ -698,7 +870,7 @@
         "name": "manifest.sig",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-317/manifest.sig",
         "size": 64,
-        "download_count": 371,
+        "download_count": 372,
         "content_type": "application/pgp-signature",
         "created_at": "2026-12-09T22:40:29Z",
         "updated_at": "2026-12-09T22:40:29Z",
@@ -709,7 +881,7 @@
         "name": "recovery.img.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-317/recovery.img.gz",
         "size": 7604372,
-        "download_count": 122,
+        "download_count": 123,
         "content_type": "application/gzip",
         "created_at": "2026-12-09T22:40:30Z",
         "updated_at": "2026-12-09T22:40:39Z",
@@ -742,7 +914,7 @@
         "name": "rootfs.ext4.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-317/rootfs.ext4.gz",
         "size": 57331409,
-        "download_count": 121,
+        "download_count": 122,
         "content_type": "application/gzip",
         "created_at": "2026-12-09T22:40:43Z",
         "updated_at": "2026-12-09T22:41:30Z",
@@ -764,7 +936,7 @@
         "name": "Y2Linux-1.0.0-beta.9.3.64-first-install.zip",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-317/Y2Linux-1.0.0-beta.9.3.64-first-install.zip",
         "size": 73541442,
-        "download_count": 219,
+        "download_count": 222,
         "content_type": "application/zip",
         "created_at": "2026-12-09T22:40:05Z",
         "updated_at": "2026-12-09T22:41:14Z",
@@ -805,7 +977,7 @@
       }
     ],
     "mirror_downloads": 11,
-    "downloads": 230,
+    "downloads": 233,
     "download_breakdown": {
       "tag": "baseline-317",
       "mirrors": "y1-community/y2linux-mirror",
@@ -813,7 +985,7 @@
         {
           "name": "Y2Linux-1.0.0-beta.9.3.64-first-install.zip",
           "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-317/Y2Linux-1.0.0-beta.9.3.64-first-install.zip",
-          "downloads": 221,
+          "downloads": 224,
           "mirror_downloads": 2
         }
       ],
@@ -1313,7 +1485,7 @@
         "name": "bootimg.img.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-311/bootimg.img.gz",
         "size": 7603634,
-        "download_count": 208,
+        "download_count": 209,
         "content_type": "application/gzip",
         "created_at": "2026-12-06T14:58:08Z",
         "updated_at": "2026-12-06T14:58:15Z",
@@ -1335,7 +1507,7 @@
         "name": "manifest.json",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-311/manifest.json",
         "size": 4265,
-        "download_count": 795,
+        "download_count": 796,
         "content_type": "application/json",
         "created_at": "2026-12-06T14:58:34Z",
         "updated_at": "2026-12-06T14:58:34Z",
@@ -1346,7 +1518,7 @@
         "name": "manifest.sig",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-311/manifest.sig",
         "size": 64,
-        "download_count": 795,
+        "download_count": 796,
         "content_type": "application/pgp-signature",
         "created_at": "2026-12-06T14:58:36Z",
         "updated_at": "2026-12-06T14:58:36Z",
@@ -1357,7 +1529,7 @@
         "name": "recovery.img.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-311/recovery.img.gz",
         "size": 7603658,
-        "download_count": 201,
+        "download_count": 202,
         "content_type": "application/gzip",
         "created_at": "2026-12-06T14:58:37Z",
         "updated_at": "2026-12-06T14:58:45Z",
@@ -1390,7 +1562,7 @@
         "name": "rootfs.ext4.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-311/rootfs.ext4.gz",
         "size": 57310353,
-        "download_count": 196,
+        "download_count": 197,
         "content_type": "application/gzip",
         "created_at": "2026-12-06T14:58:48Z",
         "updated_at": "2026-12-06T14:59:38Z",
@@ -1844,7 +2016,7 @@
         "name": "Y2Linux-1.0.0-beta.9.3.55-first-install.zip",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-308/Y2Linux-1.0.0-beta.9.3.55-first-install.zip",
         "size": 73526083,
-        "download_count": 240,
+        "download_count": 241,
         "content_type": "application/zip",
         "created_at": "2026-12-03T23:18:31Z",
         "updated_at": "2026-12-03T23:19:41Z",
@@ -1885,7 +2057,7 @@
       }
     ],
     "mirror_downloads": 14,
-    "downloads": 254,
+    "downloads": 255,
     "download_breakdown": {
       "tag": "baseline-308",
       "mirrors": "y1-community/y2linux-mirror",
@@ -1893,7 +2065,7 @@
         {
           "name": "Y2Linux-1.0.0-beta.9.3.55-first-install.zip",
           "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-308/Y2Linux-1.0.0-beta.9.3.55-first-install.zip",
-          "downloads": 241,
+          "downloads": 242,
           "mirror_downloads": 1
         }
       ],
@@ -1939,222 +2111,6 @@
           "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-308/Y2Linux-1.0.0-beta.9.3.55-first-install-macos.zip",
           "size": 182539308,
           "downloads": 1
-        }
-      ]
-    }
-  },
-  {
-    "id": 468447078,
-    "tag_name": "baseline-307",
-    "name": "Y2Linux 1.0 Beta 9.3.54",
-    "body": "**Y2Linux 1.0 Beta 9.3.54**: fast scrolling you can tune to your own hand.\n\n## What's new\n- **Fast Scrolling settings** (Settings \u2192 Buttons & Wheel \u2192 Fast Scrolling, [Y2Reborn #256](https://github.com/SchulzCode/Y2Reborn/issues/256), [#171](https://github.com/SchulzCode/Y2Reborn/issues/171)): everyone spins the wheel differently, so you can now set it yourself.\n  - **Letters Start** (slider, Easiest to Hardest): how fast you spin before a long list jumps by letter. Harder keeps a quick turn on rows.\n  - **Letters Stay** (slider, 0.5 to 2.0 s): how long the letter stays after you stop. Longer gives you time to turn back when you overshoot.\n  - **Letters in Album Views** (switch): off, Albums and Cover Flow never jump by letter and move at most two covers per step.\n  - Everything starts exactly as before; Select a slider, turn the wheel, Select again.\n- **No stray rows with Smooth Scrolling off** ([Y2Reborn #248](https://github.com/SchulzCode/Y2Reborn/issues/248)): rows no longer show over the title and status bar.\n- **Radios rest while the screen is off:** during music from the player's storage, Wi-Fi turns off after a few minutes (internet radio keeps it). An unused Bluetooth radio turns off after 10 minutes on battery and comes back with the screen. Your switches stay as you set them.\n- **Better battery reports:** reports say why a dark player was awake, and a night that drains too fast sends one report by itself.\n\n## Known issues\n- Bluetooth headphones switched on while the screen has been off for more than 10 minutes on battery (with nothing connected) connect once you turn the screen on.\n- A car radio that shows its own fixed PIN and can't take one can't pair yet.\n- In Big Type, Gilded Grove and Zune the large list font has no room left for Cyrillic; those rows use Reborn's font for it.\n- In skins that put facts above the rows (Classic and its relatives), the Battery page leaves a gap between the charge and Battery Saver.\n- In some films the sound runs slightly ahead of the picture over time, depending on the file (Y2Linux #145). If you see it, please share one such file on the issue.\n- Something wrong? Send an error report (Settings \u2192 System \u2192 Error Reports). **Restore Previous System** (Settings \u2192 System \u2192 About, tap Version seven times, then Diagnostics) takes you back to the version you had, with your data kept.\n\nMore details in plain words: **[Beta 9.3.54 report](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-9.3.54.md)**.\n\n<!-- github-only -->\n\n## Already running Y2Linux\nSettings \u2192 System \u2192 Software Update \u2192 **Update Now**. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. (On Beta 9.2.8 and older: Settings \u2192 About & Updates \u2192 Check for Updates \u2192 **Update Now**.)\n\n## Install with the Innioasis Updater (easiest)\nThe community **Innioasis Updater CE** installs Y2Linux for you, on **Windows, macOS and Linux**. No SP Flash Tool needed.\n\n1. Download Innioasis Updater CE for your computer from [innioasis.app](https://innioasis.app/guide.html#download-updater) and open it.\n2. Choose **Y2**, then **Reborn (Y2Linux)** and the latest release.\n3. Click **Install / Restore**, switch the Y2 off and connect it when the updater asks. Wait until it confirms, then unplug.\n4. Connect the Y2 to the computer and **copy** `system.img` from the Innioasis Y2 firmware package v3.2.0 into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nStep-by-step guides for each computer: [Reborn (Y2Linux) install guide](https://innioasis.app/guides/reborn-y2linux-y2.html). The way back to stock is in the updater too: choose **Y2** and **Original Software**.\n\n## Install with SP Flash Tool\nYou need SP Flash Tool v5.2032, a USB cable, **`Y2Linux-1.0.0-beta.9.3.54-first-install.zip`** below and the **Innioasis Y2 firmware package v3.2.0** from Innioasis (only this version works; it is also your way back to stock).\n\n1. Unpack both.\n2. SP Flash Tool \u2192 **Download Only** \u2192 load `MT6582_Android_scatter.txt` **from the Y2Linux zip**. Exactly BOOTIMG, RECOVERY, ANDROID and USRDATA are ticked.\n3. Click Download and connect the switched-off Y2; wait for the green tick.\n4. Unplug and press Power: the player sets up its Internal Storage (a few seconds), then Y2Linux and Reborn start, music works.\n5. Connect the Y2 to the computer and **copy** (don't move) `system.img` from the Innioasis package into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nFull guide: [INSTALL](https://github.com/SchulzCode/Y2Linux/blob/main/docs/INSTALL.md) \u00b7 How updates work: [Recovery and updates](https://github.com/SchulzCode/Y2Linux/blob/main/docs/RECOVERY-AND-UPDATES.md) \u00b7 Storage: [Storage](https://github.com/SchulzCode/Y2Linux/blob/main/docs/STORAGE.md) \u00b7 [Videos](https://github.com/SchulzCode/Y2Linux/blob/main/docs/VIDEO.md) \u00b7 [FM radio](https://github.com/SchulzCode/Y2Linux/blob/main/docs/FM-RADIO.md) \u00b7 [Wi-Fi Share](https://github.com/SchulzCode/Y2Linux/blob/main/docs/WIFI-SHARE.md) \u00b7 [Buttons](https://github.com/SchulzCode/Y2Linux/blob/main/docs/BUTTONS.md) \u00b7 [Audiobooks](https://github.com/SchulzCode/Y2Linux/blob/main/docs/AUDIOBOOKS.md) \u00b7 Headphone settings: [Headphone output](https://github.com/SchulzCode/Y2Linux/blob/main/docs/HEADPHONE-OUTPUT.md) \u00b7 [Last.fm](https://github.com/SchulzCode/Y2Linux/blob/main/docs/LASTFM.md) \u00b7 [Error reports](https://github.com/SchulzCode/Y2Linux/blob/main/docs/ERROR-REPORTS.md) \u00b7 Skins: [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md)\n\n## How it was tested\nThe platform gate and the release image tests passed, with new tests for each change (the Smooth Scrolling one fails on the old code). The release image is installed and starts on the developer's player: a long list with Smooth Scrolling off shows no stray rows, and wheel spins of a set speed bring the letters or keep rows as each Letters Start level should. The resting radios and Letters in Album Views were tested on the computer; a night asleep on this release is still owed.\n\n## Files\n- `Y2Linux-1.0.0-beta.9.3.54-first-install.zip`: images, scatter files and checksums for SP Flash Tool. The data image has no SSH key (developers: `tools/production/first_owner.py`).\n- `manifest.json`, `manifest.sig`, `rootfs.ext4.gz`, `bootimg.img.gz`, `recovery.img.gz`: the signed over-the-air update (Ed25519 key `platform-v1-release-20261015`, sequence 21200).\n- `releases.json`, `releases.sig`: the signed list of releases players read (which release to install, from which tag, and any release that was withdrawn).\n- `Y2Linux-1.0.0-beta.9.3.54-sources-buildroot-legal-info.tar` (licences, manifests, this project's packages) and the third-party, toolchain and Linux sources linked below: corresponding sources. Our own code: Y2Linux and Y2Reborn at tag `baseline-307`. The video chip is driven by this project's own driver; no MediaTek video code is on the player. The speaker amplifier driver is Chris Hendrickson's GPL-2.0 AW87559 driver. The headphone profiles are AutoEq results (MIT, Jaakko Pasanen); their licence ships with them. The emoji and symbol fonts are Noto fonts under the SIL Open Font License 1.1.\n- `SHA256SUMS` for the attached files.\n\n<!-- /github-only -->\n",
-    "draft": false,
-    "prerelease": false,
-    "created_at": "2026-12-03T22:40:46Z",
-    "published_at": "2026-12-03T22:43:38Z",
-    "html_url": "https://github.com/SchulzCode/Y2Linux/releases/tag/baseline-307",
-    "icon_url": "https://innioasis.app/assets/reborn_icon.jpg",
-    "icon_dark_url": "",
-    "assets": [
-      {
-        "id": 829395588,
-        "name": "bootimg.img.gz",
-        "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-307/bootimg.img.gz",
-        "size": 7603854,
-        "download_count": 11,
-        "content_type": "application/gzip",
-        "created_at": "2026-12-03T22:40:52Z",
-        "updated_at": "2026-12-03T22:41:02Z",
-        "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/829395588"
-      },
-      {
-        "id": 829396204,
-        "name": "linux-6.18.56.tar.xz",
-        "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-307/linux-6.18.56.tar.xz",
-        "size": 154807564,
-        "download_count": 2,
-        "content_type": "application/x-xz",
-        "created_at": "2026-12-03T22:41:03Z",
-        "updated_at": "2026-12-03T22:42:54Z",
-        "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/829396204"
-      },
-      {
-        "id": 829396751,
-        "name": "manifest.json",
-        "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-307/manifest.json",
-        "size": 4266,
-        "download_count": 22,
-        "content_type": "application/json",
-        "created_at": "2026-12-03T22:41:11Z",
-        "updated_at": "2026-12-03T22:41:11Z",
-        "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/829396751"
-      },
-      {
-        "id": 829396860,
-        "name": "manifest.sig",
-        "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-307/manifest.sig",
-        "size": 64,
-        "download_count": 21,
-        "content_type": "application/pgp-signature",
-        "created_at": "2026-12-03T22:41:13Z",
-        "updated_at": "2026-12-03T22:41:13Z",
-        "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/829396860"
-      },
-      {
-        "id": 829396925,
-        "name": "recovery.img.gz",
-        "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-307/recovery.img.gz",
-        "size": 7603870,
-        "download_count": 11,
-        "content_type": "application/gzip",
-        "created_at": "2026-12-03T22:41:14Z",
-        "updated_at": "2026-12-03T22:41:23Z",
-        "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/829396925"
-      },
-      {
-        "id": 829397547,
-        "name": "releases.json",
-        "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-307/releases.json",
-        "size": 303,
-        "download_count": 17,
-        "content_type": "application/json",
-        "created_at": "2026-12-03T22:41:24Z",
-        "updated_at": "2026-12-03T22:41:24Z",
-        "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/829397547"
-      },
-      {
-        "id": 829397666,
-        "name": "releases.sig",
-        "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-307/releases.sig",
-        "size": 64,
-        "download_count": 15,
-        "content_type": "application/pgp-signature",
-        "created_at": "2026-12-03T22:41:25Z",
-        "updated_at": "2026-12-03T22:41:25Z",
-        "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/829397666"
-      },
-      {
-        "id": 829397763,
-        "name": "rootfs.ext4.gz",
-        "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-307/rootfs.ext4.gz",
-        "size": 57325963,
-        "download_count": 11,
-        "content_type": "application/gzip",
-        "created_at": "2026-12-03T22:41:26Z",
-        "updated_at": "2026-12-03T22:42:21Z",
-        "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/829397763"
-      },
-      {
-        "id": 829395529,
-        "name": "SHA256SUMS",
-        "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-307/SHA256SUMS",
-        "size": 945,
-        "download_count": 3,
-        "content_type": "application/octet-stream",
-        "created_at": "2026-12-03T22:40:51Z",
-        "updated_at": "2026-12-03T22:40:52Z",
-        "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/829395529"
-      },
-      {
-        "id": 829395524,
-        "name": "Y2Linux-1.0.0-beta.9.3.54-first-install.zip",
-        "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-307/Y2Linux-1.0.0-beta.9.3.54-first-install.zip",
-        "size": 73526007,
-        "download_count": 26,
-        "content_type": "application/zip",
-        "created_at": "2026-12-03T22:40:51Z",
-        "updated_at": "2026-12-03T22:41:59Z",
-        "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/829395524"
-      },
-      {
-        "id": 829395545,
-        "name": "Y2Linux-1.0.0-beta.9.3.54-sources-buildroot-legal-info.tar",
-        "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-307/Y2Linux-1.0.0-beta.9.3.54-sources-buildroot-legal-info.tar",
-        "size": 22947840,
-        "download_count": 3,
-        "content_type": "application/x-tar",
-        "created_at": "2026-12-03T22:40:52Z",
-        "updated_at": "2026-12-03T22:41:10Z",
-        "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/829395545"
-      },
-      {
-        "id": 829395533,
-        "name": "Y2Linux-sources-third-party-8b306cd5181e.tar",
-        "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-307/Y2Linux-sources-third-party-8b306cd5181e.tar",
-        "size": 381706240,
-        "download_count": 2,
-        "content_type": "application/x-tar",
-        "created_at": "2026-12-03T22:40:51Z",
-        "updated_at": "2026-12-03T22:43:38Z",
-        "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/829395533"
-      },
-      {
-        "id": 829395527,
-        "name": "Y2Linux-sources-toolchain-f7cda4c7d213.tar",
-        "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-307/Y2Linux-sources-toolchain-f7cda4c7d213.tar",
-        "size": 142807040,
-        "download_count": 2,
-        "content_type": "application/x-tar",
-        "created_at": "2026-12-03T22:40:51Z",
-        "updated_at": "2026-12-03T22:42:39Z",
-        "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/829395527"
-      }
-    ],
-    "mirror_downloads": 20,
-    "downloads": 46,
-    "download_breakdown": {
-      "tag": "baseline-307",
-      "mirrors": "y1-community/y2linux-mirror",
-      "firmware": [
-        {
-          "name": "Y2Linux-1.0.0-beta.9.3.54-first-install.zip",
-          "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-307/Y2Linux-1.0.0-beta.9.3.54-first-install.zip",
-          "downloads": 27,
-          "mirror_downloads": 1
-        }
-      ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "Y2Linux-1.0.0-beta.9.3.54-first-install-windows.zip",
-          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-307/Y2Linux-1.0.0-beta.9.3.54-first-install-windows.zip",
-          "size": 263030785,
-          "downloads": 3
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "Y2Linux-1.0.0-beta.9.3.54-first-install-windows-legacy.zip",
-          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-307/Y2Linux-1.0.0-beta.9.3.54-first-install-windows-legacy.zip",
-          "size": 148123845,
-          "downloads": 3
-        },
-        {
-          "platform": "linux",
-          "name": "Y2Linux-1.0.0-beta.9.3.54-first-install-linux.zip",
-          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-307/Y2Linux-1.0.0-beta.9.3.54-first-install-linux.zip",
-          "size": 374968070,
-          "downloads": 3
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "Y2Linux-1.0.0-beta.9.3.54-first-install-linux-arm64.zip",
-          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-307/Y2Linux-1.0.0-beta.9.3.54-first-install-linux-arm64.zip",
-          "size": 199871140,
-          "downloads": 3
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "Y2Linux-1.0.0-beta.9.3.54-first-install-linux-legacy.zip",
-          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-307/Y2Linux-1.0.0-beta.9.3.54-first-install-linux-legacy.zip",
-          "size": 146538171,
-          "downloads": 3
-        },
-        {
-          "platform": "macos",
-          "name": "Y2Linux-1.0.0-beta.9.3.54-first-install-macos.zip",
-          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-307/Y2Linux-1.0.0-beta.9.3.54-first-install-macos.zip",
-          "size": 182540779,
-          "downloads": 4
         }
       ]
     }
