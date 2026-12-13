@@ -17,7 +17,7 @@
         "name": "rom-linux-arm64.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.9/rom-linux-arm64.zip",
         "size": 582535921,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-25T00:30:10Z",
         "updated_at": "2026-11-25T00:30:42Z",
@@ -28,7 +28,7 @@
         "name": "rom-linux-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.9/rom-linux-legacy.zip",
         "size": 529202878,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-23T00:36:43Z",
         "updated_at": "2026-11-23T00:37:25Z",
@@ -39,7 +39,7 @@
         "name": "rom-linux.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.9/rom-linux.zip",
         "size": 757632851,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-25T00:30:10Z",
         "updated_at": "2026-11-25T00:30:36Z",
@@ -50,7 +50,7 @@
         "name": "rom-macos.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.9/rom-macos.zip",
         "size": 565205529,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-23T00:37:26Z",
         "updated_at": "2026-11-23T00:37:51Z",
@@ -61,7 +61,7 @@
         "name": "rom-windows-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.9/rom-windows-legacy.zip",
         "size": 530788593,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-11-23T00:36:43Z",
         "updated_at": "2026-11-23T00:37:30Z",
@@ -72,7 +72,7 @@
         "name": "rom-windows.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.9/rom-windows.zip",
         "size": 645695613,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-23T00:36:43Z",
         "updated_at": "2026-11-23T00:37:33Z",
@@ -167,19 +167,19 @@
         "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/733262823"
       },
       {
-        "id": 869325422,
+        "id": 872501528,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.9/stats.txt",
         "size": 5718,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-12T08:51:06Z",
-        "updated_at": "2026-12-12T08:51:06Z",
-        "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/869325422"
+        "created_at": "2026-12-13T01:19:07Z",
+        "updated_at": "2026-12-13T01:19:07Z",
+        "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/872501528"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 4,
+    "downloads": 10,
     "download_breakdown": {
       "tag": "launcher-v0.9",
       "mirrors": "",
@@ -187,32 +187,32 @@
         {
           "name": "rom-linux-arm64.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.9/rom-linux-arm64.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom-linux-legacy.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.9/rom-linux-legacy.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom-linux.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.9/rom-linux.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.9/rom-macos.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom-windows-legacy.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.9/rom-windows-legacy.zip",
-          "downloads": 3
+          "downloads": 4
         },
         {
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.9/rom-windows.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom.zip",
@@ -276,7 +276,7 @@
         "name": "rom-linux-arm64.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.8/rom-linux-arm64.zip",
         "size": 582536875,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-25T00:24:52Z",
         "updated_at": "2026-11-25T00:25:38Z",
@@ -287,7 +287,7 @@
         "name": "rom-linux-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.8/rom-linux-legacy.zip",
         "size": 529203834,
-        "download_count": 5,
+        "download_count": 6,
         "content_type": "application/zip",
         "created_at": "2026-11-23T00:22:51Z",
         "updated_at": "2026-11-23T00:23:37Z",
@@ -298,7 +298,7 @@
         "name": "rom-linux.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.8/rom-linux.zip",
         "size": 757633805,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-25T00:24:52Z",
         "updated_at": "2026-11-25T00:25:47Z",
@@ -309,7 +309,7 @@
         "name": "rom-macos.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.8/rom-macos.zip",
         "size": 565206484,
-        "download_count": 5,
+        "download_count": 6,
         "content_type": "application/zip",
         "created_at": "2026-11-23T00:23:37Z",
         "updated_at": "2026-11-23T00:24:15Z",
@@ -320,7 +320,7 @@
         "name": "rom-windows-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.8/rom-windows-legacy.zip",
         "size": 530789549,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-23T00:22:50Z",
         "updated_at": "2026-11-23T00:23:39Z",
@@ -331,7 +331,7 @@
         "name": "rom-windows.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.8/rom-windows.zip",
         "size": 645696567,
-        "download_count": 5,
+        "download_count": 6,
         "content_type": "application/zip",
         "created_at": "2026-11-23T00:22:50Z",
         "updated_at": "2026-11-23T00:23:41Z",
@@ -426,19 +426,19 @@
         "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/733245253"
       },
       {
-        "id": 869325306,
+        "id": 872501373,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.8/stats.txt",
         "size": 5720,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-12T08:51:03Z",
-        "updated_at": "2026-12-12T08:51:04Z",
-        "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/869325306"
+        "created_at": "2026-12-13T01:19:04Z",
+        "updated_at": "2026-12-13T01:19:04Z",
+        "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/872501373"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 33,
+    "downloads": 39,
     "download_breakdown": {
       "tag": "launcher-v0.8",
       "mirrors": "",
@@ -446,32 +446,32 @@
         {
           "name": "rom-linux-arm64.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.8/rom-linux-arm64.zip",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "name": "rom-linux-legacy.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.8/rom-linux-legacy.zip",
-          "downloads": 5
+          "downloads": 6
         },
         {
           "name": "rom-linux.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.8/rom-linux.zip",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.8/rom-macos.zip",
-          "downloads": 5
+          "downloads": 6
         },
         {
           "name": "rom-windows-legacy.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.8/rom-windows-legacy.zip",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.8/rom-windows.zip",
-          "downloads": 5
+          "downloads": 6
         },
         {
           "name": "rom.zip",
@@ -535,7 +535,7 @@
         "name": "rom-linux-arm64.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.6/rom-linux-arm64.zip",
         "size": 582504667,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-25T00:19:49Z",
         "updated_at": "2026-11-25T00:20:19Z",
@@ -546,7 +546,7 @@
         "name": "rom-linux-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.6/rom-linux-legacy.zip",
         "size": 529171626,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-23T00:08:43Z",
         "updated_at": "2026-11-23T00:09:30Z",
@@ -557,7 +557,7 @@
         "name": "rom-linux.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.6/rom-linux.zip",
         "size": 757601597,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-25T00:19:49Z",
         "updated_at": "2026-11-25T00:20:25Z",
@@ -568,7 +568,7 @@
         "name": "rom-macos.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.6/rom-macos.zip",
         "size": 565174275,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-23T00:09:31Z",
         "updated_at": "2026-11-23T00:10:19Z",
@@ -579,7 +579,7 @@
         "name": "rom-windows-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.6/rom-windows-legacy.zip",
         "size": 530757341,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-23T00:08:43Z",
         "updated_at": "2026-11-23T00:09:30Z",
@@ -590,7 +590,7 @@
         "name": "rom-windows.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.6/rom-windows.zip",
         "size": 645664359,
-        "download_count": 5,
+        "download_count": 6,
         "content_type": "application/zip",
         "created_at": "2026-11-23T00:08:43Z",
         "updated_at": "2026-11-23T00:09:30Z",
@@ -685,19 +685,19 @@
         "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/733224874"
       },
       {
-        "id": 869325198,
+        "id": 872501258,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.6/stats.txt",
         "size": 5720,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-12T08:51:01Z",
-        "updated_at": "2026-12-12T08:51:01Z",
-        "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/869325198"
+        "created_at": "2026-12-13T01:19:02Z",
+        "updated_at": "2026-12-13T01:19:02Z",
+        "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/872501258"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 27,
+    "downloads": 33,
     "download_breakdown": {
       "tag": "launcher-v0.6",
       "mirrors": "",
@@ -705,32 +705,32 @@
         {
           "name": "rom-linux-arm64.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.6/rom-linux-arm64.zip",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "name": "rom-linux-legacy.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.6/rom-linux-legacy.zip",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "name": "rom-linux.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.6/rom-linux.zip",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.6/rom-macos.zip",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "name": "rom-windows-legacy.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.6/rom-windows-legacy.zip",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.6/rom-windows.zip",
-          "downloads": 5
+          "downloads": 6
         },
         {
           "name": "rom.zip",
@@ -794,7 +794,7 @@
         "name": "rom-linux-arm64.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.5/rom-linux-arm64.zip",
         "size": 582532845,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-25T00:14:42Z",
         "updated_at": "2026-11-25T00:15:09Z",
@@ -805,7 +805,7 @@
         "name": "rom-linux-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.5/rom-linux-legacy.zip",
         "size": 529199804,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-22T23:54:43Z",
         "updated_at": "2026-11-22T23:55:29Z",
@@ -816,7 +816,7 @@
         "name": "rom-linux.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.5/rom-linux.zip",
         "size": 757629775,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-25T00:14:42Z",
         "updated_at": "2026-11-25T00:15:24Z",
@@ -827,7 +827,7 @@
         "name": "rom-macos.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.5/rom-macos.zip",
         "size": 565202453,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-22T23:55:29Z",
         "updated_at": "2026-11-22T23:56:13Z",
@@ -838,7 +838,7 @@
         "name": "rom-windows-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.5/rom-windows-legacy.zip",
         "size": 530785519,
-        "download_count": 4,
+        "download_count": 5,
         "content_type": "application/zip",
         "created_at": "2026-11-22T23:54:43Z",
         "updated_at": "2026-11-22T23:55:29Z",
@@ -849,7 +849,7 @@
         "name": "rom-windows.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.5/rom-windows.zip",
         "size": 645692537,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-22T23:54:43Z",
         "updated_at": "2026-11-22T23:55:31Z",
@@ -944,19 +944,19 @@
         "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/733203038"
       },
       {
-        "id": 869325123,
+        "id": 872501134,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.5/stats.txt",
         "size": 5717,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-12T08:50:59Z",
-        "updated_at": "2026-12-12T08:50:59Z",
-        "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/869325123"
+        "created_at": "2026-12-13T01:18:59Z",
+        "updated_at": "2026-12-13T01:18:59Z",
+        "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/872501134"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 4,
+    "downloads": 10,
     "download_breakdown": {
       "tag": "launcher-v0.5",
       "mirrors": "",
@@ -964,32 +964,32 @@
         {
           "name": "rom-linux-arm64.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.5/rom-linux-arm64.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom-linux-legacy.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.5/rom-linux-legacy.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom-linux.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.5/rom-linux.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.5/rom-macos.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom-windows-legacy.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.5/rom-windows-legacy.zip",
-          "downloads": 4
+          "downloads": 5
         },
         {
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.5/rom-windows.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom.zip",
@@ -1053,7 +1053,7 @@
         "name": "rom-linux-arm64.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.3/rom-linux-arm64.zip",
         "size": 582504219,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-25T00:09:42Z",
         "updated_at": "2026-11-25T00:10:01Z",
@@ -1064,7 +1064,7 @@
         "name": "rom-linux-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.3/rom-linux-legacy.zip",
         "size": 529171178,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-22T23:40:26Z",
         "updated_at": "2026-11-22T23:41:15Z",
@@ -1075,7 +1075,7 @@
         "name": "rom-linux.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.3/rom-linux.zip",
         "size": 757601149,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-25T00:09:42Z",
         "updated_at": "2026-11-25T00:10:18Z",
@@ -1086,7 +1086,7 @@
         "name": "rom-macos.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.3/rom-macos.zip",
         "size": 565173827,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-22T23:41:14Z",
         "updated_at": "2026-11-22T23:41:51Z",
@@ -1097,7 +1097,7 @@
         "name": "rom-windows-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.3/rom-windows-legacy.zip",
         "size": 530756893,
-        "download_count": 5,
+        "download_count": 6,
         "content_type": "application/zip",
         "created_at": "2026-11-22T23:40:25Z",
         "updated_at": "2026-11-22T23:41:13Z",
@@ -1108,7 +1108,7 @@
         "name": "rom-windows.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.3/rom-windows.zip",
         "size": 645663911,
-        "download_count": 6,
+        "download_count": 7,
         "content_type": "application/zip",
         "created_at": "2026-11-22T23:40:26Z",
         "updated_at": "2026-11-22T23:41:19Z",
@@ -1203,19 +1203,19 @@
         "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/733180460"
       },
       {
-        "id": 869325042,
+        "id": 872501022,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.3/stats.txt",
         "size": 5719,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-12T08:50:57Z",
-        "updated_at": "2026-12-12T08:50:57Z",
-        "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/869325042"
+        "created_at": "2026-12-13T01:18:56Z",
+        "updated_at": "2026-12-13T01:18:57Z",
+        "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/872501022"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 30,
+    "downloads": 36,
     "download_breakdown": {
       "tag": "launcher-v0.3",
       "mirrors": "",
@@ -1223,32 +1223,32 @@
         {
           "name": "rom-linux-arm64.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.3/rom-linux-arm64.zip",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "name": "rom-linux-legacy.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.3/rom-linux-legacy.zip",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "name": "rom-linux.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.3/rom-linux.zip",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.3/rom-macos.zip",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "name": "rom-windows-legacy.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.3/rom-windows-legacy.zip",
-          "downloads": 5
+          "downloads": 6
         },
         {
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.3/rom-windows.zip",
-          "downloads": 6
+          "downloads": 7
         },
         {
           "name": "rom.zip",
@@ -1312,7 +1312,7 @@
         "name": "rom-linux-arm64.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.6hotfix4/rom-linux-arm64.zip",
         "size": 582214968,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-25T00:52:47Z",
         "updated_at": "2026-11-25T00:53:11Z",
@@ -1323,7 +1323,7 @@
         "name": "rom-linux-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.6hotfix4/rom-linux-legacy.zip",
         "size": 528881963,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-23T01:35:00Z",
         "updated_at": "2026-11-23T01:35:45Z",
@@ -1334,7 +1334,7 @@
         "name": "rom-linux.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.6hotfix4/rom-linux.zip",
         "size": 757311898,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-25T00:52:47Z",
         "updated_at": "2026-11-25T00:53:40Z",
@@ -1345,7 +1345,7 @@
         "name": "rom-macos.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.6hotfix4/rom-macos.zip",
         "size": 564884575,
-        "download_count": 6,
+        "download_count": 7,
         "content_type": "application/zip",
         "created_at": "2026-11-23T01:35:46Z",
         "updated_at": "2026-11-23T01:36:25Z",
@@ -1356,7 +1356,7 @@
         "name": "rom-windows-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.6hotfix4/rom-windows-legacy.zip",
         "size": 530467676,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-11-23T01:35:00Z",
         "updated_at": "2026-11-23T01:35:46Z",
@@ -1367,7 +1367,7 @@
         "name": "rom-windows.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.6hotfix4/rom-windows.zip",
         "size": 645374660,
-        "download_count": 11,
+        "download_count": 12,
         "content_type": "application/zip",
         "created_at": "2026-11-23T01:35:00Z",
         "updated_at": "2026-11-23T01:35:52Z",
@@ -1539,19 +1539,19 @@
         "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/733346251"
       },
       {
-        "id": 869325922,
+        "id": 872502030,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.6hotfix4/stats.txt",
         "size": 7566,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-12T08:51:13Z",
-        "updated_at": "2026-12-12T08:51:13Z",
-        "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/869325922"
+        "created_at": "2026-12-13T01:19:15Z",
+        "updated_at": "2026-12-13T01:19:16Z",
+        "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/872502030"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 26,
+    "downloads": 32,
     "download_breakdown": {
       "tag": "launcher-v0.11.6hotfix4",
       "mirrors": "",
@@ -1559,32 +1559,32 @@
         {
           "name": "rom-linux-arm64.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.6hotfix4/rom-linux-arm64.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom-linux-legacy.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.6hotfix4/rom-linux-legacy.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom-linux.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.6hotfix4/rom-linux.zip",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.6hotfix4/rom-macos.zip",
-          "downloads": 6
+          "downloads": 7
         },
         {
           "name": "rom-windows-legacy.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.6hotfix4/rom-windows-legacy.zip",
-          "downloads": 3
+          "downloads": 4
         },
         {
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.6hotfix4/rom-windows.zip",
-          "downloads": 11
+          "downloads": 12
         },
         {
           "name": "rom.zip",
@@ -1683,7 +1683,7 @@
         "name": "rom-linux-arm64.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.6/rom-linux-arm64.zip",
         "size": 582200702,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-25T00:45:14Z",
         "updated_at": "2026-11-25T00:45:55Z",
@@ -1694,7 +1694,7 @@
         "name": "rom-linux-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.6/rom-linux-legacy.zip",
         "size": 528867673,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/zip",
         "created_at": "2026-11-23T01:15:07Z",
         "updated_at": "2026-11-23T01:15:59Z",
@@ -1705,7 +1705,7 @@
         "name": "rom-linux.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.6/rom-linux.zip",
         "size": 757297632,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-25T00:45:14Z",
         "updated_at": "2026-11-25T00:45:58Z",
@@ -1716,7 +1716,7 @@
         "name": "rom-macos.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.6/rom-macos.zip",
         "size": 564870310,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/zip",
         "created_at": "2026-11-23T01:15:31Z",
         "updated_at": "2026-11-23T01:15:58Z",
@@ -1727,7 +1727,7 @@
         "name": "rom-windows-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.6/rom-windows-legacy.zip",
         "size": 530453388,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-11-23T01:15:07Z",
         "updated_at": "2026-11-23T01:15:30Z",
@@ -1738,7 +1738,7 @@
         "name": "rom-windows.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.6/rom-windows.zip",
         "size": 645360394,
-        "download_count": 4,
+        "download_count": 5,
         "content_type": "application/zip",
         "created_at": "2026-11-23T01:15:07Z",
         "updated_at": "2026-11-23T01:16:07Z",
@@ -1910,19 +1910,19 @@
         "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/733319108"
       },
       {
-        "id": 869325767,
+        "id": 872501902,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.6/stats.txt",
         "size": 7564,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-12T08:51:10Z",
-        "updated_at": "2026-12-12T08:51:11Z",
-        "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/869325767"
+        "created_at": "2026-12-13T01:19:12Z",
+        "updated_at": "2026-12-13T01:19:13Z",
+        "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/872501902"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 24,
+    "downloads": 30,
     "download_breakdown": {
       "tag": "launcher-v0.11.6",
       "mirrors": "",
@@ -1930,32 +1930,32 @@
         {
           "name": "rom-linux-arm64.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.6/rom-linux-arm64.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom-linux-legacy.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.6/rom-linux-legacy.zip",
-          "downloads": 1
+          "downloads": 2
         },
         {
           "name": "rom-linux.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.6/rom-linux.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.6/rom-macos.zip",
-          "downloads": 1
+          "downloads": 2
         },
         {
           "name": "rom-windows-legacy.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.6/rom-windows-legacy.zip",
-          "downloads": 3
+          "downloads": 4
         },
         {
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.6/rom-windows.zip",
-          "downloads": 4
+          "downloads": 5
         },
         {
           "name": "rom.zip",
@@ -2054,7 +2054,7 @@
         "name": "rom-linux-arm64.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.5/rom-linux-arm64.zip",
         "size": 582203978,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-25T00:37:40Z",
         "updated_at": "2026-11-25T00:38:14Z",
@@ -2065,7 +2065,7 @@
         "name": "rom-linux-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.5/rom-linux-legacy.zip",
         "size": 528870949,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-11-23T00:55:25Z",
         "updated_at": "2026-11-23T00:56:20Z",
@@ -2076,7 +2076,7 @@
         "name": "rom-linux.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.5/rom-linux.zip",
         "size": 757300908,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-25T00:37:40Z",
         "updated_at": "2026-11-25T00:38:23Z",
@@ -2087,7 +2087,7 @@
         "name": "rom-macos.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.5/rom-macos.zip",
         "size": 564873586,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-23T00:56:17Z",
         "updated_at": "2026-11-23T00:56:50Z",
@@ -2098,7 +2098,7 @@
         "name": "rom-windows-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.5/rom-windows-legacy.zip",
         "size": 530456666,
-        "download_count": 4,
+        "download_count": 5,
         "content_type": "application/zip",
         "created_at": "2026-11-23T00:55:25Z",
         "updated_at": "2026-11-23T00:56:16Z",
@@ -2109,7 +2109,7 @@
         "name": "rom-windows.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.5/rom-windows.zip",
         "size": 645363670,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-11-23T00:55:25Z",
         "updated_at": "2026-11-23T00:56:25Z",
@@ -2281,19 +2281,19 @@
         "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/733292335"
       },
       {
-        "id": 869325633,
+        "id": 872501725,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.5/stats.txt",
         "size": 7554,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-12T08:51:08Z",
-        "updated_at": "2026-12-12T08:51:08Z",
-        "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/869325633"
+        "created_at": "2026-12-13T01:19:09Z",
+        "updated_at": "2026-12-13T01:19:10Z",
+        "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/872501725"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 13,
+    "downloads": 19,
     "download_breakdown": {
       "tag": "launcher-v0.11.5",
       "mirrors": "",
@@ -2301,32 +2301,32 @@
         {
           "name": "rom-linux-arm64.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.5/rom-linux-arm64.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom-linux-legacy.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.5/rom-linux-legacy.zip",
-          "downloads": 3
+          "downloads": 4
         },
         {
           "name": "rom-linux.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.5/rom-linux.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.5/rom-macos.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom-windows-legacy.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.5/rom-windows-legacy.zip",
-          "downloads": 4
+          "downloads": 5
         },
         {
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.5/rom-windows.zip",
-          "downloads": 3
+          "downloads": 4
         },
         {
           "name": "rom.zip",
@@ -2425,7 +2425,7 @@
         "name": "rom-linux-arm64.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.4/rom-linux-arm64.zip",
         "size": 582220240,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-25T00:04:32Z",
         "updated_at": "2026-11-25T00:05:06Z",
@@ -2436,7 +2436,7 @@
         "name": "rom-linux-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.4/rom-linux-legacy.zip",
         "size": 528887209,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-11-22T23:25:37Z",
         "updated_at": "2026-11-22T23:26:26Z",
@@ -2447,7 +2447,7 @@
         "name": "rom-linux.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.4/rom-linux.zip",
         "size": 757317170,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-25T00:04:32Z",
         "updated_at": "2026-11-25T00:05:13Z",
@@ -2458,7 +2458,7 @@
         "name": "rom-macos.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.4/rom-macos.zip",
         "size": 564889848,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-11-22T23:26:26Z",
         "updated_at": "2026-11-22T23:27:04Z",
@@ -2469,7 +2469,7 @@
         "name": "rom-windows-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.4/rom-windows-legacy.zip",
         "size": 530472926,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-22T23:25:37Z",
         "updated_at": "2026-11-22T23:26:25Z",
@@ -2480,7 +2480,7 @@
         "name": "rom-windows.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.4/rom-windows.zip",
         "size": 645379932,
-        "download_count": 4,
+        "download_count": 5,
         "content_type": "application/zip",
         "created_at": "2026-11-22T23:25:38Z",
         "updated_at": "2026-11-22T23:26:32Z",
@@ -2652,19 +2652,19 @@
         "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/733158744"
       },
       {
-        "id": 869324925,
+        "id": 872500910,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.4/stats.txt",
         "size": 7554,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-12T08:50:55Z",
-        "updated_at": "2026-12-12T08:50:55Z",
-        "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/869324925"
+        "created_at": "2026-12-13T01:18:54Z",
+        "updated_at": "2026-12-13T01:18:54Z",
+        "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/872500910"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 16,
+    "downloads": 22,
     "download_breakdown": {
       "tag": "launcher-v0.11.4",
       "mirrors": "",
@@ -2672,32 +2672,32 @@
         {
           "name": "rom-linux-arm64.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.4/rom-linux-arm64.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom-linux-legacy.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.4/rom-linux-legacy.zip",
-          "downloads": 3
+          "downloads": 4
         },
         {
           "name": "rom-linux.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.4/rom-linux.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.4/rom-macos.zip",
-          "downloads": 3
+          "downloads": 4
         },
         {
           "name": "rom-windows-legacy.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.4/rom-windows-legacy.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.4/rom-windows.zip",
-          "downloads": 4
+          "downloads": 5
         },
         {
           "name": "rom.zip",
@@ -2796,7 +2796,7 @@
         "name": "rom-linux-arm64.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.1/rom-linux-arm64.zip",
         "size": 583006629,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-24T23:57:05Z",
         "updated_at": "2026-11-24T23:57:33Z",
@@ -2807,7 +2807,7 @@
         "name": "rom-linux-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.1/rom-linux-legacy.zip",
         "size": 529673596,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-11-22T23:06:44Z",
         "updated_at": "2026-11-22T23:07:27Z",
@@ -2818,7 +2818,7 @@
         "name": "rom-linux.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.1/rom-linux.zip",
         "size": 758103559,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-24T23:57:05Z",
         "updated_at": "2026-11-24T23:57:43Z",
@@ -2829,7 +2829,7 @@
         "name": "rom-macos.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.1/rom-macos.zip",
         "size": 565676238,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-11-22T23:07:27Z",
         "updated_at": "2026-11-22T23:07:55Z",
@@ -2840,7 +2840,7 @@
         "name": "rom-windows-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.1/rom-windows-legacy.zip",
         "size": 531259313,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-22T23:06:43Z",
         "updated_at": "2026-11-22T23:07:30Z",
@@ -2851,7 +2851,7 @@
         "name": "rom-windows.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.1/rom-windows.zip",
         "size": 646166321,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-22T23:06:43Z",
         "updated_at": "2026-11-22T23:07:49Z",
@@ -2946,19 +2946,19 @@
         "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/733120740"
       },
       {
-        "id": 869324807,
+        "id": 872500806,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.1/stats.txt",
         "size": 5720,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-12T08:50:52Z",
-        "updated_at": "2026-12-12T08:50:53Z",
-        "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/869324807"
+        "created_at": "2026-12-13T01:18:51Z",
+        "updated_at": "2026-12-13T01:18:51Z",
+        "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/872500806"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 6,
+    "downloads": 12,
     "download_breakdown": {
       "tag": "launcher-v0.11.1",
       "mirrors": "",
@@ -2966,32 +2966,32 @@
         {
           "name": "rom-linux-arm64.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.1/rom-linux-arm64.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom-linux-legacy.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.1/rom-linux-legacy.zip",
-          "downloads": 3
+          "downloads": 4
         },
         {
           "name": "rom-linux.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.1/rom-linux.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.1/rom-macos.zip",
-          "downloads": 3
+          "downloads": 4
         },
         {
           "name": "rom-windows-legacy.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.1/rom-windows-legacy.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.1/rom-windows.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom.zip",
@@ -3055,7 +3055,7 @@
         "name": "rom-linux-arm64.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11/rom-linux-arm64.zip",
         "size": 583018057,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-24T23:51:55Z",
         "updated_at": "2026-11-24T23:52:30Z",
@@ -3066,7 +3066,7 @@
         "name": "rom-linux-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11/rom-linux-legacy.zip",
         "size": 529685016,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:52:45Z",
         "updated_at": "2026-11-22T22:53:38Z",
@@ -3077,7 +3077,7 @@
         "name": "rom-linux.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11/rom-linux.zip",
         "size": 758114987,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-24T23:51:56Z",
         "updated_at": "2026-11-24T23:52:32Z",
@@ -3088,7 +3088,7 @@
         "name": "rom-macos.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11/rom-macos.zip",
         "size": 565687666,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:53:35Z",
         "updated_at": "2026-11-22T22:53:59Z",
@@ -3099,7 +3099,7 @@
         "name": "rom-windows-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11/rom-windows-legacy.zip",
         "size": 531270733,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:52:45Z",
         "updated_at": "2026-11-22T22:53:34Z",
@@ -3110,7 +3110,7 @@
         "name": "rom-windows.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11/rom-windows.zip",
         "size": 646177749,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:52:45Z",
         "updated_at": "2026-11-22T22:54:04Z",
@@ -3205,19 +3205,19 @@
         "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/733095338"
       },
       {
-        "id": 869324719,
+        "id": 872500676,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11/stats.txt",
         "size": 5717,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-12T08:50:50Z",
-        "updated_at": "2026-12-12T08:50:50Z",
-        "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/869324719"
+        "created_at": "2026-12-13T01:18:49Z",
+        "updated_at": "2026-12-13T01:18:49Z",
+        "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/872500676"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 3,
+    "downloads": 9,
     "download_breakdown": {
       "tag": "launcher-v0.11",
       "mirrors": "",
@@ -3225,32 +3225,32 @@
         {
           "name": "rom-linux-arm64.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11/rom-linux-arm64.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom-linux-legacy.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11/rom-linux-legacy.zip",
-          "downloads": 3
+          "downloads": 4
         },
         {
           "name": "rom-linux.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11/rom-linux.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11/rom-macos.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom-windows-legacy.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11/rom-windows-legacy.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11/rom-windows.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom.zip",
@@ -3314,7 +3314,7 @@
         "name": "rom-linux-arm64.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.10.1/rom-linux-arm64.zip",
         "size": 583475415,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T23:46:55Z",
         "updated_at": "2026-11-24T23:47:15Z",
@@ -3325,7 +3325,7 @@
         "name": "rom-linux-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.10.1/rom-linux-legacy.zip",
         "size": 530142380,
-        "download_count": 5,
+        "download_count": 6,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:38:44Z",
         "updated_at": "2026-11-22T22:39:38Z",
@@ -3336,7 +3336,7 @@
         "name": "rom-linux.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.10.1/rom-linux.zip",
         "size": 758572345,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T23:46:55Z",
         "updated_at": "2026-11-24T23:47:32Z",
@@ -3347,7 +3347,7 @@
         "name": "rom-macos.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.10.1/rom-macos.zip",
         "size": 566145025,
-        "download_count": 4,
+        "download_count": 5,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:39:11Z",
         "updated_at": "2026-11-22T22:39:40Z",
@@ -3358,7 +3358,7 @@
         "name": "rom-windows-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.10.1/rom-windows-legacy.zip",
         "size": 531728097,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:38:44Z",
         "updated_at": "2026-11-22T22:39:10Z",
@@ -3369,7 +3369,7 @@
         "name": "rom-windows.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.10.1/rom-windows.zip",
         "size": 646635107,
-        "download_count": 5,
+        "download_count": 6,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:38:44Z",
         "updated_at": "2026-11-22T22:39:41Z",
@@ -3464,19 +3464,19 @@
         "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/733071471"
       },
       {
-        "id": 869324615,
+        "id": 872500527,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.10.1/stats.txt",
         "size": 5723,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-12T08:50:48Z",
-        "updated_at": "2026-12-12T08:50:48Z",
-        "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/869324615"
+        "created_at": "2026-12-13T01:18:46Z",
+        "updated_at": "2026-12-13T01:18:46Z",
+        "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/872500527"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 32,
+    "downloads": 38,
     "download_breakdown": {
       "tag": "launcher-v0.10.1",
       "mirrors": "",
@@ -3484,32 +3484,32 @@
         {
           "name": "rom-linux-arm64.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.10.1/rom-linux-arm64.zip",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "name": "rom-linux-legacy.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.10.1/rom-linux-legacy.zip",
-          "downloads": 5
+          "downloads": 6
         },
         {
           "name": "rom-linux.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.10.1/rom-linux.zip",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.10.1/rom-macos.zip",
-          "downloads": 4
+          "downloads": 5
         },
         {
           "name": "rom-windows-legacy.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.10.1/rom-windows-legacy.zip",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.10.1/rom-windows.zip",
-          "downloads": 5
+          "downloads": 6
         },
         {
           "name": "rom.zip",
@@ -3573,7 +3573,7 @@
         "name": "rom-linux-arm64.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.10/rom-linux-arm64.zip",
         "size": 583475307,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T23:41:44Z",
         "updated_at": "2026-11-24T23:42:12Z",
@@ -3584,7 +3584,7 @@
         "name": "rom-linux-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.10/rom-linux-legacy.zip",
         "size": 530142266,
-        "download_count": 5,
+        "download_count": 6,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:24:44Z",
         "updated_at": "2026-11-22T22:25:32Z",
@@ -3595,7 +3595,7 @@
         "name": "rom-linux.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.10/rom-linux.zip",
         "size": 758572237,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-24T23:41:44Z",
         "updated_at": "2026-11-24T23:42:21Z",
@@ -3606,7 +3606,7 @@
         "name": "rom-macos.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.10/rom-macos.zip",
         "size": 566144915,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:25:31Z",
         "updated_at": "2026-11-22T22:26:12Z",
@@ -3617,7 +3617,7 @@
         "name": "rom-windows-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.10/rom-windows-legacy.zip",
         "size": 531727983,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:24:44Z",
         "updated_at": "2026-11-22T22:25:30Z",
@@ -3628,7 +3628,7 @@
         "name": "rom-windows.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.10/rom-windows.zip",
         "size": 646634999,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:24:44Z",
         "updated_at": "2026-11-22T22:25:40Z",
@@ -3723,19 +3723,19 @@
         "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/733048077"
       },
       {
-        "id": 869324506,
+        "id": 872500407,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.10/stats.txt",
         "size": 5719,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-12T08:50:46Z",
-        "updated_at": "2026-12-12T08:50:46Z",
-        "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/869324506"
+        "created_at": "2026-12-13T01:18:43Z",
+        "updated_at": "2026-12-13T01:18:44Z",
+        "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/872500407"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 28,
+    "downloads": 34,
     "download_breakdown": {
       "tag": "launcher-v0.10",
       "mirrors": "",
@@ -3743,32 +3743,32 @@
         {
           "name": "rom-linux-arm64.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.10/rom-linux-arm64.zip",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "name": "rom-linux-legacy.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.10/rom-linux-legacy.zip",
-          "downloads": 5
+          "downloads": 6
         },
         {
           "name": "rom-linux.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.10/rom-linux.zip",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.10/rom-macos.zip",
-          "downloads": 3
+          "downloads": 4
         },
         {
           "name": "rom-windows-legacy.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.10/rom-windows-legacy.zip",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.10/rom-windows.zip",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "name": "rom.zip",
@@ -3832,7 +3832,7 @@
         "name": "rom-linux-arm64.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.1/rom-linux-arm64.zip",
         "size": 582533850,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-24T23:36:13Z",
         "updated_at": "2026-11-24T23:36:59Z",
@@ -3843,7 +3843,7 @@
         "name": "rom-linux-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.1/rom-linux-legacy.zip",
         "size": 529200805,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:10:48Z",
         "updated_at": "2026-11-22T22:11:34Z",
@@ -3854,7 +3854,7 @@
         "name": "rom-linux.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.1/rom-linux.zip",
         "size": 757630780,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-24T23:36:13Z",
         "updated_at": "2026-11-24T23:37:18Z",
@@ -3865,7 +3865,7 @@
         "name": "rom-macos.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.1/rom-macos.zip",
         "size": 565203459,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:11:35Z",
         "updated_at": "2026-11-22T22:12:15Z",
@@ -3876,7 +3876,7 @@
         "name": "rom-windows-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.1/rom-windows-legacy.zip",
         "size": 530786522,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:10:48Z",
         "updated_at": "2026-11-22T22:11:38Z",
@@ -3887,7 +3887,7 @@
         "name": "rom-windows.zip",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.1/rom-windows.zip",
         "size": 645693542,
-        "download_count": 4,
+        "download_count": 5,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:10:48Z",
         "updated_at": "2026-11-22T22:11:43Z",
@@ -3982,19 +3982,19 @@
         "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/733024087"
       },
       {
-        "id": 869324391,
+        "id": 872500318,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.1/stats.txt",
         "size": 5719,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-12T08:50:44Z",
-        "updated_at": "2026-12-12T08:50:44Z",
-        "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/869324391"
+        "created_at": "2026-12-13T01:18:41Z",
+        "updated_at": "2026-12-13T01:18:41Z",
+        "url": "https://api.github.com/repos/y1-community/y1_launcher-mirror/releases/assets/872500318"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 10,
+    "downloads": 16,
     "download_breakdown": {
       "tag": "launcher-v0.1",
       "mirrors": "",
@@ -4002,32 +4002,32 @@
         {
           "name": "rom-linux-arm64.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.1/rom-linux-arm64.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom-linux-legacy.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.1/rom-linux-legacy.zip",
-          "downloads": 3
+          "downloads": 4
         },
         {
           "name": "rom-linux.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.1/rom-linux.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.1/rom-macos.zip",
-          "downloads": 3
+          "downloads": 4
         },
         {
           "name": "rom-windows-legacy.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.1/rom-windows-legacy.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.1/rom-windows.zip",
-          "downloads": 4
+          "downloads": 5
         },
         {
           "name": "rom.zip",
