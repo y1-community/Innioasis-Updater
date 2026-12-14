@@ -17,7 +17,7 @@
         "name": "installer.exe",
         "browser_download_url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/installer.exe",
         "size": 98323238,
-        "download_count": 346,
+        "download_count": 348,
         "content_type": "application/x-msdownload",
         "created_at": "2026-11-22T20:54:58Z",
         "updated_at": "2026-11-22T20:55:37Z",
@@ -28,7 +28,7 @@
         "name": "Innioasis.Updater.for.Mac.dmg",
         "browser_download_url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/Innioasis.Updater.for.Mac.dmg",
         "size": 109258325,
-        "download_count": 70,
+        "download_count": 73,
         "content_type": "application/octet-stream",
         "created_at": "2026-11-22T20:55:02Z",
         "updated_at": "2026-11-22T20:56:07Z",
@@ -39,7 +39,7 @@
         "name": "UpdaterCE-Windows-Portable.zip",
         "browser_download_url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Windows-Portable.zip",
         "size": 189956744,
-        "download_count": 283,
+        "download_count": 287,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-11-22T20:56:53Z",
         "updated_at": "2026-11-22T20:59:52Z",
@@ -138,7 +138,7 @@
         "name": "UpdaterCE-Linux-Portable.zip",
         "browser_download_url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Linux-Portable.zip",
         "size": 304397377,
-        "download_count": 244,
+        "download_count": 248,
         "content_type": "application/zip",
         "created_at": "2026-11-24T16:48:02Z",
         "updated_at": "2026-11-24T16:49:56Z",
@@ -182,7 +182,7 @@
         "name": "UpdaterCE-Linux-Portable-arm64.zip",
         "browser_download_url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Linux-Portable-arm64.zip",
         "size": 128413832,
-        "download_count": 244,
+        "download_count": 248,
         "content_type": "application/zip",
         "created_at": "2026-11-24T16:48:57Z",
         "updated_at": "2026-11-24T16:49:48Z",
@@ -223,7 +223,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 771,
+    "downloads": 783,
     "download_breakdown": {
       "tag": "2.5.6.5",
       "mirrors": "",
@@ -231,17 +231,17 @@
         {
           "name": "UpdaterCE-Windows-Portable.zip",
           "url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Windows-Portable.zip",
-          "downloads": 283
+          "downloads": 287
         },
         {
           "name": "UpdaterCE-Linux-Portable.zip",
           "url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Linux-Portable.zip",
-          "downloads": 244
+          "downloads": 248
         },
         {
           "name": "UpdaterCE-Linux-Portable-arm64.zip",
           "url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Linux-Portable-arm64.zip",
-          "downloads": 244
+          "downloads": 248
         }
       ],
       "portable": []
@@ -873,7 +873,7 @@
         "name": "flash_tool_linux.zip",
         "browser_download_url": "https://github.com/y1-community/updater-ce-neo/releases/download/flash_tool/flash_tool_linux.zip",
         "size": 67786907,
-        "download_count": 28,
+        "download_count": 29,
         "content_type": "application/zip",
         "created_at": "2026-09-07T13:13:02Z",
         "updated_at": "2026-09-07T13:13:13Z",
@@ -892,7 +892,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 28,
+    "downloads": 29,
     "download_breakdown": {
       "tag": "flash_tool",
       "mirrors": "",
@@ -900,7 +900,7 @@
         {
           "name": "flash_tool_linux.zip",
           "url": "https://github.com/y1-community/updater-ce-neo/releases/download/flash_tool/flash_tool_linux.zip",
-          "downloads": 28
+          "downloads": 29
         }
       ],
       "portable": []
