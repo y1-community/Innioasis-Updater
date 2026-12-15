@@ -14,7 +14,7 @@ There are **275** catalog files in `i18n/catalogs/`.
 
 Placeholder, URL, and markup mismatches are not part of the coverage percentage. Before this branch the checker found **656** of them and **1** non-string entry (`pl`, `"reviewed": true` inside `strings`). After the repair the same command reports **0** mismatches and **0** syntax errors.
 
-## Launch languages, before and after
+## Batch 1, launch languages
 
 These are the locales in `CORE_LOCALES` in `scripts/i18n/translate.py`, plus the coverage of the whole source list. The safety batch adds 38 install sentences to every locale except Polish, which already had them. Nine of those sentences are not in `en.json` (the extract is behind a few live pages), so the translated count rises by less than 38. Polish copy was not edited; the catalog only lost a boolean `reviewed` field that had been stored inside `strings`, and its `count` was set to the real number of entries.
 
@@ -51,6 +51,45 @@ These are the locales in `CORE_LOCALES` in `scripts/i18n/translate.py`, plus the
 | cs | 5753 | 5780 | 1 | 1 | 78587 | 78558 | 6.84% | 6.88% | 5 | 0 |
 | ro | 5750 | 5777 | 3 | 3 | 78583 | 78554 | 6.84% | 6.88% | 6 | 0 |
 
+## Batch 2, launch languages
+
+Remeasured on `main` (`a87e6d72`) before this branch, then again after adding 34 install-guide sentences. The source list is still **84,359** strings in `i18n/strings/en.json` and **275** catalogs. Every one of the 34 sentences is a key in that list, so each launch catalog's translated count rises by 34. `same_gap` does not move. Mismatches stay **0**. The checker and the workflow were not changed.
+
+The sentences are the complete text nodes shared by the current `install/*.html` pages: the stock-restore backup warning, the stable-versus-nightly choice for Y1 and Y2, the Y1 and Y2 scatter and stock-restore links, the Y1 Type A / Type B note, the computer-setup block, and the Solar full-replacement warning. They are stored in `i18n/reviewed/install-guide-chrome.json`. Polish is included; those exact sentences were not in `pl.json`. Other catalogs were not edited.
+
+| Locale | Translated before | Translated after | same_gap before | same_gap after | Missing before | Missing after | Cover before | Cover after |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| de | 5787 | 5821 | 3 | 3 | 78548 | 78514 | 6.88% | 6.93% |
+| fr | 6149 | 6183 | 2 | 2 | 78177 | 78143 | 7.33% | 7.37% |
+| es | 6036 | 6070 | 2 | 2 | 78289 | 78255 | 7.19% | 7.23% |
+| pt-BR | 5255 | 5289 | 2 | 2 | 79089 | 79055 | 6.24% | 6.29% |
+| it | 5987 | 6021 | 2 | 2 | 78339 | 78305 | 7.13% | 7.17% |
+| nl | 6033 | 6067 | 3 | 3 | 78281 | 78247 | 7.20% | 7.24% |
+| pl | 6181 | 6215 | 270 | 270 | 77439 | 77405 | 7.88% | 7.92% |
+| ru | 6191 | 6225 | 1 | 1 | 78142 | 78108 | 7.37% | 7.41% |
+| uk | 6039 | 6073 | 1 | 1 | 78286 | 78252 | 7.20% | 7.24% |
+| tr | 5969 | 6003 | 2 | 2 | 78356 | 78322 | 7.11% | 7.15% |
+| ar | 6213 | 6247 | 1 | 1 | 78098 | 78064 | 7.42% | 7.46% |
+| he | 6075 | 6109 | 0 | 0 | 78256 | 78222 | 7.23% | 7.27% |
+| fa | 6072 | 6106 | 3 | 3 | 78238 | 78204 | 7.25% | 7.29% |
+| hi | 6204 | 6238 | 0 | 0 | 78112 | 78078 | 7.41% | 7.45% |
+| bn | 1191 | 1225 | 2 | 2 | 83141 | 83107 | 1.44% | 1.48% |
+| id | 5909 | 5943 | 0 | 0 | 78426 | 78392 | 7.03% | 7.07% |
+| ms | 1097 | 1131 | 3 | 3 | 83241 | 83207 | 1.32% | 1.36% |
+| fil | 1022 | 1056 | 5 | 5 | 83314 | 83280 | 1.23% | 1.27% |
+| vi | 5965 | 5999 | 1 | 1 | 78373 | 78339 | 7.09% | 7.13% |
+| th | 6177 | 6211 | 2 | 2 | 78146 | 78112 | 7.36% | 7.40% |
+| ja | 6171 | 6205 | 1 | 1 | 78154 | 78120 | 7.35% | 7.39% |
+| ko | 6105 | 6139 | 2 | 2 | 78219 | 78185 | 7.28% | 7.32% |
+| zh-CN | 6204 | 6238 | 1 | 1 | 78115 | 78081 | 7.40% | 7.44% |
+| zh-TW | 6197 | 6231 | 1 | 1 | 78122 | 78088 | 7.39% | 7.43% |
+| sv | 5689 | 5723 | 2 | 2 | 78649 | 78615 | 6.77% | 6.81% |
+| da | 5565 | 5599 | 6 | 6 | 78765 | 78731 | 6.62% | 6.66% |
+| fi | 5971 | 6005 | 3 | 3 | 78363 | 78329 | 7.10% | 7.14% |
+| no | 5721 | 5755 | 3 | 3 | 78611 | 78577 | 6.81% | 6.85% |
+| cs | 5780 | 5814 | 1 | 1 | 78558 | 78524 | 6.88% | 6.92% |
+| ro | 5777 | 5811 | 3 | 3 | 78554 | 78520 | 6.88% | 6.92% |
+
 ## Where the strings live
 
 | Location | Role |
@@ -59,7 +98,8 @@ These are the locales in `CORE_LOCALES` in `scripts/i18n/translate.py`, plus the
 | `i18n/strings/ui.json` | 1,727 strings harvested from the JS shell. |
 | `i18n/worklists/modals.json` | 98 dock and donation strings. Launch catalogs already contain almost all of them. |
 | `i18n/reviewed/core-ui.json`, `toolbar-donations-goals.json` | Hand-reviewed bundles. They disagree with the catalogs in places; see the backlog. |
-| `i18n/reviewed/safety-install.json` | The 38 install and safety sentences added in this pass, 29 languages. |
+| `i18n/reviewed/safety-install.json` | The 38 install and safety sentences added in batch 1, 29 languages. |
+| `i18n/reviewed/install-guide-chrome.json` | The 34 install-guide sentences added in batch 2, 30 launch languages including Polish. |
 | `i18n/catalogs/*.json` | Runtime lookup. Keys are English source text, plus updater-ce-neo message ids mixed in. |
 | `i18n/locales.json` | Locale registry, including `dir` for RTL. |
 | `docs/i18n-glossary-pl.md` | Polish style guide from the retranslation. Not changed here. |
@@ -67,9 +107,11 @@ These are the locales in `CORE_LOCALES` in `scripts/i18n/translate.py`, plus the
 
 Static suffix aliases that duplicate another code: `jp` (121) beside `ja` (124), `kr` (54) beside `ko` (124), `zh-cn` (53) beside `zh-CN` (124), `zh-tw` (53) beside `zh-TW` (124), `pt-br` (53) beside `pt-BR` (76), `pt-pt` (53) beside `pt-PT` (57).
 
-Coverage bands after this pass: **22** catalogs at 7% or more, **21** between 5% and 7%, **3** between 1% and 5% (`bn`, `ms`, `fil` are the thin launch ones), **229** under 1%.
+Coverage bands after batch 1, and still after batch 2: **22** catalogs at 7% or more, **21** between 5% and 7%, **3** between 1% and 5% (`bn`, `ms`, `fil` are the thin launch ones), **229** under 1%. The 34 new keys are about 0.04 percentage points, so no catalog changes band.
 
-## All catalogs after this pass
+## All catalogs after batch 2
+
+Unchanged locales keep the batch 1 counts. The 30 launch locales each gained 34 translated keys.
 
 | Locale | Catalog keys | Translated | same_ok | same_gap | Missing | Cover | Mismatches |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -82,7 +124,7 @@ Coverage bands after this pass: **22** catalogs at 7% or more, **21** between 5%
 | alz | 1580 | 483 | 12 | 3 | 83861 | 0.59% | 0 |
 | am | 1683 | 584 | 13 | 1 | 83761 | 0.71% | 0 |
 | ar-SA | 1928 | 751 | 33 | 1 | 83574 | 0.93% | 0 |
-| ar | 7919 | 6213 | 47 | 1 | 78098 | 7.42% | 0 |
+| ar | 7953 | 6247 | 47 | 1 | 78064 | 7.46% | 0 |
 | as | 1692 | 591 | 16 | 0 | 83752 | 0.72% | 0 |
 | av | 1704 | 605 | 14 | 0 | 83740 | 0.73% | 0 |
 | awa | 1692 | 593 | 14 | 0 | 83752 | 0.72% | 0 |
@@ -104,7 +146,7 @@ Coverage bands after this pass: **22** catalogs at 7% or more, **21** between 5%
 | bm-Nkoo | 1702 | 603 | 14 | 0 | 83742 | 0.73% | 0 |
 | bm | 1691 | 591 | 14 | 1 | 83753 | 0.72% | 0 |
 | bn-IN | 1871 | 718 | 22 | 2 | 83617 | 0.88% | 0 |
-| bn | 2398 | 1191 | 25 | 2 | 83141 | 1.44% | 0 |
+| bn | 2432 | 1225 | 25 | 2 | 83107 | 1.48% | 0 |
 | bo | 1693 | 590 | 16 | 2 | 83751 | 0.72% | 0 |
 | br | 1622 | 524 | 15 | 1 | 83819 | 0.64% | 0 |
 | bs | 1590 | 490 | 15 | 3 | 83851 | 0.60% | 0 |
@@ -124,13 +166,13 @@ Coverage bands after this pass: **22** catalogs at 7% or more, **21** between 5%
 | crh-Latn | 1689 | 588 | 16 | 0 | 83755 | 0.72% | 0 |
 | crh | 1703 | 604 | 14 | 0 | 83741 | 0.73% | 0 |
 | crs | 1602 | 505 | 15 | 0 | 83839 | 0.62% | 0 |
-| cs | 7189 | 5780 | 20 | 1 | 78558 | 6.88% | 0 |
+| cs | 7223 | 5814 | 20 | 1 | 78524 | 6.92% | 0 |
 | cv | 1676 | 578 | 13 | 0 | 83768 | 0.70% | 0 |
 | cy | 1646 | 546 | 14 | 1 | 83798 | 0.66% | 0 |
-| da | 6983 | 5565 | 23 | 6 | 78765 | 6.62% | 0 |
+| da | 7017 | 5599 | 23 | 6 | 78731 | 6.66% | 0 |
 | de-AT | 6647 | 5070 | 17 | 1 | 79271 | 6.03% | 0 |
 | de-CH | 6647 | 5070 | 17 | 1 | 79271 | 6.03% | 0 |
-| de | 7577 | 5787 | 21 | 3 | 78548 | 6.88% | 0 |
+| de | 7611 | 5821 | 21 | 3 | 78514 | 6.93% | 0 |
 | din | 1694 | 591 | 18 | 0 | 83750 | 0.72% | 0 |
 | doi | 1704 | 606 | 13 | 0 | 83740 | 0.73% | 0 |
 | dov | 1625 | 524 | 15 | 1 | 83819 | 0.64% | 0 |
@@ -151,21 +193,21 @@ Coverage bands after this pass: **22** catalogs at 7% or more, **21** between 5%
 | es-AR | 6914 | 5269 | 26 | 2 | 79062 | 6.28% | 0 |
 | es-ES | 6914 | 5269 | 26 | 2 | 79062 | 6.28% | 0 |
 | es-MX | 6914 | 5269 | 26 | 2 | 79062 | 6.28% | 0 |
-| es | 7965 | 6036 | 32 | 2 | 78289 | 7.19% | 0 |
+| es | 7999 | 6070 | 32 | 2 | 78255 | 7.23% | 0 |
 | et | 1646 | 544 | 15 | 2 | 83798 | 0.66% | 0 |
 | eu | 1637 | 535 | 15 | 2 | 83807 | 0.65% | 0 |
 | fa-AF | 1665 | 561 | 15 | 1 | 83782 | 0.68% | 0 |
-| fa | 7557 | 6072 | 46 | 3 | 78238 | 7.25% | 0 |
+| fa | 7591 | 6106 | 46 | 3 | 78204 | 7.29% | 0 |
 | ff | 1684 | 581 | 16 | 2 | 83760 | 0.71% | 0 |
-| fi | 7449 | 5971 | 22 | 3 | 78363 | 7.10% | 0 |
-| fil | 1121 | 1022 | 18 | 5 | 83314 | 1.23% | 0 |
+| fi | 7483 | 6005 | 22 | 3 | 78329 | 7.14% | 0 |
+| fil | 1155 | 1056 | 18 | 5 | 83280 | 1.27% | 0 |
 | fj | 1685 | 584 | 15 | 2 | 83758 | 0.71% | 0 |
 | fo | 1683 | 581 | 16 | 2 | 83760 | 0.71% | 0 |
 | fon | 1683 | 580 | 17 | 2 | 83760 | 0.71% | 0 |
 | fr-BE | 6949 | 5302 | 25 | 3 | 79029 | 6.31% | 0 |
 | fr-CA | 7317 | 5640 | 28 | 2 | 78689 | 6.72% | 0 |
 | fr-CH | 6949 | 5302 | 25 | 3 | 79029 | 6.31% | 0 |
-| fr | 8044 | 6149 | 31 | 2 | 78177 | 7.33% | 0 |
+| fr | 8078 | 6183 | 31 | 2 | 78143 | 7.37% | 0 |
 | fur | 1661 | 559 | 17 | 1 | 83782 | 0.68% | 0 |
 | fy | 1593 | 491 | 18 | 3 | 83847 | 0.60% | 0 |
 | ga | 1659 | 560 | 14 | 1 | 83784 | 0.68% | 0 |
@@ -178,8 +220,8 @@ Coverage bands after this pass: **22** catalogs at 7% or more, **21** between 5%
 | gv | 1677 | 575 | 16 | 2 | 83766 | 0.70% | 0 |
 | ha | 1646 | 545 | 14 | 3 | 83797 | 0.66% | 0 |
 | haw | 1622 | 525 | 16 | 0 | 83818 | 0.64% | 0 |
-| he | 6506 | 6075 | 28 | 0 | 78256 | 7.23% | 0 |
-| hi | 7675 | 6204 | 43 | 0 | 78112 | 7.41% | 0 |
+| he | 6540 | 6109 | 28 | 0 | 78222 | 7.27% | 0 |
+| hi | 7709 | 6238 | 43 | 0 | 78078 | 7.45% | 0 |
 | hil | 1586 | 487 | 14 | 4 | 83854 | 0.59% | 0 |
 | hmn | 1610 | 503 | 15 | 8 | 83833 | 0.61% | 0 |
 | hr | 1621 | 524 | 15 | 1 | 83819 | 0.64% | 0 |
@@ -188,16 +230,16 @@ Coverage bands after this pass: **22** catalogs at 7% or more, **21** between 5%
 | hu | 7250 | 5852 | 19 | 2 | 78486 | 6.96% | 0 |
 | hy | 1663 | 563 | 14 | 2 | 83780 | 0.68% | 0 |
 | iba | 1678 | 576 | 16 | 2 | 83765 | 0.70% | 0 |
-| id | 7331 | 5909 | 24 | 0 | 78426 | 7.03% | 0 |
+| id | 7365 | 5943 | 24 | 0 | 78392 | 7.07% | 0 |
 | ig | 1642 | 542 | 14 | 2 | 83801 | 0.66% | 0 |
 | ilo | 1681 | 574 | 16 | 7 | 83762 | 0.70% | 0 |
 | is | 1636 | 536 | 15 | 1 | 83807 | 0.65% | 0 |
 | it-CH | 6913 | 5251 | 25 | 5 | 79078 | 6.25% | 0 |
-| it | 7884 | 5987 | 31 | 2 | 78339 | 7.13% | 0 |
+| it | 7918 | 6021 | 31 | 2 | 78305 | 7.17% | 0 |
 | iu-Latn | 1670 | 594 | 16 | 0 | 83749 | 0.72% | 0 |
 | iu | 1675 | 599 | 15 | 1 | 83744 | 0.73% | 0 |
 | iw | 1648 | 551 | 14 | 2 | 83792 | 0.67% | 0 |
-| ja | 8108 | 6171 | 33 | 1 | 78154 | 7.35% | 0 |
+| ja | 8142 | 6205 | 33 | 1 | 78120 | 7.39% | 0 |
 | jam | 424 | 294 | 32 | 39 | 83994 | 0.39% | 0 |
 | jv | 605 | 523 | 15 | 4 | 83817 | 0.64% | 0 |
 | jw | 605 | 523 | 15 | 4 | 83817 | 0.64% | 0 |
@@ -210,7 +252,7 @@ Coverage bands after this pass: **22** catalogs at 7% or more, **21** between 5%
 | kl | 670 | 589 | 16 | 2 | 83752 | 0.72% | 0 |
 | km | 627 | 552 | 13 | 2 | 83792 | 0.67% | 0 |
 | kn | 644 | 564 | 15 | 2 | 83778 | 0.69% | 0 |
-| ko | 6991 | 6105 | 33 | 2 | 78219 | 7.28% | 0 |
+| ko | 7025 | 6139 | 33 | 2 | 78185 | 7.32% | 0 |
 | kr | 666 | 585 | 16 | 2 | 83756 | 0.71% | 0 |
 | kri | 651 | 569 | 16 | 3 | 83771 | 0.69% | 0 |
 | ktu | 669 | 589 | 16 | 1 | 83753 | 0.72% | 0 |
@@ -246,7 +288,7 @@ Coverage bands after this pass: **22** catalogs at 7% or more, **21** between 5%
 | mni-Mtei | 676 | 600 | 13 | 0 | 83746 | 0.73% | 0 |
 | mr | 634 | 554 | 15 | 2 | 83788 | 0.67% | 0 |
 | ms-Arab | 665 | 579 | 16 | 1 | 83763 | 0.71% | 0 |
-| ms | 1241 | 1097 | 18 | 3 | 83241 | 1.32% | 0 |
+| ms | 1275 | 1131 | 18 | 3 | 83207 | 1.36% | 0 |
 | mt | 595 | 513 | 17 | 2 | 83827 | 0.63% | 0 |
 | mwr | 657 | 582 | 15 | 0 | 83762 | 0.71% | 0 |
 | my | 593 | 519 | 12 | 2 | 83826 | 0.63% | 0 |
@@ -255,8 +297,8 @@ Coverage bands after this pass: **22** catalogs at 7% or more, **21** between 5%
 | new | 679 | 602 | 14 | 0 | 83743 | 0.73% | 0 |
 | nhe | 572 | 497 | 15 | 0 | 83847 | 0.61% | 0 |
 | nl-BE | 884 | 733 | 33 | 3 | 83590 | 0.91% | 0 |
-| nl | 6693 | 6033 | 42 | 3 | 78281 | 7.20% | 0 |
-| no | 6120 | 5721 | 24 | 3 | 78611 | 6.81% | 0 |
+| nl | 6727 | 6067 | 42 | 3 | 78247 | 7.24% | 0 |
+| no | 6154 | 5755 | 24 | 3 | 78577 | 6.85% | 0 |
 | nr | 610 | 529 | 16 | 2 | 83812 | 0.65% | 0 |
 | nso | 656 | 575 | 16 | 2 | 83766 | 0.70% | 0 |
 | nus | 656 | 575 | 16 | 2 | 83766 | 0.70% | 0 |
@@ -271,16 +313,16 @@ Coverage bands after this pass: **22** catalogs at 7% or more, **21** between 5%
 | pag | 541 | 463 | 14 | 5 | 83877 | 0.57% | 0 |
 | pam | 521 | 438 | 15 | 9 | 83897 | 0.54% | 0 |
 | pap | 588 | 511 | 15 | 2 | 83831 | 0.62% | 0 |
-| pl | 7864 | 6181 | 469 | 270 | 77439 | 7.88% | 0 |
+| pl | 7898 | 6215 | 469 | 270 | 77405 | 7.92% | 0 |
 | ps | 631 | 553 | 14 | 1 | 83791 | 0.67% | 0 |
-| pt-BR | 5963 | 5255 | 13 | 2 | 79089 | 6.24% | 0 |
+| pt-BR | 5997 | 5289 | 13 | 2 | 79055 | 6.29% | 0 |
 | pt-PT | 6525 | 5842 | 19 | 0 | 78498 | 6.95% | 0 |
 | pt | 6841 | 5971 | 22 | 1 | 78365 | 7.10% | 0 |
 | qu | 649 | 568 | 16 | 2 | 83773 | 0.69% | 0 |
 | rn | 646 | 566 | 15 | 2 | 83776 | 0.69% | 0 |
-| ro | 6177 | 5777 | 25 | 3 | 78554 | 6.88% | 0 |
+| ro | 6211 | 5811 | 25 | 3 | 78520 | 6.92% | 0 |
 | rom | 594 | 515 | 15 | 1 | 83828 | 0.63% | 0 |
-| ru | 8110 | 6191 | 25 | 1 | 78142 | 7.37% | 0 |
+| ru | 8144 | 6225 | 25 | 1 | 78108 | 7.41% | 0 |
 | rw | 616 | 539 | 14 | 0 | 83806 | 0.66% | 0 |
 | sa | 669 | 592 | 14 | 0 | 83753 | 0.72% | 0 |
 | sah | 639 | 566 | 13 | 0 | 83780 | 0.69% | 0 |
@@ -304,7 +346,7 @@ Coverage bands after this pass: **22** catalogs at 7% or more, **21** between 5%
 | st | 608 | 528 | 15 | 2 | 83814 | 0.64% | 0 |
 | su | 618 | 537 | 15 | 3 | 83804 | 0.65% | 0 |
 | sus | 535 | 459 | 13 | 3 | 83884 | 0.56% | 0 |
-| sv | 6072 | 5689 | 19 | 2 | 78649 | 6.77% | 0 |
+| sv | 6106 | 5723 | 19 | 2 | 78615 | 6.81% | 0 |
 | sw-KE | 204 | 133 | 11 | 2 | 84213 | 0.17% | 0 |
 | sw | 617 | 537 | 15 | 2 | 83805 | 0.65% | 0 |
 | szl | 6260 | 5913 | 28 | 2 | 78416 | 7.04% | 0 |
@@ -313,7 +355,7 @@ Coverage bands after this pass: **22** catalogs at 7% or more, **21** between 5%
 | te | 640 | 560 | 15 | 2 | 83782 | 0.68% | 0 |
 | tet | 585 | 510 | 14 | 1 | 83834 | 0.62% | 0 |
 | tg | 640 | 561 | 14 | 2 | 83782 | 0.68% | 0 |
-| th | 6937 | 6177 | 34 | 2 | 78146 | 7.36% | 0 |
+| th | 6971 | 6211 | 34 | 2 | 78112 | 7.40% | 0 |
 | ti | 658 | 579 | 16 | 0 | 83764 | 0.71% | 0 |
 | tiv | 669 | 588 | 16 | 2 | 83753 | 0.72% | 0 |
 | tk | 618 | 541 | 14 | 0 | 83804 | 0.66% | 0 |
@@ -321,7 +363,7 @@ Coverage bands after this pass: **22** catalogs at 7% or more, **21** between 5%
 | tn | 657 | 577 | 16 | 1 | 83765 | 0.70% | 0 |
 | to | 657 | 576 | 16 | 2 | 83765 | 0.70% | 0 |
 | tpi | 571 | 496 | 15 | 0 | 83848 | 0.61% | 0 |
-| tr | 6610 | 5969 | 32 | 2 | 78356 | 7.11% | 0 |
+| tr | 6644 | 6003 | 32 | 2 | 78322 | 7.15% | 0 |
 | trp | 664 | 584 | 17 | 0 | 83758 | 0.71% | 0 |
 | ts | 645 | 565 | 16 | 1 | 83777 | 0.69% | 0 |
 | tt | 645 | 568 | 14 | 0 | 83777 | 0.69% | 0 |
@@ -330,12 +372,12 @@ Coverage bands after this pass: **22** catalogs at 7% or more, **21** between 5%
 | tyv | 640 | 567 | 13 | 0 | 83779 | 0.69% | 0 |
 | udm | 649 | 573 | 13 | 0 | 83773 | 0.69% | 0 |
 | ug | 566 | 493 | 11 | 2 | 83853 | 0.60% | 0 |
-| uk | 6492 | 6039 | 33 | 1 | 78286 | 7.20% | 0 |
+| uk | 6526 | 6073 | 33 | 1 | 78252 | 7.24% | 0 |
 | ur | 643 | 564 | 15 | 1 | 83779 | 0.69% | 0 |
 | uz | 608 | 530 | 15 | 0 | 83814 | 0.65% | 0 |
 | ve | 657 | 576 | 16 | 2 | 83765 | 0.70% | 0 |
 | vec | 583 | 510 | 13 | 0 | 83836 | 0.62% | 0 |
-| vi | 6375 | 5965 | 20 | 1 | 78373 | 7.09% | 0 |
+| vi | 6409 | 5999 | 20 | 1 | 78339 | 7.13% | 0 |
 | war | 629 | 551 | 16 | 2 | 83790 | 0.67% | 0 |
 | wo | 651 | 570 | 15 | 3 | 83771 | 0.69% | 0 |
 | xh | 639 | 559 | 15 | 2 | 83783 | 0.68% | 0 |
@@ -344,9 +386,9 @@ Coverage bands after this pass: **22** catalogs at 7% or more, **21** between 5%
 | yua | 582 | 507 | 12 | 3 | 83837 | 0.62% | 0 |
 | yue | 663 | 586 | 14 | 0 | 83759 | 0.71% | 0 |
 | zap | 660 | 580 | 16 | 1 | 83762 | 0.71% | 0 |
-| zh-CN | 8128 | 6204 | 39 | 1 | 78115 | 7.40% | 0 |
+| zh-CN | 8162 | 6238 | 39 | 1 | 78081 | 7.44% | 0 |
 | zh-HK | 5943 | 5297 | 33 | 2 | 79027 | 6.32% | 0 |
-| zh-TW | 7098 | 6197 | 39 | 1 | 78122 | 7.39% | 0 |
+| zh-TW | 7132 | 6231 | 39 | 1 | 78088 | 7.43% | 0 |
 | zu | 630 | 550 | 15 | 2 | 83792 | 0.67% | 0 |
 
 ## Caveats
@@ -356,3 +398,4 @@ Coverage bands after this pass: **22** catalogs at 7% or more, **21** between 5%
 - A few repaired format strings got a missing `{placeholder}` appended when the original mask token had been deleted entirely. The placeholder is present and the checker accepts it; word order around that token may be awkward.
 - Nine of the new safety sentences are in the Polish catalog and on older or split page text, but not in the current `en.json`. They are in the locale catalogs anyway, because the runtime looks up the exact text node.
 - Coverage of the whole source list stays near 7% for a full launch language because most of the 84,359 strings are generated firmware and release pages. This pass does not pretend to close that gap.
+- Batch 2 does not translate install sentences that start with a comma or a full stop, or the same Y1/Y2 templates for G1, G3, G5, Q3, Q5, PR1, R1, and SR1. Those stay in the backlog.
