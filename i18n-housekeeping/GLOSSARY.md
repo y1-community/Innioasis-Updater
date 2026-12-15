@@ -37,6 +37,12 @@ use their own word in the catalogs (German Firmware, French firmware, Japanese
 ファームウェア, Chinese 固件 / 韌體, Russian прошивка). Match the existing
 catalog, do not invent a second term.
 
+`scatter` is the file type (`scatter.txt`), not the verb "to scatter". Keep
+the word scatter (German Scatter-Datei, Polish plik scatter, Chinese scatter
+文件). Do not use a word that means "dispersed" or "strewn". `nightly` is the
+test-channel option in Updater CE (Nightly-Builds). Do not translate it as
+"during the night".
+
 ## Wording already used for shared UI
 
 Use the catalog's existing short form when a new sentence names the same thing.
