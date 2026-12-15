@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Innioasis Y1 모듈식 빌드 시스템 및 구성 가이드 - Innioasis Updater</title>
+  <meta name="description" content="🌐 한국어 English ../BUILD GUIDE.md Innioasis Y1 모듈식 빌드 시스템 및 구성 가이드 이 문서는 Innioasis Y1 호스티드 리눅스 포트 및 liby1 하드웨어 SDK 를 위한 분리형 모듈식 빌드 아키텍처, 빌드 설정 옵션, 대화형 터미널 GUI TUI, 명령행 플래그">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/norocoral-nugget-y1-docs-kr-build_guide.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Innioasis Y1 모듈식 빌드 시스템 및 구성 가이드 - Innioasis Updater">
+  <meta property="og:description" content="🌐 한국어 English ../BUILD GUIDE.md Innioasis Y1 모듈식 빌드 시스템 및 구성 가이드 이 문서는 Innioasis Y1 호스티드 리눅스 포트 및 liby1 하드웨어 SDK 를 위한 분리형 모듈식 빌드 아키텍처, 빌드 설정 옵션, 대화형 터미널 GUI TUI, 명령행 플래그">
+  <meta property="og:url" content="https://innioasis.app/post-install/norocoral-nugget-y1-docs-kr-build_guide.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Innioasis Y1 모듈식 빌드 시스템 및 구성 가이드 - Innioasis Updater">
+  <meta name="twitter:description" content="🌐 한국어 English ../BUILD GUIDE.md Innioasis Y1 모듈식 빌드 시스템 및 구성 가이드 이 문서는 Innioasis Y1 호스티드 리눅스 포트 및 liby1 하드웨어 SDK 를 위한 분리형 모듈식 빌드 아키텍처, 빌드 설정 옵션, 대화형 터미널 GUI TUI, 명령행 플래그">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/norocoral-nugget-y1-docs-kr-build_guide.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/norocoral-nugget-y1-docs-kr-build_guide.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y1&amp;software=rockbox-240p-recommended-y1">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Rockbox (240p - recommended) · Y1</p><h1>Innioasis Y1 모듈식 빌드 시스템 및 구성 가이드</h1><p class="lumen-lead">Community firmware package for the Y1.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y1&amp;software=rockbox-240p-recommended-y1">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y1&amp;software=rockbox-240p-recommended-y1">Install guide</a></div></header><article class="lumen-doc-body"><p>🌐 <strong>한국어</strong> | <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fnorocoral%2Fnugget-y1%2Fblob%2FHEAD%2Fdocs%2FBUILD_GUIDE.md">English</a></p>
+<h1 id="innioasis-y1">Innioasis Y1 모듈식 빌드 시스템 및 구성 가이드</h1>
+<p>이 문서는 <strong>Innioasis Y1 호스티드 리눅스 포트</strong> 및 <strong><code>liby1</code> 하드웨어 SDK</strong>를 위한 분리형 모듈식 빌드 아키텍처, 빌드 설정 옵션, 대화형 터미널 GUI (TUI), 명령행 플래그 및 기기 배포 절차를 상세히 안내합니다.</p>
+<hr>
+<h2 id="1">1. 분리형 모듈식 아키텍처 개요</h2>
+<p>Innioasis Y1 소프트웨어 스택은 서로 독립적인 모듈형 구성 요소로 분리되어 있습니다:</p>
+<pre><code class="language-mermaid">flowchart TD
+    subgraph CONFIG[&quot;빌드 구성 및 설정&quot;]
+        CONF[&quot;build.conf&quot;]
+        TUI[&quot;터미널 그래픽 메뉴 (build_tui.py / --gui)&quot;]
+        CLI[&quot;명령행 플래그 (--only-liby1, --no-rockbox 등)&quot;]
+    end
+
+    subgraph CORE[&quot;모듈형 빌드 대상&quot;]
+        LIBY1[&quot;1. liby1 하드웨어 레이어 (liby1.a / liby1.so)&quot;]
+        ROOTFS[&quot;2. Initramfs 루트 파일시스템 및 유틸리티 (init, unmute_eac, splash)&quot;]
+        VIDEO[&quot;3. 비디오 디코더 (liby1video.so)&quot;]
+        APP[&quot;4. 타깃 애플리케이션 (Rockbox 또는 커스텀 C 앱)&quot;]
+        BOOT[&quot;5. 부트 이미지 (boot_nugget.img, 최대 6 MiB)&quot;]
+        SD[&quot;6. SD 카드 패키징 (.system/ 및 .rockbox/)&quot;]
+    end
+
+    CONFIG --&gt; CORE</code></pre>
+<h3>핵심 아키텍처 장점</h3>
+<ol><li><strong>Rockbox와의 완전한 분리:</strong> Rockbox 소스 트리가 전체 빌드 시스템에 강결합되지 않습니다. Rockbox를 컴파일하지 않고도 순수 최소 리눅스 SDK 및 부트 이미지를 빌드할 수 있으며, 개발자가 작성한 서드파티 C 바이너리를 단독으로 패키징할 수 있습니다.</li><li><strong>독립된 <code>.system</code> 스토리지 구조:</strong> 모든 시스템 라이브러리(<code>liby1.so</code>), 헤더(<code>liby1.h</code>), 블루투스 커널 모듈(<code>bt/</code>), 스플래시 화면(<code>*.raw</code>), 진단 로그(<code>y1_debug.txt</code>)는 <code>/mnt/sdcard/.system/</code>(<code>/.system</code>에 심볼릭 링크 연결)에 저장됩니다. Rockbox 고유 파일은 순수하게 <code>/mnt/sdcard/.rockbox/</code> 내부에만 보관됩니다.</li><li><strong>하드웨어 추상화 레이어 (<code>liby1</code>):</strong> Rockbox와 독립형 커스텀 애플리케이션 모두 종속성이 없는 단일 C 라이브러리(<code>liby1</code>)를 공통으로 링크하여 동작합니다.</li><li><strong>대화형 TUI 설정:</strong> 터미널 기반 그래픽 메뉴(<code>build.sh --gui</code>)를 통해 셸 스크립트를 직접 수정하지 않고도 빌드 구성 요소를 켜고 끄거나 컴파일 작업 수를 시각적으로 조절할 수 있습니다.</li></ol>
+<hr>
+<h2 id="2">2. 사전 준비 사항</h2>
+<h3>호스트 운영체제</h3>
+<ul><li><strong>지원 OS:</strong> Ubuntu 20.04 이상, Debian 11 이상, WSL2 (Windows 10/11 기반 Linux용 Windows 하위 시스템).</li><li><strong>아키텍처:</strong> x86_64 또는 aarch64.</li></ul>
+<h3>필수 패키지 설치</h3>
+<p>ARM 크로스 컴파일러 툴체인, Python 3, 압축 도구 및 빌드 유틸리티를 설치합니다:</p>
+<pre><code class="language-bash">sudo apt update
+sudo apt install -y \
+    build-essential \
+    gcc-arm-linux-gnueabihf \
+    g++-arm-linux-gnueabihf \
+    python3 \
+    python3-pip \
+    zip \
+    curl \
+    ccache</code></pre>
+<h3>필수 외부 파일</h3>
+<ol><li><strong>순정 <code>boot.img</code> (커널 및 안드로이드 듀얼 부팅 램디스크):</strong><p>Y1 Type A 순정 ROM(rom.zip)을 다운로드하여 <code>boot.img</code>를 추출한 뒤 <code>stock_rom/boot.img</code>에 저장합니다(또는 <code>STOCK_BOOT=/path/to/boot.img</code> 지정).</p></li><li><strong>Rockbox 소스 (<code>BUILD_ROCKBOX=1</code> 사용 시):</strong><p>이 저장소와 나란히 <code>https://github.com/norocoral/rockbox</code>를 클론(<code>../rockbox</code>)하거나 <code>ROCKBOX_SRC=/path/to/rockbox</code>를 지정합니다. ROM/SDK만 빌드하려면 <code>--no-rockbox</code>를 전달합니다.</p></li><li><strong>MediaTek 블루투스 바이너리 (<code>bt_blobs/</code>, 선택 사항):</strong><p>MediaTek 독점 블루투스 바이너리는 Git에서 제외되어 있습니다. <code>bt_blobs/</code>가 없어도 ROM 빌드 및 부팅은 가능하지만, 블루투스 A2DP를 포함하려면 순정 <code>/system</code> 덤프에서 해당 파일을 배치해야 합니다.</p></li></ol>
+<hr>
+<h2 id="3------gui-tui">3. 빌드 설정 및 대화형 터미널 GUI (TUI)</h2>
+<p>빌드 환경은 대화형 터미널 GUI를 실행하거나 <code>build.conf</code> 파일을 직접 편집하여 구성할 수 있습니다.</p>
+<h3 id="31--gui">3.1 터미널 GUI 실행</h3>
+<p>저장소 루트에서 아래 명령 중 하나를 실행합니다:</p>
+<pre><code class="language-bash">./build.sh --gui
+# 또는:
+./build.sh menuconfig
+# 또는 Python 스크립트 직접 실행:
+python3 tools/build_tui.py build.conf</code></pre>
+<h4 id="gui">GUI 조작법</h4>
+<ul><li><strong>위 / 아래 방향키 (또는 <code>k</code> / <code>j</code>):</strong> 설정 항목 및 퀵 액션 간 이동.</li><li><strong>스페이스바 (Space):</strong> 체크박스 토글 <code>[X]</code> / <code>[ ]</code> 또는 텍스트 입력창 열기.</li><li><strong>엔터 (Enter):</strong> 선택한 액션 실행 또는 값 변경.</li><li><strong><code>S</code>:</strong> 설정을 <code>build.conf</code>에 저장하고 종료.</li><li><strong><code>B</code>:</strong> 설정을 저장하고 즉시 빌드 시작.</li><li><strong><code>Q</code> (또는 <code>ESC</code>):</strong> 저장하지 않고 종료.</li></ul>
+<h3 id="32---buildconf">3.2 구성 파일 (<code>build.conf</code>)</h3>
+<p><a href="https://github.com/norocoral/nugget-y1/blob/HEAD/build.conf" target="_blank" rel="noopener noreferrer"><code>hosted_linux_port/build.conf</code></a>에 위치하며 세부 옵션은 다음과 같습니다:</p>
+<table><thead><tr><th style="text-align:left">항목</th><th style="text-align:left">기본값</th><th style="text-align:left">설명</th></tr></thead><tbody><tr><td style="text-align:left"><code>BUILD_LIBY1</code></td><td style="text-align:left"><code>1</code></td><td style="text-align:left">독립형 C 하드웨어 라이브러리(<code>liby1.a</code>, <code>liby1.so</code>, <code>hello_y1</code>) 빌드 여부.</td></tr><tr><td style="text-align:left"><code>BUILD_ROOTFS</code></td><td style="text-align:left"><code>1</code></td><td style="text-align:left">최소 루트 파일시스템 구성, 스플래시 이미지 RAW 변환, <code>init</code> 및 <code>unmute_eac</code> 컴파일 여부.</td></tr><tr><td style="text-align:left"><code>BUILD_BOOTIMG</code></td><td style="text-align:left"><code>1</code></td><td style="text-align:left">루트 파일시스템을 <code>ramdisk_nugget.img</code>로 묶고 MTK 커널 부트 이미지(<code>boot_nugget.img</code>)를 생성할지 여부.</td></tr><tr><td style="text-align:left"><code>BUILD_VIDEO_LIB</code></td><td style="text-align:left"><code>1</code></td><td style="text-align:left">하드웨어 비디오 가속 라이브러리 <code>liby1video.so</code>(NEON H.264/AAC) 빌드 여부.</td></tr><tr><td style="text-align:left"><code>BUILD_ROCKBOX</code></td><td style="text-align:left"><code>1</code></td><td style="text-align:left">Innioasis Y1 대상 Rockbox 애플리케이션(<code>build_y1/</code>) 빌드 여부.</td></tr><tr><td style="text-align:left"><code>BUILD_MEUI</code></td><td style="text-align:left"><code>1</code></td><td style="text-align:left">MeUI(<code>/.meui/</code>) 빌드.</td></tr><tr><td style="text-align:left"><code>BUILD_CONFIGAPP</code></td><td style="text-align:left"><code>1</code></td><td style="text-align:left">ConfigApp(<code>/.system/configapp/</code>) 빌드.</td></tr><tr><td style="text-align:left"><code>BUILD_BROWSER</code></td><td style="text-align:left"><code>1</code></td><td style="text-align:left">브라우저 애플릿(<code>/.applet/browser/</code>) 빌드.</td></tr><tr><td style="text-align:left"><code>BUILD_MODULES</code></td><td style="text-align:left"><code>1</code></td><td style="text-align:left"><code>nugget-modd</code> 및 내장 모듈(<code>/.modules/</code>) 빌드.</td></tr><tr><td style="text-align:left"><code>PACKAGE_SDCARD</code></td><td style="text-align:left"><code>1</code></td><td style="text-align:left">SD 카드 배포용 아카이브(<code>rockbox_sdcard.zip</code> 또는 <code>y1_sdcard.zip</code>) 패키징 여부.</td></tr><tr><td style="text-align:left"><code>BUNDLE_BT_BLOBS</code></td><td style="text-align:left"><code>1</code></td><td style="text-align:left">MediaTek MT6572/MT6627 블루투스 커널 모듈 및 펌웨어를 <code>/.system/bt/</code>에 번들링할지 여부.</td></tr><tr><td style="text-align:left"><code>BUNDLE_ANDROID_RAMDISK</code></td><td style="text-align:left"><code>1</code></td><td style="text-align:left">순정 안드로이드 램디스크를 <code>/.system/ramdisk_android.cpio.gz</code>에 복사하여 부트로더 메뉴 듀얼 부팅 지원.</td></tr><tr><td style="text-align:left"><code>CUSTOM_APP_BIN</code></td><td style="text-align:left"><code>&quot;&quot;</code></td><td style="text-align:left"><code>/.system/app</code>에 설치할 커스텀 ARM 바이너리 경로 (설정 시 부팅 시 Rockbox 대신 실행됨).</td></tr><tr><td style="text-align:left"><code>CROSS_COMPILE</code></td><td style="text-align:left"><code>&quot;arm-linux-gnueabihf-&quot;</code></td><td style="text-align:left">ARM 크로스 컴파일러 접두사.</td></tr><tr><td style="text-align:left"><code>USE_CCACHE</code></td><td style="text-align:left"><code>1</code></td><td style="text-align:left"><code>ccache</code>를 통한 증분 C 컴파일 가속 활성화 여부.</td></tr><tr><td style="text-align:left"><code>JOBS</code></td><td style="text-align:left"><code>0</code></td><td style="text-align:left">병렬 make 작업 수 (<code>0</code>으로 설정 시 <code>nproc</code>을 통해 CPU 코어 수 자동 감지).</td></tr></tbody></table>
+<hr>
+<h2 id="4">4. 명령행 플래그 및 빠른 빌드</h2>
+<p><code>build.sh</code>는 스크립트 자동화 및 빠른 부분 빌드를 위해 다양한 명령행 인수를 지원합니다:</p>
+<h3 id="rockbox------sd">전체 표준 빌드 (Rockbox + 커널 부트 이미지 + SD 카드 패키지)</h3>
+<pre><code class="language-bash">./build.sh</code></pre>
+<h3 id="github-----dist">GitHub 릴리즈 배포 패키지 빌드 (dist/)</h3>
+<p><a href="https://github.com/norocoral/nugget-y1/blob/HEAD/dist.conf" target="_blank" rel="noopener noreferrer"><code>dist.conf</code></a> 또는 <code>./build.sh --dist-config</code>로 설정합니다:</p>
+<pre><code class="language-bash">./build.sh --dist
+# 또는:
+./tools/make_dist.sh</code></pre>
+<p><code>dist/</code> 출력:</p>
+<ul><li><code>boot_nugget.img</code> (플래시용 부트 이미지)</li><li><code>rockbox_sdcard.zip</code> (<code>.rockbox/</code>, <code>.system/</code>, <code>.meui/</code>, <code>.applet/</code>, <code>.modules/</code>)</li><li><code>liby1-sdk.zip</code> (헤더, 라이브러리, 예제)</li><li><code>rom.zip</code> (Innioasis Updater CE, <code>BUILD_DIST_IUCE=1</code>일 때)</li><li><code>sha256sums.txt</code></li></ul>
+<h3 id="makefile">최상위 <code>Makefile</code></h3>
+<pre><code class="language-bash">make all       # liby1, configapp, meui, browser, modules, applets 빌드
+make stage     # dist/rockbox_sdcard/에 스테이징
+make modules   # nugget-modd만 빌드
+make check     # 스크립트, 모듈 매니페스트, Lua 문법 검사
+make clean     # 빌드 디렉터리 정리</code></pre>
+<h3 id="linux-sdk--rockbox">독립형 Linux SDK 빌드 (Rockbox 제외)</h3>
+<p>Rockbox를 컴파일하지 않고 <code>liby1</code>, 리눅스 rootfs, 부트 이미지, SD 카드 <code>.system/</code> SDK 패키지만 빠르게 빌드합니다:</p>
+<pre><code class="language-bash">./build.sh --no-rockbox</code></pre>
+<h3>특정 구성 요소 전용 빠른 빌드</h3>
+<pre><code class="language-bash"># liby1만 빌드 (liby1.a, liby1.so, examples/hello_y1)
+./build.sh --only-liby1
+
+# Linux initramfs 루트 파일시스템 및 네이티브 유틸리티만 빌드 (init, unmute_eac)
+./build.sh --only-rootfs
+
+# liby1, rootfs, 플래시용 boot_nugget.img만 빌드
+./build.sh --only-bootimg
+
+# 비디오 디코더 라이브러리만 빌드 (liby1video.so)
+./build.sh --only-video
+
+# Nugget 모듈만 빌드 (nugget-modd + 내장 Lua 모듈)
+./build.sh --only-modules</code></pre>
+<h3 id="c">커스텀 C 애플리케이션 배포</h3>
+<p><code>liby1</code>을 활용해 독립된 애플리케이션을 작성한 경우:</p>
+<pre><code class="language-bash">./build.sh --no-rockbox --custom-app /path/to/my_arm_app</code></pre>
+<p>빌드 시스템이 해당 실행 파일을 SD 카드 아카이브의 <code>/.system/app</code>에 배치합니다. 기기가 부팅되면 <code>/init</code>이 이를 감지하여 해당 애플리케이션을 자동으로 실행합니다.</p>
+<hr>
+<h2 id="5">5. 생성되는 빌드 결과물</h2>
+<p>빌드가 완료되면 <code>hosted_linux_port/</code> 디렉터리에 다음 파일들이 생성됩니다:</p>
+<table><thead><tr><th style="text-align:left">결과물 파일</th><th style="text-align:left">크기</th><th style="text-align:left">설명</th></tr></thead><tbody><tr><td style="text-align:left"><code>boot_nugget.img</code></td><td style="text-align:left">$le$ 6 MiB</td><td style="text-align:left"><strong>플래시용 부트 이미지:</strong> MT6572 벤더 리눅스 커널과 최소 initramfs 램디스크(<code>/init</code>, BusyBox, glibc 런타임)를 포함합니다. 기기의 <code>BOOTIMG</code> 파티션에 플래시합니다.</td></tr><tr><td style="text-align:left"><code>rockbox_sdcard.zip</code></td><td style="text-align:left">약 15–30 MB</td><td style="text-align:left"><strong>전체 SD 카드 배포판:</strong> <code>.rockbox/</code>(Rockbox 바이너리, 코덱, 테마, 폰트) 및 <code>.system/</code>(하드웨어 라이브러리, 블루투스 모듈, 부트로더 화면)을 포함합니다.</td></tr><tr><td style="text-align:left"><code>y1_sdcard.zip</code></td><td style="text-align:left">약 5–10 MB</td><td style="text-align:left"><strong>독립형 SDK 배포판:</strong> (<code>BUILD_ROCKBOX=0</code>일 때 생성) 순수 <code>.system/</code> 및 시스템 유틸리티로 구성됩니다.</td></tr><tr><td style="text-align:left"><code>liby1/build/liby1.a</code></td><td style="text-align:left">약 120 KB</td><td style="text-align:left"><code>liby1</code> 정적 라이브러리 아카이브.</td></tr><tr><td style="text-align:left"><code>liby1/build/liby1.so</code></td><td style="text-align:left">약 90 KB</td><td style="text-align:left"><code>liby1</code> 동적 공유 라이브러리.</td></tr></tbody></table>
+<hr>
+<h2 id="6">6. 기기 설치 및 플래시 가이드</h2>
+<h3 id="1-bootnuggetimg">1단계: <code>boot_nugget.img</code> 플래시</h3>
+<blockquote><p>[!IMPORTANT] Innioasis Y1의 내부 eMMC <code>BOOTIMG</code> 파티션 최대 허용 크기는 <strong>6,291,456 바이트 (6 MiB)</strong>입니다. <code>build.sh</code>는 이 크기를 초과하지 않도록 자동으로 검증합니다.</p></blockquote>
+<h4 id="a-sp-flash-tool--mediatek-mt6572">옵션 A: SP Flash Tool 사용 (MediaTek MT6572 권장)</h4>
+<ol><li>PC에서 <strong>SP Flash Tool</strong>을 실행합니다.</li><li>기기 덤프에 포함된 산란 파일(<code>MT6572_Android_scatter.txt</code>)을 로드합니다.</li><li>파티션 목록에서:<ul><li><strong><code>BOOTIMG</code> 파티션만</strong> 체크합니다.</li><li>다른 모든 파티션(<code>PRELOADER</code>, <code>RECOVERY</code>, <code>SYSTEM</code> 등)은 체크를 해제합니다.</li><li><code>BOOTIMG</code>의 위치 경로를 더블 클릭하여 <code>boot_nugget.img</code>를 지정합니다.</li></ul></li><li><strong>Download</strong> 버튼을 누릅니다.</li><li>Innioasis Y1에는 물리 <code>POWER</code>(전원) 또는 <code>VOLUME</code>(볼륨) 버튼이 없습니다. 기기 하단의 리셋 핀홀을 한 번 누른 뒤 USB 케이블로 PC에 연결하세요. 3초 이내에 플래시가 완료됩니다.</li></ol>
+<h4 id="b-fastboot">옵션 B: Fastboot 사용 (부트로더 언락 상태인 경우)</h4>
+<pre><code class="language-bash">fastboot flash boot boot_nugget.img
+fastboot reboot</code></pre>
+<h3 id="2-sd">2단계: SD 카드 리소스 설치</h3>
+<ol><li>MicroSD 카드를 <strong>FAT32</strong> (또는 exFAT)로 포맷합니다.</li><li>생성된 <code>rockbox_sdcard.zip</code>의 압축을 MicroSD 카드 루트 경로에 그대로 풉니다:<p><code></code>`text / (SD 카드 루트) |-- .system/ |   |-- lib/ |   |   |-- liby1.so |   |   |-- liby1video.so |   |-- include/ |   |   |-- liby1.h |   |-- bt/ |   |-- ramdisk_android.cpio.gz |   |-- y1_debug.txt |   |-- bootl_*.raw |-- .rockbox/ |   |-- rockbox |   |-- codecs/ |   |-- rocks/ |   |-- wps/ |-- Videos/ <code></code>`</p></li><li>MicroSD 카드를 Y1 슬롯에 삽입하고 전원을 켭니다.</li></ol>
+<hr>
+<h2 id="7">7. 듀얼 부팅 및 부트로더 메뉴</h2>
+<p>initramfs <code>/init</code>은 애플리케이션 시작 전에 그래픽 기반 부트로더 메뉴를 제공합니다:</p>
+<ul><li><strong>Pick 1 (Rockbox):</strong> MicroSD 카드의 Rockbox로 부팅합니다.</li><li><strong>Pick 2 (MeUI):</strong> MeUI 프런트엔드를 실행합니다 (<code>.meui/meui</code> 존재 시).</li><li><strong>Pick 3 (User Software):</strong> 사용자 정의 소프트웨어를 실행합니다 (<code>.custom/launch</code> 존재 시).</li><li><strong>Pick 4 (Android):</strong> 루트 파일시스템을 순정 안드로이드 램디스크(<code>ramdisk_android.cpio.gz</code>)로 교체하고 안드로이드 OS로 부팅합니다.</li><li><strong>Pick 5 (Shut down):</strong> 기기 전원을 안전하게 끕니다.</li><li><strong>Pick 6 (USB Mass Storage):</strong> MicroSD를 USB 대용량 저장소(Mass Storage)로 호스트 PC에 연결하여 음악/파일 전송 모드로 전환합니다.</li><li><strong>Pick 7 (Linux terminal (USB)):</strong> <code>/dev/ttyGS0</code> 및 <code>/dev/ttyGS1</code>을 통해 대화형 USB 시리얼 루트 셸을 실행합니다.</li></ul>
+<h3>메뉴 강제 진입 (메뉴 버튼 바이패스)</h3>
+<p>기기 전원을 켤 때 <strong>MENU</strong> 버튼을 누르고 있으면 설정 파일(<code>.system/system.cfg</code>)의 자동 부팅 설정과 상관없이 <strong>항상</strong> 부트로더 메뉴 화면에 즉시 진입합니다.</p></article><p class="lumen-doc-footer-note">These are Rockbox (240p - recommended)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y1&amp;software=rockbox-240p-recommended-y1">norocoral's <em>Rockbox (240p - recommended)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=norocoral%2Fnugget-y1&amp;software=rockbox-240p-recommended-y1" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

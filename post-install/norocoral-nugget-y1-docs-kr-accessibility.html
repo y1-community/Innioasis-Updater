@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>시스템 전역 접근성 (Accessibility) 서브시스템 - Innioasis Updater</title>
+  <meta name="description" content="🌐 한국어 English ../ACCESSIBILITY.md 시스템 전역 접근성 Accessibility 서브시스템 liby1 에 내장되어 있습니다. ConfigApp , MeUI , Browser , YTm , Rockbox 에서 공유합니다. ConfigApp → 설정 → 접근성 에서 설정합니다. --">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/norocoral-nugget-y1-docs-kr-accessibility.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="시스템 전역 접근성 (Accessibility) 서브시스템 - Innioasis Updater">
+  <meta property="og:description" content="🌐 한국어 English ../ACCESSIBILITY.md 시스템 전역 접근성 Accessibility 서브시스템 liby1 에 내장되어 있습니다. ConfigApp , MeUI , Browser , YTm , Rockbox 에서 공유합니다. ConfigApp → 설정 → 접근성 에서 설정합니다. --">
+  <meta property="og:url" content="https://innioasis.app/post-install/norocoral-nugget-y1-docs-kr-accessibility.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="시스템 전역 접근성 (Accessibility) 서브시스템 - Innioasis Updater">
+  <meta name="twitter:description" content="🌐 한국어 English ../ACCESSIBILITY.md 시스템 전역 접근성 Accessibility 서브시스템 liby1 에 내장되어 있습니다. ConfigApp , MeUI , Browser , YTm , Rockbox 에서 공유합니다. ConfigApp → 설정 → 접근성 에서 설정합니다. --">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/norocoral-nugget-y1-docs-kr-accessibility.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/norocoral-nugget-y1-docs-kr-accessibility.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y1&amp;software=rockbox-240p-recommended-y1">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Rockbox (240p - recommended) · Y1</p><h1>시스템 전역 접근성 (Accessibility) 서브시스템</h1><p class="lumen-lead">Community firmware package for the Y1.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y1&amp;software=rockbox-240p-recommended-y1">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y1&amp;software=rockbox-240p-recommended-y1">Install guide</a></div></header><article class="lumen-doc-body"><p>🌐 <strong>한국어</strong> | <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fnorocoral%2Fnugget-y1%2Fblob%2FHEAD%2Fdocs%2FACCESSIBILITY.md">English</a></p>
+<h1 id="accessibility">시스템 전역 접근성 (Accessibility) 서브시스템</h1>
+<p><code>liby1</code>에 내장되어 있습니다. <strong>ConfigApp</strong>, <strong>MeUI</strong>, <strong>Browser</strong>, <strong>YTm</strong>, <strong>Rockbox</strong>에서 공유합니다. <strong>ConfigApp → 설정 → 접근성</strong>에서 설정합니다.</p>
+<hr>
+<h2 id="1">1. 설정 저장 위치</h2>
+<p><code>key=value</code> 형식으로 저장:</p>
+<pre><code class="language-text">/mnt/sdcard/.system/accessibility.conf</code></pre>
+<ul><li><code>y1_a11y_set()</code>: 저장</li><li><code>y1_a11y_reload()</code>: 실행 중 변경 사항 다시 읽기</li></ul>
+<hr>
+<h2 id="2">2. 지원 접근성 옵션</h2>
+<table><thead><tr><th style="text-align:left">옵션</th><th style="text-align:left">설정 키</th><th style="text-align:left">범위 / 값</th><th style="text-align:left">기본값</th><th style="text-align:left">설명</th></tr></thead><tbody><tr><td style="text-align:left"><strong>고대비 모드</strong></td><td style="text-align:left"><code>high_contrast_mode</code></td><td style="text-align:left"><code>0</code> 끄기, <code>1</code> 라이트, <code>2</code> 다크, <code>3</code> 앰버, <code>4</code> 모노크롬</td><td style="text-align:left"><code>0</code></td><td style="text-align:left">고대비 색상</td></tr><tr><td style="text-align:left"><strong>동작 줄이기</strong></td><td style="text-align:left"><code>reduce_motion</code></td><td style="text-align:left"><code>0</code> / <code>1</code></td><td style="text-align:left"><code>0</code></td><td style="text-align:left">슬라이드 전환을 크로스페이드로 대체</td></tr><tr><td style="text-align:left"><strong>버튼 모양 강조</strong></td><td style="text-align:left"><code>button_shapes</code></td><td style="text-align:left"><code>0</code> / <code>1</code></td><td style="text-align:left"><code>0</code></td><td style="text-align:left">버튼 테두리/밑줄 표시</td></tr><tr><td style="text-align:left"><strong>글꼴 크기</strong></td><td style="text-align:left"><code>font_scale_pct</code></td><td style="text-align:left"><code>85</code> – <code>130</code> (%)</td><td style="text-align:left"><code>100</code></td><td style="text-align:left">전역 글꼴 크기</td></tr><tr><td style="text-align:left"><strong>스크롤 텍스트 속도</strong></td><td style="text-align:left"><code>marquee_speed_px</code></td><td style="text-align:left"><code>45</code> – <code>180</code> (px/s)</td><td style="text-align:left"><code>90</code></td><td style="text-align:left">긴 텍스트 스크롤 속도</td></tr><tr><td style="text-align:left"><strong>오디오 출력 제한</strong></td><td style="text-align:left"><code>audio_limit_pct</code></td><td style="text-align:left"><code>30</code> – <code>100</code> (%)</td><td style="text-align:left"><code>100</code></td><td style="text-align:left">최대 출력 볼륨</td></tr><tr><td style="text-align:left"><strong>모노 오디오</strong></td><td style="text-align:left"><code>mono_audio</code></td><td style="text-align:left"><code>0</code> / <code>1</code></td><td style="text-align:left"><code>0</code></td><td style="text-align:left">좌/우를 모노로 합산</td></tr><tr><td style="text-align:left"><strong>좌/우 밸런스</strong></td><td style="text-align:left"><code>audio_balance</code></td><td style="text-align:left"><code>-100</code> (좌) … <code>+100</code> (우)</td><td style="text-align:left"><code>0</code></td><td style="text-align:left">스테레오 밸런스</td></tr><tr><td style="text-align:left"><strong>길게 누르기 시간</strong></td><td style="text-align:left"><code>long_press_ms</code></td><td style="text-align:left"><code>300</code> – <code>2000</code> (ms)</td><td style="text-align:left"><code>600</code></td><td style="text-align:left">길게 누르기 인식 시간</td></tr></tbody></table>
+<hr>
+<h2 id="3-liby1-c-api">3. <code>liby1</code> C API 레퍼런스</h2>
+<p>헤더: <a href="https://github.com/norocoral/nugget-y1/blob/HEAD/liby1/include/liby1.h" target="_blank" rel="noopener noreferrer"><code>liby1/include/liby1.h</code></a></p>
+<pre><code class="language-c">enum y1_hc_mode {
+    Y1_HC_OFF   = 0,
+    Y1_HC_LIGHT = 1,
+    Y1_HC_DARK  = 2,
+    Y1_HC_AMBER = 3,
+    Y1_HC_MONO  = 4
+};
+
+struct y1_a11y_config {
+    int  high_contrast_mode; /* 0..4 (enum y1_hc_mode) */
+    bool reduce_motion;
+    bool button_shapes;
+    int  font_scale_pct;     /* 85..130 (기본 100) */
+    int  marquee_speed_px;   /* 45..180 (기본 90) */
+    int  audio_limit_pct;    /* 30..100 (기본 100) */
+    bool mono_audio;
+    int  audio_balance;      /* -100..+100 (기본 0) */
+    int  long_press_ms;      /* 300..2000 (기본 600) */
+};
+
+void  y1_a11y_get(struct y1_a11y_config *out);
+void  y1_a11y_set(const struct y1_a11y_config *cfg);
+void  y1_a11y_reload(void);
+
+bool  y1_a11y_high_contrast(void);
+int   y1_a11y_high_contrast_mode(void);
+bool  y1_a11y_reduce_motion(void);
+bool  y1_a11y_button_shapes(void);
+int   y1_a11y_font_scale_pct(void);
+float y1_a11y_font_scale(void);
+int   y1_a11y_marquee_speed_px(void);
+int   y1_a11y_long_press_ms(void);
+
+bool  y1_a11y_audio_dsp_active(void);
+void  y1_a11y_process_pcm(int16_t *stereo_s16, size_t frames);</code></pre>
+<h3>오디오</h3>
+<ul><li><code>liby1</code>이 오디오 출력 제한, 모노 오디오, 좌/우 밸런스를 자동 적용</li><li>커스텀 오디오 경로: <code>y1_a11y_process_pcm(buf, frames)</code> 호출 (16비트 스테레오 인터리브)</li></ul>
+<h3>마키</h3>
+<ul><li>긴 텍스트를 사용 가능한 전체 너비로 스크롤</li><li>속도는 <code>y1_a11y_marquee_speed_px()</code> 기준</li></ul></article><p class="lumen-doc-footer-note">These are Rockbox (240p - recommended)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y1&amp;software=rockbox-240p-recommended-y1">norocoral's <em>Rockbox (240p - recommended)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=norocoral%2Fnugget-y1&amp;software=rockbox-240p-recommended-y1" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

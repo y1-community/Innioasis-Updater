@@ -1,145 +1,53 @@
 [
   {
-    "id": 470778250,
-    "tag_name": "nightly-6b7d301",
-    "name": " Rockbox-Y1 Nightly-12-06-2026",
-    "body": "A soft-launch of something I worked on for a few months.\r\n\r\nNew:\r\n- Native Rockbox FM Radio + Voice Recording function\r\n- Keylock/Hold: press BACK + PLAY\r\n- A lot of refactoring to be able to submit this fork to upstream Rockbox, soon :tm: \r\n- Stability improvements\r\n- Y1 Helm\r\n\r\nY1 Helm: ([see also](https://github.com/rockbox-y1/y1-base-image))\r\n- Generic launcher and settings app for the Y1\r\n- Configurable default app, by default it launches into Rockbox at boot\r\n- Includes newest better-Y\r\n- Includes settings for date/time + shortcuts for bluetooth etc.\r\n- Includes a scrobble upload plugin that reads the Rockbox playback log directly (just enable it in the Rockbox settings)\r\n- Allows app-specific button remapping for any apps that were not made for the Y1\r\n- A better system-update feature\r\n\r\nA few notes:\r\n- While Y1 Helm will launch Rockbox by default, Rockbox is not a launcher anymore, and neither is better-Y (in this ROM). If you want to switch between the two or any other app, just press \"BACK\" in the main menu of either.\r\n- If any app ever gets stuck, the \"NEXT+PREV for 15s\" combination brings you back to Y1 Helm. Press and hold CENTER in the Apps menu if you need to kill or uninstall an app.\r\n- Shutdown in Y1 Helm: Press and hold the center button until something happens. Or do the same in Rockbox.",
+    "id": 482609598,
+    "tag_name": "nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7",
+    "name": "Rockbox-Y1 Nightly-15-12-2026",
+    "body": "",
     "draft": false,
     "prerelease": false,
-    "created_at": "2026-12-05T19:32:05Z",
-    "published_at": "2026-12-06T00:58:33Z",
-    "html_url": "https://github.com/rockbox-y1/rockbox/releases/tag/nightly-6b7d301",
+    "created_at": "2026-12-15T02:51:57Z",
+    "published_at": "2026-12-15T02:58:31Z",
+    "html_url": "https://github.com/rockbox-y1/rockbox/releases/tag/nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7",
     "icon_url": "https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png",
     "icon_dark_url": "",
     "assets": [
       {
-        "id": 838868430,
-        "name": "rom.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-6b7d301/rom.zip",
-        "size": 515531604,
-        "download_count": 25,
-        "content_type": "application/zip",
-        "created_at": "2026-12-06T00:44:12Z",
-        "updated_at": "2026-12-06T00:45:40Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/838868430"
+        "id": 882971279,
+        "name": "rockbox.apk",
+        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7/rockbox.apk",
+        "size": 15002265,
+        "download_count": 1,
+        "content_type": "application/vnd.android.package-archive",
+        "created_at": "2026-12-15T02:58:26Z",
+        "updated_at": "2026-12-15T02:58:27Z",
+        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/882971279"
       },
       {
-        "id": 838865154,
-        "name": "rom_type_b.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-6b7d301/rom_type_b.zip",
-        "size": 474875278,
-        "download_count": 5,
+        "id": 882971365,
+        "name": "update.zip",
+        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7/update.zip",
+        "size": 33575121,
+        "download_count": 4,
         "content_type": "application/zip",
-        "created_at": "2026-12-06T00:42:50Z",
-        "updated_at": "2026-12-06T00:44:12Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/838865154"
+        "created_at": "2026-12-15T02:58:28Z",
+        "updated_at": "2026-12-15T02:58:30Z",
+        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/882971365"
       }
     ],
-    "mirror_downloads": 21,
-    "downloads": 51,
+    "mirror_downloads": 0,
+    "downloads": 4,
     "download_breakdown": {
-      "tag": "nightly-6b7d301",
-      "mirrors": "y1-community/rockbox-mirror",
+      "tag": "nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7",
+      "mirrors": "",
       "firmware": [
         {
-          "name": "rom.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-6b7d301/rom.zip",
-          "downloads": 26,
-          "mirror_downloads": 1
-        },
-        {
-          "name": "rom_type_b.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-6b7d301/rom_type_b.zip",
-          "downloads": 6,
-          "mirror_downloads": 1
+          "name": "update.zip",
+          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7/update.zip",
+          "downloads": 4
         }
       ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-6b7d301/rom-windows.zip",
-          "size": 704725375,
-          "downloads": 2
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-6b7d301/rom-windows-legacy.zip",
-          "size": 589818379,
-          "downloads": 2
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-6b7d301/rom-linux.zip",
-          "size": 816662613,
-          "downloads": 3
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-6b7d301/rom-linux-arm64.zip",
-          "size": 641565683,
-          "downloads": 2
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-6b7d301/rom-linux-legacy.zip",
-          "size": 588232664,
-          "downloads": 2
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-6b7d301/rom-macos.zip",
-          "size": 624235193,
-          "downloads": 2
-        },
-        {
-          "platform": "windows",
-          "name": "rom_type_b-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-6b7d301/rom_type_b-windows.zip",
-          "size": 664123569,
-          "downloads": 1
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_type_b-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-6b7d301/rom_type_b-windows-legacy.zip",
-          "size": 549216591,
-          "downloads": 1
-        },
-        {
-          "platform": "linux",
-          "name": "rom_type_b-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-6b7d301/rom_type_b-linux.zip",
-          "size": 776060807,
-          "downloads": 1
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_type_b-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-6b7d301/rom_type_b-linux-arm64.zip",
-          "size": 600963877,
-          "downloads": 1
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_type_b-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-6b7d301/rom_type_b-linux-legacy.zip",
-          "size": 547630878,
-          "downloads": 1
-        },
-        {
-          "platform": "macos",
-          "name": "rom_type_b-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-6b7d301/rom_type_b-macos.zip",
-          "size": 583633392,
-          "downloads": 1
-        }
-      ]
+      "portable": []
     }
   },
   {
@@ -160,157 +68,20 @@
         "name": "rockbox.apk",
         "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6.1/rockbox.apk",
         "size": 16533880,
-        "download_count": 23,
+        "download_count": 25,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-11-12T13:10:02Z",
         "updated_at": "2026-11-12T13:10:04Z",
         "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/739536420"
-      },
-      {
-        "id": 739536855,
-        "name": "rom.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6.1/rom.zip",
-        "size": 581693789,
-        "download_count": 2374,
-        "content_type": "application/zip",
-        "created_at": "2026-11-12T13:10:11Z",
-        "updated_at": "2026-11-12T13:10:42Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/739536855"
-      },
-      {
-        "id": 739538696,
-        "name": "rom_type_b.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6.1/rom_type_b.zip",
-        "size": 495537505,
-        "download_count": 178,
-        "content_type": "application/zip",
-        "created_at": "2026-11-12T13:10:43Z",
-        "updated_at": "2026-11-12T13:10:59Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/739538696"
-      },
-      {
-        "id": 739536543,
-        "name": "update.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6.1/update.zip",
-        "size": 100165786,
-        "download_count": 82,
-        "content_type": "application/zip",
-        "created_at": "2026-11-12T13:10:05Z",
-        "updated_at": "2026-11-12T13:10:10Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/739536543"
       }
     ],
-    "mirror_downloads": 238,
-    "downloads": 2872,
+    "mirror_downloads": 249,
+    "downloads": 249,
     "download_breakdown": {
       "tag": "stable-v0.6.1",
       "mirrors": "y1-community/rockbox-mirror",
-      "firmware": [
-        {
-          "name": "rom.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6.1/rom.zip",
-          "downloads": 2378,
-          "mirror_downloads": 4
-        },
-        {
-          "name": "rom_type_b.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6.1/rom_type_b.zip",
-          "downloads": 181,
-          "mirror_downloads": 3
-        },
-        {
-          "name": "update.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6.1/update.zip",
-          "downloads": 86,
-          "mirror_downloads": 4
-        }
-      ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom-windows.zip",
-          "size": 712119168,
-          "downloads": 114
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom-windows-legacy.zip",
-          "size": 597212140,
-          "downloads": 14
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom-linux.zip",
-          "size": 824056406,
-          "downloads": 36
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom-linux-arm64.zip",
-          "size": 648959476,
-          "downloads": 9
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom-linux-legacy.zip",
-          "size": 595626423,
-          "downloads": 12
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom-macos.zip",
-          "size": 631628994,
-          "downloads": 17
-        },
-        {
-          "platform": "windows",
-          "name": "rom_type_b-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom_type_b-windows.zip",
-          "size": 626086640,
-          "downloads": 4
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_type_b-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom_type_b-windows-legacy.zip",
-          "size": 511179628,
-          "downloads": 4
-        },
-        {
-          "platform": "linux",
-          "name": "rom_type_b-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom_type_b-linux.zip",
-          "size": 738023878,
-          "downloads": 4
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_type_b-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom_type_b-linux-arm64.zip",
-          "size": 562926948,
-          "downloads": 4
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_type_b-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom_type_b-linux-legacy.zip",
-          "size": 509593913,
-          "downloads": 4
-        },
-        {
-          "platform": "macos",
-          "name": "rom_type_b-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom_type_b-macos.zip",
-          "size": 545596472,
-          "downloads": 5
-        }
-      ]
+      "firmware": [],
+      "portable": []
     }
   },
   {
@@ -336,152 +107,15 @@
         "created_at": "2026-11-10T00:03:58Z",
         "updated_at": "2026-11-10T00:03:58Z",
         "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/729462279"
-      },
-      {
-        "id": 729462505,
-        "name": "rom.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-a8c63c04f0030dca6bc193a437767e1838067b67/rom.zip",
-        "size": 585338623,
-        "download_count": 36,
-        "content_type": "application/zip",
-        "created_at": "2026-11-10T00:04:03Z",
-        "updated_at": "2026-11-10T00:04:21Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/729462505"
-      },
-      {
-        "id": 729463329,
-        "name": "rom_type_b.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-a8c63c04f0030dca6bc193a437767e1838067b67/rom_type_b.zip",
-        "size": 498701252,
-        "download_count": 26,
-        "content_type": "application/zip",
-        "created_at": "2026-11-10T00:04:22Z",
-        "updated_at": "2026-11-10T00:04:38Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/729463329"
-      },
-      {
-        "id": 729462356,
-        "name": "update.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-a8c63c04f0030dca6bc193a437767e1838067b67/update.zip",
-        "size": 99367473,
-        "download_count": 35,
-        "content_type": "application/zip",
-        "created_at": "2026-11-10T00:03:59Z",
-        "updated_at": "2026-11-10T00:04:02Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/729462356"
       }
     ],
     "mirror_downloads": 105,
-    "downloads": 202,
+    "downloads": 105,
     "download_breakdown": {
       "tag": "nightly-a8c63c04f0030dca6bc193a437767e1838067b67",
       "mirrors": "y1-community/rockbox-mirror",
-      "firmware": [
-        {
-          "name": "rom.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-a8c63c04f0030dca6bc193a437767e1838067b67/rom.zip",
-          "downloads": 40,
-          "mirror_downloads": 4
-        },
-        {
-          "name": "rom_type_b.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-a8c63c04f0030dca6bc193a437767e1838067b67/rom_type_b.zip",
-          "downloads": 30,
-          "mirror_downloads": 4
-        },
-        {
-          "name": "update.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-a8c63c04f0030dca6bc193a437767e1838067b67/update.zip",
-          "downloads": 39,
-          "mirror_downloads": 4
-        }
-      ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-a8c63c04f0030dca6bc193a437767e1838067b67/rom-windows.zip",
-          "size": 715764887,
-          "downloads": 11
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-a8c63c04f0030dca6bc193a437767e1838067b67/rom-windows-legacy.zip",
-          "size": 600858007,
-          "downloads": 9
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-a8c63c04f0030dca6bc193a437767e1838067b67/rom-linux.zip",
-          "size": 827702125,
-          "downloads": 13
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-a8c63c04f0030dca6bc193a437767e1838067b67/rom-linux-arm64.zip",
-          "size": 652605195,
-          "downloads": 7
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-a8c63c04f0030dca6bc193a437767e1838067b67/rom-linux-legacy.zip",
-          "size": 599272294,
-          "downloads": 9
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-a8c63c04f0030dca6bc193a437767e1838067b67/rom-macos.zip",
-          "size": 635274713,
-          "downloads": 11
-        },
-        {
-          "platform": "windows",
-          "name": "rom_type_b-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-a8c63c04f0030dca6bc193a437767e1838067b67/rom_type_b-windows.zip",
-          "size": 629254144,
-          "downloads": 8
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_type_b-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-a8c63c04f0030dca6bc193a437767e1838067b67/rom_type_b-windows-legacy.zip",
-          "size": 514347280,
-          "downloads": 7
-        },
-        {
-          "platform": "linux",
-          "name": "rom_type_b-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-a8c63c04f0030dca6bc193a437767e1838067b67/rom_type_b-linux.zip",
-          "size": 741191382,
-          "downloads": 5
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_type_b-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-a8c63c04f0030dca6bc193a437767e1838067b67/rom_type_b-linux-arm64.zip",
-          "size": 566094452,
-          "downloads": 4
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_type_b-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-a8c63c04f0030dca6bc193a437767e1838067b67/rom_type_b-linux-legacy.zip",
-          "size": 512761569,
-          "downloads": 4
-        },
-        {
-          "platform": "macos",
-          "name": "rom_type_b-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-a8c63c04f0030dca6bc193a437767e1838067b67/rom_type_b-macos.zip",
-          "size": 548763976,
-          "downloads": 5
-        }
-      ]
+      "firmware": [],
+      "portable": []
     }
   },
   {
@@ -507,323 +141,15 @@
         "created_at": "2026-10-29T00:50:28Z",
         "updated_at": "2026-10-29T00:50:29Z",
         "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/686875556"
-      },
-      {
-        "id": 686875882,
-        "name": "rom.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6/rom.zip",
-        "size": 588795445,
-        "download_count": 1132,
-        "content_type": "application/zip",
-        "created_at": "2026-10-29T00:50:36Z",
-        "updated_at": "2026-10-29T00:50:56Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/686875882"
-      },
-      {
-        "id": 686876719,
-        "name": "rom_type_b.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6/rom_type_b.zip",
-        "size": 502333716,
-        "download_count": 93,
-        "content_type": "application/zip",
-        "created_at": "2026-10-29T00:50:57Z",
-        "updated_at": "2026-10-29T00:51:14Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/686876719"
-      },
-      {
-        "id": 686875658,
-        "name": "update.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6/update.zip",
-        "size": 99371269,
-        "download_count": 68,
-        "content_type": "application/zip",
-        "created_at": "2026-10-29T00:50:30Z",
-        "updated_at": "2026-10-29T00:50:35Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/686875658"
       }
     ],
-    "mirror_downloads": 178,
-    "downloads": 1471,
+    "mirror_downloads": 179,
+    "downloads": 179,
     "download_breakdown": {
       "tag": "stable-v0.6",
       "mirrors": "y1-community/rockbox-mirror",
-      "firmware": [
-        {
-          "name": "rom.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6/rom.zip",
-          "downloads": 1135,
-          "mirror_downloads": 3
-        },
-        {
-          "name": "rom_type_b.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6/rom_type_b.zip",
-          "downloads": 96,
-          "mirror_downloads": 3
-        },
-        {
-          "name": "update.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6/update.zip",
-          "downloads": 73,
-          "mirror_downloads": 5
-        }
-      ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6/rom-windows.zip",
-          "size": 719225766,
-          "downloads": 57
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6/rom-windows-legacy.zip",
-          "size": 604318728,
-          "downloads": 9
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6/rom-linux.zip",
-          "size": 831163004,
-          "downloads": 19
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6/rom-linux-arm64.zip",
-          "size": 656066074,
-          "downloads": 11
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6/rom-linux-legacy.zip",
-          "size": 602733013,
-          "downloads": 7
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6/rom-macos.zip",
-          "size": 638735590,
-          "downloads": 23
-        },
-        {
-          "platform": "windows",
-          "name": "rom_type_b-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6/rom_type_b-windows.zip",
-          "size": 632877751,
-          "downloads": 7
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_type_b-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6/rom_type_b-windows-legacy.zip",
-          "size": 517970731,
-          "downloads": 6
-        },
-        {
-          "platform": "linux",
-          "name": "rom_type_b-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6/rom_type_b-linux.zip",
-          "size": 744814989,
-          "downloads": 8
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_type_b-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6/rom_type_b-linux-arm64.zip",
-          "size": 569718059,
-          "downloads": 7
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_type_b-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6/rom_type_b-linux-legacy.zip",
-          "size": 516385016,
-          "downloads": 6
-        },
-        {
-          "platform": "macos",
-          "name": "rom_type_b-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6/rom_type_b-macos.zip",
-          "size": 552387582,
-          "downloads": 7
-        }
-      ]
-    }
-  },
-  {
-    "id": 423118446,
-    "tag_name": "nightly-9c92b93a5d582b3819a119162a14ad0b4178d2cd",
-    "name": "Rockbox-Y1 Nightly-25-10-2026",
-    "body": "Adds seamless switching between Rockbox and better-Y without reboot",
-    "draft": false,
-    "prerelease": true,
-    "created_at": "2026-10-25T02:59:26Z",
-    "published_at": "2026-10-25T03:09:09Z",
-    "html_url": "https://github.com/rockbox-y1/rockbox/releases/tag/nightly-9c92b93a5d582b3819a119162a14ad0b4178d2cd",
-    "icon_url": "https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png",
-    "icon_dark_url": "",
-    "assets": [
-      {
-        "id": 673951155,
-        "name": "rockbox.apk",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-9c92b93a5d582b3819a119162a14ad0b4178d2cd/rockbox.apk",
-        "size": 16476536,
-        "download_count": 18,
-        "content_type": "application/vnd.android.package-archive",
-        "created_at": "2026-10-25T03:08:33Z",
-        "updated_at": "2026-10-25T03:08:34Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/673951155"
-      },
-      {
-        "id": 673951259,
-        "name": "rom.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-9c92b93a5d582b3819a119162a14ad0b4178d2cd/rom.zip",
-        "size": 584666672,
-        "download_count": 61,
-        "content_type": "application/zip",
-        "created_at": "2026-10-25T03:08:39Z",
-        "updated_at": "2026-10-25T03:08:58Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/673951259"
-      },
-      {
-        "id": 673951672,
-        "name": "rom_type_b.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-9c92b93a5d582b3819a119162a14ad0b4178d2cd/rom_type_b.zip",
-        "size": 499243368,
-        "download_count": 31,
-        "content_type": "application/zip",
-        "created_at": "2026-10-25T03:08:59Z",
-        "updated_at": "2026-10-25T03:09:08Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/673951672"
-      },
-      {
-        "id": 673951191,
-        "name": "update.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-9c92b93a5d582b3819a119162a14ad0b4178d2cd/update.zip",
-        "size": 99241893,
-        "download_count": 42,
-        "content_type": "application/zip",
-        "created_at": "2026-10-25T03:08:35Z",
-        "updated_at": "2026-10-25T03:08:38Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/673951191"
-      }
-    ],
-    "mirror_downloads": 124,
-    "downloads": 258,
-    "download_breakdown": {
-      "tag": "nightly-9c92b93a5d582b3819a119162a14ad0b4178d2cd",
-      "mirrors": "y1-community/rockbox-mirror",
-      "firmware": [
-        {
-          "name": "rom.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-9c92b93a5d582b3819a119162a14ad0b4178d2cd/rom.zip",
-          "downloads": 72,
-          "mirror_downloads": 11
-        },
-        {
-          "name": "rom_type_b.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-9c92b93a5d582b3819a119162a14ad0b4178d2cd/rom_type_b.zip",
-          "downloads": 42,
-          "mirror_downloads": 11
-        },
-        {
-          "name": "update.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-9c92b93a5d582b3819a119162a14ad0b4178d2cd/update.zip",
-          "downloads": 53,
-          "mirror_downloads": 11
-        }
-      ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-9c92b93a5d582b3819a119162a14ad0b4178d2cd/rom-windows.zip",
-          "size": 715102479,
-          "downloads": 12
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-9c92b93a5d582b3819a119162a14ad0b4178d2cd/rom-windows-legacy.zip",
-          "size": 600195599,
-          "downloads": 7
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-9c92b93a5d582b3819a119162a14ad0b4178d2cd/rom-linux.zip",
-          "size": 827039717,
-          "downloads": 9
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-9c92b93a5d582b3819a119162a14ad0b4178d2cd/rom-linux-arm64.zip",
-          "size": 651942787,
-          "downloads": 8
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-9c92b93a5d582b3819a119162a14ad0b4178d2cd/rom-linux-legacy.zip",
-          "size": 598609886,
-          "downloads": 8
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-9c92b93a5d582b3819a119162a14ad0b4178d2cd/rom-macos.zip",
-          "size": 634612305,
-          "downloads": 13
-        },
-        {
-          "platform": "windows",
-          "name": "rom_type_b-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-9c92b93a5d582b3819a119162a14ad0b4178d2cd/rom_type_b-windows.zip",
-          "size": 629793397,
-          "downloads": 7
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_type_b-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-9c92b93a5d582b3819a119162a14ad0b4178d2cd/rom_type_b-windows-legacy.zip",
-          "size": 514886531,
-          "downloads": 4
-        },
-        {
-          "platform": "linux",
-          "name": "rom_type_b-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-9c92b93a5d582b3819a119162a14ad0b4178d2cd/rom_type_b-linux.zip",
-          "size": 741730635,
-          "downloads": 8
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_type_b-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-9c92b93a5d582b3819a119162a14ad0b4178d2cd/rom_type_b-linux-arm64.zip",
-          "size": 566633705,
-          "downloads": 4
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_type_b-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-9c92b93a5d582b3819a119162a14ad0b4178d2cd/rom_type_b-linux-legacy.zip",
-          "size": 513300820,
-          "downloads": 4
-        },
-        {
-          "platform": "macos",
-          "name": "rom_type_b-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-9c92b93a5d582b3819a119162a14ad0b4178d2cd/rom_type_b-macos.zip",
-          "size": 549303229,
-          "downloads": 7
-        }
-      ]
+      "firmware": [],
+      "portable": []
     }
   },
   {
@@ -849,152 +175,15 @@
         "created_at": "2026-10-23T17:25:57Z",
         "updated_at": "2026-10-23T17:25:58Z",
         "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/669851654"
-      },
-      {
-        "id": 669851848,
-        "name": "rom.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-11d9072b8ae950dfe76b8d867f67ff1a048a8c24/rom.zip",
-        "size": 533108576,
-        "download_count": 40,
-        "content_type": "application/zip",
-        "created_at": "2026-10-23T17:26:02Z",
-        "updated_at": "2026-10-23T17:26:16Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/669851848"
-      },
-      {
-        "id": 669852478,
-        "name": "rom_type_b.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-11d9072b8ae950dfe76b8d867f67ff1a048a8c24/rom_type_b.zip",
-        "size": 442359999,
-        "download_count": 30,
-        "content_type": "application/zip",
-        "created_at": "2026-10-23T17:26:16Z",
-        "updated_at": "2026-10-23T17:26:29Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/669852478"
-      },
-      {
-        "id": 669851724,
-        "name": "update.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-11d9072b8ae950dfe76b8d867f67ff1a048a8c24/update.zip",
-        "size": 98341687,
-        "download_count": 37,
-        "content_type": "application/zip",
-        "created_at": "2026-10-23T17:25:59Z",
-        "updated_at": "2026-10-23T17:26:02Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/669851724"
       }
     ],
     "mirror_downloads": 124,
-    "downloads": 231,
+    "downloads": 124,
     "download_breakdown": {
       "tag": "nightly-11d9072b8ae950dfe76b8d867f67ff1a048a8c24",
       "mirrors": "y1-community/rockbox-mirror",
-      "firmware": [
-        {
-          "name": "rom.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-11d9072b8ae950dfe76b8d867f67ff1a048a8c24/rom.zip",
-          "downloads": 51,
-          "mirror_downloads": 11
-        },
-        {
-          "name": "rom_type_b.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-11d9072b8ae950dfe76b8d867f67ff1a048a8c24/rom_type_b.zip",
-          "downloads": 41,
-          "mirror_downloads": 11
-        },
-        {
-          "name": "update.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-11d9072b8ae950dfe76b8d867f67ff1a048a8c24/update.zip",
-          "downloads": 48,
-          "mirror_downloads": 11
-        }
-      ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-11d9072b8ae950dfe76b8d867f67ff1a048a8c24/rom-windows.zip",
-          "size": 722153746,
-          "downloads": 15
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-11d9072b8ae950dfe76b8d867f67ff1a048a8c24/rom-windows-legacy.zip",
-          "size": 607246862,
-          "downloads": 6
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-11d9072b8ae950dfe76b8d867f67ff1a048a8c24/rom-linux.zip",
-          "size": 834090984,
-          "downloads": 11
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-11d9072b8ae950dfe76b8d867f67ff1a048a8c24/rom-linux-arm64.zip",
-          "size": 658994054,
-          "downloads": 8
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-11d9072b8ae950dfe76b8d867f67ff1a048a8c24/rom-linux-legacy.zip",
-          "size": 605661149,
-          "downloads": 8
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-11d9072b8ae950dfe76b8d867f67ff1a048a8c24/rom-macos.zip",
-          "size": 641663573,
-          "downloads": 10
-        },
-        {
-          "platform": "windows",
-          "name": "rom_type_b-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-11d9072b8ae950dfe76b8d867f67ff1a048a8c24/rom_type_b-windows.zip",
-          "size": 631522153,
-          "downloads": 7
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_type_b-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-11d9072b8ae950dfe76b8d867f67ff1a048a8c24/rom_type_b-windows-legacy.zip",
-          "size": 516615289,
-          "downloads": 4
-        },
-        {
-          "platform": "linux",
-          "name": "rom_type_b-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-11d9072b8ae950dfe76b8d867f67ff1a048a8c24/rom_type_b-linux.zip",
-          "size": 743459391,
-          "downloads": 7
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_type_b-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-11d9072b8ae950dfe76b8d867f67ff1a048a8c24/rom_type_b-linux-arm64.zip",
-          "size": 568362461,
-          "downloads": 4
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_type_b-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-11d9072b8ae950dfe76b8d867f67ff1a048a8c24/rom_type_b-linux-legacy.zip",
-          "size": 515029576,
-          "downloads": 4
-        },
-        {
-          "platform": "macos",
-          "name": "rom_type_b-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-11d9072b8ae950dfe76b8d867f67ff1a048a8c24/rom_type_b-macos.zip",
-          "size": 551031986,
-          "downloads": 7
-        }
-      ]
+      "firmware": [],
+      "portable": []
     }
   },
   {
@@ -1020,152 +209,15 @@
         "created_at": "2026-10-18T17:47:36Z",
         "updated_at": "2026-10-18T17:47:37Z",
         "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/654087553"
-      },
-      {
-        "id": 654087671,
-        "name": "rom.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-9733397325a7c3239cac067d86ca7682b11136b2/rom.zip",
-        "size": 537868454,
-        "download_count": 80,
-        "content_type": "application/zip",
-        "created_at": "2026-10-18T17:47:42Z",
-        "updated_at": "2026-10-18T17:47:57Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/654087671"
-      },
-      {
-        "id": 654088138,
-        "name": "rom_type_b.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-9733397325a7c3239cac067d86ca7682b11136b2/rom_type_b.zip",
-        "size": 445484013,
-        "download_count": 32,
-        "content_type": "application/zip",
-        "created_at": "2026-10-18T17:47:58Z",
-        "updated_at": "2026-10-18T17:48:11Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/654088138"
-      },
-      {
-        "id": 654087583,
-        "name": "update.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-9733397325a7c3239cac067d86ca7682b11136b2/update.zip",
-        "size": 98336154,
-        "download_count": 47,
-        "content_type": "application/zip",
-        "created_at": "2026-10-18T17:47:38Z",
-        "updated_at": "2026-10-18T17:47:41Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/654087583"
       }
     ],
     "mirror_downloads": 133,
-    "downloads": 292,
+    "downloads": 133,
     "download_breakdown": {
       "tag": "nightly-9733397325a7c3239cac067d86ca7682b11136b2",
       "mirrors": "y1-community/rockbox-mirror",
-      "firmware": [
-        {
-          "name": "rom.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-9733397325a7c3239cac067d86ca7682b11136b2/rom.zip",
-          "downloads": 91,
-          "mirror_downloads": 11
-        },
-        {
-          "name": "rom_type_b.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-9733397325a7c3239cac067d86ca7682b11136b2/rom_type_b.zip",
-          "downloads": 43,
-          "mirror_downloads": 11
-        },
-        {
-          "name": "update.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-9733397325a7c3239cac067d86ca7682b11136b2/update.zip",
-          "downloads": 58,
-          "mirror_downloads": 11
-        }
-      ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-9733397325a7c3239cac067d86ca7682b11136b2/rom-windows.zip",
-          "size": 726930793,
-          "downloads": 11
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-9733397325a7c3239cac067d86ca7682b11136b2/rom-windows-legacy.zip",
-          "size": 612023913,
-          "downloads": 7
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-9733397325a7c3239cac067d86ca7682b11136b2/rom-linux.zip",
-          "size": 838868031,
-          "downloads": 15
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-9733397325a7c3239cac067d86ca7682b11136b2/rom-linux-arm64.zip",
-          "size": 663771101,
-          "downloads": 10
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-9733397325a7c3239cac067d86ca7682b11136b2/rom-linux-legacy.zip",
-          "size": 610438202,
-          "downloads": 7
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-9733397325a7c3239cac067d86ca7682b11136b2/rom-macos.zip",
-          "size": 646440621,
-          "downloads": 13
-        },
-        {
-          "platform": "windows",
-          "name": "rom_type_b-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-9733397325a7c3239cac067d86ca7682b11136b2/rom_type_b-windows.zip",
-          "size": 634646740,
-          "downloads": 8
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_type_b-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-9733397325a7c3239cac067d86ca7682b11136b2/rom_type_b-windows-legacy.zip",
-          "size": 519739878,
-          "downloads": 4
-        },
-        {
-          "platform": "linux",
-          "name": "rom_type_b-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-9733397325a7c3239cac067d86ca7682b11136b2/rom_type_b-linux.zip",
-          "size": 746583978,
-          "downloads": 10
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_type_b-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-9733397325a7c3239cac067d86ca7682b11136b2/rom_type_b-linux-arm64.zip",
-          "size": 571487048,
-          "downloads": 4
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_type_b-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-9733397325a7c3239cac067d86ca7682b11136b2/rom_type_b-linux-legacy.zip",
-          "size": 518154167,
-          "downloads": 4
-        },
-        {
-          "platform": "macos",
-          "name": "rom_type_b-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-9733397325a7c3239cac067d86ca7682b11136b2/rom_type_b-macos.zip",
-          "size": 554156574,
-          "downloads": 7
-        }
-      ]
+      "firmware": [],
+      "portable": []
     }
   },
   {
@@ -1191,152 +243,15 @@
         "created_at": "2026-10-05T20:31:59Z",
         "updated_at": "2026-10-05T20:32:00Z",
         "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/613566017"
-      },
-      {
-        "id": 613566130,
-        "name": "rom.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-e879e4813d025c07d66dd89e17065fdedd3ba5c5/rom.zip",
-        "size": 533260668,
-        "download_count": 131,
-        "content_type": "application/zip",
-        "created_at": "2026-10-05T20:32:05Z",
-        "updated_at": "2026-10-05T20:32:17Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/613566130"
-      },
-      {
-        "id": 613566383,
-        "name": "rom_type_b.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-e879e4813d025c07d66dd89e17065fdedd3ba5c5/rom_type_b.zip",
-        "size": 449565981,
-        "download_count": 37,
-        "content_type": "application/zip",
-        "created_at": "2026-10-05T20:32:18Z",
-        "updated_at": "2026-10-05T20:32:28Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/613566383"
-      },
-      {
-        "id": 613566049,
-        "name": "update.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-e879e4813d025c07d66dd89e17065fdedd3ba5c5/update.zip",
-        "size": 98300851,
-        "download_count": 50,
-        "content_type": "application/zip",
-        "created_at": "2026-10-05T20:32:01Z",
-        "updated_at": "2026-10-05T20:32:04Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/613566049"
       }
     ],
     "mirror_downloads": 124,
-    "downloads": 342,
+    "downloads": 124,
     "download_breakdown": {
       "tag": "nightly-e879e4813d025c07d66dd89e17065fdedd3ba5c5",
       "mirrors": "y1-community/rockbox-mirror",
-      "firmware": [
-        {
-          "name": "rom.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-e879e4813d025c07d66dd89e17065fdedd3ba5c5/rom.zip",
-          "downloads": 142,
-          "mirror_downloads": 11
-        },
-        {
-          "name": "rom_type_b.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-e879e4813d025c07d66dd89e17065fdedd3ba5c5/rom_type_b.zip",
-          "downloads": 48,
-          "mirror_downloads": 11
-        },
-        {
-          "name": "update.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-e879e4813d025c07d66dd89e17065fdedd3ba5c5/update.zip",
-          "downloads": 61,
-          "mirror_downloads": 11
-        }
-      ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e879e4813d025c07d66dd89e17065fdedd3ba5c5/rom-windows.zip",
-          "size": 722322807,
-          "downloads": 12
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e879e4813d025c07d66dd89e17065fdedd3ba5c5/rom-windows-legacy.zip",
-          "size": 607415925,
-          "downloads": 7
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e879e4813d025c07d66dd89e17065fdedd3ba5c5/rom-linux.zip",
-          "size": 834260045,
-          "downloads": 11
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e879e4813d025c07d66dd89e17065fdedd3ba5c5/rom-linux-arm64.zip",
-          "size": 659163115,
-          "downloads": 8
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e879e4813d025c07d66dd89e17065fdedd3ba5c5/rom-linux-legacy.zip",
-          "size": 605830212,
-          "downloads": 8
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e879e4813d025c07d66dd89e17065fdedd3ba5c5/rom-macos.zip",
-          "size": 641832633,
-          "downloads": 9
-        },
-        {
-          "platform": "windows",
-          "name": "rom_type_b-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e879e4813d025c07d66dd89e17065fdedd3ba5c5/rom_type_b-windows.zip",
-          "size": 638748561,
-          "downloads": 7
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_type_b-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e879e4813d025c07d66dd89e17065fdedd3ba5c5/rom_type_b-windows-legacy.zip",
-          "size": 523841697,
-          "downloads": 4
-        },
-        {
-          "platform": "linux",
-          "name": "rom_type_b-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e879e4813d025c07d66dd89e17065fdedd3ba5c5/rom_type_b-linux.zip",
-          "size": 750685799,
-          "downloads": 7
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_type_b-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e879e4813d025c07d66dd89e17065fdedd3ba5c5/rom_type_b-linux-arm64.zip",
-          "size": 575588869,
-          "downloads": 7
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_type_b-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e879e4813d025c07d66dd89e17065fdedd3ba5c5/rom_type_b-linux-legacy.zip",
-          "size": 522255984,
-          "downloads": 4
-        },
-        {
-          "platform": "macos",
-          "name": "rom_type_b-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e879e4813d025c07d66dd89e17065fdedd3ba5c5/rom_type_b-macos.zip",
-          "size": 558258392,
-          "downloads": 7
-        }
-      ]
+      "firmware": [],
+      "portable": []
     }
   },
   {
@@ -1362,152 +277,15 @@
         "created_at": "2026-09-24T22:56:38Z",
         "updated_at": "2026-09-24T22:56:39Z",
         "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/587019913"
-      },
-      {
-        "id": 587020009,
-        "name": "rom.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-107480ccb359ec26a8f9d161d4e86efd3d6b1144/rom.zip",
-        "size": 535153959,
-        "download_count": 103,
-        "content_type": "application/zip",
-        "created_at": "2026-09-24T22:56:45Z",
-        "updated_at": "2026-09-24T22:57:01Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/587020009"
-      },
-      {
-        "id": 587020324,
-        "name": "rom_type_b.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-107480ccb359ec26a8f9d161d4e86efd3d6b1144/rom_type_b.zip",
-        "size": 442648964,
-        "download_count": 29,
-        "content_type": "application/zip",
-        "created_at": "2026-09-24T22:57:02Z",
-        "updated_at": "2026-09-24T22:57:18Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/587020324"
-      },
-      {
-        "id": 587019940,
-        "name": "update.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-107480ccb359ec26a8f9d161d4e86efd3d6b1144/update.zip",
-        "size": 98277748,
-        "download_count": 45,
-        "content_type": "application/zip",
-        "created_at": "2026-09-24T22:56:40Z",
-        "updated_at": "2026-09-24T22:56:44Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/587019940"
       }
     ],
     "mirror_downloads": 121,
-    "downloads": 298,
+    "downloads": 121,
     "download_breakdown": {
       "tag": "nightly-107480ccb359ec26a8f9d161d4e86efd3d6b1144",
       "mirrors": "y1-community/rockbox-mirror",
-      "firmware": [
-        {
-          "name": "rom.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-107480ccb359ec26a8f9d161d4e86efd3d6b1144/rom.zip",
-          "downloads": 114,
-          "mirror_downloads": 11
-        },
-        {
-          "name": "rom_type_b.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-107480ccb359ec26a8f9d161d4e86efd3d6b1144/rom_type_b.zip",
-          "downloads": 40,
-          "mirror_downloads": 11
-        },
-        {
-          "name": "update.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-107480ccb359ec26a8f9d161d4e86efd3d6b1144/update.zip",
-          "downloads": 56,
-          "mirror_downloads": 11
-        }
-      ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-107480ccb359ec26a8f9d161d4e86efd3d6b1144/rom-windows.zip",
-          "size": 724229903,
-          "downloads": 11
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-107480ccb359ec26a8f9d161d4e86efd3d6b1144/rom-windows-legacy.zip",
-          "size": 609323025,
-          "downloads": 8
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-107480ccb359ec26a8f9d161d4e86efd3d6b1144/rom-linux.zip",
-          "size": 836167141,
-          "downloads": 12
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-107480ccb359ec26a8f9d161d4e86efd3d6b1144/rom-linux-arm64.zip",
-          "size": 661070211,
-          "downloads": 7
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-107480ccb359ec26a8f9d161d4e86efd3d6b1144/rom-linux-legacy.zip",
-          "size": 607737310,
-          "downloads": 9
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-107480ccb359ec26a8f9d161d4e86efd3d6b1144/rom-macos.zip",
-          "size": 643739729,
-          "downloads": 9
-        },
-        {
-          "platform": "windows",
-          "name": "rom_type_b-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-107480ccb359ec26a8f9d161d4e86efd3d6b1144/rom_type_b-windows.zip",
-          "size": 631833566,
-          "downloads": 7
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_type_b-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-107480ccb359ec26a8f9d161d4e86efd3d6b1144/rom_type_b-windows-legacy.zip",
-          "size": 516926702,
-          "downloads": 4
-        },
-        {
-          "platform": "linux",
-          "name": "rom_type_b-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-107480ccb359ec26a8f9d161d4e86efd3d6b1144/rom_type_b-linux.zip",
-          "size": 743770804,
-          "downloads": 6
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_type_b-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-107480ccb359ec26a8f9d161d4e86efd3d6b1144/rom_type_b-linux-arm64.zip",
-          "size": 568673874,
-          "downloads": 4
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_type_b-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-107480ccb359ec26a8f9d161d4e86efd3d6b1144/rom_type_b-linux-legacy.zip",
-          "size": 515340991,
-          "downloads": 4
-        },
-        {
-          "platform": "macos",
-          "name": "rom_type_b-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-107480ccb359ec26a8f9d161d4e86efd3d6b1144/rom_type_b-macos.zip",
-          "size": 551343398,
-          "downloads": 7
-        }
-      ]
+      "firmware": [],
+      "portable": []
     }
   },
   {
@@ -1533,152 +311,15 @@
         "created_at": "2026-09-09T21:28:11Z",
         "updated_at": "2026-09-09T21:28:12Z",
         "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/553609848"
-      },
-      {
-        "id": 553609970,
-        "name": "rom.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-e8b9dbab0ab4ab93c28dcb325fbcc032d07cf87b/rom.zip",
-        "size": 535140170,
-        "download_count": 156,
-        "content_type": "application/zip",
-        "created_at": "2026-09-09T21:28:16Z",
-        "updated_at": "2026-09-09T21:28:33Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/553609970"
-      },
-      {
-        "id": 553610406,
-        "name": "rom_type_b.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-e8b9dbab0ab4ab93c28dcb325fbcc032d07cf87b/rom_type_b.zip",
-        "size": 451220956,
-        "download_count": 30,
-        "content_type": "application/zip",
-        "created_at": "2026-09-09T21:28:33Z",
-        "updated_at": "2026-09-09T21:28:43Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/553610406"
-      },
-      {
-        "id": 553609880,
-        "name": "update.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-e8b9dbab0ab4ab93c28dcb325fbcc032d07cf87b/update.zip",
-        "size": 98277218,
-        "download_count": 52,
-        "content_type": "application/zip",
-        "created_at": "2026-09-09T21:28:13Z",
-        "updated_at": "2026-09-09T21:28:16Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/553609880"
       }
     ],
     "mirror_downloads": 131,
-    "downloads": 369,
+    "downloads": 131,
     "download_breakdown": {
       "tag": "nightly-e8b9dbab0ab4ab93c28dcb325fbcc032d07cf87b",
       "mirrors": "y1-community/rockbox-mirror",
-      "firmware": [
-        {
-          "name": "rom.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-e8b9dbab0ab4ab93c28dcb325fbcc032d07cf87b/rom.zip",
-          "downloads": 167,
-          "mirror_downloads": 11
-        },
-        {
-          "name": "rom_type_b.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-e8b9dbab0ab4ab93c28dcb325fbcc032d07cf87b/rom_type_b.zip",
-          "downloads": 41,
-          "mirror_downloads": 11
-        },
-        {
-          "name": "update.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-e8b9dbab0ab4ab93c28dcb325fbcc032d07cf87b/update.zip",
-          "downloads": 63,
-          "mirror_downloads": 11
-        }
-      ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e8b9dbab0ab4ab93c28dcb325fbcc032d07cf87b/rom-windows.zip",
-          "size": 724212203,
-          "downloads": 13
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e8b9dbab0ab4ab93c28dcb325fbcc032d07cf87b/rom-windows-legacy.zip",
-          "size": 609305317,
-          "downloads": 11
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e8b9dbab0ab4ab93c28dcb325fbcc032d07cf87b/rom-linux.zip",
-          "size": 836149441,
-          "downloads": 14
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e8b9dbab0ab4ab93c28dcb325fbcc032d07cf87b/rom-linux-arm64.zip",
-          "size": 661052511,
-          "downloads": 9
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e8b9dbab0ab4ab93c28dcb325fbcc032d07cf87b/rom-linux-legacy.zip",
-          "size": 607719602,
-          "downloads": 7
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e8b9dbab0ab4ab93c28dcb325fbcc032d07cf87b/rom-macos.zip",
-          "size": 643722028,
-          "downloads": 10
-        },
-        {
-          "platform": "windows",
-          "name": "rom_type_b-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e8b9dbab0ab4ab93c28dcb325fbcc032d07cf87b/rom_type_b-windows.zip",
-          "size": 640393830,
-          "downloads": 7
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_type_b-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e8b9dbab0ab4ab93c28dcb325fbcc032d07cf87b/rom_type_b-windows-legacy.zip",
-          "size": 525486962,
-          "downloads": 5
-        },
-        {
-          "platform": "linux",
-          "name": "rom_type_b-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e8b9dbab0ab4ab93c28dcb325fbcc032d07cf87b/rom_type_b-linux.zip",
-          "size": 752331068,
-          "downloads": 7
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_type_b-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e8b9dbab0ab4ab93c28dcb325fbcc032d07cf87b/rom_type_b-linux-arm64.zip",
-          "size": 577234138,
-          "downloads": 4
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_type_b-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e8b9dbab0ab4ab93c28dcb325fbcc032d07cf87b/rom_type_b-linux-legacy.zip",
-          "size": 523901247,
-          "downloads": 4
-        },
-        {
-          "platform": "macos",
-          "name": "rom_type_b-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e8b9dbab0ab4ab93c28dcb325fbcc032d07cf87b/rom_type_b-macos.zip",
-          "size": 559903660,
-          "downloads": 7
-        }
-      ]
+      "firmware": [],
+      "portable": []
     }
   },
   {
@@ -1704,152 +345,15 @@
         "created_at": "2026-08-24T22:13:34Z",
         "updated_at": "2026-08-24T22:13:35Z",
         "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/528255686"
-      },
-      {
-        "id": 528255733,
-        "name": "rom.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-f588b0f654632913a2bbb9f832e7ddf4571b7c40/rom.zip",
-        "size": 534355449,
-        "download_count": 182,
-        "content_type": "application/zip",
-        "created_at": "2026-08-24T22:13:39Z",
-        "updated_at": "2026-08-24T22:13:56Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/528255733"
-      },
-      {
-        "id": 528256103,
-        "name": "rom_type_b.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-f588b0f654632913a2bbb9f832e7ddf4571b7c40/rom_type_b.zip",
-        "size": 450325466,
-        "download_count": 30,
-        "content_type": "application/zip",
-        "created_at": "2026-08-24T22:13:56Z",
-        "updated_at": "2026-08-24T22:14:09Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/528256103"
-      },
-      {
-        "id": 528255698,
-        "name": "update.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-f588b0f654632913a2bbb9f832e7ddf4571b7c40/update.zip",
-        "size": 98278096,
-        "download_count": 53,
-        "content_type": "application/zip",
-        "created_at": "2026-08-24T22:13:36Z",
-        "updated_at": "2026-08-24T22:13:39Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/528255698"
       }
     ],
     "mirror_downloads": 136,
-    "downloads": 401,
+    "downloads": 136,
     "download_breakdown": {
       "tag": "nightly-f588b0f654632913a2bbb9f832e7ddf4571b7c40",
       "mirrors": "y1-community/rockbox-mirror",
-      "firmware": [
-        {
-          "name": "rom.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-f588b0f654632913a2bbb9f832e7ddf4571b7c40/rom.zip",
-          "downloads": 194,
-          "mirror_downloads": 12
-        },
-        {
-          "name": "rom_type_b.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-f588b0f654632913a2bbb9f832e7ddf4571b7c40/rom_type_b.zip",
-          "downloads": 42,
-          "mirror_downloads": 12
-        },
-        {
-          "name": "update.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-f588b0f654632913a2bbb9f832e7ddf4571b7c40/update.zip",
-          "downloads": 65,
-          "mirror_downloads": 12
-        }
-      ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-f588b0f654632913a2bbb9f832e7ddf4571b7c40/rom-windows.zip",
-          "size": 723421174,
-          "downloads": 12
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-f588b0f654632913a2bbb9f832e7ddf4571b7c40/rom-windows-legacy.zip",
-          "size": 608514300,
-          "downloads": 8
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-f588b0f654632913a2bbb9f832e7ddf4571b7c40/rom-linux.zip",
-          "size": 835358412,
-          "downloads": 15
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-f588b0f654632913a2bbb9f832e7ddf4571b7c40/rom-linux-arm64.zip",
-          "size": 660261482,
-          "downloads": 7
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-f588b0f654632913a2bbb9f832e7ddf4571b7c40/rom-linux-legacy.zip",
-          "size": 606928585,
-          "downloads": 8
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-f588b0f654632913a2bbb9f832e7ddf4571b7c40/rom-macos.zip",
-          "size": 642931000,
-          "downloads": 13
-        },
-        {
-          "platform": "windows",
-          "name": "rom_type_b-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-f588b0f654632913a2bbb9f832e7ddf4571b7c40/rom_type_b-windows.zip",
-          "size": 639516955,
-          "downloads": 8
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_type_b-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-f588b0f654632913a2bbb9f832e7ddf4571b7c40/rom_type_b-windows-legacy.zip",
-          "size": 524610099,
-          "downloads": 4
-        },
-        {
-          "platform": "linux",
-          "name": "rom_type_b-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-f588b0f654632913a2bbb9f832e7ddf4571b7c40/rom_type_b-linux.zip",
-          "size": 751454193,
-          "downloads": 8
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_type_b-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-f588b0f654632913a2bbb9f832e7ddf4571b7c40/rom_type_b-linux-arm64.zip",
-          "size": 576357263,
-          "downloads": 5
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_type_b-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-f588b0f654632913a2bbb9f832e7ddf4571b7c40/rom_type_b-linux-legacy.zip",
-          "size": 523024384,
-          "downloads": 4
-        },
-        {
-          "platform": "macos",
-          "name": "rom_type_b-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-f588b0f654632913a2bbb9f832e7ddf4571b7c40/rom_type_b-macos.zip",
-          "size": 559026787,
-          "downloads": 8
-        }
-      ]
+      "firmware": [],
+      "portable": []
     }
   },
   {
@@ -1875,152 +379,15 @@
         "created_at": "2026-07-29T20:39:08Z",
         "updated_at": "2026-07-29T20:39:09Z",
         "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/494509016"
-      },
-      {
-        "id": 494509103,
-        "name": "rom.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-ec32a663dfb8396080227de03846c30f07dc258d/rom.zip",
-        "size": 533121549,
-        "download_count": 308,
-        "content_type": "application/zip",
-        "created_at": "2026-07-29T20:39:15Z",
-        "updated_at": "2026-07-29T20:39:37Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/494509103"
-      },
-      {
-        "id": 494509324,
-        "name": "rom_type_b.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-ec32a663dfb8396080227de03846c30f07dc258d/rom_type_b.zip",
-        "size": 451061510,
-        "download_count": 34,
-        "content_type": "application/zip",
-        "created_at": "2026-07-29T20:39:38Z",
-        "updated_at": "2026-07-29T20:39:54Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/494509324"
-      },
-      {
-        "id": 494509050,
-        "name": "update.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-ec32a663dfb8396080227de03846c30f07dc258d/update.zip",
-        "size": 98180643,
-        "download_count": 62,
-        "content_type": "application/zip",
-        "created_at": "2026-07-29T20:39:10Z",
-        "updated_at": "2026-07-29T20:39:14Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/494509050"
       }
     ],
     "mirror_downloads": 110,
-    "downloads": 514,
+    "downloads": 110,
     "download_breakdown": {
       "tag": "nightly-ec32a663dfb8396080227de03846c30f07dc258d",
       "mirrors": "y1-community/rockbox-mirror",
-      "firmware": [
-        {
-          "name": "rom.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-ec32a663dfb8396080227de03846c30f07dc258d/rom.zip",
-          "downloads": 320,
-          "mirror_downloads": 12
-        },
-        {
-          "name": "rom_type_b.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-ec32a663dfb8396080227de03846c30f07dc258d/rom_type_b.zip",
-          "downloads": 46,
-          "mirror_downloads": 12
-        },
-        {
-          "name": "update.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-ec32a663dfb8396080227de03846c30f07dc258d/update.zip",
-          "downloads": 74,
-          "mirror_downloads": 12
-        }
-      ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-ec32a663dfb8396080227de03846c30f07dc258d/rom-windows.zip",
-          "size": 722192812,
-          "downloads": 11
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-ec32a663dfb8396080227de03846c30f07dc258d/rom-windows-legacy.zip",
-          "size": 607285934,
-          "downloads": 6
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-ec32a663dfb8396080227de03846c30f07dc258d/rom-linux.zip",
-          "size": 834130050,
-          "downloads": 10
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-ec32a663dfb8396080227de03846c30f07dc258d/rom-linux-arm64.zip",
-          "size": 659033120,
-          "downloads": 8
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-ec32a663dfb8396080227de03846c30f07dc258d/rom-linux-legacy.zip",
-          "size": 605700221,
-          "downloads": 6
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-ec32a663dfb8396080227de03846c30f07dc258d/rom-macos.zip",
-          "size": 641702638,
-          "downloads": 9
-        },
-        {
-          "platform": "windows",
-          "name": "rom_type_b-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-ec32a663dfb8396080227de03846c30f07dc258d/rom_type_b-windows.zip",
-          "size": 640257085,
-          "downloads": 6
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_type_b-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-ec32a663dfb8396080227de03846c30f07dc258d/rom_type_b-windows-legacy.zip",
-          "size": 525350223,
-          "downloads": 2
-        },
-        {
-          "platform": "linux",
-          "name": "rom_type_b-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-ec32a663dfb8396080227de03846c30f07dc258d/rom_type_b-linux.zip",
-          "size": 752194323,
-          "downloads": 6
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_type_b-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-ec32a663dfb8396080227de03846c30f07dc258d/rom_type_b-linux-arm64.zip",
-          "size": 577097393,
-          "downloads": 2
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_type_b-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-ec32a663dfb8396080227de03846c30f07dc258d/rom_type_b-linux-legacy.zip",
-          "size": 523764510,
-          "downloads": 2
-        },
-        {
-          "platform": "macos",
-          "name": "rom_type_b-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-ec32a663dfb8396080227de03846c30f07dc258d/rom_type_b-macos.zip",
-          "size": 559766916,
-          "downloads": 6
-        }
-      ]
+      "firmware": [],
+      "portable": []
     }
   },
   {
@@ -2046,152 +413,15 @@
         "created_at": "2026-07-08T23:25:55Z",
         "updated_at": "2026-07-08T23:25:56Z",
         "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/470781567"
-      },
-      {
-        "id": 470781611,
-        "name": "rom.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-12f5649748fb4f0a31e385c65ec6e2933bca9fef/rom.zip",
-        "size": 535072637,
-        "download_count": 510,
-        "content_type": "application/zip",
-        "created_at": "2026-07-08T23:25:59Z",
-        "updated_at": "2026-07-08T23:26:12Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/470781611"
-      },
-      {
-        "id": 470781776,
-        "name": "rom_type_b.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-12f5649748fb4f0a31e385c65ec6e2933bca9fef/rom_type_b.zip",
-        "size": 443210525,
-        "download_count": 35,
-        "content_type": "application/zip",
-        "created_at": "2026-07-08T23:26:13Z",
-        "updated_at": "2026-07-08T23:26:26Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/470781776"
-      },
-      {
-        "id": 470781581,
-        "name": "update.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-12f5649748fb4f0a31e385c65ec6e2933bca9fef/update.zip",
-        "size": 98176945,
-        "download_count": 71,
-        "content_type": "application/zip",
-        "created_at": "2026-07-08T23:25:56Z",
-        "updated_at": "2026-07-08T23:25:59Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/470781581"
       }
     ],
     "mirror_downloads": 105,
-    "downloads": 721,
+    "downloads": 105,
     "download_breakdown": {
       "tag": "nightly-12f5649748fb4f0a31e385c65ec6e2933bca9fef",
       "mirrors": "y1-community/rockbox-mirror",
-      "firmware": [
-        {
-          "name": "rom.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-12f5649748fb4f0a31e385c65ec6e2933bca9fef/rom.zip",
-          "downloads": 522,
-          "mirror_downloads": 12
-        },
-        {
-          "name": "rom_type_b.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-12f5649748fb4f0a31e385c65ec6e2933bca9fef/rom_type_b.zip",
-          "downloads": 47,
-          "mirror_downloads": 12
-        },
-        {
-          "name": "update.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-12f5649748fb4f0a31e385c65ec6e2933bca9fef/update.zip",
-          "downloads": 83,
-          "mirror_downloads": 12
-        }
-      ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-12f5649748fb4f0a31e385c65ec6e2933bca9fef/rom-windows.zip",
-          "size": 724136493,
-          "downloads": 9
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-12f5649748fb4f0a31e385c65ec6e2933bca9fef/rom-windows-legacy.zip",
-          "size": 609229613,
-          "downloads": 6
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-12f5649748fb4f0a31e385c65ec6e2933bca9fef/rom-linux.zip",
-          "size": 836073731,
-          "downloads": 8
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-12f5649748fb4f0a31e385c65ec6e2933bca9fef/rom-linux-arm64.zip",
-          "size": 660976801,
-          "downloads": 7
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-12f5649748fb4f0a31e385c65ec6e2933bca9fef/rom-linux-legacy.zip",
-          "size": 607643900,
-          "downloads": 4
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-12f5649748fb4f0a31e385c65ec6e2933bca9fef/rom-macos.zip",
-          "size": 643646319,
-          "downloads": 10
-        },
-        {
-          "platform": "windows",
-          "name": "rom_type_b-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-12f5649748fb4f0a31e385c65ec6e2933bca9fef/rom_type_b-windows.zip",
-          "size": 632386943,
-          "downloads": 6
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_type_b-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-12f5649748fb4f0a31e385c65ec6e2933bca9fef/rom_type_b-windows-legacy.zip",
-          "size": 517480081,
-          "downloads": 2
-        },
-        {
-          "platform": "linux",
-          "name": "rom_type_b-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-12f5649748fb4f0a31e385c65ec6e2933bca9fef/rom_type_b-linux.zip",
-          "size": 744324181,
-          "downloads": 7
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_type_b-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-12f5649748fb4f0a31e385c65ec6e2933bca9fef/rom_type_b-linux-arm64.zip",
-          "size": 569227251,
-          "downloads": 2
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_type_b-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-12f5649748fb4f0a31e385c65ec6e2933bca9fef/rom_type_b-linux-legacy.zip",
-          "size": 515894368,
-          "downloads": 2
-        },
-        {
-          "platform": "macos",
-          "name": "rom_type_b-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-12f5649748fb4f0a31e385c65ec6e2933bca9fef/rom_type_b-macos.zip",
-          "size": 551896773,
-          "downloads": 6
-        }
-      ]
+      "firmware": [],
+      "portable": []
     }
   },
   {
@@ -2217,195 +447,13 @@
         "created_at": "2026-07-06T19:14:01Z",
         "updated_at": "2026-07-06T19:14:01Z",
         "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/468387765"
-      },
-      {
-        "id": 468387814,
-        "name": "rom.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-1a8c1fcd2e7a3e7eae0673030c9e173805d4636f/rom.zip",
-        "size": 534340490,
-        "download_count": 96,
-        "content_type": "application/zip",
-        "created_at": "2026-07-06T19:14:06Z",
-        "updated_at": "2026-07-06T19:14:22Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/468387814"
-      },
-      {
-        "id": 468388002,
-        "name": "rom_type_b.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-1a8c1fcd2e7a3e7eae0673030c9e173805d4636f/rom_type_b.zip",
-        "size": 443191253,
-        "download_count": 33,
-        "content_type": "application/zip",
-        "created_at": "2026-07-06T19:14:23Z",
-        "updated_at": "2026-07-06T19:14:39Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/468388002"
-      },
-      {
-        "id": 468387784,
-        "name": "update.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-1a8c1fcd2e7a3e7eae0673030c9e173805d4636f/update.zip",
-        "size": 98175799,
-        "download_count": 46,
-        "content_type": "application/zip",
-        "created_at": "2026-07-06T19:14:02Z",
-        "updated_at": "2026-07-06T19:14:05Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/468387784"
       }
     ],
     "mirror_downloads": 99,
-    "downloads": 274,
+    "downloads": 99,
     "download_breakdown": {
       "tag": "nightly-1a8c1fcd2e7a3e7eae0673030c9e173805d4636f",
       "mirrors": "y1-community/rockbox-mirror",
-      "firmware": [
-        {
-          "name": "rom.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-1a8c1fcd2e7a3e7eae0673030c9e173805d4636f/rom.zip",
-          "downloads": 108,
-          "mirror_downloads": 12
-        },
-        {
-          "name": "rom_type_b.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-1a8c1fcd2e7a3e7eae0673030c9e173805d4636f/rom_type_b.zip",
-          "downloads": 45,
-          "mirror_downloads": 12
-        },
-        {
-          "name": "update.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-1a8c1fcd2e7a3e7eae0673030c9e173805d4636f/update.zip",
-          "downloads": 58,
-          "mirror_downloads": 12
-        }
-      ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-1a8c1fcd2e7a3e7eae0673030c9e173805d4636f/rom-windows.zip",
-          "size": 723410667,
-          "downloads": 9
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-1a8c1fcd2e7a3e7eae0673030c9e173805d4636f/rom-windows-legacy.zip",
-          "size": 608503783,
-          "downloads": 4
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-1a8c1fcd2e7a3e7eae0673030c9e173805d4636f/rom-linux.zip",
-          "size": 835347905,
-          "downloads": 8
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-1a8c1fcd2e7a3e7eae0673030c9e173805d4636f/rom-linux-arm64.zip",
-          "size": 660250975,
-          "downloads": 4
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-1a8c1fcd2e7a3e7eae0673030c9e173805d4636f/rom-linux-legacy.zip",
-          "size": 606918068,
-          "downloads": 4
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-1a8c1fcd2e7a3e7eae0673030c9e173805d4636f/rom-macos.zip",
-          "size": 642920492,
-          "downloads": 10
-        },
-        {
-          "platform": "windows",
-          "name": "rom_type_b-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-1a8c1fcd2e7a3e7eae0673030c9e173805d4636f/rom_type_b-windows.zip",
-          "size": 632371237,
-          "downloads": 6
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_type_b-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-1a8c1fcd2e7a3e7eae0673030c9e173805d4636f/rom_type_b-windows-legacy.zip",
-          "size": 517464371,
-          "downloads": 2
-        },
-        {
-          "platform": "linux",
-          "name": "rom_type_b-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-1a8c1fcd2e7a3e7eae0673030c9e173805d4636f/rom_type_b-linux.zip",
-          "size": 744308475,
-          "downloads": 6
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_type_b-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-1a8c1fcd2e7a3e7eae0673030c9e173805d4636f/rom_type_b-linux-arm64.zip",
-          "size": 569211545,
-          "downloads": 2
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_type_b-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-1a8c1fcd2e7a3e7eae0673030c9e173805d4636f/rom_type_b-linux-legacy.zip",
-          "size": 515878658,
-          "downloads": 2
-        },
-        {
-          "platform": "macos",
-          "name": "rom_type_b-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-1a8c1fcd2e7a3e7eae0673030c9e173805d4636f/rom_type_b-macos.zip",
-          "size": 551881068,
-          "downloads": 6
-        }
-      ]
-    }
-  },
-  {
-    "id": 351217725,
-    "tag_name": "airpods-2-fix",
-    "name": "airpods-2-fix",
-    "body": "Courtesy of @Semy0nBu (https://github.com/Semy0nBu/y1-airpods-rtpfix/releases/tag/v1.0.0)\r\n\r\nRelease for use in pipelines.\r\n\r\nLicense: MIT",
-    "draft": false,
-    "prerelease": true,
-    "created_at": "2026-07-06T21:03:34Z",
-    "published_at": "2026-07-08T23:00:26Z",
-    "html_url": "https://github.com/rockbox-y1/rockbox/releases/tag/airpods-2-fix",
-    "icon_url": "https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png",
-    "icon_dark_url": "",
-    "assets": [
-      {
-        "id": 470754717,
-        "name": "libbluetoothdrv.so",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/airpods-2-fix/libbluetoothdrv.so",
-        "size": 8736,
-        "download_count": 34,
-        "content_type": "application/x-sharedlib",
-        "created_at": "2026-07-08T22:59:26Z",
-        "updated_at": "2026-07-08T22:59:27Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/470754717"
-      },
-      {
-        "id": 470754756,
-        "name": "libbluetoothdrv_real.so",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/airpods-2-fix/libbluetoothdrv_real.so",
-        "size": 9280,
-        "download_count": 34,
-        "content_type": "application/x-sharedlib",
-        "created_at": "2026-07-08T22:59:27Z",
-        "updated_at": "2026-07-08T22:59:28Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/470754756"
-      }
-    ],
-    "mirror_downloads": 0,
-    "downloads": 0,
-    "download_breakdown": {
-      "tag": "airpods-2-fix",
-      "mirrors": "",
       "firmware": [],
       "portable": []
     }
@@ -2433,152 +481,15 @@
         "created_at": "2026-07-01T22:52:11Z",
         "updated_at": "2026-07-01T22:52:11Z",
         "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/463688554"
-      },
-      {
-        "id": 463688632,
-        "name": "rom.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-abc6ac2fc4700171a3402d41714d618321895ce9/rom.zip",
-        "size": 534319225,
-        "download_count": 122,
-        "content_type": "application/zip",
-        "created_at": "2026-07-01T22:52:16Z",
-        "updated_at": "2026-07-01T22:52:30Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/463688632"
-      },
-      {
-        "id": 463688836,
-        "name": "rom_type_b.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-abc6ac2fc4700171a3402d41714d618321895ce9/rom_type_b.zip",
-        "size": 451143977,
-        "download_count": 27,
-        "content_type": "application/zip",
-        "created_at": "2026-07-01T22:52:30Z",
-        "updated_at": "2026-07-01T22:52:45Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/463688836"
-      },
-      {
-        "id": 463688610,
-        "name": "update.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-abc6ac2fc4700171a3402d41714d618321895ce9/update.zip",
-        "size": 98169257,
-        "download_count": 42,
-        "content_type": "application/zip",
-        "created_at": "2026-07-01T22:52:12Z",
-        "updated_at": "2026-07-01T22:52:15Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/463688610"
       }
     ],
     "mirror_downloads": 101,
-    "downloads": 292,
+    "downloads": 101,
     "download_breakdown": {
       "tag": "nightly-abc6ac2fc4700171a3402d41714d618321895ce9",
       "mirrors": "y1-community/rockbox-mirror",
-      "firmware": [
-        {
-          "name": "rom.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-abc6ac2fc4700171a3402d41714d618321895ce9/rom.zip",
-          "downloads": 134,
-          "mirror_downloads": 12
-        },
-        {
-          "name": "rom_type_b.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-abc6ac2fc4700171a3402d41714d618321895ce9/rom_type_b.zip",
-          "downloads": 39,
-          "mirror_downloads": 12
-        },
-        {
-          "name": "update.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-abc6ac2fc4700171a3402d41714d618321895ce9/update.zip",
-          "downloads": 54,
-          "mirror_downloads": 12
-        }
-      ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-abc6ac2fc4700171a3402d41714d618321895ce9/rom-windows.zip",
-          "size": 723376399,
-          "downloads": 9
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-abc6ac2fc4700171a3402d41714d618321895ce9/rom-windows-legacy.zip",
-          "size": 608469517,
-          "downloads": 5
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-abc6ac2fc4700171a3402d41714d618321895ce9/rom-linux.zip",
-          "size": 835313637,
-          "downloads": 8
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-abc6ac2fc4700171a3402d41714d618321895ce9/rom-linux-arm64.zip",
-          "size": 660216707,
-          "downloads": 6
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-abc6ac2fc4700171a3402d41714d618321895ce9/rom-linux-legacy.zip",
-          "size": 606883804,
-          "downloads": 5
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-abc6ac2fc4700171a3402d41714d618321895ce9/rom-macos.zip",
-          "size": 642886222,
-          "downloads": 8
-        },
-        {
-          "platform": "windows",
-          "name": "rom_type_b-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-abc6ac2fc4700171a3402d41714d618321895ce9/rom_type_b-windows.zip",
-          "size": 640344846,
-          "downloads": 6
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_type_b-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-abc6ac2fc4700171a3402d41714d618321895ce9/rom_type_b-windows-legacy.zip",
-          "size": 525437980,
-          "downloads": 2
-        },
-        {
-          "platform": "linux",
-          "name": "rom_type_b-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-abc6ac2fc4700171a3402d41714d618321895ce9/rom_type_b-linux.zip",
-          "size": 752282084,
-          "downloads": 6
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_type_b-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-abc6ac2fc4700171a3402d41714d618321895ce9/rom_type_b-linux-arm64.zip",
-          "size": 577185154,
-          "downloads": 2
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_type_b-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-abc6ac2fc4700171a3402d41714d618321895ce9/rom_type_b-linux-legacy.zip",
-          "size": 523852269,
-          "downloads": 2
-        },
-        {
-          "platform": "macos",
-          "name": "rom_type_b-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-abc6ac2fc4700171a3402d41714d618321895ce9/rom_type_b-macos.zip",
-          "size": 559854675,
-          "downloads": 6
-        }
-      ]
+      "firmware": [],
+      "portable": []
     }
   },
   {
@@ -2604,152 +515,15 @@
         "created_at": "2026-05-16T00:19:12Z",
         "updated_at": "2026-05-16T00:19:13Z",
         "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/421443278"
-      },
-      {
-        "id": 421443341,
-        "name": "rom.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.5/rom.zip",
-        "size": 534484127,
-        "download_count": 12826,
-        "content_type": "application/zip",
-        "created_at": "2026-05-16T00:19:17Z",
-        "updated_at": "2026-05-16T00:19:32Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/421443341"
-      },
-      {
-        "id": 421443603,
-        "name": "rom_type_b.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.5/rom_type_b.zip",
-        "size": 442208156,
-        "download_count": 266,
-        "content_type": "application/zip",
-        "created_at": "2026-05-16T00:19:32Z",
-        "updated_at": "2026-05-16T00:19:43Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/421443603"
-      },
-      {
-        "id": 421443283,
-        "name": "update.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.5/update.zip",
-        "size": 98160230,
-        "download_count": 1271,
-        "content_type": "application/zip",
-        "created_at": "2026-05-16T00:19:13Z",
-        "updated_at": "2026-05-16T00:19:16Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/421443283"
       }
     ],
-    "mirror_downloads": 152,
-    "downloads": 14515,
+    "mirror_downloads": 153,
+    "downloads": 153,
     "download_breakdown": {
       "tag": "stable-v0.5",
       "mirrors": "y1-community/rockbox-mirror",
-      "firmware": [
-        {
-          "name": "rom.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.5/rom.zip",
-          "downloads": 12838,
-          "mirror_downloads": 12
-        },
-        {
-          "name": "rom_type_b.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.5/rom_type_b.zip",
-          "downloads": 278,
-          "mirror_downloads": 12
-        },
-        {
-          "name": "update.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.5/update.zip",
-          "downloads": 1284,
-          "mirror_downloads": 13
-        }
-      ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom-windows.zip",
-          "size": 723556941,
-          "downloads": 47
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom-windows-legacy.zip",
-          "size": 608649903,
-          "downloads": 5
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom-linux.zip",
-          "size": 835494179,
-          "downloads": 13
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom-linux-arm64.zip",
-          "size": 660397249,
-          "downloads": 4
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom-linux-legacy.zip",
-          "size": 607064188,
-          "downloads": 5
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom-macos.zip",
-          "size": 643066766,
-          "downloads": 18
-        },
-        {
-          "platform": "windows",
-          "name": "rom_type_b-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom_type_b-windows.zip",
-          "size": 631382459,
-          "downloads": 6
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_type_b-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom_type_b-windows-legacy.zip",
-          "size": 516475439,
-          "downloads": 2
-        },
-        {
-          "platform": "linux",
-          "name": "rom_type_b-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom_type_b-linux.zip",
-          "size": 743319697,
-          "downloads": 6
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_type_b-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom_type_b-linux-arm64.zip",
-          "size": 568222767,
-          "downloads": 2
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_type_b-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom_type_b-linux-legacy.zip",
-          "size": 514889724,
-          "downloads": 2
-        },
-        {
-          "platform": "macos",
-          "name": "rom_type_b-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom_type_b-macos.zip",
-          "size": 550892290,
-          "downloads": 5
-        }
-      ]
+      "firmware": [],
+      "portable": []
     }
   },
   {
@@ -2775,152 +549,15 @@
         "created_at": "2026-05-08T02:30:38Z",
         "updated_at": "2026-05-08T02:30:39Z",
         "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/414905751"
-      },
-      {
-        "id": 414905798,
-        "name": "rom.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-051dece4e43d9ec5c35ab2809d28cfa3b9251e0d/rom.zip",
-        "size": 535108830,
-        "download_count": 1909,
-        "content_type": "application/zip",
-        "created_at": "2026-05-08T02:30:42Z",
-        "updated_at": "2026-05-08T02:30:57Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/414905798"
-      },
-      {
-        "id": 414905968,
-        "name": "rom_type_b.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-051dece4e43d9ec5c35ab2809d28cfa3b9251e0d/rom_type_b.zip",
-        "size": 443151244,
-        "download_count": 57,
-        "content_type": "application/zip",
-        "created_at": "2026-05-08T02:30:58Z",
-        "updated_at": "2026-05-08T02:31:09Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/414905968"
-      },
-      {
-        "id": 414905763,
-        "name": "update.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-051dece4e43d9ec5c35ab2809d28cfa3b9251e0d/update.zip",
-        "size": 98161403,
-        "download_count": 208,
-        "content_type": "application/zip",
-        "created_at": "2026-05-08T02:30:39Z",
-        "updated_at": "2026-05-08T02:30:42Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/414905763"
       }
     ],
     "mirror_downloads": 100,
-    "downloads": 2274,
+    "downloads": 100,
     "download_breakdown": {
       "tag": "nightly-051dece4e43d9ec5c35ab2809d28cfa3b9251e0d",
       "mirrors": "y1-community/rockbox-mirror",
-      "firmware": [
-        {
-          "name": "rom.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-051dece4e43d9ec5c35ab2809d28cfa3b9251e0d/rom.zip",
-          "downloads": 1921,
-          "mirror_downloads": 12
-        },
-        {
-          "name": "rom_type_b.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-051dece4e43d9ec5c35ab2809d28cfa3b9251e0d/rom_type_b.zip",
-          "downloads": 69,
-          "mirror_downloads": 12
-        },
-        {
-          "name": "update.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-051dece4e43d9ec5c35ab2809d28cfa3b9251e0d/update.zip",
-          "downloads": 220,
-          "mirror_downloads": 12
-        }
-      ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-051dece4e43d9ec5c35ab2809d28cfa3b9251e0d/rom-windows.zip",
-          "size": 724151349,
-          "downloads": 10
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-051dece4e43d9ec5c35ab2809d28cfa3b9251e0d/rom-windows-legacy.zip",
-          "size": 609244463,
-          "downloads": 4
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-051dece4e43d9ec5c35ab2809d28cfa3b9251e0d/rom-linux.zip",
-          "size": 836088587,
-          "downloads": 8
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-051dece4e43d9ec5c35ab2809d28cfa3b9251e0d/rom-linux-arm64.zip",
-          "size": 660991657,
-          "downloads": 4
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-051dece4e43d9ec5c35ab2809d28cfa3b9251e0d/rom-linux-legacy.zip",
-          "size": 607658750,
-          "downloads": 6
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-051dece4e43d9ec5c35ab2809d28cfa3b9251e0d/rom-macos.zip",
-          "size": 643661172,
-          "downloads": 8
-        },
-        {
-          "platform": "windows",
-          "name": "rom_type_b-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-051dece4e43d9ec5c35ab2809d28cfa3b9251e0d/rom_type_b-windows.zip",
-          "size": 632310921,
-          "downloads": 6
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_type_b-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-051dece4e43d9ec5c35ab2809d28cfa3b9251e0d/rom_type_b-windows-legacy.zip",
-          "size": 517404053,
-          "downloads": 2
-        },
-        {
-          "platform": "linux",
-          "name": "rom_type_b-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-051dece4e43d9ec5c35ab2809d28cfa3b9251e0d/rom_type_b-linux.zip",
-          "size": 744248159,
-          "downloads": 6
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_type_b-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-051dece4e43d9ec5c35ab2809d28cfa3b9251e0d/rom_type_b-linux-arm64.zip",
-          "size": 569151229,
-          "downloads": 2
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_type_b-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-051dece4e43d9ec5c35ab2809d28cfa3b9251e0d/rom_type_b-linux-legacy.zip",
-          "size": 515818342,
-          "downloads": 2
-        },
-        {
-          "platform": "macos",
-          "name": "rom_type_b-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-051dece4e43d9ec5c35ab2809d28cfa3b9251e0d/rom_type_b-macos.zip",
-          "size": 551820750,
-          "downloads": 6
-        }
-      ]
+      "firmware": [],
+      "portable": []
     }
   },
   {
@@ -2946,135 +583,15 @@
         "created_at": "2026-03-30T22:17:01Z",
         "updated_at": "2026-03-30T22:17:02Z",
         "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/385081047"
-      },
-      {
-        "id": 385081096,
-        "name": "rom.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-e76215b31d9d9106a461383ae1ec4f378db6d2d8/rom.zip",
-        "size": 473838040,
-        "download_count": 242,
-        "content_type": "application/zip",
-        "created_at": "2026-03-30T22:17:07Z",
-        "updated_at": "2026-03-30T22:17:22Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/385081096"
-      },
-      {
-        "id": 385081231,
-        "name": "rom_type_b.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-e76215b31d9d9106a461383ae1ec4f378db6d2d8/rom_type_b.zip",
-        "size": 441474494,
-        "download_count": 41,
-        "content_type": "application/zip",
-        "created_at": "2026-03-30T22:17:23Z",
-        "updated_at": "2026-03-30T22:17:35Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/385081231"
       }
     ],
     "mirror_downloads": 160,
-    "downloads": 443,
+    "downloads": 160,
     "download_breakdown": {
       "tag": "nightly-e76215b31d9d9106a461383ae1ec4f378db6d2d8",
       "mirrors": "y1-community/rockbox-mirror",
-      "firmware": [
-        {
-          "name": "rom.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-e76215b31d9d9106a461383ae1ec4f378db6d2d8/rom.zip",
-          "downloads": 278,
-          "mirror_downloads": 36
-        },
-        {
-          "name": "rom_type_b.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-e76215b31d9d9106a461383ae1ec4f378db6d2d8/rom_type_b.zip",
-          "downloads": 76,
-          "mirror_downloads": 35
-        }
-      ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e76215b31d9d9106a461383ae1ec4f378db6d2d8/rom-windows.zip",
-          "size": 662845527,
-          "downloads": 19
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e76215b31d9d9106a461383ae1ec4f378db6d2d8/rom-windows-legacy.zip",
-          "size": 547938647,
-          "downloads": 6
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e76215b31d9d9106a461383ae1ec4f378db6d2d8/rom-linux.zip",
-          "size": 774782765,
-          "downloads": 13
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e76215b31d9d9106a461383ae1ec4f378db6d2d8/rom-linux-arm64.zip",
-          "size": 599685835,
-          "downloads": 4
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e76215b31d9d9106a461383ae1ec4f378db6d2d8/rom-linux-legacy.zip",
-          "size": 546352934,
-          "downloads": 6
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e76215b31d9d9106a461383ae1ec4f378db6d2d8/rom-macos.zip",
-          "size": 582355353,
-          "downloads": 11
-        },
-        {
-          "platform": "windows",
-          "name": "rom_type_b-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e76215b31d9d9106a461383ae1ec4f378db6d2d8/rom_type_b-windows.zip",
-          "size": 630600193,
-          "downloads": 9
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_type_b-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e76215b31d9d9106a461383ae1ec4f378db6d2d8/rom_type_b-windows-legacy.zip",
-          "size": 515693331,
-          "downloads": 1
-        },
-        {
-          "platform": "linux",
-          "name": "rom_type_b-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e76215b31d9d9106a461383ae1ec4f378db6d2d8/rom_type_b-linux.zip",
-          "size": 742537431,
-          "downloads": 8
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_type_b-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e76215b31d9d9106a461383ae1ec4f378db6d2d8/rom_type_b-linux-arm64.zip",
-          "size": 567440501,
-          "downloads": 1
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_type_b-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e76215b31d9d9106a461383ae1ec4f378db6d2d8/rom_type_b-linux-legacy.zip",
-          "size": 514107616,
-          "downloads": 2
-        },
-        {
-          "platform": "macos",
-          "name": "rom_type_b-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-e76215b31d9d9106a461383ae1ec4f378db6d2d8/rom_type_b-macos.zip",
-          "size": 550110025,
-          "downloads": 9
-        }
-      ]
+      "firmware": [],
+      "portable": []
     }
   },
   {
@@ -3113,302 +630,32 @@
         "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/380760846"
       },
       {
-        "id": 380761190,
-        "name": "rom_240p.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.4/rom_240p.zip",
-        "size": 460680702,
-        "download_count": 6957,
-        "content_type": "application/zip",
-        "created_at": "2026-03-24T22:37:56Z",
-        "updated_at": "2026-03-24T22:38:15Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/380761190"
-      },
-      {
-        "id": 380761692,
-        "name": "rom_240p_type_b.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.4/rom_240p_type_b.zip",
-        "size": 425619194,
-        "download_count": 109,
-        "content_type": "application/zip",
-        "created_at": "2026-03-24T22:38:32Z",
-        "updated_at": "2026-03-24T22:38:47Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/380761692"
-      },
-      {
-        "id": 380761014,
-        "name": "rom_360p.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.4/rom_360p.zip",
-        "size": 462537562,
-        "download_count": 3373,
-        "content_type": "application/zip",
-        "created_at": "2026-03-24T22:37:40Z",
-        "updated_at": "2026-03-24T22:37:55Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/380761014"
-      },
-      {
-        "id": 380761461,
-        "name": "rom_360p_type_b.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.4/rom_360p_type_b.zip",
-        "size": 427897125,
-        "download_count": 106,
-        "content_type": "application/zip",
-        "created_at": "2026-03-24T22:38:16Z",
-        "updated_at": "2026-03-24T22:38:31Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/380761461"
-      },
-      {
-        "id": 380760932,
-        "name": "update_240p.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.4/update_240p.zip",
-        "size": 91413335,
-        "download_count": 79,
-        "content_type": "application/zip",
-        "created_at": "2026-03-24T22:37:34Z",
-        "updated_at": "2026-03-24T22:37:38Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/380760932"
-      },
-      {
-        "id": 380760867,
-        "name": "update_360p.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.4/update_360p.zip",
-        "size": 92139133,
-        "download_count": 99,
-        "content_type": "application/zip",
-        "created_at": "2026-03-24T22:37:30Z",
-        "updated_at": "2026-03-24T22:37:33Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/380760867"
-      },
-      {
         "id": 382038488,
         "name": "voices.zip",
         "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.4/voices.zip",
         "size": 76500020,
-        "download_count": 45,
+        "download_count": 46,
         "content_type": "application/zip",
         "created_at": "2026-03-26T11:34:45Z",
         "updated_at": "2026-03-26T11:35:02Z",
         "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/382038488"
       }
     ],
-    "mirror_downloads": 238,
-    "downloads": 11006,
+    "mirror_downloads": 239,
+    "downloads": 285,
     "download_breakdown": {
       "tag": "stable-v0.4",
       "mirrors": "y1-community/rockbox-mirror",
       "firmware": [
         {
-          "name": "rom_240p.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.4/rom_240p.zip",
-          "downloads": 6970,
-          "mirror_downloads": 13
-        },
-        {
-          "name": "rom_240p_type_b.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.4/rom_240p_type_b.zip",
-          "downloads": 122,
-          "mirror_downloads": 13
-        },
-        {
-          "name": "rom_360p.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.4/rom_360p.zip",
-          "downloads": 3386,
-          "mirror_downloads": 13
-        },
-        {
-          "name": "rom_360p_type_b.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.4/rom_360p_type_b.zip",
-          "downloads": 119,
-          "mirror_downloads": 13
-        },
-        {
-          "name": "update_240p.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.4/update_240p.zip",
-          "downloads": 93,
-          "mirror_downloads": 14
-        },
-        {
-          "name": "update_360p.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.4/update_360p.zip",
-          "downloads": 112,
-          "mirror_downloads": 13
-        },
-        {
           "name": "voices.zip",
           "url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.4/voices.zip",
-          "downloads": 58,
-          "mirror_downloads": 13
+          "downloads": 285,
+          "mirror_downloads": 239,
+          "mirror_unallocated": 226
         }
       ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom_240p-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.4/rom_240p-windows.zip",
-          "size": 649779815,
-          "downloads": 20
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_240p-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.4/rom_240p-windows-legacy.zip",
-          "size": 534872787,
-          "downloads": 6
-        },
-        {
-          "platform": "linux",
-          "name": "rom_240p-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.4/rom_240p-linux.zip",
-          "size": 761717053,
-          "downloads": 10
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_240p-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.4/rom_240p-linux-arm64.zip",
-          "size": 586620123,
-          "downloads": 6
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_240p-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.4/rom_240p-linux-legacy.zip",
-          "size": 533287070,
-          "downloads": 6
-        },
-        {
-          "platform": "macos",
-          "name": "rom_240p-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.4/rom_240p-macos.zip",
-          "size": 569289648,
-          "downloads": 10
-        },
-        {
-          "platform": "windows",
-          "name": "rom_240p_type_b-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.4/rom_240p_type_b-windows.zip",
-          "size": 614867870,
-          "downloads": 7
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_240p_type_b-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.4/rom_240p_type_b-windows-legacy.zip",
-          "size": 499960860,
-          "downloads": 2
-        },
-        {
-          "platform": "linux",
-          "name": "rom_240p_type_b-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.4/rom_240p_type_b-linux.zip",
-          "size": 726805108,
-          "downloads": 6
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_240p_type_b-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.4/rom_240p_type_b-linux-arm64.zip",
-          "size": 551708178,
-          "downloads": 2
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_240p_type_b-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.4/rom_240p_type_b-linux-legacy.zip",
-          "size": 498375145,
-          "downloads": 2
-        },
-        {
-          "platform": "macos",
-          "name": "rom_240p_type_b-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.4/rom_240p_type_b-macos.zip",
-          "size": 534377708,
-          "downloads": 7
-        },
-        {
-          "platform": "windows",
-          "name": "rom_360p-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.4/rom_360p-windows.zip",
-          "size": 651648481,
-          "downloads": 13
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_360p-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.4/rom_360p-windows-legacy.zip",
-          "size": 536741455,
-          "downloads": 2
-        },
-        {
-          "platform": "linux",
-          "name": "rom_360p-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.4/rom_360p-linux.zip",
-          "size": 763585719,
-          "downloads": 7
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_360p-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.4/rom_360p-linux-arm64.zip",
-          "size": 588488789,
-          "downloads": 2
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_360p-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.4/rom_360p-linux-legacy.zip",
-          "size": 535155738,
-          "downloads": 2
-        },
-        {
-          "platform": "macos",
-          "name": "rom_360p-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.4/rom_360p-macos.zip",
-          "size": 571158315,
-          "downloads": 7
-        },
-        {
-          "platform": "windows",
-          "name": "rom_360p_type_b-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.4/rom_360p_type_b-windows.zip",
-          "size": 617109354,
-          "downloads": 9
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_360p_type_b-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.4/rom_360p_type_b-windows-legacy.zip",
-          "size": 502202348,
-          "downloads": 2
-        },
-        {
-          "platform": "linux",
-          "name": "rom_360p_type_b-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.4/rom_360p_type_b-linux.zip",
-          "size": 729046592,
-          "downloads": 7
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_360p_type_b-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.4/rom_360p_type_b-linux-arm64.zip",
-          "size": 553949662,
-          "downloads": 2
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_360p_type_b-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.4/rom_360p_type_b-linux-legacy.zip",
-          "size": 500616631,
-          "downloads": 2
-        },
-        {
-          "platform": "macos",
-          "name": "rom_360p_type_b-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.4/rom_360p_type_b-macos.zip",
-          "size": 536619193,
-          "downloads": 7
-        }
-      ]
+      "portable": []
     }
   },
   {
@@ -3445,287 +692,15 @@
         "created_at": "2026-03-06T21:09:29Z",
         "updated_at": "2026-03-06T21:09:30Z",
         "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/368513732"
-      },
-      {
-        "id": 368513910,
-        "name": "rom_240p.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_240p.zip",
-        "size": 460372220,
-        "download_count": 623,
-        "content_type": "application/zip",
-        "created_at": "2026-03-06T21:09:53Z",
-        "updated_at": "2026-03-06T21:10:05Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/368513910"
-      },
-      {
-        "id": 368514082,
-        "name": "rom_240p_type_b.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_240p_type_b.zip",
-        "size": 428608375,
-        "download_count": 41,
-        "content_type": "application/zip",
-        "created_at": "2026-03-06T21:10:17Z",
-        "updated_at": "2026-03-06T21:10:27Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/368514082"
-      },
-      {
-        "id": 368513776,
-        "name": "rom_360p.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_360p.zip",
-        "size": 462332873,
-        "download_count": 166,
-        "content_type": "application/zip",
-        "created_at": "2026-03-06T21:09:38Z",
-        "updated_at": "2026-03-06T21:09:52Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/368513776"
-      },
-      {
-        "id": 368514019,
-        "name": "rom_360p_type_b.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_360p_type_b.zip",
-        "size": 427983824,
-        "download_count": 36,
-        "content_type": "application/zip",
-        "created_at": "2026-03-06T21:10:05Z",
-        "updated_at": "2026-03-06T21:10:17Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/368514019"
-      },
-      {
-        "id": 368513762,
-        "name": "update_240p.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/update_240p.zip",
-        "size": 91412803,
-        "download_count": 38,
-        "content_type": "application/zip",
-        "created_at": "2026-03-06T21:09:35Z",
-        "updated_at": "2026-03-06T21:09:37Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/368513762"
-      },
-      {
-        "id": 368513741,
-        "name": "update_360p.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/update_360p.zip",
-        "size": 92138649,
-        "download_count": 74,
-        "content_type": "application/zip",
-        "created_at": "2026-03-06T21:09:31Z",
-        "updated_at": "2026-03-06T21:09:34Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/368513741"
       }
     ],
     "mirror_downloads": 212,
-    "downloads": 1190,
+    "downloads": 212,
     "download_breakdown": {
       "tag": "nightly-785381002f50cb58b32990a69df3e0cce5c8a90e",
       "mirrors": "y1-community/rockbox-mirror",
-      "firmware": [
-        {
-          "name": "rom_240p.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_240p.zip",
-          "downloads": 636,
-          "mirror_downloads": 13
-        },
-        {
-          "name": "rom_240p_type_b.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_240p_type_b.zip",
-          "downloads": 54,
-          "mirror_downloads": 13
-        },
-        {
-          "name": "rom_360p.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_360p.zip",
-          "downloads": 179,
-          "mirror_downloads": 13
-        },
-        {
-          "name": "rom_360p_type_b.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_360p_type_b.zip",
-          "downloads": 49,
-          "mirror_downloads": 13
-        },
-        {
-          "name": "update_240p.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/update_240p.zip",
-          "downloads": 51,
-          "mirror_downloads": 13
-        },
-        {
-          "name": "update_360p.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/update_360p.zip",
-          "downloads": 87,
-          "mirror_downloads": 13
-        }
-      ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom_240p-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_240p-windows.zip",
-          "size": 649469258,
-          "downloads": 11
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_240p-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_240p-windows-legacy.zip",
-          "size": 534562388,
-          "downloads": 5
-        },
-        {
-          "platform": "linux",
-          "name": "rom_240p-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_240p-linux.zip",
-          "size": 761406496,
-          "downloads": 9
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_240p-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_240p-linux-arm64.zip",
-          "size": 586309566,
-          "downloads": 5
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_240p-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_240p-linux-legacy.zip",
-          "size": 532976673,
-          "downloads": 6
-        },
-        {
-          "platform": "macos",
-          "name": "rom_240p-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_240p-macos.zip",
-          "size": 568979091,
-          "downloads": 10
-        },
-        {
-          "platform": "windows",
-          "name": "rom_240p_type_b-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_240p_type_b-windows.zip",
-          "size": 617837182,
-          "downloads": 8
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_240p_type_b-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_240p_type_b-windows-legacy.zip",
-          "size": 502930330,
-          "downloads": 2
-        },
-        {
-          "platform": "linux",
-          "name": "rom_240p_type_b-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_240p_type_b-linux.zip",
-          "size": 729774420,
-          "downloads": 7
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_240p_type_b-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_240p_type_b-linux-arm64.zip",
-          "size": 554677490,
-          "downloads": 2
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_240p_type_b-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_240p_type_b-linux-legacy.zip",
-          "size": 501344615,
-          "downloads": 2
-        },
-        {
-          "platform": "macos",
-          "name": "rom_240p_type_b-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_240p_type_b-macos.zip",
-          "size": 537347020,
-          "downloads": 8
-        },
-        {
-          "platform": "windows",
-          "name": "rom_360p-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_360p-windows.zip",
-          "size": 651441093,
-          "downloads": 8
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_360p-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_360p-windows-legacy.zip",
-          "size": 536534219,
-          "downloads": 2
-        },
-        {
-          "platform": "linux",
-          "name": "rom_360p-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_360p-linux.zip",
-          "size": 763378331,
-          "downloads": 8
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_360p-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_360p-linux-arm64.zip",
-          "size": 588281401,
-          "downloads": 2
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_360p-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_360p-linux-legacy.zip",
-          "size": 534948506,
-          "downloads": 2
-        },
-        {
-          "platform": "macos",
-          "name": "rom_360p-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_360p-macos.zip",
-          "size": 570950926,
-          "downloads": 6
-        },
-        {
-          "platform": "windows",
-          "name": "rom_360p_type_b-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_360p_type_b-windows.zip",
-          "size": 617208752,
-          "downloads": 9
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_360p_type_b-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_360p_type_b-windows-legacy.zip",
-          "size": 502301898,
-          "downloads": 2
-        },
-        {
-          "platform": "linux",
-          "name": "rom_360p_type_b-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_360p_type_b-linux.zip",
-          "size": 729145990,
-          "downloads": 7
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_360p_type_b-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_360p_type_b-linux-arm64.zip",
-          "size": 554049060,
-          "downloads": 2
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_360p_type_b-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_360p_type_b-linux-legacy.zip",
-          "size": 500716185,
-          "downloads": 2
-        },
-        {
-          "platform": "macos",
-          "name": "rom_360p_type_b-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e/rom_360p_type_b-macos.zip",
-          "size": 536718590,
-          "downloads": 9
-        }
-      ]
+      "firmware": [],
+      "portable": []
     }
   },
   {
@@ -3762,287 +737,15 @@
         "created_at": "2026-03-05T22:06:01Z",
         "updated_at": "2026-03-05T22:06:02Z",
         "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/367807059"
-      },
-      {
-        "id": 367807392,
-        "name": "rom_240p.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_240p.zip",
-        "size": 459816683,
-        "download_count": 162,
-        "content_type": "application/zip",
-        "created_at": "2026-03-05T22:06:34Z",
-        "updated_at": "2026-03-05T22:06:50Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/367807392"
-      },
-      {
-        "id": 367807601,
-        "name": "rom_240p_type_b.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_240p_type_b.zip",
-        "size": 426700751,
-        "download_count": 34,
-        "content_type": "application/zip",
-        "created_at": "2026-03-05T22:07:06Z",
-        "updated_at": "2026-03-05T22:07:23Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/367807601"
-      },
-      {
-        "id": 367807226,
-        "name": "rom_360p.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_360p.zip",
-        "size": 462064783,
-        "download_count": 56,
-        "content_type": "application/zip",
-        "created_at": "2026-03-05T22:06:14Z",
-        "updated_at": "2026-03-05T22:06:33Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/367807226"
-      },
-      {
-        "id": 367807496,
-        "name": "rom_360p_type_b.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_360p_type_b.zip",
-        "size": 436481176,
-        "download_count": 31,
-        "content_type": "application/zip",
-        "created_at": "2026-03-05T22:06:51Z",
-        "updated_at": "2026-03-05T22:07:05Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/367807496"
-      },
-      {
-        "id": 367807199,
-        "name": "update_240p.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/update_240p.zip",
-        "size": 91412789,
-        "download_count": 41,
-        "content_type": "application/zip",
-        "created_at": "2026-03-05T22:06:08Z",
-        "updated_at": "2026-03-05T22:06:12Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/367807199"
-      },
-      {
-        "id": 367807078,
-        "name": "update_360p.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/update_360p.zip",
-        "size": 92139068,
-        "download_count": 45,
-        "content_type": "application/zip",
-        "created_at": "2026-03-05T22:06:04Z",
-        "updated_at": "2026-03-05T22:06:07Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/367807078"
       }
     ],
     "mirror_downloads": 202,
-    "downloads": 571,
+    "downloads": 202,
     "download_breakdown": {
       "tag": "nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d",
       "mirrors": "y1-community/rockbox-mirror",
-      "firmware": [
-        {
-          "name": "rom_240p.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_240p.zip",
-          "downloads": 175,
-          "mirror_downloads": 13
-        },
-        {
-          "name": "rom_240p_type_b.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_240p_type_b.zip",
-          "downloads": 47,
-          "mirror_downloads": 13
-        },
-        {
-          "name": "rom_360p.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_360p.zip",
-          "downloads": 69,
-          "mirror_downloads": 13
-        },
-        {
-          "name": "rom_360p_type_b.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_360p_type_b.zip",
-          "downloads": 44,
-          "mirror_downloads": 13
-        },
-        {
-          "name": "update_240p.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/update_240p.zip",
-          "downloads": 54,
-          "mirror_downloads": 13
-        },
-        {
-          "name": "update_360p.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/update_360p.zip",
-          "downloads": 58,
-          "mirror_downloads": 13
-        }
-      ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom_240p-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_240p-windows.zip",
-          "size": 648903972,
-          "downloads": 10
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_240p-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_240p-windows-legacy.zip",
-          "size": 533997102,
-          "downloads": 5
-        },
-        {
-          "platform": "linux",
-          "name": "rom_240p-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_240p-linux.zip",
-          "size": 760841210,
-          "downloads": 10
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_240p-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_240p-linux-arm64.zip",
-          "size": 585744280,
-          "downloads": 4
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_240p-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_240p-linux-legacy.zip",
-          "size": 532411387,
-          "downloads": 5
-        },
-        {
-          "platform": "macos",
-          "name": "rom_240p-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_240p-macos.zip",
-          "size": 568413806,
-          "downloads": 8
-        },
-        {
-          "platform": "windows",
-          "name": "rom_240p_type_b-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_240p_type_b-windows.zip",
-          "size": 615948170,
-          "downloads": 7
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_240p_type_b-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_240p_type_b-windows-legacy.zip",
-          "size": 501041320,
-          "downloads": 2
-        },
-        {
-          "platform": "linux",
-          "name": "rom_240p_type_b-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_240p_type_b-linux.zip",
-          "size": 727885408,
-          "downloads": 7
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_240p_type_b-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_240p_type_b-linux-arm64.zip",
-          "size": 552788478,
-          "downloads": 2
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_240p_type_b-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_240p_type_b-linux-legacy.zip",
-          "size": 499455605,
-          "downloads": 2
-        },
-        {
-          "platform": "macos",
-          "name": "rom_240p_type_b-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_240p_type_b-macos.zip",
-          "size": 535458009,
-          "downloads": 7
-        },
-        {
-          "platform": "windows",
-          "name": "rom_360p-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_360p-windows.zip",
-          "size": 651168568,
-          "downloads": 7
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_360p-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_360p-windows-legacy.zip",
-          "size": 536261698,
-          "downloads": 2
-        },
-        {
-          "platform": "linux",
-          "name": "rom_360p-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_360p-linux.zip",
-          "size": 763105806,
-          "downloads": 7
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_360p-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_360p-linux-arm64.zip",
-          "size": 588008876,
-          "downloads": 2
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_360p-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_360p-linux-legacy.zip",
-          "size": 534675983,
-          "downloads": 2
-        },
-        {
-          "platform": "macos",
-          "name": "rom_360p-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_360p-macos.zip",
-          "size": 570678402,
-          "downloads": 7
-        },
-        {
-          "platform": "windows",
-          "name": "rom_360p_type_b-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_360p_type_b-windows.zip",
-          "size": 625707644,
-          "downloads": 8
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_360p_type_b-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_360p_type_b-windows-legacy.zip",
-          "size": 510800794,
-          "downloads": 2
-        },
-        {
-          "platform": "linux",
-          "name": "rom_360p_type_b-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_360p_type_b-linux.zip",
-          "size": 737644882,
-          "downloads": 7
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_360p_type_b-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_360p_type_b-linux-arm64.zip",
-          "size": 562547952,
-          "downloads": 2
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_360p_type_b-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_360p_type_b-linux-legacy.zip",
-          "size": 509215079,
-          "downloads": 2
-        },
-        {
-          "platform": "macos",
-          "name": "rom_360p_type_b-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-0368abe5a5de2e8b8c2995038f49661ec57e827d/rom_360p_type_b-macos.zip",
-          "size": 545217483,
-          "downloads": 7
-        }
-      ]
+      "firmware": [],
+      "portable": []
     }
   },
   {
@@ -4079,287 +782,15 @@
         "created_at": "2026-02-28T15:56:46Z",
         "updated_at": "2026-02-28T15:56:46Z",
         "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/364156629"
-      },
-      {
-        "id": 364156737,
-        "name": "rom_240p.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_240p.zip",
-        "size": 458279585,
-        "download_count": 144,
-        "content_type": "application/zip",
-        "created_at": "2026-02-28T15:57:13Z",
-        "updated_at": "2026-02-28T15:57:22Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/364156737"
-      },
-      {
-        "id": 364156813,
-        "name": "rom_240p_type_b.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_240p_type_b.zip",
-        "size": 428315001,
-        "download_count": 36,
-        "content_type": "application/zip",
-        "created_at": "2026-02-28T15:57:34Z",
-        "updated_at": "2026-02-28T15:57:42Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/364156813"
-      },
-      {
-        "id": 364156673,
-        "name": "rom_360p.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_360p.zip",
-        "size": 463344014,
-        "download_count": 74,
-        "content_type": "application/zip",
-        "created_at": "2026-02-28T15:56:59Z",
-        "updated_at": "2026-02-28T15:57:12Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/364156673"
-      },
-      {
-        "id": 364156784,
-        "name": "rom_360p_type_b.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_360p_type_b.zip",
-        "size": 427867790,
-        "download_count": 34,
-        "content_type": "application/zip",
-        "created_at": "2026-02-28T15:57:22Z",
-        "updated_at": "2026-02-28T15:57:33Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/364156784"
-      },
-      {
-        "id": 364271787,
-        "name": "update_240p.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/update_240p.zip",
-        "size": 91413275,
-        "download_count": 39,
-        "content_type": "application/zip",
-        "created_at": "2026-02-28T20:38:11Z",
-        "updated_at": "2026-02-28T20:38:59Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/364271787"
-      },
-      {
-        "id": 364274821,
-        "name": "update_360p.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/update_360p.zip",
-        "size": 92139719,
-        "download_count": 69,
-        "content_type": "application/zip",
-        "created_at": "2026-02-28T20:41:50Z",
-        "updated_at": "2026-02-28T20:42:49Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/364274821"
       }
     ],
     "mirror_downloads": 203,
-    "downloads": 599,
+    "downloads": 203,
     "download_breakdown": {
       "tag": "nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f",
       "mirrors": "y1-community/rockbox-mirror",
-      "firmware": [
-        {
-          "name": "rom_240p.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_240p.zip",
-          "downloads": 157,
-          "mirror_downloads": 13
-        },
-        {
-          "name": "rom_240p_type_b.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_240p_type_b.zip",
-          "downloads": 49,
-          "mirror_downloads": 13
-        },
-        {
-          "name": "rom_360p.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_360p.zip",
-          "downloads": 87,
-          "mirror_downloads": 13
-        },
-        {
-          "name": "rom_360p_type_b.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_360p_type_b.zip",
-          "downloads": 47,
-          "mirror_downloads": 13
-        },
-        {
-          "name": "update_240p.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/update_240p.zip",
-          "downloads": 52,
-          "mirror_downloads": 13
-        },
-        {
-          "name": "update_360p.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/update_360p.zip",
-          "downloads": 82,
-          "mirror_downloads": 13
-        }
-      ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom_240p-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_240p-windows.zip",
-          "size": 647363659,
-          "downloads": 10
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_240p-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_240p-windows-legacy.zip",
-          "size": 532456785,
-          "downloads": 5
-        },
-        {
-          "platform": "linux",
-          "name": "rom_240p-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_240p-linux.zip",
-          "size": 759300897,
-          "downloads": 10
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_240p-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_240p-linux-arm64.zip",
-          "size": 584203967,
-          "downloads": 3
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_240p-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_240p-linux-legacy.zip",
-          "size": 530871070,
-          "downloads": 5
-        },
-        {
-          "platform": "macos",
-          "name": "rom_240p-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_240p-macos.zip",
-          "size": 566873492,
-          "downloads": 10
-        },
-        {
-          "platform": "windows",
-          "name": "rom_240p_type_b-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_240p_type_b-windows.zip",
-          "size": 617541752,
-          "downloads": 7
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_240p_type_b-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_240p_type_b-windows-legacy.zip",
-          "size": 502634896,
-          "downloads": 2
-        },
-        {
-          "platform": "linux",
-          "name": "rom_240p_type_b-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_240p_type_b-linux.zip",
-          "size": 729478990,
-          "downloads": 7
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_240p_type_b-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_240p_type_b-linux-arm64.zip",
-          "size": 554382060,
-          "downloads": 2
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_240p_type_b-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_240p_type_b-linux-legacy.zip",
-          "size": 501049183,
-          "downloads": 2
-        },
-        {
-          "platform": "macos",
-          "name": "rom_240p_type_b-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_240p_type_b-macos.zip",
-          "size": 537051590,
-          "downloads": 7
-        },
-        {
-          "platform": "windows",
-          "name": "rom_360p-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_360p-windows.zip",
-          "size": 652447440,
-          "downloads": 8
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_360p-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_360p-windows-legacy.zip",
-          "size": 537540566,
-          "downloads": 2
-        },
-        {
-          "platform": "linux",
-          "name": "rom_360p-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_360p-linux.zip",
-          "size": 764384678,
-          "downloads": 7
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_360p-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_360p-linux-arm64.zip",
-          "size": 589287748,
-          "downloads": 2
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_360p-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_360p-linux-legacy.zip",
-          "size": 535954851,
-          "downloads": 2
-        },
-        {
-          "platform": "macos",
-          "name": "rom_360p-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_360p-macos.zip",
-          "size": 571957273,
-          "downloads": 7
-        },
-        {
-          "platform": "windows",
-          "name": "rom_360p_type_b-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_360p_type_b-windows.zip",
-          "size": 617102413,
-          "downloads": 7
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_360p_type_b-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_360p_type_b-windows-legacy.zip",
-          "size": 502195557,
-          "downloads": 2
-        },
-        {
-          "platform": "linux",
-          "name": "rom_360p_type_b-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_360p_type_b-linux.zip",
-          "size": 729039651,
-          "downloads": 7
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_360p_type_b-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_360p_type_b-linux-arm64.zip",
-          "size": 553942721,
-          "downloads": 2
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_360p_type_b-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_360p_type_b-linux-legacy.zip",
-          "size": 500609844,
-          "downloads": 2
-        },
-        {
-          "platform": "macos",
-          "name": "rom_360p_type_b-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-35e926bd6ea663ab0aacb2f138c7f71ae744971f/rom_360p_type_b-macos.zip",
-          "size": 536612251,
-          "downloads": 7
-        }
-      ]
+      "firmware": [],
+      "portable": []
     }
   },
   {
@@ -4380,7 +811,7 @@
         "name": "voices.zip",
         "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/voices-22511894870/voices.zip",
         "size": 76500020,
-        "download_count": 112,
+        "download_count": 113,
         "content_type": "application/zip",
         "created_at": "2026-02-28T03:30:40Z",
         "updated_at": "2026-02-28T03:30:43Z",
@@ -4388,7 +819,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 112,
+    "downloads": 113,
     "download_breakdown": {
       "tag": "voices-22511894870",
       "mirrors": "",
@@ -4396,7 +827,7 @@
         {
           "name": "voices.zip",
           "url": "https://github.com/rockbox-y1/rockbox/releases/download/voices-22511894870/voices.zip",
-          "downloads": 112
+          "downloads": 113
         }
       ],
       "portable": []
@@ -4458,475 +889,13 @@
         "created_at": "2026-02-28T02:26:30Z",
         "updated_at": "2026-02-28T02:26:31Z",
         "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/363861880"
-      },
-      {
-        "id": 363861902,
-        "name": "rom_240p.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.3/rom_240p.zip",
-        "size": 432580131,
-        "download_count": 1471,
-        "content_type": "application/zip",
-        "created_at": "2026-02-28T02:26:31Z",
-        "updated_at": "2026-02-28T02:27:58Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/363861902"
-      },
-      {
-        "id": 363863686,
-        "name": "rom_240p_type_b.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.3/rom_240p_type_b.zip",
-        "size": 400796233,
-        "download_count": 66,
-        "content_type": "application/zip",
-        "created_at": "2026-02-28T02:31:51Z",
-        "updated_at": "2026-02-28T02:33:01Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/363863686"
-      },
-      {
-        "id": 363864037,
-        "name": "rom_360p.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.3/rom_360p.zip",
-        "size": 434614251,
-        "download_count": 1091,
-        "content_type": "application/zip",
-        "created_at": "2026-02-28T02:33:01Z",
-        "updated_at": "2026-02-28T02:34:13Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/363864037"
-      },
-      {
-        "id": 363864426,
-        "name": "rom_360p_type_b.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.3/rom_360p_type_b.zip",
-        "size": 401143742,
-        "download_count": 55,
-        "content_type": "application/zip",
-        "created_at": "2026-02-28T02:34:13Z",
-        "updated_at": "2026-02-28T02:35:22Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/363864426"
       }
     ],
     "mirror_downloads": 186,
-    "downloads": 2869,
+    "downloads": 186,
     "download_breakdown": {
       "tag": "stable-v0.3",
       "mirrors": "y1-community/rockbox-mirror",
-      "firmware": [
-        {
-          "name": "rom_240p.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.3/rom_240p.zip",
-          "downloads": 1484,
-          "mirror_downloads": 13
-        },
-        {
-          "name": "rom_240p_type_b.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.3/rom_240p_type_b.zip",
-          "downloads": 79,
-          "mirror_downloads": 13
-        },
-        {
-          "name": "rom_360p.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.3/rom_360p.zip",
-          "downloads": 1104,
-          "mirror_downloads": 13
-        },
-        {
-          "name": "rom_360p_type_b.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.3/rom_360p_type_b.zip",
-          "downloads": 68,
-          "mirror_downloads": 13
-        }
-      ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom_240p-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.3/rom_240p-windows.zip",
-          "size": 621869648,
-          "downloads": 12
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_240p-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.3/rom_240p-windows-legacy.zip",
-          "size": 506962622,
-          "downloads": 7
-        },
-        {
-          "platform": "linux",
-          "name": "rom_240p-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.3/rom_240p-linux.zip",
-          "size": 733806886,
-          "downloads": 10
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_240p-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.3/rom_240p-linux-arm64.zip",
-          "size": 558709956,
-          "downloads": 6
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_240p-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.3/rom_240p-linux-legacy.zip",
-          "size": 505376905,
-          "downloads": 5
-        },
-        {
-          "platform": "macos",
-          "name": "rom_240p-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.3/rom_240p-macos.zip",
-          "size": 541379481,
-          "downloads": 12
-        },
-        {
-          "platform": "windows",
-          "name": "rom_240p_type_b-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.3/rom_240p_type_b-windows.zip",
-          "size": 590251222,
-          "downloads": 7
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_240p_type_b-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.3/rom_240p_type_b-windows-legacy.zip",
-          "size": 475344214,
-          "downloads": 2
-        },
-        {
-          "platform": "linux",
-          "name": "rom_240p_type_b-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.3/rom_240p_type_b-linux.zip",
-          "size": 702188460,
-          "downloads": 7
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_240p_type_b-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.3/rom_240p_type_b-linux-arm64.zip",
-          "size": 527091530,
-          "downloads": 2
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_240p_type_b-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.3/rom_240p_type_b-linux-legacy.zip",
-          "size": 473758497,
-          "downloads": 2
-        },
-        {
-          "platform": "macos",
-          "name": "rom_240p_type_b-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.3/rom_240p_type_b-macos.zip",
-          "size": 509761061,
-          "downloads": 7
-        },
-        {
-          "platform": "windows",
-          "name": "rom_360p-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.3/rom_360p-windows.zip",
-          "size": 623895604,
-          "downloads": 9
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_360p-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.3/rom_360p-windows-legacy.zip",
-          "size": 508988578,
-          "downloads": 2
-        },
-        {
-          "platform": "linux",
-          "name": "rom_360p-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.3/rom_360p-linux.zip",
-          "size": 735832842,
-          "downloads": 7
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_360p-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.3/rom_360p-linux-arm64.zip",
-          "size": 560735912,
-          "downloads": 2
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_360p-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.3/rom_360p-linux-legacy.zip",
-          "size": 507402861,
-          "downloads": 2
-        },
-        {
-          "platform": "macos",
-          "name": "rom_360p-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.3/rom_360p-macos.zip",
-          "size": 543405438,
-          "downloads": 7
-        },
-        {
-          "platform": "windows",
-          "name": "rom_360p_type_b-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.3/rom_360p_type_b-windows.zip",
-          "size": 590592197,
-          "downloads": 6
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_360p_type_b-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.3/rom_360p_type_b-windows-legacy.zip",
-          "size": 475685189,
-          "downloads": 2
-        },
-        {
-          "platform": "linux",
-          "name": "rom_360p_type_b-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.3/rom_360p_type_b-linux.zip",
-          "size": 702529435,
-          "downloads": 7
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_360p_type_b-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.3/rom_360p_type_b-linux-arm64.zip",
-          "size": 527432505,
-          "downloads": 2
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_360p_type_b-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.3/rom_360p_type_b-linux-legacy.zip",
-          "size": 474099474,
-          "downloads": 2
-        },
-        {
-          "platform": "macos",
-          "name": "rom_360p_type_b-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.3/rom_360p_type_b-macos.zip",
-          "size": 510102036,
-          "downloads": 7
-        }
-      ]
-    }
-  },
-  {
-    "id": 253411921,
-    "tag_name": "type-a-base",
-    "name": "Rockbox-Y1 Base ROM - Type A",
-    "body": "Used for building ROM releases",
-    "draft": false,
-    "prerelease": true,
-    "created_at": "2025-10-09T14:14:55Z",
-    "published_at": "2025-10-09T16:55:43Z",
-    "html_url": "https://github.com/rockbox-y1/rockbox/releases/tag/type-a-base",
-    "icon_url": "https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png",
-    "icon_dark_url": "",
-    "assets": [
-      {
-        "id": 413887377,
-        "name": "rom.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/type-a-base/rom.zip",
-        "size": 456613744,
-        "download_count": 8996,
-        "content_type": "application/zip",
-        "created_at": "2026-05-06T22:34:59Z",
-        "updated_at": "2026-05-06T22:36:18Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/413887377"
-      }
-    ],
-    "mirror_downloads": 46,
-    "downloads": 9042,
-    "download_breakdown": {
-      "tag": "type-a-base",
-      "mirrors": "y1-community/rockbox-mirror",
-      "firmware": [
-        {
-          "name": "rom.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/type-a-base/rom.zip",
-          "downloads": 8999,
-          "mirror_downloads": 3
-        }
-      ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/type-a-base/rom-windows.zip",
-          "size": 645911477,
-          "downloads": 14
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/type-a-base/rom-windows-legacy.zip",
-          "size": 531004451,
-          "downloads": 3
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/type-a-base/rom-linux.zip",
-          "size": 757848715,
-          "downloads": 8
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/type-a-base/rom-linux-arm64.zip",
-          "size": 582751785,
-          "downloads": 6
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/type-a-base/rom-linux-legacy.zip",
-          "size": 529418734,
-          "downloads": 3
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/type-a-base/rom-macos.zip",
-          "size": 565421294,
-          "downloads": 9
-        }
-      ]
-    }
-  },
-  {
-    "id": 253419009,
-    "tag_name": "type-b-base",
-    "name": "Rockbox-Y1 Base ROM - Type B",
-    "body": "Used for building ROM releases\r\n\r\n",
-    "draft": false,
-    "prerelease": true,
-    "created_at": "2025-10-05T01:17:16Z",
-    "published_at": "2025-10-09T17:20:14Z",
-    "html_url": "https://github.com/rockbox-y1/rockbox/releases/tag/type-b-base",
-    "icon_url": "https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png",
-    "icon_dark_url": "",
-    "assets": [
-      {
-        "id": 317209790,
-        "name": "rom.zip",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/type-b-base/rom.zip",
-        "size": 399460715,
-        "download_count": 8581,
-        "content_type": "application/zip",
-        "created_at": "2025-11-17T00:20:24Z",
-        "updated_at": "2025-11-17T00:46:58Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/317209790"
-      }
-    ],
-    "mirror_downloads": 55,
-    "downloads": 8636,
-    "download_breakdown": {
-      "tag": "type-b-base",
-      "mirrors": "y1-community/rockbox-mirror",
-      "firmware": [
-        {
-          "name": "rom.zip",
-          "url": "https://github.com/rockbox-y1/rockbox/releases/download/type-b-base/rom.zip",
-          "downloads": 8594,
-          "mirror_downloads": 13
-        }
-      ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/type-b-base/rom-windows.zip",
-          "size": 588908477,
-          "downloads": 14
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/type-b-base/rom-windows-legacy.zip",
-          "size": 474001451,
-          "downloads": 3
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/type-b-base/rom-linux.zip",
-          "size": 700845715,
-          "downloads": 8
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/type-b-base/rom-linux-arm64.zip",
-          "size": 525748785,
-          "downloads": 4
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/type-b-base/rom-linux-legacy.zip",
-          "size": 472415736,
-          "downloads": 6
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/rockbox-mirror/releases/download/type-b-base/rom-macos.zip",
-          "size": 508418292,
-          "downloads": 7
-        }
-      ]
-    }
-  },
-  {
-    "id": 252796204,
-    "tag_name": "stock-menu",
-    "name": "Stock Menu",
-    "body": "Stock App",
-    "draft": false,
-    "prerelease": true,
-    "created_at": "2025-10-05T01:17:16Z",
-    "published_at": "2025-10-07T17:44:46Z",
-    "html_url": "https://github.com/rockbox-y1/rockbox/releases/tag/stock-menu",
-    "icon_url": "https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png",
-    "icon_dark_url": "",
-    "assets": [
-      {
-        "id": 673881904,
-        "name": "better-Y_3.1.2_v1.1.0-dev1_patched.apk",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stock-menu/better-Y_3.1.2_v1.1.0-dev1_patched.apk",
-        "size": 60200797,
-        "download_count": 33,
-        "content_type": "application/vnd.android.package-archive",
-        "created_at": "2026-10-25T02:26:05Z",
-        "updated_at": "2026-10-25T02:26:18Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/673881904"
-      },
-      {
-        "id": 301611958,
-        "name": "com.innioasis.y1_2.7.2.apk",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stock-menu/com.innioasis.y1_2.7.2.apk",
-        "size": 69585371,
-        "download_count": 240,
-        "content_type": "application/vnd.android.package-archive",
-        "created_at": "2025-10-07T17:43:43Z",
-        "updated_at": "2025-10-07T17:44:24Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/301611958"
-      },
-      {
-        "id": 413884818,
-        "name": "com.innioasis.y1_3.0.7_patched.apk",
-        "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stock-menu/com.innioasis.y1_3.0.7_patched.apk",
-        "size": 58174666,
-        "download_count": 48,
-        "content_type": "application/vnd.android.package-archive",
-        "created_at": "2026-05-06T22:29:40Z",
-        "updated_at": "2026-05-06T22:50:56Z",
-        "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/413884818"
-      }
-    ],
-    "mirror_downloads": 0,
-    "downloads": 0,
-    "download_breakdown": {
-      "tag": "stock-menu",
-      "mirrors": "",
       "firmware": [],
       "portable": []
     }
@@ -4949,7 +918,7 @@
         "name": "libs.zip",
         "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/16761617720/libs.zip",
         "size": 3996666,
-        "download_count": 161,
+        "download_count": 162,
         "content_type": "application/zip",
         "created_at": "2025-08-05T21:26:14Z",
         "updated_at": "2025-08-05T21:26:15Z",
@@ -4968,7 +937,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 161,
+    "downloads": 162,
     "download_breakdown": {
       "tag": "16761617720",
       "mirrors": "",
@@ -4976,7 +945,7 @@
         {
           "name": "libs.zip",
           "url": "https://github.com/rockbox-y1/rockbox/releases/download/16761617720/libs.zip",
-          "downloads": 161
+          "downloads": 162
         }
       ],
       "portable": []
@@ -5000,7 +969,7 @@
         "name": "voices.zip",
         "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/016733367579/voices.zip",
         "size": 76155485,
-        "download_count": 231,
+        "download_count": 232,
         "content_type": "application/zip",
         "created_at": "2025-08-04T20:57:06Z",
         "updated_at": "2025-08-04T20:57:08Z",
@@ -5008,7 +977,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 231,
+    "downloads": 232,
     "download_breakdown": {
       "tag": "016733367579",
       "mirrors": "",
@@ -5016,7 +985,7 @@
         {
           "name": "voices.zip",
           "url": "https://github.com/rockbox-y1/rockbox/releases/download/016733367579/voices.zip",
-          "downloads": 231
+          "downloads": 232
         }
       ],
       "portable": []
