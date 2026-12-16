@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Y2Linux 1.0 Beta 9.3.70: Bluetooth volume and pairing fixes, lists keep their place, a heart for Favorites - Innioasis Updater</title>
+  <meta name="description" content="Y2Linux 1.0 Beta 9.3.70: Bluetooth volume and pairing fixes, lists keep their place, a heart for Favorites Release 1.0.0-beta.9.3.70 , Y2Reborn 1.0.0-beta.9.3.70 , kernel">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.70.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Y2Linux 1.0 Beta 9.3.70: Bluetooth volume and pairing fixes, lists keep their place, a heart for Favorites - Innioasis Updater">
+  <meta property="og:description" content="Y2Linux 1.0 Beta 9.3.70: Bluetooth volume and pairing fixes, lists keep their place, a heart for Favorites Release 1.0.0-beta.9.3.70 , Y2Reborn 1.0.0-beta.9.3.70 , kernel">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.70.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Y2Linux 1.0 Beta 9.3.70: Bluetooth volume and pairing fixes, lists keep their place, a heart for Favorites - Innioasis Updater">
+  <meta name="twitter:description" content="Y2Linux 1.0 Beta 9.3.70: Bluetooth volume and pairing fixes, lists keep their place, a heart for Favorites Release 1.0.0-beta.9.3.70 , Y2Reborn 1.0.0-beta.9.3.70 , kernel">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.70.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.70.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Y2Linux 1.0 Beta 9.3.70: Bluetooth volume and pairing fixes, lists keep their place, a heart for Favorites</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="y2linux-10-beta-9370-bluetooth-volume-and-pairing-fixes-lists-keep-their-place-a-heart-for-favorites">Y2Linux 1.0 Beta 9.3.70: Bluetooth volume and pairing fixes, lists keep their place, a heart for Favorites</h1>
+<p>Release <code>1.0.0-beta.9.3.70</code>, Y2Reborn <code>1.0.0-beta.9.3.70</code>, kernel <code>6.18.56-y2linux-1.0.0-beta.9.3.70</code>, update sequence 22800, root <code>2026.08-platform-v1.346</code>. GitHub release <code>baseline-323</code> (build 323). Previous release: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.69.md">Beta 9.3.69</a>.</p>
+<p>This report is written for people who use the player. A short technical appendix is at the end.</p>
+<h2 id="in-short">In short</h2>
+<ul><li><strong>Volume on Bluetooth speakers that don&#x27;t take volume from the player</strong> (Y2Reborn #244). Some speakers and<p>headphones (a JBL in the report) refuse the volume the player sends them. The player kept trying, and turning the wheel did nothing. Now the player notices the first refusal, remembers it for that speaker, and sets the volume itself, as it does for wired headphones.</p></li><li><strong>Pairing a speaker again</strong> (Y2Reborn #292). When a speaker had forgotten the player (for example after a reset<p>or after being paired with a phone), it refused to connect, and choosing <strong>Pair</strong> on the player failed at once. Pair on a speaker the player already knows now forgets the old pairing, looks for the speaker again and pairs it fresh. Put the speaker in pairing mode first; if it can&#x27;t be found within the usual time, the player says so.</p></li><li><strong>Lists keep their place</strong> (Y2Reborn #284). Music, Artists, Albums, Genres, Songs, Folders, an artist&#x27;s or<p>album&#x27;s page, Audiobooks, Videos, Playlists and the radio lists now open on the row you left them on, also when you come back through Home rather than with Back. Settings and Search still start at the top, and the places are forgotten when the player restarts.</p></li><li><strong>A heart on Favorites</strong> (Y2Linux #178). In the hold menu of a song, Now Playing and a radio station, **Add to<p>Favorites<strong> shows an outlined heart and </strong>Remove from Favorites** a filled one, in Now Playing&#x27;s pink.</p></li><li><strong>A skin&#x27;s &quot;no cover&quot; picture no longer sticks</strong> (follow-up to Y2Reborn #289). A cover that arrived late, a<p>library update or waking the player now replaces the skin&#x27;s &quot;no cover&quot; picture with the real cover.</p></li></ul>
+<h2 id="how-it-was-tested">How it was tested</h2>
+<ul><li>The platform gate, the Reborn tests and the release image tests passed. New tests: a speaker that refuses volume<p>falls back to the player&#x27;s own volume, and Pair on a paired speaker forgets, finds and pairs it again (both against a simulated Bluetooth stack); lists going forward open on their remembered row; Favorites rows carry the heart; a found cover clears the &quot;no cover&quot; mark.</p></li><li>On the developer&#x27;s player, with this release: the update installed and was confirmed. Albums (Cover Flow, row 11<p>of 355) and Songs opened on the same row after going Home and back in, and Music opened on the entry chosen last. A song&#x27;s hold menu showed the outlined heart on Add to Favorites and the filled one after adding it.</p></li><li>Not tried on a player: the two Bluetooth fixes, which need a speaker that refuses volume or one that forgot its<p>pairing (covered by the simulated tests).</p></li></ul>
+<h2 id="updating">Updating</h2>
+<p>Settings → System → Software Update → <strong>Update Now</strong>. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. <strong>Restore Previous System</strong> (Settings → System → About, tap Version seven times, then Diagnostics) goes back to the version you had.</p>
+<h2 id="known-issues">Known issues</h2>
+<ul><li>Everything listed for <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.69.md%23known-issues&amp;anchor=known-issues">Beta 9.3.69</a> still applies.</li><li>A speaker marked as refusing volume keeps the player&#x27;s own volume until it is forgotten and paired again.</li></ul>
+<h2 id="technical-appendix">Technical appendix</h2>
+<ul><li>Y2Reborn #244, Linux <code>ddb313a6</code> (<code>platform/crates/y2-radiod/src/bt/</code>): <code>Kind::Volume(address)</code>; a MediaTransport1<p><code>Volume</code> set refused with <code>Operation not supported (-95)</code> sets <code>Record::no_absolute_volume</code> (journal <code>absolute_volume_refused</code>); <code>publish.rs</code> drops the device volume for such a record so Reborn&#x27;s software volume applies, and <code>requests.rs volume()</code> refuses <code>no_absolute_volume</code>. Evidence: the reporter&#x27;s journal had 723 failed of 755 volume requests.</p></li><li>Y2Reborn #292, same commit: <code>pair()</code> on a paired or bonded device calls <code>pair_again</code>: <code>forget</code>, scan, and<p><code>repair_found</code> pairs once the device reappears unpaired, or fails <code>pair_failed</code> after <code>PAIR_DEADLINE</code>. Evidence: the speaker&#x27;s stale key (avdtp Permission denied (13)) and Pair on the bonded device picking LE, AuthenticationRejected after 55 ms. Fake BlueZ scenarios <code>a_refused_absolute_volume_falls_back_to_the_players</code> and <code>pair_on_paired_headphones_pairs_them_again</code>.</p></li><li>Y2Reborn #284, Reborn <code>8f147e4e</code>: <code>NavigationState::remembered</code> (up to 32 screen-and-filter frames), stored on<p><code>go</code>/<code>back</code>/<code>home</code>, recalled by <code>go</code> for library screens; <code>go_to_origin</code> moves relative to the restored focus.</p></li><li>Y2Linux #178, same commit: <code>SheetRow::icon</code>, <code>favorite_icon</code> for <code>fav_toggle</code> and the radio favourite keys,<p>Heart/HeartOn at the row&#x27;s right edge.</p></li><li>Y2Reborn #289 follow-up, Reborn <code>021468d5</code>: <code>Ui::cover_found</code> after a thumbnail upload, <code>forget_missing_covers</code> on<p>library publish, source change and graphics re-creation after sleep.</p></li><li>Images built from Linux <code>6502b7e5</code>, Reborn <code>ddad8e05</code>.</li></ul></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+
