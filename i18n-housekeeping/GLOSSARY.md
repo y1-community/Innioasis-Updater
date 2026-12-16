@@ -43,6 +43,12 @@ the word scatter (German Scatter-Datei, Polish plik scatter, Chinese scatter
 test-channel option in Updater CE (Nightly-Builds). Do not translate it as
 "during the night".
 
+Model display names stay verbatim, including the slash in
+`Innioasis / Timmkoo G1`, `G3`, `G5`, `Q3`, and `Q5`, and in `Innioasis PR1`,
+`Innioasis R1`, and `Innioasis SR1`. Do not translate the slash or drop
+Timmkoo. Case endings already used after Y1 and Y2 stay on the model code
+(Finnish `G1:n`, Turkish `G1'i`).
+
 ## Wording already used for shared UI
 
 Use the catalog's existing short form when a new sentence names the same thing.

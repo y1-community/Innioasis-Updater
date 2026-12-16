@@ -27,22 +27,32 @@ to the updater, flashing, or the site runtime.
 - Coverage of `i18n/strings/en.json` (84,359 strings) moved by 34 keys on each
   of those 30 locales. Bands did not change. See `INVENTORY.md`.
 
-## P1 — live install copy that is still English
+## Done in batch 3
 
-The same templates for the other models are still English. Each appears on
-about 3 install pages: "Choose the newest stable release…" and the matching
-manual-recovery, stock-restore, and "Select …" lines for Innioasis / Timmkoo
-G1, G3, G5, Q3, Q5, and for Innioasis PR1, R1, and SR1. Copy the batch 2
-wording and swap only the model name.
+- 32 install-guide sentences that were still English in every launch catalog,
+  including Polish. They are the same four Y1 lines with only the model
+  display name swapped, for Innioasis / Timmkoo G1, G3, G5, Q3, and Q5, and
+  for Innioasis PR1, R1, and SR1: the stable-versus-nightly release choice,
+  the manual-recovery line, the stock-restore link, and the "Select …" line.
+  Each appears on 3 install pages.
+- Stored in `i18n/reviewed/install-guide-models.json` and in the 30 launch
+  catalogs. No other catalog was edited. The checker was not changed.
+- Coverage of `i18n/strings/en.json` (84,359 strings) moved by 32 keys on each
+  of those 30 locales. Bands did not change. See `INVENTORY.md`.
+
+## P1 — live install copy that is still English
 
 Sentences that start with a comma or a full stop are still English on about
 26 install pages (the link splits a paragraph into two text nodes). Fix those
 in the pages. Do not translate the fragment as if it were a heading.
 
 `bn`, `ms`, and `fil` now have this install set, and they are still the thin
-launch catalogs (about 1.3% to 1.5% of the source list, against about 7% for
-German, French, Japanese, and the others). They need the shared shell as a
+launch catalogs (1.52%, 1.40%, and 1.31% of the source list, against about 7%
+for German, French, Japanese, and the others). They need the shared shell as a
 set, not another handful of strings.
+
+A5, D1, Q3E, and Q8 do not use those four lines in the current extract. Their
+longer one-off hub sentences stay with the long tail.
 
 ## P1 — the long tail
 
