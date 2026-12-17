@@ -276,7 +276,7 @@
         "name": "rockbox.apk",
         "browser_download_url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rockbox.apk",
         "size": 16533880,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-11-13T01:24:19Z",
         "updated_at": "2026-11-13T01:24:20Z",
@@ -342,7 +342,7 @@
         "name": "rom-windows.zip",
         "browser_download_url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom-windows.zip",
         "size": 712119168,
-        "download_count": 57,
+        "download_count": 60,
         "content_type": "application/zip",
         "created_at": "2026-11-23T04:30:48Z",
         "updated_at": "2026-11-23T04:31:08Z",
@@ -353,7 +353,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom.zip",
         "size": 580899192,
-        "download_count": 4,
+        "download_count": 5,
         "content_type": "application/zip",
         "created_at": "2026-11-13T01:24:19Z",
         "updated_at": "2026-11-13T01:24:35Z",
@@ -460,7 +460,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 105,
+    "downloads": 109,
     "download_breakdown": {
       "tag": "stable-v0.6.1",
       "mirrors": "",
@@ -493,12 +493,12 @@
         {
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom-windows.zip",
-          "downloads": 57
+          "downloads": 60
         },
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom.zip",
-          "downloads": 4
+          "downloads": 5
         },
         {
           "name": "rom_type_b-linux-arm64.zip",
@@ -892,7 +892,7 @@
         "name": "rom-macos.zip",
         "browser_download_url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6/rom-macos.zip",
         "size": 638735590,
-        "download_count": 6,
+        "download_count": 7,
         "content_type": "application/zip",
         "created_at": "2026-11-23T04:03:37Z",
         "updated_at": "2026-11-23T04:03:54Z",
@@ -1032,7 +1032,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 45,
+    "downloads": 46,
     "download_breakdown": {
       "tag": "stable-v0.6",
       "mirrors": "",
@@ -1055,7 +1055,7 @@
         {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6/rom-macos.zip",
-          "downloads": 6
+          "downloads": 7
         },
         {
           "name": "rom-windows-legacy.zip",
@@ -7328,7 +7328,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-0936ff79cff7ee5e47c6278b648d478824e709fa/rom.zip",
         "size": 588795445,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/zip",
         "created_at": "2026-11-03T15:39:11Z",
         "updated_at": "2026-11-03T15:39:37Z",
@@ -7402,7 +7402,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 9,
+    "downloads": 10,
     "download_breakdown": {
       "tag": "nightly-0936ff79cff7ee5e47c6278b648d478824e709fa",
       "mirrors": "",
@@ -7425,7 +7425,7 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-0936ff79cff7ee5e47c6278b648d478824e709fa/rom.zip",
-          "downloads": 1
+          "downloads": 2
         },
         {
           "name": "rom_type_b-linux.zip",
