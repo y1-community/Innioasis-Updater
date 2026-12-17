@@ -13,10 +13,10 @@
     <link rel="alternate" type="text/html" href="https://github.com/ryan-specter/y2linux-vpod/releases/tag/0.5.5"/>
     <innioasis:tag_name>0.5.5</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>4</innioasis:downloads>
+    <innioasis:downloads>5</innioasis:downloads>
     <innioasis:icon_url>https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/updater.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/rom_y2.zip" title="rom_y2.zip" length="1556490365" type="application/zip" innioasis:download_count="4" innioasis:asset_id="895965668"/>
-    <link rel="enclosure" href="https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/updater.png" title="updater.png" length="10716" type="image/png" innioasis:download_count="9" innioasis:asset_id="896033448"/>
+    <link rel="enclosure" href="https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/rom_y2.zip" title="rom_y2.zip" length="1556490365" type="application/zip" innioasis:download_count="5" innioasis:asset_id="895965668"/>
+    <link rel="enclosure" href="https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/updater.png" title="updater.png" length="10716" type="image/png" innioasis:download_count="10" innioasis:asset_id="896033448"/>
     <content type="text">Development build of the vPod iPod classic emulator running @Igretis&#x27; RepriseOS 0.5.5 with bespoke Bluetooth and Wi-Fi extensions to allow control of the Y2&#x27;s radio hardware stack. 
 
 This is not suitable for daily use at this stage and is recommended only for those looking to develop or contribute code to the project. Of course those willing to see what the current state of iPod classic emulation via vPod can take a look.
