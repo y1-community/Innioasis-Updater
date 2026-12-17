@@ -3,7 +3,7 @@
     "id": 486382617,
     "tag_name": "0.5.5",
     "name": "RepriseOS 0.5.5 in vPod - Development Build",
-    "body": "Development build of the vPod iPod classic emulator running @Igretis' RepriseOS 0.5.5 with bespoke Bluetooth and Wi-Fi extensions to allow control of the Y2's radio hardware stack. \r\n\r\nThis is not suitable for daily use at this stage and is recommended only for those looking to develop or contribute code to the project. Of course those willing to see what the current state of iPod classic emulation via vPod can take a look.\r\n\r\nWhat currently doesn't work:\r\nVideo playback\r\niTunes sync (half-working - guest loses connection to your PC after syncing 11-13 tracks - libraries under this side sync as expected during vPod guest to host passthrough)\r\n\r\nWhat does work: \r\nPlaying unencrypted iPod scrollwheel games\r\nListening to music\r\nConnecting and pairing bluetooth headphones from within the RepriseOS UI",
+    "body": "Development build of the vPod iPod classic emulator running @Igretis' RepriseOS 0.5.5 with bespoke Bluetooth and Wi-Fi extensions to allow control of the Y2's radio hardware stack. \r\n\r\nThis is not suitable for daily use at this stage and is recommended only for those looking to develop or contribute code to the project. Of course those willing to see what the current state of iPod classic emulation via vPod can take a look.\r\n\r\nWhat currently doesn't work at all or properly:\r\nVideo playback\r\niTunes sync (half-working - guest loses connection to your PC after syncing 11-13 tracks - libraries under this size sync as expected during vPod guest to host passthrough - takes a long time to enumerate device and mount on PC/Mac)\r\nFM Radio and Mic passthrough to vPod guests - when the iPod radio remote is more well understood, we can reimplement it as an emulated dock connector accessory for vPod guests allowing playback and listening of FM stations)\r\n\r\nWhat does work: \r\nPlaying unencrypted iPod scrollwheel games\r\nListening to music\r\nConnecting and pairing bluetooth headphones from within the RepriseOS UI",
     "draft": false,
     "prerelease": false,
     "created_at": "2026-12-17T11:31:43Z",
@@ -17,7 +17,7 @@
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/rom_y2.zip",
         "size": 1556490365,
-        "download_count": 0,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-12-17T13:28:03Z",
         "updated_at": "2026-12-17T13:41:00Z",
@@ -28,7 +28,7 @@
         "name": "updater.png",
         "browser_download_url": "https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/updater.png",
         "size": 10716,
-        "download_count": 0,
+        "download_count": 9,
         "content_type": "image/png",
         "created_at": "2026-12-17T13:44:39Z",
         "updated_at": "2026-12-17T13:44:39Z",
@@ -36,7 +36,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 0,
+    "downloads": 4,
     "download_breakdown": {
       "tag": "0.5.5",
       "mirrors": "",
@@ -44,7 +44,7 @@
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/rom_y2.zip",
-          "downloads": 0
+          "downloads": 4
         }
       ],
       "portable": []

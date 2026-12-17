@@ -4,7 +4,101 @@
   <title>Release notes from y1-community/nugget-y1-mirror</title>
   <link rel="alternate" type="text/html" href="https://innioasis.app/firmware.html"/>
   <link rel="self" type="application/atom+xml" href="https://innioasis.app/feeds/y1-community/nugget-y1-mirror/releases.atom"/>
-  <updated>2026-12-16T06:40:31Z</updated>
+  <updated>2026-12-17T18:33:30Z</updated>
+  <entry>
+    <id>tag:innioasis.app,2026:y1-community/nugget-y1-mirror/2.1.8.6</id>
+    <updated>2026-12-17T18:33:30Z</updated>
+    <published>2026-12-17T18:33:30Z</published>
+    <title>Portable Flashing Package: 2.1.8.6</title>
+    <link rel="alternate" type="text/html" href="https://github.com/y1-community/nugget-y1-mirror/releases/tag/2.1.8.6"/>
+    <innioasis:tag_name>2.1.8.6</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>9</innioasis:downloads>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.6/boot_nugget.img" title="boot_nugget.img" length="6119424" type="application/vnd.efi.img" innioasis:download_count="1" innioasis:asset_id="897225927"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.6/liby1-sdk.zip" title="liby1-sdk.zip" length="599835" type="application/zip" innioasis:download_count="1" innioasis:asset_id="897225996"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.6/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="0" innioasis:asset_id="897225998"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.6/rockbox_sdcard.zip" title="rockbox_sdcard.zip" length="230255185" type="application/zip" innioasis:download_count="1" innioasis:asset_id="897226064"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.6/rom-linux-arm64.zip" title="rom-linux-arm64.zip" length="132811695" type="application/zip" innioasis:download_count="1" innioasis:asset_id="897225399"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.6/rom-linux-legacy.zip" title="rom-linux-legacy.zip" length="79478764" type="application/zip" innioasis:download_count="1" innioasis:asset_id="897225407"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.6/rom-linux.zip" title="rom-linux.zip" length="307908625" type="application/zip" innioasis:download_count="1" innioasis:asset_id="897225406"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.6/rom-macos.zip" title="rom-macos.zip" length="115481426" type="application/zip" innioasis:download_count="1" innioasis:asset_id="897225915"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.6/rom-windows-legacy.zip" title="rom-windows-legacy.zip" length="81064435" type="application/zip" innioasis:download_count="1" innioasis:asset_id="897225404"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.6/rom-windows.zip" title="rom-windows.zip" length="195971341" type="application/zip" innioasis:download_count="1" innioasis:asset_id="897225400"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.6/rom.zip" title="rom.zip" length="6172706" type="application/zip" innioasis:download_count="1" innioasis:asset_id="897226670"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.6/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="897226651"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.6/stats.txt" title="stats.txt" length="3129" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="897226658"/>
+    <content type="text">&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/guide.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.8.6#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+### Downloads
+
+**Y1 · Type A**
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.8.6&amp;amp;asset=rom.zip&amp;amp;platform=windows&amp;amp;mirror=y1-community%2Fnugget-y1-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-windows.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Windows for Y1 · Type A - x86-64 · portable package&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.8.6&amp;amp;asset=rom.zip&amp;amp;platform=windows-legacy&amp;amp;mirror=y1-community%2Fnugget-y1-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-windows-legacy.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Windows 7 for Y1 · Type A - XP/7/8.1 · SP Flash Tool guide&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.8.6&amp;amp;asset=rom.zip&amp;amp;platform=linux&amp;amp;mirror=y1-community%2Fnugget-y1-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-linux.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Linux for Y1 · Type A - x86-64 · portable package&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.8.6&amp;amp;asset=rom.zip&amp;amp;platform=linux-arm64&amp;amp;mirror=y1-community%2Fnugget-y1-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-linux-arm64.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Linux arm64 for Y1 · Type A - portable package&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.8.6&amp;amp;asset=rom.zip&amp;amp;platform=linux-legacy&amp;amp;mirror=y1-community%2Fnugget-y1-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-linux-legacy.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for 32-bit Linux for Y1 · Type A - pre-AppImage · SP Flash Tool&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.8.6&amp;amp;asset=rom.zip&amp;amp;platform=macos&amp;amp;mirror=y1-community%2Fnugget-y1-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-macos.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for macOS 12+ for Y1 · Type A - Intel + Apple silicon&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+---
+
+_🇺🇸 EN_
+### [Welcome to Nugget/Rockbox (240p)!](https://norocoral.github.io/y1/) 
+Ver 2.1.8.6
+
+&gt; **Report issues at https://github.com/norocoral/nugget-y1/issues**
+
+---
+
+**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.5.2...2.1.8.6
+
+1. Fast charging ON/OFF (Config)
+2. Increased fast charging capacity
+3. Charge limit (Config)
+4. Supporting Bluetooth battery information
+5. Kernel OPP &amp; Undervolting
+6. Customizable Dynamic CPU Clock Setting (Config)
+7. Larger Audio DMA Buffer (Config)
+8. Eliminating Remaining Screen-Off Wakeups
+9. Support higher and lower brightness by backlight and kernel mods
+10. Fix a bug where RTC can time drift
+11. Automatically fix FAT issues
+
+---
+
+_🇰🇷 KR_
+### [Nugget/Rockbox(240p)에 오신 것을 환영합니다!](https://norocoral.github.io/y1/)
+Ver 2.1.8.6
+
+&gt; **문제 및 오류 신고: https://github.com/norocoral/nugget-y1/issues**
+
+**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.5.2...2.1.8.6
+
+1. 고속 충전 켜기/끄기 기능 추가 (설정)
+2. 고속 충전 용량 증가
+3. 충전 제한 기능 추가 (설정)
+4. 블루투스 배터리 정보 지원
+5. 커널 OPP 및 언더볼팅 지원
+6. CPU 동적 클럭 설정 사용자 지정 기능 추가 (설정)
+7. 오디오 DMA 버퍼 크기 증가 (설정)
+8. 화면이 꺼진 상태에서 발생하는 불필요한 깨우기 현상 제거
+9. 백라이트 및 커널 수정으로 더 높은 밝기와 더 낮은 밝기 지원
+10. RTC 시간 오차가 발생할 수 있는 버그 수정
+11. FAT 파일 시스템 문제 자동 수정 기능 추가
+
+&lt;!-- portable-mirror:{&quot;assets&quot;:[{&quot;model&quot;:&quot;Y1&quot;,&quot;name&quot;:&quot;rom-windows.zip&quot;,&quot;platform&quot;:&quot;windows&quot;,&quot;sha256&quot;:&quot;382fb157ce62cf3965a2a10869950b01b6632e706c522fa5c16e53520065b3fc&quot;,&quot;size&quot;:195971341,&quot;source_asset&quot;:&quot;rom.zip&quot;,&quot;type&quot;:&quot;Type A&quot;},{&quot;model&quot;:&quot;Y1&quot;,&quot;name&quot;:&quot;rom-windows-legacy.zip&quot;,&quot;platform&quot;:&quot;windows-legacy&quot;,&quot;sha256&quot;:&quot;6e2d6f4ff25bfe8782bb36364517dd67d4331d4a7a152847370eeb6ddfcfb560&quot;,&quot;size&quot;:81064435,&quot;source_asset&quot;:&quot;rom.zip&quot;,&quot;type&quot;:&quot;Type A&quot;},{&quot;model&quot;:&quot;Y1&quot;,&quot;name&quot;:&quot;rom-linux.zip&quot;,&quot;platform&quot;:&quot;linux&quot;,&quot;sha256&quot;:&quot;91e0b45dd0d49a54623a86619f7c30ebe09680727aa04abd99cdb63fcd4c7140&quot;,&quot;size&quot;:307908625,&quot;source_asset&quot;:&quot;rom.zip&quot;,&quot;type&quot;:&quot;Type A&quot;},{&quot;model&quot;:&quot;Y1&quot;,&quot;name&quot;:&quot;rom-linux-arm64.zip&quot;,&quot;platform&quot;:&quot;linux-arm64&quot;,&quot;sha256&quot;:&quot;22061a2fb074b8972b6b97836576d25044cd56f2b04c69e2e1d97cf4e6333aa3&quot;,&quot;size&quot;:132811695,&quot;source_asset&quot;:&quot;rom.zip&quot;,&quot;type&quot;:&quot;Type A&quot;},{&quot;model&quot;:&quot;Y1&quot;,&quot;name&quot;:&quot;rom-linux-legacy.zip&quot;,&quot;platform&quot;:&quot;linux-legacy&quot;,&quot;sha256&quot;:&quot;7fa9f3b6ba68f410c0f1d86dcbb1e13ef50f67818c0832a7581149195df28b82&quot;,&quot;size&quot;:79478764,&quot;source_asset&quot;:&quot;rom.zip&quot;,&quot;type&quot;:&quot;Type A&quot;},{&quot;model&quot;:&quot;Y1&quot;,&quot;name&quot;:&quot;rom-macos.zip&quot;,&quot;platform&quot;:&quot;macos&quot;,&quot;sha256&quot;:&quot;845c32bca71a3e3f500134302ae8d427a4251857448e13ddbe28d573a3bc5ab7&quot;,&quot;size&quot;:115481426,&quot;source_asset&quot;:&quot;rom.zip&quot;,&quot;type&quot;:&quot;Type A&quot;}],&quot;built_at&quot;:&quot;2026-12-17T18:33:28Z&quot;,&quot;button_assets&quot;:[{&quot;name&quot;:&quot;release-button-updater.svg&quot;,&quot;size&quot;:1540},{&quot;name&quot;:&quot;release-button-windows.svg&quot;,&quot;size&quot;:1522},{&quot;name&quot;:&quot;release-button-windows-legacy.svg&quot;,&quot;size&quot;:1536},{&quot;name&quot;:&quot;release-button-linux.svg&quot;,&quot;size&quot;:1518},{&quot;name&quot;:&quot;release-button-linux-arm64.svg&quot;,&quot;size&quot;:1510},{&quot;name&quot;:&quot;release-button-linux-legacy.svg&quot;,&quot;size&quot;:1538},{&quot;name&quot;:&quot;release-button-macos.svg&quot;,&quot;size&quot;:1516}],&quot;failures&quot;:[],&quot;fingerprint&quot;:&quot;4cb9e84d3ef687e1f21c0688a9246f10246e56f2533847e3990fdf299d707d2b&quot;,&quot;original_asset_sizes&quot;:{&quot;boot_nugget.img&quot;:6119424,&quot;liby1-sdk.zip&quot;:599835,&quot;logo.bin&quot;:98733,&quot;rockbox_sdcard.zip&quot;:230255185,&quot;rom.zip&quot;:6172706,&quot;sha256sums.txt&quot;:321},&quot;original_assets&quot;:[&quot;boot_nugget.img&quot;,&quot;liby1-sdk.zip&quot;,&quot;logo.bin&quot;,&quot;rockbox_sdcard.zip&quot;,&quot;rom.zip&quot;,&quot;sha256sums.txt&quot;],&quot;platforms&quot;:{&quot;linux&quot;:&quot;50507753b949c976ebe673ee69fbc611c4fd6949bb22a6a582f48dbbb75bdda6&quot;,&quot;linux-arm64&quot;:&quot;5a7d3f0ef092c6e4cb96f25e60e15e7525101634a0d375d9ee5f0b53a2b54e8b&quot;,&quot;linux-legacy&quot;:&quot;a906baee9a30c086b7844fc10d29ed18851381a3c3436d3e629f1cb4ddb217ae&quot;,&quot;macos&quot;:&quot;eca701cd6fe5b1e842aa643435ce6a40213b618871b8a783608bfe4e2b648086&quot;,&quot;windows&quot;:&quot;65885f06b758d9b0a8483ea1647bf1dc1dc91129de57a7027660a329f9859bbf&quot;,&quot;windows-legacy&quot;:&quot;d9c8c0df57afbea613a5730815d85addcf9edc0b0e9634de974cdba630cdb21b&quot;},&quot;skipped&quot;:[{&quot;name&quot;:&quot;liby1-sdk.zip&quot;,&quot;reason&quot;:&quot;no scatter file&quot;},{&quot;name&quot;:&quot;rockbox_sdcard.zip&quot;,&quot;reason&quot;:&quot;no scatter file&quot;}],&quot;source_fingerprint&quot;:&quot;1cf78403a6c61708ae2ec8b95e59a37828d7c8fa465f9b2e9ebc96d83d8ca41d&quot;,&quot;stats&quot;:{&quot;baseline&quot;:{},&quot;generated_at&quot;:&quot;2026-12-17T18:33:28Z&quot;,&quot;retired&quot;:{}},&quot;updater&quot;:{&quot;linux&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable.zip&quot;,&quot;size&quot;:304397377,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-arm64&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable-arm64.zip&quot;,&quot;size&quot;:128413832,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-legacy&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;flash_tool_linux.zip&quot;,&quot;size&quot;:73234593,&quot;tag&quot;:&quot;flash_tool&quot;},&quot;macos&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;Innioasis.Updater.for.Mac.dmg&quot;,&quot;size&quot;:109258325,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Windows-Portable.zip&quot;,&quot;size&quot;:189956744,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows-legacy&quot;:{&quot;driver&quot;:{&quot;digest&quot;:&quot;sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98&quot;,&quot;id&quot;:735816514,&quot;name&quot;:&quot;1.Install.Driver.First.and.Reboot.PC.exe&quot;,&quot;repo&quot;:&quot;y1-community/innioasis-updater&quot;,&quot;size&quot;:9534578,&quot;tag&quot;:&quot;flash_tool&quot;,&quot;updated_at&quot;:&quot;2026-11-11T14:32:21Z&quot;,&quot;url&quot;:&quot;https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe&quot;},&quot;name&quot;:&quot;flash_tool_windows.zip&quot;,&quot;size&quot;:65386356,&quot;tag&quot;:&quot;flash_tool&quot;}},&quot;v&quot;:17} --&gt;
+</content>
+  </entry>
   <entry>
     <id>tag:innioasis.app,2026:y1-community/nugget-y1-mirror/2.1.8.5.2</id>
     <updated>2026-12-16T06:40:31Z</updated>
@@ -26,7 +120,7 @@
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5.2/rom-windows.zip" title="rom-windows.zip" length="195970334" type="application/zip" innioasis:download_count="1" innioasis:asset_id="889078217"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5.2/rom.zip" title="rom.zip" length="6171695" type="application/zip" innioasis:download_count="1" innioasis:asset_id="889079840"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5.2/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="889079841"/>
-    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5.2/stats.txt" title="stats.txt" length="5121" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="895920253"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5.2/stats.txt" title="stats.txt" length="5121" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="897216170"/>
     <content type="text">&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.8.5.2#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;
@@ -80,7 +174,7 @@
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5.1/rom-windows.zip" title="rom-windows.zip" length="195970509" type="application/zip" innioasis:download_count="1" innioasis:asset_id="885100513"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5.1/rom.zip" title="rom.zip" length="6171874" type="application/zip" innioasis:download_count="1" innioasis:asset_id="885102671"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5.1/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="885102673"/>
-    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5.1/stats.txt" title="stats.txt" length="5121" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="895920089"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5.1/stats.txt" title="stats.txt" length="5121" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="897215986"/>
     <content type="text">&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.8.5.1#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;
@@ -136,7 +230,7 @@
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5/rom-windows.zip" title="rom-windows.zip" length="195970805" type="application/zip" innioasis:download_count="1" innioasis:asset_id="880430965"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5/rom.zip" title="rom.zip" length="6172170" type="application/zip" innioasis:download_count="1" innioasis:asset_id="880432659"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="880432665"/>
-    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5/stats.txt" title="stats.txt" length="5111" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="895919934"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.5/stats.txt" title="stats.txt" length="5111" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="897215812"/>
     <content type="text">&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.8.5#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;
@@ -192,7 +286,7 @@
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.2/rom-windows.zip" title="rom-windows.zip" length="195971009" type="application/zip" innioasis:download_count="1" innioasis:asset_id="871564815"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.2/rom.zip" title="rom.zip" length="6172372" type="application/zip" innioasis:download_count="2" innioasis:asset_id="871565432"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.2/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="871565426"/>
-    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.2/stats.txt" title="stats.txt" length="5121" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="895919809"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.2/stats.txt" title="stats.txt" length="5121" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="897215635"/>
     <content type="text">&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.8.4.2#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;
@@ -248,7 +342,7 @@
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/rom-windows.zip" title="rom-windows.zip" length="195970651" type="application/zip" innioasis:download_count="2" innioasis:asset_id="864854169"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/rom.zip" title="rom.zip" length="6172016" type="application/zip" innioasis:download_count="3" innioasis:asset_id="864854829"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain; charset=utf-8" innioasis:download_count="4" innioasis:asset_id="864854830"/>
-    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/stats.txt" title="stats.txt" length="5123" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="895919688"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4.1/stats.txt" title="stats.txt" length="5123" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="897215460"/>
     <content type="text">&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.8.4.1#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;
@@ -302,7 +396,7 @@
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/rom-windows.zip" title="rom-windows.zip" length="195969494" type="application/zip" innioasis:download_count="1" innioasis:asset_id="863035610"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/rom.zip" title="rom.zip" length="6170859" type="application/zip" innioasis:download_count="1" innioasis:asset_id="863036223"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="863036218"/>
-    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/stats.txt" title="stats.txt" length="5113" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="895919571"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.4/stats.txt" title="stats.txt" length="5113" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="897215275"/>
     <content type="text">&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.8.4#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;
@@ -356,7 +450,7 @@
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/rom-windows.zip" title="rom-windows.zip" length="195900478" type="application/zip" innioasis:download_count="1" innioasis:asset_id="862069487"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/rom.zip" title="rom.zip" length="6101843" type="application/zip" innioasis:download_count="1" innioasis:asset_id="862070481"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="862070476"/>
-    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/stats.txt" title="stats.txt" length="5113" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="895919393"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.3/stats.txt" title="stats.txt" length="5113" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="897215107"/>
     <content type="text">&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.8.3#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;
@@ -412,7 +506,7 @@
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.2/rom-windows.zip" title="rom-windows.zip" length="196014613" type="application/zip" innioasis:download_count="2" innioasis:asset_id="847711722"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.2/rom.zip" title="rom.zip" length="6215980" type="application/zip" innioasis:download_count="2" innioasis:asset_id="847712434"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.2/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="847712433"/>
-    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.2/stats.txt" title="stats.txt" length="5119" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="895919212"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.2/stats.txt" title="stats.txt" length="5119" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="897214929"/>
     <content type="text">&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.8.2#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;
@@ -468,7 +562,7 @@
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8/rom-windows.zip" title="rom-windows.zip" length="196014246" type="application/zip" innioasis:download_count="3" innioasis:asset_id="840479047"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8/rom.zip" title="rom.zip" length="6215615" type="application/zip" innioasis:download_count="2" innioasis:asset_id="840479983"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="840479984"/>
-    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8/stats.txt" title="stats.txt" length="5118" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="895919034"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8/stats.txt" title="stats.txt" length="5118" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="897214735"/>
     <content type="text">&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.8#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;
@@ -524,7 +618,7 @@ For Y1
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-04/rom_y2-windows-legacy.zip" title="rom_y2-windows-legacy.zip" length="149954309" type="application/zip" innioasis:download_count="1" innioasis:asset_id="837953657"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-04/rom_y2-windows.zip" title="rom_y2-windows.zip" length="264861217" type="application/zip" innioasis:download_count="1" innioasis:asset_id="837953654"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-04/rom_y2.zip" title="rom_y2.zip" length="75062912" type="application/zip" innioasis:download_count="1" innioasis:asset_id="837954245"/>
-    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-04/stats.txt" title="stats.txt" length="4292" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="895918820"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/y2-2.1.8-04/stats.txt" title="stats.txt" length="4292" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="897214456"/>
     <content type="text">&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=y2-2.1.8-04#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;
@@ -769,7 +863,7 @@ Not compatible with Y1. Do NOT install on Y1.
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom-windows.zip" title="rom-windows.zip" length="196014025" type="application/zip" innioasis:download_count="1" innioasis:asset_id="833584145"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/rom.zip" title="rom.zip" length="6215390" type="application/zip" innioasis:download_count="2" innioasis:asset_id="833585010"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="833585007"/>
-    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/stats.txt" title="stats.txt" length="5241" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="895918567"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/stats.txt" title="stats.txt" length="5241" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="897214253"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.3/VERSION.txt" title="VERSION.txt" length="8" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="833585009"/>
     <content type="text">&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.7.3#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
@@ -828,7 +922,7 @@ Not compatible with Y1. Do NOT install on Y1.
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/rom-windows.zip" title="rom-windows.zip" length="196014982" type="application/zip" innioasis:download_count="1" innioasis:asset_id="830989753"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/rom.zip" title="rom.zip" length="6216349" type="application/zip" innioasis:download_count="2" innioasis:asset_id="830990469"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="830990468"/>
-    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/stats.txt" title="stats.txt" length="5113" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="895918420"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7.2/stats.txt" title="stats.txt" length="5113" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="897214046"/>
     <content type="text">&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.7.2#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;
@@ -882,7 +976,7 @@ Fix some issues relating to the idle wake up audio silence.
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-windows.zip" title="rom-windows.zip" length="196014389" type="application/zip" innioasis:download_count="1" innioasis:asset_id="826899990"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom.zip" title="rom.zip" length="6215758" type="application/zip" innioasis:download_count="2" innioasis:asset_id="826901009"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="826901010"/>
-    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/stats.txt" title="stats.txt" length="5111" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="895918252"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/stats.txt" title="stats.txt" length="5111" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="897213899"/>
     <content type="text">&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.7#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;
@@ -939,7 +1033,7 @@ Fix some issues relating to the idle wake up audio silence.
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/rom-windows.zip" title="rom-windows.zip" length="196014457" type="application/zip" innioasis:download_count="1" innioasis:asset_id="821497837"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/rom.zip" title="rom.zip" length="6215826" type="application/zip" innioasis:download_count="1" innioasis:asset_id="821498913"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="821498910"/>
-    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/stats.txt" title="stats.txt" length="5113" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="895918118"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.6.1/stats.txt" title="stats.txt" length="5113" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="897213716"/>
     <content type="text">&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.6.1#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;
@@ -1002,7 +1096,7 @@ Fix some issues relating to the idle wake up audio silence.
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/rom-windows.zip" title="rom-windows.zip" length="195968646" type="application/zip" innioasis:download_count="1" innioasis:asset_id="802216664"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/rom.zip" title="rom.zip" length="6170015" type="application/zip" innioasis:download_count="1" innioasis:asset_id="802217456"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain; charset=utf-8" innioasis:download_count="2" innioasis:asset_id="802217458"/>
-    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/stats.txt" title="stats.txt" length="5117" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="895917916"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.5/stats.txt" title="stats.txt" length="5117" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="897213532"/>
     <content type="text">&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.5#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;
@@ -1062,7 +1156,7 @@ Fix some issues relating to the idle wake up audio silence.
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom-windows.zip" title="rom-windows.zip" length="195822168" type="application/zip" innioasis:download_count="2" innioasis:asset_id="785269062"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/rom.zip" title="rom.zip" length="6023537" type="application/zip" innioasis:download_count="1" innioasis:asset_id="785269794"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="785269799"/>
-    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/stats.txt" title="stats.txt" length="5118" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="895917732"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4.1/stats.txt" title="stats.txt" length="5118" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="897213367"/>
     <content type="text">&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.4.1#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;
@@ -1118,7 +1212,7 @@ Fix some issues relating to the idle wake up audio silence.
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom-windows.zip" title="rom-windows.zip" length="195823543" type="application/zip" innioasis:download_count="3" innioasis:asset_id="780602342"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/rom.zip" title="rom.zip" length="6024912" type="application/zip" innioasis:download_count="1" innioasis:asset_id="780603243"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="780603244"/>
-    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/stats.txt" title="stats.txt" length="5112" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="895917514"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.4/stats.txt" title="stats.txt" length="5112" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="897213134"/>
     <content type="text">&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.4#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;
@@ -1175,7 +1269,7 @@ Fix some issues relating to the idle wake up audio silence.
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom-windows.zip" title="rom-windows.zip" length="195736508" type="application/zip" innioasis:download_count="1" innioasis:asset_id="780598550"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom.zip" title="rom.zip" length="5937905" type="application/zip" innioasis:download_count="1" innioasis:asset_id="777167764"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="777168133"/>
-    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/stats.txt" title="stats.txt" length="4996" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="895917305"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/stats.txt" title="stats.txt" length="4996" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="897212893"/>
     <content type="text">&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.3#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;
@@ -1231,7 +1325,7 @@ Fix some issues relating to the idle wake up audio silence.
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/rom-windows.zip" title="rom-windows.zip" length="195736383" type="application/zip" innioasis:download_count="3" innioasis:asset_id="780595003"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/rom.zip" title="rom.zip" length="5937782" type="application/zip" innioasis:download_count="1" innioasis:asset_id="775430651"/>
     <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="775431074"/>
-    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/stats.txt" title="stats.txt" length="4993" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="895917082"/>
+    <link rel="enclosure" href="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.2/stats.txt" title="stats.txt" length="4993" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="897212715"/>
     <content type="text">&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.1.2#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;

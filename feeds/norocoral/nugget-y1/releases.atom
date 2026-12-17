@@ -4,7 +4,67 @@
   <title>Release notes from norocoral/nugget-y1</title>
   <link rel="alternate" type="text/html" href="https://innioasis.app/firmware.html"/>
   <link rel="self" type="application/atom+xml" href="https://innioasis.app/feeds/norocoral/nugget-y1/releases.atom"/>
-  <updated>2026-12-15T16:50:21Z</updated>
+  <updated>2026-12-17T17:02:38Z</updated>
+  <entry>
+    <id>tag:innioasis.app,2026:norocoral/nugget-y1/2.1.8.6</id>
+    <updated>2026-12-17T17:02:38Z</updated>
+    <published>2026-12-17T17:02:38Z</published>
+    <title>2.1.8.6</title>
+    <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/2.1.8.6"/>
+    <innioasis:tag_name>2.1.8.6</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>25</innioasis:downloads>
+    <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.6/boot_nugget.img" title="boot_nugget.img" length="6119424" type="image/img" innioasis:download_count="2" innioasis:asset_id="896850728"/>
+    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.6/liby1-sdk.zip" title="liby1-sdk.zip" length="601344" type="application/x-zip-compressed" innioasis:download_count="2" innioasis:asset_id="896850863"/>
+    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.6/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="1" innioasis:asset_id="896850883"/>
+    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.6/rockbox_sdcard.zip" title="rockbox_sdcard.zip" length="231265095" type="application/x-zip-compressed" innioasis:download_count="3" innioasis:asset_id="896850897"/>
+    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.6/rom.zip" title="rom.zip" length="6171574" type="application/x-zip-compressed" innioasis:download_count="11" innioasis:asset_id="896851978"/>
+    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.6/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="3" innioasis:asset_id="896852046"/>
+    <content type="text">_🇺🇸 EN_
+### [Welcome to Nugget/Rockbox (240p)!](https://norocoral.github.io/y1/) 
+Ver 2.1.8.6
+
+&gt; **Report issues at https://github.com/norocoral/nugget-y1/issues**
+
+---
+
+**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.5.2...2.1.8.6
+
+1. Fast charging ON/OFF (Config)
+2. Increased fast charging capacity
+3. Charge limit (Config)
+4. Supporting Bluetooth battery information
+5. Kernel OPP &amp; Undervolting
+6. Customizable Dynamic CPU Clock Setting (Config)
+7. Larger Audio DMA Buffer (Config)
+8. Eliminating Remaining Screen-Off Wakeups
+9. Support higher and lower brightness by backlight and kernel mods
+10. Fix a bug where RTC can time drift
+11. Automatically fix FAT issues
+
+---
+
+_🇰🇷 KR_
+### [Nugget/Rockbox(240p)에 오신 것을 환영합니다!](https://norocoral.github.io/y1/)
+Ver 2.1.8.6
+
+&gt; **문제 및 오류 신고: https://github.com/norocoral/nugget-y1/issues**
+
+**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.5.2...2.1.8.6
+
+1. 고속 충전 켜기/끄기 기능 추가 (설정)
+2. 고속 충전 용량 증가
+3. 충전 제한 기능 추가 (설정)
+4. 블루투스 배터리 정보 지원
+5. 커널 OPP 및 언더볼팅 지원
+6. CPU 동적 클럭 설정 사용자 지정 기능 추가 (설정)
+7. 오디오 DMA 버퍼 크기 증가 (설정)
+8. 화면이 꺼진 상태에서 발생하는 불필요한 깨우기 현상 제거
+9. 백라이트 및 커널 수정으로 더 높은 밝기와 더 낮은 밝기 지원
+10. RTC 시간 오차가 발생할 수 있는 버그 수정
+11. FAT 파일 시스템 문제 자동 수정 기능 추가</content>
+  </entry>
   <entry>
     <id>tag:innioasis.app,2026:norocoral/nugget-y1/2.1.8.5.2</id>
     <updated>2026-12-15T16:50:21Z</updated>
@@ -13,13 +73,13 @@
     <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/2.1.8.5.2"/>
     <innioasis:tag_name>2.1.8.5.2</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>243</innioasis:downloads>
+    <innioasis:downloads>256</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.5.2/boot_nugget.img" title="boot_nugget.img" length="6117376" type="image/img" innioasis:download_count="2" innioasis:asset_id="886131985"/>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.5.2/liby1-sdk.zip" title="liby1-sdk.zip" length="588860" type="application/x-zip-compressed" innioasis:download_count="3" innioasis:asset_id="886132061"/>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.5.2/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="1" innioasis:asset_id="886131053"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.5.2/rockbox_sdcard.zip" title="rockbox_sdcard.zip" length="231222227" type="application/x-zip-compressed" innioasis:download_count="34" innioasis:asset_id="886131104"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.5.2/rom.zip" title="rom.zip" length="6170527" type="application/x-zip-compressed" innioasis:download_count="195" innioasis:asset_id="886131836"/>
+    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.5.2/rockbox_sdcard.zip" title="rockbox_sdcard.zip" length="231222227" type="application/x-zip-compressed" innioasis:download_count="38" innioasis:asset_id="886131104"/>
+    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.5.2/rom.zip" title="rom.zip" length="6170527" type="application/x-zip-compressed" innioasis:download_count="204" innioasis:asset_id="886131836"/>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.5.2/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="9" innioasis:asset_id="886131973"/>
     <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.5.1...2.1.8.5.2
 
@@ -414,12 +474,12 @@ Fix some issues relating to the idle wake up audio silence.</content>
     <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/2.1.2"/>
     <innioasis:tag_name>2.1.2</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>87</innioasis:downloads>
+    <innioasis:downloads>88</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.2/boot_nugget.img" title="boot_nugget.img" length="5976064" type="image/img" innioasis:download_count="8" innioasis:asset_id="774889833"/>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.2/liby1-sdk.zip" title="liby1-sdk.zip" length="100684" type="application/x-zip-compressed" innioasis:download_count="11" innioasis:asset_id="774889862"/>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.2/rockbox_sdcard.zip" title="rockbox_sdcard.zip" length="7753746" type="application/x-zip-compressed" innioasis:download_count="16" innioasis:asset_id="774889876"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.2/rom.zip" title="rom.zip" length="5936242" type="application/x-zip-compressed" innioasis:download_count="36" innioasis:asset_id="774889792"/>
+    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.2/rom.zip" title="rom.zip" length="5936242" type="application/x-zip-compressed" innioasis:download_count="37" innioasis:asset_id="774889792"/>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.2/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="5" innioasis:asset_id="774889827"/>
     <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.1...2.1.2
 
@@ -436,11 +496,11 @@ Fix some issues relating to the idle wake up audio silence.</content>
     <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/2.1.1"/>
     <innioasis:tag_name>2.1.1</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>180</innioasis:downloads>
+    <innioasis:downloads>182</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.1/boot_nugget.img" title="boot_nugget.img" length="5974016" type="image/img" innioasis:download_count="9" innioasis:asset_id="768786256"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.1/liby1-sdk.zip" title="liby1-sdk.zip" length="99696" type="application/x-zip-compressed" innioasis:download_count="90" innioasis:asset_id="768786342"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.1/rockbox_sdcard.zip" title="rockbox_sdcard.zip" length="7742810" type="application/x-zip-compressed" innioasis:download_count="90" innioasis:asset_id="768786362"/>
+    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.1/liby1-sdk.zip" title="liby1-sdk.zip" length="99696" type="application/x-zip-compressed" innioasis:download_count="91" innioasis:asset_id="768786342"/>
+    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.1/rockbox_sdcard.zip" title="rockbox_sdcard.zip" length="7742810" type="application/x-zip-compressed" innioasis:download_count="91" innioasis:asset_id="768786362"/>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.1/sha256sums.txt" title="sha256sums.txt" length="247" type="text/plain" innioasis:download_count="2" innioasis:asset_id="768786393"/>
     <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1...2.1.1
 
@@ -456,11 +516,11 @@ You may use it for attaching when creating issues.</content>
     <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/2.1"/>
     <innioasis:tag_name>2.1</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>180</innioasis:downloads>
+    <innioasis:downloads>182</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1/boot_nugget.img" title="boot_nugget.img" length="5969920" type="image/img" innioasis:download_count="8" innioasis:asset_id="765080620"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1/liby1-sdk.zip" title="liby1-sdk.zip" length="99696" type="application/x-zip-compressed" innioasis:download_count="86" innioasis:asset_id="765082182"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1/rockbox_sdcard.zip" title="rockbox_sdcard.zip" length="7649904" type="application/x-zip-compressed" innioasis:download_count="94" innioasis:asset_id="765082216"/>
+    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1/liby1-sdk.zip" title="liby1-sdk.zip" length="99696" type="application/x-zip-compressed" innioasis:download_count="87" innioasis:asset_id="765082182"/>
+    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1/rockbox_sdcard.zip" title="rockbox_sdcard.zip" length="7649904" type="application/x-zip-compressed" innioasis:download_count="95" innioasis:asset_id="765082216"/>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1/sha256sums.txt" title="sha256sums.txt" length="247" type="text/plain" innioasis:download_count="1" innioasis:asset_id="765083274"/>
     <content type="text">- iPod sync support
 - Battery improvement 
@@ -477,11 +537,11 @@ You may use it for attaching when creating issues.</content>
     <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/1.33"/>
     <innioasis:tag_name>1.33</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>94</innioasis:downloads>
+    <innioasis:downloads>95</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.33/boot_rockbox.img" title="boot_rockbox.img" length="5750784" type="image/img" innioasis:download_count="10" innioasis:asset_id="679456324"/>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.33/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="11" innioasis:asset_id="679456405"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.33/rockbox_sdcard.zip" title="rockbox_sdcard.zip" length="6499219" type="application/x-zip-compressed" innioasis:download_count="94" innioasis:asset_id="679456415"/>
+    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.33/rockbox_sdcard.zip" title="rockbox_sdcard.zip" length="6499219" type="application/x-zip-compressed" innioasis:download_count="95" innioasis:asset_id="679456415"/>
     <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/1.31...1.33
 
 Various updates
@@ -505,11 +565,11 @@ Various updates
     <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/1.31"/>
     <innioasis:tag_name>1.31</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>89</innioasis:downloads>
+    <innioasis:downloads>90</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.31/boot_rockbox.img" title="boot_rockbox.img" length="5718016" type="image/img" innioasis:download_count="3" innioasis:asset_id="659369833"/>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.31/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="3" innioasis:asset_id="659369882"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.31/rockbox_sdcard.zip" title="rockbox_sdcard.zip" length="14575873" type="application/x-zip-compressed" innioasis:download_count="89" innioasis:asset_id="659369883"/>
+    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.31/rockbox_sdcard.zip" title="rockbox_sdcard.zip" length="14575873" type="application/x-zip-compressed" innioasis:download_count="90" innioasis:asset_id="659369883"/>
     <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/1.3...1.31
 
 Patch release to support the Nugget installer</content>
@@ -522,11 +582,11 @@ Patch release to support the Nugget installer</content>
     <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/1.3"/>
     <innioasis:tag_name>1.3</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>86</innioasis:downloads>
+    <innioasis:downloads>87</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.3/boot_rockbox.img" title="boot_rockbox.img" length="5718016" type="image/img" innioasis:download_count="2" innioasis:asset_id="659294246"/>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.3/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="1" innioasis:asset_id="659294332"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.3/rockbox_sdcard.zip" title="rockbox_sdcard.zip" length="14575832" type="application/x-zip-compressed" innioasis:download_count="86" innioasis:asset_id="659294344"/>
+    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.3/rockbox_sdcard.zip" title="rockbox_sdcard.zip" length="14575832" type="application/x-zip-compressed" innioasis:download_count="87" innioasis:asset_id="659294344"/>
     <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/1.2...1.3
 
 # New Architecture
@@ -551,11 +611,11 @@ The BOOTIMG is not a literal bare-metal bootloader: Linux and its minimal startu
     <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/1.2"/>
     <innioasis:tag_name>1.2</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>86</innioasis:downloads>
+    <innioasis:downloads>87</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.2/boot_rockbox.img" title="boot_rockbox.img" length="6266880" type="image/img" innioasis:download_count="2" innioasis:asset_id="657237863"/>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.2/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="0" innioasis:asset_id="657237911"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.2/rockbox_sdcard.zip" title="rockbox_sdcard.zip" length="14636478" type="application/x-zip-compressed" innioasis:download_count="86" innioasis:asset_id="657237922"/>
+    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.2/rockbox_sdcard.zip" title="rockbox_sdcard.zip" length="14636478" type="application/x-zip-compressed" innioasis:download_count="87" innioasis:asset_id="657237922"/>
     <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/1.0...1.2
 
 - Bluetooth support</content>
@@ -568,10 +628,10 @@ The BOOTIMG is not a literal bare-metal bootloader: Linux and its minimal startu
     <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/1.0"/>
     <innioasis:tag_name>1.0</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>86</innioasis:downloads>
+    <innioasis:downloads>87</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.0/boot_rockbox.img" title="boot_rockbox.img" length="6092800" type="image/img" innioasis:download_count="3" innioasis:asset_id="654386750"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.0/rockbox_sdcard.zip" title="rockbox_sdcard.zip" length="14436481" type="application/x-zip-compressed" innioasis:download_count="86" innioasis:asset_id="654386780"/>
+    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.0/rockbox_sdcard.zip" title="rockbox_sdcard.zip" length="14436481" type="application/x-zip-compressed" innioasis:download_count="87" innioasis:asset_id="654386780"/>
     <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.0/SHA256SUMS.txt" title="SHA256SUMS.txt" length="169" type="text/plain" innioasis:download_count="1" innioasis:asset_id="654386725"/>
     <content type="text"># Warning: Experimental
 

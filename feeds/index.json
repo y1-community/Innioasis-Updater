@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T13:50:38Z",
+  "generated_at": "2026-12-17T19:08:33Z",
   "manifest_url": "https://innioasis.app/slidia_manifest.xml",
   "firmware_list_url": "https://innioasis.app/firmware-list.html",
   "feeds": {
@@ -230,6 +230,12 @@
       "releases_atom": "https://innioasis.app/feeds/ryan-specter/y2linux-vpod/releases.atom",
       "repo_json": "https://innioasis.app/feeds/ryan-specter/y2linux-vpod/repo.json"
     },
+    "y1-community/y2linux-vpod-mirror": {
+      "repo": "y1-community/y2linux-vpod-mirror",
+      "releases_json": "https://innioasis.app/feeds/y1-community/y2linux-vpod-mirror/releases.json",
+      "releases_atom": "https://innioasis.app/feeds/y1-community/y2linux-vpod-mirror/releases.atom",
+      "repo_json": "https://innioasis.app/feeds/y1-community/y2linux-vpod-mirror/repo.json"
+    },
     "y1-community/y2-rockbox-mirror": {
       "repo": "y1-community/y2-rockbox-mirror",
       "releases_json": "https://innioasis.app/feeds/y1-community/y2-rockbox-mirror/releases.json",
@@ -350,7 +356,7 @@
     },
     "y1-community/nugget-y1-mirror": {
       "source_repo": "norocoral/nugget-y1",
-      "updated_at": "2026-12-16T06:40:57Z"
+      "updated_at": "2026-12-17T18:33:49Z"
     },
     "y1-community/q3-stock-rom-mirror": {
       "source_repo": "y1-community/q3-stock-rom",
@@ -399,6 +405,10 @@
     "y1-community/y2linux-mirror": {
       "source_repo": "schulzcode/y2linux",
       "updated_at": "2026-12-16T01:13:35Z"
+    },
+    "y1-community/y2linux-vpod-mirror": {
+      "source_repo": "ryan-specter/y2linux-vpod",
+      "updated_at": "2026-12-17T19:08:33Z"
     },
     "y1-community/y2player-mirror": {
       "source_repo": "schulzcode/Y2Player",
