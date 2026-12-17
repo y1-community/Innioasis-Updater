@@ -17,7 +17,7 @@
         "name": "rom_g3.zip",
         "browser_download_url": "https://github.com/y1-community/g3-stock-rom/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3.zip",
         "size": 1646117102,
-        "download_count": 186,
+        "download_count": 187,
         "content_type": "application/octet-stream",
         "created_at": "2026-11-05T05:45:59Z",
         "updated_at": "2026-11-05T05:48:36Z",
@@ -35,8 +35,8 @@
         "url": "https://api.github.com/repos/y1-community/g3-stock-rom/releases/assets/712241354"
       }
     ],
-    "mirror_downloads": 65,
-    "downloads": 251,
+    "mirror_downloads": 66,
+    "downloads": 253,
     "download_breakdown": {
       "tag": "MX3-G3-EN-WM-V6.01-20260805",
       "mirrors": "y1-community/g3-stock-rom-mirror",
@@ -44,7 +44,7 @@
         {
           "name": "rom_g3.zip",
           "url": "https://github.com/y1-community/g3-stock-rom/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3.zip",
-          "downloads": 195,
+          "downloads": 196,
           "mirror_downloads": 9
         }
       ],
@@ -68,7 +68,7 @@
           "name": "rom_g3-linux.zip",
           "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3-linux.zip",
           "size": 1947829037,
-          "downloads": 9
+          "downloads": 10
         },
         {
           "platform": "linux-arm64",
@@ -413,8 +413,8 @@
         "url": "https://api.github.com/repos/y1-community/g3-stock-rom/releases/assets/712183285"
       }
     ],
-    "mirror_downloads": 47,
-    "downloads": 105,
+    "mirror_downloads": 52,
+    "downloads": 110,
     "download_breakdown": {
       "tag": "MX3-9_EN_G3-V2.04-20260805",
       "mirrors": "y1-community/g3-stock-rom-mirror",
@@ -432,7 +432,7 @@
           "name": "rom_g3-windows.zip",
           "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_EN_G3-V2.04-20260805/rom_g3-windows.zip",
           "size": 1835397186,
-          "downloads": 7
+          "downloads": 12
         },
         {
           "platform": "windows-legacy",
