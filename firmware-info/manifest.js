@@ -68,6 +68,13 @@ window.INNIOASIS_README_PAGES = {
       "koensayr-y1"
     ]
   },
+  "ryan-specter/y2linux-vpod": {
+    "name": "RepriseOS (for devs)",
+    "page": "firmware-info/ryan-specter-y2linux-vpod.html",
+    "slugs": [
+      "repriseos-for-devs-y2"
+    ]
+  },
   "schulzcode/y2linux": {
     "name": "Reborn (Y2Linux)",
     "page": "firmware-info/schulzcode-y2linux.html",

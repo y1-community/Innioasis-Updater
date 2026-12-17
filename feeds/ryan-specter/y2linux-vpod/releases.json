@@ -1,0 +1,53 @@
+[
+  {
+    "id": 486382617,
+    "tag_name": "0.5.5",
+    "name": "RepriseOS 0.5.5 in vPod - Development Build",
+    "body": "Development build of the vPod iPod classic emulator running @Igretis' RepriseOS 0.5.5 with bespoke Bluetooth and Wi-Fi extensions to allow control of the Y2's radio hardware stack. \r\n\r\nThis is not suitable for daily use at this stage and is recommended only for those looking to develop or contribute code to the project. Of course those willing to see what the current state of iPod classic emulation via vPod can take a look.\r\n\r\nWhat currently doesn't work:\r\nVideo playback\r\niTunes sync (half-working - guest loses connection to your PC after syncing 11-13 tracks - libraries under this side sync as expected during vPod guest to host passthrough)\r\n\r\nWhat does work: \r\nPlaying unencrypted iPod scrollwheel games\r\nListening to music\r\nConnecting and pairing bluetooth headphones from within the RepriseOS UI",
+    "draft": false,
+    "prerelease": false,
+    "created_at": "2026-12-17T11:31:43Z",
+    "published_at": "2026-12-17T13:41:00Z",
+    "html_url": "https://github.com/ryan-specter/y2linux-vpod/releases/tag/0.5.5",
+    "icon_url": "https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/updater.png",
+    "icon_dark_url": "",
+    "assets": [
+      {
+        "id": 895965668,
+        "name": "rom_y2.zip",
+        "browser_download_url": "https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/rom_y2.zip",
+        "size": 1556490365,
+        "download_count": 0,
+        "content_type": "application/zip",
+        "created_at": "2026-12-17T13:28:03Z",
+        "updated_at": "2026-12-17T13:41:00Z",
+        "url": "https://api.github.com/repos/ryan-specter/y2linux-vpod/releases/assets/895965668"
+      },
+      {
+        "id": 896033448,
+        "name": "updater.png",
+        "browser_download_url": "https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/updater.png",
+        "size": 10716,
+        "download_count": 0,
+        "content_type": "image/png",
+        "created_at": "2026-12-17T13:44:39Z",
+        "updated_at": "2026-12-17T13:44:39Z",
+        "url": "https://api.github.com/repos/ryan-specter/y2linux-vpod/releases/assets/896033448"
+      }
+    ],
+    "mirror_downloads": 0,
+    "downloads": 0,
+    "download_breakdown": {
+      "tag": "0.5.5",
+      "mirrors": "",
+      "firmware": [
+        {
+          "name": "rom_y2.zip",
+          "url": "https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/rom_y2.zip",
+          "downloads": 0
+        }
+      ],
+      "portable": []
+    }
+  }
+]

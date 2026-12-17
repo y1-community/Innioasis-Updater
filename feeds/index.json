@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-24T16:51:16Z",
+  "generated_at": "2026-12-17T13:50:38Z",
   "manifest_url": "https://innioasis.app/slidia_manifest.xml",
   "firmware_list_url": "https://innioasis.app/firmware-list.html",
   "feeds": {
@@ -224,6 +224,12 @@
       "releases_atom": "https://innioasis.app/feeds/y1-community/y2linux-mirror/releases.atom",
       "repo_json": "https://innioasis.app/feeds/y1-community/y2linux-mirror/repo.json"
     },
+    "ryan-specter/y2linux-vpod": {
+      "repo": "ryan-specter/y2linux-vpod",
+      "releases_json": "https://innioasis.app/feeds/ryan-specter/y2linux-vpod/releases.json",
+      "releases_atom": "https://innioasis.app/feeds/ryan-specter/y2linux-vpod/releases.atom",
+      "repo_json": "https://innioasis.app/feeds/ryan-specter/y2linux-vpod/repo.json"
+    },
     "y1-community/y2-rockbox-mirror": {
       "repo": "y1-community/y2-rockbox-mirror",
       "releases_json": "https://innioasis.app/feeds/y1-community/y2-rockbox-mirror/releases.json",
@@ -312,31 +318,31 @@
   "mirrors": {
     "y1-community/better-y-mirror": {
       "source_repo": "Leska1337/better-Y",
-      "updated_at": "2026-11-22T22:05:14Z"
+      "updated_at": "2026-12-06T13:40:20Z"
     },
     "y1-community/classy-mirror": {
       "source_repo": "ClassyPlayer/Classy",
-      "updated_at": "2026-11-24T11:52:44Z"
+      "updated_at": "2026-12-16T00:56:11Z"
     },
     "y1-community/g1-stock-rom-mirror": {
       "source_repo": "y1-community/g1-stock-rom",
-      "updated_at": "2026-11-23T00:22:17Z"
+      "updated_at": "2026-11-24T22:11:09Z"
     },
     "y1-community/g3-stock-rom-mirror": {
       "source_repo": "y1-community/g3-stock-rom",
-      "updated_at": "2026-11-22T23:51:49Z"
+      "updated_at": "2026-11-24T22:07:51Z"
     },
     "y1-community/g5-stock-rom-mirror": {
       "source_repo": "y1-community/g5-stock-rom",
-      "updated_at": "2026-11-24T11:22:01Z"
+      "updated_at": "2026-12-17T13:42:59Z"
     },
     "y1-community/inniclassic-mirror": {
       "source_repo": "FabianZettl/inniclassic",
-      "updated_at": "2026-11-24T00:58:46Z"
+      "updated_at": "2026-11-24T21:53:01Z"
     },
     "y1-community/koensayr-auto-mirror": {
       "source_repo": "ryan-specter/koensayr-auto",
-      "updated_at": "2026-11-22T22:07:06Z"
+      "updated_at": "2026-11-24T17:43:45Z"
     },
     "y1-community/lithium-mirror": {
       "source_repo": "NoahDomingues/Lithium",
@@ -344,43 +350,43 @@
     },
     "y1-community/nugget-y1-mirror": {
       "source_repo": "norocoral/nugget-y1",
-      "updated_at": "2026-11-24T01:40:53Z"
+      "updated_at": "2026-12-16T06:40:57Z"
     },
     "y1-community/q3-stock-rom-mirror": {
       "source_repo": "y1-community/q3-stock-rom",
-      "updated_at": "2026-11-22T22:08:05Z"
+      "updated_at": "2026-11-24T21:26:28Z"
     },
     "y1-community/q5-stock-rom-mirror": {
       "source_repo": "y1-community/q5-stock-rom",
-      "updated_at": "2026-11-22T22:14:20Z"
+      "updated_at": "2026-11-24T17:52:44Z"
     },
     "y1-community/rockbox-mirror": {
       "source_repo": "rockbox-y1/rockbox",
-      "updated_at": "2026-11-23T04:33:17Z"
+      "updated_at": "2026-12-15T12:56:50Z"
     },
     "y1-community/rondo-mirror": {
       "source_repo": "jarvissax/rondo",
-      "updated_at": "2026-11-24T15:59:03Z"
+      "updated_at": "2026-12-02T04:30:29Z"
     },
     "y1-community/solar-mirror": {
       "source_repo": "thesolarproject/solar",
-      "updated_at": "2026-11-23T07:49:58Z"
+      "updated_at": "2026-12-01T11:52:30Z"
     },
     "y1-community/y1-ata-rom-mirror": {
       "source_repo": "y1-community/y1-ata-rom",
-      "updated_at": "2026-11-22T22:09:03Z"
+      "updated_at": "2026-11-24T17:47:19Z"
     },
     "y1-community/y1-linux-rom-mirror": {
       "source_repo": "y1-community/y1-linux-rom",
-      "updated_at": "2026-11-22T22:07:54Z"
+      "updated_at": "2026-11-24T17:47:22Z"
     },
     "y1-community/y1-stock-rom-mirror": {
       "source_repo": "y1-community/y1-stock-rom",
-      "updated_at": "2026-11-22T22:40:57Z"
+      "updated_at": "2026-11-28T01:59:31Z"
     },
     "y1-community/y1_launcher-mirror": {
       "source_repo": "ismileblue/y1_launcher",
-      "updated_at": "2026-11-23T01:39:05Z"
+      "updated_at": "2026-11-25T00:53:42Z"
     },
     "y1-community/y2-ata-rom-mirror": {
       "source_repo": "y1-community/y2-ata-rom",
@@ -388,15 +394,15 @@
     },
     "y1-community/y2-rockbox-mirror": {
       "source_repo": "spycemagic/y2-rockbox",
-      "updated_at": "2026-11-22T22:29:22Z"
+      "updated_at": "2026-11-24T21:42:23Z"
     },
     "y1-community/y2linux-mirror": {
       "source_repo": "schulzcode/y2linux",
-      "updated_at": "2026-11-23T03:23:34Z"
+      "updated_at": "2026-12-16T01:13:35Z"
     },
     "y1-community/y2player-mirror": {
       "source_repo": "schulzcode/Y2Player",
-      "updated_at": "2026-11-22T22:06:23Z"
+      "updated_at": "2026-11-24T21:24:52Z"
     }
   }
 }
