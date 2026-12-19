@@ -17,7 +17,7 @@
         "name": "installer.exe",
         "browser_download_url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/installer.exe",
         "size": 98323238,
-        "download_count": 381,
+        "download_count": 384,
         "content_type": "application/x-msdownload",
         "created_at": "2026-11-22T20:54:58Z",
         "updated_at": "2026-11-22T20:55:37Z",
@@ -39,7 +39,7 @@
         "name": "UpdaterCE-Windows-Portable.zip",
         "browser_download_url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Windows-Portable.zip",
         "size": 189956744,
-        "download_count": 343,
+        "download_count": 348,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-11-22T20:56:53Z",
         "updated_at": "2026-11-22T20:59:52Z",
@@ -50,7 +50,7 @@
         "name": "UpdaterCE.appimage",
         "browser_download_url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE.appimage",
         "size": 247806456,
-        "download_count": 33,
+        "download_count": 34,
         "content_type": "application/octet-stream",
         "created_at": "2026-11-24T16:47:59Z",
         "updated_at": "2026-11-24T16:50:38Z",
@@ -138,7 +138,7 @@
         "name": "UpdaterCE-Linux-Portable.zip",
         "browser_download_url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Linux-Portable.zip",
         "size": 304397377,
-        "download_count": 305,
+        "download_count": 309,
         "content_type": "application/zip",
         "created_at": "2026-11-24T16:48:02Z",
         "updated_at": "2026-11-24T16:49:56Z",
@@ -182,7 +182,7 @@
         "name": "UpdaterCE-Linux-Portable-arm64.zip",
         "browser_download_url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Linux-Portable-arm64.zip",
         "size": 128413832,
-        "download_count": 304,
+        "download_count": 308,
         "content_type": "application/zip",
         "created_at": "2026-11-24T16:48:57Z",
         "updated_at": "2026-11-24T16:49:48Z",
@@ -223,7 +223,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 952,
+    "downloads": 965,
     "download_breakdown": {
       "tag": "2.5.6.5",
       "mirrors": "",
@@ -231,17 +231,17 @@
         {
           "name": "UpdaterCE-Windows-Portable.zip",
           "url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Windows-Portable.zip",
-          "downloads": 343
+          "downloads": 348
         },
         {
           "name": "UpdaterCE-Linux-Portable.zip",
           "url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Linux-Portable.zip",
-          "downloads": 305
+          "downloads": 309
         },
         {
           "name": "UpdaterCE-Linux-Portable-arm64.zip",
           "url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Linux-Portable-arm64.zip",
-          "downloads": 304
+          "downloads": 308
         }
       ],
       "portable": []
@@ -673,7 +673,7 @@
         "name": "UpdaterCE-Windows-Portable.zip.zip",
         "browser_download_url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.4/UpdaterCE-Windows-Portable.zip.zip",
         "size": 313278741,
-        "download_count": 217,
+        "download_count": 218,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-11-11T00:48:29Z",
         "updated_at": "2026-11-11T00:49:42Z",
@@ -692,7 +692,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 520,
+    "downloads": 521,
     "download_breakdown": {
       "tag": "2.5.4",
       "mirrors": "",
@@ -710,7 +710,7 @@
         {
           "name": "UpdaterCE-Windows-Portable.zip.zip",
           "url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.4/UpdaterCE-Windows-Portable.zip.zip",
-          "downloads": 217
+          "downloads": 218
         }
       ],
       "portable": []
@@ -756,7 +756,7 @@
         "name": "UpdaterCE-Windows-Portable.zip",
         "browser_download_url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.1/UpdaterCE-Windows-Portable.zip",
         "size": 236551244,
-        "download_count": 176,
+        "download_count": 178,
         "content_type": "application/zip",
         "created_at": "2026-10-29T15:00:46Z",
         "updated_at": "2026-10-29T15:03:17Z",
@@ -797,7 +797,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 465,
+    "downloads": 467,
     "download_breakdown": {
       "tag": "2.5.1",
       "mirrors": "",
@@ -810,7 +810,7 @@
         {
           "name": "UpdaterCE-Windows-Portable.zip",
           "url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.1/UpdaterCE-Windows-Portable.zip",
-          "downloads": 176
+          "downloads": 178
         },
         {
           "name": "UpdaterCE-Linux-Portable.zip",

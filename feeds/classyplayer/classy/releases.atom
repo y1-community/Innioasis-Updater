@@ -13,16 +13,16 @@
     <link rel="alternate" type="text/html" href="https://github.com/ClassyPlayer/Classy/releases/tag/20261215-beta.2"/>
     <innioasis:tag_name>20261215-beta.2</innioasis:tag_name>
     <innioasis:prerelease>true</innioasis:prerelease>
-    <innioasis:downloads>110</innioasis:downloads>
+    <innioasis:downloads>116</innioasis:downloads>
     <innioasis:icon_url>https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png</innioasis:icon_url>
     <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261215-beta.2/Classy-20261215-beta.2-y1.apk" title="Classy-20261215-beta.2-y1.apk" length="33812801" type="application/vnd.android.package-archive" innioasis:download_count="13" innioasis:asset_id="887174854"/>
     <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261215-beta.2/Classy-20261215-beta.2.apk" title="Classy-20261215-beta.2.apk" length="33799797" type="application/vnd.android.package-archive" innioasis:download_count="19" innioasis:asset_id="887174855"/>
-    <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261215-beta.2/rom_y1_type_a.zip" title="rom_y1_type_a.zip" length="464038357" type="application/zip" innioasis:download_count="38" innioasis:asset_id="887174852"/>
+    <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261215-beta.2/rom_y1_type_a.zip" title="rom_y1_type_a.zip" length="464038357" type="application/zip" innioasis:download_count="41" innioasis:asset_id="887174852"/>
     <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261215-beta.2/rom_y1_type_b.zip" title="rom_y1_type_b.zip" length="454363030" type="application/zip" innioasis:download_count="4" innioasis:asset_id="887174851"/>
-    <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261215-beta.2/rom_y2.zip" title="rom_y2.zip" length="487297125" type="application/zip" innioasis:download_count="47" innioasis:asset_id="887174848"/>
+    <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261215-beta.2/rom_y2.zip" title="rom_y2.zip" length="487297125" type="application/zip" innioasis:download_count="50" innioasis:asset_id="887174848"/>
     <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261215-beta.2/SHA256SUMS.txt" title="SHA256SUMS.txt" length="434" type="text/plain" innioasis:download_count="6" innioasis:asset_id="887174853"/>
     <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261215-beta.2/update-y1.json" title="update-y1.json" length="369" type="application/json" innioasis:download_count="27" innioasis:asset_id="887174849"/>
-    <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261215-beta.2/update.json" title="update.json" length="360" type="application/json" innioasis:download_count="26" innioasis:asset_id="887174850"/>
+    <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261215-beta.2/update.json" title="update.json" length="360" type="application/json" innioasis:download_count="28" innioasis:asset_id="887174850"/>
     <content type="text">This is a beta release. To get it on the player, choose Settings &gt; About &gt; Update Channel &gt; Beta.
 
 - The Y2 firmware (`rom_y2.zip`) now has the boot loader, the kernel and the partition table of stock firmware 3.2.8, with the Classy system. The earlier firmware had an older kernel and a partition table that did not agree with the factory table. This may fix a new Y2 that stops at the splash screen after the install of Classy; this is not confirmed. The click wheel modules work with the two kernels.
@@ -343,11 +343,11 @@ Full changelog: https://github.com/ClassyPlayer/Classy/compare/20261126-beta.2..
     <link rel="alternate" type="text/html" href="https://github.com/ClassyPlayer/Classy/releases/tag/20261126-beta.2"/>
     <innioasis:tag_name>20261126-beta.2</innioasis:tag_name>
     <innioasis:prerelease>true</innioasis:prerelease>
-    <innioasis:downloads>151</innioasis:downloads>
+    <innioasis:downloads>152</innioasis:downloads>
     <innioasis:icon_url>https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png</innioasis:icon_url>
     <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261126-beta.2/Classy-20261126-beta.2-y1.apk" title="Classy-20261126-beta.2-y1.apk" length="25689713" type="application/vnd.android.package-archive" innioasis:download_count="9" innioasis:asset_id="798208345"/>
     <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261126-beta.2/Classy-20261126-beta.2.apk" title="Classy-20261126-beta.2.apk" length="25682915" type="application/vnd.android.package-archive" innioasis:download_count="8" innioasis:asset_id="798208351"/>
-    <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261126-beta.2/rom_y1_type_a.zip" title="rom_y1_type_a.zip" length="444481410" type="application/zip" innioasis:download_count="69" innioasis:asset_id="798208346"/>
+    <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261126-beta.2/rom_y1_type_a.zip" title="rom_y1_type_a.zip" length="444481410" type="application/zip" innioasis:download_count="70" innioasis:asset_id="798208346"/>
     <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261126-beta.2/rom_y1_type_b.zip" title="rom_y1_type_b.zip" length="439101033" type="application/zip" innioasis:download_count="4" innioasis:asset_id="798208348"/>
     <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261126-beta.2/rom_y2.zip" title="rom_y2.zip" length="483319302" type="application/zip" innioasis:download_count="44" innioasis:asset_id="798208350"/>
     <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261126-beta.2/SHA256SUMS.txt" title="SHA256SUMS.txt" length="434" type="text/plain" innioasis:download_count="7" innioasis:asset_id="798208344"/>
