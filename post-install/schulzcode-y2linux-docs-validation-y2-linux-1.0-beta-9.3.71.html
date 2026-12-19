@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Y2Linux 1.0 Beta 9.3.71: internet radio keeps playing with the screen off - Innioasis Updater</title>
+  <meta name="description" content="Y2Linux 1.0 Beta 9.3.71: internet radio keeps playing with the screen off Release 1.0.0-beta.9.3.71 , Y2Reborn 1.0.0-beta.9.3.71 , kernel 6.18.56-y2linux-1.0.0-beta.9.3.7">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.71.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Y2Linux 1.0 Beta 9.3.71: internet radio keeps playing with the screen off - Innioasis Updater">
+  <meta property="og:description" content="Y2Linux 1.0 Beta 9.3.71: internet radio keeps playing with the screen off Release 1.0.0-beta.9.3.71 , Y2Reborn 1.0.0-beta.9.3.71 , kernel 6.18.56-y2linux-1.0.0-beta.9.3.7">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.71.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Y2Linux 1.0 Beta 9.3.71: internet radio keeps playing with the screen off - Innioasis Updater">
+  <meta name="twitter:description" content="Y2Linux 1.0 Beta 9.3.71: internet radio keeps playing with the screen off Release 1.0.0-beta.9.3.71 , Y2Reborn 1.0.0-beta.9.3.71 , kernel 6.18.56-y2linux-1.0.0-beta.9.3.7">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.71.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.71.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Y2Linux 1.0 Beta 9.3.71: internet radio keeps playing with the screen off</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="y2linux-10-beta-9371-internet-radio-keeps-playing-with-the-screen-off">Y2Linux 1.0 Beta 9.3.71: internet radio keeps playing with the screen off</h1>
+<p>Release <code>1.0.0-beta.9.3.71</code>, Y2Reborn <code>1.0.0-beta.9.3.71</code>, kernel <code>6.18.56-y2linux-1.0.0-beta.9.3.71</code>, update sequence 22900, root <code>2026.08-platform-v1.347</code>. GitHub release <code>baseline-324</code> (build 324). Previous release: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.70.md">Beta 9.3.70</a>.</p>
+<p>This report is written for people who use the player. A short technical appendix is at the end.</p>
+<h2 id="in-short">In short</h2>
+<ul><li><strong>Internet radio no longer stops after two or three minutes.</strong> With the screen off, a station often went silent<p>a few minutes in and Now Playing showed an error, although Wi-Fi was still connected. When a station&#x27;s stream paused for a few seconds (a short network hiccup, or the player reconnecting to the station), the player took the gap for headphones that had stopped taking sound, and stopped. Now it waits for the station and plays on when the sound comes back. Thanks to the user whose error report showed it.</p></li></ul>
+<h2 id="how-it-was-tested">How it was tested</h2>
+<ul><li>The platform gate, the Reborn tests and the release image tests passed. New tests: sound that comes back after the<p>stream ran dry plays on; a headphone output that takes nothing of the waiting sound for 3 seconds still counts as stuck, as before; nothing waiting is never stuck.</p></li><li>Not yet tried on the developer&#x27;s player: it needs a station playing with the screen off for several minutes.</li></ul>
+<h2 id="updating">Updating</h2>
+<p>Settings → System → Software Update → <strong>Update Now</strong>. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. <strong>Restore Previous System</strong> (Settings → System → About, tap Version seven times, then Diagnostics) goes back to the version you had.</p>
+<h2 id="known-issues">Known issues</h2>
+<ul><li>Everything listed for <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.70.md%23known-issues&amp;anchor=known-issues">Beta 9.3.70</a> still applies.</li><li>Why a station&#x27;s stream pauses a couple of minutes after the screen goes off is not known yet; the player now rides<p>over those pauses instead of stopping.</p></li></ul>
+<h2 id="technical-appendix">Technical appendix</h2>
+<ul><li>Report 97765100 (install 53e2c42e, 9.3.70, wired, on battery): its Reborn diagnostics show three stations each end<p>110–170 s after <code>screen_blank</code> with <code>alsa xrun</code> (-32, recovered) and <code>alsa closed</code> at the same moment; playback <code>state: error</code> at 168 s; <code>playback_errors</code> 0, <code>audio_recoveries</code> = <code>audio_xruns</code> = 6; Wi-Fi <code>COMPLETED</code>, no <code>idle_power_down</code> (radio counts as in use).</p></li><li>Cause, Reborn <code>playback/output.rs</code> (since the 2026-10-30 split, <code>a3c7c90d</code>): &quot;audio write made no progress for 3s&quot;<p>was measured from the last successful write. After the decoder ran dry (the fetcher reconnecting, <code>BACKOFF_S</code>), the first write of the next block hit the underrun, <code>rb_sink_recover</code> returned 0 frames, and the clock was already past 3 s: <code>PlaybackError</code>, sink dropped. Local files never run dry, so only radio was hit.</p></li><li>Fix, Reborn <code>09b82050</code>: <code>Playing::accept</code> starts the clock when a block is taken in; <code>Playing::write_stuck</code> checks<p>a pending block against <code>WRITE_STUCK</code> (3 s); <code>Playing::new</code> replaces the inline construction. Tests <code>audio_after_a_stream_ran_dry_starts_the_no_progress_clock_over</code>, <code>a_sink_that_takes_nothing_of_a_waiting_block_is_still_stuck</code>, <code>nothing_waiting_is_never_stuck</code>.</p></li><li>Open: the cause of the stall itself (no fetcher reconnect events are logged; the syslog did not cover that boot).</li><li>Images built from Linux <code>025c310b</code>, Reborn <code>49c05d3b</code>.</li></ul></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+
