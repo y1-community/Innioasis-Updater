@@ -28,7 +28,7 @@
         "name": "liby1-sdk.zip",
         "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8.6/liby1-sdk.zip",
         "size": 601344,
-        "download_count": 4,
+        "download_count": 5,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-12-17T17:01:43Z",
         "updated_at": "2026-12-17T17:01:44Z",
@@ -50,15 +50,15 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8.6/rom.zip",
         "size": 6171574,
-        "download_count": 165,
+        "download_count": 215,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-12-17T17:01:58Z",
         "updated_at": "2026-12-17T17:01:59Z",
         "url": "https://api.github.com/repos/norocoral/nugget-y1/releases/assets/896851978"
       }
     ],
-    "mirror_downloads": 13,
-    "downloads": 182,
+    "mirror_downloads": 15,
+    "downloads": 235,
     "download_breakdown": {
       "tag": "2.1.8.6",
       "mirrors": "y1-community/nugget-y1-mirror",
@@ -66,14 +66,14 @@
         {
           "name": "liby1-sdk.zip",
           "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8.6/liby1-sdk.zip",
-          "downloads": 7,
+          "downloads": 8,
           "mirror_downloads": 3,
           "mirror_unallocated": 1
         },
         {
           "name": "rom.zip",
           "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8.6/rom.zip",
-          "downloads": 167,
+          "downloads": 217,
           "mirror_downloads": 2
         }
       ],
@@ -83,7 +83,7 @@
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.8.6/rom-windows.zip",
           "size": 195971341,
-          "downloads": 2
+          "downloads": 4
         },
         {
           "platform": "windows-legacy",
@@ -174,7 +174,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8.5.2/rom.zip",
         "size": 6170527,
-        "download_count": 220,
+        "download_count": 221,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-12-15T16:49:57Z",
         "updated_at": "2026-12-15T16:49:59Z",
@@ -182,7 +182,7 @@
       }
     ],
     "mirror_downloads": 14,
-    "downloads": 240,
+    "downloads": 241,
     "download_breakdown": {
       "tag": "2.1.8.5.2",
       "mirrors": "y1-community/nugget-y1-mirror",
@@ -197,7 +197,7 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.8.5.2/rom.zip",
-          "downloads": 222,
+          "downloads": 223,
           "mirror_downloads": 2
         }
       ],
@@ -2436,7 +2436,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.2/rom.zip",
         "size": 5936242,
-        "download_count": 40,
+        "download_count": 41,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-11-21T08:10:51Z",
         "updated_at": "2026-11-21T08:10:53Z",
@@ -2455,7 +2455,7 @@
       }
     ],
     "mirror_downloads": 26,
-    "downloads": 78,
+    "downloads": 79,
     "download_breakdown": {
       "tag": "2.1.2",
       "mirrors": "y1-community/nugget-y1-mirror",
@@ -2470,7 +2470,7 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.2/rom.zip",
-          "downloads": 43,
+          "downloads": 44,
           "mirror_downloads": 3
         }
       ],
@@ -2549,7 +2549,7 @@
         "name": "liby1-sdk.zip",
         "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.1/liby1-sdk.zip",
         "size": 99696,
-        "download_count": 98,
+        "download_count": 100,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-11-19T18:27:53Z",
         "updated_at": "2026-11-19T18:27:54Z",
@@ -2568,7 +2568,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 98,
+    "downloads": 100,
     "download_breakdown": {
       "tag": "2.1.1",
       "mirrors": "",
@@ -2576,7 +2576,7 @@
         {
           "name": "liby1-sdk.zip",
           "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1.1/liby1-sdk.zip",
-          "downloads": 98
+          "downloads": 100
         }
       ],
       "portable": []
@@ -2611,7 +2611,7 @@
         "name": "liby1-sdk.zip",
         "browser_download_url": "https://github.com/norocoral/nugget-y1/releases/download/2.1/liby1-sdk.zip",
         "size": 99696,
-        "download_count": 94,
+        "download_count": 98,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-11-18T21:31:54Z",
         "updated_at": "2026-11-18T21:31:55Z",
@@ -2630,7 +2630,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 94,
+    "downloads": 98,
     "download_breakdown": {
       "tag": "2.1",
       "mirrors": "",
@@ -2638,7 +2638,7 @@
         {
           "name": "liby1-sdk.zip",
           "url": "https://github.com/norocoral/nugget-y1/releases/download/2.1/liby1-sdk.zip",
-          "downloads": 94
+          "downloads": 98
         }
       ],
       "portable": []
