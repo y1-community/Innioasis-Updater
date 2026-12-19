@@ -28,7 +28,7 @@
         "name": "rom-linux-arm64.zip",
         "browser_download_url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom-linux-arm64.zip",
         "size": 307564884,
-        "download_count": 2,
+        "download_count": 7,
         "content_type": "application/zip",
         "created_at": "2026-12-04T16:26:01Z",
         "updated_at": "2026-12-04T16:26:13Z",
@@ -39,7 +39,7 @@
         "name": "rom-linux-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom-linux-legacy.zip",
         "size": 254231831,
-        "download_count": 3,
+        "download_count": 5,
         "content_type": "application/zip",
         "created_at": "2026-12-04T16:26:01Z",
         "updated_at": "2026-12-04T16:26:11Z",
@@ -50,7 +50,7 @@
         "name": "rom-linux.zip",
         "browser_download_url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom-linux.zip",
         "size": 482661814,
-        "download_count": 13,
+        "download_count": 14,
         "content_type": "application/zip",
         "created_at": "2026-12-04T16:26:01Z",
         "updated_at": "2026-12-04T16:26:20Z",
@@ -61,7 +61,7 @@
         "name": "rom-macos.zip",
         "browser_download_url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom-macos.zip",
         "size": 290234435,
-        "download_count": 3,
+        "download_count": 5,
         "content_type": "application/zip",
         "created_at": "2026-12-04T16:26:12Z",
         "updated_at": "2026-12-04T16:26:23Z",
@@ -72,7 +72,7 @@
         "name": "rom-windows-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom-windows-legacy.zip",
         "size": 255817548,
-        "download_count": 2,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-12-04T16:26:01Z",
         "updated_at": "2026-12-04T16:26:11Z",
@@ -83,7 +83,7 @@
         "name": "rom-windows.zip",
         "browser_download_url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom-windows.zip",
         "size": 370724576,
-        "download_count": 14,
+        "download_count": 33,
         "content_type": "application/zip",
         "created_at": "2026-12-04T16:26:01Z",
         "updated_at": "2026-12-04T16:26:15Z",
@@ -94,7 +94,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom.zip",
         "size": 180919261,
-        "download_count": 1,
+        "download_count": 7,
         "content_type": "application/zip",
         "created_at": "2026-12-04T16:26:33Z",
         "updated_at": "2026-12-04T16:26:42Z",
@@ -178,19 +178,19 @@
         "url": "https://api.github.com/repos/y1-community/better-y-mirror/releases/assets/832968734"
       },
       {
-        "id": 904726589,
+        "id": 906078058,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/stats.txt",
         "size": 5889,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-19T06:26:06Z",
-        "updated_at": "2026-12-19T06:26:06Z",
-        "url": "https://api.github.com/repos/y1-community/better-y-mirror/releases/assets/904726589"
+        "created_at": "2026-12-19T13:22:03Z",
+        "updated_at": "2026-12-19T13:22:03Z",
+        "url": "https://api.github.com/repos/y1-community/better-y-mirror/releases/assets/906078058"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 49,
+    "downloads": 86,
     "download_breakdown": {
       "tag": "v1.2.1",
       "mirrors": "",
@@ -198,37 +198,37 @@
         {
           "name": "rom-linux-arm64.zip",
           "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom-linux-arm64.zip",
-          "downloads": 2
+          "downloads": 7
         },
         {
           "name": "rom-linux-legacy.zip",
           "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom-linux-legacy.zip",
-          "downloads": 3
+          "downloads": 5
         },
         {
           "name": "rom-linux.zip",
           "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom-linux.zip",
-          "downloads": 13
+          "downloads": 14
         },
         {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom-macos.zip",
-          "downloads": 3
+          "downloads": 5
         },
         {
           "name": "rom-windows-legacy.zip",
           "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom-windows-legacy.zip",
-          "downloads": 2
+          "downloads": 4
         },
         {
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom-windows.zip",
-          "downloads": 14
+          "downloads": 33
         },
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom.zip",
-          "downloads": 1
+          "downloads": 7
         },
         {
           "name": "rom_type_b-linux-arm64.zip",
@@ -371,15 +371,15 @@
         "url": "https://api.github.com/repos/y1-community/better-y-mirror/releases/assets/706111766"
       },
       {
-        "id": 904726495,
+        "id": 906077922,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.1.0/stats.txt",
         "size": 4035,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-19T06:26:03Z",
-        "updated_at": "2026-12-19T06:26:04Z",
-        "url": "https://api.github.com/repos/y1-community/better-y-mirror/releases/assets/904726495"
+        "created_at": "2026-12-19T13:22:01Z",
+        "updated_at": "2026-12-19T13:22:01Z",
+        "url": "https://api.github.com/repos/y1-community/better-y-mirror/releases/assets/906077922"
       }
     ],
     "mirror_downloads": 0,
@@ -518,15 +518,15 @@
         "url": "https://api.github.com/repos/y1-community/better-y-mirror/releases/assets/733008365"
       },
       {
-        "id": 904726385,
+        "id": 906077812,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.0.0/stats.txt",
         "size": 3848,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-19T06:26:01Z",
-        "updated_at": "2026-12-19T06:26:01Z",
-        "url": "https://api.github.com/repos/y1-community/better-y-mirror/releases/assets/904726385"
+        "created_at": "2026-12-19T13:21:59Z",
+        "updated_at": "2026-12-19T13:21:59Z",
+        "url": "https://api.github.com/repos/y1-community/better-y-mirror/releases/assets/906077812"
       }
     ],
     "mirror_downloads": 0,
