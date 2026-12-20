@@ -4,23 +4,88 @@
   <title>Release notes from norocoral/nugget-y1</title>
   <link rel="alternate" type="text/html" href="https://innioasis.app/firmware.html"/>
   <link rel="self" type="application/atom+xml" href="https://innioasis.app/feeds/norocoral/nugget-y1/releases.atom"/>
-  <updated>2026-12-19T15:46:25Z</updated>
+  <updated>2026-12-20T12:16:12Z</updated>
+  <entry>
+    <id>tag:innioasis.app,2026:norocoral/nugget-y1/2.1.9</id>
+    <updated>2026-12-20T12:16:12Z</updated>
+    <published>2026-12-20T12:16:12Z</published>
+    <title>2.1.9</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.9"/>
+    <innioasis:tag_name>2.1.9</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>19</innioasis:downloads>
+    <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9/allsdcard.zip" title="allsdcard.zip" length="230919323" type="application/x-zip-compressed" innioasis:download_count="4" innioasis:asset_id="910523747"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9/boot_nugget.img" title="boot_nugget.img" length="6119424" type="image/img" innioasis:download_count="1" innioasis:asset_id="910524845"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9/liby1-sdk.zip" title="liby1-sdk.zip" length="733577" type="application/x-zip-compressed" innioasis:download_count="1" innioasis:asset_id="910524917"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="0" innioasis:asset_id="910524958"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9/meui_pkg.zip" title="meui_pkg.zip" length="27393255" type="application/x-zip-compressed" innioasis:download_count="3" innioasis:asset_id="910522479"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9/nugget_system.zip" title="nugget_system.zip" length="198171057" type="application/x-zip-compressed" innioasis:download_count="2" innioasis:asset_id="910522709"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9/rockbox_pkg.zip" title="rockbox_pkg.zip" length="5355055" type="application/x-zip-compressed" innioasis:download_count="2" innioasis:asset_id="910523578"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9/rom.zip" title="rom.zip" length="6171932" type="application/x-zip-compressed" innioasis:download_count="7" innioasis:asset_id="910523645"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9/sha256sums.txt" title="sha256sums.txt" length="561" type="text/plain" innioasis:download_count="2" innioasis:asset_id="910523715"/>
+    <content type="text">_🇺🇸 EN_
+### [Welcome to Nugget/Rockbox (240p)!](https://norocoral.github.io/y1/) 
+Ver 2.1.9
+
+&gt; **Report issues at https://github.com/norocoral/nugget-y1/issues**
+
+---
+
+**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.6...2.1.9
+
+1. Added Night Shift (Off/On/Auto, intensity, schedule) to Display settings in liby1 &amp; ConfigApp.
+2. Added Extra Dim, Invert Colors, Color Blindness Filters, Color Overlay, and Software Contrast/Brightness to Accessibility in liby1 &amp; ConfigApp with fast 3-LUT rendering.
+3. Added FPS capping (0–60 FPS / uncapped) to liby1.
+4. Fixed sleep/wake and screen-off audio stutters by skipping CPU1 hotplug while audio is active and disabling dpidle during BT A2DP streaming.
+5. Improved Bluetooth AAC (CBR 256 kbps default with VBR fallback, MTU headroom, smooth pacing, NEON libfdk-aac.a build support) and added BT streaming power savings (scan/BLE/EAC off, Wi-Fi kept on).
+6. Fixed Bluetooth codec negotiation stalls, multi-device audio switching, and Echo Show 8 idle disconnects.
+7. Fixed Rockbox Center button wake from sleep/suspend (backlight_on_ignore, is_action_discarded, /proc/interrupts EINT/KPD wake detection).
+8. Fixed Rockbox Photos plugin rapid scroll/zoom crashes and hid the status bar while viewing photos.
+9. Fixed Rockbox video playback crashes by defaulting liby1video.so to the built-in FFmpeg H.264 + FAAD2 AAC decoder and adding missing /dev/* nodes &amp; SIGPIPE protection.
+10. Resized Rockbox&#x27;s custom MeUI keyboard for 320×240 Classic, disabled Dynamic Colors by default, and removed Set Connected Device Full Volume.
+11. Decoupled modular packaging (nugget_system.zip, meui_pkg.zip, rockbox_pkg.zip, allsdcard.zip), made Rockbox opt-in (--with-rockbox), and added multi-device scaffolding (--devices, DEVICE?=y1, devices/, CI matrix).
+12. Updated landingsite Web Installer/Updater &amp; GitHub Actions with catalog.json, localized (EN/KO) Device &amp; Software selection at the start, and automatic hiding of unselected app options.
+
+---
+
+_🇰🇷 KR_
+### [Nugget/Rockbox(240p)에 오신 것을 환영합니다!](https://norocoral.github.io/y1/)
+Ver 2.1.9
+
+&gt; **문제 및 오류 신고: https://github.com/norocoral/nugget-y1/issues**
+
+**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.6...2.1.9
+
+1. liby1 및 ConfigApp의 디스플레이 설정에 야간 모드(Night Shift)를 추가했습니다. (끄기/켜기/자동, 강도, 일정 설정)
+2. liby1 및 ConfigApp의 접근성 설정에 화면 더 어둡게(Extra Dim), 색상 반전(Invert Colors), 색각 이상 필터(Color Blindness Filters), 색상 오버레이(Color Overlay), 소프트웨어 대비/밝기 조절 기능을 추가했으며, 빠른 3-LUT 렌더링을 적용했습니다.
+3. liby1에 FPS 제한 기능을 추가했습니다. (0~60 FPS / 제한 없음)
+4. 오디오 재생 중 CPU1 핫플러그를 건너뛰고, BT A2DP 스트리밍 중 dpidle을 비활성화하여 절전 모드 진입/해제 및 화면 꺼짐 시 발생하던 오디오 끊김 현상을 수정했습니다.
+5. Bluetooth AAC를 개선했습니다. (기본 CBR 256 kbps 및 VBR 폴백, MTU 여유 공간 확보, 부드러운 데이터 전송 간격 조정, NEON libfdk-aac.a 빌드 지원) 또한 블루투스 스트리밍 중 전력 절약 기능을 추가했습니다. (스캔/BLE/EAC 비활성화, Wi-Fi 유지)
+6. Bluetooth 코덱 협상 중 멈춤 현상, 여러 기기 간 오디오 전환 문제 및 Echo Show 8의 유휴 상태 연결 끊김 문제를 수정했습니다.
+7. Rockbox에서 절전/일시 중단 상태일 때 Center 버튼으로 깨우기가 작동하지 않던 문제를 수정했습니다. (backlight_on_ignore, is_action_discarded, /proc/interrupts의 EINT/KPD 깨우기 감지 적용)
+8. Rockbox Photos 플러그인에서 빠른 스크롤 및 확대/축소 시 발생하던 충돌을 수정하고, 사진 감상 중 상태 표시줄이 숨겨지도록 변경했습니다.
+9. 기본적으로 내장 FFmpeg H.264 및 FAAD2 AAC 디코더를 사용하도록 liby1video.so를 설정하고, 누락된 /dev/* 노드 및 SIGPIPE 보호 기능을 추가하여 Rockbox 동영상 재생 중 발생하던 충돌을 수정했습니다.
+10. 320×240 Classic 화면에 맞게 Rockbox 전용 MeUI 키보드 크기를 조정하고, Dynamic Colors를 기본적으로 비활성화했으며, Set Connected Device Full Volume 기능을 제거했습니다.
+11. 모듈식 패키징 구조를 분리했습니다. (nugget_system.zip, meui_pkg.zip, rockbox_pkg.zip, allsdcard.zip) Rockbox를 선택적으로 포함하도록 변경(--with-rockbox)했으며, 다중 기기 지원 기반도 추가했습니다. (--devices, DEVICE?=y1, devices/, CI 매트릭스)
+12. landingsite Web Installer/Updater 및 GitHub Actions를 업데이트했습니다. catalog.json을 추가하고, 설치 시작 단계에서 기기 및 소프트웨어를 영어/한국어(EN/KO)로 선택할 수 있도록 개선했으며, 선택하지 않은 앱 옵션은 자동으로 숨겨지도록 변경했습니다.</content>
+  </entry>
   <entry>
     <id>tag:innioasis.app,2026:norocoral/nugget-y1/2.1.8.6</id>
     <updated>2026-12-19T15:46:25Z</updated>
     <published>2026-12-19T15:46:25Z</published>
     <title>2.1.8.6</title>
-    <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/2.1.8.6"/>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.8.6"/>
     <innioasis:tag_name>2.1.8.6</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>140</innioasis:downloads>
+    <innioasis:downloads>172</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.6/boot_nugget.img" title="boot_nugget.img" length="6119424" type="image/img" innioasis:download_count="2" innioasis:asset_id="906574696"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.6/liby1-sdk.zip" title="liby1-sdk.zip" length="601344" type="application/x-zip-compressed" innioasis:download_count="4" innioasis:asset_id="906574736"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.6/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="1" innioasis:asset_id="906574778"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.6/rockbox_sdcard.zip" title="rockbox_sdcard.zip" length="231267256" type="application/x-zip-compressed" innioasis:download_count="13" innioasis:asset_id="906574142"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.6/rom.zip" title="rom.zip" length="6173045" type="application/x-zip-compressed" innioasis:download_count="102" innioasis:asset_id="906574634"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.6/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="9" innioasis:asset_id="906574683"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.6/boot_nugget.img" title="boot_nugget.img" length="6119424" type="image/img" innioasis:download_count="2" innioasis:asset_id="906574696"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.6/liby1-sdk.zip" title="liby1-sdk.zip" length="601344" type="application/x-zip-compressed" innioasis:download_count="4" innioasis:asset_id="906574736"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.6/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="1" innioasis:asset_id="906574778"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.6/rockbox_sdcard.zip" title="rockbox_sdcard.zip" length="231267256" type="application/x-zip-compressed" innioasis:download_count="18" innioasis:asset_id="906574142"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.6/rom.zip" title="rom.zip" length="6173045" type="application/x-zip-compressed" innioasis:download_count="129" innioasis:asset_id="906574634"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.6/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="11" innioasis:asset_id="906574683"/>
     <content type="text">_🇺🇸 EN_
 ### [Welcome to Nugget/Rockbox (240p)!](https://norocoral.github.io/y1/) 
 Ver 2.1.8.6
@@ -70,15 +135,15 @@ Ver 2.1.8.6
     <updated>2026-12-15T16:50:21Z</updated>
     <published>2026-12-15T16:50:21Z</published>
     <title>2.1.8.5.2</title>
-    <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/2.1.8.5.2"/>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.8.5.2"/>
     <innioasis:tag_name>2.1.8.5.2</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>247</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.5.2/boot_nugget.img" title="boot_nugget.img" length="6117376" type="image/img" innioasis:download_count="3" innioasis:asset_id="886131985"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.5.2/liby1-sdk.zip" title="liby1-sdk.zip" length="588860" type="application/x-zip-compressed" innioasis:download_count="6" innioasis:asset_id="886132061"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.5.2/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="886131053"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.5.2/rom.zip" title="rom.zip" length="6170527" type="application/x-zip-compressed" innioasis:download_count="227" innioasis:asset_id="886131836"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.5.2/boot_nugget.img" title="boot_nugget.img" length="6117376" type="image/img" innioasis:download_count="3" innioasis:asset_id="886131985"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.5.2/liby1-sdk.zip" title="liby1-sdk.zip" length="588860" type="application/x-zip-compressed" innioasis:download_count="6" innioasis:asset_id="886132061"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.5.2/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="886131053"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.5.2/rom.zip" title="rom.zip" length="6170527" type="application/x-zip-compressed" innioasis:download_count="227" innioasis:asset_id="886131836"/>
     <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.5.1...2.1.8.5.2
 
 - Fixed https://github.com/norocoral/nugget-y1/issues/8 Updated support for Bluetooth Absolute Volume, should work properly now.</content>
@@ -88,15 +153,15 @@ Ver 2.1.8.6
     <updated>2026-12-14T17:59:41Z</updated>
     <published>2026-12-14T17:59:41Z</published>
     <title>2.1.8.5.1</title>
-    <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/2.1.8.5.1"/>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.8.5.1"/>
     <innioasis:tag_name>2.1.8.5.1</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>131</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.5.1/boot_nugget.img" title="boot_nugget.img" length="6117376" type="image/img" innioasis:download_count="5" innioasis:asset_id="880987643"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.5.1/liby1-sdk.zip" title="liby1-sdk.zip" length="587940" type="application/x-zip-compressed" innioasis:download_count="4" innioasis:asset_id="880987694"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.5.1/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="880986938"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.5.1/rom.zip" title="rom.zip" length="6170733" type="application/x-zip-compressed" innioasis:download_count="113" innioasis:asset_id="880987582"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.5.1/boot_nugget.img" title="boot_nugget.img" length="6117376" type="image/img" innioasis:download_count="5" innioasis:asset_id="880987643"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.5.1/liby1-sdk.zip" title="liby1-sdk.zip" length="587940" type="application/x-zip-compressed" innioasis:download_count="4" innioasis:asset_id="880987694"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.5.1/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="880986938"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.5.1/rom.zip" title="rom.zip" length="6170733" type="application/x-zip-compressed" innioasis:download_count="113" innioasis:asset_id="880987582"/>
     <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.5...2.1.8.5.1
 
 1. Add support for Modules
@@ -108,15 +173,15 @@ Ver 2.1.8.6
     <updated>2026-12-14T07:59:03Z</updated>
     <published>2026-12-14T07:59:03Z</published>
     <title>2.1.8.5</title>
-    <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/2.1.8.5"/>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.8.5"/>
     <innioasis:tag_name>2.1.8.5</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>57</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.5/boot_nugget.img" title="boot_nugget.img" length="6117376" type="image/img" innioasis:download_count="3" innioasis:asset_id="878515375"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.5/liby1-sdk.zip" title="liby1-sdk.zip" length="566763" type="application/x-zip-compressed" innioasis:download_count="4" innioasis:asset_id="878515423"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.5/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="878514834"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.5/rom.zip" title="rom.zip" length="6171031" type="application/x-zip-compressed" innioasis:download_count="42" innioasis:asset_id="878515320"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.5/boot_nugget.img" title="boot_nugget.img" length="6117376" type="image/img" innioasis:download_count="3" innioasis:asset_id="878515375"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.5/liby1-sdk.zip" title="liby1-sdk.zip" length="566763" type="application/x-zip-compressed" innioasis:download_count="4" innioasis:asset_id="878515423"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.5/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="878514834"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.5/rom.zip" title="rom.zip" length="6171031" type="application/x-zip-compressed" innioasis:download_count="42" innioasis:asset_id="878515320"/>
     <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.4.2...2.1.8.5
 
 - add browser
@@ -128,15 +193,15 @@ Ver 2.1.8.6
     <updated>2026-12-12T09:28:33Z</updated>
     <published>2026-12-12T09:28:33Z</published>
     <title>2.1.8.4.2</title>
-    <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/2.1.8.4.2"/>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.8.4.2"/>
     <innioasis:tag_name>2.1.8.4.2</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>187</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.4.2/boot_nugget.img" title="boot_nugget.img" length="6117376" type="image/img" innioasis:download_count="4" innioasis:asset_id="869436240"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.4.2/liby1-sdk.zip" title="liby1-sdk.zip" length="551161" type="application/x-zip-compressed" innioasis:download_count="3" innioasis:asset_id="869435982"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.4.2/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="869436029"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.4.2/rom.zip" title="rom.zip" length="6171198" type="application/x-zip-compressed" innioasis:download_count="171" innioasis:asset_id="869436174"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.4.2/boot_nugget.img" title="boot_nugget.img" length="6117376" type="image/img" innioasis:download_count="4" innioasis:asset_id="869436240"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.4.2/liby1-sdk.zip" title="liby1-sdk.zip" length="551161" type="application/x-zip-compressed" innioasis:download_count="3" innioasis:asset_id="869435982"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.4.2/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="869436029"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.4.2/rom.zip" title="rom.zip" length="6171198" type="application/x-zip-compressed" innioasis:download_count="171" innioasis:asset_id="869436174"/>
     <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.4.1...2.1.8.4.2
 
 - In source code, added support for building config.
@@ -148,16 +213,16 @@ Ver 2.1.8.6
     <updated>2026-12-11T07:55:14Z</updated>
     <published>2026-12-11T07:55:14Z</published>
     <title>2.1.8.4.1</title>
-    <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/2.1.8.4.1"/>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.8.4.1"/>
     <innioasis:tag_name>2.1.8.4.1</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>156</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.4.1/boot_nugget.img" title="boot_nugget.img" length="6117376" type="image/img" innioasis:download_count="7" innioasis:asset_id="864340796"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.4.1/liby1-sdk.zip" title="liby1-sdk.zip" length="551161" type="application/x-zip-compressed" innioasis:download_count="4" innioasis:asset_id="864340838"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.4.1/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="864340539"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.4.1/rom.zip" title="rom.zip" length="6170881" type="application/x-zip-compressed" innioasis:download_count="122" innioasis:asset_id="864340725"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.4.1/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="6" innioasis:asset_id="864340764"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.4.1/boot_nugget.img" title="boot_nugget.img" length="6117376" type="image/img" innioasis:download_count="7" innioasis:asset_id="864340796"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.4.1/liby1-sdk.zip" title="liby1-sdk.zip" length="551161" type="application/x-zip-compressed" innioasis:download_count="4" innioasis:asset_id="864340838"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.4.1/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="864340539"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.4.1/rom.zip" title="rom.zip" length="6170881" type="application/x-zip-compressed" innioasis:download_count="122" innioasis:asset_id="864340725"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.4.1/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="6" innioasis:asset_id="864340764"/>
     <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.4...2.1.8.4.1
 
 - Fixed updating USB.</content>
@@ -167,16 +232,16 @@ Ver 2.1.8.6
     <updated>2026-12-10T21:06:14Z</updated>
     <published>2026-12-10T21:06:14Z</published>
     <title>2.1.8.4</title>
-    <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/2.1.8.4"/>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.8.4"/>
     <innioasis:tag_name>2.1.8.4</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>75</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.4/boot_nugget.img" title="boot_nugget.img" length="6117376" type="image/img" innioasis:download_count="7" innioasis:asset_id="862331169"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.4/liby1-sdk.zip" title="liby1-sdk.zip" length="551161" type="application/x-zip-compressed" innioasis:download_count="5" innioasis:asset_id="862331206"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.4/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="862331230"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.4/rom.zip" title="rom.zip" length="6169819" type="application/x-zip-compressed" innioasis:download_count="59" innioasis:asset_id="862331095"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.4/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="7" innioasis:asset_id="862331152"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.4/boot_nugget.img" title="boot_nugget.img" length="6117376" type="image/img" innioasis:download_count="7" innioasis:asset_id="862331169"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.4/liby1-sdk.zip" title="liby1-sdk.zip" length="551161" type="application/x-zip-compressed" innioasis:download_count="5" innioasis:asset_id="862331206"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.4/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="862331230"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.4/rom.zip" title="rom.zip" length="6169819" type="application/x-zip-compressed" innioasis:download_count="59" innioasis:asset_id="862331095"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.4/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="7" innioasis:asset_id="862331152"/>
     <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.2...2.1.8.4
 
 - Add support for new setup. </content>
@@ -186,16 +251,16 @@ Ver 2.1.8.6
     <updated>2026-12-10T15:59:04Z</updated>
     <published>2026-12-10T15:59:04Z</published>
     <title>2.1.8.3</title>
-    <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/2.1.8.3"/>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.8.3"/>
     <innioasis:tag_name>2.1.8.3</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>57</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.3/boot_nugget.img" title="boot_nugget.img" length="6045696" type="image/img" innioasis:download_count="3" innioasis:asset_id="861120080"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.3/liby1-sdk.zip" title="liby1-sdk.zip" length="551161" type="application/x-zip-compressed" innioasis:download_count="4" innioasis:asset_id="861120205"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.3/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="861120235"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.3/rom.zip" title="rom.zip" length="6100724" type="application/x-zip-compressed" innioasis:download_count="42" innioasis:asset_id="861120400"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.3/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="9" innioasis:asset_id="861120477"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.3/boot_nugget.img" title="boot_nugget.img" length="6045696" type="image/img" innioasis:download_count="3" innioasis:asset_id="861120080"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.3/liby1-sdk.zip" title="liby1-sdk.zip" length="551161" type="application/x-zip-compressed" innioasis:download_count="4" innioasis:asset_id="861120205"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.3/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="861120235"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.3/rom.zip" title="rom.zip" length="6100724" type="application/x-zip-compressed" innioasis:download_count="42" innioasis:asset_id="861120400"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.3/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="9" innioasis:asset_id="861120477"/>
     <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.2...2.1.8.3
 
 - FM radio support
@@ -207,16 +272,16 @@ Ver 2.1.8.6
     <updated>2026-12-07T20:03:40Z</updated>
     <published>2026-12-07T20:03:40Z</published>
     <title>2.1.8.2</title>
-    <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/2.1.8.2"/>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.8.2"/>
     <innioasis:tag_name>2.1.8.2</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>302</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.2/boot_nugget.img" title="boot_nugget.img" length="6162432" type="image/img" innioasis:download_count="9" innioasis:asset_id="847159528"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.2/liby1-sdk.zip" title="liby1-sdk.zip" length="541989" type="application/x-zip-compressed" innioasis:download_count="4" innioasis:asset_id="847159568"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.2/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="3" innioasis:asset_id="847159210"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.2/rom.zip" title="rom.zip" length="6214676" type="application/x-zip-compressed" innioasis:download_count="282" innioasis:asset_id="847159477"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8.2/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="4" innioasis:asset_id="847159517"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.2/boot_nugget.img" title="boot_nugget.img" length="6162432" type="image/img" innioasis:download_count="9" innioasis:asset_id="847159528"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.2/liby1-sdk.zip" title="liby1-sdk.zip" length="541989" type="application/x-zip-compressed" innioasis:download_count="4" innioasis:asset_id="847159568"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.2/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="3" innioasis:asset_id="847159210"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.2/rom.zip" title="rom.zip" length="6214676" type="application/x-zip-compressed" innioasis:download_count="282" innioasis:asset_id="847159477"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.2/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="4" innioasis:asset_id="847159517"/>
     <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8...2.1.8.2
 
 1. Improvement of the Bluetooth AAC Sound Quality
@@ -228,16 +293,16 @@ Ver 2.1.8.6
     <updated>2026-12-06T09:25:19Z</updated>
     <published>2026-12-06T09:25:19Z</published>
     <title>2.1.8</title>
-    <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/2.1.8"/>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.8"/>
     <innioasis:tag_name>2.1.8</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>244</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8/boot_nugget.img" title="boot_nugget.img" length="6162432" type="image/img" innioasis:download_count="3" innioasis:asset_id="840281680"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8/liby1-sdk.zip" title="liby1-sdk.zip" length="541773" type="application/x-zip-compressed" innioasis:download_count="5" innioasis:asset_id="840281732"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="840281762"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8/rom.zip" title="rom.zip" length="6214264" type="application/x-zip-compressed" innioasis:download_count="221" innioasis:asset_id="840281597"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.8/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="4" innioasis:asset_id="840281644"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8/boot_nugget.img" title="boot_nugget.img" length="6162432" type="image/img" innioasis:download_count="3" innioasis:asset_id="840281680"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8/liby1-sdk.zip" title="liby1-sdk.zip" length="541773" type="application/x-zip-compressed" innioasis:download_count="5" innioasis:asset_id="840281732"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="840281762"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8/rom.zip" title="rom.zip" length="6214264" type="application/x-zip-compressed" innioasis:download_count="221" innioasis:asset_id="840281597"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="4" innioasis:asset_id="840281644"/>
     <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.7.3...2.1.8
 
 For Y1
@@ -253,7 +318,7 @@ For Y1
     <updated>2026-12-05T17:22:03Z</updated>
     <published>2026-12-05T17:22:03Z</published>
     <title>(Y2) EXPERIMENTAL 2.1.8 04</title>
-    <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/y2-2.1.8-04"/>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/y2-2.1.8-04"/>
     <innioasis:tag_name>y2-2.1.8-04</innioasis:tag_name>
     <innioasis:prerelease>true</innioasis:prerelease>
     <innioasis:downloads>9</innioasis:downloads>
@@ -265,17 +330,17 @@ For Y1
     <updated>2026-12-04T17:48:36Z</updated>
     <published>2026-12-04T17:48:36Z</published>
     <title>2.1.7.3</title>
-    <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/2.1.7.3"/>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.7.3"/>
     <innioasis:tag_name>2.1.7.3</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>164</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.7.3/boot_nugget.img" title="boot_nugget.img" length="6162432" type="image/img" innioasis:download_count="8" innioasis:asset_id="833284648"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.7.3/liby1-sdk.zip" title="liby1-sdk.zip" length="541752" type="application/x-zip-compressed" innioasis:download_count="4" innioasis:asset_id="833284786"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.7.3/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="3" innioasis:asset_id="833284809"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.7.3/rom.zip" title="rom.zip" length="6214126" type="application/x-zip-compressed" innioasis:download_count="144" innioasis:asset_id="833285038"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.7.3/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="5" innioasis:asset_id="833285090"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.7.3/VERSION.txt" title="VERSION.txt" length="8" type="text/plain" innioasis:download_count="4" innioasis:asset_id="833285119"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7.3/boot_nugget.img" title="boot_nugget.img" length="6162432" type="image/img" innioasis:download_count="8" innioasis:asset_id="833284648"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7.3/liby1-sdk.zip" title="liby1-sdk.zip" length="541752" type="application/x-zip-compressed" innioasis:download_count="4" innioasis:asset_id="833284786"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7.3/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="3" innioasis:asset_id="833284809"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7.3/rom.zip" title="rom.zip" length="6214126" type="application/x-zip-compressed" innioasis:download_count="144" innioasis:asset_id="833285038"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7.3/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="5" innioasis:asset_id="833285090"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7.3/VERSION.txt" title="VERSION.txt" length="8" type="text/plain" innioasis:download_count="4" innioasis:asset_id="833285119"/>
     <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.7.2...2.1.7.3
 
 - update ipod syncing
@@ -289,16 +354,16 @@ For Y1
     <updated>2026-12-03T19:23:23Z</updated>
     <published>2026-12-03T19:23:23Z</published>
     <title>2.1.7.2</title>
-    <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/2.1.7.2"/>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.7.2"/>
     <innioasis:tag_name>2.1.7.2</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>66</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.7.2/boot_nugget.img" title="boot_nugget.img" length="6162432" type="image/img" innioasis:download_count="6" innioasis:asset_id="828669800"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.7.2/liby1-sdk.zip" title="liby1-sdk.zip" length="540501" type="application/x-zip-compressed" innioasis:download_count="3" innioasis:asset_id="828669867"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.7.2/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="828669927"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.7.2/rom.zip" title="rom.zip" length="6215143" type="application/x-zip-compressed" innioasis:download_count="50" innioasis:asset_id="828669736"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.7.2/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="3" innioasis:asset_id="828669781"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7.2/boot_nugget.img" title="boot_nugget.img" length="6162432" type="image/img" innioasis:download_count="6" innioasis:asset_id="828669800"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7.2/liby1-sdk.zip" title="liby1-sdk.zip" length="540501" type="application/x-zip-compressed" innioasis:download_count="3" innioasis:asset_id="828669867"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7.2/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="828669927"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7.2/rom.zip" title="rom.zip" length="6215143" type="application/x-zip-compressed" innioasis:download_count="50" innioasis:asset_id="828669736"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7.2/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="3" innioasis:asset_id="828669781"/>
     <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.7...2.1.7.2
 
 Fix some issues relating to the idle wake up audio silence.</content>
@@ -308,16 +373,16 @@ Fix some issues relating to the idle wake up audio silence.</content>
     <updated>2026-12-02T21:02:15Z</updated>
     <published>2026-12-02T21:02:15Z</published>
     <title>2.1.7</title>
-    <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/2.1.7"/>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.7"/>
     <innioasis:tag_name>2.1.7</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>58</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.7/boot_nugget.img" title="boot_nugget.img" length="6162432" type="image/img" innioasis:download_count="4" innioasis:asset_id="824084090"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.7/liby1-sdk.zip" title="liby1-sdk.zip" length="537449" type="application/x-zip-compressed" innioasis:download_count="3" innioasis:asset_id="824083848"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.7/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="824083912"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.7/rom.zip" title="rom.zip" length="6214528" type="application/x-zip-compressed" innioasis:download_count="40" innioasis:asset_id="824084038"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.7/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="3" innioasis:asset_id="824084070"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7/boot_nugget.img" title="boot_nugget.img" length="6162432" type="image/img" innioasis:download_count="4" innioasis:asset_id="824084090"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7/liby1-sdk.zip" title="liby1-sdk.zip" length="537449" type="application/x-zip-compressed" innioasis:download_count="3" innioasis:asset_id="824083848"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="824083912"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7/rom.zip" title="rom.zip" length="6214528" type="application/x-zip-compressed" innioasis:download_count="40" innioasis:asset_id="824084038"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="3" innioasis:asset_id="824084070"/>
     <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.6.1...2.1.7
 
 1. Optimized Smooth Clickwheel
@@ -330,16 +395,16 @@ Fix some issues relating to the idle wake up audio silence.</content>
     <updated>2026-12-02T07:10:55Z</updated>
     <published>2026-12-02T07:10:55Z</published>
     <title>2.1.6.1</title>
-    <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/2.1.6.1"/>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.6.1"/>
     <innioasis:tag_name>2.1.6.1</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>42</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.6.1/boot_nugget.img" title="boot_nugget.img" length="6162432" type="image/img" innioasis:download_count="5" innioasis:asset_id="821074132"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.6.1/liby1-sdk.zip" title="liby1-sdk.zip" length="533071" type="application/x-zip-compressed" innioasis:download_count="4" innioasis:asset_id="821074164"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.6.1/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="3" innioasis:asset_id="821074179"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.6.1/rom.zip" title="rom.zip" length="6214583" type="application/x-zip-compressed" innioasis:download_count="27" innioasis:asset_id="821074063"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.6.1/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="4" innioasis:asset_id="821074105"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.6.1/boot_nugget.img" title="boot_nugget.img" length="6162432" type="image/img" innioasis:download_count="5" innioasis:asset_id="821074132"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.6.1/liby1-sdk.zip" title="liby1-sdk.zip" length="533071" type="application/x-zip-compressed" innioasis:download_count="4" innioasis:asset_id="821074164"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.6.1/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="3" innioasis:asset_id="821074179"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.6.1/rom.zip" title="rom.zip" length="6214583" type="application/x-zip-compressed" innioasis:download_count="27" innioasis:asset_id="821074063"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.6.1/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="4" innioasis:asset_id="821074105"/>
     <content type="text">## What&#x27;s Changed
 * Update README.md by @ryan-specter in https://github.com/norocoral/nugget-y1/pull/3
 
@@ -358,16 +423,16 @@ Fix some issues relating to the idle wake up audio silence.</content>
     <updated>2026-11-27T20:52:15Z</updated>
     <published>2026-11-27T20:52:15Z</published>
     <title>2.1.5</title>
-    <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/2.1.5"/>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.5"/>
     <innioasis:tag_name>2.1.5</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>119</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.5/boot_nugget.img" title="boot_nugget.img" length="6121472" type="image/img" innioasis:download_count="5" innioasis:asset_id="802014060"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.5/liby1-sdk.zip" title="liby1-sdk.zip" length="577346" type="application/x-zip-compressed" innioasis:download_count="5" innioasis:asset_id="802014105"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.5/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="3" innioasis:asset_id="802014129"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.5/rom.zip" title="rom.zip" length="6168913" type="application/x-zip-compressed" innioasis:download_count="102" innioasis:asset_id="802013998"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.5/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="3" innioasis:asset_id="802014043"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.5/boot_nugget.img" title="boot_nugget.img" length="6121472" type="image/img" innioasis:download_count="5" innioasis:asset_id="802014060"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.5/liby1-sdk.zip" title="liby1-sdk.zip" length="577346" type="application/x-zip-compressed" innioasis:download_count="5" innioasis:asset_id="802014105"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.5/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="3" innioasis:asset_id="802014129"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.5/rom.zip" title="rom.zip" length="6168913" type="application/x-zip-compressed" innioasis:download_count="102" innioasis:asset_id="802013998"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.5/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="3" innioasis:asset_id="802014043"/>
     <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.4.1...2.1.5
 
 1. Improve AAC support
@@ -383,16 +448,16 @@ Fix some issues relating to the idle wake up audio silence.</content>
     <updated>2026-11-23T18:44:40Z</updated>
     <published>2026-11-23T18:44:40Z</published>
     <title>2.1.4.1</title>
-    <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/2.1.4.1"/>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.4.1"/>
     <innioasis:tag_name>2.1.4.1</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>119</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.4.1/boot_nugget.img" title="boot_nugget.img" length="5976064" type="image/img" innioasis:download_count="8" innioasis:asset_id="784120648"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.4.1/liby1-sdk.zip" title="liby1-sdk.zip" length="333065" type="application/x-zip-compressed" innioasis:download_count="9" innioasis:asset_id="784120675"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.4.1/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="7" innioasis:asset_id="784120451"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.4.1/rom.zip" title="rom.zip" length="6021703" type="application/x-zip-compressed" innioasis:download_count="96" innioasis:asset_id="784120609"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.4.1/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="3" innioasis:asset_id="784120643"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.4.1/boot_nugget.img" title="boot_nugget.img" length="5976064" type="image/img" innioasis:download_count="8" innioasis:asset_id="784120648"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.4.1/liby1-sdk.zip" title="liby1-sdk.zip" length="333065" type="application/x-zip-compressed" innioasis:download_count="9" innioasis:asset_id="784120675"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.4.1/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="7" innioasis:asset_id="784120451"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.4.1/rom.zip" title="rom.zip" length="6021703" type="application/x-zip-compressed" innioasis:download_count="96" innioasis:asset_id="784120609"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.4.1/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="3" innioasis:asset_id="784120643"/>
     <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.4...2.1.4.1
 
 1. Update battery icon
@@ -404,16 +469,16 @@ Fix some issues relating to the idle wake up audio silence.</content>
     <updated>2026-11-22T21:26:14Z</updated>
     <published>2026-11-22T21:26:14Z</published>
     <title>2.1.4</title>
-    <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/2.1.4"/>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.4"/>
     <innioasis:tag_name>2.1.4</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>63</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.4/boot_nugget.img" title="boot_nugget.img" length="5976064" type="image/img" innioasis:download_count="3" innioasis:asset_id="780511225"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.4/liby1-sdk.zip" title="liby1-sdk.zip" length="333065" type="application/x-zip-compressed" innioasis:download_count="5" innioasis:asset_id="780510995"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.4/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="780511042"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.4/rom.zip" title="rom.zip" length="6023285" type="application/x-zip-compressed" innioasis:download_count="41" innioasis:asset_id="780511192"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.4/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="3" innioasis:asset_id="780511208"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.4/boot_nugget.img" title="boot_nugget.img" length="5976064" type="image/img" innioasis:download_count="3" innioasis:asset_id="780511225"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.4/liby1-sdk.zip" title="liby1-sdk.zip" length="333065" type="application/x-zip-compressed" innioasis:download_count="5" innioasis:asset_id="780510995"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.4/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="780511042"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.4/rom.zip" title="rom.zip" length="6023285" type="application/x-zip-compressed" innioasis:download_count="41" innioasis:asset_id="780511192"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.4/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="3" innioasis:asset_id="780511208"/>
     <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.3...2.1.4
 
 1. Add MeUI
@@ -427,15 +492,15 @@ Fix some issues relating to the idle wake up audio silence.</content>
     <updated>2026-11-21T21:32:55Z</updated>
     <published>2026-11-21T21:32:55Z</published>
     <title>2.1.3</title>
-    <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/2.1.3"/>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.3"/>
     <innioasis:tag_name>2.1.3</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>100</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.3/boot_nugget.img" title="boot_nugget.img" length="5976064" type="image/img" innioasis:download_count="8" innioasis:asset_id="776935407"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.3/liby1-sdk.zip" title="liby1-sdk.zip" length="106964" type="application/x-zip-compressed" innioasis:download_count="11" innioasis:asset_id="776935439"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.3/rom.zip" title="rom.zip" length="5936447" type="application/x-zip-compressed" innioasis:download_count="67" innioasis:asset_id="776935382"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.3/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="5" innioasis:asset_id="776935398"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.3/boot_nugget.img" title="boot_nugget.img" length="5976064" type="image/img" innioasis:download_count="8" innioasis:asset_id="776935407"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.3/liby1-sdk.zip" title="liby1-sdk.zip" length="106964" type="application/x-zip-compressed" innioasis:download_count="11" innioasis:asset_id="776935439"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.3/rom.zip" title="rom.zip" length="5936447" type="application/x-zip-compressed" innioasis:download_count="67" innioasis:asset_id="776935382"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.3/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="5" innioasis:asset_id="776935398"/>
     <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.2...2.1.3
 
 - Fix edge cases for iPod DB/Syncing
@@ -448,15 +513,15 @@ Fix some issues relating to the idle wake up audio silence.</content>
     <updated>2026-11-21T08:12:06Z</updated>
     <published>2026-11-21T08:12:06Z</published>
     <title>2.1.2</title>
-    <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/2.1.2"/>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.2"/>
     <innioasis:tag_name>2.1.2</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>80</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.2/boot_nugget.img" title="boot_nugget.img" length="5976064" type="image/img" innioasis:download_count="9" innioasis:asset_id="774889833"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.2/liby1-sdk.zip" title="liby1-sdk.zip" length="100684" type="application/x-zip-compressed" innioasis:download_count="12" innioasis:asset_id="774889862"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.2/rom.zip" title="rom.zip" length="5936242" type="application/x-zip-compressed" innioasis:download_count="42" innioasis:asset_id="774889792"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.2/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="6" innioasis:asset_id="774889827"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.2/boot_nugget.img" title="boot_nugget.img" length="5976064" type="image/img" innioasis:download_count="9" innioasis:asset_id="774889833"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.2/liby1-sdk.zip" title="liby1-sdk.zip" length="100684" type="application/x-zip-compressed" innioasis:download_count="12" innioasis:asset_id="774889862"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.2/rom.zip" title="rom.zip" length="5936242" type="application/x-zip-compressed" innioasis:download_count="42" innioasis:asset_id="774889792"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.2/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="6" innioasis:asset_id="774889827"/>
     <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.1...2.1.2
 
 - Added Innioasis CE updater support
@@ -469,14 +534,14 @@ Fix some issues relating to the idle wake up audio silence.</content>
     <updated>2026-11-19T18:29:52Z</updated>
     <published>2026-11-19T18:29:52Z</published>
     <title>2.1.1</title>
-    <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/2.1.1"/>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.1"/>
     <innioasis:tag_name>2.1.1</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>107</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.1/boot_nugget.img" title="boot_nugget.img" length="5974016" type="image/img" innioasis:download_count="9" innioasis:asset_id="768786256"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.1/liby1-sdk.zip" title="liby1-sdk.zip" length="99696" type="application/x-zip-compressed" innioasis:download_count="107" innioasis:asset_id="768786342"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1.1/sha256sums.txt" title="sha256sums.txt" length="247" type="text/plain" innioasis:download_count="2" innioasis:asset_id="768786393"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.1/boot_nugget.img" title="boot_nugget.img" length="5974016" type="image/img" innioasis:download_count="9" innioasis:asset_id="768786256"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.1/liby1-sdk.zip" title="liby1-sdk.zip" length="99696" type="application/x-zip-compressed" innioasis:download_count="107" innioasis:asset_id="768786342"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.1/sha256sums.txt" title="sha256sums.txt" length="247" type="text/plain" innioasis:download_count="2" innioasis:asset_id="768786393"/>
     <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1...2.1.1
 
 Add debugging mode.
@@ -488,14 +553,14 @@ You may use it for attaching when creating issues.</content>
     <updated>2026-11-18T21:33:02Z</updated>
     <published>2026-11-18T21:33:02Z</published>
     <title>2.1</title>
-    <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/2.1"/>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1"/>
     <innioasis:tag_name>2.1</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>105</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1/boot_nugget.img" title="boot_nugget.img" length="5969920" type="image/img" innioasis:download_count="8" innioasis:asset_id="765080620"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1/liby1-sdk.zip" title="liby1-sdk.zip" length="99696" type="application/x-zip-compressed" innioasis:download_count="105" innioasis:asset_id="765082182"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/2.1/sha256sums.txt" title="sha256sums.txt" length="247" type="text/plain" innioasis:download_count="1" innioasis:asset_id="765083274"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1/boot_nugget.img" title="boot_nugget.img" length="5969920" type="image/img" innioasis:download_count="8" innioasis:asset_id="765080620"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1/liby1-sdk.zip" title="liby1-sdk.zip" length="99696" type="application/x-zip-compressed" innioasis:download_count="105" innioasis:asset_id="765082182"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1/sha256sums.txt" title="sha256sums.txt" length="247" type="text/plain" innioasis:download_count="1" innioasis:asset_id="765083274"/>
     <content type="text">- iPod sync support
 - Battery improvement 
 - Bluetooth improvement
@@ -508,13 +573,13 @@ You may use it for attaching when creating issues.</content>
     <updated>2026-10-26T21:01:39Z</updated>
     <published>2026-10-26T21:01:39Z</published>
     <title>1.33</title>
-    <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/1.33"/>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/1.33"/>
     <innioasis:tag_name>1.33</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>0</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.33/boot_rockbox.img" title="boot_rockbox.img" length="5750784" type="image/img" innioasis:download_count="10" innioasis:asset_id="679456324"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.33/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="11" innioasis:asset_id="679456405"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/1.33/boot_rockbox.img" title="boot_rockbox.img" length="5750784" type="image/img" innioasis:download_count="10" innioasis:asset_id="679456324"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/1.33/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="11" innioasis:asset_id="679456405"/>
     <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/1.31...1.33
 
 Various updates
@@ -535,13 +600,13 @@ Various updates
     <updated>2026-10-20T13:11:38Z</updated>
     <published>2026-10-20T13:11:38Z</published>
     <title>1.31</title>
-    <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/1.31"/>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/1.31"/>
     <innioasis:tag_name>1.31</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>0</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.31/boot_rockbox.img" title="boot_rockbox.img" length="5718016" type="image/img" innioasis:download_count="3" innioasis:asset_id="659369833"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.31/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="3" innioasis:asset_id="659369882"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/1.31/boot_rockbox.img" title="boot_rockbox.img" length="5718016" type="image/img" innioasis:download_count="3" innioasis:asset_id="659369833"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/1.31/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="3" innioasis:asset_id="659369882"/>
     <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/1.3...1.31
 
 Patch release to support the Nugget installer</content>
@@ -551,13 +616,13 @@ Patch release to support the Nugget installer</content>
     <updated>2026-10-20T12:37:54Z</updated>
     <published>2026-10-20T12:37:54Z</published>
     <title>1.3</title>
-    <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/1.3"/>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/1.3"/>
     <innioasis:tag_name>1.3</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>0</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.3/boot_rockbox.img" title="boot_rockbox.img" length="5718016" type="image/img" innioasis:download_count="2" innioasis:asset_id="659294246"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.3/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="1" innioasis:asset_id="659294332"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/1.3/boot_rockbox.img" title="boot_rockbox.img" length="5718016" type="image/img" innioasis:download_count="2" innioasis:asset_id="659294246"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/1.3/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="1" innioasis:asset_id="659294332"/>
     <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/1.2...1.3
 
 # New Architecture
@@ -579,13 +644,13 @@ The BOOTIMG is not a literal bare-metal bootloader: Linux and its minimal startu
     <updated>2026-10-19T19:38:12Z</updated>
     <published>2026-10-19T19:38:12Z</published>
     <title>1.2</title>
-    <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/1.2"/>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/1.2"/>
     <innioasis:tag_name>1.2</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>0</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.2/boot_rockbox.img" title="boot_rockbox.img" length="6266880" type="image/img" innioasis:download_count="2" innioasis:asset_id="657237863"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.2/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="0" innioasis:asset_id="657237911"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/1.2/boot_rockbox.img" title="boot_rockbox.img" length="6266880" type="image/img" innioasis:download_count="2" innioasis:asset_id="657237863"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/1.2/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="0" innioasis:asset_id="657237911"/>
     <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/1.0...1.2
 
 - Bluetooth support</content>
@@ -595,13 +660,13 @@ The BOOTIMG is not a literal bare-metal bootloader: Linux and its minimal startu
     <updated>2026-10-18T20:16:13Z</updated>
     <published>2026-10-18T20:16:13Z</published>
     <title>1.0</title>
-    <link rel="alternate" type="text/html" href="https://github.com/norocoral/nugget-y1/releases/tag/1.0"/>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/1.0"/>
     <innioasis:tag_name>1.0</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>0</innioasis:downloads>
     <innioasis:icon_url>https://norocoral.github.io/y1/inupdater/icn.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.0/boot_rockbox.img" title="boot_rockbox.img" length="6092800" type="image/img" innioasis:download_count="3" innioasis:asset_id="654386750"/>
-    <link rel="enclosure" href="https://github.com/norocoral/nugget-y1/releases/download/1.0/SHA256SUMS.txt" title="SHA256SUMS.txt" length="169" type="text/plain" innioasis:download_count="1" innioasis:asset_id="654386725"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/1.0/boot_rockbox.img" title="boot_rockbox.img" length="6092800" type="image/img" innioasis:download_count="3" innioasis:asset_id="654386750"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/1.0/SHA256SUMS.txt" title="SHA256SUMS.txt" length="169" type="text/plain" innioasis:download_count="1" innioasis:asset_id="654386725"/>
     <content type="text"># Warning: Experimental
 
 # Nugget for Innioasis Y1 - Release v1.0.0
