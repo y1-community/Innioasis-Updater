@@ -1,5 +1,533 @@
 [
   {
+    "id": 491618025,
+    "tag_name": "2.2.2",
+    "name": "2.2.2",
+    "body": "_\ud83c\uddfa\ud83c\uddf8 EN_\r\n# [Welcome to Nugget/Rockbox (240p)!](https://nugget-audio.github.io/y1/) \r\nVer 2.2.2\r\n\r\n> \u26a0\ufe0f **Report issues at https://github.com/nugget-audio/nugget-y1/issues**\r\n\r\n**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.2.1...2.2.2\r\n\r\n1. Optimize UI lists \r\n\r\n## \u2b07\ufe0f Download software\r\n- [Rockbox](https://github.com/Nugget-Audio/rockbox/releases/tag/2.2)\r\n- [MyLunch](https://github.com/Nugget-Audio/mylunch/releases/tag/1.0)\r\n- [Pear](https://github.com/Nugget-Audio/pear/releases/tag/1.0)\r\n- MeUI: It is in this release.\r\n\r\n---\r\n\r\n_\ud83c\uddf0\ud83c\uddf7 KR_\r\n# [Nugget/Rockbox(240p)\uc5d0 \uc624\uc2e0 \uac83\uc744 \ud658\uc601\ud569\ub2c8\ub2e4!](https://nugget-audio.github.io/y1/)\r\nVer 2.2.2\r\n\r\n> \u26a0\ufe0f **\ubb38\uc81c \ubc0f \uc624\ub958 \uc2e0\uace0: https://github.com/nugget-audio/nugget-y1/issues**\r\n\r\n**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.2.1...2.2.2\r\n\r\n1. UI \ubaa9\ub85d \ucd5c\uc801\ud654\r\n\r\n## \u2b07\ufe0f \uc18c\ud504\ud2b8\uc6e8\uc5b4 \ub2e4\uc6b4\ub85c\ub4dc\r\n- [Rockbox](https://github.com/Nugget-Audio/rockbox/releases/tag/2.2)\r\n- [MyLunch](https://github.com/Nugget-Audio/mylunch/releases/tag/1.0)\r\n- [Pear](https://github.com/Nugget-Audio/pear/releases/tag/1.0)\r\n- MeUI: \ud574\ub2f9 \ub9b4\ub9ac\uc2a4\uc5d0 \ud3ec\ud568\ub418\uc5b4 \uc788\uc2b5\ub2c8\ub2e4.",
+    "draft": false,
+    "prerelease": false,
+    "created_at": "2026-12-21T17:50:49Z",
+    "published_at": "2026-12-21T17:57:27Z",
+    "html_url": "https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.2.2",
+    "icon_url": "https://norocoral.github.io/y1/inupdater/icn.png",
+    "icon_dark_url": "",
+    "assets": [
+      {
+        "id": 917154105,
+        "name": "allsdcard.zip",
+        "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/allsdcard.zip",
+        "size": 231175732,
+        "download_count": 3,
+        "content_type": "application/x-zip-compressed",
+        "created_at": "2026-12-21T17:56:33Z",
+        "updated_at": "2026-12-21T17:56:41Z",
+        "url": "https://api.github.com/repos/Nugget-Audio/nugget-y1/releases/assets/917154105"
+      },
+      {
+        "id": 917154521,
+        "name": "boot_nugget.img",
+        "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/boot_nugget.img",
+        "size": 6119424,
+        "download_count": 1,
+        "content_type": "image/img",
+        "created_at": "2026-12-21T17:56:41Z",
+        "updated_at": "2026-12-21T17:56:42Z",
+        "url": "https://api.github.com/repos/Nugget-Audio/nugget-y1/releases/assets/917154521"
+      },
+      {
+        "id": 917154593,
+        "name": "liby1-sdk.zip",
+        "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/liby1-sdk.zip",
+        "size": 833526,
+        "download_count": 3,
+        "content_type": "application/x-zip-compressed",
+        "created_at": "2026-12-21T17:56:42Z",
+        "updated_at": "2026-12-21T17:56:43Z",
+        "url": "https://api.github.com/repos/Nugget-Audio/nugget-y1/releases/assets/917154593"
+      },
+      {
+        "id": 917154638,
+        "name": "logo.bin",
+        "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/logo.bin",
+        "size": 98733,
+        "download_count": 0,
+        "content_type": "application/octet-stream",
+        "created_at": "2026-12-21T17:56:43Z",
+        "updated_at": "2026-12-21T17:56:44Z",
+        "url": "https://api.github.com/repos/Nugget-Audio/nugget-y1/releases/assets/917154638"
+      },
+      {
+        "id": 917154671,
+        "name": "meui_pkg.zip",
+        "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/meui_pkg.zip",
+        "size": 27451025,
+        "download_count": 4,
+        "content_type": "application/x-zip-compressed",
+        "created_at": "2026-12-21T17:56:44Z",
+        "updated_at": "2026-12-21T17:56:46Z",
+        "url": "https://api.github.com/repos/Nugget-Audio/nugget-y1/releases/assets/917154671"
+      },
+      {
+        "id": 917154810,
+        "name": "nugget_system.zip",
+        "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/nugget_system.zip",
+        "size": 198369439,
+        "download_count": 4,
+        "content_type": "application/x-zip-compressed",
+        "created_at": "2026-12-21T17:56:46Z",
+        "updated_at": "2026-12-21T17:56:54Z",
+        "url": "https://api.github.com/repos/Nugget-Audio/nugget-y1/releases/assets/917154810"
+      },
+      {
+        "id": 917153996,
+        "name": "rom.zip",
+        "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/rom.zip",
+        "size": 6172639,
+        "download_count": 10,
+        "content_type": "application/x-zip-compressed",
+        "created_at": "2026-12-21T17:56:31Z",
+        "updated_at": "2026-12-21T17:56:33Z",
+        "url": "https://api.github.com/repos/Nugget-Audio/nugget-y1/releases/assets/917153996"
+      }
+    ],
+    "mirror_downloads": 0,
+    "downloads": 24,
+    "download_breakdown": {
+      "tag": "2.2.2",
+      "mirrors": "y1-community/nugget-y1-mirror",
+      "firmware": [
+        {
+          "name": "allsdcard.zip",
+          "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/allsdcard.zip",
+          "downloads": 3
+        },
+        {
+          "name": "liby1-sdk.zip",
+          "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/liby1-sdk.zip",
+          "downloads": 3
+        },
+        {
+          "name": "meui_pkg.zip",
+          "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/meui_pkg.zip",
+          "downloads": 4
+        },
+        {
+          "name": "nugget_system.zip",
+          "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/nugget_system.zip",
+          "downloads": 4
+        },
+        {
+          "name": "rom.zip",
+          "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/rom.zip",
+          "downloads": 10
+        }
+      ],
+      "portable": [
+        {
+          "platform": "windows",
+          "name": "rom-windows.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.2.2/rom-windows.zip",
+          "size": 195924136,
+          "downloads": 0
+        },
+        {
+          "platform": "windows-legacy",
+          "name": "rom-windows-legacy.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.2.2/rom-windows-legacy.zip",
+          "size": 81017218,
+          "downloads": 0
+        },
+        {
+          "platform": "linux",
+          "name": "rom-linux.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.2.2/rom-linux.zip",
+          "size": 307861420,
+          "downloads": 0
+        },
+        {
+          "platform": "linux-arm64",
+          "name": "rom-linux-arm64.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.2.2/rom-linux-arm64.zip",
+          "size": 132764490,
+          "downloads": 0
+        },
+        {
+          "platform": "linux-legacy",
+          "name": "rom-linux-legacy.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.2.2/rom-linux-legacy.zip",
+          "size": 79431549,
+          "downloads": 0
+        },
+        {
+          "platform": "macos",
+          "name": "rom-macos.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.2.2/rom-macos.zip",
+          "size": 115434230,
+          "downloads": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": 491454315,
+    "tag_name": "2.2.1",
+    "name": "2.2.1",
+    "body": "_\ud83c\uddfa\ud83c\uddf8 EN_\r\n# [Welcome to Nugget/Rockbox (240p)!](https://nugget-audio.github.io/y1/) \r\nVer 2.2.1\r\n\r\n> \u26a0\ufe0f **Report issues at https://github.com/nugget-audio/nugget-y1/issues**\r\n\r\n**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.2...2.2.1\r\n\r\n1. Fix OOM issue when extracting setup zips\r\n\r\n## \u2b07\ufe0f Download software\r\n- [Rockbox](https://github.com/Nugget-Audio/rockbox/releases/tag/2.2)\r\n- [MyLunch](https://github.com/Nugget-Audio/mylunch/releases/tag/1.0)\r\n- [Pear](https://github.com/Nugget-Audio/pear/releases/tag/1.0)\r\n- MeUI: It is in this release.\r\n\r\n---\r\n\r\n_\ud83c\uddf0\ud83c\uddf7 KR_\r\n# [Nugget/Rockbox(240p)\uc5d0 \uc624\uc2e0 \uac83\uc744 \ud658\uc601\ud569\ub2c8\ub2e4!](https://nugget-audio.github.io/y1/)\r\nVer 2.2.1\r\n\r\n> \u26a0\ufe0f **\ubb38\uc81c \ubc0f \uc624\ub958 \uc2e0\uace0: https://github.com/nugget-audio/nugget-y1/issues**\r\n\r\n**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.2...2.2.1\r\n\r\n1. \uc124\uce58 ZIP \ud30c\uc77c \uc555\ucd95 \ud574\uc81c \uc2dc \ubc1c\uc0dd\ud558\ub294 \uba54\ubaa8\ub9ac \ubd80\uc871 \ubb38\uc81c \uc218\uc815.\r\n\r\n## \u2b07\ufe0f \uc18c\ud504\ud2b8\uc6e8\uc5b4 \ub2e4\uc6b4\ub85c\ub4dc\r\n- [Rockbox](https://github.com/Nugget-Audio/rockbox/releases/tag/2.2)\r\n- [MyLunch](https://github.com/Nugget-Audio/mylunch/releases/tag/1.0)\r\n- [Pear](https://github.com/Nugget-Audio/pear/releases/tag/1.0)\r\n- MeUI: \ud574\ub2f9 \ub9b4\ub9ac\uc2a4\uc5d0 \ud3ec\ud568\ub418\uc5b4 \uc788\uc2b5\ub2c8\ub2e4.",
+    "draft": false,
+    "prerelease": false,
+    "created_at": "2026-12-21T15:44:23Z",
+    "published_at": "2026-12-21T15:50:47Z",
+    "html_url": "https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.2.1",
+    "icon_url": "https://norocoral.github.io/y1/inupdater/icn.png",
+    "icon_dark_url": "",
+    "assets": [
+      {
+        "id": 916607772,
+        "name": "allsdcard.zip",
+        "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.1/allsdcard.zip",
+        "size": 231177289,
+        "download_count": 8,
+        "content_type": "application/x-zip-compressed",
+        "created_at": "2026-12-21T15:50:24Z",
+        "updated_at": "2026-12-21T15:50:34Z",
+        "url": "https://api.github.com/repos/Nugget-Audio/nugget-y1/releases/assets/916607772"
+      },
+      {
+        "id": 916608384,
+        "name": "boot_nugget.img",
+        "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.1/boot_nugget.img",
+        "size": 6119424,
+        "download_count": 3,
+        "content_type": "image/img",
+        "created_at": "2026-12-21T15:50:34Z",
+        "updated_at": "2026-12-21T15:50:35Z",
+        "url": "https://api.github.com/repos/Nugget-Audio/nugget-y1/releases/assets/916608384"
+      },
+      {
+        "id": 916608468,
+        "name": "liby1-sdk.zip",
+        "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.1/liby1-sdk.zip",
+        "size": 833526,
+        "download_count": 3,
+        "content_type": "application/x-zip-compressed",
+        "created_at": "2026-12-21T15:50:35Z",
+        "updated_at": "2026-12-21T15:50:35Z",
+        "url": "https://api.github.com/repos/Nugget-Audio/nugget-y1/releases/assets/916608468"
+      },
+      {
+        "id": 916608499,
+        "name": "logo.bin",
+        "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.1/logo.bin",
+        "size": 98733,
+        "download_count": 2,
+        "content_type": "application/octet-stream",
+        "created_at": "2026-12-21T15:50:35Z",
+        "updated_at": "2026-12-21T15:50:36Z",
+        "url": "https://api.github.com/repos/Nugget-Audio/nugget-y1/releases/assets/916608499"
+      },
+      {
+        "id": 916608532,
+        "name": "meui_pkg.zip",
+        "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.1/meui_pkg.zip",
+        "size": 27452536,
+        "download_count": 7,
+        "content_type": "application/x-zip-compressed",
+        "created_at": "2026-12-21T15:50:36Z",
+        "updated_at": "2026-12-21T15:50:38Z",
+        "url": "https://api.github.com/repos/Nugget-Audio/nugget-y1/releases/assets/916608532"
+      },
+      {
+        "id": 916608643,
+        "name": "nugget_system.zip",
+        "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.1/nugget_system.zip",
+        "size": 198369477,
+        "download_count": 7,
+        "content_type": "application/x-zip-compressed",
+        "created_at": "2026-12-21T15:50:38Z",
+        "updated_at": "2026-12-21T15:50:45Z",
+        "url": "https://api.github.com/repos/Nugget-Audio/nugget-y1/releases/assets/916608643"
+      },
+      {
+        "id": 916607612,
+        "name": "rom.zip",
+        "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.1/rom.zip",
+        "size": 6173107,
+        "download_count": 19,
+        "content_type": "application/x-zip-compressed",
+        "created_at": "2026-12-21T15:50:22Z",
+        "updated_at": "2026-12-21T15:50:24Z",
+        "url": "https://api.github.com/repos/Nugget-Audio/nugget-y1/releases/assets/916607612"
+      }
+    ],
+    "mirror_downloads": 11,
+    "downloads": 55,
+    "download_breakdown": {
+      "tag": "2.2.1",
+      "mirrors": "y1-community/nugget-y1-mirror",
+      "firmware": [
+        {
+          "name": "allsdcard.zip",
+          "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.1/allsdcard.zip",
+          "downloads": 9,
+          "mirror_downloads": 1
+        },
+        {
+          "name": "liby1-sdk.zip",
+          "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.1/liby1-sdk.zip",
+          "downloads": 4,
+          "mirror_downloads": 1
+        },
+        {
+          "name": "meui_pkg.zip",
+          "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.1/meui_pkg.zip",
+          "downloads": 8,
+          "mirror_downloads": 1
+        },
+        {
+          "name": "nugget_system.zip",
+          "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.1/nugget_system.zip",
+          "downloads": 8,
+          "mirror_downloads": 1
+        },
+        {
+          "name": "rom.zip",
+          "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.1/rom.zip",
+          "downloads": 20,
+          "mirror_downloads": 1
+        }
+      ],
+      "portable": [
+        {
+          "platform": "windows",
+          "name": "rom-windows.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.2.1/rom-windows.zip",
+          "size": 195924553,
+          "downloads": 1
+        },
+        {
+          "platform": "windows-legacy",
+          "name": "rom-windows-legacy.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.2.1/rom-windows-legacy.zip",
+          "size": 81017643,
+          "downloads": 1
+        },
+        {
+          "platform": "linux",
+          "name": "rom-linux.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.2.1/rom-linux.zip",
+          "size": 307861837,
+          "downloads": 1
+        },
+        {
+          "platform": "linux-arm64",
+          "name": "rom-linux-arm64.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.2.1/rom-linux-arm64.zip",
+          "size": 132764907,
+          "downloads": 1
+        },
+        {
+          "platform": "linux-legacy",
+          "name": "rom-linux-legacy.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.2.1/rom-linux-legacy.zip",
+          "size": 79431970,
+          "downloads": 1
+        },
+        {
+          "platform": "macos",
+          "name": "rom-macos.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.2.1/rom-macos.zip",
+          "size": 115434649,
+          "downloads": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 491341412,
+    "tag_name": "2.2",
+    "name": "2.2",
+    "body": "_\ud83c\uddfa\ud83c\uddf8 EN_\r\n# [Welcome to Nugget/Rockbox (240p)!](https://nugget-audio.github.io/y1/) \r\nVer 2.2\r\n\r\n> \u26a0\ufe0f **Report issues at https://github.com/nugget-audio/nugget-y1/issues**\r\n\r\n**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.1.9.1...2.2\r\n\r\n1. Add the new products. MyLunch, Pear.\r\n2. Separation of the software. Each software now has the own repo.\r\n\r\n## \u2b07\ufe0f Download software\r\n- [Rockbox](https://github.com/Nugget-Audio/rockbox/releases/tag/2.2)\r\n- [MyLunch](https://github.com/Nugget-Audio/mylunch/releases/tag/1.0)\r\n- [Pear](https://github.com/Nugget-Audio/pear/releases/tag/1.0)\r\n- MeUI: It is in this release.\r\n\r\n---\r\n\r\n_\ud83c\uddf0\ud83c\uddf7 KR_\r\n# [Nugget/Rockbox(240p)\uc5d0 \uc624\uc2e0 \uac83\uc744 \ud658\uc601\ud569\ub2c8\ub2e4!](https://nugget-audio.github.io/y1/)\r\nVer 2.2\r\n\r\n> \u26a0\ufe0f **\ubb38\uc81c \ubc0f \uc624\ub958 \uc2e0\uace0: https://github.com/nugget-audio/nugget-y1/issues**\r\n\r\n**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.1.9.1...2.2\r\n\r\n1. \uc0c8\ub85c\uc6b4 \uc81c\ud488 \ucd94\uac00: MyLunch, Pear.\r\n2. \uc18c\ud504\ud2b8\uc6e8\uc5b4 \ubd84\ub9ac: \uc774\uc81c \uac01 \uc18c\ud504\ud2b8\uc6e8\uc5b4\uac00 \uac1c\ubcc4 \uc800\uc7a5\uc18c\ub97c \uc0ac\uc6a9\ud569\ub2c8\ub2e4.\r\n\r\n## \u2b07\ufe0f \uc18c\ud504\ud2b8\uc6e8\uc5b4 \ub2e4\uc6b4\ub85c\ub4dc\r\n- [Rockbox](https://github.com/Nugget-Audio/rockbox/releases/tag/2.2)\r\n- [MyLunch](https://github.com/Nugget-Audio/mylunch/releases/tag/1.0)\r\n- [Pear](https://github.com/Nugget-Audio/pear/releases/tag/1.0)\r\n- MeUI: \ud574\ub2f9 \ub9b4\ub9ac\uc2a4\uc5d0 \ud3ec\ud568\ub418\uc5b4 \uc788\uc2b5\ub2c8\ub2e4.",
+    "draft": false,
+    "prerelease": false,
+    "created_at": "2026-12-21T14:19:04Z",
+    "published_at": "2026-12-21T14:30:01Z",
+    "html_url": "https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.2",
+    "icon_url": "https://norocoral.github.io/y1/inupdater/icn.png",
+    "icon_dark_url": "",
+    "assets": [
+      {
+        "id": 916471016,
+        "name": "allsdcard.zip",
+        "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2/allsdcard.zip",
+        "size": 231177270,
+        "download_count": 5,
+        "content_type": "application/x-zip-compressed",
+        "created_at": "2026-12-21T15:18:41Z",
+        "updated_at": "2026-12-21T15:18:53Z",
+        "url": "https://api.github.com/repos/Nugget-Audio/nugget-y1/releases/assets/916471016"
+      },
+      {
+        "id": 916254458,
+        "name": "boot_nugget.img",
+        "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2/boot_nugget.img",
+        "size": 6119424,
+        "download_count": 2,
+        "content_type": "image/img",
+        "created_at": "2026-12-21T14:29:42Z",
+        "updated_at": "2026-12-21T14:29:43Z",
+        "url": "https://api.github.com/repos/Nugget-Audio/nugget-y1/releases/assets/916254458"
+      },
+      {
+        "id": 916254544,
+        "name": "liby1-sdk.zip",
+        "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2/liby1-sdk.zip",
+        "size": 833526,
+        "download_count": 2,
+        "content_type": "application/x-zip-compressed",
+        "created_at": "2026-12-21T14:29:43Z",
+        "updated_at": "2026-12-21T14:29:43Z",
+        "url": "https://api.github.com/repos/Nugget-Audio/nugget-y1/releases/assets/916254544"
+      },
+      {
+        "id": 916254870,
+        "name": "logo.bin",
+        "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2/logo.bin",
+        "size": 98733,
+        "download_count": 1,
+        "content_type": "application/octet-stream",
+        "created_at": "2026-12-21T14:29:47Z",
+        "updated_at": "2026-12-21T14:29:48Z",
+        "url": "https://api.github.com/repos/Nugget-Audio/nugget-y1/releases/assets/916254870"
+      },
+      {
+        "id": 916254584,
+        "name": "meui_pkg.zip",
+        "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2/meui_pkg.zip",
+        "size": 27452536,
+        "download_count": 8,
+        "content_type": "application/x-zip-compressed",
+        "created_at": "2026-12-21T14:29:43Z",
+        "updated_at": "2026-12-21T14:29:46Z",
+        "url": "https://api.github.com/repos/Nugget-Audio/nugget-y1/releases/assets/916254584"
+      },
+      {
+        "id": 916253519,
+        "name": "nugget_system.zip",
+        "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2/nugget_system.zip",
+        "size": 198369437,
+        "download_count": 7,
+        "content_type": "application/x-zip-compressed",
+        "created_at": "2026-12-21T14:29:29Z",
+        "updated_at": "2026-12-21T14:29:40Z",
+        "url": "https://api.github.com/repos/Nugget-Audio/nugget-y1/releases/assets/916253519"
+      },
+      {
+        "id": 916254334,
+        "name": "rom.zip",
+        "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2/rom.zip",
+        "size": 6171784,
+        "download_count": 13,
+        "content_type": "application/x-zip-compressed",
+        "created_at": "2026-12-21T14:29:40Z",
+        "updated_at": "2026-12-21T14:29:41Z",
+        "url": "https://api.github.com/repos/Nugget-Audio/nugget-y1/releases/assets/916254334"
+      },
+      {
+        "id": 916254413,
+        "name": "sha256sums.txt",
+        "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2/sha256sums.txt",
+        "size": 722,
+        "download_count": 7,
+        "content_type": "text/plain",
+        "created_at": "2026-12-21T14:29:41Z",
+        "updated_at": "2026-12-21T14:29:42Z",
+        "url": "https://api.github.com/repos/Nugget-Audio/nugget-y1/releases/assets/916254413"
+      }
+    ],
+    "mirror_downloads": 11,
+    "downloads": 46,
+    "download_breakdown": {
+      "tag": "2.2",
+      "mirrors": "y1-community/nugget-y1-mirror",
+      "firmware": [
+        {
+          "name": "allsdcard.zip",
+          "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2/allsdcard.zip",
+          "downloads": 6,
+          "mirror_downloads": 1
+        },
+        {
+          "name": "liby1-sdk.zip",
+          "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2/liby1-sdk.zip",
+          "downloads": 3,
+          "mirror_downloads": 1
+        },
+        {
+          "name": "meui_pkg.zip",
+          "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2/meui_pkg.zip",
+          "downloads": 9,
+          "mirror_downloads": 1
+        },
+        {
+          "name": "nugget_system.zip",
+          "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2/nugget_system.zip",
+          "downloads": 8,
+          "mirror_downloads": 1
+        },
+        {
+          "name": "rom.zip",
+          "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2/rom.zip",
+          "downloads": 14,
+          "mirror_downloads": 1
+        }
+      ],
+      "portable": [
+        {
+          "platform": "windows",
+          "name": "rom-windows.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.2/rom-windows.zip",
+          "size": 195923329,
+          "downloads": 1
+        },
+        {
+          "platform": "windows-legacy",
+          "name": "rom-windows-legacy.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.2/rom-windows-legacy.zip",
+          "size": 81016411,
+          "downloads": 1
+        },
+        {
+          "platform": "linux",
+          "name": "rom-linux.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.2/rom-linux.zip",
+          "size": 307860613,
+          "downloads": 1
+        },
+        {
+          "platform": "linux-arm64",
+          "name": "rom-linux-arm64.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.2/rom-linux-arm64.zip",
+          "size": 132763683,
+          "downloads": 1
+        },
+        {
+          "platform": "linux-legacy",
+          "name": "rom-linux-legacy.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.2/rom-linux-legacy.zip",
+          "size": 79430740,
+          "downloads": 1
+        },
+        {
+          "platform": "macos",
+          "name": "rom-macos.zip",
+          "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.2/rom-macos.zip",
+          "size": 115433424,
+          "downloads": 1
+        }
+      ]
+    }
+  },
+  {
     "id": 490259999,
     "tag_name": "2.1.9.1",
     "name": "2.1.9.1",
@@ -17,7 +545,7 @@
         "name": "allsdcard.zip",
         "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9.1/allsdcard.zip",
         "size": 230919546,
-        "download_count": 90,
+        "download_count": 114,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-12-20T17:51:04Z",
         "updated_at": "2026-12-20T17:51:13Z",
@@ -61,7 +589,7 @@
         "name": "meui_pkg.zip",
         "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9.1/meui_pkg.zip",
         "size": 27393255,
-        "download_count": 6,
+        "download_count": 9,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-12-20T17:50:51Z",
         "updated_at": "2026-12-20T17:50:53Z",
@@ -72,7 +600,7 @@
         "name": "nugget_system.zip",
         "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9.1/nugget_system.zip",
         "size": 198171064,
-        "download_count": 6,
+        "download_count": 8,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-12-20T17:50:53Z",
         "updated_at": "2026-12-20T17:51:01Z",
@@ -83,7 +611,7 @@
         "name": "rockbox_pkg.zip",
         "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9.1/rockbox_pkg.zip",
         "size": 5355271,
-        "download_count": 10,
+        "download_count": 11,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-12-20T17:51:01Z",
         "updated_at": "2026-12-20T17:51:02Z",
@@ -94,7 +622,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9.1/rom.zip",
         "size": 6172124,
-        "download_count": 124,
+        "download_count": 150,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-12-20T17:51:02Z",
         "updated_at": "2026-12-20T17:51:03Z",
@@ -105,7 +633,7 @@
         "name": "sha256sums.txt",
         "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9.1/sha256sums.txt",
         "size": 561,
-        "download_count": 7,
+        "download_count": 9,
         "content_type": "text/plain",
         "created_at": "2026-12-20T17:51:03Z",
         "updated_at": "2026-12-20T17:51:04Z",
@@ -113,7 +641,7 @@
       }
     ],
     "mirror_downloads": 13,
-    "downloads": 252,
+    "downloads": 308,
     "download_breakdown": {
       "tag": "2.1.9.1",
       "mirrors": "y1-community/nugget-y1-mirror",
@@ -121,7 +649,7 @@
         {
           "name": "allsdcard.zip",
           "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9.1/allsdcard.zip",
-          "downloads": 91,
+          "downloads": 115,
           "mirror_downloads": 1
         },
         {
@@ -133,25 +661,25 @@
         {
           "name": "meui_pkg.zip",
           "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9.1/meui_pkg.zip",
-          "downloads": 7,
+          "downloads": 10,
           "mirror_downloads": 1
         },
         {
           "name": "nugget_system.zip",
           "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9.1/nugget_system.zip",
-          "downloads": 7,
+          "downloads": 9,
           "mirror_downloads": 1
         },
         {
           "name": "rockbox_pkg.zip",
           "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9.1/rockbox_pkg.zip",
-          "downloads": 11,
+          "downloads": 12,
           "mirror_downloads": 1
         },
         {
           "name": "rom.zip",
           "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9.1/rom.zip",
-          "downloads": 125,
+          "downloads": 151,
           "mirror_downloads": 1
         }
       ],
@@ -296,7 +824,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9/rom.zip",
         "size": 6171932,
-        "download_count": 43,
+        "download_count": 45,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-12-20T12:15:53Z",
         "updated_at": "2026-12-20T12:15:54Z",
@@ -315,7 +843,7 @@
       }
     ],
     "mirror_downloads": 13,
-    "downloads": 112,
+    "downloads": 114,
     "download_breakdown": {
       "tag": "2.1.9",
       "mirrors": "y1-community/nugget-y1-mirror",
@@ -353,7 +881,7 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9/rom.zip",
-          "downloads": 44,
+          "downloads": 46,
           "mirror_downloads": 1
         }
       ],
@@ -454,7 +982,7 @@
         "name": "rockbox_sdcard.zip",
         "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.6/rockbox_sdcard.zip",
         "size": 231267256,
-        "download_count": 21,
+        "download_count": 22,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-12-19T15:42:50Z",
         "updated_at": "2026-12-19T15:43:00Z",
@@ -476,7 +1004,7 @@
         "name": "sha256sums.txt",
         "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.6/sha256sums.txt",
         "size": 321,
-        "download_count": 12,
+        "download_count": 13,
         "content_type": "text/plain",
         "created_at": "2026-12-19T15:43:01Z",
         "updated_at": "2026-12-19T15:43:01Z",
@@ -484,7 +1012,7 @@
       }
     ],
     "mirror_downloads": 30,
-    "downloads": 194,
+    "downloads": 195,
     "download_breakdown": {
       "tag": "2.1.8.6",
       "mirrors": "y1-community/nugget-y1-mirror",
@@ -498,7 +1026,7 @@
         {
           "name": "rockbox_sdcard.zip",
           "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.6/rockbox_sdcard.zip",
-          "downloads": 23,
+          "downloads": 24,
           "mirror_downloads": 2
         },
         {
@@ -605,7 +1133,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.5.2/rom.zip",
         "size": 6170527,
-        "download_count": 228,
+        "download_count": 229,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-12-15T16:49:57Z",
         "updated_at": "2026-12-15T16:49:59Z",
@@ -613,7 +1141,7 @@
       }
     ],
     "mirror_downloads": 20,
-    "downloads": 255,
+    "downloads": 256,
     "download_breakdown": {
       "tag": "2.1.8.5.2",
       "mirrors": "y1-community/nugget-y1-mirror",
@@ -628,7 +1156,7 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.5.2/rom.zip",
-          "downloads": 230,
+          "downloads": 231,
           "mirror_downloads": 2
         }
       ],
@@ -1641,7 +2169,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8/rom.zip",
         "size": 6214264,
-        "download_count": 223,
+        "download_count": 225,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-12-06T09:25:06Z",
         "updated_at": "2026-12-06T09:25:07Z",
@@ -1660,7 +2188,7 @@
       }
     ],
     "mirror_downloads": 24,
-    "downloads": 253,
+    "downloads": 255,
     "download_breakdown": {
       "tag": "2.1.8",
       "mirrors": "y1-community/nugget-y1-mirror",
@@ -1675,7 +2203,7 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8/rom.zip",
-          "downloads": 227,
+          "downloads": 229,
           "mirror_downloads": 4
         }
       ],
@@ -2761,8 +3289,8 @@
         "url": "https://api.github.com/repos/Nugget-Audio/nugget-y1/releases/assets/776935398"
       }
     ],
-    "mirror_downloads": 28,
-    "downloads": 108,
+    "mirror_downloads": 29,
+    "downloads": 109,
     "download_breakdown": {
       "tag": "2.1.3",
       "mirrors": "y1-community/nugget-y1-mirror",
@@ -2794,7 +3322,7 @@
           "name": "rom-windows-legacy.zip",
           "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.3/rom-windows-legacy.zip",
           "size": 80829596,
-          "downloads": 3
+          "downloads": 4
         },
         {
           "platform": "linux",
@@ -2980,7 +3508,7 @@
         "name": "liby1-sdk.zip",
         "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.1/liby1-sdk.zip",
         "size": 99696,
-        "download_count": 115,
+        "download_count": 117,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-11-19T18:27:53Z",
         "updated_at": "2026-11-19T18:27:54Z",
@@ -2999,7 +3527,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 115,
+    "downloads": 117,
     "download_breakdown": {
       "tag": "2.1.1",
       "mirrors": "",
@@ -3007,7 +3535,7 @@
         {
           "name": "liby1-sdk.zip",
           "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.1/liby1-sdk.zip",
-          "downloads": 115
+          "downloads": 117
         }
       ],
       "portable": []
@@ -3042,7 +3570,7 @@
         "name": "liby1-sdk.zip",
         "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1/liby1-sdk.zip",
         "size": 99696,
-        "download_count": 113,
+        "download_count": 115,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-11-18T21:31:54Z",
         "updated_at": "2026-11-18T21:31:55Z",
@@ -3061,7 +3589,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 113,
+    "downloads": 115,
     "download_breakdown": {
       "tag": "2.1",
       "mirrors": "",
@@ -3069,7 +3597,7 @@
         {
           "name": "liby1-sdk.zip",
           "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1/liby1-sdk.zip",
-          "downloads": 113
+          "downloads": 115
         }
       ],
       "portable": []
