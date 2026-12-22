@@ -1,5 +1,262 @@
 [
   {
+    "id": 491951646,
+    "tag_name": "20261221-beta",
+    "name": "Classy 20261221 (beta)",
+    "body": "> [!WARNING]\n> **This is a beta.** It may have bugs that are not in the stable release. Players get it in **Settings \u2192 About \u2192 Update Channel \u2192 Beta** (older releases: **Settings \u2192 General \u2192 System Update \u2192 Update Channel \u2192 Beta**).\n\n### Classy Release\n\nAutomated build with full support for **Innioasis Y1** (Type A & Type B) and **Innioasis Y2**.\n\n#### \ud83d\udce6 Release Assets\n\n| File | Target Device | Notes |\n| :--- | :--- | :--- |\n| **`Classy-20261221-beta.apk`** | **Innioasis Y2** (Android 4.4) | Standalone launcher APK (sideload or install) |\n| **`Classy-20261221-beta-y1.apk`** | **Innioasis Y1** (Android 4.2) | Standalone launcher APK (sideload or install) |\n| **`update.json`** / **`update-y1.json`** | Y2 / Y1 | OTA update metadata for in-app updater |\n| **`rom_y2.zip`** | **Innioasis Y2** (MT6582) | Complete flashable ROM with dual-storage, watchdog & clickwheel keylayout |\n| **`rom_y1_type_a.zip`** | **Innioasis Y1** (Type A) | Flashable ROM for Y1 players with original firmware **2.0.0 or higher** |\n| **`rom_y1_type_b.zip`** | **Innioasis Y1** (Type B) | Flashable ROM for Y1 players with original firmware **below 2.0.0** |\n| **`SHA256SUMS.txt`** | All Files | SHA-256 integrity checksums |\n\n#### \u26a1 Flashing Instructions (SP Flash Tool)\n1. Extract the corresponding zip file for your device.\n2. Launch `flash_tool.exe` (or Linux `flash_tool`).\n3. Load the scatter file (`MT6582_Android_scatter.txt` for Y2, `MT6572_Android_scatter.txt` for Y1).\n4. Select **Firmware Upgrade** or **Download Only**.\n5. Power off the device completely, click **Download**, and connect the USB cable.\n\n---\n\n\n## What's Changed\n* feat(voice): search in any language, for albums and more, with selectable speech models by @JonaszPotoniec in https://github.com/ClassyPlayer/Classy/pull/242\n* fix(audiobooks): keep the chapter of a book that shares its folder with other books by @JonaszPotoniec in https://github.com/ClassyPlayer/Classy/pull/251\n* feat(power): add Screenshot action to the Power menu by @JonaszPotoniec in https://github.com/ClassyPlayer/Classy/pull/254\n* feat(voice): read Korean, Ukrainian and Russian names as they are said by @JonaszPotoniec in https://github.com/ClassyPlayer/Classy/pull/252\n* feat(voice): find names in Chinese characters with dictionaries for Japanese and Chinese by @JonaszPotoniec in https://github.com/ClassyPlayer/Classy/pull/253\n* chore(games): switch to litewheel 20261218 and add weekly update workflow by @JonaszPotoniec in https://github.com/ClassyPlayer/Classy/pull/256\n\n\n**Full Changelog**: https://github.com/ClassyPlayer/Classy/compare/20261215-beta.2...20261221-beta",
+    "draft": false,
+    "prerelease": true,
+    "created_at": "2026-12-21T12:53:24Z",
+    "published_at": "2026-12-21T22:29:35Z",
+    "html_url": "https://github.com/ClassyPlayer/Classy/releases/tag/20261221-beta",
+    "icon_url": "https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png",
+    "icon_dark_url": "",
+    "assets": [
+      {
+        "id": 918217587,
+        "name": "Classy-20261221-beta-y1.apk",
+        "browser_download_url": "https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/Classy-20261221-beta-y1.apk",
+        "size": 33839233,
+        "download_count": 4,
+        "content_type": "application/vnd.android.package-archive",
+        "created_at": "2026-12-21T22:29:36Z",
+        "updated_at": "2026-12-21T22:29:38Z",
+        "url": "https://api.github.com/repos/ClassyPlayer/Classy/releases/assets/918217587"
+      },
+      {
+        "id": 918217583,
+        "name": "Classy-20261221-beta.apk",
+        "browser_download_url": "https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/Classy-20261221-beta.apk",
+        "size": 33825856,
+        "download_count": 4,
+        "content_type": "application/vnd.android.package-archive",
+        "created_at": "2026-12-21T22:29:36Z",
+        "updated_at": "2026-12-21T22:29:42Z",
+        "url": "https://api.github.com/repos/ClassyPlayer/Classy/releases/assets/918217583"
+      },
+      {
+        "id": 918217585,
+        "name": "rom_y1_type_a.zip",
+        "browser_download_url": "https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/rom_y1_type_a.zip",
+        "size": 463889710,
+        "download_count": 3,
+        "content_type": "application/zip",
+        "created_at": "2026-12-21T22:29:36Z",
+        "updated_at": "2026-12-21T22:29:50Z",
+        "url": "https://api.github.com/repos/ClassyPlayer/Classy/releases/assets/918217585"
+      },
+      {
+        "id": 918217588,
+        "name": "rom_y1_type_b.zip",
+        "browser_download_url": "https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/rom_y1_type_b.zip",
+        "size": 454331121,
+        "download_count": 3,
+        "content_type": "application/zip",
+        "created_at": "2026-12-21T22:29:36Z",
+        "updated_at": "2026-12-21T22:29:51Z",
+        "url": "https://api.github.com/repos/ClassyPlayer/Classy/releases/assets/918217588"
+      },
+      {
+        "id": 918217582,
+        "name": "rom_y2.zip",
+        "browser_download_url": "https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/rom_y2.zip",
+        "size": 487322915,
+        "download_count": 11,
+        "content_type": "application/zip",
+        "created_at": "2026-12-21T22:29:36Z",
+        "updated_at": "2026-12-21T22:29:54Z",
+        "url": "https://api.github.com/repos/ClassyPlayer/Classy/releases/assets/918217582"
+      },
+      {
+        "id": 918217586,
+        "name": "SHA256SUMS.txt",
+        "browser_download_url": "https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/SHA256SUMS.txt",
+        "size": 430,
+        "download_count": 3,
+        "content_type": "text/plain",
+        "created_at": "2026-12-21T22:29:36Z",
+        "updated_at": "2026-12-21T22:29:37Z",
+        "url": "https://api.github.com/repos/ClassyPlayer/Classy/releases/assets/918217586"
+      },
+      {
+        "id": 918217581,
+        "name": "update-y1.json",
+        "browser_download_url": "https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/update-y1.json",
+        "size": 357,
+        "download_count": 4,
+        "content_type": "application/json",
+        "created_at": "2026-12-21T22:29:36Z",
+        "updated_at": "2026-12-21T22:29:37Z",
+        "url": "https://api.github.com/repos/ClassyPlayer/Classy/releases/assets/918217581"
+      },
+      {
+        "id": 918217589,
+        "name": "update.json",
+        "browser_download_url": "https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/update.json",
+        "size": 348,
+        "download_count": 3,
+        "content_type": "application/json",
+        "created_at": "2026-12-21T22:29:36Z",
+        "updated_at": "2026-12-21T22:29:37Z",
+        "url": "https://api.github.com/repos/ClassyPlayer/Classy/releases/assets/918217589"
+      }
+    ],
+    "mirror_downloads": 21,
+    "downloads": 38,
+    "download_breakdown": {
+      "tag": "20261221-beta",
+      "mirrors": "y1-community/classy-mirror",
+      "firmware": [
+        {
+          "name": "rom_y1_type_a.zip",
+          "url": "https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/rom_y1_type_a.zip",
+          "downloads": 4,
+          "mirror_downloads": 1
+        },
+        {
+          "name": "rom_y1_type_b.zip",
+          "url": "https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/rom_y1_type_b.zip",
+          "downloads": 4,
+          "mirror_downloads": 1
+        },
+        {
+          "name": "rom_y2.zip",
+          "url": "https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/rom_y2.zip",
+          "downloads": 12,
+          "mirror_downloads": 1
+        }
+      ],
+      "portable": [
+        {
+          "platform": "windows",
+          "name": "rom_y1_type_a-windows.zip",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261221-beta/rom_y1_type_a-windows.zip",
+          "size": 652972094,
+          "downloads": 1
+        },
+        {
+          "platform": "windows-legacy",
+          "name": "rom_y1_type_a-windows-legacy.zip",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261221-beta/rom_y1_type_a-windows-legacy.zip",
+          "size": 538065120,
+          "downloads": 1
+        },
+        {
+          "platform": "linux",
+          "name": "rom_y1_type_a-linux.zip",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261221-beta/rom_y1_type_a-linux.zip",
+          "size": 764909332,
+          "downloads": 1
+        },
+        {
+          "platform": "linux-arm64",
+          "name": "rom_y1_type_a-linux-arm64.zip",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261221-beta/rom_y1_type_a-linux-arm64.zip",
+          "size": 589812402,
+          "downloads": 1
+        },
+        {
+          "platform": "linux-legacy",
+          "name": "rom_y1_type_a-linux-legacy.zip",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261221-beta/rom_y1_type_a-linux-legacy.zip",
+          "size": 536479401,
+          "downloads": 1
+        },
+        {
+          "platform": "macos",
+          "name": "rom_y1_type_a-macos.zip",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261221-beta/rom_y1_type_a-macos.zip",
+          "size": 572481965,
+          "downloads": 1
+        },
+        {
+          "platform": "windows",
+          "name": "rom_y1_type_b-windows.zip",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261221-beta/rom_y1_type_b-windows.zip",
+          "size": 643574219,
+          "downloads": 1
+        },
+        {
+          "platform": "windows-legacy",
+          "name": "rom_y1_type_b-windows-legacy.zip",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261221-beta/rom_y1_type_b-windows-legacy.zip",
+          "size": 528667245,
+          "downloads": 1
+        },
+        {
+          "platform": "linux",
+          "name": "rom_y1_type_b-linux.zip",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261221-beta/rom_y1_type_b-linux.zip",
+          "size": 755511457,
+          "downloads": 1
+        },
+        {
+          "platform": "linux-arm64",
+          "name": "rom_y1_type_b-linux-arm64.zip",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261221-beta/rom_y1_type_b-linux-arm64.zip",
+          "size": 580414527,
+          "downloads": 1
+        },
+        {
+          "platform": "linux-legacy",
+          "name": "rom_y1_type_b-linux-legacy.zip",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261221-beta/rom_y1_type_b-linux-legacy.zip",
+          "size": 527081528,
+          "downloads": 1
+        },
+        {
+          "platform": "macos",
+          "name": "rom_y1_type_b-macos.zip",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261221-beta/rom_y1_type_b-macos.zip",
+          "size": 563084091,
+          "downloads": 1
+        },
+        {
+          "platform": "windows",
+          "name": "rom_y2-windows.zip",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261221-beta/rom_y2-windows.zip",
+          "size": 615071538,
+          "downloads": 1
+        },
+        {
+          "platform": "windows-legacy",
+          "name": "rom_y2-windows-legacy.zip",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261221-beta/rom_y2-windows-legacy.zip",
+          "size": 500164542,
+          "downloads": 1
+        },
+        {
+          "platform": "linux",
+          "name": "rom_y2-linux.zip",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261221-beta/rom_y2-linux.zip",
+          "size": 736517056,
+          "downloads": 1
+        },
+        {
+          "platform": "linux-arm64",
+          "name": "rom_y2-linux-arm64.zip",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261221-beta/rom_y2-linux-arm64.zip",
+          "size": 561420126,
+          "downloads": 1
+        },
+        {
+          "platform": "linux-legacy",
+          "name": "rom_y2-linux-legacy.zip",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261221-beta/rom_y2-linux-legacy.zip",
+          "size": 498578823,
+          "downloads": 1
+        },
+        {
+          "platform": "macos",
+          "name": "rom_y2-macos.zip",
+          "url": "https://github.com/y1-community/classy-mirror/releases/download/20261221-beta/rom_y2-macos.zip",
+          "size": 536385031,
+          "downloads": 1
+        }
+      ]
+    }
+  },
+  {
     "id": 483894846,
     "tag_name": "20261215-beta.2",
     "name": "Classy 20261215 (beta 2)",
@@ -39,7 +296,7 @@
         "name": "rom_y1_type_a.zip",
         "browser_download_url": "https://github.com/ClassyPlayer/Classy/releases/download/20261215-beta.2/rom_y1_type_a.zip",
         "size": 464038357,
-        "download_count": 82,
+        "download_count": 83,
         "content_type": "application/zip",
         "created_at": "2026-12-15T21:14:20Z",
         "updated_at": "2026-12-15T21:14:35Z",
@@ -61,7 +318,7 @@
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/ClassyPlayer/Classy/releases/download/20261215-beta.2/rom_y2.zip",
         "size": 487297125,
-        "download_count": 100,
+        "download_count": 103,
         "content_type": "application/zip",
         "created_at": "2026-12-15T21:14:20Z",
         "updated_at": "2026-12-15T21:14:48Z",
@@ -72,7 +329,7 @@
         "name": "SHA256SUMS.txt",
         "browser_download_url": "https://github.com/ClassyPlayer/Classy/releases/download/20261215-beta.2/SHA256SUMS.txt",
         "size": 434,
-        "download_count": 9,
+        "download_count": 10,
         "content_type": "text/plain",
         "created_at": "2026-12-15T21:14:20Z",
         "updated_at": "2026-12-15T21:14:20Z",
@@ -94,15 +351,15 @@
         "name": "update.json",
         "browser_download_url": "https://github.com/ClassyPlayer/Classy/releases/download/20261215-beta.2/update.json",
         "size": 360,
-        "download_count": 40,
+        "download_count": 41,
         "content_type": "application/json",
         "created_at": "2026-12-15T21:14:20Z",
         "updated_at": "2026-12-15T21:14:20Z",
         "url": "https://api.github.com/repos/ClassyPlayer/Classy/releases/assets/887174850"
       }
     ],
-    "mirror_downloads": 22,
-    "downloads": 210,
+    "mirror_downloads": 23,
+    "downloads": 215,
     "download_breakdown": {
       "tag": "20261215-beta.2",
       "mirrors": "y1-community/classy-mirror",
@@ -110,7 +367,7 @@
         {
           "name": "rom_y1_type_a.zip",
           "url": "https://github.com/ClassyPlayer/Classy/releases/download/20261215-beta.2/rom_y1_type_a.zip",
-          "downloads": 83,
+          "downloads": 84,
           "mirror_downloads": 1
         },
         {
@@ -122,7 +379,7 @@
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/ClassyPlayer/Classy/releases/download/20261215-beta.2/rom_y2.zip",
-          "downloads": 101,
+          "downloads": 104,
           "mirror_downloads": 1
         }
       ],
@@ -216,7 +473,7 @@
           "name": "rom_y2-windows.zip",
           "url": "https://github.com/y1-community/classy-mirror/releases/download/20261215-beta.2/rom_y2-windows.zip",
           "size": 615023171,
-          "downloads": 1
+          "downloads": 2
         },
         {
           "platform": "windows-legacy",
@@ -3743,7 +4000,7 @@
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/ClassyPlayer/Classy/releases/download/20261117/rom_y2.zip",
         "size": 483284092,
-        "download_count": 232,
+        "download_count": 235,
         "content_type": "application/zip",
         "created_at": "2026-11-17T19:16:55Z",
         "updated_at": "2026-11-17T19:17:14Z",
@@ -3773,7 +4030,7 @@
       }
     ],
     "mirror_downloads": 50,
-    "downloads": 282,
+    "downloads": 285,
     "download_breakdown": {
       "tag": "20261117",
       "mirrors": "y1-community/classy-mirror",
@@ -3781,7 +4038,7 @@
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/ClassyPlayer/Classy/releases/download/20261117/rom_y2.zip",
-          "downloads": 236,
+          "downloads": 239,
           "mirror_downloads": 4
         }
       ],
