@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>USB/IP link between the vPod, this computer and the Mac - Innioasis Updater</title>
+  <meta name="description" content="USB/IP link between the vPod, this computer and the Mac The vPod presents the iPod over a real USB cable. USB/IP carries that same device over TCP so a second computer ca">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-usb-ip-link.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="USB/IP link between the vPod, this computer and the Mac - Innioasis Updater">
+  <meta property="og:description" content="USB/IP link between the vPod, this computer and the Mac The vPod presents the iPod over a real USB cable. USB/IP carries that same device over TCP so a second computer ca">
+  <meta property="og:url" content="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-usb-ip-link.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="USB/IP link between the vPod, this computer and the Mac - Innioasis Updater">
+  <meta name="twitter:description" content="USB/IP link between the vPod, this computer and the Mac The vPod presents the iPod over a real USB cable. USB/IP carries that same device over TCP so a second computer ca">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-usb-ip-link.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-usb-ip-link.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · RepriseOS (for devs) · Y2</p><h1>USB/IP link between the vPod, this computer and the Mac</h1><p class="lumen-lead">Community firmware package for the Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=repriseos-for-devs-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="usbip-link-between-the-vpod-this-computer-and-the-mac">USB/IP link between the vPod, this computer and the Mac</h1>
+<p>The vPod presents the iPod over a real USB cable. USB/IP carries that same device over TCP so a second computer can import it without a cable, which is how a Mac can mount and initialise the vPod while the player sits next to another machine.</p>
+<p>This is a runbook, not a claim that the link is up. State on 2026-12-11 22:45:</p>
+<table><thead><tr><th>Piece</th><th>State</th></tr></thead><tbody><tr><td>Player kernel</td><td>6.18.56-y2linux-1.0.0-beta.9.3.53. USB/IP is disabled in its shipped config and the OTA removed the 9.3.42 modules, so the player had no USB/IP after the upgrade</td></tr><tr><td>Player modules</td><td>rebuilt 2026-12-11 from the 9.3.53 release config with <code>USBIP_CORE</code>, <code>USBIP_VUDC</code>, <code>USBIP_HOST</code> and now <code>USBIP_VHCI_HCD</code> (the client side); <code>build-modules.sh</code> copies <code>vhci-hcd.ko</code> too</td></tr><tr><td>Player userspace</td><td>static <code>usbip</code> and <code>usbipd</code> from <code>firmware/.cache/usbip-build/out</code>, now shipped by <code>install-vpod.py</code> with <code>/etc/init.d/S91usbip</code></td></tr><tr><td>Mac (<code>192.168.1.174</code>)</td><td><code>usbipd-mac</code> installed with Homebrew (<code>beriberikix/usbipd-mac</code> tap); daemon listens on TCP 3240 in userspace IOKit mode. It can share only devices macOS has not bound a driver to</td></tr><tr><td>Real iPod on the Mac</td><td><strong>cannot be shared</strong>: macOS owns it (<code>IOUSBMassStorageInterfaceNub</code>). <code>usbipd bind</code> refuses it, and unmount/eject does not release it; releasing needs an Apple DriverKit entitlement. A device in DFU or vendor-specific mode is shareable</td></tr></tbody></table>
+<p>Historical state on 2026-12-05 05:00 (the player is offline at the time of writing; see the last row):</p>
+<table><thead><tr><th>Piece</th><th>State</th></tr></thead><tbody><tr><td>Physical port on this computer</td><td><strong>working</strong>: <code>05ac:1209</code>, iSerial <code>000A2709203608FA</code>, <code>96.5G</code> disk with <code>[mac]</code> APM, iProduct <code>iPod</code></td></tr><tr><td>This host&#x27;s kernel modules</td><td><strong>loaded on demand in a container</strong>: the <code>usbip</code> client image (<code>vpod-usbip-client:1</code>) has the tools and runs privileged, so nothing needs root on the desktop itself</td></tr><tr><td>This host&#x27;s <code>usbip</code> tool</td><td><strong>installed</strong> at <code>/usr/bin/usbip</code> and <code>/usr/bin/usbipd</code>, and also inside the client image; the matrix never installs per tick</td></tr><tr><td>Mac <code>ryans-air</code> (<code>192.168.1.217</code>)</td><td>SSH answers; macOS has no native USB/IP client, so it can only relay TCP</td></tr><tr><td>Player exporting its own emulated USB</td><td><strong>dead end in this userspace</strong>: <code>usbip-core</code>, <code>usbip-host</code>, <code>usbip-vudc</code> and <code>vhci-hcd</code> are all built for 9.3.42 and loaded, but this usbip 2.0 build has no vUDC serving code (<code>usbip list -l --device</code> lists nothing; <code>usbip bind -b usbip-vudc.0</code> answers &quot;device with the specified bus ID does not exist&quot;). The working bulk path is a <code>dummy_hcd</code> gadget exported from Linux and attached by the player: <code>tools/usb-matrix --gadget</code></td></tr><tr><td>Player today</td><td><strong>reachable on Wi-Fi at <code>192.168.1.229</code></strong> (<code>ssh y2wifi</code>, 2026-12-07). The USB/IP userspace daemon is still missing on the player; the working bulk path remains the <code>dummy_hcd</code> gadget exported from Linux</td></tr></tbody></table>
+<h3 id="staged-2026-12-05">Staged 2026-12-05</h3>
+<p>The player-side kernel modules were built from the running release&#x27;s configuration and the pinned ARM toolchain:</p>
+<pre><code class="language-sh">firmware/poc/kmod/kernel/build-modules.sh \
+  firmware/.cache/rel/Y2Linux-1.0.0-beta.9.3.42-first-install \
+  /tmp/empty-patches /var/tmp/kmod-build</code></pre>
+<p><code>/var/tmp</code> is deliberate: the kernel&#x27;s top Makefile refuses a source path that contains spaces, and this workspace&#x27;s path has them. The output carries <code>vermagic 6.18.56-y2linux-1.0.0-beta.9.3.42 SMP ARMv7</code>; <code>usbip-core.ko</code> is SHA-256 <code>0253282108ca9f28f27a8f3c7b6204364643fc79fa36bf73cb4fc7a64af11624</code> and <code>usbip-vudc.ko</code> is <code>48069a470900e44b5077d7ca8dfc709040484e6e36d538ddb465dcd3d986a53b</code>. They are staged in <code>firmware/.cache/kmod/</code> with <code>SHA256SUMS.usbip</code> and on the player in <code>/data/podium/kmod/</code>.</p>
+<p>Loading them with <code>insmod</code> adds <code>usbip-vudc.0</code> beside <code>musb-hdrc.4.auto</code> in <code>/sys/class/udc</code>; the guest bridge still binds the real controller, so the live Mac session is untouched. The kernel has no module unloading, so a load lasts until the next reboot.</p>
+<p>The player now runs the userspace too. <code>firmware/poc/kmod/usbip/build-usbip.sh</code> builds <code>usbip</code> and <code>usbipd</code> with the pinned ARM toolchain against libudev-zero (the sysfs-only libudev API, pinned by digest and fetched, never committed), so both binaries are static and need nothing from the image&#x27;s library set. <code>firmware/poc/usbip/usbip-export.sh</code> then creates a file-backed mass-storage gadget on <code>usbip-vudc.0</code> and starts <code>usbipd --device</code>, which listens on TCP 3240.</p>
+<p><strong>Correction (2026-12-05):</strong> the following two properties are read from the vUDC design, which this usbip build cannot serve at all; they are kept only as a record of why that path was abandoned.</p>
+<ul><li><code>usbip list -r &lt;player&gt;</code> answers <code>no exportable devices</code> even when everything<p>is correct. A vudc device only appears on a bus once a client attaches, so the client names the device instead: <code>usbip attach -r &lt;player&gt; -d usbip-vudc.0</code>.</p></li><li>the attach side writes <code>/sys/.../vhci_hcd.*/attach</code>, which is <code>root</code> only, so<p>attaching is the one step that needs privilege on the test host. The Mac has no native USB/IP client at all.</p></li></ul>
+<p><code>tools/test-all</code> reports these separately and now finds the player&#x27;s kernel support and its daemon present.</p>
+<p><code>tools/test-all</code> probes these four prerequisites on every full run and prints a <code>usb-ip:</code> verdict with one <code>[ok]</code> or <code>[missing]</code> line per item; the same object is written to <code>report.json</code> as <code>usb_ip</code>. A missing prerequisite is reported, never treated as a test failure. The Mac item is attempted only when <code>Y2_MAC_USER</code> (and optionally <code>Y2_MAC_KEY</code>) names a credential; the probe does not guess a login from the local account. When this table and a run disagree, the run is the observation.</p>
+<h2 id="export-the-physical-port-linux-host">Export the physical port (Linux host)</h2>
+<p><code>usbip bind</code> detaches the device from its normal driver; everything that had it open loses it. Do this on the machine the cable is plugged into.</p>
+<pre><code class="language-sh">sudo pacman -S usbip                     # Arch/CachyOS; other distros: usbip package
+sudo modprobe usbip_host vhci_hcd
+usbip list -l                            # find the bus id, e.g. 7-1.1
+sudo usbip bind -b 7-1.1</code></pre>
+<h2 id="import-it-on-another-linux-machine">Import it on another Linux machine</h2>
+<pre><code class="language-sh">sudo modprobe vhci_hcd
+sudo usbip attach -r 192.168.1.253 -b 7-1.1   # this host&#x27;s LAN address
+usbip port                                    # the imported device and its port
+lsusb -d 05ac: ; lsblk -o NAME,SIZE,LABEL,MODEL</code></pre>
+<p>Detach and restore the exporting host when done:</p>
+<pre><code class="language-sh">sudo usbip detach -p 00       # on the importing machine
+sudo usbip unbind -b 7-1.1    # on the exporting machine</code></pre>
+<h2 id="the-mac">The Mac</h2>
+<p>macOS has no USB/IP client in the box, so the Mac leg needs a client (for example a Homebrew USB/IP client or a commercial USB-over-IP product) or a physical cable. Once a client is installed, it attaches to the exporting host&#x27;s TCP port 3240 exactly like the Linux <code>attach</code> above. Without a credential for the Mac (<code>~/.ssh</code> has no key it accepts), this host cannot run that step, and the Mac&#x27;s <code>system_profiler SPUSBDataType</code> / <code>diskutil list</code> cannot be read back from here.</p>
+<h2 id="export-the-players-own-emulated-usb">Export the player&#x27;s own emulated USB</h2>
+<p>The guest&#x27;s USB is a gadget, not a host device, so <code>usbip-host</code> cannot export it. The design is <code>usbip-vudc</code>: a virtual USB device controller the guest&#x27;s raw-gadget bridge binds, whose traffic <code>usbip</code> carries over TCP. The kernel module is not in the Y2 build; <code>firmware/poc/kmod/kernel/build-modules.sh</code> already names <code>USBIP_VUDC</code>, so an out-of-tree build is the step, followed by loading it and binding the bridge to the virtual controller instead of <code>musb-hdrc.4.auto</code>.</p>
+<h2 id="security">Security</h2>
+<p><code>usbip</code> has no authentication or encryption. Bind only on a trusted network, never expose port 3240 to the internet, and prefer an SSH tunnel:</p>
+<pre><code class="language-sh">ssh -N -L 3240:127.0.0.1:3240 user@192.168.1.253</code></pre>
+<p>Then attach to <code>127.0.0.1</code>. Unbinding the device while a filesystem is mounted over it is a data-loss risk; unmount on the importing machine first.</p></article><p class="lumen-doc-footer-note">These are RepriseOS (for devs)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">ryan-specter's <em>RepriseOS (for devs)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=ryan-specter%2Fy2linux-vpod&amp;software=repriseos-for-devs-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

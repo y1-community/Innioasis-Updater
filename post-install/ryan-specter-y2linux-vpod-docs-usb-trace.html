@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>USB trace analysis - Innioasis Updater</title>
+  <meta name="description" content="USB trace analysis The guest's USB bridge writes a line for every mass-storage command, status and periodic timing sample to /data/podium/logs/usb-bridge.log . tools/usb-">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-usb-trace.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="USB trace analysis - Innioasis Updater">
+  <meta property="og:description" content="USB trace analysis The guest's USB bridge writes a line for every mass-storage command, status and periodic timing sample to /data/podium/logs/usb-bridge.log . tools/usb-">
+  <meta property="og:url" content="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-usb-trace.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="USB trace analysis - Innioasis Updater">
+  <meta name="twitter:description" content="USB trace analysis The guest's USB bridge writes a line for every mass-storage command, status and periodic timing sample to /data/podium/logs/usb-bridge.log . tools/usb-">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-usb-trace.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-usb-trace.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · RepriseOS (for devs) · Y2</p><h1>USB trace analysis</h1><p class="lumen-lead">Community firmware package for the Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=repriseos-for-devs-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="usb-trace-analysis">USB trace analysis</h1>
+<p>The guest&#x27;s USB bridge writes a line for every mass-storage command, status and periodic timing sample to <code>/data/podium/logs/usb-bridge.log</code>. <code>tools/usb-trace.py</code> turns that log into the view a host engineer needs: the SCSI commands a Mac, Windows PC or Linux host actually sent, the blocks it read or wrote, the INQUIRY pages it asked for, and whether the discovery, mount, sync and initialisation steps were present.</p>
+<p>It is a SCSI-layer analyzer, not a raw USB bus capture. The bridge log contains the command block wrapper (CBW), the command status wrapper (CSW) the guest returned for the short INQUIRY transfers, the data direction and the timing. It does not contain every bulk payload byte or control request; a usbmon capture is still the right tool for the USB wire itself.</p>
+<h2 id="quick-start">Quick start</h2>
+<p>On the Mac or the Linux workstation:</p>
+<pre><code class="language-sh">ssh y2pod &#x27;cat /data/podium/logs/usb-bridge.log&#x27; | tools/usb-trace.py</code></pre>
+<p>The default output is a summary. The useful forms are:</p>
+<pre><code class="language-sh"># Human summary plus host discovery/mount/initialisation coverage.
+tools/usb-trace.py --check /tmp/usb-bridge.log
+
+# Stable machine-readable summary.
+tools/usb-trace.py --json /tmp/usb-bridge.log
+
+# One JSON object per parsed event, suitable for jq or a notebook.
+tools/usb-trace.py --jsonl /tmp/usb-bridge.log &gt; /tmp/usb.jsonl
+
+# Compare a vPod run with another capture of the same log format.
+tools/usb-trace.py --compare real-or-older.log current.log
+
+# Parser check; no device or log needed.
+tools/usb-trace.py --selftest</code></pre>
+<p><code>--compare</code> takes the main input as trace A and the <code>--compare</code> file as trace B. It prints per-command counts and the difference, the INQUIRY VPD pages unique to each side, read/write totals and whether each trace contains host initialisation. The JSON form of the comparison has the same data.</p>
+<p>The plugin never needs a browser, a network service or a third-party package. It reads one or more files, or standard input with <code>-</code>.</p>
+<h2 id="live-macos-run-5-december-2026">Live macOS run, 5 December 2026</h2>
+<p>The trace captured from the development player during a Mac session contained:</p>
+<table><thead><tr><th>Measurement</th><th>Value</th></tr></thead><tbody><tr><td>Window</td><td>00:38:53–01:36:06 UTC (3,433 s)</td></tr><tr><td>CBWs</td><td>9,627</td></tr><tr><td>Logged CSWs</td><td>861, all status 0</td></tr><tr><td>Reads</td><td>6,979 commands, 245.9 MiB, LBA 0–202,332,096</td></tr><tr><td>Writes</td><td>1,282 commands, 134.4 MiB, LBA 262,208–6,855,528</td></tr><tr><td>INQUIRY</td><td>14 standard, 41 VPD pages <code>0xC0</code>, <code>0xC2</code>–<code>0xE9</code></td></tr><tr><td>Timing samples</td><td>98, median 2.0 ms to first data, 0.5 ms data, 501.9 ms between commands</td></tr></tbody></table>
+<p>The host command sequence was the normal macOS discovery and mount path:</p>
+<ul><li><code>TEST UNIT READY</code> (0x00), <code>REQUEST SENSE</code> (0x03);</li><li><code>INQUIRY</code> (0x12) with the standard pages and every Checkpoint page from<p><code>0xC0</code> and <code>0xC2</code> through <code>0xE9</code>;</p></li><li><code>READ CAPACITY(10)</code> (0x25), <code>MODE SENSE(10)</code> (0x5a);</li><li><code>PREVENT ALLOW MEDIUM REMOVAL</code> (0x1e), <code>START STOP UNIT</code> (0x1b);</li><li><code>READ(10)</code> (0x28) and <code>WRITE(10)</code> (0x2a);</li><li>one <code>WRITE BUFFER</code> (0x3b), 12 bytes.</li></ul>
+<p>It read LBA 0–2, which is how a host inspects an Apple partition map, but it never wrote LBA 0–3, never sent <code>FORMAT UNIT</code> (0x04) and never sent <code>MODE SELECT</code> (0x15/0x55). The <code>--check</code> output therefore reports full discovery and mount coverage and no host initialisation. The writes begin at LBA 262,208, the start of the HFS+ partition, and are the host&#x27;s normal library and metadata writes.</p>
+<p>The same session was replayed with a simulated unplug/replug under <code>/data/podium/LOCK</code> (3 s unplug, 2 s replug). The guest stayed alive, macOS remounted <code>/Volumes/IPOD</code>, and <code>AMPDevicesAgent</code> logged:</p>
+<pre><code class="language-text">iPod disk appeared: &lt;DADisk ...&gt;{id = /dev/disk5s3}
+Device …: mounted
+disk mode enabled for device … (prefs)
+Notifying clients (ipod connected)</code></pre>
+<p>The Music app was idle in its event loop, but a source-list AppleScript issued over SSH timed out; that is consistent with a macOS automation-permission prompt (the app was idle and the device mount succeeded), not with a device crash. The source list was therefore not confirmed programmatically. Read the agent with <code>/usr/bin/log</code>, not <code>log</code>: in zsh <code>log</code> is a builtin and swallows the predicate arguments. The relevant commands are in <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fryan-specter%2Fy2linux-vpod%2Fblob%2FHEAD%2Fdocs%2FREMOTE-LAB.md"><code>REMOTE-LAB.md</code></a> and <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fryan-specter%2Fy2linux-vpod%2Fblob%2FHEAD%2Fdocs%2FUSB-SYNC.md"><code>USB-SYNC.md</code></a>.</p>
+<h2 id="reading-the-coverage-rows">Reading the coverage rows</h2>
+<p>The rows are evidence, not a pass/fail grade. A Finder or Music setup of an already formatted iPod does not need initialisation; a host that is about to erase or initialise the disk will add a partition-table write, a <code>FORMAT UNIT</code>, or both. The analyzer deliberately does not call a missing optional command a failure.</p>
+<p>The important facts for matching real hardware are:</p>
+<ul><li>Which VPD pages the host asked for and in what order. The live Mac asks for<p><code>0xC0</code> and then <code>0xC2</code> through <code>0xE9</code>; the guest&#x27;s identity pages should answer each with the same shape as the model being presented.</p></li><li>Whether every command received a status-0 CSW. The bridge logs CSWs for the<p>short INQUIRY transfers; the data path&#x27;s completion is visible in the bridge&#x27;s data lines and timing, not as a separate CSW line. A nonzero status here is always worth investigating.</p></li><li>The read/write LBA ranges. A host that has mounted an iPod touches the HFS+<p>partition at 262,208 and above; a host that is initialising it writes LBA 0–3 first.</p></li><li>The identity pages and the model profile. The Mac&#x27;s <code>AMPDevicesAgent</code> uses<p>the USB serial string (the FireWire GUID with bit 25 set) as its device id; the volume&#x27;s <code>SysInfo</code>/<code>SysInfoExtended</code> must agree on model, serial, FamilyID and UpdaterFamilyID. <code>podium-usb identity show</code> is the source of truth for the profile.</p></li></ul>
+<h2 id="comparing-with-a-real-ipod">Comparing with a real iPod</h2>
+<p>The analyzer&#x27;s <code>--compare</code> is useful for two bridge logs of the vPod: for example before and after a bridge change, a 5.5G profile against a 7G profile, or a fresh boot against a resumed guest. A real iPod plugged into a Linux host produces a <code>usbmon</code> capture rather than this bridge log; turning that into the same CBW view is a separate, natural next step, and the same summary and coverage rules can be reused once the translator exists. Until then, do not describe a <code>--compare</code> between a bridge log and a raw bus capture as a hardware comparison.</p>
+<h2 id="limits-and-next-work">Limits and next work</h2>
+<ul><li>The bridge log is per-command, not per-USB-packet. Control requests, the<p>raw CBW bytes and the actual VPD payload are outside it. The existing <code>/run/podium/checkpoint-guest.xml</code> and <code>podium-usb identity show</code> cover the identity payload.</p></li><li>The analyzer does not interpret the CSW for data commands because the bridge<p>does not emit one per data command.</p></li><li>Host initialisation is designed but not implemented; see<p><a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fryan-specter%2Fy2linux-vpod%2Fblob%2FHEAD%2Fdocs%2FUSB-FORMAT.md"><code>USB-FORMAT.md</code></a>. The live trace proves the current host session never attempted it; it does not prove the guest would survive it.</p></li></ul></article><p class="lumen-doc-footer-note">These are RepriseOS (for devs)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">ryan-specter's <em>RepriseOS (for devs)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=ryan-specter%2Fy2linux-vpod&amp;software=repriseos-for-devs-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

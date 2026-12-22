@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Classic guest, its extensions and its updates - Innioasis Updater</title>
+  <meta name="description" content="The Classic guest, its extensions and its updates The iPod Classic guest is Apple's 2.0.5 software running on the Y2 inside the vPod, either as retail OS the plain OS ima">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-classic-reprise.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="The Classic guest, its extensions and its updates - Innioasis Updater">
+  <meta property="og:description" content="The Classic guest, its extensions and its updates The iPod Classic guest is Apple's 2.0.5 software running on the Y2 inside the vPod, either as retail OS the plain OS ima">
+  <meta property="og:url" content="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-classic-reprise.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Classic guest, its extensions and its updates - Innioasis Updater">
+  <meta name="twitter:description" content="The Classic guest, its extensions and its updates The iPod Classic guest is Apple's 2.0.5 software running on the Y2 inside the vPod, either as retail OS the plain OS ima">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-classic-reprise.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-classic-reprise.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · RepriseOS (for devs) · Y2</p><h1>The Classic guest, its extensions and its updates</h1><p class="lumen-lead">Community firmware package for the Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=repriseos-for-devs-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="the-classic-guest-its-extensions-and-its-updates">The Classic guest, its extensions and its updates</h1>
+<p>The iPod Classic guest is Apple&#x27;s 2.0.5 software running on the Y2 inside the vPod, either as <strong>retail OS</strong> (the plain OS image) or as <strong>RepriseOS</strong> (the same image with the community firmware&#x27;s patches and extensions). Both are the same machine, disk and panel; only the body the runtime starts differs.</p>
+<h2 id="what-ships-in-the-tree">What ships in the tree</h2>
+<p><code>firmware/guest/classic-2.0.5/</code> holds the guest set, tracked so a fresh clone boots the Classic software without an IPSW or an installer:</p>
+<table><thead><tr><th>File</th><th>Role</th></tr></thead><tbody><tr><td><code>osos.bin</code></td><td>Apple 2.0.5, decrypted — retail OS and the base of the CFW body</td></tr><tr><td><code>reprise.bin</code></td><td>the RepriseOS body the runtime prefers when it exists</td></tr><tr><td><code>extensions/*.rvx</code></td><td>the release&#x27;s core extensions plus our <code>reprise-update.rvx</code></td></tr><tr><td><code>REPRISE-VERSION</code></td><td>which release the set came from, with its bundle digest</td></tr><tr><td><code>MANIFEST.sha256</code></td><td>every file with its SHA-256</td></tr></tbody></table>
+<p><code>tools/classic-inputs</code> checks the list; a changed or missing file fails the build instead of shipping a different guest.</p>
+<p><code>firmware/make-flash-package.py</code> stages the set into the data image at <code>/data/podium/guest/classic/</code> and seeds the extensions for the on-player updater. <code>tools/make-firmware-disk.py</code> writes the tracked extensions into the built guest disk at <code>/Reprise/Extensions/</code>, where RepriseOS reads them at boot; this is the default, and <code>--rvx DIR</code> selects a different set (<code>--no-rvx</code> skips it). <code>tools/test-classic-disk</code> builds a disk and reports any tracked <code>.rvx</code> that is missing; it runs in <code>tools/test-all</code> and prints <code>SKIP</code> when the build cache is absent.</p>
+<h2 id="one-disk-three-folders">One disk, three folders</h2>
+<ul><li><code>/Reprise/Extensions/</code> — the <code>.rvx</code> files. RepriseOS loads every one at boot.</li><li><code>/Reprise/Data/Extensions/&lt;id&gt;/</code> — each extension&#x27;s writable folder.</li><li><code>/Reprise/Firmware/reprise.bin</code> — the body, opened read-only by extensions<p>that need the stock artwork.</p></li></ul>
+<p>The Iridium side cannot run guest code and the guest cannot open a socket, so the two sides talk through the guest&#x27;s own volume. That is the whole update protocol: one request file, one tool.</p>
+<h2 id="updating-three-ways">Updating, three ways</h2>
+<ol><li><strong>From the Iridium menu.</strong> Apps &amp; Software → <strong>Update RepriseOS</strong> runs<p><code>iridium-reprise-update --update</code>: it asks GitHub for the latest published release, downloads the bundle, verifies every blob against its own SHA-256 and installs the extension set and version marker into the guest disk. It refuses while the guest runs, because writing the volume under a live guest would race its filesystem.</p></li><li><strong>From RepriseOS.</strong> Settings → <strong>Update RepriseOS</strong> (the<p><code>reprise-update.rvx</code> row) writes <code>/Reprise/Data/Extensions/reprise-update/request</code>. On the next start the Iridium updater sees the request, performs the update above and removes it. This is the only hand-off that needs no network in the guest.</p></li><li><strong>At build time.</strong> <code>tools/fetch-reprise</code> refreshes<p><code>firmware/guest/classic-2.0.5/extensions/</code> and <code>REPRISE-VERSION</code> on the build host, so an image always ships the set it was built from.</p></li></ol>
+<h3 id="what-is-verified-and-how">What is verified, and how</h3>
+<p>Each piece below was run on 2026-12-11 and its output is quoted here, so the next session starts from a measurement and not from a claim.</p>
+<p><strong>The tracked set.</strong> <code>firmware/guest/classic-2.0.5/</code> holds the files that <code>MANIFEST.sha256</code> names — <code>osos.bin</code> (10,634,496 bytes), <code>reprise.bin</code> (10,719,044), <code>REPRISE-VERSION</code> and the <code>.rvx</code> set, including the vendor <code>bluetooth.rvx</code>, the rebuilt <code>wifi.rvx</code> (click-wheel password entry) and <code>youtube-music.rvx</code> (device sign-in, Liked Music, playlists and search via <code>iridium-youtube-ctl</code>). <code>tools/classic-inputs</code> prints one <code>ok</code> per file. It now also fails on a file the manifest does not name (<code>unlisted &lt;name&gt;</code>), because an input nobody lists is an input a fresh clone does not have; <code>firmware/poc/tests/test-classic-inputs.sh</code> proves both refusals on a two-file fixture.</p>
+<p><strong>The extensions in the built image.</strong> <code>tools/make-firmware-disk.py</code> prints one line per file as it lands, then the image&#x27;s shape:</p>
+<pre><code>  extension           eu-volume-limit.rvx (552 bytes) -&gt; /Reprise/Extensions/
+  ...
+  extension           reprise-update.rvx (872 bytes) -&gt; /Reprise/Extensions/
+  firmware partition  block 63 (ATA LBA 504), 23373 blocks
+  image directory     block 68 (ATA LBA 544); header 0x104 = 0x4000, image offset 0x5000
+  data volume         block 23436 (ATA LBA 187488), 65536 blocks
+  extensions          11 .rvx in /Reprise/Extensions</code></pre>
+<p><code>mdir</code> on the data volume of that same image lists <code>reprise-update.rvx 872</code> and the rest of the tracked set beside the four extensions the base data image already carried (15 files, 219,088 bytes in the folder).</p>
+<p><strong>The release the build resolves.</strong> <code>tools/fetch-reprise --check</code> printed <code>v0.5.3: 27 assets</code>, which is the tag in the tracked <code>REPRISE-VERSION</code> (<code>&quot;tag&quot;: &quot;v0.5.3&quot;</code>, <code>&quot;version&quot;: &quot;0.5.3&quot;</code>). A real fetch into a scratch folder printed <code>v0.5.3: 10 extensions -&gt; /tmp/irx/state</code> and wrote ten files whose first four bytes are <code>RVX0</code>, byte-for-byte the sizes the tree tracks.</p>
+<p><strong>The two update paths.</strong></p>
+<ul><li><em>Iridium:</em> <code>firmware/poc/podium-conduit.c:1360</code> adds the row<p><code>Update RepriseOS</code> under <code>Apps &amp; Software</code>; the page at <code>:3086</code> runs <code>iridium-reprise-update --update</code> and shows its last line. <code>--status</code> on this machine printed <code>latest  v0.5.3</code>. When the release host cannot be reached it prints <code>offline  &lt;error&gt;</code> and <code>fallback  &lt;seed path&gt;</code> instead of a traceback, which is what a player without Wi-Fi shows.</p></li><li><em>RepriseOS:</em> <code>firmware/rvx/reprise-update/main.c</code> adds one Settings row after<p>Legal; it writes <code>request</code> into <code>/Reprise/Data/Extensions/reprise-update/</code>, and <code>request_pending()</code> in the Iridium tool is what reads it. <code>firmware/poc/tests/test-iridium-reprise-update.py</code> asserts both the pending and the cleared state.</p></li></ul>
+<p><strong>Atomic install, carry-forward and rollback.</strong> <code>install()</code> does not copy over the live folder. It stages the set in <code>Reprise/Extensions.new</code>, hashes every copy against its source, renames the live folder to <code>Extensions.old</code>, and only then moves the staging folder into place. A copy that does not match, or a source with no <code>.rvx</code>, removes the staging folder and leaves the installed set untouched.</p>
+<p>Two rules came out of running it against a real image:</p>
+<ul><li><strong>An extension the release does not ship is kept.</strong> The built image carries<p><code>reprise-update.rvx</code>, which no release ships; replacing the folder wholesale deleted it, together with the vendor <code>bluetooth.rvx</code> and <code>wifi.rvx</code> on a stock data volume. Both paths now copy forward every <code>.rvx</code> the new set does not contain, and hash what they carried.</p></li><li><strong>The release tag moves with the set.</strong> <code>/Reprise/reprise-version</code> is written<p>on install, its previous contents are kept in <code>Extensions.old</code>, and <code>--rollback</code> restores it or removes it when the previous set had none, so the version the guest reports always names the files that are live.</p></li></ul>
+<p><code>Extensions.old</code> is the rollback point and <code>iridium-reprise-update --rollback</code> puts it back. The test drives the accept case, the corrupt-bundle refusal, the carry-forward, the rollback, the tag and the empty-source refusal.</p>
+<p><strong>Updating a disk image with no root.</strong> <code>--image IMG</code> writes through mtools at the volume&#x27;s own FAT offset, so a build host, a CI job or a user without root can update a disk image file. <code>fat_offset()</code> had to learn the disk&#x27;s block size first: the built image writes its partition table in 4096-byte blocks (data volume block 23436 = ATA LBA 187488), so the old <code>start * 512</code> landed inside the firmware partition and every mtools call answered <code>init :: non DOS media</code>. It now tries both units and takes the one whose first sector carries a FAT boot record.</p>
+<p>The whole cycle, run on 2026-12-11 against an image built by the clone&#x27;s own tools (<code>tools/make-firmware-disk.py --minimal-data</code>):</p>
+<pre><code>BEFORE:   album-artists.rvx appearance.rvx clicker-modes.rvx dsp.rvx
+          equalizer.rvx eu-volume-limit.rvx file-info.rvx homebrew.rvx
+          iap-auth-bypass.rvx playback-queue.rvx reprise-update.rvx
+          tag: mtype: File &quot;::/Reprise/reprise-version&quot; not found
+update:   ok    repriseOS v0.5.3: 10 extensions installed into /tmp/clone-disk.img
+AFTER:    the same eleven names, tag: v0.5.3
+rollback: ok    rolled back to 11 extensions
+FINAL:    the same eleven names, tag: mtype: File &quot;::/Reprise/reprise-version&quot;
+          not found</code></pre>
+<p>The ten downloaded files hash to the tracked ones, because the tracked set <em>is</em> release v0.5.3, so this run shows the tag and the folder rather than a byte change. A second run with one byte flipped in a copy of <code>appearance.rvx</code> shows the bytes: after the install the image read <code>0787c9aa0f2fc923d9a24d8837d6c3bbf62d79722560300031f3f0946b94c8de</code>, and after <code>--rollback</code> it read <code>90fa04ac36f8544c7ad661212eac83ff0426631e61c96eaf8ac1bf52d8e9ee0e</code> again — the tracked file&#x27;s own hash.</p>
+<p><strong>Not verified:</strong> nothing here has run on the player. The mounted path (<code>/media/sd/.vpod/classic-disk.img</code>) still needs root, so it was exercised on a directory tree and, through the same <code>fat_offset()</code>, on the image; the RVX row has not been pressed on hardware, and the panel&#x27;s rendering of the update page is unobserved.</p>
+<h2 id="what-an-update-can-and-cannot-replace">What an update can and cannot replace</h2>
+<p>A published release is not a finished OS image. From 0.5.5 it is a signed manifest (<code>manifest.json</code>, Ed25519, <code>manifest.json.sig</code>) and blobs named by their SHA-256; the OS component is a recipe and a data blob that turn Apple&#x27;s decrypted 2.0.5 OS image into the release file <code>reprise.bin</code> (a 2048-byte header, then the body). The other components (the NOR template, the USB helper, the companion) are for a real iPod&#x27;s flash and are not used here. Extensions are no longer in the release: each is published in the RepriseOS extension catalog. So:</p>
+<ul><li>the <strong>OS body</strong> is built on the player: <code>iridium-reprise-update.sh --update</code><p>downloads the latest release, checks the manifest signature against the release key the image carries (<code>/data/podium/guest/classic/repriseos-release.pem</code>) and every blob against its name, runs <code>reprise-assemble</code> on the kept <code>osos-2.0.5.body</code>, installs the result in <code>/data</code> (the old body is kept as <code>reprise.bin.prev</code>) and on the vPod volume, and keeps the release files in <code>/data/podium/guest/classic/release/</code>;</p></li><li><code>iridium-reprise-update.sh --assemble</code> rebuilds the body from those kept<p>files with no network, then installs the seeded set;</p></li><li>the <strong>extensions</strong> come from RepriseOS&#x27;s own catalog.<p><code>iridium-extension-catalog</code> reads it on the player, checks each package&#x27;s size and SHA-256 against the catalog, and installs, updates or lists what is there; Settings &gt; Apps &amp; Extras &gt; RepriseOS Extensions is its page, and Update RepriseOS runs its update after the OS. The catalog itself carries no signature, so what vouches for it is the HTTPS connection to RepriseOS&#x27;s repository. An extension the owner removed stays removed. A release up to 0.5.3 still brings its own set, which is installed from the release.</p></li></ul>
+<p>This is stated plainly rather than hidden: a row that claims to replace the whole firmware while only reinstalling extensions would be a lie on the panel.</p>
+<h2 id="building-our-own-extension">Building our own extension</h2>
+<pre><code class="language-sh">REPRISE_SDK=/path/to/rvx-sdk tools/build-rvx</code></pre>
+<p>The SDK&#x27;s make rules cannot take a path that contains a space, so the tool builds in a space-free temporary directory and reaches the SDK and the ARM toolchain through symlinks. It selects the toolchain in <code>firmware/.cache/tools/</code> when none is on <code>PATH</code> and adds <code>-mfloat-abi=soft</code>, because the ARM926EJ-S has no VFP. The result is <code>firmware/rvx/reprise-update/build/reprise-update.rvx</code>, bound to the 2.0.5 firmware id <code>0x660eb6ff</code> — the digest prefix of the tracked <code>osos.bin</code>, which is why the file can only load on this OS.</p>
+<h2 id="not-verified">Not verified</h2>
+<ul><li>No update has run on the player; the tool&#x27;s disk paths were exercised on the<p>host against a disk image this tree built, not on <code>/media/sd/.vpod/classic-disk.img</code>, which needs a root mount.</p></li><li>The RVX builds and packs (<code>RVX0</code>, five core imports), but it has not been<p>loaded by RepriseOS on the player, so the Settings row and the request file are unobserved on hardware.</p></li><li>The on-player body build and update (<code>reprise-assemble</code>,<p><code>iridium-reprise-update.sh --update/--assemble</code>) ran on the host against the real 0.5.5 release files with the network and volume stubbed (<code>firmware/poc/tests/test-reprise-update-sh.sh</code>), not yet on the player.</p></li></ul>
+<h2 id="building-from-a-clone">Building from a clone</h2>
+<p>Three build inputs are not tracked. Everything else — the guest set, the 11 extensions, the tools — is in git.</p>
+<ol><li><strong>Classic firmware image</strong>, 95,735,808 bytes, SHA-256<p><code>9450c5b51f8785d41c1eef041eac3c7a521d0b325d730f591759b49d041086aa</code>. <code>tools/fetch-classic-firmware</code> verifies the cache, a <code>--url</code> release asset or an IPSW member, refuses a size or hash mismatch, and never writes a partial file. <strong>No release asset with this hash is published yet</strong>; the <code>--url</code> route is ready but unexercised, and the IPSW route needs the 2.0.5 IPSW.</p></li><li><strong>The unpacked Y2Linux first-install folder</strong>, e.g.<p><code>firmware/.cache/flash/Y2Linux-1.0.0-beta.9.3.42-first-install-vpod/</code> in the commands below. It supplies <code>metadata/kernel.config</code>, the boot images and the base images; substitute the release you have.</p></li><li><strong>The kernel modules</strong> built from that config. The release kernel does not<p>ship them.</p></li></ol>
+<pre><code class="language-sh">tools/fetch-classic-firmware            # verify the cached firmware image
+tools/make-firmware-disk.py disk.img    # firmware + data volume + tracked .rvx
+tools/test-classic-disk                 # every tracked .rvx in /Reprise/Extensions
+
+# Kernel modules. WORK_DIR must not contain a space: the kernel Makefile
+# refuses a source directory with one.
+firmware/poc/kmod/kernel/build-modules.sh \
+    &quot;$PWD/firmware/.cache/flash/Y2Linux-1.0.0-beta.9.3.42-first-install-vpod&quot; \
+    &quot;$PWD/firmware/poc/kmod/kernel&quot; /tmp/kmod-build
+cp /tmp/kmod-build/out/*.ko firmware/.cache/kmod/
+
+# Package. --ipsw only satisfies the guest-source flag (the cached Video IPSW
+# is enough for that); the Classic set comes from
+# --classic-osos/--classic-reprise/--classic-rvx defaults, and the extension
+# list is DEFAULT_RVX in tools/make-firmware-disk.py.
+python3 firmware/make-flash-package.py \
+    --release firmware/.cache/flash/Y2Linux-1.0.0-beta.9.3.42-first-install-vpod \
+    --ipsw firmware/.cache/ipod/iPod_25.1.3.ipsw \
+    --out firmware/.cache/pkg-check --no-zip --no-owner-key</code></pre>
+<p>Run from a fresh <code>git clone</code> of <code>origin/main</code> on 2026-12-11, that first pair gave:</p>
+<pre><code>$ tools/classic-inputs
+14 files ok in /tmp/clone-main/firmware/guest/classic-2.0.5
+
+$ tools/fetch-classic-firmware --from &lt;cached Firmware-38.9.0.5&gt;
+ok    .../firmware/.cache/classic/qemu/Firmware-38.9.0.5: 95735808 bytes, sha256 9450c5b51f8785d41c1eef041eac3c7a521d0b325d730f591759b49d041086aa
+
+$ tools/make-firmware-disk.py --minimal-data /tmp/clone-disk.img
+  firmware partition  block 63 (ATA LBA 504), 23373 blocks
+  image directory     block 68 (ATA LBA 544); header 0x104 = 0x4000, image offset 0x5000
+  data volume         block 23436 (ATA LBA 187488), 65536 blocks
+  extensions          11 .rvx in /Reprise/Extensions</code></pre>
+<p><code>--minimal-data</code> is the switch that removes the third non-git input; without it the builder wants the stock <code>classic-disk.img</code> and says so in one line. The firmware image is still needed, which is what step 1 supplies.</p>
+<p>Two things fixed in this pass, both found by running the clone build rather than reading it: <code>tools/make-firmware-disk.py</code> was committed mode <code>100644</code>, so the documented command failed with <code>Permission denied</code> on a fresh clone (it is now <code>100755</code>), and its two missing inputs raised a <code>FileNotFoundError</code> traceback instead of a line naming the tool (both now print one line).</p>
+<p><code>build-modules.sh</code> builds 11 modules for the release&#x27;s kernel version. The authoritative staged set is <code>KMOD</code> in <code>firmware/install-vpod.py</code>: ten modules, each loaded by code in this tree — <code>loop</code> (<code>iridium-desktop:151</code>, <code>iridium-vpod:260</code>), <code>uinput</code> (<code>iridium-desktop:438</code>, <code>iridium-pointer.c:133</code>), <code>nls_utf8</code>/<code>hfsplus</code> (<code>S90conduit:326-327</code>), <code>raw_gadget</code> (<code>podium-usbd:488</code>, <code>bridge-session.sh:17</code>), <code>usb_f_uac1</code> (<code>podium-usb:1278</code>), the <code>usbip</code> trio (<code>tools/S91usbip:9-18</code>, a manual deploy that reads <code>/data/podium/kmod</code>) and <code>y2_udebug</code> (<code>S85user-debug:26</code>). The eleventh, <code>usb_f_hid.ko</code>, is built but not shipped: no code loads it yet (<code>docs/MODES.md</code>: built, not loaded), so it is reserved for the accessory HID role, and it is the one entry in <code>UNSHIPPED</code>, beside <code>KMOD</code>. The release&#x27;s base seed does carry an older <code>usb_f_hid.ko</code>; this installer does not add one. The installer checks each staged module&#x27;s vermagic. <code>firmware/poc/tests/test-kmod-set.py</code> compares the builder&#x27;s copy list with <code>KMOD</code> plus <code>UNSHIPPED</code> in both directions and fails naming the module and the side it is missing from; <code>tools/test-all --only test-kmod-set</code> runs it, and it needs no kernel build or network. <code>fuse.ko</code> and <code>overlay.ko</code> are <strong>optional</strong> — they never load on this kernel (<code>backing_file_*</code>/<code>exportfs_*</code> are not built in) — so a package builds with the <code>build-modules.sh</code> output alone.</p>
+<p>The package carries the Classic set as a <strong>seed</strong> in <code>Y2DATA.img</code>. The guest disk that RepriseOS reads is built from that seed with the repo&#x27;s own tool:</p>
+<pre><code class="language-sh">PKG=&lt;the built package folder&gt;
+debugfs -R &#x27;rdump /podium/guest/classic/extensions /tmp/seed-ext&#x27; &quot;$PKG/Y2DATA.img&quot;
+CLASSIC_DISK_JSON=1 python3 tools/make-firmware-disk.py /tmp/guest-seed.img \
+    --rvx /tmp/seed-ext/extensions
+# The first line is JSON; mdir takes its data_offset after @@.
+mdir -i &quot;/tmp/guest-seed.img@@&lt;data_offset&gt;&quot; &#x27;::/Reprise/Extensions&#x27;</code></pre>
+<p>The build prints the staged images and writes <code>firmware/.cache/pkg-check/Iridium-1.0.0-beta.9.3.42-r1-first-flash-vpod/</code> (<code>Y2ROOT.img</code>, <code>Y2DATA.img</code>, <code>BOOTIMG.img</code>, <code>RECOVERY.img</code>, scatter files). Checked on a build made from an empty cache with only the 11 <code>build-modules.sh</code> modules: <code>/usr/bin/iridium-reprise-update</code> is mode <code>0755</code> in <code>Y2ROOT.img</code>, the built <code>/usr/bin/podium-conduit</code> contains the <code>Update RepriseOS</code> row, <code>Y2DATA.img</code> carries <code>reprise.bin</code>, <code>osos-2.0.5.body</code> and the 11 tracked <code>.rvx</code>, the seed holds all 11 modules at <code>/usr/share/podium/seed/podium/</code> (<code>kmod/</code> plus <code>y2_udebug.ko</code>), and the guest disk built from that seed lists all 11 under <code>/Reprise/Extensions</code> (<code>mdir</code>: <code>15 files 219 088 bytes</code>, including <code>dsp.rvx</code>, <code>homebrew.rvx</code> and <code>reprise-update.rvx</code>). <code>tools/test-classic-disk</code> prints <code>SKIP</code> when the firmware cache is absent; <code>tools/test-all</code> reports it as skipped.</p></article><p class="lumen-doc-footer-note">These are RepriseOS (for devs)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">ryan-specter's <em>RepriseOS (for devs)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=ryan-specter%2Fy2linux-vpod&amp;software=repriseos-for-devs-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

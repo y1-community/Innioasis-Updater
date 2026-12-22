@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Automated testing - Innioasis Updater</title>
+  <meta name="description" content="Automated testing tools/test-all is the single automated entry point for the host tests, the ARM build and a read-only health check of a connected player. It is the comma">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-testing.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Automated testing - Innioasis Updater">
+  <meta property="og:description" content="Automated testing tools/test-all is the single automated entry point for the host tests, the ARM build and a read-only health check of a connected player. It is the comma">
+  <meta property="og:url" content="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-testing.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Automated testing - Innioasis Updater">
+  <meta name="twitter:description" content="Automated testing tools/test-all is the single automated entry point for the host tests, the ARM build and a read-only health check of a connected player. It is the comma">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-testing.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-testing.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · RepriseOS (for devs) · Y2</p><h1>Automated testing</h1><p class="lumen-lead">Community firmware package for the Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=repriseos-for-devs-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="automated-testing">Automated testing</h1>
+<p><code>tools/test-all</code> is the single automated entry point for the host tests, the ARM build and a read-only health check of a connected player. It is the command to run after a change, and the command to leave running while iterating.</p>
+<pre><code class="language-sh">tools/test-all                     # host tests + build (when needed) + live check
+tools/test-all --only usb          # one area, still includes the live check
+tools/test-all --watch             # rerun after every source change
+tools/test-all --list              # show what is discovered, without running</code></pre>
+<p>The exit status is 0 when every test passed or skipped, 1 when a test failed or timed out, and 2 for a setup error.</p>
+<h2 id="what-runs">What runs</h2>
+<p>The runner discovers <code>firmware/poc/tests/test-*.sh</code>, <code>test-*.py</code> and <code>firmware/test_iridium_data.py</code>. It never treats a <code>.c</code> helper as a test. Each one gets its own timeout (240 s by default) and process group; a test that leaves a helper or a child process behind is terminated instead of blocking the suite.</p>
+<p>The host tier covers the pieces that can be checked without a player:</p>
+<ul><li>USB presentation and ownership (<code>test-usb</code>, <code>test-usb-presentation</code>,<p><code>test-usbd-adopt</code>, <code>test-usbd-guest</code>, <code>test-port</code>);</p></li><li>the guest bridge&#x27;s descriptor remapping, power sense and endpoint chunks;</li><li>the FM remote and car-stereo accessory (<code>test-dock</code>, <code>test-accessory</code>);</li><li>the Quick Menu and its USB, accessory and YouTube entries;</li><li>the library, <code>iTunesDB</code>, Rockbox roots, game bundles and package builders;</li><li>the boot-image writer and the package writers&#x27; atomic cleanup;</li><li>the runner self-test (<code>test-test-runner</code>).</li></ul>
+<p><code>tools/build-poc.sh</code> builds the ARM programs. The default <code>--build auto</code> policy runs it when the runner artifact is missing or any source file is newer, so a normal test pass checks that the changed source still cross-builds. A machine without an ARM compiler or a working Docker daemon records the build as skipped with the reason instead of turning the whole run red.</p>
+<h2 id="the-live-check">The live check</h2>
+<p>With <code>--device auto</code> (the default), the runner tries Wi-Fi SSH at <code>192.168.1.229</code> (the lease measured on 2026-12-07; <code>Y2_HOST</code> overrides it) and then USB SSH at <code>10.42.0.1</code>. It runs one read-only probe and records:</p>
+<ul><li>the platform flags, the USB idle mode and the current mode;</li><li>the <code>podium-usbd</code>, <code>podium-conduit</code>, <code>runner-y2</code> and <code>podium-msc</code> processes;</li><li>the gadget&#x27;s bound UDC, linked functions, bridge marker and port owner;</li><li><code>podium-usb check</code> and <code>podium-usb view</code>;</li><li>listeners, mounted filesystems and the tail of <code>dmesg</code>.</li></ul>
+<p>A held <code>/data/podium/LOCK</code> turns the live check into a skip: another agent is performing a hardware operation, and probing the port at that moment would produce a misleading result. The runner never writes the lock, never starts or stops a guest, and never changes the USB presentation. <code>--device required</code> makes an unreachable player a failure; <code>--device off</code> omits the tier.</p>
+<p>The live check catches a dead <code>podium-usbd</code>, duplicate daemons, a failed <code>podium-usb check</code>, repeated gadget bind/start failures and a guest running without the Wi-Fi SSH gate. It does not pretend to prove enumeration, SCSI transfer, a Finder/iTunes sync, HID input, an iAP accessory or a physical cable pull. Those need a hardware session with the device and, for the guest&#x27;s own USB, a computer and cable; see <code>docs/USB-ACCESS.md</code> and <code>AGENTS.md</code> for the lock and recovery rules.</p>
+<h2 id="driving-a-guest-with-scripted-presses">Driving a guest with scripted presses</h2>
+<p><code>tools/e2e-guest.sh</code> tests what a unit test cannot: the panel, the guest&#x27;s input path and the runtime&#x27;s key interface. It switches to a firmware, waits for its first frame, then writes key bytes into the front end&#x27;s test-key interface and checks after every step that the guest is still running, still servicing interrupts, and still presenting frames.</p>
+<pre><code class="language-sh">tools/e2e-guest.sh --host root@192.168.1.229 --modes &quot;rockbox:podbox ipod&quot;
+tools/e2e-guest.sh --no-restart --keys &quot;MeeqB&quot;        # the guest already up</code></pre>
+<p>Every capital letter is sent as a press <em>and</em> a release. That is not a detail: a press with no release is a key held down, and the guest firmware acts on held buttons, so a script that sends one byte per button would leave the guest with a stuck key.</p>
+<p>The script takes the device lock itself, refuses a lock that another job still holds, and leaves a guest running when it finishes. The USB check can only report what the bridge log holds: enumerating a guest needs a computer on the cable, which a script running on the player cannot create. That line says <code>SKIP</code> when there was none.</p>
+<h2 id="reports-and-watch-mode">Reports and watch mode</h2>
+<p>Every run writes <code>firmware/.cache/tests/&lt;timestamp&gt;/report.json</code>, one log per test and <code>live-player.log</code> for the probe. <code>--json PATH</code> writes the same report where a CI or a script expects it. The report contains the status, duration, exit code, log path, a short detail and the last part of the output for each test, plus the build and device results.</p>
+<p><code>--watch</code> runs once and then polls the source files, rebuilding and rerunning after an edit. It intentionally ignores <code>firmware/.cache</code>, <code>firmware/out</code> and generated binaries. Use it for an implementation loop; use a single run for a hand-off or a check before deploying. <code>--iterations N</code> repeats the same suite to expose flakiness.</p>
+<h2 id="audio-is-judged-with-a-microphone-quietly">Audio is judged with a microphone, quietly</h2>
+<p>Logs can report a healthy byte rate while what leaves the speaker is a hiss, a buzz or nothing at all, so playback is not &quot;verified&quot; until it has been recorded. <code>tools/audio-mic-check</code> plays real music on the player at a low level, records it with this computer&#x27;s microphone and reports whether the recording is music, noise, silence, a clipped capture or an unmeasured run (exit 0/1/2/3). Every test, repair and iteration on audio ends with it.</p>
+<pre><code class="language-sh"># the device already plays a track (the usual check after a guest starts one)
+tools/audio-mic-check --seconds 8
+
+# or let the check play a real WAV on the player itself
+tools/audio-mic-check --seconds 8 --play /media/sd/.check.wav</code></pre>
+<p>Rules it enforces or asks for:</p>
+<ul><li><strong>Quiet.</strong> Output is set to 15% (capped at 40%) before anything plays and<p>re-applied every second while recording, so a guest&#x27;s own codec write, a volume key or a route change cannot raise the device under the recording. Nothing in the tool turns the player up; people live next to it.</p></li><li><strong>No synthetic tones.</strong> The source is a real song, always.</li><li><strong>A quiet room.</strong> The microphone hears the room, so the check refuses to run<p>while this computer is playing audio on an audible output (mute it for the duration, or pass <code>--allow-room</code> knowingly). An operator must also make sure nothing else in the room is playing; a recording that matches no known source cannot identify one.</p></li><li><strong>An honest capture.</strong> The microphone gain is set to 30% by default; a<p>clipped capture is reported as such rather than judged.</p></li></ul>
+<p>The report lands next to the recording (<code>capture.wav</code> and <code>report.txt</code>), so a check leaves the evidence that decided it.</p>
+<h2 id="adding-a-test">Adding a test</h2>
+<p>Add an executable <code>firmware/poc/tests/test-&lt;area&gt;.sh</code> (or <code>.py</code>) that exits 0 on success and prints <code>SKIP &lt;reason&gt;</code> when its prerequisites are absent. It is discovered automatically. A test must use a temporary directory and must not write <code>/data/podium</code>, the gadget, the panel or a live drive; device-mutating checks need their own locked procedure, not the default suite.</p>
+<p>The runner&#x27;s own behaviour is covered by <code>firmware/poc/tests/test-test-runner.py</code>: discovery uniqueness, skip and timeout handling, filter order, report shape, the live-probe parser and the watch snapshot.</p></article><p class="lumen-doc-footer-note">These are RepriseOS (for devs)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">ryan-specter's <em>RepriseOS (for devs)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=ryan-specter%2Fy2linux-vpod&amp;software=repriseos-for-devs-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

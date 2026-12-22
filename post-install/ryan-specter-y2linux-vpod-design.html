@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Design: the Iridium menu - Innioasis Updater</title>
+  <meta name="description" content="Design: the Iridium menu The Y2's own screens the home screen, the Linux radio menus look like part of the iPod: an iPod-style menu, owned by no system and carrying no Ap">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-design.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Design: the Iridium menu - Innioasis Updater">
+  <meta property="og:description" content="Design: the Iridium menu The Y2's own screens the home screen, the Linux radio menus look like part of the iPod: an iPod-style menu, owned by no system and carrying no Ap">
+  <meta property="og:url" content="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-design.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Design: the Iridium menu - Innioasis Updater">
+  <meta name="twitter:description" content="Design: the Iridium menu The Y2's own screens the home screen, the Linux radio menus look like part of the iPod: an iPod-style menu, owned by no system and carrying no Ap">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-design.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-design.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · RepriseOS (for devs) · Y2</p><h1>Design: the Iridium menu</h1><p class="lumen-lead">Community firmware package for the Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=repriseos-for-devs-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="design-the-iridium-menu">Design: the Iridium menu</h1>
+<p>The Y2&#x27;s own screens (the home screen, the Linux radio menus) look like part of the iPod: an iPod-style menu, owned by no system and carrying no Apple logos or assets. Source: firmware/poc/podium-conduit.c (&quot;Home screen&quot;).</p>
+<h2 id="world">World</h2>
+<p>Light ground, dark ink, one saturated colour: the selection bar. A handheld used indoors and out, in daylight and at night; the iPod&#x27;s own menus are light, and owners switching in and out of retailOS should not feel a change of world.</p>
+<table><thead><tr><th>Token</th><th>Value</th><th>Use</th></tr></thead><tbody><tr><td>ground</td><td>#F4F5F7</td><td>screen</td></tr><tr><td>ink</td><td>#16181C</td><td>row labels, headings</td></tr><tr><td>ink-soft</td><td>#5D636C</td><td>values, help text, notes</td></tr><tr><td>ink-off</td><td>#A3A8B0</td><td>rows that cannot be chosen now</td></tr><tr><td>title bar</td><td>#F1F2F4 to #D6D9DE, rule #9EA3AA</td><td>title bar gradient</td></tr><tr><td>selection</td><td>#4C95FF to #1764DC, text #FFFFFF</td><td>the selected row</td></tr><tr><td>strip</td><td>#E6E8EB</td><td>auto-start countdown strip</td></tr></tbody></table>
+<h2 id="type">Type</h2>
+<p>Source Sans 3 (OFL), rasterised at build time by firmware/poc/make-ui-font.py into anti-aliased tables (podium-ui-font.h): title 21 px bold, rows 25 px semibold, small 18 px medium. Proportional, mixed case.</p>
+<h2 id="layout-480x360">Layout (480x360)</h2>
+<p>Title bar 40 px (title centred, battery at right). Rows 42 px, full width, 18 px text inset. Values right-aligned in the small size; rows that open a screen end in a drawn chevron. A list longer than the screen scrolls with the selection and fades at its foot. The countdown strip (34 px) sits at the bottom with a 3 px time-left line.</p>
+<h2 id="states">States</h2>
+<p>Selected (blue bar), unavailable (ink-off, &quot;Not yet&quot;, choosing explains why), note (small, never selectable), countdown, message page (wrapped text, &quot;Menu: back&quot;).</p></article><p class="lumen-doc-footer-note">These are RepriseOS (for devs)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">ryan-specter's <em>RepriseOS (for devs)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=ryan-specter%2Fy2linux-vpod&amp;software=repriseos-for-devs-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

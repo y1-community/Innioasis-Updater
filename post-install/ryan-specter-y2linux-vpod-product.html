@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product - Innioasis Updater</title>
+  <meta name="description" content="Product <!-- impeccable:product-schema 1 -- Platform embedded: Innioasis Y2 music player running Y2Linux. The UI draws straight to a 480x360 framebuffer 32 bpp from stati">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-product.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Product - Innioasis Updater">
+  <meta property="og:description" content="Product <!-- impeccable:product-schema 1 -- Platform embedded: Innioasis Y2 music player running Y2Linux. The UI draws straight to a 480x360 framebuffer 32 bpp from stati">
+  <meta property="og:url" content="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-product.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Product - Innioasis Updater">
+  <meta name="twitter:description" content="Product <!-- impeccable:product-schema 1 -- Platform embedded: Innioasis Y2 music player running Y2Linux. The UI draws straight to a 480x360 framebuffer 32 bpp from stati">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-product.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-product.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · RepriseOS (for devs) · Y2</p><h1>Product</h1><p class="lumen-lead">Community firmware package for the Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=repriseos-for-devs-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="product">Product</h1>
+<!-- impeccable:product-schema 1 -->
+<h2 id="platform">Platform</h2>
+<p>embedded: Innioasis Y2 music player running Y2Linux. The UI draws straight to a 480x360 framebuffer (32 bpp) from static C programs. Input is the Y2&#x27;s click wheel (turn = up/down detents, fast turn = page detents), its Center, Menu (Back), Left, Right and Play buttons, and Power. No touch, no pointer.</p>
+<h2 id="users">Users</h2>
+<p>Enthusiasts who flash Iridium to use and test iPod systems on the Y2: the iPod&#x27;s own software (retailOS), stock Rockbox and Rockbox forks (PodBox, RockPod, more over time), and Y2Linux itself. They switch between systems often, try new builds, and need the device&#x27;s tools (Wi-Fi, Bluetooth, drive formatting, updates) and rescue combinations close at hand. Everyday listeners are served by auto-start into the last system.</p>
+<h2 id="product-purpose">Product Purpose</h2>
+<p>Run iPod operating systems on the Y2 as if the Y2 were an iPod: unmodified or lightly patched retailOS and Rockbox builds run natively, with Linux underneath doing the heavy lifting (disk, audio, Bluetooth, Wi-Fi, USB). The home screen (the boot selector) is where the owner picks a system, manages the device and finds help. Success: a system starts in one press; nothing the owner needs to recover the device is more than two presses away.</p>
+<h2 id="positioning">Positioning</h2>
+<p>One player, several iPod experiences, all sharing one iPod drive and one music library, with Linux&#x27;s radios and services reachable from inside them. A click-wheel game and Rockbox preservation platform as well as a player.</p>
+<h2 id="interaction">Interaction</h2>
+<ul><li>The home screen should feel like part of the iPod: an iPod-style menu<p>(title bar, full-width rows, highlighted selection, wheel scrolls, Center opens, Menu goes back). No Apple logos, trademarks or copied assets.</p></li><li>Rescue paths must always be documented on the device: Menu + Select opens<p>the Iridium Quick Menu, whose Advanced &gt; Shut down iPod returns here; Power toggles the iPod hold switch.</p></li></ul>
+<h2 id="content">Content</h2>
+<ul><li>Systems: iPod (retailOS), Rockbox (stock 4.0), installed Rockbox builds,<p>Reborn (the Y2&#x27;s own player) and Desktop (LXDE-style, with a login). A Mac-formatted (HFS+) iPod drive is mounted by Linux through a loadable HFS+ module; Rockbox plays it through a read-only generated FAT view, while FAT32 is still required for Rockbox writes.</p></li><li>Tools: Wi-Fi, Bluetooth, wireless audio, format the iPod drive (Windows<p>FAT32; Mac HFS+ with Disk Utility), rebuild the music library, update Rockbox builds over Wi-Fi.</p></li><li>Settings: brightness, click, auto-start, SSH, remote desktop, passwords,<p>library rebuild.</p></li><li>Help: button combinations, rescue, what each system is.</li></ul></article><p class="lumen-doc-footer-note">These are RepriseOS (for devs)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">ryan-specter's <em>RepriseOS (for devs)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=ryan-specter%2Fy2linux-vpod&amp;software=repriseos-for-devs-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Host initialisation and the storage broker - Innioasis Updater</title>
+  <meta name="description" content="Host initialisation and the storage broker Status: media-volume erase is implemented in Linux disk mode; whole-disk repartitioning is not. podium-msc writes SCSI READ/WRI">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-usb-format.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Host initialisation and the storage broker - Innioasis Updater">
+  <meta property="og:description" content="Host initialisation and the storage broker Status: media-volume erase is implemented in Linux disk mode; whole-disk repartitioning is not. podium-msc writes SCSI READ/WRI">
+  <meta property="og:url" content="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-usb-format.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Host initialisation and the storage broker - Innioasis Updater">
+  <meta name="twitter:description" content="Host initialisation and the storage broker Status: media-volume erase is implemented in Linux disk mode; whole-disk repartitioning is not. podium-msc writes SCSI READ/WRI">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-usb-format.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-usb-format.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · RepriseOS (for devs) · Y2</p><h1>Host initialisation and the storage broker</h1><p class="lumen-lead">Community firmware package for the Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=repriseos-for-devs-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="host-initialisation-and-the-storage-broker">Host initialisation and the storage broker</h1>
+<p>Status: **media-volume erase is implemented in Linux disk mode; whole-disk repartitioning is not.** <code>podium-msc</code> writes SCSI READ/WRITE sectors straight to the backing device, refuses writes to the firmware partition, and <code>podium-usbd</code> runs <code>podium-drive host-format-repair</code> when disk mode ends. The host can therefore replace the HFS+ or FAT32 media volume in place. A Mac that puts a new HFS+ volume at sector 64 (a whole-disk erase that leaves no room for <code>Apple_MDFW</code>) is rejected rather than allowed to overlap the firmware; that is the one layout still not handled. The live macOS trace of 5 December 2026 shows a normal mount and host writes, not initialisation: the host read LBA 0–2 but wrote nothing there, and sent no <code>FORMAT UNIT</code> or <code>MODE SELECT</code>. See <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fryan-specter%2Fy2linux-vpod%2Fblob%2FHEAD%2Fdocs%2FUSB-TRACE.md"><code>USB-TRACE.md</code></a> for the capture and the analyzer.</p>
+<h2 id="measured-host-formats-2026-12-05">Measured host formats (2026-12-05)</h2>
+<p>The layout contract now has a reproducible image test, <code>tools/usb-host-matrix</code>, and a generated result in <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fryan-specter%2Fy2linux-vpod%2Fblob%2FHEAD%2Fdocs%2FUSB-HOST-MATRIX.md"><code>USB-HOST-MATRIX.md</code></a>. It uses the real 13.9 MB installed firmware image as the bytes at sector 63; the images are not booted.</p>
+<table><thead><tr><th>Host and operation</th><th>Result</th><th>What was checked</th></tr></thead><tbody><tr><td>Linux, <code>mkfs.fat</code> on the Windows MBR/FAT32 image</td><td>pass</td><td>MBR type-0 entry at 63, FAT32 at 32768, label <code>IPOD</code>, firmware bytes at 63 unchanged</td></tr><tr><td>macOS, <code>diskutil eraseVolume HFS+ IPOD</code> on the APM&#x27;s <code>Apple_HFS</code> entry</td><td>pass</td><td>APM unchanged, <code>Apple_MDFW</code> at 63, HFS+ at 262208, firmware bytes unchanged</td></tr><tr><td>macOS, <code>diskutil eraseDisk HFS+ IPOD APM</code> on a blank image</td><td><strong>not accepted</strong></td><td>the new APM has no <code>Apple_MDFW</code> and puts HFS+ at sector 64; the vPod refuses this layout rather than overwrite the host&#x27;s new volume</td></tr><tr><td>Windows, <code>tools/usb-host-check.ps1</code></td><td>pending</td><td>no Windows host is enrolled; the built-in FAT32 formatter also refuses a volume over 32 GB</td></tr></tbody></table>
+<p>The macOS row is a real Disk Utility operation, but on a raw image, not on the Y2 over the cable. The partition must be selected <strong>by type</strong>: in this layout <code>Apple_MDFW</code> is <code>s2</code> and the data volume is <code>s3</code>, so an index-based format erases the firmware. That is the dangerous host mistake the guard exists for.</p>
+<p>This document describes the behaviour a host expects when it offers to initialise an iPod whose filesystem it cannot use, the parts of the vPod that must change, and the storage broker that keeps the guest alive while the host rewrites the disk.</p>
+<h2 id="1-what-a-host-actually-does">1. What a host actually does</h2>
+<p>There are two different host behaviours, and they need different handling.</p>
+<p><strong>Existing, usable filesystem.</strong> Finder, Music, Apple Devices, Rhythmbox, Strawberry and gtkpod mount the HFS+ volume and sync normally. The live macOS trace is this path: discovery, identity pages, <code>READ CAPACITY</code>, <code>MODE SENSE</code>, <code>PREVENT ALLOW</code>, <code>START STOP</code>, then reads and writes inside the HFS+ partition. No initialisation command is sent. This already works far enough for the volume to mount and for the host to write its library.</p>
+<p><strong>Unusable or unformatted filesystem.</strong> The host offers to initialise the disk. On macOS this is Disk Utility&#x27;s <strong>Erase</strong> or the Finder/disk-arbitration prompt for an unreadable disk; on Windows it is the &quot;You need to format the disk&quot; prompt or <code>diskpart clean</code>. The host then usually:</p>
+<ol><li>writes a partition map at the start of the disk (Apple Partition Map for a<p>Mac, MBR for Windows, sometimes GPT);</p></li><li>writes the filesystem structures and the first files (HFS+ for a Mac,<p>FAT32 for Windows);</p></li><li>may send <code>MODE SELECT</code> (0x15/0x55) to set write/verify parameters and may<p>send <code>FORMAT UNIT</code> (0x04), depending on the host and the disk&#x27;s reported capabilities;</p></li><li>flushes with <code>SYNCHRONIZE CACHE</code> (0x35), then ejects (<code>START STOP UNIT</code>,<p>0x1b) or simply stops writing.</p></li></ol>
+<p>The important consequence is that a host can initialise a disk using ordinary <code>WRITE(10)</code> commands. <code>FORMAT UNIT</code> is optional. A bridge that only watches for <code>FORMAT UNIT</code> would miss the common macOS and Windows path.</p>
+<h2 id="2-what-the-current-bridge-does">2. What the current bridge does</h2>
+<p>The guest&#x27;s firmware answers the host through the USB mass-storage bridge. The bridge forwards each CBW, data phase and CSW; it does not understand the filesystem. The guest&#x27;s disk is served by the vdisk layer, which keeps guest writes in an overlay and exposes the backing image. The identity, capacity and Checkpoint pages are already model-specific and are the part the host uses to decide it is talking to an iPod.</p>
+<p>In Linux disk mode the path is different and already writable: <code>podium-usb</code> passes the whole vPod disk (or a card partition) to <code>podium-msc</code>, which opens it <code>O_RDWR</code> and <code>pwrite</code>s every SCSI write. <code>podium-msc</code> now reads the APM or MBR once through <code>firmware/runner/fwguard.h</code> and records the <code>Apple_MDFW</code>/type-0 range; a host write that overlaps that range gets the same <code>DATA PROTECT</code> sense as a write-protected medium. The guest&#x27;s own IDE write-through path uses the same header, so the default guest-bridge USB stack cannot bypass the guard. The media volume remains writable, so a Mac&#x27;s Erase on the IPOD volume can replace its HFS+ bytes without touching the firmware. The Linux disk responder also accepts a FAT32 media volume; the post-erase repair below is HFS+/APM specific.</p>
+<p>If the host writes an incompatible filesystem while the guest&#x27;s OS is running, three bad things can happen:</p>
+<ul><li>the guest&#x27;s cached catalog and settings point at blocks the host has<p>overwritten, so the guest can write stale data back over the new filesystem;</p></li><li>the guest may panic or hang because its mounted volume disappeared while it<p>was using it;</p></li><li>the host may see a disconnect or a stall mid-erase if the bridge is torn down<p>to protect the guest.</p></li></ul>
+<p>That is why an initialization path needs a broker rather than a direct pass- through.</p>
+<h2 id="3-the-storage-broker-design-only-not-implemented">3. The storage broker (design only; not implemented)</h2>
+<p>The broker is a small supervisor beside the runner and the vdisk. It owns the backing image and the decision of when the guest may touch it. The bridge keeps answering USB; only the guest&#x27;s operating system is paused and restarted.</p>
+<h3 id="control-surface">Control surface</h3>
+<p>Use a tmpfs control file or a Unix socket under <code>/run/podium/</code>, never a path in the guest&#x27;s filesystem. A minimal state machine is:</p>
+<table><thead><tr><th>State</th><th>Meaning</th></tr></thead><tbody><tr><td><code>idle</code></td><td>guest owns the image; host traffic is normal</td></tr><tr><td><code>host-init</code></td><td>the bridge saw a partition-table write, <code>FORMAT UNIT</code> or <code>MODE SELECT</code></td></tr><tr><td><code>snapshot</code></td><td>broker has flushed the guest overlay and saved a rollback image</td></tr><tr><td><code>host-write</code></td><td>guest OS paused; host&#x27;s writes go to the base image</td></tr><tr><td><code>verify</code></td><td>host has stopped writing/ejected; broker validates the new filesystem</td></tr><tr><td><code>guest-boot</code></td><td>identity refreshed; guest cold-boots from the new image</td></tr><tr><td><code>rollback</code></td><td>verification failed; restore the snapshot and cold-boot the old image</td></tr></tbody></table>
+<p>The broker writes the state and a short reason to a log readable over SSH, so a failed initialization is diagnosable without a serial console.</p>
+<h3 id="detecting-the-hosts-intent">Detecting the host&#x27;s intent</h3>
+<p>The bridge already sees the SCSI operation, LBA and length for every CBW. Add a detector beside its existing logging:</p>
+<ul><li><code>WRITE(10)</code>/<code>WRITE(12)</code>/<code>WRITE(16)</code> with an LBA in 0–3 begins a partition-<p>table write; include the operation and range in the broker event.</p></li><li><code>FORMAT UNIT</code> (0x04), <code>MODE SELECT</code> (0x15/0x55), <code>WRITE SAME</code> (0x41),<p><code>UNMAP</code> (0x42) or <code>SANITIZE</code> (0x48) is an explicit initialisation request. The real iPod&#x27;s response must be matched; if the firmware does not implement the command, the bridge/broker answers with the same status the model would and performs the erase itself.</p></li><li>A <code>SYNCHRONIZE CACHE</code> followed by <code>START STOP UNIT</code> (eject) is the natural<p>completion signal; a quiet period with no CBWs is the fallback.</p></li></ul>
+<p>The detector must not stall the host. It records the event and lets the current command complete while the broker prepares the snapshot. If the host is already writing the partition map, the guest must be paused before the first overlapping guest write, not after the host has finished.</p>
+<h3 id="pausing-and-snapshotting">Pausing and snapshotting</h3>
+<p>The broker asks the runner to pause the guest&#x27;s operating system, not the USB bridge. The guest&#x27;s USB stack, the SCSI transport and the bridge stay alive, so the host sees the same device and the same in-flight command. Before the pause:</p>
+<ol><li>flush the guest&#x27;s block cache and the vdisk overlay;</li><li>write the overlay to a staging file and record its checksum;</li><li>copy or reflink the base image to a rollback file (or use the existing<p>snapshot mechanism);</p></li><li>stop the guest CPU at a safe point and mark the volume as owned by the host.</li></ol>
+<p>The bridge must not send a USB reset, a detach or a new descriptor set. A host that is halfway through an erase does not tolerate re-enumeration.</p>
+<h3 id="letting-the-host-initialise">Letting the host initialise</h3>
+<p>While the guest is paused, the broker routes the host&#x27;s writes to the base image. There are two sub-cases:</p>
+<ul><li><strong>Normal partition/filesystem writes.</strong> The host&#x27;s <code>WRITE(10)</code> calls are<p>already the data path; the broker simply keeps the guest from reading or writing the same blocks. It does not need to parse HFS+, APM, MBR or FAT32 to accept the write; it only needs to validate the result.</p></li><li><strong>Explicit <code>FORMAT UNIT</code>/<code>MODE SELECT</code>.</strong> If the model&#x27;s firmware does not<p>implement the command, the broker synthesises the model&#x27;s status and erases the image (or the selected region). The host continues with its normal partition/filesystem writes. If the firmware does implement the command, the guest&#x27;s own answer is used and the broker only pauses/snapshots.</p></li></ul>
+<p>After the host stops writing or ejects, the broker verifies the result:</p>
+<ul><li>a recognised partition map (APM, MBR or GPT) and a filesystem the intended<p>host and the iPod firmware can use (HFS+ for macOS, FAT32 for Windows);</p></li><li>the expected capacity and block size;</li><li>a valid <code>iPod_Control</code> layout, or the ability to create one;</li><li>the model identity files.</li></ul>
+<p><code>podium-usbd</code> calls <code>podium-drive host-format-repair</code> at disk-mode exit. It accepts an in-place HFS+ volume, restores the firmware bytes at sector 63, and adds the <code>Apple_MDFW</code> entry when the map has room. It refuses to write a firmware image across a new HFS+ volume that starts at sector 64, because that would corrupt the media the host just made; it also refuses a firmware entry that is smaller than the image. <code>podium-drive prepare-apm</code> remains the boot-time idempotent repair. A FAT32 media volume is writable in disk mode but has no post-erase repair here; its firmware remains protected by the write guard.</p>
+<p>While the <strong>guest&#x27;s own USB</strong> is serving the host, the same guard rejects firmware writes, but there is no pause/rollback broker yet. A format issued while the guest is running can race the guest&#x27;s own filesystem writes. The safe order for an untested Mac volume erase is to stop the guest, or set <code>/data/podium/usb-linux-disk</code>, so the Linux disk responder owns the medium. A <code>PODIUM_DISK_OVERLAY</code> session stores writes in the runtime overlay and does not persist a host format to the base disk; do not format in that mode.</p>
+<p>On success it writes the current model&#x27;s <code>SysInfo</code>/<code>SysInfoExtended</code> (<code>ModelNumStr</code>, serial, FamilyID, UpdaterFamilyID, FireWire GUID), updates the volume label and any boot-sector metadata, and cold-boots the guest from the new image. On failure it restores the snapshot and cold-boots the old image; the host sees a failed erase, not a dead player.</p>
+<h3 id="storage-locations-and-identity">Storage locations and identity</h3>
+<p>The backing image may live in internal flash or on the microSD card. The broker selects the image through a manifest and a symlink or bind mount, and the runner opens the selected path; the host must see the same capacity and the same model before and after a move. The format path must not change the model: a 5.5G firmware presents the 5.5G identity (the development player is <code>MA450</code>, FamilyID 6, UpdaterFamilyID 20, serial <code>8K729182V9R</code>), and a 7G firmware presents the 7G identity. The USB serial, the FireWire GUID in both SysInfo files and the Checkpoint pages are one identity, as described in <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fryan-specter%2Fy2linux-vpod%2Fblob%2FHEAD%2Fdocs%2FUSB-SYNC.md"><code>USB-SYNC.md</code></a>.</p>
+<h3 id="crash-safety">Crash safety</h3>
+<p>The broker owns three invariants:</p>
+<ol><li>The host never sees the USB device disappear during an initialization.</li><li>The guest never boots on a partially written filesystem.</li><li>A failed or interrupted format leaves a bootable old image.</li></ol>
+<p>A snapshot before the first host write and a cold boot after verification give all three. The guest&#x27;s saved RAM snapshot must be invalidated when the disk changes; the runner already drops a snapshot older than the drive.</p>
+<h2 id="4-test-plan">4. Test plan</h2>
+<p>The disk-mode write, firmware guard and repair have host unit coverage (<code>firmware/poc/tests/test-msc.c</code> and <code>test-drive-path.sh</code>); the live Mac whole-disk erase has not been run. The smallest useful live test is a scratch image, not the owner&#x27;s library:</p>
+<ol><li>Create a blank image with the same capacity and a valid model identity.</li><li>Boot the vPod from it; let macOS see the unformatted disk.</li><li>Use Disk Utility&#x27;s <strong>Erase</strong> (APM + HFS+) and confirm the host completes.</li><li>Repeat with a Windows host using the initialise prompt or <code>diskpart</code>.</li><li>After each host format, verify the guest cold-boots, Finder/Music mounts the<p>volume, and a small sync completes.</p></li><li>Capture the bridge log during the format and run<p><code>tools/usb-trace.py --check</code>; the initialise rows must be present, and the read/write LBA ranges must show the partition-table write.</p></li><li>Interrupt the format at the snapshot, host-write and verify states and<p>confirm the rollback boots the old image.</p></li><li>Compare the command sequence, statuses and identity pages with a capture of<p>the same operation on a real iPod of the matching model. Do not claim equivalence from the vPod alone.</p></li></ol>
+<p>The host may take minutes to write 100 GB; the broker&#x27;s quiet-period timeout must be longer than the host&#x27;s pauses, and the USB bridge must keep answering <code>TEST UNIT READY</code> throughout.</p>
+<h2 id="5-what-is-missing">5. What is missing</h2>
+<ul><li>The <strong>guest-session</strong> broker (pause, snapshot, rollback while the firmware&#x27;s<p>own USB stack is serving the host) is still design only. The implemented path is Linux disk mode, where no guest owns the filesystem.</p></li><li>The vdisk has no pause/snapshot/rollback handshake for a host-owned write.</li><li>No <code>FORMAT UNIT</code>/<code>MODE SELECT</code> response matching a real iPod has been<p>recorded. Hosts normally initialise with ordinary WRITE(10), which the disk-mode responder already accepts.</p></li><li>A live Mac volume erase on the Y2 over USB, a live Windows initialisation,<p>and a whole-disk Mac APM erase at sector 64 have not been run. The latter is refused by design, and the image test now shows why: Disk Utility&#x27;s whole-disk erase drops <code>Apple_MDFW</code> and puts HFS+ at sector 64.</p></li><li>The Windows probe is written but has not been run on a Windows host; Windows&#x27;<p>built-in FAT32 formatter also cannot make a volume over 32 GB, so a large vPod needs the iPod-aware restore path or a large-FAT32 tool.</p></li><li>USB/IP export from the Y2 host is still blocked by the UDC enumeration, and<p>the Mac has no native USB/IP server; neither blocks the local Mac test, but both block the remote logic-analyzer plan.</p></li></ul>
+<p>The live trace is the baseline: it shows the current setup path works through mount and sync writes, and it shows exactly which commands a host erase adds. The analyzer and this design are the groundwork; the broker is the next code change.</p></article><p class="lumen-doc-footer-note">These are RepriseOS (for devs)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">ryan-specter's <em>RepriseOS (for devs)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=ryan-specter%2Fy2linux-vpod&amp;software=repriseos-for-devs-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Remote lab: the Linux workstation, the Mac and the player - Innioasis Updater</title>
+  <meta name="description" content="Remote lab: the Linux workstation, the Mac and the player This is the working arrangement for the Linux workstation, the Mac and the Y2. It contains no private keys or pa">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-remote-lab.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Remote lab: the Linux workstation, the Mac and the player - Innioasis Updater">
+  <meta property="og:description" content="Remote lab: the Linux workstation, the Mac and the player This is the working arrangement for the Linux workstation, the Mac and the Y2. It contains no private keys or pa">
+  <meta property="og:url" content="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-remote-lab.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Remote lab: the Linux workstation, the Mac and the player - Innioasis Updater">
+  <meta name="twitter:description" content="Remote lab: the Linux workstation, the Mac and the player This is the working arrangement for the Linux workstation, the Mac and the Y2. It contains no private keys or pa">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-remote-lab.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-remote-lab.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · RepriseOS (for devs) · Y2</p><h1>Remote lab: the Linux workstation, the Mac and the player</h1><p class="lumen-lead">Community firmware package for the Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=repriseos-for-devs-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="remote-lab-the-linux-workstation-the-mac-and-the-player">Remote lab: the Linux workstation, the Mac and the player</h1>
+<p>This is the working arrangement for the Linux workstation, the Mac and the Y2. It contains no private keys or passwords: keys live in each user&#x27;s <code>~/.ssh</code> and are never committed, and each AI CLI keeps its own login.</p>
+<h2 id="endpoints">Endpoints</h2>
+<table><thead><tr><th>From</th><th>To</th><th>Command</th><th>Address</th><th>User</th><th>Key</th></tr></thead><tbody><tr><td>Linux</td><td>Mac</td><td><code>ssh mac</code></td><td><code>192.168.1.217</code></td><td><code>ryan</code></td><td><code>~/.ssh/mac_ed25519</code></td></tr><tr><td>Mac</td><td>Linux</td><td><code>ssh iridium-linux</code></td><td><code>192.168.1.253</code></td><td><code>deck</code></td><td><code>~/.ssh/iridium_linux_ed25519</code></td></tr><tr><td>Mac</td><td>Y2</td><td><code>ssh y2pod</code></td><td><code>192.168.1.248</code></td><td><code>root</code></td><td><code>~/.ssh/y2linux_ed25519</code></td></tr><tr><td>Linux</td><td>Y2 (Wi-Fi)</td><td><code>ssh y2wifi</code></td><td><code>192.168.1.248</code></td><td><code>root</code></td><td><code>~/.ssh/y2_ed25519</code></td></tr><tr><td>Linux</td><td>Y2 (USB)</td><td><code>ssh y2</code></td><td><code>10.42.0.1</code></td><td><code>root</code></td><td><code>~/.ssh/y2_ed25519</code></td></tr></tbody></table>
+<p>The Mac&#x27;s existing <code>y2</code> host is its Colima configuration and is left alone. <code>y2pod</code> is the player. The Mac and the player take DHCP leases: the addresses above are the ones measured on 2026-12-07 and re-measured on 2026-12-11 (the player&#x27;s Wi-Fi lease moved to <code>192.168.1.248</code>), and <code>tools/peers</code> and both <code>~/.ssh/config</code> files must be updated if a lease changes. The player&#x27;s <code>10.42.0.1</code> address is its USB network and exists only while that interface is up; Wi-Fi SSH is independent of the USB port.</p>
+<p>The Linux workstation runs <code>sshd</code> on port 22 and the Mac runs Remote Login. Both directions are key-only in practice; the Mac key is in the Linux <code>~/.ssh/authorized_keys</code> and the Linux key is in the Mac&#x27;s. The Mac key is also in the Y2&#x27;s <code>/root/.ssh/authorized_keys</code>, so the Mac can run the player tests without going through the Linux workstation. On the Mac, <code>~/.ssh/y2_ed25519</code> is a symlink to <code>y2linux_ed25519</code>, because <code>tools/peers</code> names the player key by its shared filename; a fresh Mac needs that symlink, the Linux key in its <code>authorized_keys</code>, and the <code>~/.zshenv</code> PATH entries before `tools/council doctor` reports all three machines reachable. The Y2 key is unrestricted: a <code>from=&quot;192.168.1.217&quot;</code> restriction was tried on 2026-12-07 and dropbear then denied the Mac, so it was reverted.</p>
+<h2 id="every-direction-and-the-one-that-does-not-work">Every direction, and the one that does not work</h2>
+<p>Each machine authenticates itself by key; no prompt is allowed in the loop. The matrix as measured on 2026-12-07:</p>
+<table><thead><tr><th>Direction</th><th>State</th><th>How</th></tr></thead><tbody><tr><td>Linux -&gt; Mac</td><td>works</td><td><code>ssh mac</code>, key <code>~/.ssh/mac_ed25519</code></td></tr><tr><td>Linux -&gt; Y2</td><td>works</td><td><code>ssh y2wifi</code> (Wi-Fi) or <code>ssh y2</code> (USB), key <code>~/.ssh/y2_ed25519</code></td></tr><tr><td>Mac -&gt; Linux</td><td>works</td><td><code>ssh iridium-linux</code>, key <code>iridium_linux_ed25519</code></td></tr><tr><td>Mac -&gt; Y2</td><td>works</td><td><code>ssh y2pod</code>, key <code>y2linux_ed25519</code>; the key was added to the player&#x27;s <code>authorized_keys</code> on 2026-12-07</td></tr><tr><td>Y2 -&gt; Linux</td><td>diagnostic only, blocked</td><td><code>dbclient -y -i /data/ssh/dropbear_client_ed25519 -p 22 deck@192.168.1.253</code>; the keyfile is missing on the player (2026-12-07), so the path stops at the key load</td></tr><tr><td>Y2 -&gt; Mac</td><td>diagnostic only, blocked</td><td><code>dbclient -y -i /data/ssh/dropbear_client_ed25519 -p 22 ryan@192.168.1.217</code>; the same missing keyfile</td></tr></tbody></table>
+<p>The Linux <code>Host mac</code> alias was stale at <code>.173</code> during the first pass; it now names <code>.217</code>, and the literal <code>ssh mac hostname</code> was re-run. The player is <strong>pulled from, never pushes</strong> in the supported coordination model. Its <code>/usr/bin/ssh</code> is a Dropbear <strong>server</strong> symlink, not a client; the earlier OpenSSH keys failed with <code>Exited: String too long</code>. A restricted Dropbear client (<code>/usr/bin/dbclient</code>) exists for manual diagnostics only, but its key (<code>/data/ssh/dropbear_client_ed25519</code>) is missing from the player on 2026-12-07, so that direction currently stops at the key load. The host entries are restricted to the player&#x27;s Wi-Fi lease of the day (<code>from=&quot;192.168.1.248&quot;</code> on 2026-12-11). Do not make council or mailbox delivery depend on it. The private half stays on the player and is never copied into a reply or a commit. A player-originated mailbox note is queued for the next host pull.</p>
+<p>The pull channel is the working path for bulk copies and coordination: <code>ssh y2 &#x27;tar cf - dir&#x27; | tar xf -</code> or <code>scp</code> from a host. <code>tools/mailbox</code> remains the coordination path; a player-originated note is queued locally for the next pull.</p>
+<h2 id="ai-clis">AI CLIs</h2>
+<p>Both machines run Claude Code 2.1.337 and Freebuff CLI 0.2.38. The two account logins are shared, so a quota message is not a broken login.</p>
+<h3 id="claude-code">Claude Code</h3>
+<ul><li>Linux: <code>/home/deck/.local/bin/claude</code>.</li><li>Mac: <code>/Users/ryan/.local/bin/claude</code>; <code>~/.zshenv</code> puts <code>~/.local/bin</code> and<p><code>/opt/homebrew/bin</code> on the non-interactive path, so <code>ssh mac claude</code> resolves.</p></li><li>The Mac&#x27;s login keychain is locked in an SSH session. On 2026-12-07 the Mac&#x27;s<p><code>~/.claude/.credentials.json</code> was seeded from the shared account&#x27;s working credentials (mode 0600) so <code>claude -p</code> works without unlocking it. That file is a credential: never copy it into the repository or a note. If the CLI answers <code>Failed to authenticate</code>, run <code>claude /login</code> in the Mac&#x27;s GUI session or unlock the keychain for that session; never put the password in a tracked file.</p></li><li>Both machines share one Claude account and its 5-hour and weekly windows. A<p>reply that is a quota message (<code>You&#x27;ve hit your weekly limit · resets ...</code>) proves the login; read the reset time instead of retrying. The Mac&#x27;s file holds the same account token as Linux&#x27;s; a refresh on one machine can invalidate the other&#x27;s refresh token, which was not exercised. The durable fix is a fresh <code>claude /login</code> in the Mac&#x27;s GUI session, or reseeding from whichever machine still authenticates.</p></li></ul>
+<p>Run a non-interactive prompt on either side with:</p>
+<pre><code class="language-sh">ssh mac &#x27;~/.local/bin/claude -p &quot;review docs/REMOTE-LAB.md&quot;&#x27;
+ssh iridium-linux &#x27;~/.local/bin/claude -p &quot;review docs/REMOTE-LAB.md&quot;&#x27;
+# Linux without spelling the path out:
+ssh iridium-linux &#x27;bash -lc &quot;claude -p \&quot;review docs/REMOTE-LAB.md\&quot;&quot;&#x27;</code></pre>
+<h3 id="freebuff-cli">Freebuff CLI</h3>
+<ul><li>Linux: <code>~/.local/bin/freebuff-cli</code>, installed under <code>~/.local/freebuff-cli</code>;<p>the desktop app remains <code>/usr/bin/freebuff</code>, so the two do not shadow each other. <code>bash -lc freebuff-cli</code> works over SSH.</p></li><li>Mac: <code>freebuff</code> from <code>/opt/homebrew/bin</code>; Node 26 and the CLI are installed,<p>and <code>~/.zshenv</code> puts the directory on the non-interactive path. `ssh mac freebuff -v<code>prints</code>0.2.38`.</p></li><li>The CLI is interactive: it has no one-shot prompt flag. Start it in a TTY:</li></ul>
+<pre><code class="language-sh">  ssh -t mac &#x27;cd ~/y2linux-vpod &amp;&amp; freebuff&#x27;
+  ssh -t iridium-linux &#x27;cd ~/iridium &amp;&amp; ~/.local/bin/freebuff-cli&#x27;</code></pre>
+<p>  Its TUI takes prompts normally over SSH. The Mac was verified this way on   2026-12-07: it drew the welcome screen and the Starter plan, with no login   prompt.</p>
+<ul><li>The Mac&#x27;s CLI stores its token in <code>~/.config/manicode/credentials.json</code><p>(mode 0600) with <code>tokenStore: &quot;keychain&quot;</code>; because that keychain is locked over SSH, the working account token was added to the same file on 2026-12-07. It is a credential: never commit or paste it. If the CLI asks to log in, seed the file from a signed-in machine or unlock the keychain. If the keychain is unlocked, the CLI may migrate the file token into it and remove the fallback; a later locked session would then need the keychain unlocked again.</p></li><li><strong>Owner decision, 2026-12-07:</strong> interactive Freebuff sessions over SSH and<p>agent-driven cross-machine prompts are allowed, alongside Claude. The unattended council scheduler still does not call Freebuff; its timer-driven path remains Claude-only. The earlier 2026-12-05 boundary was aimed at scripted automation, not at a person or an agent working through SSH.</p></li></ul>
+<h2 id="git">Git</h2>
+<p>The public GitHub repository is <code>https://github.com/ryan-specter/y2linux-vpod.git</code>. It is not the collaboration path for this lab: the Linux <code>origin</code> still points at it and a push needs a credential, so GitHub lags the shared bare. The Mac has a <code>gh</code> remote for GitHub, and the Linux tree keeps <code>origin</code> for the public repository. Commit and push to the bare below; publish to GitHub only when the owner asks for it.</p>
+<p>The two-machine working remote is the bare <code>/home/deck/y2linux-vpod.git</code> on the Linux workstation. It is reachable from both machines over SSH: the Mac&#x27;s <code>origin</code> is <code>iridium-linux:y2linux-vpod.git</code>, and the Linux tree&#x27;s <code>lab</code> remote is the same bare. <code>git fetch</code> and <code>git push</code> over those remotes are the collaboration path; a note or chat message does not replace a commit.</p>
+<p>Measured on 2026-12-07:</p>
+<table><thead><tr><th>Ref</th><th>Commit</th><th>What it is</th></tr></thead><tbody><tr><td><code>main</code></td><td><code>aa2b572</code></td><td>the Mac&#x27;s line; 4 commits not in <code>master</code></td></tr><tr><td><code>master</code></td><td><code>ed4b439</code></td><td>the Linux line; 57 commits not in <code>main</code></td></tr><tr><td><code>memory-extension-allocator</code></td><td><code>0ff1f18</code></td><td>the Mac&#x27;s feature branch</td></tr></tbody></table>
+<p>The measured divergence is `git rev-list --left-right --count origin/main...origin/master` = <strong>4/57</strong> on the Mac. The two lines carry commits with the same subjects at different hashes (<code>Build a static ARMv7 fsck.hfsplus for the player</code>, `Keep Freebuff out of every automated workflow`), so they are not fast-forwardable into each other. Do not force-push either line or merge them blindly: put new work on its own branch, push it to the bare, and fetch it on the other machine. The Linux <code>master</code> tracks <code>lab/master</code>; the Mac&#x27;s <code>main</code> tracks <code>origin/main</code>; the Mac&#x27;s feature branch is pushed as <code>origin/memory-extension-allocator</code>.</p>
+<p>Both working trees are dirty with in-progress work: 270 paths on Linux and 385 on the Mac were measured just before the setup commit on 2026-12-07, and the count moves as work lands. Commit only the files you changed; do not sweep another agent&#x27;s work into a commit (<code>tools/usb-matrix</code> is the current example: its working tree carries an unrelated <code>--vudc</code> implementation).</p>
+<p>The Linux <code>origin</code> remains the public GitHub repository; it lags the bare, and a push needs a credential. The Mac&#x27;s only remote is <code>origin</code>; its <code>gh/main</code> ref is a stale remote-tracking ref with no remote and is not used. The old <code>mac:/tmp/vpod-relay.git</code> remote is legacy and is not used; the Linux bare is the working mirror.</p>
+<p>The source control rules in <code>AGENTS.md</code> apply: no blobs, no owner keys, no reference trees.</p>
+<h2 id="player-tests">Player tests</h2>
+<p>The Y2 is reachable from either computer: <code>ssh y2wifi</code> or <code>ssh y2pod</code> at <code>192.168.1.248</code> (the lease measured on 2026-12-11), or <code>ssh y2</code> at <code>10.42.0.1</code> when its USB network is up. Read <code>AGENTS.md</code> first: the device lock is <code>/data/podium/LOCK</code>, the safe stop is only <code>podium-emulator</code>, <code>runner-y2</code> and <code>aplay</code>, and the player&#x27;s saved boot mode is the owner&#x27;s. <code>tools/test-all</code> is the host/build/live entry point; the USB and identity work is in <code>docs/USB-SYNC.md</code>, the SCSI trace analyzer and host-setup coverage in <code>docs/USB-TRACE.md</code>, the initialisation design in <code>docs/USB-FORMAT.md</code>, and the USB/IP staging in <code>docs/USB-IP-LINK.md</code>. Real iPod hardware testing starts when the Classic arrives; use the Mac for Finder/Music and the Linux workstation for USB and SCSI traces. Capture the bridge log with:</p>
+<pre><code class="language-sh">ssh y2pod &#x27;cat /data/podium/logs/usb-bridge.log&#x27; | tools/usb-trace.py --check</code></pre>
+<p>For the host side, <code>docs/MENTAL-MODEL.md</code> is the shared map and <code>docs/USB-HOST-MATRIX.md</code> is the generated format evidence. Re-run both host paths with the real firmware bytes in one command:</p>
+<pre><code class="language-sh">tools/usb-host-matrix matrix --firmware firmware/.cache/poc/firmware.bin</code></pre>
+<p>It runs the Windows MBR/FAT32 volume format on Linux, copies the tool and the firmware to the Mac over SSH, runs a real <code>diskutil eraseVolume</code> on an APM/ HFS+ image, and writes the result. It also records the locked Windows probe; <code>tools/usb-host-check.ps1</code> must run on an enrolled Windows host, and Windows&#x27; built-in FAT32 formatter cannot make a volume over 32 GB. The macOS path is a raw image because macOS has no USB/IP client; the final Mac acceptance is still one cable move and a Finder/Music mount.</p>
+<h2 id="host-side-checks-from-the-workstation">Host-side checks from the workstation</h2>
+<p><code>tools/test-all</code> ends each run with the USB/IP prerequisite table, and its Mac line is also the only automated check that the <em>host</em> side of the USB work is reachable. The runner never guesses a login, so name the credential:</p>
+<pre><code class="language-sh">Y2_MAC_USER=ryan Y2_MAC_KEY=~/.ssh/mac_ed25519 \
+    tools/test-all --only test-mailbox --device required</code></pre>
+<p>That turns the Mac line into <code>[ok]</code>; the remaining <code>[missing]</code> line is the player&#x27;s <code>usbip</code>/<code>usbipd</code> userspace daemon, which the rootfs still lacks. Use the same two variables for <code>ssh mac</code>-free scripts.</p>
+<p>On macOS, read the device agent with <code>/usr/bin/log</code>, not <code>log</code>: in zsh <code>log</code> is a builtin and swallows the predicate arguments. A source-list AppleScript over SSH may time out at the automation-permission boundary even when Music is idle; that does not mean the device failed to mount.</p>
+<h2 id="the-players-ssh-credential">The player&#x27;s SSH credential</h2>
+<p>The player makes its own SSH password on first boot and rewrites it after a rootfs update, so the current value exists only on the device:</p>
+<pre><code>ssh y2 &#x27;podium-ssh show&#x27;          # prints User: and Password:
+ssh y2 &#x27;podium-ssh randomise&#x27;     # replaces it with a new random one
+ssh y2 &#x27;podium-ssh show | sha256sum&#x27;   # a fingerprint, safe to compare</code></pre>
+<p>Consequences worth stating plainly:</p>
+<ul><li><strong>No note or document can be trusted to hold the current password.</strong> It is<p>stored at <code>/data/ssh/podium-credentials</code> (root, 0600) and regenerated by the platform, so a value written down is a snapshot that quietly goes stale. If a note and the device disagree, the device is right.</p></li><li><strong>Do not copy the value anywhere</strong>: not into a document, a commit, a <code>comms/</code><p>file, a shell transcript or a chat message. Compare a fingerprint instead.</p></li><li><strong>Keys are the normal path.</strong> <code>~/.ssh/y2_ed25519</code> logs in without a password<p>in every direction that works, so the password matters only for a fresh device or a recovery console. Treat the password as the break-glass route, not the daily one.</p></li><li><strong>Password login is a switch, and it is on since 2026-12-11.</strong><p><code>/data/ssh/password-auth</code> exists, so both listeners (USB and Wi-Fi) accept the password as well as the key; <code>podium-flags status</code> prints <code>password_auth=yes</code>. Remove that file to return to key-only login.</p></li><li>If a value has been exposed (a pasted transcript, a shared screen), rotate it<p>with <code>podium-ssh randomise</code> and update nothing but the places that consume it at run time.</p></li></ul>
+<h2 id="pushing-to-github">Pushing to GitHub</h2>
+<p><code>origin</code> is <code>https://github.com/ryan-specter/y2linux-vpod.git</code> and the local <code>master</code> fast-forwards from <code>origin/main</code>, so a push is always a plain fast-forward (checked with <code>git merge-base --is-ancestor origin/main master</code>).</p>
+<p>What blocks an unattended push: this clone&#x27;s credential helper is <code>Freebuff</code>, which asks the desktop app for a token, and with no desktop session to answer it the push simply hangs - <code>GIT_TERMINAL_PROMPT=0 git push origin master:main</code> returns 124 after its timeout, and <code>gh auth status</code> hangs the same way. Fetching works because the repository is public; only writes need the token.</p>
+<p>Two fixes, in order of preference:</p>
+<ol><li>A token in the environment the scheduler runs under:<p><code>GIT_ASKPASS=/bin/true git -c credential.helper= push https://x-access-token:$GH_TOKEN@github.com/ryan-specter/y2linux-vpod.git master:main</code> with <code>GH_TOKEN</code> provided by the operator&#x27;s secret store, never committed.</p></li><li>An SSH origin (<code>git@github.com:ryan-specter/y2linux-vpod.git</code>) plus a<p>deploy key, which is the only form that works with no interactive agent.</p></li></ol>
+<p>Until one of those exists, the working mirror is the <code>relay</code> remote (<code>mac:/tmp/vpod-relay.git</code>) plus the local bare <code>lab</code>, and the Mac pulls from <code>lab</code>. GitHub therefore lags the real tree; say so rather than implying a push.</p></article><p class="lumen-doc-footer-note">These are RepriseOS (for devs)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">ryan-specter's <em>RepriseOS (for devs)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=ryan-specter%2Fy2linux-vpod&amp;software=repriseos-for-devs-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

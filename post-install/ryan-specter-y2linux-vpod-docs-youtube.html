@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YouTube and YouTube Music on the player - Innioasis Updater</title>
+  <meta name="description" content="YouTube and YouTube Music on the player podium-youtube brings songs from YouTube and YouTube Music onto the player and into the same library everything else reads. There">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-youtube.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="YouTube and YouTube Music on the player - Innioasis Updater">
+  <meta property="og:description" content="YouTube and YouTube Music on the player podium-youtube brings songs from YouTube and YouTube Music onto the player and into the same library everything else reads. There">
+  <meta property="og:url" content="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-youtube.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="YouTube and YouTube Music on the player - Innioasis Updater">
+  <meta name="twitter:description" content="YouTube and YouTube Music on the player podium-youtube brings songs from YouTube and YouTube Music onto the player and into the same library everything else reads. There">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-youtube.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-youtube.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · RepriseOS (for devs) · Y2</p><h1>YouTube and YouTube Music on the player</h1><p class="lumen-lead">Community firmware package for the Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=repriseos-for-devs-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="youtube-and-youtube-music-on-the-player">YouTube and YouTube Music on the player</h1>
+<p><code>podium-youtube</code> brings songs from YouTube and YouTube Music onto the player and into the same library everything else reads. There is one copy of each track: the tool writes a file into the card&#x27;s <code>Add-to-iPod</code> folder, the library moves it into <code>Music</code> and lists it in the iPod database, and the tag tree and Rockbox&#x27;s view of the same volume see it too.</p>
+<p>It has two front ends: the native <strong>YouTube Music</strong> screen on the player (Tools &gt; YouTube Music) and the <code>podium-youtube</code> command over SSH. It is not a streaming player: it downloads, and the iPod software plays from its own disk as usual. The native screen starts with <strong>Sign in</strong> when no account is connected, then offers public search, account playlists and a library rescan; the same three paths are reachable from the Quick Menu.</p>
+<h2 id="what-the-player-needs">What the player needs</h2>
+<table><thead><tr><th>Program</th><th>Why</th><th>Where it goes</th></tr></thead><tbody><tr><td><code>yt-dlp</code> for ARMv7</td><td>resolves a video or playlist and downloads the audio</td><td><code>/data/podium/bin/yt-dlp</code>, <code>/data/bin/yt-dlp</code>, or <code>PATH</code></td></tr><tr><td><code>ffmpeg</code> (optional)</td><td>converts to AAC/M4A, writes tags, embeds the cover</td><td><code>/data/bin/ffmpeg</code> (or <code>PATH</code>)</td></tr><tr><td>network</td><td>Wi-Fi from the Linux menu</td><td>—</td></tr></tbody></table>
+<p>Without ffmpeg the tool takes YouTube&#x27;s own M4A stream, which the iPod plays, but it cannot re-encode a stream that only exists as Opus and cannot embed cover art. With ffmpeg it always produces M4A with tags and a cover.</p>
+<p><code>firmware/poc/fetch-youtube-tools.sh</code> downloads the current yt-dlp ARMv7 release and checks it against the digest GitHub publishes. The build scripts stage it into a package when it is present in <code>firmware/.cache/media-tools/</code>. ffmpeg is not fetched automatically: there is no upstream static ARMv7 build we can verify, so install one from the distribution or leave it out.</p>
+<h2 id="inside-repriseos">Inside RepriseOS</h2>
+<p>The <code>youtube-music.rvx</code> extension adds <strong>Music → YouTube Music</strong>. Its Account row starts the same Google device sign-in and shows the code and address on the player; <strong>Check sign-in</strong> polls once. The screen also lists **Liked Music<strong>, the account&#x27;s </strong>Playlists<strong> and a click-wheel </strong>Search**. Choosing a track queues <code>iridium-youtube-ctl download</code> on the host and returns at once, so the UI stays responsive; the track appears in the library after the next start, when the host ingests the drop folder. No password or token enters the guest.</p>
+<h2 id="signing-in">Signing in</h2>
+<p>There are two ways to sign in for private playlists and Liked Music:</p>
+<h3 id="1-on-device-code-sign-in-googlecomdevice-recommended">1. On-device code sign-in (<code>google.com/device</code>, recommended)</h3>
+<p>Create your own Google Cloud OAuth 2.0 client of type <strong>TVs and Limited Input devices</strong> with the <strong>YouTube Data API v3</strong> enabled, then place the downloaded client credentials at <code>/data/podium/youtube-oauth.json</code> (or pass <code>--youtube-oauth FILE</code> when building an owner flash package):</p>
+<pre><code class="language-json">{
+  &quot;client_id&quot;: &quot;YOUR_CLIENT_ID.apps.googleusercontent.com&quot;,
+  &quot;client_secret&quot;: &quot;YOUR_CLIENT_SECRET&quot;
+}</code></pre>
+<p>Then choose <strong>Tools → YouTube Music → Sign in</strong> on the player (the Quick Menu&#x27;s YouTube Music row opens the same native screen), or run:</p>
+<pre><code class="language-sh">podium-youtube login        # prints URL + code, polls until authorized
+podium-youtube playlists    # list your playlists (TSV)
+podium-youtube download-playlist &lt;ID&gt; --rebuild
+podium-youtube logout</code></pre>
+<p>Tokens are stored at <code>/data/podium/youtube-token.json</code> with mode <code>0600</code>. Offline OAuth flow tests run via <code>sh firmware/poc/tests/test-ytauth.sh</code>.</p>
+<h3 id="2-netscape-cookiestxt-fallback">2. Netscape <code>cookies.txt</code> fallback</h3>
+<p>For downloads where <code>yt-dlp</code> also needs browser session cookies, export a Netscape-format <code>cookies.txt</code> for <code>youtube.com</code> and run:</p>
+<pre><code class="language-sh">podium-youtube cookies /media/sd/cookies.txt</code></pre>
+<p>The file is copied to <code>/data/podium/youtube-cookies.txt</code> with mode 0600 and is never printed, logged or committed. To sign out, delete that file. A <code>cookies.txt</code> carries a session: treat it like a password and do not leave the original on the card.</p>
+<h2 id="commands">Commands</h2>
+<pre><code class="language-sh">podium-youtube status                      # tools, sign-in, counts
+podium-youtube list URL                    # entries of a playlist or channel
+podium-youtube sync URL...                 # download into the drop folder
+podium-youtube sync --limit 10 URL         # first ten entries
+podium-youtube sync --dry-run URL          # list, download nothing
+podium-youtube sync --rebuild URL          # update the iPod database now
+podium-youtube liked                       # Liked Music (list=LM)
+podium-youtube watch-later                 # Watch Later (list=WL)
+podium-youtube saved add NAME URL          # remember a playlist
+podium-youtube saved list
+podium-youtube saved remove NAME
+podium-youtube sync-saved [NAME]           # everything, or one playlist</code></pre>
+<p><code>sync</code> accepts any URL yt-dlp understands: a video, a playlist (public or, with the cookies file, private), a channel, or a channel&#x27;s playlists tab. <code>liked</code> and <code>watch-later</code> are shortcuts for the account&#x27;s own two lists.</p>
+<p>Downloaded tracks are already fetched tracks: yt-dlp&#x27;s archive file (<code>/data/podium/youtube-archive.txt</code>) records each video id, so syncing the same playlist again downloads only what is new.</p>
+<h2 id="where-the-files-go">Where the files go</h2>
+<pre><code>/media/sd/Add-to-iPod/&lt;title&gt; [&lt;id&gt;].m4a      the download
+        |
+        | podium-library --ingest (front end start, or --rebuild)
+        v
+/media/sd/Music/&lt;file&gt;                        the one copy of the track
+        |
+        +-- iPod_Control/Music/Fnn/PODnnnn      what the iPod database names
+        +-- /data/podium/library-views/...      symlinks by artist and genre
+        +-- .rockbox on the vPod drive          Rockbox&#x27;s own scan</code></pre>
+<p>The ingest moves the file, so the card does not hold it twice.</p>
+<h2 id="rebuilding-the-library">Rebuilding the library</h2>
+<p>The iPod software owns its database while it runs. The front end ingests the drop folder and rebuilds the database at each start, while the guest is stopped, so a download shows up after the next start. <code>--rebuild</code> does it immediately when the guest is not running; if it is, the tool says so and the next start still picks the file up.</p>
+<h2 id="limits">Limits</h2>
+<ul><li>Playlist <em>discovery</em> in the SSH tool is by URL. The RepriseOS screen lists<p>the account&#x27;s playlists and Liked Music; the SSH tool still saves URLs with <code>saved add</code>, and Watch Later has a shortcut because its id is fixed.</p></li><li>The RepriseOS screen queues one track at a time. It does not show download<p>progress or a failure that happens after the queue reply; the host log <code>/data/podium/logs/youtube.log</code> has the reason.</p></li><li>Audio only. Video for the iPod&#x27;s Videos menu is not handled.</li><li>The on-device screen and the SSH tool share the same token file; either can<p>sign in or out.</p></li><li>yt-dlp is updated by replacing the binary; YouTube changes its client<p>regularly, so a stale yt-dlp is the usual cause of a sudden failure.</p></li><li>Downloading is between the owner and YouTube&#x27;s terms; the player only does<p>what it is told with the account&#x27;s own session.</p></li></ul></article><p class="lumen-doc-footer-note">These are RepriseOS (for devs)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">ryan-specter's <em>RepriseOS (for devs)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=ryan-specter%2Fy2linux-vpod&amp;software=repriseos-for-devs-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>USB host format matrix - Innioasis Updater</title>
+  <meta name="description" content="USB host format matrix Generated 2026-12-05 13:18 UTC by tools/usb-host-matrix matrix . The firmware input is firmware/.cache/poc/firmware.bin sha256 8bddef7f0f9206e2...">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-usb-host-matrix.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="USB host format matrix - Innioasis Updater">
+  <meta property="og:description" content="USB host format matrix Generated 2026-12-05 13:18 UTC by tools/usb-host-matrix matrix . The firmware input is firmware/.cache/poc/firmware.bin sha256 8bddef7f0f9206e2...">
+  <meta property="og:url" content="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-usb-host-matrix.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="USB host format matrix - Innioasis Updater">
+  <meta name="twitter:description" content="USB host format matrix Generated 2026-12-05 13:18 UTC by tools/usb-host-matrix matrix . The firmware input is firmware/.cache/poc/firmware.bin sha256 8bddef7f0f9206e2...">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-usb-host-matrix.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-usb-host-matrix.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · RepriseOS (for devs) · Y2</p><h1>USB host format matrix</h1><p class="lumen-lead">Community firmware package for the Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=repriseos-for-devs-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="usb-host-format-matrix">USB host format matrix</h1>
+<p>Generated 2026-12-05 13:18 UTC by <code>tools/usb-host-matrix matrix</code>. The firmware input is <code>firmware/.cache/poc/firmware.bin</code> (sha256 <code>8bddef7f0f9206e2...</code>). The images hold the real firmware bytes but are not bootable vPod disks: this is a layout and host-formatter test, not a guest boot test.</p>
+<p>The question is narrow and important: can a host replace the data volume without moving or overwriting the firmware? This layer supports an in-place volume format and refuses a whole-disk repartition that discards <code>Apple_MDFW</code>; the firmware area is not disposable.</p>
+<table><thead><tr><th>Host</th><th>Layout</th><th>What actually ran</th><th>Result</th><th>Evidence</th></tr></thead><tbody><tr><td>Linux</td><td>Windows (MBR/FAT32)</td><td><code>mkfs.fat</code> in place</td><td>pass</td><td>firmware at 63, vfat at 32768, label IPOD, errors []</td></tr><tr><td>macOS</td><td>Mac (APM/HFS+)</td><td><code>diskutil eraseVolume HFS+</code> on the HFS+ partition, selected by type</td><td>pass</td><td>firmware at 63, HFS+ at 262208, header H+, map unchanged True, errors []</td></tr><tr><td>macOS</td><td>Mac whole-disk</td><td><code>diskutil eraseDisk HFS+ IPOD APM</code></td><td>not accepted</td><td>APM has no Apple_MDFW; HFS+ starts at 64; the vPod refuses this layout instead of overwriting the firmware</td></tr><tr><td>Windows</td><td>Windows (MBR/FAT32)</td><td><code>tools/usb-host-check.ps1</code></td><td>pending</td><td>no Windows host is enrolled in the lab</td></tr></tbody></table>
+<h2 id="what-this-proves">What this proves</h2>
+<ul><li><strong>Linux can replace the FAT32 volume in place.</strong> The MBR&#x27;s type-0 entry stays at 63, the FAT32 partition stays at 32768, and the firmware bytes are byte-identical afterwards.</li><li><strong>macOS can replace the HFS+ volume in place.</strong> A real <code>diskutil eraseVolume</code> on the Apple_HFS entry preserves the APM and <code>Apple_MDFW</code> exactly. Selecting the partition by type is not optional: the firmware is <code>s2</code> and the data volume <code>s3</code> in this layout; an index-based format hits the firmware.</li><li><strong>Whole-disk Mac erase is not supported.</strong> Disk Utility&#x27;s <code>eraseDisk</code> creates APM + HFS+ at sector 64 and drops <code>Apple_MDFW</code>. The vPod&#x27;s write guard and <code>host-format-repair</code> refuse that layout rather than write firmware across the host&#x27;s new media. Use the volume erase, or a restore path that rebuilds the iPod map.</li><li><strong>Windows is not claimed.</strong> The MBR/FAT32 contract is checked on Linux, but no Windows host ran the PowerShell probe. Windows&#x27; built-in FAT32 formatter also refuses volumes over 32 GB, so a real 80 GB+ vPod needs iTunes/Apple Devices or a large-FAT32 tool, as on a real iPod the large-volume path is the iPod-aware restore, not Explorer.</li></ul>
+<h2 id="reproduce">Reproduce</h2>
+<pre><code class="language-sh">tools/usb-host-matrix linux-format /tmp/win.img --firmware firmware/.cache/poc/firmware.bin --json
+tools/usb-host-matrix mac-remote --firmware firmware/.cache/poc/firmware.bin \
++    --ssh ryan@192.168.1.173 --key /home/deck/.ssh/mac_ed25519 --json
+tools/usb-host-matrix windows-pending</code></pre>
+<p>The USB/IP transport is measured separately; <code>docs/USB-TRANSPORTS.md</code> has the current direct and Mac-hop figures. macOS has no USB/IP client, so the working Mac host path is a cable test; this matrix runs the real Disk Utility operation on a raw image. USB/IP carries test devices between Linux hosts and the player, not to the Mac.</p>
+<h2 id="limits">Limits</h2>
+<ul><li>The images are not booted; a host format still needs a guest boot, Finder/Music mount and a sync for final acceptance.</li><li>The Linux row uses <code>mkfs.fat</code>, not Windows&#x27; formatter. Its MBR and FAT32 BPB are the Windows iPod layout, but the writer is Linux.</li><li>No real iPod was formatted; the firmware guard is checked on images and by the existing <code>test-msc</code> and <code>test-drive-path</code> host tests.</li></ul></article><p class="lumen-doc-footer-note">These are RepriseOS (for devs)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">ryan-specter's <em>RepriseOS (for devs)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=ryan-specter%2Fy2linux-vpod&amp;software=repriseos-for-devs-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

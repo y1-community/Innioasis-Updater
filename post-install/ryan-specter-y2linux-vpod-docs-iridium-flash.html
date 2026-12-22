@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iridium first-flash image - Innioasis Updater</title>
+  <meta name="description" content="Iridium first-flash image This is the image a player can be taken to in a single flash. It is a Y2Linux first-install release whose system image also carries the vPod, th">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-iridium-flash.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Iridium first-flash image - Innioasis Updater">
+  <meta property="og:description" content="Iridium first-flash image This is the image a player can be taken to in a single flash. It is a Y2Linux first-install release whose system image also carries the vPod, th">
+  <meta property="og:url" content="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-iridium-flash.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Iridium first-flash image - Innioasis Updater">
+  <meta name="twitter:description" content="Iridium first-flash image This is the image a player can be taken to in a single flash. It is a Y2Linux first-install release whose system image also carries the vPod, th">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-iridium-flash.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-iridium-flash.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · RepriseOS (for devs) · Y2</p><h1>Iridium first-flash image</h1><p class="lumen-lead">Community firmware package for the Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=repriseos-for-devs-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="iridium-first-flash-image">Iridium first-flash image</h1>
+<p>This is the image a player can be taken to in a single flash. It is a Y2Linux first-install release whose system image also carries the vPod, the Iridium selector, Reborn, Rockbox and its builds, the desktop, the wireless sender and the reviewed Wi-Fi/Bluetooth/FM firmware.</p>
+<h2 id="current-artifact-2026-12-03">Current artifact (2026-12-03)</h2>
+<ul><li>Folder: <code>firmware/out/iridium-9353-guide/Iridium-1.0.0-beta.9.3.53-r4-first-flash/</code></li><li>Archive: <code>firmware/out/iridium-9353-guide/Iridium-1.0.0-beta.9.3.53-r4-first-flash.zip</code></li><li>Archive size: <strong>343,343,118 bytes (327 MiB)</strong></li><li>Archive SHA-256:<p><code>67feea7daf49567011887dce510f97db801041601df8f1f2ea0de32b3d1d997b</code></p></li><li>Platform: Y2Linux <strong>1.0.0-beta.9.3.53</strong> (<code>baseline-305</code>, build commit<p><code>25f572b10bd28d69568f78ca105e69f40fa555ad</code>).</p></li><li>Iridium version: <strong>1.0.0-beta.9.3.53-iridium.4</strong>, update sequence <strong>21004</strong>.</li><li><code>Y2ROOT.img</code>: 512 MiB, <strong>17 MiB free</strong> (4,347 free 4 KiB blocks).</li><li><code>Y2DATA.img</code>: 800 MiB, <strong>522 MiB free</strong> (133,624 free 4 KiB blocks).</li><li><code>sha256sum -c SHA256SUMS</code> passes for every file in the folder.</li><li><code>e2fsck -fn</code> passes on both ext4 images.</li><li>Built with <code>--no-owner-key --iridium-revision 4</code>, the 5.5G 1.3 IPSW,<p>official Rockbox 4.0, PodBox, RockPod, the desktop root, <code>--radio-firmware firmware/.cache/radiofw</code> and the verified ARM <code>yt-dlp</code> 2026.11.23.</p></li></ul>
+<p>This exact archive has <strong>not been flashed or booted</strong>. Everything below under &quot;Verified in this build&quot; is a host-side check of the images; the live tests listed later were run on earlier 9.3.42 images with the same components.</p>
+<h2 id="single-experience-builds">Single-experience builds</h2>
+<p>The same builder also produces narrower images — iPod software only, one Rockbox build, or the desktop — that boot straight into that system and keep the Iridium menu only for radio, networking, USB, SSH and a <strong>Restart</strong> row. <code>firmware/iridium-build.py</code> and its local GUI wrap the flags, and every package can carry a 4:3 240p–360p splash until the guest&#x27;s first frame. The contract the player reads (<code>/data/podium/experience</code>), the presets and the firmware porter&#x27;s unpacked-image path are in <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fryan-specter%2Fy2linux-vpod%2Fblob%2FHEAD%2Fdocs%2FEXPERIENCES.md">docs/EXPERIENCES.md</a>.</p>
+<h2 id="wi-fi-bluetooth-and-fm-are-already-in-the-image">Wi-Fi, Bluetooth and FM are already in the image</h2>
+<p>The flash does <strong>not</strong> require a later <code>system.img</code> copy. The system image contains a seed at <code>/usr/share/podium/seed/podium/radiofw/</code> holding the nine reviewed files:</p>
+<ul><li><code>WIFI_RAM_CODE_MT6582</code>, <code>WMT_SOC.cfg</code>, <code>WIFI.defaults</code></li><li><code>BT.defaults</code></li><li><code>mt6572_82_patch_e1_0_hdr.bin</code>, <code>mt6572_82_patch_e1_1_hdr.bin</code></li><li><code>modem_1_2g_n.img</code></li><li><code>mt6627_fm_v1_patch.bin</code>, <code>mt6627_fm_v1_coeff.bin</code></li></ul>
+<p><code>S90conduit</code> copies the seed to <code>/data/podium/radiofw</code> on the first start, verifies <code>SHA256SUMS</code>, and hands the folder to Y2Linux&#x27;s own installer (<code>y2-platform firmware install</code>). If that installer is unavailable it copies the complete set to <code>/data/firmware/mt6582</code> (and the FM files to <code>/data/firmware/mt6582/mt6627/</code>) itself, then restarts the connectivity service. The files are checked against the platform&#x27;s reviewed digests both when the package is built and again on the player, so a mismatched file stops the install instead of producing a player with a broken radio.</p>
+<p>The package builder refuses to produce a radio-less image unless <code>--no-radio-firmware</code> is passed explicitly for a development build. The current artifact does not use that override.</p>
+<h2 id="partitions-written">Partitions written</h2>
+<p>Only <code>BOOTIMG</code>, <code>RECOVERY</code>, <code>ANDROID</code> (<code>Y2ROOT.img</code>) and <code>USRDATA</code> (<code>Y2DATA.img</code>). The scatter files are checked to select nothing else. Preloader, LK, the partition table, NVRAM, calibration, <code>PROTECT_*</code> and <code>SECCFG</code> are never written. <code>MT6582_preserve_data_scatter.txt</code> writes only <code>BOOTIMG</code> and <code>ANDROID</code> for later updates.</p>
+<h2 id="what-is-inside">What is inside</h2>
+<ul><li>Y2Linux 1.0.0-beta.9.3.53 kernel and root filesystem.</li><li>The Iridium selector, with systems, Tools, Settings and Help.</li><li>Reborn and its Menu-hold watcher.</li><li>The 5.5G iPod software, version 1.3, and its firmware partition.</li><li>Official Rockbox 4.0, PodBox and RockPod. Each build has its own<p><code>.rockbox-&lt;id&gt;</code> folder on the vPod drive and its own <code>/data/podium/rb/&lt;id&gt;</code> label; music is shared. The runner maps the selected folder to <code>/.rockbox</code> while that build runs.</p></li><li>The Iridium desktop at <code>/data/iridium/desktop</code>: Xorg, Openbox, PCManFM,<p>tint2, LXTerminal, Rhythmbox with libgpod, x11vnc and the wheel pointer. The immutable bulk is in <code>Y2ROOT.img</code> under <code>/opt/iridium/desktop-ro</code>.</p></li><li><code>podium-wireless</code> (AirPlay 1 RAOP with L16, DLNA AVTransport, CastV2), the<p>ALSA tap and the Wireless audio pages.</p></li><li><code>podium-ytauth</code>, <code>podium-youtube</code>, <code>podium-games</code> and the library/ingest<p>tools. The flash also carries the verified ARM <code>yt-dlp</code> at <code>/data/podium/bin/yt-dlp</code>, so YouTube downloads work without a separate install; <code>ffmpeg</code> remains optional for conversion and embedded cover art.</p></li><li>Iridium Settings: Brightness (1-32), Click, auto-start, SSH on/off, SSH<p>login, remote desktop and the desktop password.</p></li><li>SSH <strong>off</strong> by default through <code>/data/podium/flags/manual/ssh_no</code>.<p>Remove that file over MTP or USB disk mode to enable the Wi-Fi listener. No owner key is included.</p></li></ul>
+<h2 id="first-boot">First boot</h2>
+<ol><li>Flash with SP Flash Tool <strong>Download Only</strong> (or<p><code>python3 flash-mtkclient.py /path/to/mtkclient</code>). Never use <em>Format All + Download</em> or <em>Firmware Upgrade</em>.</p></li><li>Let the first setup finish, then restart once.</li><li>The Iridium selector appears. The first start copies the seed to<p><code>/data/podium</code>, installs the radio firmware and starts the selected system.</p></li><li>SSH is off. For development, remove <code>ssh_no</code> from the player&#x27;s card root,<p>the iPod data-volume root, or <code>/data/podium/flags/manual/</code>.</p></li></ol>
+<h2 id="verified-in-this-build">Verified in this build</h2>
+<ul><li><code>SHA256SUMS</code> covers every package file and verifies.</li><li>Both ext4 images pass <code>e2fsck -fn</code>.</li><li>The radio seed contains the nine files and its <code>SHA256SUMS</code> verifies.</li><li><code>Y2ROOT.img</code> contains the PodBox and RockPod firmware and their drive<p>folders, the three Rockbox <code>.rockbox*</code> directories, <code>podium-ytauth</code>, <code>podium-games</code>, <code>podium-youtube</code>, <code>podium-emulator</code>, <code>podium-wireless</code>, the <code>S90conduit</code> radio-install block and the SSH-off flag.</p></li><li>The seed also carries the verified ARM <code>yt-dlp</code> at<p><code>podium/bin/yt-dlp</code> (checksum in <code>seed/SUMS</code>), so <code>podium-youtube</code> finds it at <code>/data/podium/bin/yt-dlp</code> on first boot.</p></li><li><code>podium-ytauth</code> is an ARM hard-float binary needing only <code>libssl.so.4</code>,<p><code>libcrypto.so.4</code> and libc; the 9.3.53 root filesystem provides the OpenSSL libraries.</p></li><li>No owner key is in the image.</li></ul>
+<h2 id="not-verified-and-not-claimed">Not verified, and not claimed</h2>
+<ul><li>This exact archive was not flashed or booted. The first boot, the radio<p>installer and the selector therefore remain a hardware test that needs the owner&#x27;s go-ahead.</p></li><li>The earlier live results (retailOS real-time audio, Rockbox real-time audio,<p>the desktop and Rhythmbox playing the vPod drive, Wi-Fi and Bluetooth from a staged radio set) were measured on 9.3.42 images. The same runner and tools are in this build, but they were not re-measured on 9.3.53.</p></li><li>The iPod software&#x27;s own USB &quot;Connected / Do not disconnect&quot; screens are<p>still in progress; the fallback is Linux disk mode with the iPod identity.</p></li><li><strong>No real iTunes/Finder sync on a Mac or Windows PC has been observed.</strong> As<p>of 2026-12-05T11:39Z the Y2 is on the Linux host with its HFS+ volume mounted read-only; the Mac has no <code>/Volumes/IPOD</code> and no iPod on its USB bus. The current device database is native <code>0x0d</code>, 148 tracks, sha256 <code>206d7ee13679506c3f91e47b38af573e6d54395ddc402c143a81ed6c717a17a6</code>, and <code>iTunesPrefs</code> byte <code>0x1F</code> is <code>1</code>; <code>test-itunesdb</code> passes. The outstanding action is to attach the Y2 to the Mac and run Finder&#x27;s iPod sync; see <code>docs/STATUS.md</code>.</p></li><li>The Classic 6G/7G software is encrypted and is not supported.</li><li>AirPlay receiver discovery from the player is still less reliable than a<p>manual <code>airplay:HOST:PORT</code>; DLNA to the living-room TV was verified earlier.</p></li></ul>
+<h2 id="earlier-artifacts">Earlier artifacts</h2>
+<p><code>firmware/out/full-r3/</code> and the older <code>firmware/out/iridium-flash/</code> are 9.3.42 builds. They are historical: the r3 image predates radio bundling, and the earlier image has no desktop. Do not use them for a fresh install when the 9.3.53 artifact above is present.</p>
+<h2 id="rebuilding">Rebuilding</h2>
+<pre><code class="language-sh">TMPDIR=&quot;$PWD/firmware/.tmp&quot; python3 firmware/make-flash-package.py \
+  --release firmware/.cache/rel/Y2Linux-1.0.0-beta.9.3.53-first-install \
+  --ipsw firmware/.cache/ipod/iPod_25.1.3.ipsw \
+  --rockbox firmware/.cache/rockbox/rockbox-ipodvideo-4.0.zip \
+  --rockbox-build &quot;podbox=firmware/.cache/rockbox/podbox-ipodvideo-5g.zip=PodBox|Album art and colours from the playing track&quot; \
+  --rockbox-build &quot;rockpod=firmware/.cache/rockbox/rockpod-ipodvideo-5g.zip=RockPod|A modern Rockbox build with its own themes&quot; \
+  --radio-firmware firmware/.cache/radiofw \
+  --desktop-root firmware/.cache/iridium/desktop-root.tar \
+  --no-owner-key --iridium-revision 4 \
+  --out firmware/out/iridium-9353-guide</code></pre>
+<p><code>firmware/.cache/radiofw</code> is derived from the owner&#x27;s stock <code>system.img</code> with <code>firmware/poc/radio_firmware.py</code>; it is a build input and is never committed. <code>make-flash-package.py</code> refuses a package whose radio set is missing or altered.</p></article><p class="lumen-doc-footer-note">These are RepriseOS (for devs)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">ryan-specter's <em>RepriseOS (for devs)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=ryan-specter%2Fy2linux-vpod&amp;software=repriseos-for-devs-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

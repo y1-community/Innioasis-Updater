@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Iridium desktop - Innioasis Updater</title>
+  <meta name="description" content="The Iridium desktop Iridium offers three experiences on the Y2, one at a time: the iPod systems the iPod software and the Rockbox builds, run by the vPod runtime, Reborn">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-desktop.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="The Iridium desktop - Innioasis Updater">
+  <meta property="og:description" content="The Iridium desktop Iridium offers three experiences on the Y2, one at a time: the iPod systems the iPod software and the Rockbox builds, run by the vPod runtime, Reborn">
+  <meta property="og:url" content="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-desktop.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Iridium desktop - Innioasis Updater">
+  <meta name="twitter:description" content="The Iridium desktop Iridium offers three experiences on the Y2, one at a time: the iPod systems the iPod software and the Rockbox builds, run by the vPod runtime, Reborn">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-desktop.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-desktop.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · RepriseOS (for devs) · Y2</p><h1>The Iridium desktop</h1><p class="lumen-lead">Community firmware package for the Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=repriseos-for-devs-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="the-iridium-desktop">The Iridium desktop</h1>
+<p>Iridium offers three experiences on the Y2, one at a time: the iPod systems (the iPod software and the Rockbox builds, run by the vPod runtime), Reborn (the Y2&#x27;s own music player) and the desktop described here. The Iridium menu starts each one and comes back when it ends. Only one runs, so none of them costs the others any CPU, memory or audio.</p>
+<h2 id="what-it-is">What it is</h2>
+<p>A small LXDE-style desktop on the player&#x27;s 480x360 panel:</p>
+<ul><li>Xorg with the framebuffer driver on <code>/dev/fb0</code>, input through evdev;</li><li>Openbox (window manager and session), PCManFM&#x27;s desktop and file manager,<p>LXTerminal, tint2 as the panel (launchers, windows, the time);</p></li><li>Rhythmbox with libgpod, so the vPod drive is a syncable iPod;</li><li>x11vnc, so the desktop can be used from a computer over Wi-Fi.</li></ul>
+<p>It is its own Alpine Linux (armv7, musl) root at <code>/data/iridium/desktop</code>, run in a chroot. It shares nothing with Y2Linux&#x27;s root except the kernel, so it cannot break the player&#x27;s own system, and it takes about 340 MB of the internal storage (fast, and not the owner&#x27;s SD card). The flash image carries it inside the data image (<code>Y2DATA.img</code>), so it works at the first boot.</p>
+<p>The first-flash data image has an 800 MiB ceiling, so the desktop&#x27;s immutable bulk does not live there: <code>usr/share/</code> and <code>usr/lib/libLLVM.so.22.1</code> are in the system image at <code>/opt/iridium/desktop-ro</code>, and <code>iridium-desktop</code> bind-mounts both into the desktop read-write before starting the session. The rest of the desktop, <code>apk</code> and <code>neofetch</code> stay in <code>Y2DATA.img</code> at <code>/data/iridium/desktop</code>; <code>usr/share</code> there is only empty mount targets. <code>apk</code> can update either half through the bind mounts.</p>
+<h2 id="starting-and-leaving">Starting and leaving</h2>
+<p>Choose <strong>Desktop</strong> in the Iridium menu. The menu asks which account (when there is more than one) and its password, typed with the wheel: the wheel picks a character, Center adds it, Left deletes, Play switches abc / ABC / 123 / symbols, Right logs in, Menu cancels. The password is checked against the desktop&#x27;s own accounts. The first account is <code>iridium</code> with the password <code>iridium</code> until it is changed in <strong>Settings &gt; Desktop password</strong>.</p>
+<p>The desktop ends, and the Iridium menu comes back, when the user</p>
+<ul><li>holds Menu and Play together for 2 seconds,</li><li>chooses Leave desktop (the desktop icon, the panel&#x27;s last launcher, or the<p>menu that holding Center opens), or</p></li><li>logs out from the desktop menu.</li></ul>
+<p><code>/usr/bin/iridium-desktop run USER</code> does the work: it binds <code>/proc</code>, <code>/sys</code>, <code>/dev</code> and the SD card into the root, starts a system bus for the desktop, mounts the vPod drive, starts the wheel pointer, Xorg, x11vnc (unless <code>/data/iridium/vnc-off</code> exists) and the session, waits for the session to end, and then stops every desktop process and releases every mount.</p>
+<h2 id="the-wheel-and-buttons-as-mouse-and-keyboard">The wheel and buttons as mouse and keyboard</h2>
+<p><code>iridium-pointer</code> reads the Y2&#x27;s buttons and drives a virtual mouse and a virtual keyboard (uinput):</p>
+<table><thead><tr><th>Control</th><th>Action</th></tr></thead><tbody><tr><td>Menu / Play</td><td>pointer up / down</td></tr><tr><td>Left / Right</td><td>pointer left / right (the four buttons are a D-pad; holding speeds up)</td></tr><tr><td>Wheel</td><td>scroll; a fast turn scrolls three steps</td></tr><tr><td>Center</td><td>left click; hold Center and move with the D-pad to drag</td></tr><tr><td>Center held</td><td>a menu by the pointer: Secondary click, Type here, Leave desktop</td></tr><tr><td>Menu + Play held 2 s</td><td>leave the desktop</td></tr></tbody></table>
+<p><strong>Type here</strong> shows the wheel keyboard by the pointer. Its tabs show the sets: abc, ABC, 123, symbols, and Enter, Tab, arrows; Play moves to the next set. The wheel picks from the strip (Enter is one turn back from the first character in every set), Center types it into the focused window, Left deletes, Right is a space, Menu closes the keyboard. The menu and keyboard are drawn by the pointer program itself over the X server&#x27;s socket, in the Iridium menu&#x27;s style.</p>
+<p><strong>Sound</strong>: apps play through the Y2&#x27;s own output (ALSA; Rhythmbox, for example, plays the iPod drive&#x27;s music). The speaker plays, or the headphones while a plug is in the jack, or the output chosen in Music plays on; the launcher opens the sound devices to the desktop&#x27;s audio group for the session.</p>
+<p>The panel&#x27;s first launcher is <strong>Applications</strong> (every installed app); the last one, and the desktop icon, is <strong>Leave desktop</strong>.</p>
+<p>Each step clicks (the Y2&#x27;s vibration motor), as in the menu and the guests.</p>
+<h2 id="the-vpod-drive-as-an-ipod">The vPod drive as an iPod</h2>
+<p>The vPod drive is a whole iPod disk inside the SD card&#x27;s second partition: its own partition table, the firmware partition, and the FAT32 data volume (partition 2, 16 MiB in) with <code>iPod_Control</code>. <code>iridium-vpod</code> mounts that volume through a loop device (the module <code>loop.ko</code>, built for this kernel by <code>firmware/poc/kmod/kernel/build-modules.sh</code>):</p>
+<ul><li>in the desktop, read-write at <code>/media/iPod</code>, owned by the user, with a<p>user-mountable fstab line so GIO gives it a volume. Rhythmbox&#x27;s iPod support then lists it under Devices as an iPod and syncs it through libgpod; PCManFM shows it under Places with an eject button.</p></li><li>in Reborn, read-only at <code>/data/music/iPod</code>, so Reborn&#x27;s library includes<p>the iPod&#x27;s music.</p></li></ul>
+<p>No iPod system runs while either is mounted, and the volume is flushed and released before the menu comes back, so it never has two writers.</p>
+<h2 id="remote-use">Remote use</h2>
+<p>With VNC on (Settings &gt; Remote desktop), connect a VNC viewer to the player&#x27;s Wi-Fi address, port 5900, while the desktop runs. The password is shown in Settings &gt; VNC password (made at random the first time, stored in <code>/data/iridium/vnc.pass</code>).</p>
+<h2 id="web-browsers">Web browsers</h2>
+<ul><li><strong>NetSurf</strong> (the panel&#x27;s globe, and <strong>Web</strong> on the desktop): a few MB,<p>quick on this ARMv7 player, in the desktop&#x27;s root.</p></li><li><strong>Firefox ESR</strong> (<strong>Firefox</strong> on the desktop): the full browser, about<p>250 MB, so it lives on the SD card&#x27;s apps volume (see <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fryan-specter%2Fy2linux-vpod%2Fblob%2FHEAD%2Fdocs%2FSTORAGE.md">STORAGE.md</a>). Install it with Iridium **Tools → Install Firefox** (Wi-Fi needed; <code>iridium-desktop install-firefox</code> makes the volume when it is missing). It uses about 280 MB of RAM. The flash image never carries it; until it is installed, the Firefox icon says how. The <code>iridium</code> account&#x27;s profile and disk cache also live on that volume, at <code>/opt/apps/iridium-mozilla</code>; <code>~/.config/mozilla</code> and <code>~/.cache/mozilla</code> are links to it, so browsing does not consume the small <code>/data</code> partition. <code>iridium-desktop</code> creates the target directory whenever the apps volume mounts, so the links keep working on a freshly built image.</p></li></ul>
+<h2 id="changing-the-desktop">Changing the desktop</h2>
+<p>The root is a normal Alpine system. From the desktop&#x27;s LXTerminal, ordinary <code>apk add PACKAGE</code>, <code>apk del PACKAGE</code> and <code>apk update</code> work: <code>/usr/bin/apk</code> hands the request to a root-owned package-manager helper, and the sudoers rule allows only <code>/sbin/apk</code>. <code>/data</code> is mounted <code>nosuid</code>, so the session places the helper on its <code>/dev/shm</code> tmpfs rather than changing the player&#x27;s mount flags. <code>neofetch</code> is not in the v3.24 repositories (it is in <code>edge/testing</code>); the current desktop image carries it, and a desktop started from an older image installs it once from <code>edge/testing</code> when the network is available. The root has about 70 MB free on <code>/data</code>. A large program can go on the apps volume instead: add its <code>/usr/lib</code> folder name to <code>/opt/apps/.binds</code> and the launcher binds <code>/opt/apps/&lt;name&gt;</code> over <code>/usr/lib/&lt;name&gt;</code> at every session. Iridium&#x27;s own settings for the session are in the root&#x27;s <code>/etc/xdg</code> (Openbox autostart and menu, tint2, PCManFM, libfm); the sources are in <code>firmware/poc/desktop-overlay/</code>. The flash image&#x27;s copy of the root comes from a working player (<code>tar --numeric-owner</code> of <code>/data/iridium/desktop</code>, then <code>firmware/make-flash-package.py --desktop-root TAR</code>); the build makes every file outside the home folder owned by root.</p></article><p class="lumen-doc-footer-note">These are RepriseOS (for devs)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">ryan-specter's <em>RepriseOS (for devs)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=ryan-specter%2Fy2linux-vpod&amp;software=repriseos-for-devs-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

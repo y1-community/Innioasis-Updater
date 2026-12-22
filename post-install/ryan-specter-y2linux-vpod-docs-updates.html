@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iridium updates - Innioasis Updater</title>
+  <meta name="description" content="Iridium updates Iridium is a Y2Linux system, and it updates the way Y2Linux does: Reborn's Settings → About & Updates → Check for Updates , then Update Now . The player d">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-updates.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Iridium updates - Innioasis Updater">
+  <meta property="og:description" content="Iridium updates Iridium is a Y2Linux system, and it updates the way Y2Linux does: Reborn's Settings → About & Updates → Check for Updates , then Update Now . The player d">
+  <meta property="og:url" content="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-updates.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Iridium updates - Innioasis Updater">
+  <meta name="twitter:description" content="Iridium updates Iridium is a Y2Linux system, and it updates the way Y2Linux does: Reborn's Settings → About & Updates → Check for Updates , then Update Now . The player d">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-updates.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-updates.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · RepriseOS (for devs) · Y2</p><h1>Iridium updates</h1><p class="lumen-lead">Community firmware package for the Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=repriseos-for-devs-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="iridium-updates">Iridium updates</h1>
+<p>Iridium is a Y2Linux system, and it updates the way Y2Linux does: Reborn&#x27;s <strong>Settings → About &amp; Updates → Check for Updates</strong>, then <strong>Update Now</strong>. The player downloads a signed package, checks it, writes the package&#x27;s recovery image, restarts into it, and the recovery replaces the system and boot images. <code>/data</code> is never written by an update, so music, settings, the desktop, the iPod software and the vPod drive stay as they are.</p>
+<h2 id="why-iridium-has-its-own-channel">Why Iridium has its own channel</h2>
+<p>A stock Y2Linux package carries a stock system image. Installed on an Iridium player, it would replace Iridium with plain Y2Linux. So an Iridium image:</p>
+<ul><li><strong>points its channel at Iridium&#x27;s releases</strong>:<p><code>/etc/y2linux/update-channel.json</code> names <code>https://github.com/ryan-specter/y2linux-vpod/releases/latest/download/manifest.json</code>. Every Y2Linux release is published there again, rebuilt with Iridium in it, so Reborn&#x27;s updates still arrive, with Iridium kept;</p></li><li><strong>trusts Iridium&#x27;s release key</strong> (<code>firmware/iridium-release.pub</code>, key id<p><code>iridium-release-20261201</code>) in addition to the Y2Linux keys, in <code>/etc/y2linux/update-trust.json</code> of the system image and of the initramfs in BOOTIMG and RECOVERY. The recovery that installs a package is the one inside that package, so it knows the key. A stock Y2Linux system refuses an Iridium package (&quot;unknown/revoked signing key&quot;); an Iridium system can still install a Y2Linux package if its channel is pointed back at Y2Linux;</p></li><li><strong>numbers its releases</strong> as the Y2Linux sequence plus Iridium&#x27;s revision<p>(1-99): for example, Iridium r1 on Y2Linux <code>1.0.0-beta.9.3.53</code> (sequence <code>21000</code>) is sequence <code>21001</code> (<code>1.0.0-beta.9.3.53-iridium.1</code>). Every Iridium build is newer than the Y2Linux release it is made from and older than the next one, so the updater&#x27;s replay and downgrade checks keep working.</p></li></ul>
+<h2 id="radio-firmware-bundling">Radio firmware bundling</h2>
+<p>Iridium flash packages bundle verified Wi-Fi, Bluetooth, and FM firmware blobs inside <code>/usr/share/podium/seed/podium/radiofw/</code> (installed to <code>/data/podium/radiofw</code> and verified file by file against <code>SHA256SUMS</code>) so first-time flashes bring up wireless hardware without needing a separate <code>system.img</code> transfer. <code>firmware/make-flash-package.py</code> refuses to build without a verified radio firmware set unless <code>--no-radio-firmware</code> is explicitly passed.</p>
+<p>An owner may point a player elsewhere with <code>/data/updates/channel.json</code> (<code>{&quot;schema&quot;:1,&quot;name&quot;:&quot;…&quot;,&quot;manifest_url&quot;:&quot;…&quot;}</code>); redirects are still limited to GitHub&#x27;s hosts, and authenticity comes from the signature, not the URL.</p>
+<h2 id="the-first-start-after-an-update">The first start after an update</h2>
+<p>The updater keeps the new system only when Reborn draws and reports itself healthy on its first start; otherwise it restores the previous system. While the update journal (<code>/data/updates/state.json</code>) says <code>PendingHealth</code>, the Iridium menu therefore starts Reborn instead of showing itself. Leaving Reborn (Menu held) shows the menu as usual.</p>
+<h2 id="iridiums-own-files-on-data">Iridium&#x27;s own files on /data</h2>
+<p>The system image carries a seed of <code>/data/podium</code> (guest images, Rockbox builds, defaults), installed once per image by <code>S90conduit</code>. Its <code>SUMS</code> list gives each file&#x27;s SHA-256; the list of the image before (<code>.seed-sums</code>) shows what the owner changed. A default the owner left alone is replaced by the new one; a file they changed (an iPod software they installed) or removed (<code>flags/manual/ssh_no</code>, removed to keep SSH on) stays as it is. Flags are first-boot defaults only.</p>
+<h2 id="publishing-a-release">Publishing a release</h2>
+<pre><code class="language-sh">python3 firmware/make-flash-package.py --release &lt;Y2Linux first-install folder&gt; \
+    --ipsw &lt;iPod 5.5G IPSW&gt; --rockbox &lt;rockbox zip&gt; --rockbox-build … \
+    --radio-firmware system.img --desktop-root firmware/.cache/iridium/desktop-root.tar \
+    --no-owner-key --iridium-revision N \
+    --update-key ~/.local/share/iridium/signing/iridium-release.key --out firmware/out/release</code></pre>
+<p>This writes the first-flash folder and zip (SP Flash Tool and mtkclient) and, beside them, <code>…-rN-update/</code> with <code>manifest.json</code>, <code>manifest.sig</code>, <code>rootfs.ext4.gz</code>, <code>bootimg.img.gz</code> and <code>recovery.img.gz</code>: the same three images, signed with Y2Linux&#x27;s own packager. Upload those five files and the zip to one GitHub release; &quot;latest&quot; is what players check. Raise <code>--iridium-revision</code> for every build on the same Y2Linux release; rebasing onto a new Y2Linux release starts again at 1.</p>
+<p>The private key is made once with Y2Linux&#x27;s <code>tools/update/package.py keygen</code> and stays in <code>~/.local/share/iridium/signing/</code> (mode 0600). It is never committed, copied into an image, or uploaded. Losing it means a new key, which only a new flash (or an update signed with the old key that adds the new one) can bring to players.</p>
+<h2 id="boot-splash-credits-and-modular-self-repair-iridium-repair">Boot Splash Credits and Modular Self-Repair (<code>iridium-repair</code>)</h2>
+<p>Iridium replaces the stock boot splash in <code>BOOTIMG</code>, <code>RECOVERY</code> (<code>sbin/reborn-splash</code>), and rootfs (<code>/usr/libexec/reborn-splash</code>, keeping <code>.y2linux</code> alongside it) with the static DRM KMS <code>iridium-splash</code> showing the Iridium wordmark while explicitly crediting <strong>Y2Linux</strong> and <strong>Reborn</strong>. Credits also appear in <strong>Settings &gt; About this player</strong>.</p>
+<p>To keep Iridium cleanly modular over upstream Y2Linux/Reborn changes without overwriting Reborn&#x27;s core tools (<code>/usr/bin/reborn</code>, <code>/usr/sbin/y2-*</code>):</p>
+<ul><li><code>iridium-repair snapshot</code> mirrors Iridium&#x27;s userspace binaries, <code>S90conduit</code>, splash binary, update channel, and trust key entry into <code>/data/iridium/overlay/</code> (plus a self-contained copy at <code>/data/iridium/repair.sh</code> on <code>/data</code>, which OTA updates preserve).</li><li>On boot (<code>S90conduit</code>), <code>/data/iridium/repair.sh check --quiet</code> verifies SHA-256 sums, confirms <code>S90reborn</code> remains <code>reborn.disabled</code>, and confirms <code>iridium-release-20261201</code> stays in <code>/etc/y2linux/update-trust.json</code>.</li><li>If an upstream update overwrote rootfs files while leaving <code>/data</code> intact, <code>iridium-repair repair</code> restores Iridium&#x27;s overlay atomically, backs up any updated upstream <code>/usr/libexec/reborn-splash</code> to <code>.y2linux</code>, and appends <code>iridium-release-20261201</code> back into <code>update-trust.json</code> <strong>without removing newly added upstream Y2Linux keys</strong>. You can also run <strong>Tools &gt; System self-repair</strong> from the player&#x27;s menu.</li></ul>
+<h2 id="checked">Checked</h2>
+<p>The packages were checked with Y2Linux&#x27;s own update core, built in its test mode against the images&#x27; trust files: the Iridium system and the recovery accept the package (every payload verified); a stock system refuses it. The boot images are rebuilt with Y2Linux&#x27;s own image writer only after it reproduces the shipped images byte for byte. Not yet done on a player: a complete over-the-air install.</p></article><p class="lumen-doc-footer-note">These are RepriseOS (for devs)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">ryan-specter's <em>RepriseOS (for devs)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=ryan-specter%2Fy2linux-vpod&amp;software=repriseos-for-devs-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

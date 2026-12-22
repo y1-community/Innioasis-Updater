@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Click-wheel games: bundles, layouts and the runtime boundary - Innioasis Updater</title>
+  <meta name="description" content="Click-wheel games: bundles, layouts and the runtime boundary A click-wheel game is an ARM program with its resources, artwork and a manifest, sold through the store as on">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-games.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Click-wheel games: bundles, layouts and the runtime boundary - Innioasis Updater">
+  <meta property="og:description" content="Click-wheel games: bundles, layouts and the runtime boundary A click-wheel game is an ARM program with its resources, artwork and a manifest, sold through the store as on">
+  <meta property="og:url" content="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-games.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Click-wheel games: bundles, layouts and the runtime boundary - Innioasis Updater">
+  <meta name="twitter:description" content="Click-wheel games: bundles, layouts and the runtime boundary A click-wheel game is an ARM program with its resources, artwork and a manifest, sold through the store as on">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-games.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-games.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · RepriseOS (for devs) · Y2</p><h1>Click-wheel games: bundles, layouts and the runtime boundary</h1><p class="lumen-lead">Community firmware package for the Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=repriseos-for-devs-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="click-wheel-games-bundles-layouts-and-the-runtime-boundary">Click-wheel games: bundles, layouts and the runtime boundary</h1>
+<p>A click-wheel game is an ARM program with its resources, artwork and a manifest, sold through the store as one <code>.ipg</code> download. The <code>.ipg</code> is a zip archive; on the player the same bundle is a directory whose root holds <code>Manifest.plist</code>. The iPod discovers games by scanning that directory. There is no iTunesDB row for them, and no host service has to run while a game is played.</p>
+<p>This document states what the volume must look like, how a bundle gets there, and which part of playing one the current runtime can and cannot do.</p>
+<h2 id="1-what-is-on-the-volume">1. What is on the volume</h2>
+<table><thead><tr><th>Family</th><th>Directory</th></tr></thead><tbody><tr><td>iPod Video 5G / 5.5G</td><td><code>iPod_Control/Games</code></td></tr><tr><td>iPod Classic 6G / 7G, nano 3G / 4G / 5G</td><td><code>iPod_Control/Games_RO</code></td></tr></tbody></table>
+<p>Each game is one directory below that, for example:</p>
+<pre><code>iPod_Control/Games_RO/com.popcap.zuma/
+    Manifest.plist
+    Executables/zuma.bin
+    Executables/zuma.sinf       (encrypted downloads only)
+    iTunesArtwork
+    ...</code></pre>
+<p><code>Manifest.plist</code> is the record the player reads. The fields this layer uses:</p>
+<table><thead><tr><th>Key</th><th>Meaning</th></tr></thead><tbody><tr><td><code>name</code></td><td>the title shown in the Games menu</td></tr><tr><td><code>GUID</code></td><td>the game&#x27;s identity; the player keys save data by it</td></tr><tr><td><code>Version</code></td><td>the game&#x27;s version</td></tr><tr><td><code>ExecutablePath</code></td><td>path to the ARM executable, relative to the bundle root</td></tr><tr><td><code>DRM</code></td><td><code>true</code> when the executable is protected</td></tr></tbody></table>
+<p>The directory name does not have to match the title. It does have to be unique and safe on FAT32; <code>podium-games</code> uses the GUID and replaces every other character with <code>_</code>.</p>
+<h2 id="2-encrypted-and-unencrypted-bundles">2. Encrypted and unencrypted bundles</h2>
+<p>The executable of a store download is encrypted, and <code>Executables/*.sinf</code> carries the signature that the player&#x27;s FairPlay path validates before it decrypts and runs the game. An unencrypted bundle has a plain executable, no <code>.sinf</code>, and <code>DRM</code> false.</p>
+<p><code>podium-games</code> copies either kind byte for byte during <code>install</code> and records which one it is. <code>patch</code> is the one command that changes a bundle: it replaces an encrypted executable with a payload from the catalog only when the catalog&#x27;s SHA-256 matches, moves the encrypted executable, signature and manifest to a ledger, and sets <code>DRM</code> false. <code>restore</code> copies that ledger entry back. Neither command invents a key or re-signs a file: the payload comes from the catalog, and the ledger puts the purchased bundle back. A bundle with no catalog row is left alone.</p>
+<p>An encrypted game can therefore be stored and synced now. Whether it runs is a property of the guest OS and its crypto path, not of the copy.</p>
+<h3 id="the-authorisation-file">The authorisation file</h3>
+<p>The keys that decrypt a purchased game live in one file on the player: <code>iPod_Control/iTunes/IC-Info.sidb</code>. iTunes creates it when a game is synced to that iPod, and it is bound to the iPod&#x27;s serial number: copying it to a player with a different serial authorises nothing. The player&#x27;s own FairPlay path reads the file at launch, decrypts the executable and runs it. No tool in this tree extracts a key, because a key removed from that file would not make the game run on a different identity.</p>
+<p>A vPod therefore needs the same identity and the same file. The runner already reads a real identity from <code>/data/podium/real-identity</code>, <code>/data/podium/apple-serial</code> and <code>/data/podium/firewire-guid</code>; the guest&#x27;s USB descriptors and the OS both use it. Put the donor&#x27;s serial and FireWire GUID in those files, copy <code>IC-Info.sidb</code> beside the games, and the guest&#x27;s own decryption path is the one that runs. On the player, the command <code>podium-usb serial set SERIAL</code> writes the serial and pins it, so a later profile change cannot have <code>serial heal</code> replace the number the auth file is bound to. <code>tools/make-firmware-disk.py --games</code> copies the library and the auth file. iTunes 10.7 is known to delete <code>IC-Info.sidb</code> on sync; keep a copy and restore it, or lock the file. The file is device data, not source: keep it out of the repository.</p>
+<h2 id="3-installing-a-bundle">3. Installing a bundle</h2>
+<p><code>podium-games</code> installs from the <code>.ipg</code> zip or from an already unpacked folder:</p>
+<pre><code class="language-sh"># A mounted vPod volume (disk mode, or the folder disk on the player)
+podium-games --root /Volumes/IPOD --layout classic install Zuma.ipg
+
+# The 5G/5.5G layout
+podium-games --root /Volumes/IPOD --layout video install Bejeweled.ipg
+
+podium-games --root /Volumes/IPOD list
+podium-games --root /Volumes/IPOD verify
+podium-games --root /Volumes/IPOD remove com.popcap.zuma
+podium-games --root /Volumes/IPOD --layout classic status
+podium-games --root /Volumes/IPOD --layout classic fetch
+podium-games --root /Volumes/IPOD --layout classic patch
+podium-games --root /Volumes/IPOD --layout classic restore</code></pre>
+<ul><li><code>--root</code> defaults to <code>PODIUM_GAMES_ROOT</code>, then <code>/media/iPod</code>, then the<p>folder disk at <code>/data/podium/disk</code>.</p></li><li><code>--layout auto</code> (the default) follows <code>/data/podium/usb-identity</code> and the<p>directories already present on the volume. If neither exists it refuses and asks for <code>--layout</code>; guessing would put the game where the firmware does not look.</p></li><li><code>--force</code> replaces an installed game with the same GUID, and recovers a<p>replacement that a crash interrupted between its two renames.</p></li><li><code>install</code> refuses zip members that are absolute or contain <code>..</code>, and refuses<p>an <code>ExecutablePath</code> that climbs out of the bundle, so a crafted <code>.ipg</code> cannot write or point outside the game directory.</p></li><li>The new tree is staged on the volume and renamed into place, so an<p>interrupted copy is never visible as a game.</p></li></ul>
+<p>A whole library installs in one pass. Point <code>install</code> at a folder of downloads and it installs every <code>.ipg</code> (and <code>.zip</code>) in name order, stopping at the first refusal:</p>
+<pre><code class="language-sh">podium-games --root /media/iPod --layout classic install ./downloads/</code></pre>
+<p><code>podium-games</code> does not write <code>IC-Info.sidb</code>; that file belongs to <code>iPod_Control/iTunes</code>, not to a game bundle, and it is copied by the disk builder below. <code>patch</code> removes only that game&#x27;s <code>.sinf</code> and changes its own <code>DRM</code> value; the authorisation file is untouched.</p>
+<h3 id="the-on-device-sync-pass">The on-device sync pass</h3>
+<p><code>iridium-vpod sync</code> is the path a computer sync takes. After it installs any bundle dropped in <code>/media/sd/Games</code> or the volume&#x27;s <code>Games</code> folder, it runs one <code>podium-games refresh</code>. That command downloads <code>catalog.tsv</code> and only the payloads for installed encrypted games, then replaces each encrypted executable whose GUID and <code>ExecutablePath</code> have a digest-checked row. The bundle&#x27;s art, audio and resources stay where the computer put them; only the executable and <code>.sinf</code> change, the manifest becomes <code>DRM false</code>, and the encrypted original is kept in the ledger.</p>
+<p>With no network the refresh fails as one line in <code>/data/podium/iridium-vpod.log</code> and the encrypted games stay installed, so a cable-only sync still works. With a network, a game that the computer re-synced as encrypted is playable without a second computer pass. This is automatic replacement, not redistribution: the catalog has the plain executables only, so the full <code>.ipg</code> (art and resources) still comes from a bundle the owner already has. A game deleted entirely from the volume cannot be rebuilt from the catalog alone.</p>
+<p>The catalog base is fixed at <code>https://raw.githubusercontent.com/ryan-specter/y2linux-vpod/main/games/clickwheel</code>. <code>PODIUM_GAME_BASE</code> overrides it for a mirror or a test. The catalog in this tree has 123 rows and its payloads are tracked under <code>games/clickwheel</code>; a loop over the catalog is the source of truth, not this count.</p>
+<h3 id="catalog-fetch-patch-and-restore">Catalog fetch, patch and restore</h3>
+<p><code>fetch</code> downloads <code>catalog.tsv</code> and only the payloads for encrypted games that are already installed. Its base defaults to <code>https://raw.githubusercontent.com/ryan-specter/y2linux-vpod/main/games/clickwheel</code>; set <code>PODIUM_GAME_BASE</code> to use a mirror or a local tree. <code>--catalog</code> selects the cache directory. A payload whose SHA-256 does not match the catalog is refused.</p>
+<p><code>patch</code> reads the catalog and replaces a game&#x27;s executable only when its GUID and <code>ExecutablePath</code> have a row. A game without a row is skipped, so one pass can cover a mixed library. The original executable, <code>.sinf</code> and manifest are kept below <code>.podium-games/ledger/&lt;GUID&gt;</code> on the volume, and <code>restore</code> puts them back. Use <code>--ledger DIR</code> to keep the originals somewhere else.</p>
+<p>The tool needs <code>unzip</code>, <code>awk</code>, <code>sed</code> and a POSIX shell. The player ships all of them; <code>firmware/poc/tests/test-games.sh</code> runs the same checks on a workstation, and an earlier revision of it also ran over SSH on the Y2.</p>
+<h3 id="the-itunes-path">The iTunes path</h3>
+<p>iTunes is expected to perform the same unpacking when it syncs an authorised game: it writes the bundle below <code>Games_RO</code> (Classic/nano) or <code>Games</code> (Video) and the firmware finds it on the next scan. That path was not exercised in this pass; the volume layout is the part this tool can check. <code>podium-games</code> is for bundles iTunes will not take: an unauthorised library, a preserved archive, or a bundle copied from another player. The volume layout is identical either way, so a game installed by one route is visible to the other.</p>
+<h3 id="carrying-a-library-into-a-built-guest-disk">Carrying a library into a built guest disk</h3>
+<p>Point <code>--games</code> at a backup of a real iPod volume (the folder that holds <code>iPod_Control</code>) or at its <code>Games_RO</code> folder:</p>
+<pre><code class="language-sh">python3 tools/make-firmware-disk.py /tmp/disk.img --games /media/ipod-backup</code></pre>
+<p>Every child directory with a <code>Manifest.plist</code> is copied below <code>iPod_Control/Games_RO/</code>, and <code>iPod_Control/iTunes/IC-Info.sidb</code> is copied when the source is a volume backup. A source with no game bundle is refused before the image is allocated, so a typo cannot produce a disk with an empty library. The auth file is copied byte for byte and never read.</p>
+<h2 id="4-what-runs-today-and-what-does-not">4. What runs today, and what does not</h2>
+<table><thead><tr><th>Part</th><th>State</th></tr></thead><tbody><tr><td>Bundle format, both layouts, install/list/verify/remove</td><td>implemented and tested</td></tr><tr><td>Catalog fetch, digest-checked patch, ledger restore, status</td><td>implemented; <code>firmware/poc/tests/test-games.sh</code> checks fetch, patch, ledger and restore</td></tr><tr><td>Sync through disk mode (<code>podium-usb</code>)</td><td>the volume is a normal iPod disk; games are ordinary files on it</td></tr><tr><td>Game discovery by a firmware that scans the directory</td><td>both layouts and the bundle shape match what the firmware scans; the Video 5G/5.5G retailOS scan is proven in this tree, the Classic scan is not yet observed; Rockbox uses its own plugins and does not read these bundles</td></tr><tr><td>Unencrypted game execution</td><td>needs a firmware that accepts an unsigned executable; the retail Video image does not</td></tr><tr><td>Encrypted game execution</td><td>the guest&#x27;s own FairPlay path reads <code>IC-Info.sidb</code> and decrypts the executable; the guest needs the donor&#x27;s serial for the file to be accepted. The OS&#x27;s only AES driver (guest <code>0x0802e87c</code>) runs the SoC&#x27;s AES engine at <code>0x38C00000</code> with a key supplied by software (key select 0, never a silicon key), and the Classic machine models that engine since 2026-12-12 (CBC, both directions, checked against the standard AES-128 CBC vectors). A request for a silicon key is refused and logged. A game launch on the Classic guest has not been observed yet</td></tr><tr><td>Classic 7G execution</td><td>The production S5L8702 machine boots the tracked 2.0.5 body and paints its Language / Welcome screen (<code>tools/test-classic-ui</code>). The main menu and a game launch are not reached, so game playback is unverified</td></tr></tbody></table>
+<p>The working runtime is the iPod Video 5G/5.5G. The Classic 7G runtime boots the real 2.0.5 firmware to its Language screen but does not reach its menu, so a game launch has not been observed on either target. The volume and identity plumbing is in place; the menu and game launch are the remaining blockers.</p>
+<h3 id="the-graphics-api-a-game-is-built-on">The graphics API a game is built on</h3>
+<p>The Classic 2.0.5 image contains the string <code>OpenGL ES-CM 1.1</code>. That is the GL ES 1.1 Common profile version string; the image does not name the library that produced it. Vincent is the open-source software GLES 1.1 implementation by Hans-Martin Will, and SourceForge&#x27;s 2007 news records Apple crediting Vincent on the new iPod nano, specifically for Cover Flow (<a href="https://sourceforge.net/p/ogl-es/news/2007/09/vincent-mobile-3d-rendering-library-credited-on-new-ipods/" target="_blank" rel="noopener noreferrer">https://sourceforge.net/p/ogl-es/news/2007/09/vincent-mobile-3d-rendering-library-credited-on-new-ipods/</a>). The Classic shares the S5L8702 family and the same GL ES string, so Cover Flow and the click-wheel games are software 3D, not a separate GPU: fixed point, no hardware acceleration, running on the ARM core. On the Y2&#x27;s Cortex-A7 the shortest path is native execution of that same ARM code (the runner&#x27;s template JIT already emits host ARM), not a new GLES emulator. Emulating a GPU would add work the guest never does.</p>
+<p>The Video image is different: its game services expose a 179-entry OpenGLES table and put commands in the VideoCore ring, as the section below records. A Video guest therefore needs the ring and its presenter modelled, or a T1 service that consumes the guest&#x27;s GL commands; a Classic guest does not.</p>
+<p>This is why the two machines share the HAL but not a graphics backend. The presentation stays the firmware&#x27;s: Vincent writes the guest&#x27;s own framebuffer, and <code>disp_compose()</code> copies what the guest programmed.</p>
+<h3 id="baseline-the-rendering-path-and-its-frame-time-today-2026-12-05">Baseline: the rendering path and its frame time today (2026-12-05)</h3>
+<p>This is the number any game optimisation is measured against. Nothing was optimised to get it.</p>
+<p>**The rendering path a game gets: OpenGL ES, through the VideoCore command FIFO.** The retail Video image (<code>osos.bin</code> md5 <code>5d4117fb…</code>) exports its services to loaded applications as eight tables: <code>miscTBD</code> (15 functions), <code>OpenGLES</code> (179), <code>Filesytem</code> (4), <code>Audio</code> (61), <code>Metadata</code> (152), <code>AsyncFileIO</code> (17), <code>InputEvents</code> (2) and <code>Settings</code> (3). The record layout (name, version, count, next-name pointer, functions, hash, count again) puts the 179-entry table at <code>0x794a8</code> under <code>OpenGLES</code>. Following direct calls for six levels, 82 of the 179 OpenGLES functions reach the GL FIFO flush <code>0x27eefc</code> (for example <code>0x26c58c → 0xc7e64 → 0x27f180 → 0x27f128 → 0x27eefc</code>), and <strong>no function in any table</strong> reaches the 2D frame flush <code>0x1650f8</code>, the display <em>present</em> <code>0x286b6c</code>, or the 2D fill and glyph kernels. So the only drawing interface a game is given is GL ES, which records commands into the 24 KB chip-side ring and rings doorbell <code>0xA5A50002</code> at chip <code>0x10000400</code> (<code>docs/RENDERING-PATHS.md</code> §3).</p>
+<p>Static evidence only. Both of Phase&#x27;s executables are encrypted (8.000 bits per byte, <code>DRM</code> true in its manifest), so which tables the game imports can&#x27;t be read. The claim is about the interface the firmware offers, not a traced game. At depth 12 every table reaches everything through shared error and UI code, so six levels is the bound that tells the tables apart. <code>tools/api-tables.py</code> reproduces the table list and the counts.</p>
+<p>**Frame time of a retail game in the layer today: none. No game frame can be produced.** Three independent blockers, each checked on 2026-12-05:</p>
+<table><thead><tr><th>Blocker</th><th>Evidence</th></tr></thead><tbody><tr><td>No game on the volume the guest boots</td><td>the player&#x27;s library (<code>sdb3</code>, HFS+) has <code>iPod_Control/{Device,iTunes,Music}</code> and no <code>Games</code>; this Linux host mounts it read-only, so Phase cannot be installed from here</td></tr><tr><td>Store games are FairPlay-encrypted</td><td><code>Phase_3167997.bin</code> / <code>Phase_3168002.bin</code>: entropy 8.000 bits/byte; the layer does not model the player&#x27;s crypto block (§4)</td></tr><tr><td>Nothing executes the GL FIFO, and the doorbell tears down the display</td><td><code>firmware/runner/dev_bcm.c:440-447</code>: any <code>0xA5A5xxxx</code> written to the doorbell calls <code>vc_publish()</code>, which clears every channel (<code>:374-381</code>), the 2D display channel included</td></tr></tbody></table>
+<p><strong>The number a game frame would add to.</strong> Measured live on the Y2 at 11:11Z with the retail OS running and its own USB holding the port. Runner md5 <code>6aeb87aa…</code>, front end <code>aa929ae4…</code>, CPU scaler (the default; <code>gpu=0</code>):</p>
+<table><thead><tr><th>Measure</th><th>Value</th><th>Source</th></tr></thead><tbody><tr><td>host cost to present one guest frame (wall)</td><td><strong>14.57 ms</strong> (avg of 2520 frames)</td><td><code>present: … avg_latency_us=14566</code> in <code>/data/podium/logs/emulator.log</code></td></tr><tr><td>host CPU for that present</td><td><strong>6.63 ms</strong></td><td>same line, <code>avg_cpu_us=6630</code></td></tr><tr><td>guest frames while idle on the USB screen</td><td>28 in 23 s (~1.2 fps; the firmware flushes only changed rows)</td><td><code>presents 2572 → 2600</code> in <code>/data/podium/run/runner.log</code></td></tr></tbody></table>
+<p>So a 2D frame already spends 14.6 ms in the host present alone. That leaves roughly 2 ms of a 60 fps budget, or 18 ms of a 30 fps budget, for the guest to draw. A GL game has no host path at all yet: its frame time stays undefined until something consumes the FIFO.</p>
+<p>Not measured: a game&#x27;s own frame time, the guest-side cost of drawing a frame (the idle USB screen draws almost nothing), the Lima presenter (<code>PODIUM_GPU=1</code>), and anything on a Classic runtime.</p>
+<h2 id="5-the-classic-7g-road">5. The Classic 7G road</h2>
+<p>The Classic is a different machine, not a different theme:</p>
+<ol><li><strong>S5L8702 platform</strong> — ARM926EJ-S at <code>0x08000000</code> DRAM, 64 KiB SRAM,<p>1 MiB NOR, the <code>0x3C……</code> interrupt/wheel/RNG block, LCD at <code>0x38200000</code>, compositor at <code>0x38900000</code>, I2S at <code>0x38400000</code>, PL080 DMA and CE-ATA. <code>docs/SYSTEM-MODEL.md</code> carries the register map and the RTXC task list.</p></li><li><strong>Boot identity</strong> — SysCfg/NOR identity and the 2.0.5 firmware container.<p>The set is tracked under <code>firmware/guest/classic-2.0.5</code> and built into the disk; the boot path clears the identity, ATA mount and <code>find_image</code> stages. The app-stage UI is the remaining wall.</p></li><li><strong>Display and input</strong> — the compositor&#x27;s layer descriptors, the panel push<p>and the wheel&#x27;s position/touch protocol. These are the game-visible blocks; menus alone do not prove them.</p></li><li><strong>Audio</strong> — the Classic decodes in a DSP block. Games with music need that<p>path replaced by Linux PCM, exactly as the Video path already does.</p></li><li><strong>Games</strong> — once the OS reaches its menus, <code>Games_RO</code> is already the right<p>layout and <code>podium-games</code> needs no change. An encrypted game runs only when the guest&#x27;s FairPlay finds the donor&#x27;s <code>IC-Info.sidb</code> and the same serial; that is the deliberate boundary.</p></li></ol>
+<p>The storage half is done so that the day the S5L8702 runtime boots, the games are already where the OS expects them.</p>
+<h2 id="6-rockboxs-own-games-and-demos">6. Rockbox&#x27;s own games and demos</h2>
+<p>Rockbox is a second firmware, not an iPod game bundle: its games and demos are <code>.rock</code> plugins under <code>/.rockbox/rocks/</code>. On the player&#x27;s folder disk the build has <code>games/doom.rock</code>, <code>quake.rock</code>, <code>duke3d.rock</code>, <code>wolf3d.rock</code>, <code>2048</code>, <code>brickmania</code>, <code>chessbox</code>, <code>chopper</code> and the rest, plus <code>demos/pictureflow.rock</code>, <code>cube.rock</code>, <code>demystify.rock</code>, <code>plasma.rock</code> and <code>fractals.rock</code>. Doom and Quake need their game data (<code>doom.wad</code>, <code>pak0.pak</code>) in the plugin&#x27;s search path; none was found on the disk, so those two are data-blocked, not runtime-blocked. PictureFlow needs album art to show covers; whether it renders its flow with none was not verified.</p>
+<p>The current folder disk reports &quot;Installation incomplete&quot; when the selector starts its Rockbox, PodBox or RockPod builds; whether the disk&#x27;s <code>.rockbox</code> (Version 4.0) and the selector&#x27;s builds form a matching set was not established. Until that is rebuilt, PictureFlow and the 3D demos could not be re-run in the 2026-12-07 pass. The Classic 7G runner and the Reprise 2.0.5 set are in this tree, but its UI is not reached, so its CoverFlow/games path is not tested here.</p>
+<h2 id="7-reproducing-the-checks">7. Reproducing the checks</h2>
+<pre><code class="language-sh">sh firmware/poc/tests/test-games.sh
+sh firmware/poc/tests/test-games-disk.sh</code></pre>
+<p>It builds zip archives in the delivered <code>.ipg</code> shape (encrypted, plain, one-line manifest, DRM-only, missing executable and unsafe paths), installs into both layouts, checks <code>list</code>, <code>verify</code>, replacement and crash recovery, removal, folder installs, a batch install and a hostile archive, and fails if anything escapes the volume. <code>test-games-disk.sh</code> builds a two-game volume in the shape of a real backup and reads the bundles and <code>IC-Info.sidb</code> back out of the image; it skips without the Classic firmware cache.</p></article><p class="lumen-doc-footer-note">These are RepriseOS (for devs)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">ryan-specter's <em>RepriseOS (for devs)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=ryan-specter%2Fy2linux-vpod&amp;software=repriseos-for-devs-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

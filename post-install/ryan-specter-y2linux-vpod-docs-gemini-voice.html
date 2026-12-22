@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gemini Voice, AI Assistant, and Dev Shell on Iridium - Innioasis Updater</title>
+  <meta name="description" content="Gemini Voice, AI Assistant, and Dev Shell on Iridium Iridium includes a lightweight Gemini assistant iridium-voice and a Node.js developer environment designed specifical">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-gemini-voice.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Gemini Voice, AI Assistant, and Dev Shell on Iridium - Innioasis Updater">
+  <meta property="og:description" content="Gemini Voice, AI Assistant, and Dev Shell on Iridium Iridium includes a lightweight Gemini assistant iridium-voice and a Node.js developer environment designed specifical">
+  <meta property="og:url" content="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-gemini-voice.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Gemini Voice, AI Assistant, and Dev Shell on Iridium - Innioasis Updater">
+  <meta name="twitter:description" content="Gemini Voice, AI Assistant, and Dev Shell on Iridium Iridium includes a lightweight Gemini assistant iridium-voice and a Node.js developer environment designed specifical">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-gemini-voice.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-gemini-voice.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · RepriseOS (for devs) · Y2</p><h1>Gemini Voice, AI Assistant, and Dev Shell on Iridium</h1><p class="lumen-lead">Community firmware package for the Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=repriseos-for-devs-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="gemini-voice-ai-assistant-and-dev-shell-on-iridium">Gemini Voice, AI Assistant, and Dev Shell on Iridium</h1>
+<p>Iridium includes a lightweight Gemini assistant (<code>iridium-voice</code>) and a Node.js developer environment designed specifically for the Innioasis Y2 (MT6582 quad-core ARMv7, 926 MB RAM, Alpine 3.24 musl desktop chroot).</p>
+<h2 id="resource-budget-on-mt6582">Resource Budget on MT6582</h2>
+<ul><li><code>iridium-voice</code> is a single static ARMv7 C binary (~434 KB on disk, under 5 MB RSS when idle) with zero external runtime dependencies beyond <code>curl</code> + CA certificates.</li><li>It uses X11 raw Unix sockets for focus inspection and <strong>X11 XTEST</strong> (<code>XTestFakeInput</code>) for text injection, so voice typing works identically in both <strong>Xvfb (<code>remote</code>)</strong> VNC sessions and <strong>Xorg (<code>mirror</code>)</strong> panel sessions, with fallback to <code>iridium-pointer</code>&#x27;s <code>uinput</code> <code>/run/iridium/type.fifo</code>.</li></ul>
+<h2 id="connecting-your-google-account">Connecting Your Google Account</h2>
+<p>Open <strong>Gemini Voice &amp; AI</strong> from the desktop menu or panel (or visit <code>http://&lt;player-ip&gt;:7420/setup</code> from a phone or computer on the same Wi-Fi network):</p>
+<ol><li><strong>Google AI Studio API Key (fastest):</strong> paste an API key from Google AI Studio and click Save. Stored under <code>/data/iridium/voice.json</code> (<code>0600</code>).</li><li><strong>Google OAuth 2.0 PKCE Sign-In:</strong> enter your Desktop OAuth Client ID (and optional Client Secret), click <strong>Start Google Sign-In</strong>, complete consent in your browser, and paste the callback code/redirect URL if on a headless device. Access tokens refresh automatically via the stored <code>refresh_token</code>.</li></ol>
+<p>You can also configure auth directly from the Iridium desktop shell or SSH:</p>
+<pre><code class="language-sh">iridium-voice auth --api-key YOUR_KEY
+# or check current status / focus / audio device:
+iridium-voice status</code></pre>
+<p>Turn Gemini Voice on/off from the Y2 selector menu under <strong>Settings &gt; Gemini AI</strong> (toggles <code>/data/iridium/gemini-off</code>).</p>
+<h2 id="context-aware-typing-strategy-auto-vs-verbatim">Context-Aware Typing Strategy (Auto vs Verbatim)</h2>
+<p>Before processing voice audio or text prompts, <code>iridium-voice</code> queries the X11 server (<code>GetInputFocus</code>, <code>WM_CLASS</code>, <code>_NET_WM_NAME</code>, <code>WM_NAME</code>) and calls the Gemini Interactions API (<code>POST /v1beta/interactions</code> with header <code>Api-Revision: 2026-05-20</code>, model <code>gemini-4-hydrogen</code> by default or <code>gemini-3.5-flash-lite</code>):</p>
+<ul><li><strong>Non-terminal windows</strong> (browsers, editors, forms): returns <code>action=&quot;type_verbatim&quot;</code> and types the dictated text verbatim into the focused field.</li><li><strong>Terminal windows</strong> (<code>lxterminal</code>, <code>xterm</code>, <code>rxvt</code>, etc.): understands intent such as <em>&quot;install firefox&quot;</em> or <em>&quot;check disk space&quot;</em> and synthesizes the matching Alpine/Iridium shell command (<code>iridium-desktop install-firefox</code>, <code>df -h</code>).</li><li><strong>Safety guardrails:</strong> destructive commands matching token boundaries (<code>rm</code>, <code>dd</code>, <code>mkfs</code>, <code>fdisk</code>, <code>parted</code>, <code>wipefs</code>, <code>flash</code>, <code>reboot</code>, <code>poweroff</code>, <code>shutdown</code>, <code>halt</code>, <code>:(){</code>, <code>chmod -r 777 /</code>) NEVER trigger <code>Enter</code> automatically and are typed for manual review first (<code>press_enter=false</code>).</li><li><strong>Verbatim mode</strong> (<code>gemini-3.5-transcribe</code> via the Files API): uploads WAV audio cleanly when strict speech-to-text transcription is requested.</li></ul>
+<h2 id="audio-input-hardware-note">Audio Input Hardware Note</h2>
+<p>The Y2 SoC ALSA card 0 exposes <code>00-00</code> Headphone/Speaker Playback and <code>00-02</code> FM Capture (a dummy DAI with no wired analog microphone). Consequently:</p>
+<ul><li><strong>Built-in Companion Web UI (<code>http://&lt;player-ip&gt;:7420</code>)</strong> works everywhere out of the box using your phone&#x27;s or laptop&#x27;s microphone (or text box) over Wi-Fi.</li><li><strong>On-device local recording</strong> activates automatically whenever a USB-C OTG microphone (<code>snd-usb-audio</code>) or Bluetooth HFP/SCO capture PCM appears in <code>/proc/asound/pcm</code> (explicitly ignoring the dummy FM DAI).</li></ul>
+<h2 id="gemini-cli-removed">Gemini CLI removed</h2>
+<p>The Google Node.js Gemini CLI and its browser-login support are no longer installed. The native Iridium AI client above remains a separate feature and uses the API-key/Companion setup, not the removed CLI. <code>freebuff</code> now offers the native client or an <code>IRIDIUM_FREEBUFF_HOST</code> SSH bridge only. The desktop keeps the generic <code>xdg-open</code> launcher because other applications can use it.</p>
+<h2 id="hardware-volume-buttons">Hardware Volume Buttons</h2>
+<ul><li><strong>Desktop &amp; Iridium menu:</strong> the Y2 physical Volume+ / Volume- buttons (<code>mt6582-keypad</code> <code>KEY_VOLUMEUP</code> / <code>KEY_VOLUMEDOWN</code>) control persisted <code>/data/iridium/volume</code> and ALSA <code>Master</code> (<code>-12 dB</code> speaker ceiling, <code>-24 dB</code> headphone ceiling) with a transient on-screen HUD in the desktop.</li><li><strong>iPod / Rockbox (vPod) mode:</strong> while the emulator runs an iPod or Rockbox guest, Volume+ / Volume- act as click-wheel steps (<code>&#x27;e&#x27;</code> / <code>&#x27;q&#x27;</code>) so volume on the Now Playing screen and menu scrolling work comfortably with one hand (<code>touch /data/podium/vol-invert</code> or <code>PODIUM_VOL_INVERT=1</code> swaps direction if desired).</li></ul></article><p class="lumen-doc-footer-note">These are RepriseOS (for devs)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">ryan-specter's <em>RepriseOS (for devs)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=ryan-specter%2Fy2linux-vpod&amp;software=repriseos-for-devs-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

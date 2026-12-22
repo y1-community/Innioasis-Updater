@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>System model - Innioasis Updater</title>
+  <meta name="description" content="System model How the Innioasis Y2 works, how the iPod Classic platform works, and how the two fit together so that a real iPod Classic OS can be the player's interface on">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-system-model.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="System model - Innioasis Updater">
+  <meta property="og:description" content="System model How the Innioasis Y2 works, how the iPod Classic platform works, and how the two fit together so that a real iPod Classic OS can be the player's interface on">
+  <meta property="og:url" content="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-system-model.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="System model - Innioasis Updater">
+  <meta name="twitter:description" content="System model How the Innioasis Y2 works, how the iPod Classic platform works, and how the two fit together so that a real iPod Classic OS can be the player's interface on">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-system-model.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-system-model.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · RepriseOS (for devs) · Y2</p><h1>System model</h1><p class="lumen-lead">Community firmware package for the Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=repriseos-for-devs-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="system-model">System model</h1>
+<p>How the Innioasis Y2 works, how the iPod Classic platform works, and how the two fit together so that a real iPod Classic OS can be the player&#x27;s interface on top of a full Linux system.</p>
+<p>This document is the shared mental model. It states facts, contracts and interfaces. It does not discuss where any of the knowledge came from.</p>
+<hr>
+<h2 id="1-what-we-are-building">1. What we are building</h2>
+<p>A firmware for the Innioasis Y2 that:</p>
+<ol><li>boots a complete Linux system (kernel, root filesystem, platform services),<p>exactly as the existing Linux port does, but</p></li><li>runs <strong>RetailOS 2.0.5</strong> (the iPod Classic 7G Rev C operating system) as the<p>only user-facing interface, and</p></li><li>lets RetailOS reach <strong>all</strong> of the Y2&#x27;s hardware — display, wheel, buttons,<p>DAC, speaker, storage, SD card, Bluetooth, Wi-Fi, FM radio, USB, battery, sleep — through a runtime that translates the iPod&#x27;s hardware accesses into Linux calls, and</p></li><li>adds a package system that extends the real iPod menus with new features<p>and third-party tweaks.</p></li></ol>
+<p>Success is not &quot;an iPod emulator&quot;. It is &quot;this Y2 is an iPod Classic that happens to have a 2012 Apple OS inside, with better hardware underneath&quot;.</p>
+<hr>
+<h2 id="2-target-device-innioasis-y2">2. Target device: Innioasis Y2</h2>
+<p>Board <code>eastaeon82_wet_kk</code>. Everything below is a property of the hardware we must serve.</p>
+<h3 id="21-compute-and-memory">2.1 Compute and memory</h3>
+<table><thead><tr><th>Item</th><th>Value</th><th>Consequence for us</th></tr></thead><tbody><tr><td>SoC</td><td>MediaTek MT6582</td><td>Quad Cortex-A7, ARMv7-A, NEON, VFPv4</td></tr><tr><td>Cores</td><td>4 × up to ~1.3 GHz</td><td>Guest runs on one core; the others serve decode, UI composition and services</td></tr><tr><td>RAM</td><td>992 MiB visible (<code>0x80000000</code>+<code>0x3e000000</code>)</td><td>The Classic needs 64 MiB for its guest; we have room for page cache and a decode pipeline</td></tr><tr><td>GPU</td><td>Mali-400 MP2</td><td>Free for 1.5× upscaling and Cover Flow-adjacent effects</td></tr><tr><td>Storage</td><td>7.8 GB eMMC</td><td>Internal music volume ~5.4 GiB; SD card on a second controller</td></tr></tbody></table>
+<h3 id="22-memory-map-facts-that-shape-the-design">2.2 Memory map facts that shape the design</h3>
+<table><thead><tr><th>Region</th><th>Address</th><th>Meaning</th></tr></thead><tbody><tr><td>DRAM</td><td><code>0x80000000</code></td><td>Linux physical memory base</td></tr><tr><td>Kernel entry</td><td><code>0x80008000</code></td><td>Where the bootloader jumps</td></tr><tr><td>Bootloader</td><td><code>0x81e00000</code></td><td>LK image, loaded by the preloader</td></tr><tr><td>Ramdisk</td><td><code>0x84000000</code></td><td>Where LK places the initramfs</td></tr><tr><td>Framebuffer</td><td><code>0xbfb00000</code></td><td>480×360 RGB565, 960-byte stride, 5 MiB window</td></tr><tr><td>Connectivity carve-out</td><td><code>0xbdf00000</code> + <code>0xbe000000</code></td><td>Radio MCU firmware and shared memory; must never be reused</td></tr><tr><td>Modem/radio window</td><td><code>0xbf600000</code></td><td>Reserved; the Linux side does not touch it</td></tr></tbody></table>
+<h3 id="23-display">2.3 Display</h3>
+<ul><li>Panel: 480 × 360, MIPI-DSI, controller GC9503V or ST7701S (two panel types<p>ship; both must work).</p></li><li>Pixel format handed over by the bootloader: RGB565, stride 960 bytes.</li><li>Linux drives it through the MediaTek display pipeline (OVL/RDMA/COLOR/DSI).</li><li>480 × 360 is exactly <strong>1.5×</strong> the iPod Classic&#x27;s 320 × 240. This is the single<p>most useful coincidence in the project: the guest&#x27;s frame can be presented with a fixed 3:2 upscale and no letterboxing.</p></li></ul>
+<h3 id="24-input">2.4 Input</h3>
+<ul><li><strong>Click wheel</strong>: a separate APT32F-class microcontroller, not GPIO. It reports<p>detents and touches over a serial link; Linux exposes it as an input device.</p></li><li><strong>Buttons</strong>: five GPIO keys — previous, menu/back, next, play/pause, select.</li><li><strong>Haptics</strong>: vibration motor on its own regulator, driven as force feedback.</li><li>The iPod wheel is a quadrature/position device with a centre button and four<p>switches. Mapping is therefore: Y2 detents → wheel position deltas; Y2 keys → iPod switch states; Y2 motor → iPod &quot;clicker&quot; requests.</p></li></ul>
+<h3 id="25-audio">2.5 Audio</h3>
+<ul><li>Path: MT6582 audio front-end → I2S → <strong>Cirrus CS43131</strong> DAC → <strong>AW87559</strong><p>speaker amplifier, plus the headphone jack.</p></li><li>The DAC is substantially better than the iPod&#x27;s Cirrus CS42L55. Guest PCM is<p>passed through untouched; no resampling unless the source rate demands it.</p></li><li>The speaker is mono and has its own amplifier enable.</li></ul>
+<h3 id="26-connectivity-one-subsystem-three-functions">2.6 Connectivity (one subsystem, three functions)</h3>
+<p>A single MediaTek connectivity block provides Wi-Fi, Bluetooth and FM receive. It has its own MCU, its own firmware in the reserved DRAM window, and a shared mailbox/DMA interface to the application processor. Linux drives it through the platform&#x27;s connectivity driver and user-space radio daemons.</p>
+<p>This matters because **the iPod OS has no Bluetooth stack, no Wi-Fi stack and no tuner driver for this chip**. Everything the iPod menus offer in these areas is something we add and bridge.</p>
+<h3 id="27-usb-power-sleep">2.7 USB, power, sleep</h3>
+<ul><li>USB: peripheral-only MUSB controller; gadget mode (MTP, USB Ethernet/SSH).</li><li>Charger and battery: MT6323 PMIC, with a platform charging policy.</li><li>Thermal: no fan. The cpu-thermal zone&#x27;s passive trip is set to 80 C and<p><code>podium-thermal</code> caps the guest&#x27;s core at 1.04 GHz, stepping to 747 MHz at 80 C and 598 MHz at 88 C; a guest that busy-waits therefore cannot run the SoC at its full 1.3 GHz for a whole playback session.</p></li><li>Sleep: deep suspend with a ~2 mA target; wake on power, charger, RTC.</li></ul>
+<h3 id="28-storage-layout-stock-partition-table-21-rows">2.8 Storage layout (stock partition table, 21 rows)</h3>
+<p>Only six rows concern us:</p>
+<table><thead><tr><th>Partition</th><th>Start</th><th>Size</th><th>Use in our firmware</th></tr></thead><tbody><tr><td>BOOTIMG</td><td><code>0x1d80000</code></td><td>16 MiB</td><td>Linux kernel + initramfs</td></tr><tr><td>RECOVERY</td><td><code>0x2d80000</code></td><td>16 MiB</td><td>Independent recovery/update image</td></tr><tr><td>SEC_RO</td><td><code>0x3d80000</code></td><td>6 MiB</td><td>Untouched (radio/security config)</td></tr><tr><td>ANDROID</td><td><code>0x5180000</code></td><td>820 MiB</td><td>Root filesystem (ext4, label <code>Y2ROOT</code>)</td></tr><tr><td>CACHE</td><td><code>0x38580000</code></td><td>126 MiB</td><td>Unused today; candidate for runtime staging</td></tr><tr><td>USRDATA</td><td><code>0x40380000</code></td><td>800 MiB</td><td>Data (ext4, label <code>Y2DATA</code>)</td></tr><tr><td>FAT</td><td><code>0x72380000</code></td><td>~5.4 GiB</td><td>Internal Storage (music), converted at first boot</td></tr></tbody></table>
+<p>Everything else — preloader, UBOOT/LK, MBR/EBR, PRO_INFO, NVRAM, PROTECT_F/S, SECCFG, MISC, LOGO, EXPDB, BMTPOOL — is never written by us.</p>
+<hr>
+<h2 id="3-boot-chain">3. Boot chain</h2>
+<pre><code>BootROM
+  └─ preloader (eMMC boot region)      DRAM training, loads LK
+      └─ LK at 0x81e00000              validates the Android boot image,
+          │                            copies kernel to 0x80008000,
+          │                            ramdisk to 0x84000000 containing initramfs,
+          │                            passes ATAGs, machine id, command line
+          └─ Linux zImage + appended DTB
+              └─ initramfs /init        mounts Y2ROOT, Y2DATA, internal media
+                  └─ /sbin/init         platform service start-up
+                      ├─ y2-platform    battery, sleep, Wi-Fi, Bluetooth, storage,
+                      │                 updates, USB, error reports
+                      └─ podium         &lt;- the RetailOS runtime (replaces the
+                                           previous GUI player)</code></pre>
+<p>Recovery is a second copy of the same kernel with a different initramfs; it installs signed update packages and can roll back.</p>
+<p>The key contract: <strong>LK does not care what the payload is</strong>, as long as it is a valid Android boot image whose kernel runs on this machine id with these tags. That is what makes a non-Android userland possible at all.</p>
+<hr>
+<h2 id="4-linux-side-what-stays">4. Linux side (what stays)</h2>
+<p>The existing Linux port is the foundation and is kept:</p>
+<table><thead><tr><th>Component</th><th>Role for us</th></tr></thead><tbody><tr><td>Kernel 6.18 with the board drivers</td><td>Display, input, audio, MMC, USB, PMIC, connectivity</td></tr><tr><td>Buildroot userland</td><td>Toolchain, libraries, service management</td></tr><tr><td><code>y2-platform</code> service API</td><td>Battery, charging, suspend, Wi-Fi, Bluetooth, storage setup, OTA, error reports</td></tr><tr><td>Recovery/update machinery</td><td>Signed packages, rollback, &quot;restore previous system&quot;</td></tr><tr><td>USB gadget (MTP + Ethernet)</td><td>File transfer and the SSH test channel</td></tr></tbody></table>
+<p>What is <strong>removed</strong>: the existing GUI player. Nothing else in the platform is tied to it; the GUI consumed the platform API, and so will <code>podium</code>.</p>
+<p>What is <strong>added</strong>:</p>
+<ul><li><code>podium</code> — the RetailOS runtime (section 6).</li><li><code>podiumd</code> — a Linux sidecar daemon that owns the features RetailOS does not<p>have (Bluetooth pairing, Wi-Fi join, FM tuning, YouTube playback, extension installation).</p></li><li>A media indexer that produces the iPod database from the Linux music library.</li><li>The extension (package) manager.</li></ul>
+<hr>
+<h2 id="5-guest-platform-ipod-classic-s5l8702">5. Guest platform: iPod Classic (S5L8702)</h2>
+<h3 id="51-hardware-we-must-present">5.1 Hardware we must present</h3>
+<table><thead><tr><th>Block</th><th>Guest-visible behaviour</th></tr></thead><tbody><tr><td>CPU</td><td>ARM926EJ-S, ARMv5TEJ, MMU <strong>off</strong>, 32-bit physical addressing</td></tr><tr><td>DRAM</td><td>64 MiB at <code>0x08000000</code></td></tr><tr><td>SRAM</td><td>64 KiB at <code>0x22000000</code> (RTXC kernel, interrupt stacks, SM1 mailboxes)</td></tr><tr><td>NOR</td><td>1 MiB at <code>0x20000000</code> (SysCfg identity, boot images)</td></tr><tr><td>Interrupt controller</td><td><code>0x3C000000</code></td></tr><tr><td>RNG</td><td><code>0x3C100000</code></td></tr><tr><td>Click wheel</td><td><code>0x3C200000</code> (position, touch, mask, mode)</td></tr><tr><td>LCD</td><td><code>0x38200000</code> (controller registers)</td></tr><tr><td>Video compositor</td><td><code>0x38900000</code> (layer descriptors in DRAM, panel push)</td></tr><tr><td>I2S</td><td><code>0x38400000</code> (DMA-fed FIFO to the codec)</td></tr><tr><td>DMA</td><td>two PL080-class controllers</td></tr><tr><td>ATA</td><td>CE-ATA disk (the iPod&#x27;s 1.8&quot; drive, here a virtual volume)</td></tr><tr><td>I2C</td><td>PMU (battery, charger, hold switch) and CS42L55 audio codec</td></tr><tr><td>SHA-1/AES</td><td>used for firmware and FairPlay checks</td></tr><tr><td>SM1</td><td>audio engine that publishes buffer geometry into IRAM</td></tr></tbody></table>
+<h3 id="52-software-structure-of-retailos-205">5.2 Software structure of RetailOS 2.0.5</h3>
+<table><thead><tr><th>Layer</th><th>Facts</th></tr></thead><tbody><tr><td>Kernel</td><td>RTXC v3.2b, preemptive priority scheduling, ~19 tasks, 264 kernel thunks in SRAM, vectors at <code>0x800</code></td></tr><tr><td>Tasks</td><td><code>HostOSTask</code> (supervisor), <code>ATAWorkLoopTask</code>, <code>DiskReaderTask</code>, <code>MeCCAIOTask</code>, <code>USBDeviceTask</code>, <code>TouchwheelTask</code>, <code>HoldSwitchTask</code>, <code>MikeyTask</code>, <code>FirewireTask</code>, <code>GeniusMixesTask</code>, <code>TMusicLoadingTask</code>, …</td></tr><tr><td>UI</td><td>&quot;Silver&quot; C++ controller/view framework; controllers such as <code>TSilverMainMediaListCntlr_*</code>, <code>TSilverSettingsMenuListCntlr</code>, <code>TCCoverFlow*</code>, <code>TCNowPlaying*</code>; layouts and strings live in the <code>rsrc</code> FAT volume</td></tr><tr><td>Media</td><td>MeCCA codec framework: registry, stream cache, <code>MeCCAIOTask</code>, I2S output</td></tr><tr><td>Database</td><td>SQLite <code>iTunesDB</code> on the disk, artwork in <code>ArtworkDB</code> / <code>.ithmb</code></td></tr><tr><td>Display</td><td>layers composed in DRAM by a hardware compositor, then pushed to the panel; no GPU</td></tr><tr><td>Extras</td><td>Notes, Clock, Calendar, Contacts, Games (EAPP bundles), Stopwatch, Screen Lock</td></tr><tr><td>Hidden</td><td>debug menu, disk browser, memory viewer, RTXCdebug, unit-test suite, demo mode</td></tr></tbody></table>
+<h3 id="53-what-is-expensive-and-what-is-free">5.3 What is expensive and what is free</h3>
+<ul><li><strong>Free</strong>: the guest&#x27;s own ARM code runs on our ARMv7 cores at full speed if we<p>let it — same instruction set family, ARMv5 is a subset of what an A7 can execute in AArch32.</p></li><li><strong>Expensive</strong>: faithful cycle-level emulation of the CPU, compositor and DMA.<p>Full-system emulation of a 200 MHz ARM9 on a 1.3 GHz A7 with TCG typically lands in the &quot;menus work, audio and scrolling do not&quot; range.</p></li><li><strong>Impossible to skip</strong>: the MeCCA hardware decoder. On the Classic, MP3/AAC<p>decoding happens in an undocumented DSP block; the guest never decodes audio on the ARM. Any runtime must either model that DSP or supply PCM itself.</p></li></ul>
+<p>That last point is the design pivot: **the audio data path must be handed to Linux**. It is not a shortcut, it is the only sane route.</p>
+<hr>
+<h2 id="6-runtime-architecture-podium">6. Runtime architecture: <code>podium</code></h2>
+<h3 id="61-principle">6.1 Principle</h3>
+<p>Run the guest&#x27;s code natively, trap only what touches hardware, and replace the few blocks that are either undocumented or better done by Linux. Do not translate instructions that do not need translating, and never emulate a device that we can serve directly.</p>
+<p>This is &quot;hooking the calls of the iPod OS ahead of time&quot;: most hooks are decided at build time (patched call sites and dispatch tables in the guest image), and the rest are fault-driven at run time.</p>
+<h3 id="62-structure">6.2 Structure</h3>
+<pre><code>+--------------------------------------------------------------+
+| podium (userspace, one process)                              |
+|                                                              |
+|  loader      parse guest images, place segments at their      |
+|              physical addresses inside one reserved mapping    |
+|  patcher     rewrite privileged instructions, redirect hooked |
+|              calls to our thunks, seed boot-time state         |
+|  vcpu        ARMv5 state: modes, banked registers, CPSR,       |
+|              exception entry/return, interrupt delivery        |
+|  mmu-trap    device pages mapped PROT_NONE; SIGSEGV decoder     |
+|              decodes the faulting load/store and calls the      |
+|              device model                                       |
+|  devices     wheel, LCD/compositor, PMU, codec, ATA, DMA, I2S   |
+|  scheduler   guest time, timers, IRQ injection                  |
+|  bridge      shared-memory mailbox to podiumd                   |
++-----------------------------+--------------------------------+
+                              | memfd + eventfd + ioctl
++-----------------------------v--------------------------------+
+| podiumd (Linux service)                                      |
+|  media index, FFmpeg decode, ALSA out, DRM present,          |
+|  Bluetooth/Wi-Fi/FM, extension manager, YouTube, OTA         |
++--------------------------------------------------------------+</code></pre>
+<h3 id="63-why-not-full-system-emulation">6.3 Why not full-system emulation</h3>
+<p>A full-system emulator is the right tool for <strong>developing and validating</strong> the device models and for booting the guest on a workstation. It is the wrong final runtime on this hardware: it translates every guest instruction, the compositor becomes a memory copy per layer, and audio timing collapses under load. The player runs the guest natively and gives it a hardware abstraction layer.</p>
+<h3 id="64-why-not-a-virtual-machine-monitor">6.4 Why not a virtual machine monitor</h3>
+<p>The Cortex-A7 has virtualization extensions, but the guest is a bare-metal RTOS with a fixed physical memory map and no device tree. A hypervisor would still need a complete device model for every peripheral, and would add a second kernel between the guest and the hardware for no benefit. Trap-and-emulate in user space gives the same isolation with a shorter path to the device models.</p>
+<h3 id="65-fault-cost-control">6.5 Fault cost control</h3>
+<ul><li>Device pages are unmapped, so every register access faults. That is acceptable<p>only if faults are rare: the guest touches registers in bursts inside interrupt handlers and DMA setup.</p></li><li>Two mitigations, both proven techniques: <strong>run-ahead</strong> (after a fault, execute<p>the next N instructions in a small template JIT/interpreter until control returns to normal code) and <strong>paravirtual stubs</strong> for the two functions that mask/unmask interrupts thousands of times per second.</p></li><li>Bulk data never goes through faults: framebuffers, PCM rings and disk buffers<p>are ordinary memory the guest writes directly.</p></li></ul>
+<h3 id="66-what-is-hooked-at-build-time">6.6 What is hooked at build time</h3>
+<table><thead><tr><th>Guest call site</th><th>Replacement</th></tr></thead><tbody><tr><td>MeCCA decoder entry</td><td><code>podiumd</code> decode request; PCM is written into the guest&#x27;s own output buffer</td></tr><tr><td>I2S DMA kick</td><td>ring buffer shared with <code>podiumd</code>; ALSA consumes it</td></tr><tr><td>Compositor layer commit</td><td>native present: read layer descriptors, upscale 3:2, hand to DRM</td></tr><tr><td>ATA command issue</td><td>virtual disk backed by a file (or by the real music volume, read-only for audio files)</td></tr><tr><td>Wheel read</td><td>evdev events translated into wheel position/touch</td></tr><tr><td>PMU battery/charger/hold reads</td><td>platform API values</td></tr><tr><td>Backlight writes</td><td>platform backlight</td></tr><tr><td>&quot;clicker&quot; requests</td><td>haptic motor</td></tr><tr><td>USB mode switch</td><td>gadget role change on the Linux side</td></tr></tbody></table>
+<p>Everything not in this table runs as Apple wrote it.</p>
+<hr>
+<h2 id="7-interconnect-matrix">7. Interconnect matrix</h2>
+<p>The complete mapping between the three worlds. Every row is a contract that must be implemented and tested.</p>
+<table><thead><tr><th>Function</th><th>iPod Classic hardware</th><th>Y2 hardware</th><th>Linux service</th><th>Guest-visible result</th></tr></thead><tbody><tr><td>Frame</td><td>compositor + DSI</td><td>Mali + MT6582 display</td><td>DRM/KMS</td><td>480×360, 1.5× upscaled iPod UI</td></tr><tr><td>Wheel</td><td><code>0x3C200000</code></td><td>APT32F MCU</td><td>evdev</td><td>identical detent feel, acceleration preserved</td></tr><tr><td>Buttons</td><td>wheel switches</td><td>5 GPIO keys</td><td>evdev</td><td>Menu/Prev/Next/Play/Select</td></tr><tr><td>Click</td><td>piezo clicker</td><td>vibration motor</td><td>force feedback</td><td>optional, user setting</td></tr><tr><td>Audio out</td><td>I2S → CS42L55</td><td>I2S → CS43131</td><td>ALSA</td><td>bit-perfect PCM, gapless</td></tr><tr><td>Volume</td><td>codec register</td><td>DAC/amp gain</td><td>ALSA mixer</td><td>guest volume controls hardware</td></tr><tr><td>Decode</td><td>MeCCA DSP</td><td>CPU + NEON</td><td>FFmpeg</td><td>all iPod-supported formats, plus more</td></tr><tr><td>Library</td><td>SQLite iTunesDB on disk</td><td>ext4 music volume</td><td>indexer</td><td>guest sees a correct iPod database</td></tr><tr><td>Disk</td><td>CE-ATA</td><td>eMMC</td><td>file-backed block device</td><td>guest reads/writes its own volume</td></tr><tr><td>Artwork</td><td><code>.ithmb</code> files</td><td>JPEG/PNG on disk</td><td>converter</td><td>covers at 1.5× resolution</td></tr><tr><td>Battery</td><td>PMU ADC</td><td>MT6323 ADC</td><td>platform API</td><td>correct icon and shutdown policy</td></tr><tr><td>Charger</td><td>PMU</td><td>MT6323</td><td>platform API</td><td>correct charging screen</td></tr><tr><td>Hold</td><td>PMU register</td><td>GPIO/soft switch</td><td>platform API</td><td>hold works, backlight off</td></tr><tr><td>Sleep</td><td>guest idle loop</td><td>kernel suspend</td><td>platform API</td><td>real deep sleep, instant wake</td></tr><tr><td>Backlight</td><td>LED driver</td><td>PMIC backlight</td><td>platform API</td><td>guest brightness levels</td></tr><tr><td>USB</td><td>device controller</td><td>MUSB</td><td>gadget</td><td>MTP + disk mode + SSH</td></tr><tr><td>Bluetooth</td><td>none</td><td>connectivity combo</td><td>BlueZ</td><td>menus we add: pair, list, connect</td></tr><tr><td>Wi-Fi</td><td>none</td><td>connectivity combo</td><td>wpa_supplicant</td><td>menus we add: scan, join, status</td></tr><tr><td>FM</td><td>tuner in guest</td><td>connectivity combo FM</td><td>radio daemon</td><td>guest FM screen tunes real hardware</td></tr><tr><td>Time</td><td>RTC</td><td>MT6323 RTC</td><td>platform API</td><td>correct clock, time zone</td></tr><tr><td>Photos</td><td>JPEG decode</td><td>CPU</td><td>FFmpeg</td><td>photo viewer works</td></tr><tr><td>Video</td><td>MeCCA video</td><td>CPU</td><td>FFmpeg</td><td>H.264 in the guest&#x27;s video menu</td></tr><tr><td>Games</td><td>EAPP ARM bundles</td><td>CPU</td><td>—</td><td>unchanged, runs natively</td></tr><tr><td>Extensions</td><td>none</td><td>—</td><td>package manager</td><td>new menu entries in real iPod UI</td></tr></tbody></table>
+<hr>
+<h2 id="8-feature-bridges">8. Feature bridges</h2>
+<h3 id="81-bluetooth-in-the-ipod-menus">8.1 Bluetooth in the iPod menus</h3>
+<p>RetailOS has no Bluetooth concept, so this is additive:</p>
+<ol><li>A new controller (<code>TCBluetoothMenu</code>) is registered in the Silver UI at build<p>time, reachable from Settings and from Now Playing.</p></li><li>It renders with the guest&#x27;s own UI primitives, so it looks like Apple wrote it.</li><li>Its actions are thin call sites into the bridge mailbox: <code>scan</code>, <code>pair</code>,<p><code>connect</code>, <code>forget</code>, <code>status</code>.</p></li><li><code>podiumd</code> performs them with BlueZ and posts results back as events.</li></ol>
+<p>The first iteration can be a smaller panel with the same behaviour; the menu controller follows once the bridge ABI is stable.</p>
+<h3 id="82-wi-fi-in-the-ipod-menus">8.2 Wi-Fi in the iPod menus</h3>
+<p>Same mechanism: scan results as a list, WPA2 passphrase entry using the guest&#x27;s text-entry screen, join/forget, and a status line. Underneath: the platform&#x27;s Wi-Fi service, which already handles the firmware blobs and regulatory rules.</p>
+<h3 id="83-fm-radio">8.3 FM radio</h3>
+<p>The guest&#x27;s FM UI already exists and is complete. What it lacks is a tuner that exists on this board. We model the guest&#x27;s tuner device and forward tune/seek/RDS requests to the connectivity block&#x27;s FM receiver through the radio daemon, and return signal strength and RDS text as the guest expects. Headphones remain the antenna, as on the real player.</p>
+<h3 id="84-youtube-and-other-full-screen-apps">8.4 YouTube and other full-screen apps</h3>
+<p>RetailOS&#x27;s UI is a fixed-resolution, non-composited framebuffer. A Linux video app cannot share the screen with it. The model is <strong>cooperative handover</strong>:</p>
+<ol><li>An injected menu item asks the guest to release the display (it already has a<p>screen-off/blank path).</p></li><li><code>podium</code> stops presenting the guest frame and lets the app take DRM master.</li><li>The app runs full-screen at 480×360; wheel and buttons are forwarded to it.</li><li>On exit, the guest is redrawn from its last known state.</li></ol>
+<p>This is the same shape as the iPod&#x27;s own game launch: the OS hands the screen to an application and takes it back afterwards.</p>
+<hr>
+<h2 id="9-extension-system-tweaks">9. Extension system (&quot;tweaks&quot;)</h2>
+<h3 id="91-package">9.1 Package</h3>
+<p>A package is a signed archive containing:</p>
+<table><thead><tr><th>Part</th><th>Purpose</th></tr></thead><tbody><tr><td><code>manifest.json</code></td><td>id, version, target OS build, declared hook points, permissions</td></tr><tr><td><code>hooks/</code></td><td>AOT patches: call-site redirections, dispatch-table entries</td></tr><tr><td><code>ui/</code></td><td>menu entries, strings in every guest language, icons, layout overlays</td></tr><tr><td><code>bin/</code></td><td>optional Linux helpers (daemons, scripts)</td></tr><tr><td><code>assets/</code></td><td>fonts, images, sounds</td></tr><tr><td><code>signature</code></td><td>Ed25519 over the manifest and payload hashes</td></tr></tbody></table>
+<p>Installation writes to a package store on <code>Y2DATA</code>, applies overlays at guest load time (never by rewriting the guest image in place), and can be disabled without uninstalling.</p>
+<h3 id="92-hook-points-stable-abi">9.2 Hook points (stable ABI)</h3>
+<table><thead><tr><th>Hook</th><th>Kind</th><th>What it can do</th></tr></thead><tbody><tr><td><code>menu.register</code></td><td>declarative</td><td>add a list item to an existing menu</td></tr><tr><td><code>screen.custom</code></td><td>code</td><td>provide a controller for a new screen</td></tr><tr><td><code>nowplaying.overlay</code></td><td>declarative</td><td>extra lines/art on Now Playing</td></tr><tr><td><code>audio.post</code></td><td>code</td><td>DSP after decode (EQ, crossfeed, visualiser)</td></tr><tr><td><code>format.decode</code></td><td>code</td><td>add a container/codec via FFmpeg</td></tr><tr><td><code>service.call</code></td><td>IPC</td><td>call a <code>podiumd</code> capability</td></tr><tr><td><code>power.policy</code></td><td>declarative</td><td>battery/sleep tweaks</td></tr></tbody></table>
+<p>Every hook is versioned and validated at load: a package built for another guest build is refused rather than crashing the player.</p>
+<h3 id="93-where-users-get-them">9.3 Where users get them</h3>
+<p>A &quot;Tweaks&quot; entry injected into Settings, listing installed packages, toggles and an install-from-file flow. Network installation can reuse the platform&#x27;s update transport later.</p>
+<hr>
+<h2 id="10-display-and-assets-at-360p">10. Display and assets at 360p</h2>
+<p>Three layers of quality, in order of cost:</p>
+<ol><li><strong>Present-time upscale (default)</strong>: guest renders 320×240; <code>podium</code> upscales to<p>480×360 on the GPU. 1.5× is not integer, so use a two-tap filter with a small sharpening kernel; text stays legible and cost is one full-screen pass.</p></li><li><strong>Asset substitution (optional)</strong>: the UI reads fonts and images from <code>rsrc</code>.<p>We can serve higher-resolution replacements at load time for the icon/art assets that matter, and 1.5×-rendered bitmap fonts.</p></li><li><strong>Native-resolution UI</strong>: patch the guest&#x27;s layout constants to 480×360 and<p>provide 480×360 resources. Highest quality, highest risk; only worth doing for specific screens such as Cover Flow and Now Playing.</p></li></ol>
+<p>Cover art is separate: we control the artwork database, so covers are generated at the panel&#x27;s real resolution from the start.</p>
+<hr>
+<h2 id="11-audio-contract">11. Audio contract</h2>
+<ul><li>Decode: FFmpeg in <code>podiumd</code>, output S16/S24 stereo at the file&#x27;s rate,<p>resampled only when the guest&#x27;s mixer requires it.</p></li><li>Transport: shared ring buffer, 4 × 1024 frames, filled by <code>podiumd</code>, consumed by<p>the guest&#x27;s own I2S DMA model. No host-side playback shortcut: the guest&#x27;s render pump, DMA and I2S must be the path.</p></li><li>Gapless: the guest&#x27;s stream cache expects back-to-back buffers; the bridge must<p>never insert silence at track boundaries.</p></li><li>Volume, EQ and balance: applied in the guest (so the UI stays truthful), with<p>the DAC&#x27;s hardware volume as the final stage.</p></li><li>Bluetooth output (our addition): the same PCM ring is teed to BlueALSA when the<p>user selects a headset in our injected menu.</p></li></ul>
+<hr>
+<h2 id="12-power-and-sleep">12. Power and sleep</h2>
+<ul><li>The guest idles in its own low-power loop; <code>podium</code> detects a long idle and asks<p>the platform to suspend.</p></li><li>Before suspend: flush the decode ring, park the disk model, save guest state.</li><li>Wake: restore guest state, redraw, resume audio only if it was playing.</li><li>Target: parity with the current Linux firmware (≈2 mA asleep). The guest&#x27;s<p>timer interrupts must be coalesced during suspend, not run.</p></li></ul>
+<hr>
+<h2 id="13-media-library-and-database">13. Media library and database</h2>
+<ul><li>Source of truth: the Linux music library on Internal Storage and SD card.</li><li>Indexer writes the iPod&#x27;s SQLite <code>iTunesDB</code>, artwork database and <code>.ithmb</code><p>files into a writable overlay.</p></li><li>Paths presented to the guest map to real files; audio data is read-only to the<p>guest.</p></li><li>Guest-side edits (play counts, ratings, on-the-go playlists) are written back to<p>the overlay and merged into the Linux index.</p></li><li>Supported formats: whatever the guest supports, plus formats we add through the<p>decode hook.</p></li></ul>
+<hr>
+<h2 id="14-packaging-and-flashing">14. Packaging and flashing</h2>
+<p>Two first-class formats, one artifact set:</p>
+<p><strong>SP Flash Tool</strong> — a folder with the scatter file and the four images (BOOTIMG, RECOVERY, ANDROID, USRDATA). &quot;Download Only&quot;, exactly those rows.</p>
+<p><strong>MTKClient</strong> — the same images plus a partition list, driven by a script that maps names to the device&#x27;s partition table. This is the format for Linux hosts and for automation.</p>
+<p>Rules that both must obey:</p>
+<ul><li>Never touch preloader, LK, NVRAM, protect or calibration partitions.</li><li>First install includes the recovery image so updates and rollback work from the<p>first boot.</p></li><li>Data image is owner-personalised (SSH key) and must never be shared.</li><li>A preserve-data scatter exists for updates: kernel and root filesystem only.</li><li>Every package carries SHA-256 sums and a manifest naming exactly what it writes.</li></ul>
+<p>The stock system image is required once per device for the radio firmware (Wi-Fi/Bluetooth/FM/modem). It is installed <em>on the device</em> from the owner&#x27;s own copy and verified file by file; it is never redistributed.</p>
+<hr>
+<h2 id="15-test-and-debug-channel">15. Test and debug channel</h2>
+<ul><li>USB gadget provides an Ethernet interface (<code>usb0</code> on the player); the player is<p><code>10.42.0.1</code>, the computer side is <code>10.42.0.2/24</code> with no gateway.</p></li><li>The SSH server is Dropbear, key-only, bound to <code>10.42.0.1:22</code>, with a bounded<p>keep-alive and idle timeout. No password authentication exists.</p></li><li>Key contract: the platform service composes <code>/root/.ssh/authorized_keys</code> from<p>every file in <strong><code>/data/ssh/authorized_keys.d/</code></strong> at start-up. That directory is on the data partition, so a key survives updates and is replaced only by a first install. The data image in our package therefore contains exactly one file there: <code>authorized_keys</code>, root-owned, mode <code>0600</code>.</p></li><li>MTP runs alongside SSH for file transfer.</li><li><code>tools/y2</code> wraps: bring the interface up, wait for the device, run commands,<p>push files, install the radio firmware, collect logs, run diagnostics.</p></li><li>Automated checks that matter: boot to UI, wheel events, audio underrun count,<p>suspend/resume cycles, radio firmware status, update install and rollback.</p></li></ul>
+<hr>
+<h2 id="16-known-unknowns-and-blockers">16. Known unknowns and blockers</h2>
+<table><thead><tr><th>Unknown</th><th>Why it matters</th><th>How it closes</th></tr></thead><tbody><tr><td>Guest firmware is AES-encrypted with a per-silicon key</td><td>We cannot legally or technically run 2.0.5 without a decrypted image</td><td>Decrypt once on a physical Classic 6G/7G through its own AES engine; the image then stays local</td></tr><tr><td>Real frame budget of native execution on this SoC</td><td>Decides whether the UI is 60 fps or 30</td><td>Measure with the first native bring-up</td></tr><tr><td>Guest audio DSP</td><td>Cannot be faithfully modelled</td><td>Handled by design: decode on Linux</td></tr><tr><td>Exact tuner/RDS protocol the guest expects</td><td>FM bridge correctness</td><td>Identify from the guest&#x27;s driver once decrypted</td></tr><tr><td>Silver UI internals for injected menus</td><td>Extension system quality</td><td>Incremental: bridge panel first, native controllers later</td></tr><tr><td>Panel variant differences (GC9503V vs ST7701S)</td><td>Both must display correctly</td><td>Test on both units</td></tr></tbody></table>
+<p>None of these blocks the first deliverable: a flashable Linux system with SSH, which is the platform everything else is built and tested on.</p></article><p class="lumen-doc-footer-note">These are RepriseOS (for devs)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">ryan-specter's <em>RepriseOS (for devs)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=ryan-specter%2Fy2linux-vpod&amp;software=repriseos-for-devs-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+
