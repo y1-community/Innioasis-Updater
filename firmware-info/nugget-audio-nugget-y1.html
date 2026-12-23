@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en"><head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Rockbox (240p - recommended) (Y1) - README.md - Innioasis Updater</title>
+  <meta name="description" content="Community firmware package for the Y1.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/firmware-info/nugget-audio-nugget-y1.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="About Rockbox (240p - recommended) (Y1) - README.md - Innioasis Updater">
+  <meta property="og:description" content="Community firmware package for the Y1.">
+  <meta property="og:url" content="https://innioasis.app/firmware-info/nugget-audio-nugget-y1.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261113readme">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page lumen-release-page" data-firmware-info data-repo="nugget-audio/nugget-y1">
+  <p class="lumen-doc-back"><a href="../firmware.html">← Firmware Downloads</a></p>
+  <header class="lumen-doc-head">
+    <div class="lumen-release-head"><span class="lumen-release-icon" aria-hidden="true"><img src="https://nugget-audio.github.io/y1/inupdater/icn.png" width="40" height="40" alt="" loading="lazy" style="width:40px;height:40px;object-fit:cover;border-radius:10px;display:block;"></span><div class="lumen-release-titles"><p class="lumen-kicker">Firmware README · Y1</p><h1>About Rockbox (240p - recommended)</h1></div></div>
+    <p class="lumen-lead">Community firmware package for the Y1.</p>
+    <p class="lumen-meta">Also known as: README.md · nugget-audio/nugget-y1 · nugget-y1 · Rockbox (240p - recommended) · nugget-audio-nugget-y1</p>
+    <div class="lumen-release-tag-row"><span>Y1</span></div>
+    <div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../guide.html?model=Y1&amp;software=rockbox-240p-recommended-y1">Open the Rockbox (240p - recommended) guide</a><a class="lumen-button" href="../firmware.html?model=Y1&amp;software=rockbox-240p-recommended-y1">Install with Updater CE</a></div>
+  </header>
+  <section class="lumen-firmware-stats" aria-label="Project statistics"><div class="lumen-stat"><span class="lumen-stat-label">Downloads from Firmware Archive</span><strong class="lumen-stat-value" data-stat="downloads">3,708</strong></div></section>
+  <p class="lumen-meta" id="fi-stats-note"></p>
+  <article class="lumen-doc-body lumen-firmware-readme" id="fi-body"><img width="1440" height="1080" alt="hero1" src="https://github.com/user-attachments/assets/10e1d348-e75f-4271-a893-6ff63120375e" />
+<p>🌐 <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fnugget-audio%2Fnugget-y1%2Fblob%2FHEAD%2FkrREADME.md">한국어</a> | <strong>English</strong></p>
+<h1 id="nugget-for-innioasis-y1">Nugget for Innioasis Y1</h1>
+<p><a href="#hardware-specifications"><img src="https://img.shields.io/badge/Platform-MediaTek%20MT6572-orange.svg" alt="Platform" loading="lazy" decoding="async"></a></p>
+<p>Nugget for Y1 is an open-source custom firmware for the Innioasis Y1 digital audio player. It replaces Android entirely with a minimal downstream Linux kernel (3.4.67). It has a developer library, so developers can create their own experiences natively.</p>
+<hr>
+<h2 id="technical-comparison">Technical Comparison</h2>
+<table><thead><tr><th style="text-align:left">Area</th><th style="text-align:left">Stock Android</th><th style="text-align:left">Rockbox on Android</th><th style="text-align:left">Nugget for Y1 (Hosted Linux)</th></tr></thead><tbody><tr><td style="text-align:left">OS / Runtime</td><td style="text-align:left">Android (MediaTek MT6572 userland, Zygote/Dalvik)</td><td style="text-align:left">Rockbox APK running inside Android userland</td><td style="text-align:left">Minimal Linux initramfs (kernel 3.4.67) booting directly into Hosted Rockbox (<code>PID 1 /init</code>)</td></tr><tr><td style="text-align:left">Audio Output Path</td><td style="text-align:left">Android AudioFlinger -&gt; Android audio HAL -&gt; <code>/dev/eac</code></td><td style="text-align:left">Android AudioFlinger (<code>AudioTrack</code>/OpenSL) -&gt; Android audio HAL -&gt; <code>/dev/eac</code></td><td style="text-align:left">Direct <code>/dev/eac</code> writes from <code>pcm-eac.c</code> (bypasses AudioFlinger)</td></tr><tr><td style="text-align:left">Sample Rate Handling</td><td style="text-align:left">Resampled/mixed by AudioFlinger</td><td style="text-align:left">Resampled/mixed by AudioFlinger</td><td style="text-align:left">Direct 44.1 kHz and 48 kHz hardware rate switching</td></tr><tr><td style="text-align:left">Volume / Gain Control</td><td style="text-align:left">Android audio stream steps + MT6323 analog PGA</td><td style="text-align:left">Rockbox software volume + Android media stream</td><td style="text-align:left">Rockbox logarithmic volume mapped to PCM attenuation + MT6323 analog PGA (<code>0x70a</code>)</td></tr><tr><td style="text-align:left">Bluetooth Audio</td><td style="text-align:left">Android Bluetooth stack (Bluedroid)</td><td style="text-align:left">Android Bluetooth stack (Bluedroid)</td><td style="text-align:left">Direct <code>liby1</code> MT6572 CONNSYS (<code>/dev/stpwmt</code>, <code>/dev/stpbt</code>) + custom A2DP (SBC, SBC-XQ, AAC) &amp; Receiver mode</td></tr><tr><td style="text-align:left">Power / Suspend</td><td style="text-align:left">Android <code>earlysuspend</code> + <code>wakelock</code> (<code>mem</code> suspend)</td><td style="text-align:left">Android <code>earlysuspend</code> + <code>wakelock</code> (<code>mem</code> suspend)</td><td style="text-align:left">Direct <code>wakelock</code> / <code>earlysuspend</code> + <code>/sys/power/state</code> (<code>mem</code> suspend) + CPU hotplug/governor control</td></tr><tr><td style="text-align:left">Display Resolution</td><td style="text-align:left">480x360</td><td style="text-align:left">Depends on APK build (typically 480x360)</td><td style="text-align:left">480x360 native with runtime 320x240 scaling mode</td></tr><tr><td style="text-align:left">Key Lock (HOLD)</td><td style="text-align:left">None</td><td style="text-align:left">Rockbox key lock</td><td style="text-align:left">Rockbox key lock with double-click MENU toggle, Hold Light, lock backlight rules, and selective key exemptions</td></tr><tr><td style="text-align:left">USB Modes</td><td style="text-align:left">MTP / Android USB Mass Storage</td><td style="text-align:left">MTP / Android USB Mass Storage (via OS)</td><td style="text-align:left">USB Mass Storage and optional Apple iPod 5.5G emulation (<code>ipod_vpd.ko</code>, disabled by default)</td></tr><tr><td style="text-align:left">iTunes Integration</td><td style="text-align:left">None</td><td style="text-align:left">None</td><td style="text-align:left">Optional <code>iTunesDB</code> / <code>ArtworkDB</code> / <code>.ithmb</code> TagCache &amp; playlist parsing, <code>Play Counts</code> / <code>OTGPlaylistInfo</code> writing</td></tr><tr><td style="text-align:left">Dual Boot</td><td style="text-align:left">Stock OS only</td><td style="text-align:left">Android app</td><td style="text-align:left">Pre-boot <strong>ConfigApp</strong> (<code>--bootmenu</code>) supporting <strong>Software</strong> (<code>APP_MANIFEST.NUG</code> + <code>APP_ICN.PNG</code>), <strong>Applets</strong> (<code>/mnt/sdcard/.applet/[name]</code> with <code>APPLET_MANIFEST.NUG</code> + <code>APPLET_ICN.PNG</code>), <strong>Settings</strong> list, Android handoff, USB, Serial Terminal, Wi-Fi/BT, and SD-missing Text GUI</td></tr></tbody></table>
+<hr>
+<h2 id="technical-documentation">Technical Documentation</h2>
+<p>Subsystem specifications, architecture notes, and reverse-engineering documentation are located in <a href="https://github.com/nugget-audio/nugget-y1/blob/HEAD/docs/" target="_blank" rel="noopener noreferrer"><code>docs/</code></a>:</p>
+<ul><li><a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fnugget-audio%2Fnugget-y1%2Fblob%2FHEAD%2Fdocs%2FIPOD_SYNC.md">iPod 5.5G USB Mode &amp; iTunes Integration</a>: <code>ipod_vpd.ko</code> EVPD spoofing, <code>iTunesDB</code> TagCache loading, <code>.ithmb</code> artwork decoding, <code>Play Counts</code>/<code>OTGPlaylistInfo</code> writing, and USB gadget configuration.</li><li><a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fnugget-audio%2Fnugget-y1%2Fblob%2FHEAD%2Fdocs%2FTECHNICAL_FINDINGS.md">Technical Findings</a>: Hardware interfaces, <code>/dev/eac</code> audio driver, PMIC registers, power tuning, boot measurements, and input event behavior.</li><li><a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fnugget-audio%2Fnugget-y1%2Fblob%2FHEAD%2Fdocs%2FARCHITECTURE.md">System Architecture</a>: Architecture block diagrams, boot sequence, storage layout, and HAL mapping.</li><li><a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fnugget-audio%2Fnugget-y1%2Fblob%2FHEAD%2Fdocs%2FMODULES.md">Nugget Modules</a>: Lua background plugins, Takeover API, Automations, built-in Modules.</li><li><a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fnugget-audio%2Fnugget-y1%2Fblob%2FHEAD%2Fdocs%2FACCESSIBILITY.md">Accessibility</a>: High Contrast, Reduce Motion, Font Size, Audio options, etc.</li><li><a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fnugget-audio%2Fnugget-y1%2Fblob%2FHEAD%2Fdocs%2FKEYBOARD.md">On-Screen Keyboard</a>: Layouts, languages, Shift behavior, controls.</li><li><a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fnugget-audio%2Fnugget-y1%2Fblob%2FHEAD%2Fdocs%2FAPPLETS.md">Applets &amp; SimpleApplet API</a>: <code>APPLET_MANIFEST.NUG</code> / <code>APPLET_ICN.PNG</code> specification, in-process <code>.so</code> SimpleApplet plugin ABI, and built-in Applets (Browser, File Browser, Wi-Fi Transfer).</li><li><a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fnugget-audio%2Fnugget-y1%2Fblob%2FHEAD%2Fdocs%2FBUILD_GUIDE.md">Build Guide</a>: <code>build.sh</code>, <code>dist.conf</code>, <code>Makefile</code>, <code>make_dist.sh</code>.</li><li><a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fnugget-audio%2Fnugget-y1%2Fblob%2FHEAD%2Fdocs%2FAUDIO_SUBSYSTEM.md">Audio Subsystem</a>: MediaTek EAC driver, pop mitigation, clock switching, and gain staging.</li><li><a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fnugget-audio%2Fnugget-y1%2Fblob%2FHEAD%2Fdocs%2FPOWER_MANAGEMENT.md">Power Management</a>: Suspend/wakelock handling, CPU frequency governors, core hotplugging, and Always-On Display (AOD).</li></ul>
+<hr>
+<h2 id="installation">Installation</h2>
+<h3 id="recommended-innioasis-updater-ce">Recommended: Innioasis Updater CE</h3>
+<p><a href="https://innioasis.app/firmware.html?brand=Innioasis&amp;model=Y1&amp;software=nugget-rock8ox-240p-360p-y1&amp;type=A">https://innioasis.app/firmware.html?brand=Innioasis&amp;model=Y1&amp;software=nugget-rock8ox-240p-360p-y1&amp;type=A</a></p>
+<h3 id="manual-installation">Manual Installation</h3>
+<ol><li>Obtain <code>boot_nugget.img</code> and either the modular archives (<code>nugget_system.zip</code> + your chosen software packages such as <code>meui_pkg.zip</code>, <code>rockbox_pkg.zip</code>) or the combined <code>rockbox_sdcard.zip</code>.</li><li>Flash <code>boot_nugget.img</code> to the <code>boot</code> partition using:<ul><li>SP Flash Tool: Load MT6572 scatter, check <code>BOOTIMG</code>, select <code>boot_nugget.img</code>, click Download, press the reset pinhole at the bottom of the Y1 once (the Y1 has no physical POWER or VOLUME buttons), and plug the device into your PC via USB.</li><li>Fastboot / python-mtk:<p><code></code>`bash python mtk.py w bootimg boot_nugget.img <code></code>`</p></li></ul></li><li>Format MicroSD card as FAT32 or exFAT.</li><li>Extract <code>nugget_system.zip</code> and any software packages (<code>meui_pkg.zip</code>, <code>rockbox_pkg.zip</code>, etc.) — or <code>rockbox_sdcard.zip</code> — directly to the card root so <code>.system</code> (and <code>.rockbox</code> / <code>.meui</code>) sit at the top level.</li><li>Insert card into the Y1 and power on.</li></ol>
+<hr>
+<h2 id="building-from-source">Building from Source</h2>
+<h3 id="prerequisites-ubuntu--debian--wsl">Prerequisites (Ubuntu / Debian / WSL)</h3>
+<pre><code class="language-bash">sudo apt update
+sudo apt install -y build-essential gcc-arm-linux-gnueabihf g++-arm-linux-gnueabihf autoconf automake libtool python3 python3-pip zip curl</code></pre>
+<h3 id="required-external-assets">Required External Assets</h3>
+<ol><li><strong>Stock <code>boot.img</code> (for kernel &amp; Android dual-boot ramdisk):</strong><p>Download the Y1 Type A stock ROM (rom.zip), extract <code>boot.img</code>, and place it at <code>stock_rom/boot.img</code> (or set <code>STOCK_BOOT=/path/to/boot.img</code>).</p></li><li><strong>Rockbox Source (if building with Rockbox):</strong><p>Clone <code>https://github.com/nugget-audio/rockbox</code> next to this repository (<code>../rockbox</code>) or set <code>ROCKBOX_SRC=/path/to/rockbox</code>. To build only the ROM/SDK without Rockbox, run <code>./build.sh --no-rockbox</code>.</p></li></ol>
+<h3 id="build-command">Build Command</h3>
+<pre><code class="language-bash"># Full firmware + SD card build (or use `make all` / `make stage` / `make check` for userspace):
+./build.sh
+# Release distribution build (uses dist.conf, outputs to dist/):
+./build.sh --dist</code></pre>
+<p>The build script will:</p>
+<ol><li>Extract vendor kernel from <code>stock_rom/boot.img</code> if not already present.</li><li>Build NEON/Cortex-A7-tuned <code>libfdk-aac.a</code> (if <code>arm-linux-gnueabihf-g++</code> is installed; cached via <code>.neon_built</code>).</li><li>Compile custom PID 1 C <code>/init</code>, <code>unmute_eac</code>, <code>liby1</code>, <code>meui</code>, and <code>configapp</code> with ARM hard-float GCC.</li><li>Convert <code>splash/bootorg.png</code> into raw 32-bit framebuffer splash assets using Wanted Sans with adaptive black/white contrast.</li><li>Compile Hosted Rockbox for the Innioasis Y1 (<code>build_y1/</code>) unless <code>--no-rockbox</code> is passed.</li><li>Package decoupled modular SD card archives:<ul><li><code>nugget_system.zip</code> (required <code>.system/</code>, <code>.applet/</code>, <code>.modules/</code>, <code>iPod_Control/</code>, <code>Playlists/</code>, <code>Videos/</code>)</li><li><code>meui_pkg.zip</code> (<code>.meui/</code>)</li><li><code>rockbox_pkg.zip</code> (<code>.rockbox/</code>)</li><li><code>rockbox_sdcard.zip</code> (combined backwards-compatible archive)</li></ul></li><li>Assemble minimal initramfs ramdisk and package flashable <code>boot.img</code> / <code>boot_nugget.img</code> with MediaTek headers.</li></ol>
+<p><em>Note: Proprietary MediaTek binaries (<code>bt_blobs/</code>, <code>stock_unpacked/</code>, <code>logo.bin</code>) are excluded from Git to maintain open-source compliance. Future devices (Innioasis Y2, Y3) will live in this same repository.</em></p>
+<hr>
+<h3 id="dual-boot-subsystem--configapp-pre-boot-menu">Dual-Boot Subsystem &amp; ConfigApp Pre-Boot Menu</h3>
+<p>Android partitions on the internal eMMC (<code>SYSTEM</code>, <code>DATA</code>, <code>CACHE</code>) are left unmodified, allowing dual-booting alongside Android:</p>
+<ul><li><strong>ConfigApp (<code>--bootmenu</code> &amp; <code>Main Menu -&gt; System -&gt; System Settings</code>):</strong><ul><li>Replaces the legacy Bootpick menu with a touch/wheel-friendly C UI (<code>/.system/configapp/configapp</code>, English/Korean switcher, 12-hour clock).</li><li><strong>Main Menu:</strong></li><li><strong>Software</strong> — Discovers installed Software folders on SD (e.g. <code>.rockbox</code>, <code>.meui</code>) that provide an <code>APP_MANIFEST.NUG</code> manifest and <code>APP_ICN.PNG</code> (<code>152×152</code>) icon, plus Stock Android handoff.</li><li><strong>Applets</strong> — Discovers Applets in <code>/mnt/sdcard/.applet/[name]/</code> that provide an <code>APPLET_MANIFEST.NUG</code> manifest and <code>APPLET_ICN.PNG</code> (<code>152×152</code>) icon (such as the WPE WebKit <strong>Browser</strong>, <strong>File Browser</strong>, and <strong>Wi-Fi Transfer</strong>). Applets launch with ConfigApp kept alive in the background, allowing them to run while Software (MeUI / Rockbox) remains running in the background.</li><li><strong>Modules</strong> — Lua background plugins in <code>/mnt/sdcard/.modules/[name]/</code> (<code>MODULE_MANIFEST.NUG</code> + <code>main.lua</code>).</li><li><strong>Settings</strong> — Opens a scrollable list containing all system &amp; hardware settings: <strong>System Status</strong>, <strong>Display &amp; Haptics</strong>, <strong>Clickwheel</strong>, <strong>CPU &amp; Power</strong>, <strong>Date &amp; Time</strong>, <strong>Bluetooth</strong>, <strong>Wi-Fi</strong>, <strong>Accessibility</strong>, <strong>Keyboard</strong>, <strong>USB &amp; Storage</strong>, <strong>Serial Terminal</strong>, <strong>Debug Info</strong>, and <strong>System</strong>.</li><li><strong>Exit / Shut Down</strong> — Return to caller, Quit Running App, Reboot, or Shut Down.</li><li><strong>Missing SD Card Fallback:</strong> If no MicroSD card is present at boot, PID 1 <code>/init</code> displays a basic 3-option Text GUI (<strong>USB</strong>, <strong>Serial Console</strong>, <strong>Shut Down</strong>).</li><li><strong>Hardware Override:</strong> Holding <strong>MENU</strong> during boot forces ConfigApp (<code>--bootmenu</code>) to appear regardless of settings.</li></ul></li><li><strong>Rockbox Display &amp; Sleep Settings:</strong><ul><li><code>Sleep (After Backlight Off)</code> (<code>HAVE_LCD_SLEEP_SETTING</code>) and <code>Sleep Backlight Off Brightness</code> are available in Rockbox display settings, alongside Lock Backlight Off support.</li></ul></li></ul>
+<hr>
+<h2 id="linked-repositories">Linked repositories</h2>
+<p>Rockbox: <a href="https://github.com/nugget-audio/rockbox" target="_blank" rel="noopener noreferrer">https://github.com/nugget-audio/rockbox</a></p>
+<hr>
+<h2 id="license">License</h2>
+<p>Not affiliated with Innioasis.</p>
+<h2 id="transparency">Transparency</h2>
+<p>The reverse engineering, drivers, and boot code in this repository were generated with AI assistance (Google Antigravity).</p></article>
+</main>
+<div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../firmware-info.js?v=20261104cite" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20261113blocklist" defer></script>
+</body></html>

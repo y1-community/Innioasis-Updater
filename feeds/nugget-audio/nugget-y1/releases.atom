@@ -1,0 +1,985 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:innioasis="https://innioasis.app/ns/feeds/1.0">
+  <id>https://innioasis.app/feeds/nugget-audio/nugget-y1/releases.atom</id>
+  <title>Release notes from nugget-audio/nugget-y1</title>
+  <link rel="alternate" type="text/html" href="https://innioasis.app/firmware.html"/>
+  <link rel="self" type="application/atom+xml" href="https://innioasis.app/feeds/nugget-audio/nugget-y1/releases.atom"/>
+  <updated>2026-12-21T17:57:27Z</updated>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/2.2.2</id>
+    <updated>2026-12-21T17:57:27Z</updated>
+    <published>2026-12-21T17:57:27Z</published>
+    <title>2.2.2</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.2.2"/>
+    <innioasis:tag_name>2.2.2</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>399</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/allsdcard.zip" title="allsdcard.zip" length="231175732" type="application/x-zip-compressed" innioasis:download_count="23" innioasis:asset_id="917154105"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/boot_nugget.img" title="boot_nugget.img" length="6119424" type="image/img" innioasis:download_count="5" innioasis:asset_id="917154521"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/liby1-sdk.zip" title="liby1-sdk.zip" length="833526" type="application/x-zip-compressed" innioasis:download_count="3" innioasis:asset_id="917154593"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="917154638"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/meui_pkg.zip" title="meui_pkg.zip" length="27451025" type="application/x-zip-compressed" innioasis:download_count="18" innioasis:asset_id="917154671"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/nugget_system.zip" title="nugget_system.zip" length="198369439" type="application/x-zip-compressed" innioasis:download_count="20" innioasis:asset_id="917154810"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/rom.zip" title="rom.zip" length="6172639" type="application/x-zip-compressed" innioasis:download_count="322" innioasis:asset_id="917153996"/>
+    <content type="text">_🇺🇸 EN_
+# [Welcome to Nugget/Rockbox (240p)!](https://nugget-audio.github.io/y1/) 
+Ver 2.2.2
+
+&gt; ⚠️ **Report issues at https://github.com/nugget-audio/nugget-y1/issues**
+
+**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.2.1...2.2.2
+
+1. Optimize UI lists 
+
+## ⬇️ Download software
+- [Rockbox](https://github.com/Nugget-Audio/rockbox/releases/tag/2.2)
+- [MyLunch](https://github.com/Nugget-Audio/mylunch/releases/tag/1.0)
+- [Pear](https://github.com/Nugget-Audio/pear/releases/tag/1.0)
+- MeUI: It is in this release.
+
+---
+
+_🇰🇷 KR_
+# [Nugget/Rockbox(240p)에 오신 것을 환영합니다!](https://nugget-audio.github.io/y1/)
+Ver 2.2.2
+
+&gt; ⚠️ **문제 및 오류 신고: https://github.com/nugget-audio/nugget-y1/issues**
+
+**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.2.1...2.2.2
+
+1. UI 목록 최적화
+
+## ⬇️ 소프트웨어 다운로드
+- [Rockbox](https://github.com/Nugget-Audio/rockbox/releases/tag/2.2)
+- [MyLunch](https://github.com/Nugget-Audio/mylunch/releases/tag/1.0)
+- [Pear](https://github.com/Nugget-Audio/pear/releases/tag/1.0)
+- MeUI: 해당 릴리스에 포함되어 있습니다.</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/2.2.1</id>
+    <updated>2026-12-21T15:50:47Z</updated>
+    <published>2026-12-21T15:50:47Z</published>
+    <title>2.2.1</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.2.1"/>
+    <innioasis:tag_name>2.2.1</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>68</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.1/allsdcard.zip" title="allsdcard.zip" length="231177289" type="application/x-zip-compressed" innioasis:download_count="8" innioasis:asset_id="916607772"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.1/boot_nugget.img" title="boot_nugget.img" length="6119424" type="image/img" innioasis:download_count="3" innioasis:asset_id="916608384"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.1/liby1-sdk.zip" title="liby1-sdk.zip" length="833526" type="application/x-zip-compressed" innioasis:download_count="3" innioasis:asset_id="916608468"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.1/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="916608499"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.1/meui_pkg.zip" title="meui_pkg.zip" length="27452536" type="application/x-zip-compressed" innioasis:download_count="7" innioasis:asset_id="916608532"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.1/nugget_system.zip" title="nugget_system.zip" length="198369477" type="application/x-zip-compressed" innioasis:download_count="7" innioasis:asset_id="916608643"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.1/rom.zip" title="rom.zip" length="6173107" type="application/x-zip-compressed" innioasis:download_count="31" innioasis:asset_id="916607612"/>
+    <content type="text">_🇺🇸 EN_
+# [Welcome to Nugget/Rockbox (240p)!](https://nugget-audio.github.io/y1/) 
+Ver 2.2.1
+
+&gt; ⚠️ **Report issues at https://github.com/nugget-audio/nugget-y1/issues**
+
+**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.2...2.2.1
+
+1. Fix OOM issue when extracting setup zips
+
+## ⬇️ Download software
+- [Rockbox](https://github.com/Nugget-Audio/rockbox/releases/tag/2.2)
+- [MyLunch](https://github.com/Nugget-Audio/mylunch/releases/tag/1.0)
+- [Pear](https://github.com/Nugget-Audio/pear/releases/tag/1.0)
+- MeUI: It is in this release.
+
+---
+
+_🇰🇷 KR_
+# [Nugget/Rockbox(240p)에 오신 것을 환영합니다!](https://nugget-audio.github.io/y1/)
+Ver 2.2.1
+
+&gt; ⚠️ **문제 및 오류 신고: https://github.com/nugget-audio/nugget-y1/issues**
+
+**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.2...2.2.1
+
+1. 설치 ZIP 파일 압축 해제 시 발생하는 메모리 부족 문제 수정.
+
+## ⬇️ 소프트웨어 다운로드
+- [Rockbox](https://github.com/Nugget-Audio/rockbox/releases/tag/2.2)
+- [MyLunch](https://github.com/Nugget-Audio/mylunch/releases/tag/1.0)
+- [Pear](https://github.com/Nugget-Audio/pear/releases/tag/1.0)
+- MeUI: 해당 릴리스에 포함되어 있습니다.</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/2.2</id>
+    <updated>2026-12-21T14:30:01Z</updated>
+    <published>2026-12-21T14:30:01Z</published>
+    <title>2.2</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.2"/>
+    <innioasis:tag_name>2.2</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>47</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2/allsdcard.zip" title="allsdcard.zip" length="231177270" type="application/x-zip-compressed" innioasis:download_count="5" innioasis:asset_id="916471016"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2/boot_nugget.img" title="boot_nugget.img" length="6119424" type="image/img" innioasis:download_count="2" innioasis:asset_id="916254458"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2/liby1-sdk.zip" title="liby1-sdk.zip" length="833526" type="application/x-zip-compressed" innioasis:download_count="2" innioasis:asset_id="916254544"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="1" innioasis:asset_id="916254870"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2/meui_pkg.zip" title="meui_pkg.zip" length="27452536" type="application/x-zip-compressed" innioasis:download_count="8" innioasis:asset_id="916254584"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2/nugget_system.zip" title="nugget_system.zip" length="198369437" type="application/x-zip-compressed" innioasis:download_count="7" innioasis:asset_id="916253519"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2/rom.zip" title="rom.zip" length="6171784" type="application/x-zip-compressed" innioasis:download_count="14" innioasis:asset_id="916254334"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2/sha256sums.txt" title="sha256sums.txt" length="722" type="text/plain" innioasis:download_count="7" innioasis:asset_id="916254413"/>
+    <content type="text">_🇺🇸 EN_
+# [Welcome to Nugget/Rockbox (240p)!](https://nugget-audio.github.io/y1/) 
+Ver 2.2
+
+&gt; ⚠️ **Report issues at https://github.com/nugget-audio/nugget-y1/issues**
+
+**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.1.9.1...2.2
+
+1. Add the new products. MyLunch, Pear.
+2. Separation of the software. Each software now has the own repo.
+
+## ⬇️ Download software
+- [Rockbox](https://github.com/Nugget-Audio/rockbox/releases/tag/2.2)
+- [MyLunch](https://github.com/Nugget-Audio/mylunch/releases/tag/1.0)
+- [Pear](https://github.com/Nugget-Audio/pear/releases/tag/1.0)
+- MeUI: It is in this release.
+
+---
+
+_🇰🇷 KR_
+# [Nugget/Rockbox(240p)에 오신 것을 환영합니다!](https://nugget-audio.github.io/y1/)
+Ver 2.2
+
+&gt; ⚠️ **문제 및 오류 신고: https://github.com/nugget-audio/nugget-y1/issues**
+
+**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.1.9.1...2.2
+
+1. 새로운 제품 추가: MyLunch, Pear.
+2. 소프트웨어 분리: 이제 각 소프트웨어가 개별 저장소를 사용합니다.
+
+## ⬇️ 소프트웨어 다운로드
+- [Rockbox](https://github.com/Nugget-Audio/rockbox/releases/tag/2.2)
+- [MyLunch](https://github.com/Nugget-Audio/mylunch/releases/tag/1.0)
+- [Pear](https://github.com/Nugget-Audio/pear/releases/tag/1.0)
+- MeUI: 해당 릴리스에 포함되어 있습니다.</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/2.1.9.1</id>
+    <updated>2026-12-20T17:51:31Z</updated>
+    <published>2026-12-20T17:51:31Z</published>
+    <title>2.1.9.1</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.9.1"/>
+    <innioasis:tag_name>2.1.9.1</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>322</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9.1/allsdcard.zip" title="allsdcard.zip" length="230919546" type="application/x-zip-compressed" innioasis:download_count="116" innioasis:asset_id="911846129"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9.1/boot_nugget.img" title="boot_nugget.img" length="6119424" type="image/img" innioasis:download_count="3" innioasis:asset_id="911846547"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9.1/liby1-sdk.zip" title="liby1-sdk.zip" length="733577" type="application/x-zip-compressed" innioasis:download_count="3" innioasis:asset_id="911846586"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9.1/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="3" innioasis:asset_id="911845255"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9.1/meui_pkg.zip" title="meui_pkg.zip" length="27393255" type="application/x-zip-compressed" innioasis:download_count="9" innioasis:asset_id="911845284"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9.1/nugget_system.zip" title="nugget_system.zip" length="198171064" type="application/x-zip-compressed" innioasis:download_count="8" innioasis:asset_id="911845378"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9.1/rockbox_pkg.zip" title="rockbox_pkg.zip" length="5355271" type="application/x-zip-compressed" innioasis:download_count="11" innioasis:asset_id="911845928"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9.1/rom.zip" title="rom.zip" length="6172124" type="application/x-zip-compressed" innioasis:download_count="162" innioasis:asset_id="911846029"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9.1/sha256sums.txt" title="sha256sums.txt" length="561" type="text/plain" innioasis:download_count="9" innioasis:asset_id="911846097"/>
+    <content type="text">_🇺🇸 EN_
+### [Welcome to Nugget/Rockbox (240p)!](https://nugget-audio.github.io/y1/) 
+Ver 2.1.9.1
+
+&gt; **Report issues at https://github.com/nugget-audio/nugget-y1/issues**
+
+**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.1.9...2.1.9.1
+
+1. Updated Git remotes and web installer URLs from norocoral to Nugget-Audio.
+2. Fixed Context Menu → Cover Flow not launching in Rockbox.
+3. Optimized Rockbox Cover Flow to run smoothly at 299 MHz.
+4. Fixed 1-second screen-off audio dropouts in Rockbox by restoring the playback tick interval from 5000 ms to 500 ms.
+5. Fixed permanent Rockbox freezes when switching tracks by moving module command/toast handling out of IRQ context into its own thread.
+6. Hardened Rockbox PCM DMA callback locking and matched MeUI&#x27;s 4096-frame audio write chunk size.
+---
+
+_🇰🇷 KR_
+### [Nugget/Rockbox(240p)에 오신 것을 환영합니다!](https://nugget-audio.github.io/y1/)
+Ver 2.1.9.1
+
+&gt; **문제 및 오류 신고: https://github.com/nugget-audio/nugget-y1/issues**
+
+**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.1.9...2.1.9.1
+
+1. Git 원격 저장소 및 웹 설치 프로그램 URL의 norocoral을 Nugget-Audio로 변경했습니다.
+2. Rockbox에서 컨텍스트 메뉴 → Cover Flow가 실행되지 않던 문제를 수정했습니다.
+3. Rockbox Cover Flow가 299MHz에서 원활하게 실행되도록 최적화했습니다.
+4. Rockbox에서 화면이 꺼진 후 1초마다 발생하던 오디오 끊김 현상을 수정했습니다. 재생 틱 간격을 5000ms에서 500ms로 복원했습니다.
+5. 트랙 전환 시 Rockbox가 영구적으로 멈추던 문제를 수정했습니다. 모듈 명령 및 토스트 메시지 처리를 IRQ 컨텍스트 외부로 이동하고 별도의 스레드에서 처리하도록 변경했습니다.
+6. Rockbox PCM DMA 콜백의 잠금 처리를 강화하고, MeUI와 동일하게 오디오 쓰기 청크 크기를 4096프레임으로 맞췄습니다.</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/2.1.9</id>
+    <updated>2026-12-20T12:16:12Z</updated>
+    <published>2026-12-20T12:16:12Z</published>
+    <title>2.1.9</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.9"/>
+    <innioasis:tag_name>2.1.9</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>115</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9/allsdcard.zip" title="allsdcard.zip" length="230919323" type="application/x-zip-compressed" innioasis:download_count="30" innioasis:asset_id="910523747"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9/boot_nugget.img" title="boot_nugget.img" length="6119424" type="image/img" innioasis:download_count="3" innioasis:asset_id="910524845"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9/liby1-sdk.zip" title="liby1-sdk.zip" length="733577" type="application/x-zip-compressed" innioasis:download_count="4" innioasis:asset_id="910524917"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="1" innioasis:asset_id="910524958"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9/meui_pkg.zip" title="meui_pkg.zip" length="27393255" type="application/x-zip-compressed" innioasis:download_count="8" innioasis:asset_id="910522479"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9/nugget_system.zip" title="nugget_system.zip" length="198171057" type="application/x-zip-compressed" innioasis:download_count="7" innioasis:asset_id="910522709"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9/rockbox_pkg.zip" title="rockbox_pkg.zip" length="5355055" type="application/x-zip-compressed" innioasis:download_count="7" innioasis:asset_id="910523578"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9/rom.zip" title="rom.zip" length="6171932" type="application/x-zip-compressed" innioasis:download_count="46" innioasis:asset_id="910523645"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9/sha256sums.txt" title="sha256sums.txt" length="561" type="text/plain" innioasis:download_count="6" innioasis:asset_id="910523715"/>
+    <content type="text">_🇺🇸 EN_
+### [Welcome to Nugget/Rockbox (240p)!](https://nugget-audio.github.io/y1/) 
+Ver 2.1.9
+
+&gt; **Report issues at https://github.com/nugget-audio/nugget-y1/issues**
+
+---
+
+**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.1.8.6...2.1.9
+
+1. Added Night Shift (Off/On/Auto, intensity, schedule) to Display settings in liby1 &amp; ConfigApp.
+2. Added Extra Dim, Invert Colors, Color Blindness Filters, Color Overlay, and Software Contrast/Brightness to Accessibility in liby1 &amp; ConfigApp with fast 3-LUT rendering.
+3. Added FPS capping (0–60 FPS / uncapped) to liby1.
+4. Fixed sleep/wake and screen-off audio stutters by skipping CPU1 hotplug while audio is active and disabling dpidle during BT A2DP streaming.
+5. Improved Bluetooth AAC (CBR 256 kbps default with VBR fallback, MTU headroom, smooth pacing, NEON libfdk-aac.a build support) and added BT streaming power savings (scan/BLE/EAC off, Wi-Fi kept on).
+6. Fixed Bluetooth codec negotiation stalls, multi-device audio switching, and Echo Show 8 idle disconnects.
+7. Fixed Rockbox Center button wake from sleep/suspend (backlight_on_ignore, is_action_discarded, /proc/interrupts EINT/KPD wake detection).
+8. Fixed Rockbox Photos plugin rapid scroll/zoom crashes and hid the status bar while viewing photos.
+9. Fixed Rockbox video playback crashes by defaulting liby1video.so to the built-in FFmpeg H.264 + FAAD2 AAC decoder and adding missing /dev/* nodes &amp; SIGPIPE protection.
+10. Resized Rockbox&#x27;s custom MeUI keyboard for 320×240 Classic, disabled Dynamic Colors by default, and removed Set Connected Device Full Volume.
+11. Decoupled modular packaging (nugget_system.zip, meui_pkg.zip, rockbox_pkg.zip, allsdcard.zip), made Rockbox opt-in (--with-rockbox), and added multi-device scaffolding (--devices, DEVICE?=y1, devices/, CI matrix).
+12. Updated landingsite Web Installer/Updater &amp; GitHub Actions with catalog.json, localized (EN/KO) Device &amp; Software selection at the start, and automatic hiding of unselected app options.
+
+---
+
+_🇰🇷 KR_
+### [Nugget/Rockbox(240p)에 오신 것을 환영합니다!](https://nugget-audio.github.io/y1/)
+Ver 2.1.9
+
+&gt; **문제 및 오류 신고: https://github.com/nugget-audio/nugget-y1/issues**
+
+**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.1.8.6...2.1.9
+
+1. liby1 및 ConfigApp의 디스플레이 설정에 야간 모드(Night Shift)를 추가했습니다. (끄기/켜기/자동, 강도, 일정 설정)
+2. liby1 및 ConfigApp의 접근성 설정에 화면 더 어둡게(Extra Dim), 색상 반전(Invert Colors), 색각 이상 필터(Color Blindness Filters), 색상 오버레이(Color Overlay), 소프트웨어 대비/밝기 조절 기능을 추가했으며, 빠른 3-LUT 렌더링을 적용했습니다.
+3. liby1에 FPS 제한 기능을 추가했습니다. (0~60 FPS / 제한 없음)
+4. 오디오 재생 중 CPU1 핫플러그를 건너뛰고, BT A2DP 스트리밍 중 dpidle을 비활성화하여 절전 모드 진입/해제 및 화면 꺼짐 시 발생하던 오디오 끊김 현상을 수정했습니다.
+5. Bluetooth AAC를 개선했습니다. (기본 CBR 256 kbps 및 VBR 폴백, MTU 여유 공간 확보, 부드러운 데이터 전송 간격 조정, NEON libfdk-aac.a 빌드 지원) 또한 블루투스 스트리밍 중 전력 절약 기능을 추가했습니다. (스캔/BLE/EAC 비활성화, Wi-Fi 유지)
+6. Bluetooth 코덱 협상 중 멈춤 현상, 여러 기기 간 오디오 전환 문제 및 Echo Show 8의 유휴 상태 연결 끊김 문제를 수정했습니다.
+7. Rockbox에서 절전/일시 중단 상태일 때 Center 버튼으로 깨우기가 작동하지 않던 문제를 수정했습니다. (backlight_on_ignore, is_action_discarded, /proc/interrupts의 EINT/KPD 깨우기 감지 적용)
+8. Rockbox Photos 플러그인에서 빠른 스크롤 및 확대/축소 시 발생하던 충돌을 수정하고, 사진 감상 중 상태 표시줄이 숨겨지도록 변경했습니다.
+9. 기본적으로 내장 FFmpeg H.264 및 FAAD2 AAC 디코더를 사용하도록 liby1video.so를 설정하고, 누락된 /dev/* 노드 및 SIGPIPE 보호 기능을 추가하여 Rockbox 동영상 재생 중 발생하던 충돌을 수정했습니다.
+10. 320×240 Classic 화면에 맞게 Rockbox 전용 MeUI 키보드 크기를 조정하고, Dynamic Colors를 기본적으로 비활성화했으며, Set Connected Device Full Volume 기능을 제거했습니다.
+11. 모듈식 패키징 구조를 분리했습니다. (nugget_system.zip, meui_pkg.zip, rockbox_pkg.zip, allsdcard.zip) Rockbox를 선택적으로 포함하도록 변경(--with-rockbox)했으며, 다중 기기 지원 기반도 추가했습니다. (--devices, DEVICE?=y1, devices/, CI 매트릭스)
+12. landingsite Web Installer/Updater 및 GitHub Actions를 업데이트했습니다. catalog.json을 추가하고, 설치 시작 단계에서 기기 및 소프트웨어를 영어/한국어(EN/KO)로 선택할 수 있도록 개선했으며, 선택하지 않은 앱 옵션은 자동으로 숨겨지도록 변경했습니다.</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/2.1.8.6</id>
+    <updated>2026-12-19T15:46:25Z</updated>
+    <published>2026-12-19T15:46:25Z</published>
+    <title>2.1.8.6</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.8.6"/>
+    <innioasis:tag_name>2.1.8.6</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>196</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.6/boot_nugget.img" title="boot_nugget.img" length="6119424" type="image/img" innioasis:download_count="3" innioasis:asset_id="906574696"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.6/liby1-sdk.zip" title="liby1-sdk.zip" length="601344" type="application/x-zip-compressed" innioasis:download_count="5" innioasis:asset_id="906574736"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.6/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="1" innioasis:asset_id="906574778"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.6/rockbox_sdcard.zip" title="rockbox_sdcard.zip" length="231267256" type="application/x-zip-compressed" innioasis:download_count="22" innioasis:asset_id="906574142"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.6/rom.zip" title="rom.zip" length="6173045" type="application/x-zip-compressed" innioasis:download_count="139" innioasis:asset_id="906574634"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.6/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="13" innioasis:asset_id="906574683"/>
+    <content type="text">_🇺🇸 EN_
+### [Welcome to Nugget/Rockbox (240p)!](https://norocoral.github.io/y1/) 
+Ver 2.1.8.6
+
+&gt; **Report issues at https://github.com/norocoral/nugget-y1/issues**
+
+---
+
+**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.5.2...2.1.8.6
+
+1. Fast charging ON/OFF (Config)
+2. Increased fast charging capacity
+3. Charge limit (Config)
+4. Supporting Bluetooth battery information
+5. Kernel OPP &amp; Undervolting
+6. Customizable Dynamic CPU Clock Setting (Config)
+7. Larger Audio DMA Buffer (Config)
+8. Eliminating Remaining Screen-Off Wakeups
+9. Support higher and lower brightness by backlight and kernel mods
+10. Fix a bug where RTC can time drift
+11. Automatically fix FAT issues
+
+---
+
+_🇰🇷 KR_
+### [Nugget/Rockbox(240p)에 오신 것을 환영합니다!](https://norocoral.github.io/y1/)
+Ver 2.1.8.6
+
+&gt; **문제 및 오류 신고: https://github.com/norocoral/nugget-y1/issues**
+
+**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.5.2...2.1.8.6
+
+1. 고속 충전 켜기/끄기 기능 추가 (설정)
+2. 고속 충전 용량 증가
+3. 충전 제한 기능 추가 (설정)
+4. 블루투스 배터리 정보 지원
+5. 커널 OPP 및 언더볼팅 지원
+6. CPU 동적 클럭 설정 사용자 지정 기능 추가 (설정)
+7. 오디오 DMA 버퍼 크기 증가 (설정)
+8. 화면이 꺼진 상태에서 발생하는 불필요한 깨우기 현상 제거
+9. 백라이트 및 커널 수정으로 더 높은 밝기와 더 낮은 밝기 지원
+10. RTC 시간 오차가 발생할 수 있는 버그 수정
+11. FAT 파일 시스템 문제 자동 수정 기능 추가</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/2.1.8.5.2</id>
+    <updated>2026-12-15T16:50:21Z</updated>
+    <published>2026-12-15T16:50:21Z</published>
+    <title>2.1.8.5.2</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.8.5.2"/>
+    <innioasis:tag_name>2.1.8.5.2</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>257</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.5.2/boot_nugget.img" title="boot_nugget.img" length="6117376" type="image/img" innioasis:download_count="4" innioasis:asset_id="886131985"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.5.2/liby1-sdk.zip" title="liby1-sdk.zip" length="588860" type="application/x-zip-compressed" innioasis:download_count="7" innioasis:asset_id="886132061"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.5.2/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="886131053"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.5.2/rom.zip" title="rom.zip" length="6170527" type="application/x-zip-compressed" innioasis:download_count="230" innioasis:asset_id="886131836"/>
+    <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.5.1...2.1.8.5.2
+
+- Fixed https://github.com/norocoral/nugget-y1/issues/8 Updated support for Bluetooth Absolute Volume, should work properly now.</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/2.1.8.5.1</id>
+    <updated>2026-12-14T17:59:41Z</updated>
+    <published>2026-12-14T17:59:41Z</published>
+    <title>2.1.8.5.1</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.8.5.1"/>
+    <innioasis:tag_name>2.1.8.5.1</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>139</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.5.1/boot_nugget.img" title="boot_nugget.img" length="6117376" type="image/img" innioasis:download_count="6" innioasis:asset_id="880987643"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.5.1/liby1-sdk.zip" title="liby1-sdk.zip" length="587940" type="application/x-zip-compressed" innioasis:download_count="5" innioasis:asset_id="880987694"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.5.1/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="880986938"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.5.1/rom.zip" title="rom.zip" length="6170733" type="application/x-zip-compressed" innioasis:download_count="114" innioasis:asset_id="880987582"/>
+    <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.5...2.1.8.5.1
+
+1. Add support for Modules
+2. Update various MeUI design.
+3. Add accessibility options</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/2.1.8.5</id>
+    <updated>2026-12-14T07:59:03Z</updated>
+    <published>2026-12-14T07:59:03Z</published>
+    <title>2.1.8.5</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.8.5"/>
+    <innioasis:tag_name>2.1.8.5</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>65</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.5/boot_nugget.img" title="boot_nugget.img" length="6117376" type="image/img" innioasis:download_count="4" innioasis:asset_id="878515375"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.5/liby1-sdk.zip" title="liby1-sdk.zip" length="566763" type="application/x-zip-compressed" innioasis:download_count="5" innioasis:asset_id="878515423"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.5/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="878514834"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.5/rom.zip" title="rom.zip" length="6171031" type="application/x-zip-compressed" innioasis:download_count="43" innioasis:asset_id="878515320"/>
+    <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.4.2...2.1.8.5
+
+- add browser
+- add applets
+- fix wifi</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/2.1.8.4.2</id>
+    <updated>2026-12-12T09:28:33Z</updated>
+    <published>2026-12-12T09:28:33Z</published>
+    <title>2.1.8.4.2</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.8.4.2"/>
+    <innioasis:tag_name>2.1.8.4.2</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>196</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.4.2/boot_nugget.img" title="boot_nugget.img" length="6117376" type="image/img" innioasis:download_count="5" innioasis:asset_id="869436240"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.4.2/liby1-sdk.zip" title="liby1-sdk.zip" length="551161" type="application/x-zip-compressed" innioasis:download_count="4" innioasis:asset_id="869435982"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.4.2/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="869436029"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.4.2/rom.zip" title="rom.zip" length="6171198" type="application/x-zip-compressed" innioasis:download_count="173" innioasis:asset_id="869436174"/>
+    <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.4.1...2.1.8.4.2
+
+- In source code, added support for building config.
+- In source code, added browser. (Experimental. It is not included currently)
+- Fixed a Rockbox bug where the OPUS file does not work. https://github.com/norocoral/rockbox/issues/2</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/2.1.8.4.1</id>
+    <updated>2026-12-11T07:55:14Z</updated>
+    <published>2026-12-11T07:55:14Z</published>
+    <title>2.1.8.4.1</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.8.4.1"/>
+    <innioasis:tag_name>2.1.8.4.1</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>164</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.4.1/boot_nugget.img" title="boot_nugget.img" length="6117376" type="image/img" innioasis:download_count="8" innioasis:asset_id="864340796"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.4.1/liby1-sdk.zip" title="liby1-sdk.zip" length="551161" type="application/x-zip-compressed" innioasis:download_count="5" innioasis:asset_id="864340838"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.4.1/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="864340539"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.4.1/rom.zip" title="rom.zip" length="6170881" type="application/x-zip-compressed" innioasis:download_count="123" innioasis:asset_id="864340725"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.4.1/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="7" innioasis:asset_id="864340764"/>
+    <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.4...2.1.8.4.1
+
+- Fixed updating USB.</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/2.1.8.4</id>
+    <updated>2026-12-10T21:06:14Z</updated>
+    <published>2026-12-10T21:06:14Z</published>
+    <title>2.1.8.4</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.8.4"/>
+    <innioasis:tag_name>2.1.8.4</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>83</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.4/boot_nugget.img" title="boot_nugget.img" length="6117376" type="image/img" innioasis:download_count="8" innioasis:asset_id="862331169"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.4/liby1-sdk.zip" title="liby1-sdk.zip" length="551161" type="application/x-zip-compressed" innioasis:download_count="6" innioasis:asset_id="862331206"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.4/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="862331230"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.4/rom.zip" title="rom.zip" length="6169819" type="application/x-zip-compressed" innioasis:download_count="60" innioasis:asset_id="862331095"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.4/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="8" innioasis:asset_id="862331152"/>
+    <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.2...2.1.8.4
+
+- Add support for new setup. </content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/2.1.8.3</id>
+    <updated>2026-12-10T15:59:04Z</updated>
+    <published>2026-12-10T15:59:04Z</published>
+    <title>2.1.8.3</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.8.3"/>
+    <innioasis:tag_name>2.1.8.3</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>65</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.3/boot_nugget.img" title="boot_nugget.img" length="6045696" type="image/img" innioasis:download_count="4" innioasis:asset_id="861120080"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.3/liby1-sdk.zip" title="liby1-sdk.zip" length="551161" type="application/x-zip-compressed" innioasis:download_count="5" innioasis:asset_id="861120205"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.3/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="861120235"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.3/rom.zip" title="rom.zip" length="6100724" type="application/x-zip-compressed" innioasis:download_count="43" innioasis:asset_id="861120400"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.3/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="10" innioasis:asset_id="861120477"/>
+    <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.2...2.1.8.3
+
+- FM radio support
+- Microphone/Recording support
+- Support for 64bit clock</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/2.1.8.2</id>
+    <updated>2026-12-07T20:03:40Z</updated>
+    <published>2026-12-07T20:03:40Z</published>
+    <title>2.1.8.2</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.8.2"/>
+    <innioasis:tag_name>2.1.8.2</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>310</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.2/boot_nugget.img" title="boot_nugget.img" length="6162432" type="image/img" innioasis:download_count="10" innioasis:asset_id="847159528"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.2/liby1-sdk.zip" title="liby1-sdk.zip" length="541989" type="application/x-zip-compressed" innioasis:download_count="5" innioasis:asset_id="847159568"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.2/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="3" innioasis:asset_id="847159210"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.2/rom.zip" title="rom.zip" length="6214676" type="application/x-zip-compressed" innioasis:download_count="283" innioasis:asset_id="847159477"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.2/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="5" innioasis:asset_id="847159517"/>
+    <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8...2.1.8.2
+
+1. Improvement of the Bluetooth AAC Sound Quality
+2. Stability improvement for the Switching of Headphone/Bluetooth
+3. Improvement of Battery life while ON.</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/2.1.8</id>
+    <updated>2026-12-06T09:25:19Z</updated>
+    <published>2026-12-06T09:25:19Z</published>
+    <title>2.1.8</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.8"/>
+    <innioasis:tag_name>2.1.8</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>255</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8/boot_nugget.img" title="boot_nugget.img" length="6162432" type="image/img" innioasis:download_count="4" innioasis:asset_id="840281680"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8/liby1-sdk.zip" title="liby1-sdk.zip" length="541773" type="application/x-zip-compressed" innioasis:download_count="6" innioasis:asset_id="840281732"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="840281762"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8/rom.zip" title="rom.zip" length="6214264" type="application/x-zip-compressed" innioasis:download_count="225" innioasis:asset_id="840281597"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="5" innioasis:asset_id="840281644"/>
+    <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.7.3...2.1.8
+
+For Y1
+
+- Improvement for ABC Scroll with Smooth Clickwheel
+- fix a bug where fade in screen shows full brightness screen before showing transition 
+- Fix a bug where pausing while display off causes display to turn on even when backlight exemption is on 
+- Fix pictureflow item in context menu not working with wrong term
+- Context menu in iTunes playlist view not opening</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/y2-2.1.8-04</id>
+    <updated>2026-12-05T17:22:03Z</updated>
+    <published>2026-12-05T17:22:03Z</published>
+    <title>(Y2) EXPERIMENTAL 2.1.8 04</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/y2-2.1.8-04"/>
+    <innioasis:tag_name>y2-2.1.8-04</innioasis:tag_name>
+    <innioasis:prerelease>true</innioasis:prerelease>
+    <innioasis:downloads>9</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <content type="text">Add logging by reborn</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/2.1.7.3</id>
+    <updated>2026-12-04T17:48:36Z</updated>
+    <published>2026-12-04T17:48:36Z</published>
+    <title>2.1.7.3</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.7.3"/>
+    <innioasis:tag_name>2.1.7.3</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>172</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7.3/boot_nugget.img" title="boot_nugget.img" length="6162432" type="image/img" innioasis:download_count="9" innioasis:asset_id="833284648"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7.3/liby1-sdk.zip" title="liby1-sdk.zip" length="541752" type="application/x-zip-compressed" innioasis:download_count="5" innioasis:asset_id="833284786"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7.3/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="3" innioasis:asset_id="833284809"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7.3/rom.zip" title="rom.zip" length="6214126" type="application/x-zip-compressed" innioasis:download_count="145" innioasis:asset_id="833285038"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7.3/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="6" innioasis:asset_id="833285090"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7.3/VERSION.txt" title="VERSION.txt" length="8" type="text/plain" innioasis:download_count="5" innioasis:asset_id="833285119"/>
+    <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.7.2...2.1.7.3
+
+- update ipod syncing
+- Wake device when USB insert.
+- fix backlight exemption play/pause
+- fix itunes playlist viewer
+- fix coverflow smooth wheel</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/2.1.7.2</id>
+    <updated>2026-12-03T19:23:23Z</updated>
+    <published>2026-12-03T19:23:23Z</published>
+    <title>2.1.7.2</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.7.2"/>
+    <innioasis:tag_name>2.1.7.2</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>74</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7.2/boot_nugget.img" title="boot_nugget.img" length="6162432" type="image/img" innioasis:download_count="7" innioasis:asset_id="828669800"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7.2/liby1-sdk.zip" title="liby1-sdk.zip" length="540501" type="application/x-zip-compressed" innioasis:download_count="4" innioasis:asset_id="828669867"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7.2/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="828669927"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7.2/rom.zip" title="rom.zip" length="6215143" type="application/x-zip-compressed" innioasis:download_count="51" innioasis:asset_id="828669736"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7.2/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="4" innioasis:asset_id="828669781"/>
+    <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.7...2.1.7.2
+
+Fix some issues relating to the idle wake up audio silence.</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/2.1.7</id>
+    <updated>2026-12-02T21:02:15Z</updated>
+    <published>2026-12-02T21:02:15Z</published>
+    <title>2.1.7</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.7"/>
+    <innioasis:tag_name>2.1.7</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>66</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7/boot_nugget.img" title="boot_nugget.img" length="6162432" type="image/img" innioasis:download_count="5" innioasis:asset_id="824084090"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7/liby1-sdk.zip" title="liby1-sdk.zip" length="537449" type="application/x-zip-compressed" innioasis:download_count="4" innioasis:asset_id="824083848"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="824083912"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7/rom.zip" title="rom.zip" length="6214528" type="application/x-zip-compressed" innioasis:download_count="41" innioasis:asset_id="824084038"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.7/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="4" innioasis:asset_id="824084070"/>
+    <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.6.1...2.1.7
+
+1. Optimized Smooth Clickwheel
+2. Various battery improvements
+3. Tuning for faster USB MS
+4. Improvement for Bluetooth Battery Efficiency</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/2.1.6.1</id>
+    <updated>2026-12-02T07:10:55Z</updated>
+    <published>2026-12-02T07:10:55Z</published>
+    <title>2.1.6.1</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.6.1"/>
+    <innioasis:tag_name>2.1.6.1</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>50</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.6.1/boot_nugget.img" title="boot_nugget.img" length="6162432" type="image/img" innioasis:download_count="6" innioasis:asset_id="821074132"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.6.1/liby1-sdk.zip" title="liby1-sdk.zip" length="533071" type="application/x-zip-compressed" innioasis:download_count="5" innioasis:asset_id="821074164"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.6.1/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="3" innioasis:asset_id="821074179"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.6.1/rom.zip" title="rom.zip" length="6214583" type="application/x-zip-compressed" innioasis:download_count="28" innioasis:asset_id="821074063"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.6.1/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="5" innioasis:asset_id="821074105"/>
+    <content type="text">## What&#x27;s Changed
+* Update README.md by @ryan-specter in https://github.com/norocoral/nugget-y1/pull/3
+
+## New Contributors
+* @ryan-specter made their first contribution in https://github.com/norocoral/nugget-y1/pull/3
+
+**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.5...2.1.6.1
+
+* General battery, stability improvements.
+* Support for variation of devices
+* Update base image
+* It is recommended you install this update</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/2.1.5</id>
+    <updated>2026-11-27T20:52:15Z</updated>
+    <published>2026-11-27T20:52:15Z</published>
+    <title>2.1.5</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.5"/>
+    <innioasis:tag_name>2.1.5</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>127</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.5/boot_nugget.img" title="boot_nugget.img" length="6121472" type="image/img" innioasis:download_count="6" innioasis:asset_id="802014060"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.5/liby1-sdk.zip" title="liby1-sdk.zip" length="577346" type="application/x-zip-compressed" innioasis:download_count="6" innioasis:asset_id="802014105"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.5/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="3" innioasis:asset_id="802014129"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.5/rom.zip" title="rom.zip" length="6168913" type="application/x-zip-compressed" innioasis:download_count="103" innioasis:asset_id="802013998"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.5/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="4" innioasis:asset_id="802014043"/>
+    <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.4.1...2.1.5
+
+1. Improve AAC support
+2. Improve Bluetooth stability
+3. Fix regression of debuginfo
+4. fine tune sleep/wake in rockbox
+5. Improve general battery life
+6. Support power off charging without powering on
+7. Automatic shutoff and deep sleep at 5%.</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/2.1.4.1</id>
+    <updated>2026-11-23T18:44:40Z</updated>
+    <published>2026-11-23T18:44:40Z</published>
+    <title>2.1.4.1</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.4.1"/>
+    <innioasis:tag_name>2.1.4.1</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>128</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.4.1/boot_nugget.img" title="boot_nugget.img" length="5976064" type="image/img" innioasis:download_count="9" innioasis:asset_id="784120648"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.4.1/liby1-sdk.zip" title="liby1-sdk.zip" length="333065" type="application/x-zip-compressed" innioasis:download_count="10" innioasis:asset_id="784120675"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.4.1/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="7" innioasis:asset_id="784120451"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.4.1/rom.zip" title="rom.zip" length="6021703" type="application/x-zip-compressed" innioasis:download_count="98" innioasis:asset_id="784120609"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.4.1/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="4" innioasis:asset_id="784120643"/>
+    <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.4...2.1.4.1
+
+1. Update battery icon
+2. Add rockbox display off patches
+3. Allow switching between software while in another software in configui</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/2.1.4</id>
+    <updated>2026-11-22T21:26:14Z</updated>
+    <published>2026-11-22T21:26:14Z</published>
+    <title>2.1.4</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.4"/>
+    <innioasis:tag_name>2.1.4</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>72</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.4/boot_nugget.img" title="boot_nugget.img" length="5976064" type="image/img" innioasis:download_count="4" innioasis:asset_id="780511225"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.4/liby1-sdk.zip" title="liby1-sdk.zip" length="333065" type="application/x-zip-compressed" innioasis:download_count="6" innioasis:asset_id="780510995"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.4/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="780511042"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.4/rom.zip" title="rom.zip" length="6023285" type="application/x-zip-compressed" innioasis:download_count="43" innioasis:asset_id="780511192"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.4/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="4" innioasis:asset_id="780511208"/>
+    <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.3...2.1.4
+
+1. Add MeUI
+2. Add ConfigApp and replace old bootpick
+3. Add logo.bin
+4. Add AAC support for bluetooth
+5. Add experimental Wi-Fi support</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/2.1.3</id>
+    <updated>2026-11-21T21:32:55Z</updated>
+    <published>2026-11-21T21:32:55Z</published>
+    <title>2.1.3</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.3"/>
+    <innioasis:tag_name>2.1.3</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>109</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.3/boot_nugget.img" title="boot_nugget.img" length="5976064" type="image/img" innioasis:download_count="9" innioasis:asset_id="776935407"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.3/liby1-sdk.zip" title="liby1-sdk.zip" length="106964" type="application/x-zip-compressed" innioasis:download_count="12" innioasis:asset_id="776935439"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.3/rom.zip" title="rom.zip" length="5936447" type="application/x-zip-compressed" innioasis:download_count="68" innioasis:asset_id="776935382"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.3/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="6" innioasis:asset_id="776935398"/>
+    <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.2...2.1.3
+
+- Fix edge cases for iPod DB/Syncing
+- Rockbox QoL UI changes
+- Fix poor volume adjustment
+- Add Bluetooth AAC codec</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/2.1.2</id>
+    <updated>2026-11-21T08:12:06Z</updated>
+    <published>2026-11-21T08:12:06Z</published>
+    <title>2.1.2</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.2"/>
+    <innioasis:tag_name>2.1.2</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>89</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.2/boot_nugget.img" title="boot_nugget.img" length="5976064" type="image/img" innioasis:download_count="10" innioasis:asset_id="774889833"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.2/liby1-sdk.zip" title="liby1-sdk.zip" length="100684" type="application/x-zip-compressed" innioasis:download_count="13" innioasis:asset_id="774889862"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.2/rom.zip" title="rom.zip" length="5936242" type="application/x-zip-compressed" innioasis:download_count="44" innioasis:asset_id="774889792"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.2/sha256sums.txt" title="sha256sums.txt" length="321" type="text/plain" innioasis:download_count="7" innioasis:asset_id="774889827"/>
+    <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.1...2.1.2
+
+- Added Innioasis CE updater support
+- Fixed iTunes DB Rockbox bugs.
+- Added on device debug info
+- Coverflow rockbox improvement</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/2.1.1</id>
+    <updated>2026-11-19T18:29:52Z</updated>
+    <published>2026-11-19T18:29:52Z</published>
+    <title>2.1.1</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1.1"/>
+    <innioasis:tag_name>2.1.1</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>125</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.1/boot_nugget.img" title="boot_nugget.img" length="5974016" type="image/img" innioasis:download_count="10" innioasis:asset_id="768786256"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.1/liby1-sdk.zip" title="liby1-sdk.zip" length="99696" type="application/x-zip-compressed" innioasis:download_count="125" innioasis:asset_id="768786342"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.1/sha256sums.txt" title="sha256sums.txt" length="247" type="text/plain" innioasis:download_count="3" innioasis:asset_id="768786393"/>
+    <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1...2.1.1
+
+Add debugging mode.
+Access in Bootpicker menu -&gt; Debug Info.
+You may use it for attaching when creating issues.</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/2.1</id>
+    <updated>2026-11-18T21:33:02Z</updated>
+    <published>2026-11-18T21:33:02Z</published>
+    <title>2.1</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.1"/>
+    <innioasis:tag_name>2.1</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>123</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1/boot_nugget.img" title="boot_nugget.img" length="5969920" type="image/img" innioasis:download_count="9" innioasis:asset_id="765080620"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1/liby1-sdk.zip" title="liby1-sdk.zip" length="99696" type="application/x-zip-compressed" innioasis:download_count="123" innioasis:asset_id="765082182"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1/sha256sums.txt" title="sha256sums.txt" length="247" type="text/plain" innioasis:download_count="2" innioasis:asset_id="765083274"/>
+    <content type="text">- iPod sync support
+- Battery improvement 
+- Bluetooth improvement
+- USB 2.0 high speed fixes
+
+**Full Changelog**: https://github.com/norocoral/nugget-y1/commits/2.1</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/1.33</id>
+    <updated>2026-10-26T21:01:39Z</updated>
+    <published>2026-10-26T21:01:39Z</published>
+    <title>1.33</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/1.33"/>
+    <innioasis:tag_name>1.33</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>0</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/1.33/boot_rockbox.img" title="boot_rockbox.img" length="5750784" type="image/img" innioasis:download_count="11" innioasis:asset_id="679456324"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/1.33/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="11" innioasis:asset_id="679456405"/>
+    <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/1.31...1.33
+
+Various updates
+
+- Improved battery life
+- Rockpod features
+  - Dynamic colors
+  - Cover flow
+- View transitions
+- Keyclick settings
+- Custom sounds
+- Bluetooth Receiver (experimental) 
+- Faster boot times
+- USB charge only mode</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/1.31</id>
+    <updated>2026-10-20T13:11:38Z</updated>
+    <published>2026-10-20T13:11:38Z</published>
+    <title>1.31</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/1.31"/>
+    <innioasis:tag_name>1.31</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>0</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/1.31/boot_rockbox.img" title="boot_rockbox.img" length="5718016" type="image/img" innioasis:download_count="4" innioasis:asset_id="659369833"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/1.31/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="4" innioasis:asset_id="659369882"/>
+    <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/1.3...1.31
+
+Patch release to support the Nugget installer</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/1.3</id>
+    <updated>2026-10-20T12:37:54Z</updated>
+    <published>2026-10-20T12:37:54Z</published>
+    <title>1.3</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/1.3"/>
+    <innioasis:tag_name>1.3</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>0</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/1.3/boot_rockbox.img" title="boot_rockbox.img" length="5718016" type="image/img" innioasis:download_count="3" innioasis:asset_id="659294246"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/1.3/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="1" innioasis:asset_id="659294332"/>
+    <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/1.2...1.3
+
+# New Architecture
+
+The BOOTIMG is the bootstrap for the hosted Linux system, not the Rockbox application. It still contains the Linux kernel and a small initramfs with PID 1, hardware startup support, and the runtime libraries needed to start the SD-card executable.
+
+&lt;img width=&quot;565&quot; height=&quot;859&quot; alt=&quot;image&quot; src=&quot;https://github.com/user-attachments/assets/23fa1437-e4bb-45b7-b58b-4664e70cced2&quot; /&gt;
+
+The Rockbox executable is packaged as .rockbox/rockbox in rockbox_sdcard.zip, alongside the usual codecs, plugins, themes, and other Rockbox files. Startup requires that executable to be present and executable on the mounted physical MicroSD; a copy on internal storage or another partition won’t satisfy the check. Missing files keep the device in the wait screen instead of starting Rockbox.
+
+build.sh prepares the SD archive and stages its contents outside the initramfs. build.py checks that the archive contains the executable, and the initramfs packer rejects any rockbox executable or .rockbox tree so they can’t accidentally end up in BOOTIMG.
+
+The BOOTIMG is not a literal bare-metal bootloader: Linux and its minimal startup/runtime support still live there. Rockbox itself and its user-facing system files run from the SD card.
+
+</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/1.2</id>
+    <updated>2026-10-19T19:38:12Z</updated>
+    <published>2026-10-19T19:38:12Z</published>
+    <title>1.2</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/1.2"/>
+    <innioasis:tag_name>1.2</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>0</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/1.2/boot_rockbox.img" title="boot_rockbox.img" length="6266880" type="image/img" innioasis:download_count="3" innioasis:asset_id="657237863"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/1.2/logo.bin" title="logo.bin" length="98733" type="application/octet-stream" innioasis:download_count="0" innioasis:asset_id="657237911"/>
+    <content type="text">**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/1.0...1.2
+
+- Bluetooth support</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:nugget-audio/nugget-y1/1.0</id>
+    <updated>2026-10-18T20:16:13Z</updated>
+    <published>2026-10-18T20:16:13Z</published>
+    <title>1.0</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Nugget-Audio/nugget-y1/releases/tag/1.0"/>
+    <innioasis:tag_name>1.0</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>0</innioasis:downloads>
+    <innioasis:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/1.0/boot_rockbox.img" title="boot_rockbox.img" length="6092800" type="image/img" innioasis:download_count="4" innioasis:asset_id="654386750"/>
+    <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/1.0/SHA256SUMS.txt" title="SHA256SUMS.txt" length="169" type="text/plain" innioasis:download_count="2" innioasis:asset_id="654386725"/>
+    <content type="text"># Warning: Experimental
+
+# Nugget for Innioasis Y1 - Release v1.0.0
+
+**Nugget for Y1** is a custom firmware for the **Innioasis Y1** (MediaTek MT6572) that completely eliminates Android in favor of a lean, optimized downstream Linux kernel and native Hosted Rockbox.
+
+---
+
+## Highlights &amp; Features
+
+- 🔋 **2.5x Battery Life:** Up to ~50 hours of continuous audio playback (compared to ~20 hours on Rockbox-for-Android and ~30 hours on stock Android firmware).
+- ⚡ **Instant Boot:** Powers on directly into Rockbox in under 10 seconds.
+- 🎵 **High-Fidelity Lossless Audio:**
+  - Direct hardware PCM sink via MT6572 `/dev/eac` and MT6323 PMIC DAC.
+  - Dynamic sample rate switching: bit-perfect native playback for both **44.1 kHz** and **48 kHz** tracks without pitch or speed distortion.
+  - Real-time audio thread priority (`SCHED_FIFO` 80) and 4-byte frame alignment preventing jitter, underruns, or channel phase slips.
+  - Authentic Rockbox logarithmic volume scale (-74 dB to +6 dB in 1 dB steps) with digital clipping protection ($\le 0\text{ dB}$) and full +12dB hardware analog headphone amplifier gain.
+- 🖥️ **Dual Screen Resolutions:**
+  - **Normal (480x360):** Native 1:1 hardware resolution.
+  - **Classic (320x240 stretched):** Nearest-neighbor full-screen scaling for native iPod Classic Rockbox themes.
+  - Configurable in `Settings -&gt; General Settings -&gt; System -&gt; Screen Resolution` (applies on next manual reboot).
+- 🔒 **Automatic HOLD Mode &amp; Advanced Key Lock:**
+  - **Auto-Hold:** Whenever the backlight turns off (via timeout or pressing the Power button), the device automatically enters HOLD mode.
+  - **Advanced Key Lock:** Settings in `Settings -&gt; General Settings -&gt; System -&gt; Advanced Key Lock` are applied while the screen is off (e.g. keep Volume or Play/Pause buttons active in your pocket). All other buttons are silently blocked without waking the screen.
+  - **Instant Unhold:** Simply press the **Center button** to unhold and wake up the screen. The wake press is cleanly swallowed to avoid unintended clicks.
+  - **Context Menu:** Long-pressing Center for ~1s opens the Context Menu smoothly when awake.
+- 💾 **MicroSD &amp; USB Storage:**
+  - Exclusive physical MicroSD card discovery (`mmcblk1`), excluding Android eMMC clutter.
+  - Supports FAT32, exFAT (SDXC 256GB+), NTFS, and ext4, including multi-partition cards.
+  - MicroSD mounted as `/` (`PIVOT_ROOT`) for full `.rock` plugin and game compatibility.
+  - Built-in USB Mass Storage gadget allows drag-and-drop music and theme transfer directly from Windows, Mac, or Linux.
+- 🖼️ **Hardware Status Screens:**
+  - `boot.png` hardware bootscreen on startup.
+  - `sdcard.png` alert if MicroSD card or `.rockbox` directory is missing (with USB Mass Storage active to add files).
+  - Native Rockbox USB screen during file transfer.
+  - Automatic continuation once issues are resolved.
+
+---
+
+## Release Assets
+
+| File | Size | Description |
+| :--- | :--- | :--- |
+| `boot_rockbox.img` | 6,092,800 bytes | Flashable boot image (kernel + initramfs) for the `boot` (`BOOTIMG`) partition. Fits within 6MB partition limit. |
+| `rockbox_sdcard.zip` | ~14.4 MB | SD card root files (`.rockbox` directory with all audio codecs, plugins, fonts, themes, and screen assets). |
+| `SHA256SUMS.txt` | Text | SHA-256 verification checksums for all release binaries. |
+
+### SHA-256 Checksums
+```text
+484ad91d5ecc9760c391179b141978a314c02af01934fea874c9f9096adccccd  boot_rockbox.img
+225c5ca7f1ee5eebc414514024cc2c947ac604777f37197d3b140c1e1c66562d  rockbox_sdcard.zip
+```
+
+---
+
+## Quick Installation Guide
+
+### Step 1: Flash the Boot Image
+1. Power off your Innioasis Y1 completely.
+2. Flash `boot_rockbox.img` to the `boot` partition using either:
+   - **Innioasis Updater CE:** Select *Nugget for Y1* and follow on-screen instructions.
+   - **SP Flash Tool:** Load your MT6572 scatter file, check only `boot` (or `BOOTIMG`), select `boot_rockbox.img`, click **Download**, and connect the powered-off device while holding Volume Down.
+   - **Fastboot / python-mtk / mtkclient:**
+     ```bash
+     python mtk.py w boot boot_rockbox.img
+     ```
+
+### Step 2: Prepare Your MicroSD Card
+1. Format your MicroSD card as **FAT32** or **exFAT**.
+2. Extract `rockbox_sdcard.zip` directly to the root of the MicroSD card so that `.rockbox` is located at:
+   ```text
+   (MicroSD Root)/
+   ├── .rockbox/
+   │   ├── codecs/
+   │   ├── rocks/
+   │   ├── fonts/
+   │   ├── themes/
+   │   └── ...
+   └── Music/
+   ```
+3. Insert the card into your Innioasis Y1.
+
+### Step 3: Power On &amp; Enjoy
+1. Power on your Innioasis Y1. The Nugget bootscreen will appear and load into Rockbox in ~8 seconds.
+2. Connect USB to your PC anytime to manage your music and themes via USB Mass Storage.
+
+---
+
+## Keypad &amp; Button Reference
+
+| Action | Control | Notes |
+| :--- | :--- | :--- |
+| **Scroll / Navigate** | Click Wheel | Clockwise = Next/Down, Counter-Clockwise = Prev/Up |
+| **Select / OK** | Center Button (Short Press) | Activates selected menu item / opens folder |
+| **Context Menu** | Center Button (Hold ~1s) | Opens track/file context menu |
+| **HOLD Mode (Lock)** | Center Button (Hold 5s) | Locks keypad with `Key lock on` notification |
+| **UNHOLD Mode (Unlock)** | Center (Hold 5s) $\to$ Click Center | Prompts `Click Center to unlock`, then 1 click to unlock |
+| **Wake Screen** | Any Button | Turns backlight ON without triggering actions |
+| **Back / Menu** | Top Menu Button (Short Press) | Navigates back / returns to parent menu |
+| **Quick Screen** | Top Menu Button (Long Press) | Opens Rockbox Quick Screen settings |
+| **Play / Pause** | Bottom Play Button (Short Press) | Toggles playback |
+| **Stop Playback** | Bottom Play Button (Long Press) | Stops audio playback |
+| **Previous / Skip Back** | Left Button | Skip to previous track / seek back |
+| **Next / Skip Forward** | Right Button | Skip to next track / seek forward |
+| **Volume Up / Down** | Side Volume Buttons | 1 dB steps (-74 dB to +6 dB) |
+| **Power Off / Sleep** | Power Button | Native power management / auto-sleep timers |
+
+</content>
+  </entry>
+</feed>

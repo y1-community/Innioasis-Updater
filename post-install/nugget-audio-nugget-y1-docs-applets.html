@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nugget Y1 Applets & SimpleApplet API Guide - Innioasis Updater</title>
+  <meta name="description" content="🌐 한국어 kr/APPLETS.md English Nugget Y1 Applets & SimpleApplet API Guide Applets are lightweight utilities and tools that are tightly integrated with ConfigApp and live on">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/nugget-audio-nugget-y1-docs-applets.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Nugget Y1 Applets & SimpleApplet API Guide - Innioasis Updater">
+  <meta property="og:description" content="🌐 한국어 kr/APPLETS.md English Nugget Y1 Applets & SimpleApplet API Guide Applets are lightweight utilities and tools that are tightly integrated with ConfigApp and live on">
+  <meta property="og:url" content="https://innioasis.app/post-install/nugget-audio-nugget-y1-docs-applets.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nugget Y1 Applets & SimpleApplet API Guide - Innioasis Updater">
+  <meta name="twitter:description" content="🌐 한국어 kr/APPLETS.md English Nugget Y1 Applets & SimpleApplet API Guide Applets are lightweight utilities and tools that are tightly integrated with ConfigApp and live on">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/nugget-audio-nugget-y1-docs-applets.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/nugget-audio-nugget-y1-docs-applets.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y1&amp;software=rockbox-240p-recommended-y1">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Rockbox (240p - recommended) · Y1</p><h1>Nugget Y1 Applets &amp; SimpleApplet API Guide</h1><p class="lumen-lead">Community firmware package for the Y1.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y1&amp;software=rockbox-240p-recommended-y1">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y1&amp;software=rockbox-240p-recommended-y1">Install guide</a></div></header><article class="lumen-doc-body"><p>🌐 <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fnugget-audio%2Fnugget-y1%2Fblob%2FHEAD%2Fdocs%2Fkr%2FAPPLETS.md">한국어</a> | <strong>English</strong></p>
+<h1 id="nugget-y1-applets--simpleapplet-api-guide">Nugget Y1 Applets &amp; SimpleApplet API Guide</h1>
+<p>Applets are lightweight utilities and tools that are tightly integrated with <strong>ConfigApp</strong> and live on the MicroSD card under <code>/mnt/sdcard/.applet/&lt;name&gt;/</code>. Unlike full <strong>Software</strong> (such as MeUI or Rockbox), Applets run alongside ConfigApp without terminating any background Software that is currently running.</p>
+<hr>
+<h2 id="software-vs-applets">Software vs. Applets</h2>
+<table><thead><tr><th style="text-align:left">Feature</th><th style="text-align:left">Software (<code>/mnt/sdcard/.&lt;name&gt;/</code>)</th><th style="text-align:left">Applets (<code>/mnt/sdcard/.applet/&lt;name&gt;/</code>)</th></tr></thead><tbody><tr><td style="text-align:left">Manifest File</td><td style="text-align:left"><code>APP_MANIFEST.NUG</code></td><td style="text-align:left"><code>APPLET_MANIFEST.NUG</code></td></tr><tr><td style="text-align:left">Icon File</td><td style="text-align:left"><code>APP_ICN.PNG</code> (<code>152×152</code>, rounded-square)</td><td style="text-align:left"><code>APPLET_ICN.PNG</code> (<code>152×152</code>, circular)</td></tr><tr><td style="text-align:left">Lifecycle</td><td style="text-align:left">Exclusive foreground app (switching closes running Software)</td><td style="text-align:left">Runs inside or on top of ConfigApp while Software stays running in background</td></tr><tr><td style="text-align:left">Execution Modes</td><td style="text-align:left">Standalone ARM executable (<code>exec=</code>)</td><td style="text-align:left"><strong>In-process plugin</strong> (<code>plugin=*.so</code>) or <strong>out-of-process executable</strong> (<code>exec=</code>)</td></tr><tr><td style="text-align:left">Discovery</td><td style="text-align:left">Listed in ConfigApp → <strong>Software</strong> (sorted A–Z)</td><td style="text-align:left">Listed in ConfigApp → <strong>Applets</strong> (sorted A–Z)</td></tr></tbody></table>
+<hr>
+<h2 id="directory-layout--manifest-specification">Directory Layout &amp; Manifest Specification</h2>
+<p>Every Applet lives in its own folder under <code>/mnt/sdcard/.applet/&lt;name&gt;/</code>:</p>
+<pre><code class="language-text">/mnt/sdcard/.applet/
+|-- browser/
+|   |-- APPLET_MANIFEST.NUG    # Uses exec=launch (out-of-process WPE WebKit)
+|   |-- APPLET_ICN.PNG         # 152x152 circular PNG icon
+|   |-- launch
+|   |-- browser
+|   `-- lib/, libexec/, certs/, fonts/, icons/
+|-- file_browser/
+|   |-- APPLET_MANIFEST.NUG    # Uses plugin=file_browser.so (in-process SimpleApplet)
+|   |-- APPLET_ICN.PNG         # 152x152 circular PNG icon
+|   `-- file_browser.so
+`-- wifi_transfer/
+    |-- APPLET_MANIFEST.NUG    # Uses plugin=wifi_transfer.so (in-process SimpleApplet)
+    |-- APPLET_ICN.PNG         # 152x152 circular PNG icon
+    `-- wifi_transfer.so</code></pre>
+<h3 id="appletmanifestnug-format"><code>APPLET_MANIFEST.NUG</code> Format</h3>
+<p>A plain UTF-8 <code>key=value</code> file (<code>#</code> starts a comment line). An Applet is <strong>only</strong> detected by ConfigApp if <code>APPLET_MANIFEST.NUG</code> is present and valid.</p>
+<table><thead><tr><th style="text-align:left">Key</th><th style="text-align:center">Required</th><th style="text-align:left">Description</th></tr></thead><tbody><tr><td style="text-align:left"><code>name</code></td><td style="text-align:center">Yes</td><td style="text-align:left">English display name (used for alphabetical sorting)</td></tr><tr><td style="text-align:left"><code>name_ko</code></td><td style="text-align:center">No</td><td style="text-align:left">Korean display name (defaults to <code>name</code> if omitted)</td></tr><tr><td style="text-align:left"><code>id</code></td><td style="text-align:center">No</td><td style="text-align:left">Unique lowercase identifier (e.g. <code>file_browser</code>)</td></tr><tr><td style="text-align:left"><code>version</code></td><td style="text-align:center">No</td><td style="text-align:left">Semantic version string (e.g. <code>1.0.0</code>)</td></tr><tr><td style="text-align:left"><code>plugin</code></td><td style="text-align:center">One of <code>plugin</code> / <code>exec</code></td><td style="text-align:left">Relative (or absolute) path to an in-process <code>.so</code> SimpleApplet plugin</td></tr><tr><td style="text-align:left"><code>exec</code></td><td style="text-align:center">One of <code>plugin</code> / <code>exec</code></td><td style="text-align:left">Relative (or absolute) path to an executable binary for out-of-process Applets</td></tr><tr><td style="text-align:left"><code>icon</code></td><td style="text-align:center">No</td><td style="text-align:left">Icon filename (defaults to <code>APPLET_ICN.PNG</code>, <code>152×152</code> circular PNG)</td></tr><tr><td style="text-align:left"><code>description</code></td><td style="text-align:center">No</td><td style="text-align:left">Short one-line English subtitle shown in the Applets list</td></tr><tr><td style="text-align:left"><code>description_ko</code></td><td style="text-align:center">No</td><td style="text-align:left">Short one-line Korean subtitle (defaults to <code>description</code>)</td></tr></tbody></table>
+<blockquote><p><strong>Note:</strong> If <code>plugin=</code> is set, ConfigApp loads the Applet in-process via <code>dlopen()</code>. If <code>exec=</code> is set (and <code>plugin=</code> is omitted), ConfigApp launches the Applet out-of-process via <code>fork()</code> / <code>execv()</code> / <code>waitpid()</code> with <code>Y1_APPLET_HOST=configapp</code> set in the environment.</p></blockquote>
+<hr>
+<h2 id="execution-modes">Execution Modes</h2>
+<h3 id="1-in-process-simpleapplet-plugin-pluginnameso--recommended">1. In-Process SimpleApplet Plugin (<code>plugin=&lt;name&gt;.so</code>) — Recommended</h3>
+<ul><li>Loaded directly inside ConfigApp via <code>dlopen(path, RTLD_NOW | RTLD_LOCAL)</code>.</li><li><strong>Zero duplicate code</strong>: Does not link <code>liby1</code>, <code>ui_gfx</code>, <code>stb_truetype</code>, <code>stb_image</code>, or <code>nanosvg</code> (~20–70 KB per <code>.so</code>).</li><li><strong>0 ms launch &amp; native transitions</strong>: Inherits ConfigApp&#x27;s live header (title pill, CPU clock, battery, 12-hour clock), wallpaper, light/dark theme, Korean/English language, Wanted Sans fonts, official Lucide SVG icons, smooth wheel scrolling, pill animations, and modals.</li><li>Ideal for utilities such as <strong>File Browser</strong>, <strong>Wi-Fi Transfer</strong>, system tools, calculators, note viewers, etc.</li></ul>
+<h3 id="2-out-of-process-applet-execbinary">2. Out-of-Process Applet (<code>exec=&lt;binary&gt;</code>)</h3>
+<ul><li>ConfigApp releases input devices (<code>y1_input_close()</code>), forks/execs the binary with <code>Y1_APPLET_HOST=configapp</code>, waits via <code>waitpid()</code>, and then re-acquires input and redraws.</li><li>Ideal for complex Applets that require an isolated runtime, custom glibc/dynamic linker, or their own renderer (such as the WPE WebKit <strong>Browser</strong>).</li><li>When <code>getenv(&quot;Y1_APPLET_HOST&quot;)</code> is set, the Applet should simply exit with code <code>0</code> to return cleanly to ConfigApp.</li></ul>
+<hr>
+<h2 id="simpleapplet-api-reference-appletssdksimpleappleth">SimpleApplet API Reference (<code>applets/sdk/simple_applet.h</code>)</h2>
+<p>Include <a href="https://github.com/nugget-audio/nugget-y1/blob/HEAD/applets/sdk/simple_applet.h" target="_blank" rel="noopener noreferrer"><code>applets/sdk/simple_applet.h</code></a> and export a single C symbol:</p>
+<pre><code class="language-c">const struct sa_applet_desc *y1_applet_register(const struct sa_host_api *host);</code></pre>
+<h3 id="applet-descriptor-struct-saappletdesc">Applet Descriptor (<code>struct sa_applet_desc</code>)</h3>
+<pre><code class="language-c">struct sa_applet_desc {
+    uint32_t api_version;              /* Always SA_API_VERSION (1) */
+    bool (*on_open)(void);             /* Called once on launch; return false to abort */
+    void (*on_close)(void);            /* Called before dlclose(); stop threads/free resources */
+    void (*on_render)(int ox);         /* Draw frame content with horizontal slide offset ox */
+    void (*on_button)(uint32_t btn);   /* Handle SA_BTN_* events */
+};</code></pre>
+<h3 id="host-api-struct-sahostapi">Host API (<code>struct sa_host_api</code>)</h3>
+<table><thead><tr><th style="text-align:left">Function</th><th style="text-align:left">Description</th></tr></thead><tbody><tr><td style="text-align:left"><code>host-&gt;is_ko()</code></td><td style="text-align:left">Returns <code>true</code> when ConfigApp language is Korean (<code>SA_TR(host, en, ko)</code> helper macro)</td></tr><tr><td style="text-align:left"><code>host-&gt;is_dark()</code></td><td style="text-align:left">Returns <code>true</code> when ConfigApp Dark Mode is enabled</td></tr><tr><td style="text-align:left"><code>host-&gt;sdcard_root()</code></td><td style="text-align:left">Returns <code>/mnt/sdcard</code> on Y1 (or <code>Y1_EMU_SDCARD</code> in QEMU)</td></tr><tr><td style="text-align:left"><code>host-&gt;now_ms()</code></td><td style="text-align:left">Monotonic millisecond clock</td></tr><tr><td style="text-align:left"><code>host-&gt;set_header(title, title_ko, icon)</code></td><td style="text-align:left">Updates ConfigApp&#x27;s top header pill text and official Lucide SVG icon</td></tr><tr><td style="text-align:left"><code>host-&gt;toast(msg, duration_ms)</code></td><td style="text-align:left">Displays a ConfigApp toast pill at the bottom of the screen</td></tr><tr><td style="text-align:left"><code>host-&gt;request_close()</code></td><td style="text-align:left">Closes the Applet (<code>on_close()</code> → <code>dlclose()</code>) and slides back to the Applets list</td></tr><tr><td style="text-align:left"><code>host-&gt;list_clamp(list, total)</code></td><td style="text-align:left">Clamps <code>list-&gt;sel</code> and <code>list-&gt;scroll</code> to <code>[0, total - 1]</code></td></tr><tr><td style="text-align:left"><code>host-&gt;list_scroll(list, btn, total)</code></td><td style="text-align:left">Handles <code>SA_BTN_SCROLL_FWD</code> / <code>SA_BTN_SCROLL_BACK</code> with ConfigApp wheel wrap rules</td></tr><tr><td style="text-align:left"><code>host-&gt;list_draw(list, rows, count, ox)</code></td><td style="text-align:left">Renders a scrollable MeUI/ConfigApp list (<code>SA_ROW_ACTION</code>, <code>SA_ROW_TOGGLE</code>, <code>SA_ROW_INFO</code>, <code>SA_ROW_BADGE</code>)</td></tr><tr><td style="text-align:left"><code>host-&gt;modal_menu(title, items, count)</code></td><td style="text-align:left">Blocking centered choice menu; returns selected index or <code>-1</code> on Menu</td></tr><tr><td style="text-align:left"><code>host-&gt;modal_confirm(title, body, yes, no)</code></td><td style="text-align:left">Blocking Yes/No confirmation modal; returns <code>true</code> if confirmed</td></tr><tr><td style="text-align:left"><code>host-&gt;view_text(title, text)</code></td><td style="text-align:left">Full-screen scrollable text viewer (Wheel scrolls, Menu returns)</td></tr><tr><td style="text-align:left"><code>host-&gt;view_image(title, image_path)</code></td><td style="text-align:left">Full-screen aspect-fitted PNG/JPG image viewer (Menu/Select returns)</td></tr></tbody></table>
+<h3 id="button-codes--controls-convention">Button Codes &amp; Controls Convention</h3>
+<table><thead><tr><th style="text-align:left">Constant</th><th style="text-align:left">Hardware Control</th><th style="text-align:left">Standard Applet Behavior</th></tr></thead><tbody><tr><td style="text-align:left"><code>SA_BTN_SCROLL_FWD</code> / <code>SA_BTN_SCROLL_BACK</code></td><td style="text-align:left">Click Wheel</td><td style="text-align:left">Scroll lists / menus</td></tr><tr><td style="text-align:left"><code>SA_BTN_SELECT</code></td><td style="text-align:left">Center Button</td><td style="text-align:left">Activate item / toggle / open</td></tr><tr><td style="text-align:left"><code>SA_BTN_MENU</code></td><td style="text-align:left">Menu Button</td><td style="text-align:left">Go back / call <code>host-&gt;request_close()</code> at top level</td></tr><tr><td style="text-align:left"><code>SA_BTN_LEFT</code> / <code>SA_BTN_RIGHT</code></td><td style="text-align:left">Prev / Skip</td><td style="text-align:left">Unused in standard ConfigApp Applets</td></tr><tr><td style="text-align:left"><code>SA_BTN_PLAY</code></td><td style="text-align:left">Play / Pause</td><td style="text-align:left">Unused in standard ConfigApp Applets</td></tr></tbody></table>
+<hr>
+<h2 id="minimal-example-hello-applet">Minimal Example: &quot;Hello Applet&quot;</h2>
+<h3 id="srcmainc"><code>src/main.c</code></h3>
+<pre><code class="language-c">#include &quot;simple_applet.h&quot;
+#include &lt;string.h&gt;
+
+static const struct sa_host_api *g_host;
+static struct sa_list g_list;
+static bool g_enabled = true;
+
+static bool hello_open(void) {
+    g_host-&gt;set_header(&quot;Hello&quot;, &quot;안녕&quot;, &quot;info&quot;);
+    memset(&amp;g_list, 0, sizeof(g_list));
+    return true;
+}
+
+static void hello_render(int ox) {
+    struct sa_row rows[2] = {
+        { .title = SA_TR(g_host, &quot;Toggle Option&quot;, &quot;옵션 전환&quot;),
+          .icon = &quot;sliders&quot;, .type = SA_ROW_TOGGLE, .toggle_on = g_enabled },
+        { .title = SA_TR(g_host, &quot;Close&quot;, &quot;닫기&quot;),
+          .icon = &quot;arrow-left&quot;, .type = SA_ROW_ACTION }
+    };
+    g_host-&gt;list_draw(&amp;g_list, rows, 2, ox);
+}
+
+static void hello_button(uint32_t btn) {
+    if (g_host-&gt;list_scroll(&amp;g_list, btn, 2)) return;
+    if (btn == SA_BTN_MENU) {
+        g_host-&gt;request_close();
+    } else if (btn == SA_BTN_SELECT) {
+        if (g_list.sel == 0) {
+            g_enabled = !g_enabled;
+            g_host-&gt;toast(g_enabled ? &quot;ON&quot; : &quot;OFF&quot;, 1000);
+        } else {
+            g_host-&gt;request_close();
+        }
+    }
+}
+
+static const struct sa_applet_desc g_desc = {
+    .api_version = SA_API_VERSION,
+    .on_open     = hello_open,
+    .on_render   = hello_render,
+    .on_button   = hello_button,
+};
+
+const struct sa_applet_desc *y1_applet_register(const struct sa_host_api *host) {
+    g_host = host;
+    return &amp;g_desc;
+}</code></pre>
+<h3 id="makefile"><code>Makefile</code></h3>
+<pre><code class="language-makefile">CROSS_COMPILE ?= arm-linux-gnueabihf-
+CC            := $(CROSS_COMPILE)gcc
+STRIP         := $(CROSS_COMPILE)strip
+SDK_DIR       := ../sdk
+STAGE_DIR     ?= ../../dist/rockbox_sdcard
+
+CFLAGS  := -O2 -Wall -Wextra -fPIC -D_FILE_OFFSET_BITS=64 -D_TIME_BITS=64 -I$(SDK_DIR)
+LDFLAGS := -shared
+
+all: build/hello.so
+
+build/hello.so: src/main.c $(SDK_DIR)/simple_applet.h
+    mkdir -p build
+    $(CC) $(CFLAGS) src/main.c -o $@ $(LDFLAGS)
+    $(STRIP) --strip-unneeded $@
+
+stage: build/hello.so
+    mkdir -p $(STAGE_DIR)/.applet/hello
+    cp build/hello.so assets/APPLET_MANIFEST.NUG assets/APPLET_ICN.PNG $(STAGE_DIR)/.applet/hello/</code></pre>
+<p>Any folder added under <code>applets/&lt;name&gt;/</code> with a <code>Makefile</code> supporting the <code>stage</code> target is automatically compiled and packaged by <code>./build.sh</code>.</p>
+<hr>
+<h2 id="built-in-applets">Built-in Applets</h2>
+<table><thead><tr><th style="text-align:left">Applet</th><th style="text-align:left">Mode</th><th style="text-align:left">Location</th><th style="text-align:left">Features</th></tr></thead><tbody><tr><td style="text-align:left"><strong>Browser</strong></td><td style="text-align:left">Out-of-process (<code>exec=launch</code>)</td><td style="text-align:left"><code>/mnt/sdcard/.applet/browser/</code></td><td style="text-align:left">Full WPE WebKit 2.44.4 HTML/CSS/JS engine, spatial focus navigation, HTTPS/TLS, Korean fonts, persistent cookies/cache, Bluetooth HID mouse &amp; keyboard</td></tr><tr><td style="text-align:left"><strong>File Browser</strong></td><td style="text-align:left">In-process (<code>plugin=file_browser.so</code>)</td><td style="text-align:left"><code>/mnt/sdcard/.applet/file_browser/</code></td><td style="text-align:left">Browse <code>/mnt/sdcard</code> (folders first, A–Z), file-type Lucide icons, human-readable sizes, built-in Text &amp; Image viewers, Copy / Move / Paste, Delete with confirmation, Show Hidden Files toggle</td></tr><tr><td style="text-align:left"><strong>Wi-Fi Transfer</strong></td><td style="text-align:left">In-process (<code>plugin=wifi_transfer.so</code>)</td><td style="text-align:left"><code>/mnt/sdcard/.applet/wifi_transfer/</code></td><td style="text-align:left">Built-in HTTP server on port <code>8080</code> with responsive web UI for drag-and-drop multi-file uploads, downloads, folder creation, and deletion over Wi-Fi</td></tr></tbody></table>
+<hr>
+<h2 id="testing-applets-in-qemu">Testing Applets in QEMU</h2>
+<p>Build and stage ConfigApp + Applets, then launch ConfigApp in the QEMU emulator:</p>
+<pre><code class="language-bash">make -C configapp stage
+make -C applets/file_browser stage
+make -C applets/wifi_transfer stage
+bash tools/qemu_emu/run_emu.sh configapp</code></pre>
+<p>Open <code>http://127.0.0.1:8765</code>, navigate to <strong>Applets</strong>, and open any installed Applet directly inside ConfigApp.</p></article><p class="lumen-doc-footer-note">These are Rockbox (240p - recommended)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y1&amp;software=rockbox-240p-recommended-y1">nugget-audio's <em>Rockbox (240p - recommended)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=nugget-audio%2Fnugget-y1&amp;software=rockbox-240p-recommended-y1" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

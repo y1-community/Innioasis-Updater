@@ -47,9 +47,9 @@ window.INNIOASIS_README_PAGES = {
       "lithium-android-7-q5"
     ]
   },
-  "norocoral/nugget-y1": {
+  "nugget-audio/nugget-y1": {
     "name": "Rockbox (240p - recommended)",
-    "page": "firmware-info/norocoral-nugget-y1.html",
+    "page": "firmware-info/nugget-audio-nugget-y1.html",
     "slugs": [
       "rockbox-240p-recommended-y1"
     ]

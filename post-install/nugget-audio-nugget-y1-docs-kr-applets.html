@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nugget Y1 애플릿 및 SimpleApplet API 가이드 - Innioasis Updater</title>
+  <meta name="description" content="🌐 한국어 English ../APPLETS.md Nugget Y1 애플릿 및 SimpleApplet API 가이드 애플릿Applet은 ConfigApp 과 긴밀하게 통합되어 MicroSD 카드의 /mnt/sdcard/.applet/<이름 / 경로에 설치되는 경량 유틸리티입니다. MeUI나 Rockbox">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/nugget-audio-nugget-y1-docs-kr-applets.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Nugget Y1 애플릿 및 SimpleApplet API 가이드 - Innioasis Updater">
+  <meta property="og:description" content="🌐 한국어 English ../APPLETS.md Nugget Y1 애플릿 및 SimpleApplet API 가이드 애플릿Applet은 ConfigApp 과 긴밀하게 통합되어 MicroSD 카드의 /mnt/sdcard/.applet/<이름 / 경로에 설치되는 경량 유틸리티입니다. MeUI나 Rockbox">
+  <meta property="og:url" content="https://innioasis.app/post-install/nugget-audio-nugget-y1-docs-kr-applets.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nugget Y1 애플릿 및 SimpleApplet API 가이드 - Innioasis Updater">
+  <meta name="twitter:description" content="🌐 한국어 English ../APPLETS.md Nugget Y1 애플릿 및 SimpleApplet API 가이드 애플릿Applet은 ConfigApp 과 긴밀하게 통합되어 MicroSD 카드의 /mnt/sdcard/.applet/<이름 / 경로에 설치되는 경량 유틸리티입니다. MeUI나 Rockbox">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/nugget-audio-nugget-y1-docs-kr-applets.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/nugget-audio-nugget-y1-docs-kr-applets.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y1&amp;software=rockbox-240p-recommended-y1">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Rockbox (240p - recommended) · Y1</p><h1>Nugget Y1 애플릿 및 SimpleApplet API 가이드</h1><p class="lumen-lead">Community firmware package for the Y1.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y1&amp;software=rockbox-240p-recommended-y1">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y1&amp;software=rockbox-240p-recommended-y1">Install guide</a></div></header><article class="lumen-doc-body"><p>🌐 <strong>한국어</strong> | <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fnugget-audio%2Fnugget-y1%2Fblob%2FHEAD%2Fdocs%2FAPPLETS.md">English</a></p>
+<h1 id="nugget-y1---simpleapplet-api">Nugget Y1 애플릿 및 SimpleApplet API 가이드</h1>
+<p>애플릿(Applet)은 <strong>ConfigApp</strong>과 긴밀하게 통합되어 MicroSD 카드의 <code>/mnt/sdcard/.applet/&lt;이름&gt;/</code> 경로에 설치되는 경량 유틸리티입니다. MeUI나 Rockbox 같은 일반 <strong>소프트웨어(Software)</strong>와 달리, 애플릿은 현재 백그라운드에서 실행 중인 소프트웨어를 종료하지 않고 ConfigApp과 함께 실행됩니다.</p>
+<hr>
+<h2 id="software-vs-applet">소프트웨어(Software) vs 애플릿(Applet)</h2>
+<table><thead><tr><th style="text-align:left">항목</th><th style="text-align:left">소프트웨어 (<code>/mnt/sdcard/.&lt;이름&gt;/</code>)</th><th style="text-align:left">애플릿 (<code>/mnt/sdcard/.applet/&lt;이름&gt;/</code>)</th></tr></thead><tbody><tr><td style="text-align:left">매니페스트 파일</td><td style="text-align:left"><code>APP_MANIFEST.NUG</code></td><td style="text-align:left"><code>APPLET_MANIFEST.NUG</code></td></tr><tr><td style="text-align:left">아이콘 파일</td><td style="text-align:left"><code>APP_ICN.PNG</code> (<code>152×152</code>, 둥근 사각형)</td><td style="text-align:left"><code>APPLET_ICN.PNG</code> (<code>152×152</code>, 원형)</td></tr><tr><td style="text-align:left">실행 생명주기</td><td style="text-align:left">단독 포그라운드 앱 (전환 시 기존 소프트웨어 종료)</td><td style="text-align:left">백그라운드 소프트웨어를 유지한 채 ConfigApp 위/내부에서 실행</td></tr><tr><td style="text-align:left">실행 방식</td><td style="text-align:left">독립 ARM 실행 파일 (<code>exec=</code>)</td><td style="text-align:left"><strong>인프로세스 플러그인</strong> (<code>plugin=*.so</code>) 또는 <strong>독립 실행 파일</strong> (<code>exec=</code>)</td></tr><tr><td style="text-align:left">표시 위치</td><td style="text-align:left">ConfigApp → <strong>소프트웨어</strong> (가나다/A–Z 정렬)</td><td style="text-align:left">ConfigApp → <strong>애플릿</strong> (가나다/A–Z 정렬)</td></tr></tbody></table>
+<hr>
+<h2>디렉터리 구조 및 매니페스트 사양</h2>
+<p>모든 애플릿은 <code>/mnt/sdcard/.applet/&lt;이름&gt;/</code> 아래에 개별 폴더로 위치합니다:</p>
+<pre><code class="language-text">/mnt/sdcard/.applet/
+|-- browser/
+|   |-- APPLET_MANIFEST.NUG    # exec=launch 사용 (독립 프로세스 WPE WebKit)
+|   |-- APPLET_ICN.PNG         # 152x152 원형 PNG 아이콘
+|   |-- launch
+|   |-- browser
+|   `-- lib/, libexec/, certs/, fonts/, icons/
+|-- file_browser/
+|   |-- APPLET_MANIFEST.NUG    # plugin=file_browser.so 사용 (인프로세스 SimpleApplet)
+|   |-- APPLET_ICN.PNG         # 152x152 원형 PNG 아이콘
+|   `-- file_browser.so
+`-- wifi_transfer/
+    |-- APPLET_MANIFEST.NUG    # plugin=wifi_transfer.so 사용 (인프로세스 SimpleApplet)
+    |-- APPLET_ICN.PNG         # 152x152 원형 PNG 아이콘
+    `-- wifi_transfer.so</code></pre>
+<h3 id="appletmanifestnug"><code>APPLET_MANIFEST.NUG</code> 형식</h3>
+<p>일반 UTF-8 <code>key=value</code> 텍스트 파일입니다(<code>#</code>으로 시작하는 줄은 주석). 유효한 <code>APPLET_MANIFEST.NUG</code> 파일이 있어야만 ConfigApp에서 감지됩니다.</p>
+<table><thead><tr><th style="text-align:left">키</th><th style="text-align:center">필수 여부</th><th style="text-align:left">설명</th></tr></thead><tbody><tr><td style="text-align:left"><code>name</code></td><td style="text-align:center">필수</td><td style="text-align:left">영문 표시 이름 (알파벳 정렬 기준)</td></tr><tr><td style="text-align:left"><code>name_ko</code></td><td style="text-align:center">선택</td><td style="text-align:left">한국어 표시 이름 (생략 시 <code>name</code> 사용)</td></tr><tr><td style="text-align:left"><code>id</code></td><td style="text-align:center">선택</td><td style="text-align:left">소문자 고유 식별자 (예: <code>file_browser</code>)</td></tr><tr><td style="text-align:left"><code>version</code></td><td style="text-align:center">선택</td><td style="text-align:left">버전 문자열 (예: <code>1.0.0</code>)</td></tr><tr><td style="text-align:left"><code>plugin</code></td><td style="text-align:center"><code>plugin</code> 또는 <code>exec</code> 중 필수</td><td style="text-align:left">인프로세스 <code>.so</code> SimpleApplet 플러그인 경로 (상대/절대 경로)</td></tr><tr><td style="text-align:left"><code>exec</code></td><td style="text-align:center"><code>plugin</code> 또는 <code>exec</code> 중 필수</td><td style="text-align:left">독립 프로세스 애플릿 실행 바이너리 경로 (상대/절대 경로)</td></tr><tr><td style="text-align:left"><code>icon</code></td><td style="text-align:center">선택</td><td style="text-align:left">아이콘 파일명 (기본값: <code>APPLET_ICN.PNG</code>, <code>152×152</code> 원형 PNG)</td></tr><tr><td style="text-align:left"><code>description</code></td><td style="text-align:center">선택</td><td style="text-align:left">애플릿 목록에 표시될 한 줄 영문 설명</td></tr><tr><td style="text-align:left"><code>description_ko</code></td><td style="text-align:center">선택</td><td style="text-align:left">한 줄 한국어 설명 (생략 시 <code>description</code> 사용)</td></tr></tbody></table>
+<blockquote><p><strong>참고:</strong> <code>plugin=</code>이 지정되면 ConfigApp이 <code>dlopen()</code>으로 내부에서 즉시 로드합니다. <code>exec=</code>만 지정되면 <code>Y1_APPLET_HOST=configapp</code> 환경 변수와 함께 <code>fork()</code> / <code>execv()</code> / <code>waitpid()</code>로 독립 프로세스로 실행합니다.</p></blockquote>
+<hr>
+<h2>두 가지 실행 방식</h2>
+<h3 id="1--simpleapplet--pluginso">1. 인프로세스 SimpleApplet 플러그인 (<code>plugin=&lt;이름&gt;.so</code>) — 권장</h3>
+<ul><li>ConfigApp 내부에서 <code>dlopen(path, RTLD_NOW | RTLD_LOCAL)</code>으로 직접 로드됩니다.</li><li><strong>중복 코드 제거</strong>: <code>liby1</code>, <code>ui_gfx</code>, <code>stb_truetype</code>, <code>stb_image</code>, <code>nanosvg</code>를 각 애플릿에 중복 링크하지 않아 <code>.so</code> 크기가 약 <strong>20~70 KB</strong>에 불과합니다.</li><li><strong>0 ms 실행 및 네이티브 전환</strong>: ConfigApp의 상단 헤더(제목, CPU 클럭, 배터리, 12시간제 시계), 배경화면, 라이트/다크 테마, 한/영 언어 설정, Wanted Sans 글꼴, 공식 Lucide SVG 아이콘, 부드러운 클릭휠 스크롤, 애니메이션 및 모달을 그대로 공유합니다.</li><li><strong>파일 탐색기</strong>, <strong>Wi-Fi 파일 전송</strong>, 각종 시스템 유틸리티에 적합합니다.</li></ul>
+<h3 id="2----exec">2. 독립 프로세스 애플릿 (<code>exec=&lt;바이너리&gt;</code>)</h3>
+<ul><li>ConfigApp이 입력 장치를 잠시 해제(<code>y1_input_close()</code>)한 뒤 <code>Y1_APPLET_HOST=configapp</code> 환경으로 실행하고 <code>waitpid()</code>로 대기합니다. 애플릿 종료 시 입력을 복구하고 화면을 즉시 다시 그립니다.</li><li>자체 glibc/동적 링커나 전용 렌더러가 필요한 복잡한 애플릿(예: WPE WebKit <strong>브라우저</strong>)에 적합합니다.</li><li><code>getenv(&quot;Y1_APPLET_HOST&quot;)</code>가 설정되어 있을 때는 종료 코드 <code>0</code>으로 종료하면 ConfigApp으로 깔끔하게 복귀합니다.</li></ul>
+<hr>
+<h2 id="simpleapplet-api--appletssdksimpleappleth">SimpleApplet API 레퍼런스 (<code>applets/sdk/simple_applet.h</code>)</h2>
+<p><a href="https://github.com/nugget-audio/nugget-y1/blob/HEAD/applets/sdk/simple_applet.h" target="_blank" rel="noopener noreferrer"><code>applets/sdk/simple_applet.h</code></a> 헤더만 포함하고 C 진입점 심볼 하나를 내보냅니다:</p>
+<pre><code class="language-c">const struct sa_applet_desc *y1_applet_register(const struct sa_host_api *host);</code></pre>
+<h3 id="struct-saappletdesc">애플릿 디스크립터 (<code>struct sa_applet_desc</code>)</h3>
+<pre><code class="language-c">struct sa_applet_desc {
+    uint32_t api_version;              /* 항상 SA_API_VERSION (1) */
+    bool (*on_open)(void);             /* 실행 시 1회 호출 (false 반환 시 실행 취소) */
+    void (*on_close)(void);            /* dlclose() 직전 호출 (스레드/리소스 정리) */
+    void (*on_render)(int ox);         /* 슬라이드 오프셋 ox를 적용해 화면 그리기 */
+    void (*on_button)(uint32_t btn);   /* SA_BTN_* 입력 처리 */
+};</code></pre>
+<h3 id="api-struct-sahostapi">호스트 API (<code>struct sa_host_api</code>)</h3>
+<table><thead><tr><th style="text-align:left">함수</th><th style="text-align:left">설명</th></tr></thead><tbody><tr><td style="text-align:left"><code>host-&gt;is_ko()</code></td><td style="text-align:left">ConfigApp 언어가 한국어이면 <code>true</code> 반환 (<code>SA_TR(host, en, ko)</code> 매크로 제공)</td></tr><tr><td style="text-align:left"><code>host-&gt;is_dark()</code></td><td style="text-align:left">ConfigApp 다크 모드 활성화 여부</td></tr><tr><td style="text-align:left"><code>host-&gt;sdcard_root()</code></td><td style="text-align:left">Y1에서는 <code>/mnt/sdcard</code>, QEMU에서는 <code>Y1_EMU_SDCARD</code> 반환</td></tr><tr><td style="text-align:left"><code>host-&gt;now_ms()</code></td><td style="text-align:left">단조 증가 밀리초 타이머</td></tr><tr><td style="text-align:left"><code>host-&gt;set_header(title, title_ko, icon)</code></td><td style="text-align:left">ConfigApp 상단 헤더 제목과 공식 Lucide SVG 아이콘 변경</td></tr><tr><td style="text-align:left"><code>host-&gt;toast(msg, duration_ms)</code></td><td style="text-align:left">화면 하단에 ConfigApp 토스트 메시지 표시</td></tr><tr><td style="text-align:left"><code>host-&gt;request_close()</code></td><td style="text-align:left">애플릿 종료(<code>on_close()</code> → <code>dlclose()</code>) 후 애플릿 목록으로 슬라이드 복귀</td></tr><tr><td style="text-align:left"><code>host-&gt;list_clamp(list, total)</code></td><td style="text-align:left"><code>list-&gt;sel</code>과 <code>list-&gt;scroll</code>을 <code>[0, total - 1]</code> 범위로 보정</td></tr><tr><td style="text-align:left"><code>host-&gt;list_scroll(list, btn, total)</code></td><td style="text-align:left">ConfigApp 휠 래핑 규칙으로 <code>SA_BTN_SCROLL_FWD</code> / <code>SA_BTN_SCROLL_BACK</code> 처리</td></tr><tr><td style="text-align:left"><code>host-&gt;list_draw(list, rows, count, ox)</code></td><td style="text-align:left">스크롤 목록 렌더링 (<code>SA_ROW_ACTION</code>, <code>SA_ROW_TOGGLE</code>, <code>SA_ROW_INFO</code>, <code>SA_ROW_BADGE</code>)</td></tr><tr><td style="text-align:left"><code>host-&gt;modal_menu(title, items, count)</code></td><td style="text-align:left">선택 메뉴 모달 표시 (선택 인덱스 반환, Menu 취소 시 <code>-1</code>)</td></tr><tr><td style="text-align:left"><code>host-&gt;modal_confirm(title, body, yes, no)</code></td><td style="text-align:left">예/아니오 확인 모달 표시 (확인 시 <code>true</code>)</td></tr><tr><td style="text-align:left"><code>host-&gt;view_text(title, text)</code></td><td style="text-align:left">전체 화면 스크롤 텍스트 뷰어 (휠 스크롤, Menu 닫기)</td></tr><tr><td style="text-align:left"><code>host-&gt;view_image(title, image_path)</code></td><td style="text-align:left">전체 화면 PNG/JPG 이미지 뷰어 (비율 유지, Menu/Select 닫기)</td></tr></tbody></table>
+<h3>기본 조작 규칙</h3>
+<table><thead><tr><th style="text-align:left">상수</th><th style="text-align:left">하드웨어 조작</th><th style="text-align:left">표준 애플릿 동작</th></tr></thead><tbody><tr><td style="text-align:left"><code>SA_BTN_SCROLL_FWD</code> / <code>SA_BTN_SCROLL_BACK</code></td><td style="text-align:left">클릭 휠</td><td style="text-align:left">목록 / 메뉴 스크롤</td></tr><tr><td style="text-align:left"><code>SA_BTN_SELECT</code></td><td style="text-align:left">센터 버튼</td><td style="text-align:left">항목 선택 / 토글 / 열기</td></tr><tr><td style="text-align:left"><code>SA_BTN_MENU</code></td><td style="text-align:left">메뉴 버튼</td><td style="text-align:left">뒤로 가기 / 최상위에서 <code>host-&gt;request_close()</code></td></tr><tr><td style="text-align:left"><code>SA_BTN_LEFT</code> / <code>SA_BTN_RIGHT</code></td><td style="text-align:left">이전 / 다음</td><td style="text-align:left">표준 ConfigApp 애플릿에서 미사용</td></tr><tr><td style="text-align:left"><code>SA_BTN_PLAY</code></td><td style="text-align:left">재생 / 일시정지</td><td style="text-align:left">표준 ConfigApp 애플릿에서 미사용</td></tr></tbody></table>
+<hr>
+<h2>기본 내장 애플릿</h2>
+<table><thead><tr><th style="text-align:left">애플릿</th><th style="text-align:left">방식</th><th style="text-align:left">경로</th><th style="text-align:left">주요 기능</th></tr></thead><tbody><tr><td style="text-align:left"><strong>Browser</strong></td><td style="text-align:left">독립 프로세스 (<code>exec=launch</code>)</td><td style="text-align:left"><code>/mnt/sdcard/.applet/browser/</code></td><td style="text-align:left">WPE WebKit 2.44.4 기반 풀 HTML/CSS/JS 브라우저, 공간 포커스 탐색, HTTPS/TLS, 한글 글꼴, 쿠키/캐시 유지, 블루투스 HID 키보드/마우스</td></tr><tr><td style="text-align:left"><strong>File Browser</strong></td><td style="text-align:left">인프로세스 (<code>plugin=file_browser.so</code>)</td><td style="text-align:left"><code>/mnt/sdcard/.applet/file_browser/</code></td><td style="text-align:left"><code>/mnt/sdcard</code> 탐색(폴더 우선, A–Z 정렬), 파일 형식별 Lucide 아이콘, 크기 표시, 내장 텍스트/이미지 뷰어, 복사/이동/붙여넣기, 삭제 확인, 숨김 파일 토글</td></tr><tr><td style="text-align:left"><strong>Wi-Fi Transfer</strong></td><td style="text-align:left">인프로세스 (<code>plugin=wifi_transfer.so</code>)</td><td style="text-align:left"><code>/mnt/sdcard/.applet/wifi_transfer/</code></td><td style="text-align:left">8080 포트 내장 HTTP 서버, 스마트폰/PC 브라우저에서 드래그 앤 드롭 다중 업로드, 다운로드, 폴더 생성 및 삭제 지원</td></tr></tbody></table>
+<hr>
+<h2 id="qemu">빌드 및 QEMU 테스트</h2>
+<p><code>applets/&lt;이름&gt;/</code> 폴더에 <code>stage</code> 타깃이 있는 <code>Makefile</code>을 추가하면 <code>./build.sh</code>가 자동으로 빌드 및 패키징합니다.</p>
+<pre><code class="language-bash">make -C configapp stage
+make -C applets/file_browser stage
+make -C applets/wifi_transfer stage
+bash tools/qemu_emu/run_emu.sh configapp</code></pre>
+<p>브라우저에서 <code>http://127.0.0.1:8765</code>를 열고 <strong>Applets</strong> 메뉴로 이동하면 ConfigApp 내부에서 바로 테스트할 수 있습니다.</p></article><p class="lumen-doc-footer-note">These are Rockbox (240p - recommended)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y1&amp;software=rockbox-240p-recommended-y1">nugget-audio's <em>Rockbox (240p - recommended)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=nugget-audio%2Fnugget-y1&amp;software=rockbox-240p-recommended-y1" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+
