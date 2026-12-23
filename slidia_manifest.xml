@@ -105,4 +105,5 @@
 
 <!--  <package name="iPod OS (Dev)" brand="Innioasis" repo="spirk0/retailos-y1" portable_zips="y1-community/retailos-y1-mirror"  device="Y1" url="https://github.com/spirk0/retailos-y1" type="img" handler="Custom Firmware" post_install="https://github.com/spirk0/retailos-y1#using-it" />  -->
 
+<package name="Sonora Pocket" brand="Innioasis" repo="Bretteroo/SonoraPocket" device="Y2" url="https://sonoracontroller.com/pocket/" type="img" handler="Custom Firmware" package_name="sonora-pocket-y2-[0-9]*.zip" icon="https://sonoracontroller.com/pocket/img/pocket-icon.png" post_install="https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md#3-enable-wi-fi" install_first="y1-community/y1-stock-rom" install_first_when="classyplayer/classy,FabianZettl/Inniclassic,thesolarproject/solar,y1-community/y2-ata-rom,ismileblue/y1_launcher" install_first_once="true" description="A controller for Sonos devices. It runs on the player itself through your home's Wi-Fi." />
 </slidia>
