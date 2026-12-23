@@ -13,29 +13,30 @@
     <link rel="alternate" type="text/html" href="https://github.com/ryan-specter/y2linux-vpod/releases/tag/0.9.0"/>
     <innioasis:tag_name>0.9.0</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>5</innioasis:downloads>
-    <innioasis:icon_url>https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/updater.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/ryan-specter/y2linux-vpod/releases/download/0.9.0/rom_y2.zip" title="rom_y2.zip" length="365438801" type="application/zip" innioasis:download_count="5" innioasis:asset_id="928862614"/>
-    <link rel="enclosure" href="https://github.com/ryan-specter/y2linux-vpod/releases/download/0.9.0/SHA256SUMS" title="SHA256SUMS" length="77" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="928862613"/>
+    <innioasis:downloads>4</innioasis:downloads>
+    <innioasis:icon_url>https://github.com/ryan-specter/y2linux-vpod/releases/download/0.9.0/updater.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/ryan-specter/y2linux-vpod/releases/download/0.9.0/rom_y2.zip" title="rom_y2.zip" length="224559362" type="application/zip" innioasis:download_count="4" innioasis:asset_id="930384749"/>
+    <link rel="enclosure" href="https://github.com/ryan-specter/y2linux-vpod/releases/download/0.9.0/SHA256SUMS" title="SHA256SUMS" length="155" type="application/octet-stream" innioasis:download_count="8" innioasis:asset_id="930384745"/>
+    <link rel="enclosure" href="https://github.com/ryan-specter/y2linux-vpod/releases/download/0.9.0/updater.png" title="updater.png" length="10716" type="image/png" innioasis:download_count="5" innioasis:asset_id="930384751"/>
     <content type="text">Preview development build. Not a finished release.
 
-Iridium Full for the Innioasis Y2: the master build with Iridium, vPod, all firmware choices and the Linux desktop. For power users and people who want to tinker with Linux on a Y2. If you simply want one iPod classic firmware, choose that firmware in Innioasis Updater instead.
+Iridium Full for the Innioasis Y2: RepriseOS, Rockbox 6G, PodBox, RockPod and iPod classic 2.0.5. This first-install package does not stage the Linux desktop.
 
 Install:
-1. Open Innioasis Updater CE and select Iridium (dev). Updater CE entries are coming soon.
-2. Or download rom_y2.zip from this release and flash it with the standard Y2 package flow.
-3. Back up your card and music first. Flashing erases the player.
+1. Download rom_y2.zip from this release and flash it.
+2. After the player starts, put the microSD card in if it is out, then follow the questions.
+3. Select is Choose a Network. Menu is Don&#x27;t connect. If it offers newer software, Menu is Use this version.
+4. Back up your music and card first.
 
-Included in this build (Y2Linux 1.0.0-beta.9.3.71, update sequence 22901):
-- RepriseOS 0.5.5 for iPod classic, with the vPod build extensions.
-- Rockbox 4.0 for iPod classic 6G, PodBox 26.12.19 and RockPod 5.5.
-- Apple iPod classic 2.0.5 software.
-- Iridium selector and the Iridium Desktop Linux root with LXDE components: Xorg, Openbox, PCManFM, LXTerminal, Tint2, Rhythmbox, NetSurf, Galculator, Mousepad, X11VNC and Xvfb.
-- Alpine apk package manager with the iPod classic styled GUI: Packages, Search packages, Installed packages, Upgrade installed packages, classic Working screens and result screens.
-- Rebuilt binaries in this package: podium-conduit, podium-emulator and runner-y2 (in the first-boot seed).
-- Reviewed radio firmware and the vPod runtime.
+Includes RepriseOS 0.5.5 with 20 extensions, osos 2.0.5, Rockbox 4.0, PodBox and RockPod, each Rockbox fork with /.rockbox and Power Off plugins. First-install SSH is a password login shown on the player. This package has no owner SSH key.
 
-Status: preview development build, built and image-checked. The desktop, the package GUI and the rebuilt binaries have not been fully verified on Y2 hardware yet. Hardware checks listed on the project website are still open. SHA-256 is in SHA256SUMS.
+Iridium build: first-install t44u-chg, 23 December 2026. The runner reports charging cable state MBCS1 0x07 on external power. rom_y2.zip SHA-256 is in SHA256SUMS.
+
+Y2 rows: not run. The player was not flashed. Camera, Classic pair and iTunes sync were not run. USB passthrough attach, mount and eject were not rechecked on this runner.
+
+Host: payload inspect found every guest body, the onboarding Don&#x27;t connect strings and runner ba50ddb8.
+
+Colima: this exact t44u-chg Full zip was image-checked, not booted in Colima.
 </content>
   </entry>
   <entry>
@@ -46,10 +47,10 @@ Status: preview development build, built and image-checked. The desktop, the pac
     <link rel="alternate" type="text/html" href="https://github.com/ryan-specter/y2linux-vpod/releases/tag/0.5.5"/>
     <innioasis:tag_name>0.5.5</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>35</innioasis:downloads>
+    <innioasis:downloads>36</innioasis:downloads>
     <innioasis:icon_url>https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/updater.png</innioasis:icon_url>
     <link rel="enclosure" href="https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/rom_y2.zip" title="rom_y2.zip" length="1556490365" type="application/zip" innioasis:download_count="28" innioasis:asset_id="895965668"/>
-    <link rel="enclosure" href="https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/updater.png" title="updater.png" length="10716" type="image/png" innioasis:download_count="104" innioasis:asset_id="896033448"/>
+    <link rel="enclosure" href="https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/updater.png" title="updater.png" length="10716" type="image/png" innioasis:download_count="107" innioasis:asset_id="896033448"/>
     <content type="text">Development build of the vPod iPod classic emulator running @Igretis&#x27; RepriseOS 0.5.5 with bespoke Bluetooth and Wi-Fi extensions to allow control of the Y2&#x27;s radio hardware stack. 
 
 This is not suitable for daily use at this stage and is recommended only for those looking to develop or contribute code to the project. Of course those willing to see what the current state of iPod classic emulation via vPod can take a look.
