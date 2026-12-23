@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<releases_backup generated_at="2026-12-23T23:10:16Z">
-  <repository name="y1-community/y1-stock-rom" downloads="125016" release_count="11" stars="9" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark="">
+<releases_backup generated_at="2026-12-23T23:19:52Z">
+  <repository name="y1-community/y1-stock-rom" downloads="125041" release_count="11" stars="9" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark="">
     <release id="460526281" tag_name="3.2.8-fm" name="System Software 3.2.8 for Innioasis Y2" published_at="2026-11-27T11:39:40Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.2.8-fm" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark_url="">
       <body>## What&#x27;s in this update?
 
@@ -37,7 +37,7 @@ The current Y2 firmware, and the one to install. It fixes the two cosmetic bugs 
 Install it with Updater CE (https://innioasis.app/guide.html), or flash the release ZIP with SP Flash Tool or MTK Client using the drivers for your system. Downloads, notes and guides: https://innioasis.app/firmware.html?model=Y2&amp;software=original-y1
 </body>
       <assets>
-        <asset id="800253406" name="rom_y2.zip" size="343937239" download_count="3270" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.8-fm/rom_y2.zip"/>
+        <asset id="800253406" name="rom_y2.zip" size="343937239" download_count="3271" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.8-fm/rom_y2.zip"/>
       </assets>
     </release>
     <release id="444843295" tag_name="3.2.4-fm" name="Original System Software 3.2.4 for Innioasis Y2" published_at="2026-11-13T23:34:58Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.2.4-fm" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark_url="">
@@ -80,7 +80,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
 </body>
       <assets>
         <asset id="748854114" name="rom_y2.zip" size="343742697" download_count="1119" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/rom_y2.zip"/>
-        <asset id="746061830" name="updater.jpg" size="30612" download_count="13560" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg"/>
+        <asset id="746061830" name="updater.jpg" size="30612" download_count="13571" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg"/>
       </assets>
     </release>
     <release id="387902888" tag_name="3.2.1" name="System Software 3.2.1 for Innioasis Y2" published_at="2026-09-13T13:11:31Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.2.1" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.1/updater.jpg" icon_dark_url="">
@@ -113,7 +113,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
 </body>
       <assets>
         <asset id="561232474" name="rom_y2.zip" size="355560849" download_count="2409" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.1/rom_y2.zip"/>
-        <asset id="627525120" name="updater.jpg" size="30612" download_count="5905" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.1/updater.jpg"/>
+        <asset id="627525120" name="updater.jpg" size="30612" download_count="5906" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.1/updater.jpg"/>
       </assets>
     </release>
     <release id="387891487" tag_name="3.2.0-fm" name="System Software 3.2.0 for Innioasis Y2 with FM Radio" published_at="2026-09-13T12:42:26Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.2.0-fm" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/updater.jpg" icon_dark_url="">
@@ -157,7 +157,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
       <assets>
         <asset id="561172655" name="rom_y2.zip" size="355558382" download_count="1166" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/rom_y2.zip"/>
         <asset id="703033870" name="system.img" size="859826928" download_count="2397" content_type="application/x-apple-diskimage" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/system.img"/>
-        <asset id="627525519" name="updater.jpg" size="30612" download_count="5481" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/updater.jpg"/>
+        <asset id="627525519" name="updater.jpg" size="30612" download_count="5482" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/updater.jpg"/>
       </assets>
     </release>
     <release id="343049934" tag_name="3.1.7" name="Original System Software 3.1.7 for Innioasis Y2" published_at="2026-06-22T17:03:20Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.1.7" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.7/updater.jpg" icon_dark_url="">
@@ -202,7 +202,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
 </body>
       <assets>
         <asset id="454784243" name="rom_y2.zip" size="354780496" download_count="1671" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.7/rom_y2.zip"/>
-        <asset id="627526019" name="updater.jpg" size="30612" download_count="5163" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.7/updater.jpg"/>
+        <asset id="627526019" name="updater.jpg" size="30612" download_count="5164" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.7/updater.jpg"/>
       </assets>
     </release>
     <release id="354826587" tag_name="3.1.2" name="Original System Software 3.1.2 for Innioasis Y1" published_at="2026-07-16T02:03:48Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.1.2" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/updater.jpg" icon_dark_url="">
@@ -242,8 +242,8 @@ The final Y1 stock release, and the one to be on. It features improved support f
 Install it with Updater CE (https://innioasis.app/guide.html), or flash the release ZIP with SP Flash Tool or MTK Client using the drivers for your system. Downloads, notes and guides: https://innioasis.app/firmware.html?model=Y1&amp;software=original-y1
 </body>
       <assets>
-        <asset id="478638297" name="rom.zip" size="250125316" download_count="12494" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/rom.zip"/>
-        <asset id="627528645" name="updater.jpg" size="30612" download_count="21854" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/updater.jpg"/>
+        <asset id="478638297" name="rom.zip" size="250125316" download_count="12495" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/rom.zip"/>
+        <asset id="627528645" name="updater.jpg" size="30612" download_count="21859" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/updater.jpg"/>
       </assets>
     </release>
     <release id="312645750" tag_name="3.0.7" name="System Software 3.0.7 for Innioasis Y1" published_at="2026-04-23T09:52:31Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.0.7" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.0.7/updater.jpg" icon_dark_url="">
@@ -280,7 +280,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
 </body>
       <assets>
         <asset id="404575917" name="rom.zip" size="249544334" download_count="8322" content_type="application/x-zip-compressed" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.0.7/rom.zip"/>
-        <asset id="627526526" name="updater.jpg" size="30612" download_count="17914" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.0.7/updater.jpg"/>
+        <asset id="627526526" name="updater.jpg" size="30612" download_count="17918" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.0.7/updater.jpg"/>
       </assets>
     </release>
     <release id="269918612" tag_name="3.0.2" name="System Software 3.0.2" published_at="2025-12-12T15:15:38Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.0.2" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.0.2/updater.jpg" icon_dark_url="">
@@ -823,7 +823,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=G3&gt;</body>
       </assets>
     </release>
   </repository>
-  <repository name="y1-community/g5-stock-rom" downloads="337" release_count="1" stars="0" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark="">
+  <repository name="y1-community/g5-stock-rom" downloads="338" release_count="1" stars="0" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark="">
     <release id="434778791" tag_name="MX4_EN-V1.11-20260727" name="MX4_EN-V1.11-20260727" published_at="2026-11-05T04:21:06Z" prerelease="false" html_url="https://github.com/y1-community/g5-stock-rom/releases/tag/MX4_EN-V1.11-20260727" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark_url="">
       <body>Original Innioasis G5 software **MX4_EN-V1.11-20260727**.
 
@@ -850,7 +850,7 @@ This wipes the player. Back up music and recordings first.
 
 Full archive: &lt;https://innioasis.app/firmware.html?model=G5&gt;</body>
       <assets>
-        <asset id="712038771" name="rom_g5.zip" size="2048654340" download_count="297" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/g5-stock-rom/releases/download/MX4_EN-V1.11-20260727/rom_g5.zip"/>
+        <asset id="712038771" name="rom_g5.zip" size="2048654340" download_count="298" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/g5-stock-rom/releases/download/MX4_EN-V1.11-20260727/rom_g5.zip"/>
         <asset id="712047709" name="SHA256SUMS.MX4_EN-V1.11-20260727" size="78" download_count="40" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/g5-stock-rom/releases/download/MX4_EN-V1.11-20260727/SHA256SUMS.MX4_EN-V1.11-20260727"/>
       </assets>
     </release>
@@ -1140,7 +1140,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=Q5&gt;</body>
       </assets>
     </release>
   </repository>
-  <repository name="schulzcode/y2linux" downloads="35108" release_count="10" stars="86" icon="https://innioasis.app/assets/reborn_icon.jpg" icon_dark="">
+  <repository name="schulzcode/y2linux" downloads="35123" release_count="10" stars="86" icon="https://innioasis.app/assets/reborn_icon.jpg" icon_dark="">
     <release id="489284088" tag_name="baseline-324" name="Y2Linux 1.0 Beta 9.3.71" published_at="2026-12-19T17:18:23Z" prerelease="false" html_url="https://github.com/SchulzCode/Y2Linux/releases/tag/baseline-324" icon_url="https://innioasis.app/assets/reborn_icon.jpg" icon_dark_url="">
       <body>**Y2Linux 1.0 Beta 9.3.71**: internet radio keeps playing with the screen off.
 
@@ -1206,11 +1206,11 @@ The platform gate, the Reborn tests and the release image tests passed. New test
       <assets>
         <asset id="906918200" name="bootimg.img.gz" size="7608415" download_count="368" content_type="application/gzip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/bootimg.img.gz"/>
         <asset id="906918647" name="linux-6.18.56.tar.xz" size="154807564" download_count="5" content_type="application/x-xz" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/linux-6.18.56.tar.xz"/>
-        <asset id="906919460" name="manifest.json" size="4268" download_count="1754" content_type="application/json" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/manifest.json"/>
-        <asset id="906919547" name="manifest.sig" size="64" download_count="1715" content_type="application/pgp-signature" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/manifest.sig"/>
+        <asset id="906919460" name="manifest.json" size="4268" download_count="1758" content_type="application/json" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/manifest.json"/>
+        <asset id="906919547" name="manifest.sig" size="64" download_count="1719" content_type="application/pgp-signature" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/manifest.sig"/>
         <asset id="906919625" name="recovery.img.gz" size="7608425" download_count="353" content_type="application/gzip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/recovery.img.gz"/>
-        <asset id="906920122" name="releases.json" size="303" download_count="1661" content_type="application/json" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/releases.json"/>
-        <asset id="906920217" name="releases.sig" size="64" download_count="1649" content_type="application/pgp-signature" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/releases.sig"/>
+        <asset id="906920122" name="releases.json" size="303" download_count="1664" content_type="application/json" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/releases.json"/>
+        <asset id="906920217" name="releases.sig" size="64" download_count="1653" content_type="application/pgp-signature" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/releases.sig"/>
         <asset id="906920304" name="rootfs.ext4.gz" size="57665133" download_count="357" content_type="application/gzip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/rootfs.ext4.gz"/>
         <asset id="906918147" name="SHA256SUMS" size="945" download_count="32" content_type="application/octet-stream" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/SHA256SUMS"/>
         <asset id="906918151" name="Y2Linux-1.0.0-beta.9.3.71-first-install.zip" size="73893065" download_count="601" content_type="application/zip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/Y2Linux-1.0.0-beta.9.3.71-first-install.zip"/>
@@ -2986,12 +2986,12 @@ The firmware is built with [`firmware/build.sh`](https://github.com/jarvissax/ro
       </assets>
     </release>
   </repository>
-  <repository name="rockbox-y1/rockbox" downloads="1875" release_count="27" stars="88" icon="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark="">
+  <repository name="rockbox-y1/rockbox" downloads="1880" release_count="27" stars="88" icon="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark="">
     <release id="482609598" tag_name="nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7" name="Rockbox-Y1 Nightly-15-12-2026" published_at="2026-12-15T02:58:31Z" prerelease="false" html_url="https://github.com/rockbox-y1/rockbox/releases/tag/nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7" icon_url="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark_url="">
       <body></body>
       <assets>
         <asset id="882971279" name="rockbox.apk" size="15002265" download_count="15" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/rockbox-y1/rockbox/releases/download/nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7/rockbox.apk"/>
-        <asset id="882971365" name="update.zip" size="33575121" download_count="69" content_type="application/zip" browser_download_url="https://github.com/rockbox-y1/rockbox/releases/download/nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7/update.zip"/>
+        <asset id="882971365" name="update.zip" size="33575121" download_count="70" content_type="application/zip" browser_download_url="https://github.com/rockbox-y1/rockbox/releases/download/nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7/update.zip"/>
       </assets>
     </release>
     <release id="442964318" tag_name="stable-v0.6.1" name=" Rockbox-Y1 v0.6.1" published_at="2026-11-12T13:11:00Z" prerelease="false" html_url="https://github.com/rockbox-y1/rockbox/releases/tag/stable-v0.6.1" icon_url="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark_url="">
@@ -3175,7 +3175,7 @@ Bug Fixes:
       <assets>
         <asset id="380760858" name="rockbox_240p.apk" size="8124725" download_count="54" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.4/rockbox_240p.apk"/>
         <asset id="380760846" name="rockbox_360p.apk" size="8489269" download_count="57" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.4/rockbox_360p.apk"/>
-        <asset id="382038488" name="voices.zip" size="76500020" download_count="87" content_type="application/zip" browser_download_url="https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.4/voices.zip"/>
+        <asset id="382038488" name="voices.zip" size="76500020" download_count="88" content_type="application/zip" browser_download_url="https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.4/voices.zip"/>
       </assets>
     </release>
     <release id="294100840" tag_name="nightly-785381002f50cb58b32990a69df3e0cce5c8a90e" name="Rockbox-Y1 Nightly-06-03-2026" published_at="2026-03-06T21:10:28Z" prerelease="false" html_url="https://github.com/rockbox-y1/rockbox/releases/tag/nightly-785381002f50cb58b32990a69df3e0cce5c8a90e" icon_url="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark_url="">
@@ -3215,7 +3215,7 @@ Also:
     <release id="291578062" tag_name="voices-22511894870" name="Voice Files (latest) - 453d02bb2a2759079cb06e2b724330c0a6fa2aa3" published_at="2026-02-28T03:30:44Z" prerelease="true" html_url="https://github.com/rockbox-y1/rockbox/releases/tag/voices-22511894870" icon_url="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark_url="">
       <body></body>
       <assets>
-        <asset id="363891291" name="voices.zip" size="76500020" download_count="147" content_type="application/zip" browser_download_url="https://github.com/rockbox-y1/rockbox/releases/download/voices-22511894870/voices.zip"/>
+        <asset id="363891291" name="voices.zip" size="76500020" download_count="148" content_type="application/zip" browser_download_url="https://github.com/rockbox-y1/rockbox/releases/download/voices-22511894870/voices.zip"/>
       </assets>
     </release>
     <release id="257909683" tag_name="stable-v0.3" name="Rockbox-Y1 v0.3" published_at="2025-10-28T17:32:11Z" prerelease="false" html_url="https://github.com/rockbox-y1/rockbox/releases/tag/stable-v0.3" icon_url="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark_url="">
@@ -3295,7 +3295,7 @@ And many bug fixes and general UI/UX improvements. A big thanks to all the contr
 ## Other Changes
 - Rename External Apps to Apps</body>
       <assets>
-        <asset id="279675112" name="libs.zip" size="3996666" download_count="197" content_type="application/zip" browser_download_url="https://github.com/rockbox-y1/rockbox/releases/download/16761617720/libs.zip"/>
+        <asset id="279675112" name="libs.zip" size="3996666" download_count="198" content_type="application/zip" browser_download_url="https://github.com/rockbox-y1/rockbox/releases/download/16761617720/libs.zip"/>
         <asset id="279675108" name="rockbox-v0.2.apk" size="4184373" download_count="101" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/rockbox-y1/rockbox/releases/download/16761617720/rockbox-v0.2.apk"/>
       </assets>
     </release>
@@ -3329,7 +3329,7 @@ Includes these languages:
 - Turkce
 - Ukrainian</body>
       <assets>
-        <asset id="279340035" name="voices.zip" size="76155485" download_count="266" content_type="application/zip" browser_download_url="https://github.com/rockbox-y1/rockbox/releases/download/016733367579/voices.zip"/>
+        <asset id="279340035" name="voices.zip" size="76155485" download_count="267" content_type="application/zip" browser_download_url="https://github.com/rockbox-y1/rockbox/releases/download/016733367579/voices.zip"/>
       </assets>
     </release>
     <release id="234716051" tag_name="360p-16483586614" name="360p-v0.1" published_at="2025-07-23T23:04:39Z" prerelease="false" html_url="https://github.com/rockbox-y1/rockbox/releases/tag/360p-16483586614" icon_url="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark_url="">
@@ -3357,7 +3357,7 @@ Includes these languages:
       </assets>
     </release>
   </repository>
-  <repository name="spycemagic/y2-rockbox" downloads="8208" release_count="3" stars="16" icon="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark="">
+  <repository name="spycemagic/y2-rockbox" downloads="8210" release_count="3" stars="16" icon="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark="">
     <release id="399114725" tag_name="v0.2.5-beta" name="V2.5" published_at="2026-09-29T12:16:14Z" prerelease="true" html_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/tag/v0.2.5-beta" icon_url="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark_url="">
       <body># Rockbox Y2 V2.5
 
@@ -3413,8 +3413,8 @@ connection prompt and wait for an explicit completion message.
         <asset id="598138142" name="NOTICE.txt" size="1010" download_count="28" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/NOTICE.txt"/>
         <asset id="598138114" name="README-FIRST.md" size="1061" download_count="63" content_type="application/octet-stream" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/README-FIRST.md"/>
         <asset id="598159552" name="RELEASE-NOTES.md" size="2108" download_count="44" content_type="application/octet-stream" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/RELEASE-NOTES.md"/>
-        <asset id="598138148" name="rockbox-y2-v2.5-release-square.png" size="1585171" download_count="1682" content_type="image/png" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/rockbox-y2-v2.5-release-square.png"/>
-        <asset id="598138117" name="rom_y2.zip" size="361644736" download_count="3376" content_type="application/zip" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/rom_y2.zip"/>
+        <asset id="598138148" name="rockbox-y2-v2.5-release-square.png" size="1585171" download_count="1683" content_type="image/png" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/rockbox-y2-v2.5-release-square.png"/>
+        <asset id="598138117" name="rom_y2.zip" size="361644736" download_count="3377" content_type="application/zip" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/rom_y2.zip"/>
         <asset id="598138145" name="SHA256SUMS.txt" size="674" download_count="42" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/SHA256SUMS.txt"/>
         <asset id="598138115" name="Y2-Rockbox-V2.5-Source.zip" size="72256082" download_count="66" content_type="application/zip" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/Y2-Rockbox-V2.5-Source.zip"/>
       </assets>
@@ -11659,7 +11659,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
       </assets>
     </release>
   </repository>
-  <repository name="nugget-audio/nugget-y1" downloads="3753" release_count="32" stars="13" icon="https://nugget-audio.github.io/y1/inupdater/icn.png" icon_dark="">
+  <repository name="nugget-audio/nugget-y1" downloads="3757" release_count="32" stars="13" icon="https://nugget-audio.github.io/y1/inupdater/icn.png" icon_dark="">
     <release id="491618025" tag_name="2.2.2" name="2.2.2" published_at="2026-12-21T17:57:27Z" prerelease="false" html_url="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.2.2" icon_url="https://nugget-audio.github.io/y1/inupdater/icn.png" icon_dark_url="">
       <body>_🇺🇸 EN_
 # [Welcome to Nugget/Rockbox (240p)!](https://nugget-audio.github.io/y1/) 
@@ -11701,7 +11701,7 @@ Ver 2.2.2
         <asset id="917154638" name="logo.bin" size="98733" download_count="2" content_type="application/octet-stream" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/logo.bin"/>
         <asset id="917154671" name="meui_pkg.zip" size="27451025" download_count="19" content_type="application/x-zip-compressed" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/meui_pkg.zip"/>
         <asset id="917154810" name="nugget_system.zip" size="198369439" download_count="22" content_type="application/x-zip-compressed" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/nugget_system.zip"/>
-        <asset id="917153996" name="rom.zip" size="6172639" download_count="352" content_type="application/x-zip-compressed" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/rom.zip"/>
+        <asset id="917153996" name="rom.zip" size="6172639" download_count="353" content_type="application/x-zip-compressed" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/rom.zip"/>
       </assets>
     </release>
     <release id="491454315" tag_name="2.2.1" name="2.2.1" published_at="2026-12-21T15:50:47Z" prerelease="false" html_url="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.2.1" icon_url="https://nugget-audio.github.io/y1/inupdater/icn.png" icon_dark_url="">
@@ -11827,7 +11827,7 @@ Ver 2.1.9.1
 5. 트랙 전환 시 Rockbox가 영구적으로 멈추던 문제를 수정했습니다. 모듈 명령 및 토스트 메시지 처리를 IRQ 컨텍스트 외부로 이동하고 별도의 스레드에서 처리하도록 변경했습니다.
 6. Rockbox PCM DMA 콜백의 잠금 처리를 강화하고, MeUI와 동일하게 오디오 쓰기 청크 크기를 4096프레임으로 맞췄습니다.</body>
       <assets>
-        <asset id="911846129" name="allsdcard.zip" size="230919546" download_count="116" content_type="application/x-zip-compressed" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9.1/allsdcard.zip"/>
+        <asset id="911846129" name="allsdcard.zip" size="230919546" download_count="117" content_type="application/x-zip-compressed" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9.1/allsdcard.zip"/>
         <asset id="911846547" name="boot_nugget.img" size="6119424" download_count="3" content_type="image/img" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9.1/boot_nugget.img"/>
         <asset id="911846586" name="liby1-sdk.zip" size="733577" download_count="3" content_type="application/x-zip-compressed" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9.1/liby1-sdk.zip"/>
         <asset id="911845255" name="logo.bin" size="98733" download_count="3" content_type="application/octet-stream" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9.1/logo.bin"/>
@@ -12223,7 +12223,7 @@ Access in Bootpicker menu -&gt; Debug Info.
 You may use it for attaching when creating issues.</body>
       <assets>
         <asset id="768786256" name="boot_nugget.img" size="5974016" download_count="10" content_type="image/img" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.1/boot_nugget.img"/>
-        <asset id="768786342" name="liby1-sdk.zip" size="99696" download_count="126" content_type="application/x-zip-compressed" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.1/liby1-sdk.zip"/>
+        <asset id="768786342" name="liby1-sdk.zip" size="99696" download_count="127" content_type="application/x-zip-compressed" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.1/liby1-sdk.zip"/>
         <asset id="768786393" name="sha256sums.txt" size="247" download_count="3" content_type="text/plain" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.1/sha256sums.txt"/>
       </assets>
     </release>
@@ -12236,7 +12236,7 @@ You may use it for attaching when creating issues.</body>
 **Full Changelog**: https://github.com/norocoral/nugget-y1/commits/2.1</body>
       <assets>
         <asset id="765080620" name="boot_nugget.img" size="5969920" download_count="9" content_type="image/img" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1/boot_nugget.img"/>
-        <asset id="765082182" name="liby1-sdk.zip" size="99696" download_count="124" content_type="application/x-zip-compressed" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1/liby1-sdk.zip"/>
+        <asset id="765082182" name="liby1-sdk.zip" size="99696" download_count="125" content_type="application/x-zip-compressed" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1/liby1-sdk.zip"/>
         <asset id="765083274" name="sha256sums.txt" size="247" download_count="2" content_type="text/plain" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1/sha256sums.txt"/>
       </assets>
     </release>
@@ -12414,7 +12414,7 @@ The BOOTIMG is not a literal bare-metal bootloader: Linux and its minimal startu
       </assets>
     </release>
   </repository>
-  <repository name="y1-community/nugget-y1-mirror" downloads="356" release_count="29" stars="0" icon="" icon_dark="">
+  <repository name="y1-community/nugget-y1-mirror" downloads="358" release_count="29" stars="0" icon="" icon_dark="">
     <release id="491705229" tag_name="2.2.2" name="Portable Flashing Package: 2.2.2" published_at="2026-12-21T19:09:52Z" prerelease="false" html_url="https://github.com/y1-community/nugget-y1-mirror/releases/tag/2.2.2" icon_url="" icon_dark_url="">
       <body>&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=norocoral%2Fnugget-y1&amp;amp;tag=2.2.2#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/nugget-y1-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
@@ -12725,7 +12725,7 @@ Ver 2.1.9.1
         <asset id="912016140" name="rom-linux-arm64.zip" size="132764045" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.9.1/rom-linux-arm64.zip"/>
         <asset id="912016141" name="rom-linux-legacy.zip" size="79431114" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.9.1/rom-linux-legacy.zip"/>
         <asset id="912016146" name="rom-linux.zip" size="307860975" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.9.1/rom-linux.zip"/>
-        <asset id="912016874" name="rom-macos.zip" size="115433787" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.9.1/rom-macos.zip"/>
+        <asset id="912016874" name="rom-macos.zip" size="115433787" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.9.1/rom-macos.zip"/>
         <asset id="912016143" name="rom-windows-legacy.zip" size="81016787" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.9.1/rom-windows-legacy.zip"/>
         <asset id="912016165" name="rom-windows.zip" size="195923691" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.9.1/rom-windows.zip"/>
         <asset id="912017382" name="rom.zip" size="6173232" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.9.1/rom.zip"/>
@@ -13717,7 +13717,7 @@ Fix some issues relating to the idle wake up audio silence.
         <asset id="900435763" name="rom-linux-arm64.zip" size="132854743" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-linux-arm64.zip"/>
         <asset id="900435772" name="rom-linux-legacy.zip" size="79521808" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-linux-legacy.zip"/>
         <asset id="900435769" name="rom-linux.zip" size="307951673" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-linux.zip"/>
-        <asset id="900436225" name="rom-macos.zip" size="115524474" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-macos.zip"/>
+        <asset id="900436225" name="rom-macos.zip" size="115524474" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-macos.zip"/>
         <asset id="900435770" name="rom-windows-legacy.zip" size="81107477" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-windows-legacy.zip"/>
         <asset id="900435792" name="rom-windows.zip" size="196014389" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-windows.zip"/>
         <asset id="826901009" name="rom.zip" size="6215758" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom.zip"/>
@@ -48975,6 +48975,132 @@ Credit to @palutenfan123 for building this.
       </assets>
     </release>
   </repository>
+  <repository name="Bretteroo/SonoraPocket" downloads="40" release_count="4" stars="0" icon="https://sonoracontroller.com/pocket/img/pocket-icon.png" icon_dark="">
+    <release id="495214870" tag_name="v0.0.4" name="Sonora Pocket 0.0.4" published_at="2026-12-23T20:52:05Z" prerelease="false" html_url="https://github.com/Bretteroo/SonoraPocket/releases/tag/v0.0.4" icon_url="https://sonoracontroller.com/pocket/img/pocket-icon.png" icon_dark_url="">
+      <body>Sonora Pocket 0.0.4 improves the onboarding process for fresh flashes, adds two new branded styles, and can save battery with a lower frame rate option.
+
+## What&#x27;s new
+
+* After installing, the player says what&#x27;s left to do: copy one file to it so that Wi-Fi works. It follows the file as it&#x27;s copied and installed, and then offers your networks.
+* Two new dark styles: Afterglow, which stands still, and Running Neon, which moves. Running Neon is the new default style for fresh installs.
+* Power Settings now has a Frame Rate cap selector.  (It wasn&#x27;t capped before)  60fps is buttery smooth everywhere. 30 fps saves battery, but you&#x27;ll lose out on the smoothness.
+* The wheel now clicks only when it moves something, so it&#x27;s silent at the end of a list.
+* The first click after a rest is no longer missing or too loud. (The internal amp took too long to start up.)
+* The light on a list&#x27;s edge now stays in place as pages slide.  Missed this earlier.
+* &quot;Connecting...&quot; and the other startup messages are larger, and &quot;No known Wi-Fi network was found&quot; is gone.  The first boot and &quot;I don&#x27;t see wifi that I recognize&quot; experience is now much less scary.
+* The &quot;Old Player Files&quot; folder is removed from the player&#x27;s storage. Y2Linux moves the original player&#x27;s files there when it&#x27;s first installed. Docs already tell users we&#x27;re wiping everything, so now we actually do.
+
+## Files
+
+### Innioasis Y2
+
+- `sonora-pocket-y2-0.0.4.zip` is for installing on a player for the first time, or for upgrading one from a computer. It puts Y2Linux 1.0 Beta 9.3.71 on the player with Sonora Pocket. To install, follow [devices/y2/INSTALL.md](https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md). To upgrade, follow its [Updating from a computer](https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md#updating-from-a-computer) section, which keeps your settings.
+- `sonora-pocket-y2-update-0.0.4.zip` is the update players install by themselves. You don&#x27;t need to download it.
+
+A player that updates by itself keeps the Y2Linux it was first installed with.
+
+Sonora Pocket is free software under AGPL-3.0-only. It is not affiliated with Sonos, Inc. or Innioasis.
+</body>
+      <assets>
+        <asset id="930387904" name="sonora-pocket-y2-0.0.4.zip" size="138407879" download_count="2" content_type="application/zip" browser_download_url="https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.4/sonora-pocket-y2-0.0.4.zip"/>
+        <asset id="930387905" name="sonora-pocket-y2-update-0.0.4.zip" size="64554491" download_count="12" content_type="application/zip" browser_download_url="https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.4/sonora-pocket-y2-update-0.0.4.zip"/>
+      </assets>
+    </release>
+    <release id="493930846" tag_name="v0.0.3" name="Sonora Pocket 0.0.3" published_at="2026-12-23T02:58:28Z" prerelease="false" html_url="https://github.com/Bretteroo/SonoraPocket/releases/tag/v0.0.3" icon_url="https://sonoracontroller.com/pocket/img/pocket-icon.png" icon_dark_url="">
+      <body>Sonora Pocket&#x27;s first public release.
+
+## What&#x27;s new
+
+- When an update is available, What&#x27;s new? lists its changes before you choose whether to install it.
+- An update that fails to run now goes back to the version before by itself. It could stop at &quot;Couldn&#x27;t Start&quot; instead.
+- The player uses less battery with the screen off: a moving style no longer keeps drawing in the dark.
+- Power Settings has separate times for when the player is plugged in and when it isn&#x27;t. New settings put the player to sleep and choose how long Now Playing stays on the screen.
+- The player joins its Wi-Fi network again by itself after losing it.
+- Turning from page to page no longer flashes the screen.
+- The words at the left of a list are larger.
+- A song&#x27;s thumbs and stars are drawn in the style&#x27;s own colors.
+- Alarms and sources of S1 and S2 systems are listed together.
+- Hold Play/Pause for three seconds to mute every room.
+- Info &amp; Options says more about a song, and shows its format on This device.
+- Check for Updates works when you choose it, and says so when it can&#x27;t reach the server.
+- Every page in Settings says at the left what it is for, and Output is now called Sound Output.
+- Controller Sounds has a volume, for the ticks of the wheel and the buttons.
+
+## Files
+
+### Innioasis Y2
+
+- `sonora-pocket-y2-0.0.3.zip` is for installing on a player for the first time, or for upgrading one from a computer. It puts Y2Linux 1.0 Beta 9.3.71 on the player with Sonora Pocket. To install, follow [devices/y2/INSTALL.md](https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md).
+- `sonora-pocket-y2-update-0.0.3.zip` is the update players install by themselves. You don&#x27;t need to download it.
+
+A player that updates itself OTA retains the Y2Linux version it was first installed with.
+
+Sonora Pocket is free software under AGPL-3.0-only. It is not affiliated with Sonos, Inc. or Innioasis.
+
+</body>
+      <assets>
+        <asset id="925373921" name="sonora-pocket-y2-0.0.3.zip" size="138262271" download_count="8" content_type="application/zip" browser_download_url="https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.3/sonora-pocket-y2-0.0.3.zip"/>
+        <asset id="925373907" name="sonora-pocket-y2-update-0.0.3.zip" size="64409340" download_count="10" content_type="application/zip" browser_download_url="https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.3/sonora-pocket-y2-update-0.0.3.zip"/>
+      </assets>
+    </release>
+    <release id="493892231" tag_name="v0.0.2" name="Sonora Pocket 0.0.2" published_at="2026-12-23T02:12:14Z" prerelease="false" html_url="https://github.com/Bretteroo/SonoraPocket/releases/tag/v0.0.2" icon_url="https://sonoracontroller.com/pocket/img/pocket-icon.png" icon_dark_url="">
+      <body>Sonora Pocket 0.0.2 for handheld music players.
+
+## What&#x27;s new
+
+- A song on an album or playlist page has Play from Here in its menu. It plays the whole album or playlist starting at that song, and asks first if you&#x27;ve edited the queue.
+- Signing in to a music service shows a QR code to scan with your phone in place of a long address.
+- FM radio: tune the band by hand, and FM has a cover of its own.
+- The rooms of every system are listed by name on one ring.
+- A service opens on its home page, with its shelves, as CR300 does.
+- Radio by TuneIn is listed on an S1 system that has nothing saved from it.
+- Lyrics turn to each line as it&#x27;s sung, and a light runs along the song&#x27;s progress under a style in motion.
+- The player buzzes when a charger is plugged in.
+- An update makes room for itself by removing the version it replaces.
+- Now Playing no longer repeats the station&#x27;s name under the song.
+- This device has no TV row, and keeps the FM cover after a restart.
+
+## Files
+
+### Innioasis Y2
+
+- `sonora-pocket-y2-0.0.2.zip` is for installing on a player for the first time, or for upgrading one from a computer. It puts Y2Linux 1.0 Beta 9.3.71 on the player with Sonora Pocket. To install, follow [devices/y2/INSTALL.md](https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md). To upgrade, follow its [Updating from a computer](https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md#updating-from-a-computer) section, which keeps your settings.
+- `sonora-pocket-y2-update-0.0.2.zip` is the update players install by themselves. You don&#x27;t need to download it.
+
+The package is about 60 MB smaller than 0.0.1&#x27;s, because the update is now its own file. A player running 0.0.1 looks for its update inside the package, so it won&#x27;t find this release on its own: install the package once.
+
+Sonora Pocket updates only itself: a player that updates over the air keeps the Y2Linux it was first installed with. A newer Y2Linux comes only in a new first-install package, because a system update on its own puts Reborn back in front.
+
+Sonora Pocket is free software under AGPL-3.0-only. It is not affiliated with Sonos, Inc. or Innioasis.
+
+
+
+</body>
+      <assets>
+        <asset id="925196130" name="sonora-pocket-y2-0.0.2.zip" size="137591431" download_count="2" content_type="application/zip" browser_download_url="https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.2/sonora-pocket-y2-0.0.2.zip"/>
+        <asset id="925196128" name="sonora-pocket-y2-update-0.0.2.zip" size="63746940" download_count="4" content_type="application/zip" browser_download_url="https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.2/sonora-pocket-y2-update-0.0.2.zip"/>
+      </assets>
+    </release>
+    <release id="493891045" tag_name="v0.0.1" name="Sonora Pocket 0.0.1" published_at="2026-12-23T02:10:56Z" prerelease="false" html_url="https://github.com/Bretteroo/SonoraPocket/releases/tag/v0.0.1" icon_url="https://sonoracontroller.com/pocket/img/pocket-icon.png" icon_dark_url="">
+      <body>The first release of Sonora Pocket, a controller for Sonos devices that runs on the Innioasis Y2 itself.
+
+`Sonora-Pocket-Y2-0.0.1.zip` is the whole release, built on Y2Linux 1.0 Beta 9.3.70.
+
+- To install on a stock player, follow [devices/y2/INSTALL.md](https://github.com/Bretteroo/SonoraPocket/blob/v0.0.1/devices/y2/INSTALL.md). It starts with a backup of your player.
+- A player that already runs Sonora Pocket needs nothing from here: it looks for a newer version once a week and offers it on the screen, and Settings, Online Updates looks at once. It reads its update out of the same file and downloads only the part it installs.
+- After a Y2Linux system update the player starts Reborn again. `RESTORE.txt` in the package says how to put Sonora Pocket back in front without erasing anything.
+
+Sonora Pocket is free software under AGPL-3.0-only. It is not affiliated with Sonos, Inc. or Innioasis.
+
+
+</body>
+      <assets>
+        <asset id="925190552" name="Sonora-Pocket-Y2-0.0.1.zip" size="200953868" download_count="2" content_type="application/zip" browser_download_url="https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.1/Sonora-Pocket-Y2-0.0.1.zip"/>
+      </assets>
+    </release>
+  </repository>
+  <repository name="y1-community/SonoraPocket-mirror" downloads="0" release_count="0" stars="0" icon="" icon_dark="">
+  </repository>
   <repository name="y1-community/updater-ce-neo" downloads="3880" release_count="6" stars="2" icon="" icon_dark="">
     <release id="452611826" tag_name="2.5.6.5" name="Updater CE 2.5.6.5" published_at="2026-11-20T11:36:59Z" prerelease="false" html_url="https://github.com/y1-community/updater-ce-neo/releases/tag/2.5.6.5" icon_url="" icon_dark_url="">
       <body>In this release changes include:
@@ -49097,7 +49223,7 @@ Support for the full Innioasis and Timmkoo product line in Updater CE and Firmwa
       </assets>
     </release>
   </repository>
-  <repository name="y1-community/Innioasis-Updater" downloads="78869" release_count="75" stars="56" icon="" icon_dark="">
+  <repository name="y1-community/Innioasis-Updater" downloads="78874" release_count="75" stars="56" icon="" icon_dark="">
     <release id="436409733" tag_name="2.5.6.5" name="Innioasis Updater, 2.5.6.5 for Windows, Mac and Linux" published_at="2026-11-06T11:18:33Z" prerelease="false" html_url="https://github.com/y1-community/Innioasis-Updater/releases/tag/2.5.6.5" icon_url="" icon_dark_url="">
       <body>In this release changes include:
 
@@ -49115,7 +49241,7 @@ Support for the full Innioasis and Timmkoo product line in Updater CE and Firmwa
 *Where two firmwares are compatible with eachother, for example if coming from the original software to a newer version of the original software, or a mod of it like Better-Y or Koensayr</body>
       <assets>
         <asset id="780387263" name="Innioasis.Updater.for.Mac.dmg" size="109258325" download_count="2048" content_type="application/x-diskcopy" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/Innioasis.Updater.for.Mac.dmg"/>
-        <asset id="780426157" name="installer.exe" size="98323238" download_count="4975" content_type="application/x-msdownload" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/installer.exe"/>
+        <asset id="780426157" name="installer.exe" size="98323238" download_count="4980" content_type="application/x-msdownload" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/installer.exe"/>
         <asset id="788023953" name="run_linux.sh" size="53935" download_count="31" content_type="application/x-sh" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/run_linux.sh"/>
         <asset id="788023952" name="run_linux.sh.sha256" size="79" download_count="4" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/run_linux.sh.sha256"/>
         <asset id="788023949" name="UpdaterCE-arm64.appimage" size="114379272" download_count="29" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE-arm64.appimage"/>

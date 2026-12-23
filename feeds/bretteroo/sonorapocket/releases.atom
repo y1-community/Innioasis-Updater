@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:innioasis="https://innioasis.app/ns/feeds/1.0">
+  <id>https://innioasis.app/feeds/bretteroo/sonorapocket/releases.atom</id>
+  <title>Release notes from Bretteroo/SonoraPocket</title>
+  <link rel="alternate" type="text/html" href="https://innioasis.app/firmware.html"/>
+  <link rel="self" type="application/atom+xml" href="https://innioasis.app/feeds/bretteroo/sonorapocket/releases.atom"/>
+  <updated>2026-12-23T20:52:05Z</updated>
+  <entry>
+    <id>tag:innioasis.app,2026:Bretteroo/SonoraPocket/v0.0.4</id>
+    <updated>2026-12-23T20:52:05Z</updated>
+    <published>2026-12-23T20:52:05Z</published>
+    <title>Sonora Pocket 0.0.4</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Bretteroo/SonoraPocket/releases/tag/v0.0.4"/>
+    <innioasis:tag_name>v0.0.4</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>14</innioasis:downloads>
+    <innioasis:icon_url>https://sonoracontroller.com/pocket/img/pocket-icon.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.4/sonora-pocket-y2-0.0.4.zip" title="sonora-pocket-y2-0.0.4.zip" length="138407879" type="application/zip" innioasis:download_count="2" innioasis:asset_id="930387904"/>
+    <link rel="enclosure" href="https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.4/sonora-pocket-y2-update-0.0.4.zip" title="sonora-pocket-y2-update-0.0.4.zip" length="64554491" type="application/zip" innioasis:download_count="12" innioasis:asset_id="930387905"/>
+    <content type="text">Sonora Pocket 0.0.4 improves the onboarding process for fresh flashes, adds two new branded styles, and can save battery with a lower frame rate option.
+
+## What&#x27;s new
+
+* After installing, the player says what&#x27;s left to do: copy one file to it so that Wi-Fi works. It follows the file as it&#x27;s copied and installed, and then offers your networks.
+* Two new dark styles: Afterglow, which stands still, and Running Neon, which moves. Running Neon is the new default style for fresh installs.
+* Power Settings now has a Frame Rate cap selector.  (It wasn&#x27;t capped before)  60fps is buttery smooth everywhere. 30 fps saves battery, but you&#x27;ll lose out on the smoothness.
+* The wheel now clicks only when it moves something, so it&#x27;s silent at the end of a list.
+* The first click after a rest is no longer missing or too loud. (The internal amp took too long to start up.)
+* The light on a list&#x27;s edge now stays in place as pages slide.  Missed this earlier.
+* &quot;Connecting...&quot; and the other startup messages are larger, and &quot;No known Wi-Fi network was found&quot; is gone.  The first boot and &quot;I don&#x27;t see wifi that I recognize&quot; experience is now much less scary.
+* The &quot;Old Player Files&quot; folder is removed from the player&#x27;s storage. Y2Linux moves the original player&#x27;s files there when it&#x27;s first installed. Docs already tell users we&#x27;re wiping everything, so now we actually do.
+
+## Files
+
+### Innioasis Y2
+
+- `sonora-pocket-y2-0.0.4.zip` is for installing on a player for the first time, or for upgrading one from a computer. It puts Y2Linux 1.0 Beta 9.3.71 on the player with Sonora Pocket. To install, follow [devices/y2/INSTALL.md](https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md). To upgrade, follow its [Updating from a computer](https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md#updating-from-a-computer) section, which keeps your settings.
+- `sonora-pocket-y2-update-0.0.4.zip` is the update players install by themselves. You don&#x27;t need to download it.
+
+A player that updates by itself keeps the Y2Linux it was first installed with.
+
+Sonora Pocket is free software under AGPL-3.0-only. It is not affiliated with Sonos, Inc. or Innioasis.
+</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:Bretteroo/SonoraPocket/v0.0.3</id>
+    <updated>2026-12-23T02:58:28Z</updated>
+    <published>2026-12-23T02:58:28Z</published>
+    <title>Sonora Pocket 0.0.3</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Bretteroo/SonoraPocket/releases/tag/v0.0.3"/>
+    <innioasis:tag_name>v0.0.3</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>18</innioasis:downloads>
+    <innioasis:icon_url>https://sonoracontroller.com/pocket/img/pocket-icon.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.3/sonora-pocket-y2-0.0.3.zip" title="sonora-pocket-y2-0.0.3.zip" length="138262271" type="application/zip" innioasis:download_count="8" innioasis:asset_id="925373921"/>
+    <link rel="enclosure" href="https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.3/sonora-pocket-y2-update-0.0.3.zip" title="sonora-pocket-y2-update-0.0.3.zip" length="64409340" type="application/zip" innioasis:download_count="10" innioasis:asset_id="925373907"/>
+    <content type="text">Sonora Pocket&#x27;s first public release.
+
+## What&#x27;s new
+
+- When an update is available, What&#x27;s new? lists its changes before you choose whether to install it.
+- An update that fails to run now goes back to the version before by itself. It could stop at &quot;Couldn&#x27;t Start&quot; instead.
+- The player uses less battery with the screen off: a moving style no longer keeps drawing in the dark.
+- Power Settings has separate times for when the player is plugged in and when it isn&#x27;t. New settings put the player to sleep and choose how long Now Playing stays on the screen.
+- The player joins its Wi-Fi network again by itself after losing it.
+- Turning from page to page no longer flashes the screen.
+- The words at the left of a list are larger.
+- A song&#x27;s thumbs and stars are drawn in the style&#x27;s own colors.
+- Alarms and sources of S1 and S2 systems are listed together.
+- Hold Play/Pause for three seconds to mute every room.
+- Info &amp; Options says more about a song, and shows its format on This device.
+- Check for Updates works when you choose it, and says so when it can&#x27;t reach the server.
+- Every page in Settings says at the left what it is for, and Output is now called Sound Output.
+- Controller Sounds has a volume, for the ticks of the wheel and the buttons.
+
+## Files
+
+### Innioasis Y2
+
+- `sonora-pocket-y2-0.0.3.zip` is for installing on a player for the first time, or for upgrading one from a computer. It puts Y2Linux 1.0 Beta 9.3.71 on the player with Sonora Pocket. To install, follow [devices/y2/INSTALL.md](https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md).
+- `sonora-pocket-y2-update-0.0.3.zip` is the update players install by themselves. You don&#x27;t need to download it.
+
+A player that updates itself OTA retains the Y2Linux version it was first installed with.
+
+Sonora Pocket is free software under AGPL-3.0-only. It is not affiliated with Sonos, Inc. or Innioasis.
+
+</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:Bretteroo/SonoraPocket/v0.0.2</id>
+    <updated>2026-12-23T02:12:14Z</updated>
+    <published>2026-12-23T02:12:14Z</published>
+    <title>Sonora Pocket 0.0.2</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Bretteroo/SonoraPocket/releases/tag/v0.0.2"/>
+    <innioasis:tag_name>v0.0.2</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>6</innioasis:downloads>
+    <innioasis:icon_url>https://sonoracontroller.com/pocket/img/pocket-icon.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.2/sonora-pocket-y2-0.0.2.zip" title="sonora-pocket-y2-0.0.2.zip" length="137591431" type="application/zip" innioasis:download_count="2" innioasis:asset_id="925196130"/>
+    <link rel="enclosure" href="https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.2/sonora-pocket-y2-update-0.0.2.zip" title="sonora-pocket-y2-update-0.0.2.zip" length="63746940" type="application/zip" innioasis:download_count="4" innioasis:asset_id="925196128"/>
+    <content type="text">Sonora Pocket 0.0.2 for handheld music players.
+
+## What&#x27;s new
+
+- A song on an album or playlist page has Play from Here in its menu. It plays the whole album or playlist starting at that song, and asks first if you&#x27;ve edited the queue.
+- Signing in to a music service shows a QR code to scan with your phone in place of a long address.
+- FM radio: tune the band by hand, and FM has a cover of its own.
+- The rooms of every system are listed by name on one ring.
+- A service opens on its home page, with its shelves, as CR300 does.
+- Radio by TuneIn is listed on an S1 system that has nothing saved from it.
+- Lyrics turn to each line as it&#x27;s sung, and a light runs along the song&#x27;s progress under a style in motion.
+- The player buzzes when a charger is plugged in.
+- An update makes room for itself by removing the version it replaces.
+- Now Playing no longer repeats the station&#x27;s name under the song.
+- This device has no TV row, and keeps the FM cover after a restart.
+
+## Files
+
+### Innioasis Y2
+
+- `sonora-pocket-y2-0.0.2.zip` is for installing on a player for the first time, or for upgrading one from a computer. It puts Y2Linux 1.0 Beta 9.3.71 on the player with Sonora Pocket. To install, follow [devices/y2/INSTALL.md](https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md). To upgrade, follow its [Updating from a computer](https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md#updating-from-a-computer) section, which keeps your settings.
+- `sonora-pocket-y2-update-0.0.2.zip` is the update players install by themselves. You don&#x27;t need to download it.
+
+The package is about 60 MB smaller than 0.0.1&#x27;s, because the update is now its own file. A player running 0.0.1 looks for its update inside the package, so it won&#x27;t find this release on its own: install the package once.
+
+Sonora Pocket updates only itself: a player that updates over the air keeps the Y2Linux it was first installed with. A newer Y2Linux comes only in a new first-install package, because a system update on its own puts Reborn back in front.
+
+Sonora Pocket is free software under AGPL-3.0-only. It is not affiliated with Sonos, Inc. or Innioasis.
+
+
+
+</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:Bretteroo/SonoraPocket/v0.0.1</id>
+    <updated>2026-12-23T02:10:56Z</updated>
+    <published>2026-12-23T02:10:56Z</published>
+    <title>Sonora Pocket 0.0.1</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Bretteroo/SonoraPocket/releases/tag/v0.0.1"/>
+    <innioasis:tag_name>v0.0.1</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>2</innioasis:downloads>
+    <innioasis:icon_url>https://sonoracontroller.com/pocket/img/pocket-icon.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.1/Sonora-Pocket-Y2-0.0.1.zip" title="Sonora-Pocket-Y2-0.0.1.zip" length="200953868" type="application/zip" innioasis:download_count="2" innioasis:asset_id="925190552"/>
+    <content type="text">The first release of Sonora Pocket, a controller for Sonos devices that runs on the Innioasis Y2 itself.
+
+`Sonora-Pocket-Y2-0.0.1.zip` is the whole release, built on Y2Linux 1.0 Beta 9.3.70.
+
+- To install on a stock player, follow [devices/y2/INSTALL.md](https://github.com/Bretteroo/SonoraPocket/blob/v0.0.1/devices/y2/INSTALL.md). It starts with a backup of your player.
+- A player that already runs Sonora Pocket needs nothing from here: it looks for a newer version once a week and offers it on the screen, and Settings, Online Updates looks at once. It reads its update out of the same file and downloads only the part it installs.
+- After a Y2Linux system update the player starts Reborn again. `RESTORE.txt` in the package says how to put Sonora Pocket back in front without erasing anything.
+
+Sonora Pocket is free software under AGPL-3.0-only. It is not affiliated with Sonos, Inc. or Innioasis.
+
+
+</content>
+  </entry>
+</feed>

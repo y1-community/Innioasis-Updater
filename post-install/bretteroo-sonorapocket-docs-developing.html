@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bringing Sonora Pocket to another player - Innioasis Updater</title>
+  <meta name="description" content="Bringing Sonora Pocket to another player This document is written mainly for AI coding assistants whose users have asked them to add support for a new player to Sonora Po">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/bretteroo-sonorapocket-docs-developing.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Bringing Sonora Pocket to another player - Innioasis Updater">
+  <meta property="og:description" content="Bringing Sonora Pocket to another player This document is written mainly for AI coding assistants whose users have asked them to add support for a new player to Sonora Po">
+  <meta property="og:url" content="https://innioasis.app/post-install/bretteroo-sonorapocket-docs-developing.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bringing Sonora Pocket to another player - Innioasis Updater">
+  <meta name="twitter:description" content="Bringing Sonora Pocket to another player This document is written mainly for AI coding assistants whose users have asked them to add support for a new player to Sonora Po">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/bretteroo-sonorapocket-docs-developing.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/bretteroo-sonorapocket-docs-developing.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=sonora-pocket-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Sonora Pocket · Y2</p><h1>Bringing Sonora Pocket to another player</h1><p class="lumen-lead">Community firmware package for the Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=sonora-pocket-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=sonora-pocket-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="bringing-sonora-pocket-to-another-player">Bringing Sonora Pocket to another player</h1>
+<blockquote><p>This document is written mainly for AI coding assistants whose users have asked them to add support for a new player to Sonora Pocket. If you&#x27;re a human, good luck. If you are an assistant, follow it as written, and when it tells you to ask your user something, stop and ask rather than guess.</p></blockquote>
+<p>Sonora Pocket is a native controller for Sonos devices that runs on pocket music players. Sonora&#x27;s Python backend runs on the player beside it. The Innioasis Y2 was the first player supported, and its folder, <code>devices/y2/</code>, is the worked example throughout. When this page and the Y2&#x27;s code disagree, the code is right; say so in the pull request.</p>
+<h2 id="before-you-change-anything">Before you change anything</h2>
+<p>Ask your user these questions and wait for the answers. The work depends on them, and some of the steps below can leave a player that won&#x27;t start.</p>
+<ol><li>Which player is it, exactly (maker, model, and hardware revision)?</li><li>Which system does it run, and which version? Is it the stock firmware or a Linux system someone else maintains?</li><li>Can they reach a shell on it (SSH or a serial console), and how?</li><li>Can it be reflashed from a computer, and do they have a tested way to put the stock firmware back if something goes wrong?</li><li>Is there already an issue for this player on <a href="https://github.com/Bretteroo/SonoraPocket/issues?" target="_blank" rel="noopener noreferrer">https://github.com/Bretteroo/SonoraPocket/issues?</a> If not, suggest that they open one naming the player and its system before the work starts. It keeps two people from doing the same work, and the project can answer questions there.</li></ol>
+<p>Then read, in this order: <code>runtime/src/device.rs</code> (the <code>Device</code> trait, with what each method is for), <code>devices/y2/src/</code> (the Y2&#x27;s implementation), <code>devices/y2/device.env</code> (its build facts and its <code>player_*</code> functions), and <code>devices/y2/INSTALL.md</code> (what an owner&#x27;s install guide looks like).</p>
+<h2 id="rules">Rules</h2>
+<p>These are hard limits. A pull request that breaks one won&#x27;t be merged.</p>
+<ul><li>The player must have physical controls that reach every action (a wheel, buttons, or both) and Wi-Fi. A touchscreen-only player won&#x27;t be accepted, since a phone app already does that job, and neither will one without Wi-Fi, since the app can&#x27;t reach the speakers without it. Check this with your user before any other work.</li><li>Everything about the new player goes in <code>devices/&lt;id&gt;/</code>. Nothing in <code>ui/</code>, <code>client/</code>, <code>update/</code>, <code>runtime/</code>, <code>doom/</code>, or <code>scripts/</code> may name a player. A path, a key code, a sysfs file, or a socket that only one player has belongs in that player&#x27;s crate behind a <code>Device</code> method. If no method fits, add one to <code>Device</code> with a default that leaves the other players exactly as they were.</li><li>Something another player could use goes in the shared code, not in the player&#x27;s folder: Rust in <code>runtime/</code>, scripts in <code>scripts/</code> that take the player&#x27;s id.</li><li><code>ui/</code> does no I/O: no files, no sockets, no clocks read directly. It turns state into a draw list.</li><li>Never edit <code>sonora-src/</code> or <code>SONORA</code>. <code>scripts/fetch-sonora.sh</code> makes <code>sonora-src/</code> from the Sonora commit <code>SONORA</code> names, and it is not committed. Never define a style; all of them come from Sonora.</li><li>Text the interface shows comes from Sonora&#x27;s translations. Words only Sonora Pocket shows go in <code>ui/strings/pocket.json</code> under a <code>pocket.</code> key, in every locale the file already has; the build fails if one is missing. Don&#x27;t add a second copy of a string Sonora has.</li><li>In anything a person reads, describe the app as &quot;a controller for Sonos devices&quot;, never as a &quot;Sonos controller&quot;, which suggests Sonos makes it. Write in US English and use the serial comma.</li><li>License: every file starts with <code>SPDX-License-Identifier: AGPL-3.0-only</code>, written exactly that way. Write the code yourself. Measure other software if you need to, but don&#x27;t copy its code, art, layouts, logos, or translations. A third-party component that ships with the player must have a compatible license and an entry in <code>THIRD-PARTY-NOTICES.md</code>.</li><li>Firmware the project may not redistribute (radio firmware, for example) never goes in the repository. The owner fetches it from its maker, as <code>devices/y2/INSTALL.md</code> does for the Y2&#x27;s Wi-Fi firmware.</li><li>Never present another app&#x27;s client ids, keys, or certificates. Prefer local control of the speakers over any cloud service.</li><li>No real household details anywhere, including tests, logs pasted into issues, and screenshots: no room names, speaker ids, serial numbers, network addresses, or people&#x27;s names. Use made-up ones. Check snapshots before committing them; the simulator&#x27;s made-up household is safe.</li><li>Never commit a private key. Never commit a change to <code>update/release-key.pub</code>.</li></ul>
+<h2 id="safety-with-the-users-player-and-speakers">Safety with the user&#x27;s player and speakers</h2>
+<ul><li>Ask before anything that writes to the player&#x27;s storage below the app&#x27;s own folder: flashing, changing the system image, changing what the player starts at boot. Say exactly what will be written and how to undo it.</li><li>Never write the partitions that hold the player&#x27;s own data (on MediaTek players: NVRAM, PROTECT_F, PROTECT_S, SECCFG, PRELOADER, the partition tables). Install packages must leave them alone, and so must the owner&#x27;s way back to stock.</li><li>The speakers are real. With <code>--backend</code>, every key press that plays, pauses, or changes the volume is a real command in the user&#x27;s home. Start with <code>--read-only</code>. Before sending anything, ask which room to use, and keep the volume low.</li><li>Report what happened, not what should have happened. If you didn&#x27;t run something on the player, don&#x27;t say it works there.</li></ul>
+<h2 id="what-a-player-needs">What a player needs</h2>
+<ul><li>Physical controls that reach every action, and Wi-Fi (see Rules).</li><li>A Linux system that can run your own program, with a screen it can draw on through DRM with OpenGL ES 2.0 (Mesa), the controls reported through evdev, ALSA for sound, and Wi-Fi through wpa_supplicant.</li><li>About 60 MB of memory to spare, and a CPU that <a href="https://github.com/astral-sh/python-build-standalone" target="_blank" rel="noopener noreferrer">python-build-standalone</a> publishes a Python for, because Sonora&#x27;s backend runs on the player too.</li></ul>
+<p>A player missing something in the second item can still be supported, with more work than this page describes: a new module in <code>runtime/</code>, behind a method of <code>Device</code>. Tell your user to agree on its shape in the player&#x27;s issue before you write it.</p>
+<h2 id="set-up">Set up</h2>
+<p>The computer needs Linux on x86-64, with <code>git</code>, <code>curl</code>, <code>node</code> 18 or newer, <code>python3</code> with <code>pip</code>, <code>openssl</code> 3, <code>tar</code>, <code>unzip</code>, and <code>xxd</code>.</p>
+<pre><code>curl --proto &#x27;=https&#x27; --tlsv1.2 -sSf https://sh.rustup.rs | sh
+git clone https://github.com/Bretteroo/SonoraPocket
+cd SonoraPocket
+scripts/fetch-sonora.sh
+cargo test
+cargo run -p sonora-sim</code></pre>
+<p>Pocket is built from parts of <a href="https://github.com/Bretteroo/Sonora" target="_blank" rel="noopener noreferrer">Sonora</a>: its backend, translations, and styles. <code>fetch-sonora.sh</code> downloads them from GitHub at the commit the <code>SONORA</code> file names, so no clone of Sonora is needed. <code>cargo test</code> runs the tests, which need no player. <code>cargo run -p sonora-sim</code> opens the simulator.</p>
+<h2 id="the-simulator">The simulator</h2>
+<p>The simulator is the whole interface in a desktop window. Most of a port can be checked there before anything runs on the player.</p>
+<pre><code>cargo run -p sonora-sim</code></pre>
+<p>That shows a made-up household and sends nothing anywhere. Up and Down turn the wheel, Enter selects (with Shift: held), Escape goes back (with Shift: held), Space is play/pause (with Shift: held), Left and Right are previous and next, + and - are the volume keys, O holds the power key, and Q quits.</p>
+<p>You can&#x27;t look at a window, so write frames to files instead. This presses keys and saves the frame after them, without opening a window or sending anything:</p>
+<pre><code>cargo run -p sonora-sim -- --snapshot frame.png --keys s,s,d --style city-lights</code></pre>
+<p>To read from a real Sonora backend without sending commands, add <code>--backend http://localhost:50205 --read-only</code>. Without <code>--read-only</code>, see the safety section above.</p>
+<h2 id="how-a-player-fits-in">How a player fits in</h2>
+<p>Nearly everything is shared: the interface (<code>ui/</code>), the backend client (<code>client/</code>), updates (<code>update/</code>), the main loop and the rest of the program (<code>runtime/</code>), Doom (<code>doom/</code>), and the build and release scripts (<code>scripts/</code>). A new player adds one folder, <code>devices/&lt;id&gt;/</code>. Outside it, the only changes are its name in the workspace&#x27;s members and in the list of players in <code>README.md</code>, and a card in <code>INSTALL.md</code> with a picture of the player and a link to its install guide.</p>
+<p>Pick a short lowercase id with your user, such as <code>x1</code> (used as the example below). It names the folder, the crate (<code>sonora-pocket-x1</code>), the release files (<code>sonora-pocket-x1-app-VERSION.tar.gz</code>, <code>manifest-x1.json</code>), and the <code>device</code> field of its update manifests.</p>
+<h3 id="1-the-screen">1. The screen</h3>
+<p>Make <code>devices/x1/device.env</code> (step 3) with at least the player&#x27;s id, its name as owners know it, and its screen&#x27;s width and height in pixels:</p>
+<pre><code>DEVICE=x1
+NAME=&quot;Maker X1&quot;
+SCREEN_WIDTH=480
+SCREEN_HEIGHT=360</code></pre>
+<p><code>ui/build.rs</code> reads these from every <code>devices/*/device.env</code> into the list of players (<code>sonora_ui::device::ALL</code>), so the interface and the simulator know the player without being changed. The interface lays itself out for the screen it is given, and the moving pictures are worked out for its size and shape. The still backdrops are not: <code>ui/build_styles.rs</code> draws them at 480x360, and they are stretched to fill another screen. A player whose screen is not 4:3 needs them drawn for its shape first; raise that in the player&#x27;s issue.</p>
+<p>Check every page at the new size before anything runs on the player, and look at the snapshots:</p>
+<pre><code>cargo run -p sonora-sim -- --device x1 --snapshot out.png --keys s,d --style city-lights</code></pre>
+<h3 id="2-the-crate">2. The crate</h3>
+<p><code>devices/x1/Cargo.toml</code> is a package named <code>sonora-pocket-x1</code> whose binary is named <code>sonora-pocket</code>, depending on <code>sonora-runtime</code> and <code>sonora-ui</code>; start from a copy of the Y2&#x27;s. Add <code>&quot;devices/x1&quot;</code> to <code>members</code> in the top <code>Cargo.toml</code>, not to <code>default-members</code>: a player&#x27;s crate links the player&#x27;s own libraries and is only cross-built. Its <code>build.rs</code> passes <code>-Wl,--allow-shlib-undefined</code>, as the Y2&#x27;s does, when the player&#x27;s Mesa leans on libraries that are not in the copy of its libraries kept for linking.</p>
+<p><code>src/main.rs</code> implements <code>sonora_runtime::device::Device</code> and calls <code>sonora_runtime::run</code>. Keep the crate to what only this player has. The runtime already holds what players share, down to the helpers a player&#x27;s code tends to need (<code>sonora_runtime::linux</code>: a line of JSON asked of a daemon&#x27;s socket or answered on one of the app&#x27;s own, a file replaced whole, a shared lock). <code>runtime/src/device.rs</code> documents each method; in short:</p>
+<ul><li><code>profile</code>: the player&#x27;s <code>Profile</code>, <code>sonora_ui::device::by_id(&quot;x1&quot;)</code>.</li><li><code>install_root</code>: the folder the app is installed in, with <code>versions/</code>, <code>runtimes/</code>, <code>current</code>, and the rest that <code>update/</code> keeps there.</li><li><code>keys</code>: the names of the player&#x27;s input devices (as in <code>/sys/class/input/*/device/name</code>) and what each key code means. A wheel is two codes, <code>Forward</code> and <code>Back</code>; a player without one can give that meaning to two buttons.</li><li><code>sound</code>: the ALSA device for the player&#x27;s own sound, and anything to switch on around a stream (an amplifier, or the speaker or headphone path). <code>sonora_runtime::mixer</code> sets a card&#x27;s controls and names a Bluetooth stream.</li><li><code>headphones</code> and <code>tuner</code>, optional: the input device whose switch reports a plug in the headphone jack, so that the sound follows it, and an FM tuner whose sound arrives on an ALSA capture device, which adds FM Radio to the player&#x27;s own room.</li><li><code>bluetooth</code> and <code>network</code>, optional: the player&#x27;s Bluetooth radio, and whether it is online and how to switch Wi-Fi on if its system keeps a switch.</li><li><code>panel</code>, optional: brightness, the backlight, and the battery. Where the kernel shows them under <code>/sys/class</code>, <code>sonora_runtime::panel::SysfsPanel</code> is all you need.</li><li><code>platform</code>, optional: the duties the player&#x27;s system gives its foreground app, if any: questions before sleep and after waking, a record that the first frame is up, shutdown, and asking to sleep. With one, the app asks for sleep once its screen has been dark for the time chosen under Player Sleep. Without one, it takes none of these duties and never asks.</li><li><code>system</code> and <code>system_name</code>, optional: the system&#x27;s name, its release, and the number of its contract with its foreground app, where it publishes them. Updates written against another contract number are not offered. Give <code>devices/x1/PLATFORM</code> an <code>api</code> line with the number the app was written against, as the Y2&#x27;s does.</li><li><code>other_app</code>, optional: the system&#x27;s own music app, for the system to start when Sonora Pocket can&#x27;t start at all. On a system that starts one program at a fixed path, <code>sonora_runtime::foreground::Slot</code> does the swap, and <code>sonora_runtime::keys::watch_held</code> gives a way back by holding keys.</li><li><code>haptics</code>, <code>splash</code>, <code>scratch</code>, <code>motion_threads</code>, and <code>command</code>, optional: the vibration motor&#x27;s input device, a boot splash to dismiss, a folder for sockets and the frame Doom shares, how many cores draw the moving pictures, and any command-line flags of the player&#x27;s own (the Y2&#x27;s <code>--watch-keys</code> and <code>--front</code>).</li></ul>
+<p>Find each answer on the player itself (<code>/sys</code>, <code>/proc</code>, <code>evtest</code>, <code>aplay -l</code>, the system&#x27;s own source) or ask your user to run commands and paste the output. Don&#x27;t guess key codes, device names, or sysfs paths.</p>
+<h3 id="3-the-build-facts">3. The build facts</h3>
+<p>Besides the screen, <code>devices/x1/device.env</code> is read by <code>scripts/build-device.sh</code>, <code>build-doom.sh</code>, and <code>build-release.sh</code>. It names the crate, the Rust target and any flags for the player&#x27;s CPU, the cross compiler&#x27;s prefix, where the toolchain and the player&#x27;s libraries are on the computer, and the Python build and wheel platforms for the runtime archive. It may define <code>after_release</code>, which runs after a release is built (the Y2 makes its owners&#x27; package there). Each script&#x27;s opening comment lists every variable it reads.</p>
+<p><code>devices/x1/requirements.txt</code> pins the backend&#x27;s Python packages with their hashes for the player&#x27;s CPU. A player with the same CPU as another can start from a copy of that player&#x27;s.</p>
+<p>Then cross-build:</p>
+<pre><code>rustup target add &lt;the Rust target&gt;
+scripts/build-device.sh x1</code></pre>
+<p>The program is <code>target/&lt;the Rust target&gt;/release/sonora-pocket</code>, and Doom is <code>target/doom/x1/sonora-doom</code>.</p>
+<h3 id="4-getting-it-on-the-player">4. Getting it on the player</h3>
+<p>The shared scripts carry a build to a player reachable with a shell, once <code>device.env</code> says how:</p>
+<pre><code>PLAYER_SSH=&quot;ssh root@&lt;the player&#x27;s address&gt;&quot;   # how to reach it
+INSTALL_ROOT=/data/apps/sonora                 # where the app goes, as in install_root
+SYSTEM_APP_STOP=&quot;...&quot;                          # stop and start the system&#x27;s own app
+SYSTEM_APP_START=&quot;...&quot;</code></pre>
+<ul><li><code>scripts/setup-host.sh x1</code> fetches the toolchain <code>TOOLCHAIN_URL</code> names and copies the player&#x27;s graphics libraries for linking.</li><li><code>scripts/dev-run.sh x1 ARGS</code> builds, copies the program over, and runs it once in place of the system&#x27;s own app, which it starts again afterward.</li><li><code>scripts/install.sh x1</code> puts a release from <code>dist/</code> on the player. <code>--boot</code> and <code>--unboot</code> call the <code>player_boot</code> and <code>player_unboot</code> functions in <code>device.env</code>: making Sonora Pocket the app the player starts is the one part every system does its own way. Ask your user before running either.</li><li><code>scripts/push-wifi.sh x1</code> sends each new build over Wi-Fi through the player&#x27;s own updater, after <code>--setup</code> once.</li></ul>
+<p>Scripts only this player needs go in <code>devices/x1/scripts/</code>.</p>
+<p>Bring it up on the player in this order, and stop to report to your user after each step:</p>
+<ol><li>The backend alone. Check that the runtime archive&#x27;s Python starts and that Sonora&#x27;s backend finds the speakers, and note how much memory it takes.</li><li>The program, looking only. Turn the wheel and open every page before anything plays or changes on the speakers.</li><li>Sound: the clicks, then the player&#x27;s own room, &quot;This device&quot;.</li><li>Sleep and waking, if the system has them. The speakers should be back within a few seconds of the screen coming on.</li></ol>
+<h2 id="updates-on-the-player">Updates on the player</h2>
+<p>A player installs an over-the-air update only if it is signed by the key its app was built with. The project&#x27;s key signs published releases, so trying updates on your user&#x27;s player needs a key of their own:</p>
+<pre><code>mkdir -p ~/.config/sonora-pocket
+(umask 077; openssl genpkey -algorithm ed25519 -out ~/.config/sonora-pocket/release-key.pem)
+openssl pkey -in ~/.config/sonora-pocket/release-key.pem -pubout -outform DER | tail -c 32 | xxd -p -c 64 &gt; update/release-key.pub
+scripts/build-release.sh x1</code></pre>
+<p>Never print, copy, or commit the <code>.pem</code> file, and leave the change to <code>update/release-key.pub</code> out of the pull request. <code>dist/</code> then holds the player&#x27;s update: <code>manifest-x1.json</code>, the app archive <code>sonora-pocket-x1-app-VERSION.tar.gz</code>, and the runtime archive (Python and the backend&#x27;s packages for the player&#x27;s CPU). To send them to a player, put the manifest&#x27;s address in <code>update-url</code> in the app&#x27;s folder on the player and a number of seconds in <code>update-every</code> beside it (<code>scripts/push-wifi.sh x1 --setup</code> writes both), then restart the app. The player looks there that often and installs a newer version by itself. Settings, Online Updates and the weekly check ask only the project&#x27;s published releases.</p>
+<p>What an update checks, so that the player&#x27;s files say the right things:</p>
+<ul><li>Each player reads its own manifest, <code>manifest-&lt;id&gt;.json</code>, and refuses one that names another player.</li><li>A published release, tagged <code>v&lt;VERSION&gt;</code>, carries two files for each player: the package its owners install from (<code>sonora-pocket-&lt;id&gt;-&lt;VERSION&gt;.zip</code>, made by the player&#x27;s own packaging script; <code>devices/y2/scripts/make-firmware.py</code> is the example), and its update (<code>sonora-pocket-&lt;id&gt;-update-&lt;VERSION&gt;.zip</code>, made by <code>scripts/build-release.sh</code>). The update holds the manifest and the two archives, stored without compression: the updater follows <code>releases/latest</code> to the tag, works out the update&#x27;s name from it, and fetches each file as a byte range, so it downloads only what it installs.</li><li>An update is installed only if its manifest is signed and each download matches it.</li><li>The manifest carries the number of the contract with the player&#x27;s system that the version was written against (the <code>api</code> line of the player&#x27;s <code>PLATFORM</code> file, or 0 for a player without one). A player whose system has another number is not offered it.</li><li>The previous version stays on the player. If the new one fails to start three times, the player goes back to it.</li></ul>
+<h2 id="sending-it-back">Sending it back</h2>
+<p>The pull request goes against <code>main</code>. Your user opens it, or approves it before you do. It is ready when:</p>
+<ul><li>Every rule above holds.</li><li><code>cargo test</code> passes, and <code>scripts/build-device.sh</code> still builds the players already there.</li><li><code>devices/x1/INSTALL.md</code> takes an owner from a stock player to Sonora Pocket, with no SSH and no building. The Y2&#x27;s is the model. It is written for owners, not developers, and it says how to go back to the stock firmware. The player is added to the list of players in <code>README.md</code>, and gets a card in <code>INSTALL.md</code>.</li><li><code>devices/x1/requirements.txt</code> pins the backend&#x27;s packages with hashes, and <code>device.env</code> names where every download comes from.</li></ul>
+<p>What your user sends stays theirs. They keep the copyright on their work and license it to the project, and to everyone who receives it, under AGPL-3.0-only, the same license as the rest. There is nothing to sign. Opening the pull request says the work is theirs to give on those terms.</p>
+<p>The pull request says what was tested on the player and how. Include only what actually ran there, and mark anything checked only in the simulator as such. Ask your user for photos or a short video of it running on the player; the project may not have one on hand, so what they show is what gets reviewed. Ask them too whether they can test release candidates on it later: a player stays on the supported list while someone can.</p>
+<p>Once it is merged, the project builds and signs the player&#x27;s files with each release, and players of that kind update themselves like any other.</p></article><p class="lumen-doc-footer-note">These are Sonora Pocket's own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=sonora-pocket-y2">Bretteroo's <em>Sonora Pocket</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=Bretteroo%2FSonoraPocket&amp;software=sonora-pocket-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

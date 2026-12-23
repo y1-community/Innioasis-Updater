@@ -2,6 +2,13 @@
    Repositories whose README names Updater CE, mapped to their static page.
    Release-table icons link here; anything missing opens firmware_info.html. */
 window.INNIOASIS_README_PAGES = {
+  "bretteroo/sonorapocket": {
+    "name": "Sonora Pocket",
+    "page": "firmware-info/bretteroo-sonorapocket.html",
+    "slugs": [
+      "sonora-pocket-y2"
+    ]
+  },
   "classyplayer/classy": {
     "name": "Classy",
     "page": "firmware-info/classyplayer-classy.html",

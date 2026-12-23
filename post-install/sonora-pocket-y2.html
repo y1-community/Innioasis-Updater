@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Installation - Innioasis Updater</title>
+  <meta name="description" content="Installation The Innioasis Y2 ships with Android 4.4, which was released in October of 2013 . Ancient. To install Sonora Pocket, we wipe out Android entirely and replace">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/sonora-pocket-y2.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Installation - Innioasis Updater">
+  <meta property="og:description" content="Installation The Innioasis Y2 ships with Android 4.4, which was released in October of 2013 . Ancient. To install Sonora Pocket, we wipe out Android entirely and replace">
+  <meta property="og:url" content="https://innioasis.app/post-install/sonora-pocket-y2.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Installation - Innioasis Updater">
+  <meta name="twitter:description" content="Installation The Innioasis Y2 ships with Android 4.4, which was released in October of 2013 . Ancient. To install Sonora Pocket, we wipe out Android entirely and replace">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/sonora-pocket-y2.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/sonora-pocket-y2.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=sonora-pocket-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Sonora Pocket · Y2</p><h1>Installation</h1><p class="lumen-lead">Community firmware package for the Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=sonora-pocket-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=sonora-pocket-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="installation">Installation</h1>
+<p>The Innioasis Y2 ships with Android 4.4, which was released in October of <strong>2013</strong>.  Ancient.</p>
+<p>To install Sonora Pocket, we wipe out Android entirely and replace it with a Linux distribution from the excellent <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Y2Linux project</a>.  Y2Linux&#x27;s own bundled <em>local</em> music player, Reborn, is disabled and replaced with Sonora, because there&#x27;s not really any other way to do it right now.</p>
+<p>Reborn remains on the device in an inactive state, primarily because there&#x27;s no supported way to switch between the two apps.</p>
+<h1 id="installing-sonora-pocket-on-an-innioasis-y2">Installing Sonora Pocket on an Innioasis Y2</h1>
+<p>Installing Sonora Pocket will erase your device entirely and will dedicate it to the purpose of controlling your Sonos system.  It will cease to be a local music player until you restore its factory firmware (or any of several alternate firmwares).</p>
+<p>You don&#x27;t need an SD card to install or use Sonora Pocket.  Sonora doesn&#x27;t use external storage, so there&#x27;s no benefit to having one in the device.  One less thing to buy!</p>
+<p>Note: The Y2 doesn&#x27;t support 5 GHz or WPA3.</p>
+<p>Installation requires only a USB data cable.  Proceed at your own risk.</p>
+<details>
+<summary><b>Windows & Linux</b></summary>
+<h2 id="1-download-three-things">1. Download three things</h2>
+<ul><li>The latest version of Sonora Pocket: <code>sonora-pocket-y2-VERSION.zip</code>, for example <code>sonora-pocket-y2-0.0.4.zip</code><ul><li><a href="https://innioasis.app/firmware.html?model=Y2&amp;software=sonora-pocket-y2">Bretteroo/SonoraPocket</a></li><li>The release also has a file named <code>sonora-pocket-y2-update-VERSION.zip</code>. Your player downloads that one by itself once Sonora Pocket is installed, so you don&#x27;t need it.</li></ul></li><li>The Innioasis Y2 firmware <code>y2_v3.2.0_FM-20260813</code><ul><li><a href="https://www.innioasis.com/pages/support-details?type=y-2" target="_blank" rel="noopener noreferrer">https://www.innioasis.com/pages/support-details?type=y-2</a></li><li>This holds the Wi-Fi and Bluetooth firmware, which Sonora Pocket can&#x27;t include.</li></ul></li><li>SP Flash Tool version <code>5.2032</code> (Windows or Linux only)<ul><li><a href="https://spflashtools.com/" target="_blank" rel="noopener noreferrer">https://spflashtools.com/</a></li><li>MediaTek does not distribute SP Flash Tool publicly - this is an unofficial third-party site.</li></ul></li></ul>
+<p>Unzip all three to separate folders.</p>
+<h2 id="2-put-sonora-pocket-on-the-player">2. Put Sonora Pocket on the player</h2>
+<p>Installing erases everything on the player, music included. Copy anything you want to keep to your computer first.</p>
+<ol><li>Turn the Y2 <strong>off</strong>.</li><li>Open SP Flash Tool. On the Download tab, for the <strong>Scatter-loading File</strong>, select <code>MT6582_Android_scatter.txt</code> from the <strong>Sonora Pocket folder</strong>.</li><li>Ensure the dropdown menu is set to &quot;Download Only&quot;, and that the four rows have their checkboxes checked.</li><li>Click Download, then plug in the player.</li><li>Progress bars will begin to appear showing you the status of the transfer.  When a green check appears, unplug the player and press its power button.</li></ol>
+<h2 id="3-enable-wi-fi">3. Enable Wi-Fi</h2>
+<ol><li>Plug the player into the computer again. It&#x27;ll show up as a drive.</li><li>Copy <code>system.img</code> from the <strong>Innioasis firmware folder</strong> into the player&#x27;s <code>Firmware</code> folder.</li><li>Wait a few seconds. Eventually the file will disappear and the Firmware folder along with it.  That means the file has been successfully integrated and Wi-Fi and Bluetooth are now enabled on your device.</li></ol>
+<p>You&#x27;re done!</p>
+<h2 id="congratulations">Congratulations!</h2>
+<p>The installation process is now complete and you can begin using Sonora Pocket immediately.</p>
+</details>
+<details>
+<summary><b>macOS</b></summary>
+<p>Coming soon...</p>
+</details>
+<h2 id="updates">Updates</h2>
+<h3 id="updating-ota">Updating OTA</h3>
+<p>Sonora Pocket will check GitHub weekly for new releases, or you can manually ask it to check from <code>Settings&gt;Online Updates&gt;Check for Updates</code>.</p>
+<p>With your consent, it will then install updates over the air with no additional connection to a computer required. Your settings, Wi-Fi networks, and music will stay where they are.</p>
+<p>Sonora Pocket updates itself, but it can&#x27;t update the Y2Linux OS underneath it.  For most releases this is fine.  Future release notes will indicate if an update from a computer is required.</p>
+<p>After the update you&#x27;ll be on the latest version of Sonora Pocket running on the version of Y2Linux that was installed the last time you flashed it from a computer.</p>
+<h3 id="updating-from-a-computer">Updating from a computer</h3>
+<p>Sonora Pocket updates itself over the air, but not the Y2Linux OS underneath it.  Doing so would wipe out some Sonora Pocket settings that only a flash from a computer could restore.  To update both Sonora Pocket and its OS, you&#x27;ll (currently) need to do so from a computer. Your settings, Wi-Fi networks, and music will stay where they are.</p>
+<ol><li>Download the latest <code>sonora-pocket-y2-VERSION.zip</code> from the <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=sonora-pocket-y2">releases page</a> and unzip it. That&#x27;s your <strong>Sonora Pocket folder</strong>.</li><li>Turn the Y2 <strong>off</strong>.</li><li>Open SP Flash Tool. On the Download tab, for the <strong>Scatter-loading File</strong>, select <code>MT6582_preserve_data_scatter.txt</code> from the <strong>Sonora Pocket folder</strong>.</li><li>Ensure the dropdown menu is set to &quot;Download Only&quot;, and that only the BOOTIMG and ANDROID rows are checked.</li><li>Click Download, then plug in the player.</li><li>When a green check appears, unplug the player and press its power button.</li></ol>
+<p>You&#x27;ll then be on the latest version of Sonora Pocket running atop the latest bundled version of Y2Linux.</p>
+<h2 id="revert-to-stock-innioasis-firmware">Revert to Stock Innioasis Firmware</h2>
+<p>If you decide that Sonora Pocket is not for you, you can always restore it back to its factory firmware. This wipes the entire device and returns it to its factory state.</p>
+<ol><li>Turn the player <strong>off</strong>.</li><li>Open SP Flash Tool. On the Download tab, for the <strong>Scatter-loading File</strong>, select <code>MT6582_Android_scatter.txt</code> from the <strong>Innioasis Y2 Firmware</strong> folder.</li><li>Ensure the dropdown menu is set to &quot;Download Only&quot;. Innioasis&#x27;s scatter file checks many rows on its own: uncheck all of them, then check only these four:<ul><li>BOOTIMG (<code>boot.img</code>)</li><li>RECOVERY (<code>recovery.img</code>)</li><li>ANDROID (<code>system.img</code>)</li><li>USRDATA (<code>userdata.img</code>)</li></ul></li></ol>
+<blockquote><p>[!NOTE]    Never check PRELOADER, UBOOT, MBR, EBR1, EBR2, NVRAM, PROTECT_F, PROTECT_S, or SECCFG. They hold the player&#x27;s boot code, the map of its storage, and its own radio calibration; writing them can leave the player unable to start or to be flashed again.</p></blockquote>
+<ol><li>Click Download, then plug in the player.</li><li>Progress bars will begin to appear showing you the status of the transfer.  When a green check appears, unplug the player and press its power button.</li></ol>
+<p>You&#x27;re done!</p>
+<p>If you weren&#x27;t happy with Sonora, and the stock firmware isn&#x27;t doing it for you, there are many good <a href="https://innioasis.app/firmware.html?model=Y2">alternatative firmware options</a> to choose from!</p></article><p class="lumen-doc-footer-note">These are Sonora Pocket's own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=sonora-pocket-y2">Bretteroo's <em>Sonora Pocket</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=Bretteroo%2FSonoraPocket&amp;software=sonora-pocket-y2" title="Firmware Archive page">[1]</a> <a class="lumen-cite" href="https://innioasis.app/release_notes.html?author=Bretteroo&amp;project=SonoraPocket&amp;version=v0.0.4&amp;software=sonora-pocket-y2" title="Release notes">[2]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

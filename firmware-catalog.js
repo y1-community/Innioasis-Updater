@@ -312,7 +312,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg",
       "icon_dark_url": "",
       "body": "## What's in this update?\n\nThe current Y2 firmware, and the one to install. It fixes the two cosmetic bugs reported most often since launch, and keeps every feature from 3.2.0 onward.\n\n- **The player is called Y2 again.** The launcher name had accidentally been left as `\u6536\u97f3\u673a` \u2014 Chinese for \"radio\" \u2014 since the first Y2 build. It now reports **Y2** wherever the system asks for the app name, so launchers, settings screens and connected tools show the right thing.\n- **The Unseen theme no longer draws a stray File Manager icon.** With native icon fallback enabled, Unseen was silently pulling the system File Manager icon into the home screen. The theme now explicitly blanks that slot, so its hidden layout stays hidden.\n- **General performance, bug and stability fixes** across the player.\n- **All five bundled themes are consistent.** HoloBubble, Unseen, Melody Munchkin, HoloFacet and Classic each ship a complete settings set and are identical whether loaded from the firmware or copied out to `/Themes/` on USB storage.\n\n## For theme creators\n\n- The theme format is the same as 3.2.0, so no theme needs rewriting.\n- If a theme relies on native icon fallback for the File Manager slot but wants it empty, declare the slot explicitly as transparent. That is exactly the fix Unseen received in this release, and the pattern to copy.\n- Themes from 3.1.7 and later load unchanged; Y1 themes still will not install, because the two formats differ.\n\n## Good to know\n\n- The **ROM version is 3.2.8** while the launcher reports **3.2.9**; both are correct for this release.\n- This is the newest Y2 stock firmware. Y1 owners should look at Y1 3.1.2 instead \u2014 the two firmwares are not interchangeable.\n\n## Details\n\n| | |\n| --- | --- |\n| Platform | Innioasis Y2 |\n| ROM version | 3.2.8 |\n| Launcher version | 3.2.9 |\n| Published | 27 November 2026 |\n| Android base | 4.4.4 |\n\n## Install\n\nInstall it with Updater CE (https://innioasis.app/guide.html), or flash the release ZIP with SP Flash Tool or MTK Client using the drivers for your system. Downloads, notes and guides: https://innioasis.app/firmware.html?model=Y2&software=original-y1\n",
-      "downloads": 3541,
+      "downloads": 3542,
       "mirror_downloads": 271,
       "download_breakdown": {
         "tag": "3.2.8-fm",
@@ -321,7 +321,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_y2.zip",
             "url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.8-fm/rom_y2.zip",
-            "downloads": 3278,
+            "downloads": 3279,
             "mirror_downloads": 8
           }
         ],
@@ -376,7 +376,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_y2.zip",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.8-fm/rom_y2.zip",
           "size": 343937239,
-          "download_count": 3270,
+          "download_count": 3271,
           "content_type": "application/zip"
         }
       ]
@@ -463,7 +463,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.jpg",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg",
           "size": 30612,
-          "download_count": 13560,
+          "download_count": 13571,
           "content_type": "image/jpeg"
         }
       ]
@@ -550,7 +550,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.jpg",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.1/updater.jpg",
           "size": 30612,
-          "download_count": 5905,
+          "download_count": 5906,
           "content_type": "image/jpeg"
         }
       ]
@@ -645,7 +645,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.jpg",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/updater.jpg",
           "size": 30612,
-          "download_count": 5481,
+          "download_count": 5482,
           "content_type": "image/jpeg"
         }
       ]
@@ -718,7 +718,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.jpg",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.1.7/updater.jpg",
           "size": 30612,
-          "download_count": 5163,
+          "download_count": 5164,
           "content_type": "image/jpeg"
         }
       ]
@@ -733,7 +733,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/updater.jpg",
       "icon_dark_url": "",
       "body": "## What's in this update?\n\nThe final Y1 stock release, and the one to be on. It features improved support for AirPods Pro 2, AirPods 3 and later, and fixes the Bluetooth problems that made modern earbuds unreliable on the Y1.\n\n- **AirPods and modern headsets connect properly.** Pairing and A2DP connection handling has been reworked for AirPods Pro 2, AirPods 3 and other newer headsets, including the case where two devices compete for the connection and the player gives up. Audio is less likely to fall back to the internal speaker mid-track, and reconnecting after leaving range is more reliable.\n- **Everything from earlier Y1 releases is included:** video playback, the e-book reader, the launcher selector, first-boot language setup, and the bundled HoloPebble, HoloBubble, Unseen, Melody Munchkin and HoloFacet themes.\n- **The most stable Y1 build available.** Later builds exist for Y2 only; 3.1.2 is where the Y1 line ends.\n\n## For theme creators\n\n3.1.2 is the last word on the Y1 theme format, and it is deliberately narrower than the Y2 format:\n\n- Themes use a folder in `/Themes/` with a `config.json`, exactly as in 2.1.9 through 3.0.7.\n- Nine-patch (`.9.png`) selection backgrounds are **not** supported; use plain images for selected states.\n- There is no per-theme font scaling, no native-icon fallback toggle and no File Manager slot, because the Y1 has no File Manager.\n- Every Y1 theme in the InnioasisY1Themes gallery targets this format, so a theme that looks right on 3.0.7 looks right here.\n\n## Before you update\n\n- **Type A Y1 hardware only.** Installing this on a Type B scroll-wheel unit disables the wheel.\n- If you are on 2.8.2 or newer, themes carry over with no changes; only the Bluetooth behaviour changes.\n\n## Details\n\n| | |\n| --- | --- |\n| Platform | Innioasis Y1 (Type A) |\n| Version | 3.1.2 |\n| Published | 16 July 2026 |\n| Android base | 4.2.2 |\n\n## Install\n\nInstall it with Updater CE (https://innioasis.app/guide.html), or flash the release ZIP with SP Flash Tool or MTK Client using the drivers for your system. Downloads, notes and guides: https://innioasis.app/firmware.html?model=Y1&software=original-y1\n",
-      "downloads": 13300,
+      "downloads": 13301,
       "mirror_downloads": 806,
       "download_breakdown": {
         "tag": "3.1.2",
@@ -742,7 +742,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom.zip",
             "url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/rom.zip",
-            "downloads": 12527,
+            "downloads": 12528,
             "mirror_downloads": 33
           }
         ],
@@ -797,7 +797,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom.zip",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/rom.zip",
           "size": 250125316,
-          "download_count": 12494,
+          "download_count": 12495,
           "content_type": "application/zip"
         },
         {
@@ -805,7 +805,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.jpg",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/updater.jpg",
           "size": 30612,
-          "download_count": 21854,
+          "download_count": 21859,
           "content_type": "image/jpeg"
         }
       ]
@@ -892,7 +892,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.jpg",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.0.7/updater.jpg",
           "size": 30612,
-          "download_count": 17914,
+          "download_count": 17918,
           "content_type": "image/jpeg"
         }
       ]
@@ -2310,7 +2310,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg",
       "icon_dark_url": "",
       "body": "Original Innioasis G5 software **MX4_EN-V1.11-20260727**.\n\n- Model: **G5** (Innioasis)\n- Package: `rom_g5.zip`\n- Build tag: `MX4_EN-V1.11-20260727`\n- Build date: 2026-07-27\n\n## Install\n\n1. Download `rom_g5.zip` (every numbered volume if the release has more than one, then `cat rom_g5.zip.* > rom_g5.zip`).\n2. Unzip it. Keep the scatter file next to the images.\n3. Open SP Flash Tool, choose **Download Only**, load the scatter file from the archive and flash.\n4. Or use Innioasis Updater CE: <https://innioasis.app/guide.html>\n\nThis wipes the player. Back up music and recordings first.\n\n## Files\n\n| File | Size |\n| --- | --- |\n| `rom_g5.zip` | 1953.7 MB |\n| `SHA256SUMS` | 0.0 MB |\n\nFull archive: <https://innioasis.app/firmware.html?model=G5>",
-      "downloads": 335,
+      "downloads": 336,
       "mirror_downloads": 38,
       "download_breakdown": {
         "tag": "MX4_EN-V1.11-20260727",
@@ -2319,7 +2319,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_g5.zip",
             "url": "https://github.com/y1-community/g5-stock-rom/releases/download/MX4_EN-V1.11-20260727/rom_g5.zip",
-            "downloads": 326,
+            "downloads": 327,
             "mirror_downloads": 29,
             "mirror_unallocated": 24
           }
@@ -2347,7 +2347,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_g5.zip",
           "browser_download_url": "https://github.com/y1-community/g5-stock-rom/releases/download/MX4_EN-V1.11-20260727/rom_g5.zip",
           "size": 2048654340,
-          "download_count": 297,
+          "download_count": 298,
           "content_type": "application/octet-stream"
         },
         {
@@ -3136,7 +3136,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "manifest.json",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/manifest.json",
           "size": 4268,
-          "download_count": 1754,
+          "download_count": 1758,
           "content_type": "application/json"
         },
         {
@@ -3144,7 +3144,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "manifest.sig",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/manifest.sig",
           "size": 64,
-          "download_count": 1715,
+          "download_count": 1719,
           "content_type": "application/pgp-signature"
         },
         {
@@ -3160,7 +3160,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "releases.json",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/releases.json",
           "size": 303,
-          "download_count": 1661,
+          "download_count": 1664,
           "content_type": "application/json"
         },
         {
@@ -3168,7 +3168,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "releases.sig",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/releases.sig",
           "size": 64,
-          "download_count": 1649,
+          "download_count": 1653,
           "content_type": "application/pgp-signature"
         },
         {
@@ -7023,7 +7023,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png",
       "icon_dark_url": "",
       "body": "",
-      "downloads": 69,
+      "downloads": 70,
       "mirror_downloads": 0,
       "download_breakdown": {
         "tag": "nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7",
@@ -7032,7 +7032,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "update.zip",
             "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7/update.zip",
-            "downloads": 69
+            "downloads": 70
           }
         ],
         "portable": []
@@ -7051,7 +7051,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "update.zip",
           "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7/update.zip",
           "size": 33575121,
-          "download_count": 69,
+          "download_count": 70,
           "content_type": "application/zip"
         }
       ]
@@ -7530,7 +7530,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png",
       "icon_dark_url": "",
       "body": "New Features:\r\n- Extend lastfm_scrobbler plugin to [upload directly to Last.fm + ListenBrainz](https://github.com/rockbox-y1/rockbox/blob/y1/INTERNET.md#scrobbling-lastfm-listenbrainz-maloja)\r\n- [Podcast downloader plugin](https://github.com/rockbox-y1/rockbox/blob/y1/INTERNET.md#podcasts)\r\n- Software Keyboard ([LeanKeyboard](https://github.com/yuliskov/LeanKeyboard))\r\n- Implement stereo balance\r\n- Increase available memory to 256MB  \r\n- Podcast Downloader optimizations\r\n- Remappings for FM Radio App\r\n- Rudimentary remaining battery time estimation\r\n- Use iPod Classic button mappings (mostly)\r\n- Feature to shutdown device with a 5s press of the center button  \r\n- Function to reset bluetooth devices\r\n- Information for Taptic Engine mods\r\n- Update functionality\r\n- Enable most plugins\r\n- Enable regular db updates and autoupdate\r\n\r\nBug Fixes:\r\n- A-B repeat\r\n- Idle shutdown/sleep timer when no music is playing\r\n- Keylock feature + advanced keylock\r\n- License viewer\r\n- runtimedb and autoresume\r\n- Battery optimization: only use wake lock when needed for sleep timers\r\n- Enable brightness settings for compatibility with existing themes + quickscreen",
-      "downloads": 326,
+      "downloads": 327,
       "mirror_downloads": 239,
       "download_breakdown": {
         "tag": "stable-v0.4",
@@ -7539,7 +7539,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "voices.zip",
             "url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.4/voices.zip",
-            "downloads": 326,
+            "downloads": 327,
             "mirror_downloads": 239,
             "mirror_unallocated": 226
           }
@@ -7568,7 +7568,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "voices.zip",
           "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.4/voices.zip",
           "size": 76500020,
-          "download_count": 87,
+          "download_count": 88,
           "content_type": "application/zip"
         }
       ]
@@ -7694,7 +7694,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png",
       "icon_dark_url": "",
       "body": "",
-      "downloads": 147,
+      "downloads": 148,
       "mirror_downloads": 0,
       "download_breakdown": {
         "tag": "voices-22511894870",
@@ -7703,7 +7703,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "voices.zip",
             "url": "https://github.com/rockbox-y1/rockbox/releases/download/voices-22511894870/voices.zip",
-            "downloads": 147
+            "downloads": 148
           }
         ],
         "portable": []
@@ -7714,7 +7714,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "voices.zip",
           "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/voices-22511894870/voices.zip",
           "size": 76500020,
-          "download_count": 147,
+          "download_count": 148,
           "content_type": "application/zip"
         }
       ]
@@ -7782,7 +7782,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png",
       "icon_dark_url": "",
       "body": "Release v0.2\r\n\r\n**Rockbox is now a system app:** This should drastically help with stability but requires a different manual installation process. Please refer to the README.md for details.\r\n\r\n## UI/UX & Accessibility\r\n- Pre-built voice files are available for a good amount of languages (Download here: https://github.com/rockbox-y1/rockbox/releases/download/016733367579/voices.zip)\r\n- Long-press of Menu/Back opens context menus\r\n- Long-press of Play/Pause opens WPS\r\n- Add settings menu for screen timeout\r\n\r\n## New Features\r\n- Enable LastFM scrobbler\r\n- Enable Imageviewer plugin\r\n- Enable more Plugins (mostly demos)\r\n- Automatically restart Rockbox if necessary (after DB update)\r\n- SD Card Mount check (automatically restart Rockbox when theme/config can't be loaded)\r\n\r\n## Bug Fixes\r\n- Fix time setting function\r\n- Fix bookmarking in playlists and database\r\n- Only use db rebuild to avoid duplicates\r\n- Playlist copy feature should overwrite existing playlists (assumes people manage earlier copied lists on PC anyway)\r\n- Fix shutdown function\r\n- Fix freeze that randomly occurred (Screen didn't wake up again)\r\n- Faster app start\r\n- Fix keymap instructions in README\r\n- Remove empty LCD menu, remove touchscreen menu\r\n- Fix playlist paths\r\n\r\n## Other Changes\r\n- Rename External Apps to Apps",
-      "downloads": 197,
+      "downloads": 198,
       "mirror_downloads": 0,
       "download_breakdown": {
         "tag": "16761617720",
@@ -7791,7 +7791,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "libs.zip",
             "url": "https://github.com/rockbox-y1/rockbox/releases/download/16761617720/libs.zip",
-            "downloads": 197
+            "downloads": 198
           }
         ],
         "portable": []
@@ -7802,7 +7802,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "libs.zip",
           "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/16761617720/libs.zip",
           "size": 3996666,
-          "download_count": 197,
+          "download_count": 198,
           "content_type": "application/zip"
         },
         {
@@ -7825,7 +7825,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png",
       "icon_dark_url": "",
       "body": "## Voice Files for Rockbox-Y1 v0.2\r\n\r\nIncludes these languages:\r\n- Basque\r\n- Bulgarian\r\n- Czech\r\n- Dansk\r\n- Deutsch\r\n- Eesti\r\n- English\r\n- Espanol\r\n- Francais\r\n- Greek\r\n- Italiano\r\n- Latviesu\r\n- Magyar\r\n- Moldoveneste\r\n- Nederlands\r\n- Norsk\r\n- Polski\r\n- Portugues-Brasileiro\r\n- Romaneste\r\n- Russian\r\n- Slovak\r\n- Srpski\r\n- Svenska\r\n- Turkce\r\n- Ukrainian",
-      "downloads": 266,
+      "downloads": 267,
       "mirror_downloads": 0,
       "download_breakdown": {
         "tag": "016733367579",
@@ -7834,7 +7834,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "voices.zip",
             "url": "https://github.com/rockbox-y1/rockbox/releases/download/016733367579/voices.zip",
-            "downloads": 266
+            "downloads": 267
           }
         ],
         "portable": []
@@ -7845,7 +7845,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "voices.zip",
           "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/016733367579/voices.zip",
           "size": 76155485,
-          "download_count": 266,
+          "download_count": 267,
           "content_type": "application/zip"
         }
       ]
@@ -7920,7 +7920,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png",
       "icon_dark_url": "",
       "body": "# Rockbox Y2 V2.5\n\nV2.5 updates the Y2 dual-boot firmware to the official Innioasis **Stock 3.2FM**\nbaseline while retaining Rockbox and Stock boot routes.\n\n## What changed from V2\n\n- Stock mode is updated to version `3.2` from the 3.2FM firmware release.\n- Clean installs default to MacClassic-Dark with a black Rockbox title screen.\n- Boot presentation and route handoff were requalified to prevent persistent\n  upper-screen artifacts.\n- The Community Updater asset is now a complete 3.2FM-based full-ROM package,\n  compatible with the public updater's clean-install route.\n\n## Qualified V2.5 behavior\n\nThe five V2.5 firmware images have passed the full hands-on matrix on macOS and\nWindows:\n\n- Clean, responsive Rockbox root in about 28 seconds on normal cold boots.\n- Clean dark Rockbox title with no persistent upper artifacts.\n- Automatic screen timeout, centre wake, and power-button sleep/wake.\n- USB-storage mount, safe eject, clean return, and foreground retention.\n- Boot Settings switching between Rockbox and Stock.\n- Responsive Stock root reporting version `3.2` from Stock 3.2FM.\n- No microSD card required for installation or normal boot testing.\n\nThe exact public full-ROM archive passed clean Stock 3.2FM installation and the\ncomplete functional matrix on both macOS and Windows.\n\n## Exact public candidate\n\n| Asset | Bytes | SHA-256 |\n|---|---:|---|\n| `rom_y2.zip` | 361,644,736 | `bbdd139a9a52f90570ef04dec4aeb143a361a1d28a90f7be6d37d44c554bee9a` |\n\nThis archive contains the complete official Stock 3.2FM support set. UBOOT,\nBOOTIMG, RECOVERY, LOGO, and ANDROID are the exact V2.5 images already qualified\non both platforms. MBR, EBR1, EBR2, preloader, SEC_RO, cache, userdata, and the\nscatter remain byte-identical to the official 3.2FM baseline.\n\n## Important installation behavior\n\nV2.5 performs a clean full installation and erases internal user data. Back up\nfirst. On macOS, public Updater CE hands the install to the Innioasis Y2 Install\nTool. On Windows, Updater CE uses its full Y2 installation route. Follow every\nconnection prompt and wait for an explicit completion message.\n",
-      "downloads": 3489,
+      "downloads": 3490,
       "mirror_downloads": 113,
       "download_breakdown": {
         "tag": "v0.2.5-beta",
@@ -7929,7 +7929,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_y2.zip",
             "url": "https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/rom_y2.zip",
-            "downloads": 3414,
+            "downloads": 3415,
             "mirror_downloads": 38
           }
         ],
@@ -8024,7 +8024,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rockbox-y2-v2.5-release-square.png",
           "browser_download_url": "https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/rockbox-y2-v2.5-release-square.png",
           "size": 1585171,
-          "download_count": 1682,
+          "download_count": 1683,
           "content_type": "image/png"
         },
         {
@@ -8032,7 +8032,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_y2.zip",
           "browser_download_url": "https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/rom_y2.zip",
           "size": 361644736,
-          "download_count": 3376,
+          "download_count": 3377,
           "content_type": "application/zip"
         },
         {
@@ -33454,7 +33454,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://nugget-audio.github.io/y1/inupdater/icn.png",
       "icon_dark_url": "",
       "body": "_\ud83c\uddfa\ud83c\uddf8 EN_\r\n# [Welcome to Nugget/Rockbox (240p)!](https://nugget-audio.github.io/y1/) \r\nVer 2.2.2\r\n\r\n> \u26a0\ufe0f **Report issues at https://github.com/nugget-audio/nugget-y1/issues**\r\n\r\n**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.2.1...2.2.2\r\n\r\n1. Optimize UI lists \r\n\r\n## \u2b07\ufe0f Download software\r\n- [Rockbox](https://github.com/Nugget-Audio/rockbox/releases/tag/2.2)\r\n- [MyLunch](https://github.com/Nugget-Audio/mylunch/releases/tag/1.0)\r\n- [Pear](https://github.com/Nugget-Audio/pear/releases/tag/1.0)\r\n- MeUI: It is in this release.\r\n\r\n---\r\n\r\n_\ud83c\uddf0\ud83c\uddf7 KR_\r\n# [Nugget/Rockbox(240p)\uc5d0 \uc624\uc2e0 \uac83\uc744 \ud658\uc601\ud569\ub2c8\ub2e4!](https://nugget-audio.github.io/y1/)\r\nVer 2.2.2\r\n\r\n> \u26a0\ufe0f **\ubb38\uc81c \ubc0f \uc624\ub958 \uc2e0\uace0: https://github.com/nugget-audio/nugget-y1/issues**\r\n\r\n**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.2.1...2.2.2\r\n\r\n1. UI \ubaa9\ub85d \ucd5c\uc801\ud654\r\n\r\n## \u2b07\ufe0f \uc18c\ud504\ud2b8\uc6e8\uc5b4 \ub2e4\uc6b4\ub85c\ub4dc\r\n- [Rockbox](https://github.com/Nugget-Audio/rockbox/releases/tag/2.2)\r\n- [MyLunch](https://github.com/Nugget-Audio/mylunch/releases/tag/1.0)\r\n- [Pear](https://github.com/Nugget-Audio/pear/releases/tag/1.0)\r\n- MeUI: \ud574\ub2f9 \ub9b4\ub9ac\uc2a4\uc5d0 \ud3ec\ud568\ub418\uc5b4 \uc788\uc2b5\ub2c8\ub2e4.",
-      "downloads": 436,
+      "downloads": 437,
       "mirror_downloads": 13,
       "download_breakdown": {
         "tag": "2.2.2",
@@ -33487,7 +33487,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom.zip",
             "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/rom.zip",
-            "downloads": 353,
+            "downloads": 354,
             "mirror_downloads": 1
           }
         ],
@@ -33590,7 +33590,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom.zip",
           "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/rom.zip",
           "size": 6172639,
-          "download_count": 352,
+          "download_count": 353,
           "content_type": "application/x-zip-compressed"
         }
       ]
@@ -33915,8 +33915,8 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://nugget-audio.github.io/y1/inupdater/icn.png",
       "icon_dark_url": "",
       "body": "_\ud83c\uddfa\ud83c\uddf8 EN_\r\n### [Welcome to Nugget/Rockbox (240p)!](https://nugget-audio.github.io/y1/) \r\nVer 2.1.9.1\r\n\r\n> **Report issues at https://github.com/nugget-audio/nugget-y1/issues**\r\n\r\n**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.1.9...2.1.9.1\r\n\r\n1. Updated Git remotes and web installer URLs from norocoral to Nugget-Audio.\r\n2. Fixed Context Menu \u2192 Cover Flow not launching in Rockbox.\r\n3. Optimized Rockbox Cover Flow to run smoothly at 299 MHz.\r\n4. Fixed 1-second screen-off audio dropouts in Rockbox by restoring the playback tick interval from 5000 ms to 500 ms.\r\n5. Fixed permanent Rockbox freezes when switching tracks by moving module command/toast handling out of IRQ context into its own thread.\r\n6. Hardened Rockbox PCM DMA callback locking and matched MeUI's 4096-frame audio write chunk size.\r\n---\r\n\r\n_\ud83c\uddf0\ud83c\uddf7 KR_\r\n### [Nugget/Rockbox(240p)\uc5d0 \uc624\uc2e0 \uac83\uc744 \ud658\uc601\ud569\ub2c8\ub2e4!](https://nugget-audio.github.io/y1/)\r\nVer 2.1.9.1\r\n\r\n> **\ubb38\uc81c \ubc0f \uc624\ub958 \uc2e0\uace0: https://github.com/nugget-audio/nugget-y1/issues**\r\n\r\n**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.1.9...2.1.9.1\r\n\r\n1. Git \uc6d0\uaca9 \uc800\uc7a5\uc18c \ubc0f \uc6f9 \uc124\uce58 \ud504\ub85c\uadf8\ub7a8 URL\uc758 norocoral\uc744 Nugget-Audio\ub85c \ubcc0\uacbd\ud588\uc2b5\ub2c8\ub2e4.\r\n2. Rockbox\uc5d0\uc11c \ucee8\ud14d\uc2a4\ud2b8 \uba54\ub274 \u2192 Cover Flow\uac00 \uc2e4\ud589\ub418\uc9c0 \uc54a\ub358 \ubb38\uc81c\ub97c \uc218\uc815\ud588\uc2b5\ub2c8\ub2e4.\r\n3. Rockbox Cover Flow\uac00 299MHz\uc5d0\uc11c \uc6d0\ud65c\ud558\uac8c \uc2e4\ud589\ub418\ub3c4\ub85d \ucd5c\uc801\ud654\ud588\uc2b5\ub2c8\ub2e4.\r\n4. Rockbox\uc5d0\uc11c \ud654\uba74\uc774 \uaebc\uc9c4 \ud6c4 1\ucd08\ub9c8\ub2e4 \ubc1c\uc0dd\ud558\ub358 \uc624\ub514\uc624 \ub04a\uae40 \ud604\uc0c1\uc744 \uc218\uc815\ud588\uc2b5\ub2c8\ub2e4. \uc7ac\uc0dd \ud2f1 \uac04\uaca9\uc744 5000ms\uc5d0\uc11c 500ms\ub85c \ubcf5\uc6d0\ud588\uc2b5\ub2c8\ub2e4.\r\n5. \ud2b8\ub799 \uc804\ud658 \uc2dc Rockbox\uac00 \uc601\uad6c\uc801\uc73c\ub85c \uba48\ucd94\ub358 \ubb38\uc81c\ub97c \uc218\uc815\ud588\uc2b5\ub2c8\ub2e4. \ubaa8\ub4c8 \uba85\ub839 \ubc0f \ud1a0\uc2a4\ud2b8 \uba54\uc2dc\uc9c0 \ucc98\ub9ac\ub97c IRQ \ucee8\ud14d\uc2a4\ud2b8 \uc678\ubd80\ub85c \uc774\ub3d9\ud558\uace0 \ubcc4\ub3c4\uc758 \uc2a4\ub808\ub4dc\uc5d0\uc11c \ucc98\ub9ac\ud558\ub3c4\ub85d \ubcc0\uacbd\ud588\uc2b5\ub2c8\ub2e4.\r\n6. Rockbox PCM DMA \ucf5c\ubc31\uc758 \uc7a0\uae08 \ucc98\ub9ac\ub97c \uac15\ud654\ud558\uace0, MeUI\uc640 \ub3d9\uc77c\ud558\uac8c \uc624\ub514\uc624 \uc4f0\uae30 \uccad\ud06c \ud06c\uae30\ub97c 4096\ud504\ub808\uc784\uc73c\ub85c \ub9de\ucdc4\uc2b5\ub2c8\ub2e4.",
-      "downloads": 325,
-      "mirror_downloads": 13,
+      "downloads": 327,
+      "mirror_downloads": 14,
       "download_breakdown": {
         "tag": "2.1.9.1",
         "mirrors": "y1-community/nugget-y1-mirror",
@@ -33924,7 +33924,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "allsdcard.zip",
             "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9.1/allsdcard.zip",
-            "downloads": 117,
+            "downloads": 118,
             "mirror_downloads": 1
           },
           {
@@ -33999,7 +33999,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
             "name": "rom-macos.zip",
             "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.9.1/rom-macos.zip",
             "size": 115433787,
-            "downloads": 1
+            "downloads": 2
           }
         ]
       },
@@ -34009,7 +34009,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "allsdcard.zip",
           "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9.1/allsdcard.zip",
           "size": 230919546,
-          "download_count": 116,
+          "download_count": 117,
           "content_type": "application/x-zip-compressed"
         },
         {
@@ -35686,8 +35686,8 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://nugget-audio.github.io/y1/inupdater/icn.png",
       "icon_dark_url": "",
       "body": "**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.6.1...2.1.7\r\n\r\n1. Optimized Smooth Clickwheel\r\n2. Various battery improvements\r\n3. Tuning for faster USB MS\r\n4. Improvement for Bluetooth Battery Efficiency",
-      "downloads": 66,
-      "mirror_downloads": 21,
+      "downloads": 67,
+      "mirror_downloads": 22,
       "download_breakdown": {
         "tag": "2.1.7",
         "mirrors": "y1-community/nugget-y1-mirror",
@@ -35747,7 +35747,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
             "name": "rom-macos.zip",
             "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.1.7/rom-macos.zip",
             "size": 115524474,
-            "downloads": 2
+            "downloads": 3
           }
         ]
       },
@@ -36496,7 +36496,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://nugget-audio.github.io/y1/inupdater/icn.png",
       "icon_dark_url": "",
       "body": "**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1...2.1.1\r\n\r\nAdd debugging mode.\r\nAccess in Bootpicker menu -> Debug Info.\r\nYou may use it for attaching when creating issues.",
-      "downloads": 126,
+      "downloads": 127,
       "mirror_downloads": 0,
       "download_breakdown": {
         "tag": "2.1.1",
@@ -36505,7 +36505,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "liby1-sdk.zip",
             "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.1/liby1-sdk.zip",
-            "downloads": 126
+            "downloads": 127
           }
         ],
         "portable": []
@@ -36524,7 +36524,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "liby1-sdk.zip",
           "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.1/liby1-sdk.zip",
           "size": 99696,
-          "download_count": 126,
+          "download_count": 127,
           "content_type": "application/x-zip-compressed"
         },
         {
@@ -36547,7 +36547,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://nugget-audio.github.io/y1/inupdater/icn.png",
       "icon_dark_url": "",
       "body": "- iPod sync support\r\n- Battery improvement \r\n- Bluetooth improvement\r\n- USB 2.0 high speed fixes\r\n\r\n**Full Changelog**: https://github.com/norocoral/nugget-y1/commits/2.1",
-      "downloads": 124,
+      "downloads": 125,
       "mirror_downloads": 0,
       "download_breakdown": {
         "tag": "2.1",
@@ -36556,7 +36556,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "liby1-sdk.zip",
             "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1/liby1-sdk.zip",
-            "downloads": 124
+            "downloads": 125
           }
         ],
         "portable": []
@@ -36575,7 +36575,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "liby1-sdk.zip",
           "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1/liby1-sdk.zip",
           "size": 99696,
-          "download_count": 124,
+          "download_count": 125,
           "content_type": "application/x-zip-compressed"
         },
         {
@@ -37072,10 +37072,192 @@ window.INNIOASIS_HARDCODED_RELEASES = {
         }
       ]
     }
+  ],
+  "Bretteroo/SonoraPocket": [
+    {
+      "id": 495214870,
+      "tag_name": "v0.0.4",
+      "name": "Sonora Pocket 0.0.4",
+      "published_at": "2026-12-23T20:52:05Z",
+      "prerelease": false,
+      "html_url": "https://github.com/Bretteroo/SonoraPocket/releases/tag/v0.0.4",
+      "icon_url": "https://sonoracontroller.com/pocket/img/pocket-icon.png",
+      "icon_dark_url": "",
+      "body": "Sonora Pocket 0.0.4 improves the onboarding process for fresh flashes, adds two new branded styles, and can save battery with a lower frame rate option.\n\n## What's new\n\n* After installing, the player says what's left to do: copy one file to it so that Wi-Fi works. It follows the file as it's copied and installed, and then offers your networks.\n* Two new dark styles: Afterglow, which stands still, and Running Neon, which moves. Running Neon is the new default style for fresh installs.\n* Power Settings now has a Frame Rate cap selector.  (It wasn't capped before)  60fps is buttery smooth everywhere. 30 fps saves battery, but you'll lose out on the smoothness.\n* The wheel now clicks only when it moves something, so it's silent at the end of a list.\n* The first click after a rest is no longer missing or too loud. (The internal amp took too long to start up.)\n* The light on a list's edge now stays in place as pages slide.  Missed this earlier.\n* \"Connecting...\" and the other startup messages are larger, and \"No known Wi-Fi network was found\" is gone.  The first boot and \"I don't see wifi that I recognize\" experience is now much less scary.\n* The \"Old Player Files\" folder is removed from the player's storage. Y2Linux moves the original player's files there when it's first installed. Docs already tell users we're wiping everything, so now we actually do.\n\n## Files\n\n### Innioasis Y2\n\n- `sonora-pocket-y2-0.0.4.zip` is for installing on a player for the first time, or for upgrading one from a computer. It puts Y2Linux 1.0 Beta 9.3.71 on the player with Sonora Pocket. To install, follow [devices/y2/INSTALL.md](https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md). To upgrade, follow its [Updating from a computer](https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md#updating-from-a-computer) section, which keeps your settings.\n- `sonora-pocket-y2-update-0.0.4.zip` is the update players install by themselves. You don't need to download it.\n\nA player that updates by itself keeps the Y2Linux it was first installed with.\n\nSonora Pocket is free software under AGPL-3.0-only. It is not affiliated with Sonos, Inc. or Innioasis.\n",
+      "downloads": 14,
+      "mirror_downloads": 0,
+      "download_breakdown": {
+        "tag": "v0.0.4",
+        "mirrors": "",
+        "firmware": [
+          {
+            "name": "sonora-pocket-y2-0.0.4.zip",
+            "url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.4/sonora-pocket-y2-0.0.4.zip",
+            "downloads": 2
+          },
+          {
+            "name": "sonora-pocket-y2-update-0.0.4.zip",
+            "url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.4/sonora-pocket-y2-update-0.0.4.zip",
+            "downloads": 12
+          }
+        ],
+        "portable": []
+      },
+      "assets": [
+        {
+          "id": 930387904,
+          "name": "sonora-pocket-y2-0.0.4.zip",
+          "browser_download_url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.4/sonora-pocket-y2-0.0.4.zip",
+          "size": 138407879,
+          "download_count": 2,
+          "content_type": "application/zip"
+        },
+        {
+          "id": 930387905,
+          "name": "sonora-pocket-y2-update-0.0.4.zip",
+          "browser_download_url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.4/sonora-pocket-y2-update-0.0.4.zip",
+          "size": 64554491,
+          "download_count": 12,
+          "content_type": "application/zip"
+        }
+      ]
+    },
+    {
+      "id": 493930846,
+      "tag_name": "v0.0.3",
+      "name": "Sonora Pocket 0.0.3",
+      "published_at": "2026-12-23T02:58:28Z",
+      "prerelease": false,
+      "html_url": "https://github.com/Bretteroo/SonoraPocket/releases/tag/v0.0.3",
+      "icon_url": "https://sonoracontroller.com/pocket/img/pocket-icon.png",
+      "icon_dark_url": "",
+      "body": "Sonora Pocket's first public release.\n\n## What's new\n\n- When an update is available, What's new? lists its changes before you choose whether to install it.\n- An update that fails to run now goes back to the version before by itself. It could stop at \"Couldn't Start\" instead.\n- The player uses less battery with the screen off: a moving style no longer keeps drawing in the dark.\n- Power Settings has separate times for when the player is plugged in and when it isn't. New settings put the player to sleep and choose how long Now Playing stays on the screen.\n- The player joins its Wi-Fi network again by itself after losing it.\n- Turning from page to page no longer flashes the screen.\n- The words at the left of a list are larger.\n- A song's thumbs and stars are drawn in the style's own colors.\n- Alarms and sources of S1 and S2 systems are listed together.\n- Hold Play/Pause for three seconds to mute every room.\n- Info & Options says more about a song, and shows its format on This device.\n- Check for Updates works when you choose it, and says so when it can't reach the server.\n- Every page in Settings says at the left what it is for, and Output is now called Sound Output.\n- Controller Sounds has a volume, for the ticks of the wheel and the buttons.\n\n## Files\n\n### Innioasis Y2\n\n- `sonora-pocket-y2-0.0.3.zip` is for installing on a player for the first time, or for upgrading one from a computer. It puts Y2Linux 1.0 Beta 9.3.71 on the player with Sonora Pocket. To install, follow [devices/y2/INSTALL.md](https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md).\n- `sonora-pocket-y2-update-0.0.3.zip` is the update players install by themselves. You don't need to download it.\n\nA player that updates itself OTA retains the Y2Linux version it was first installed with.\n\nSonora Pocket is free software under AGPL-3.0-only. It is not affiliated with Sonos, Inc. or Innioasis.\n\n",
+      "downloads": 18,
+      "mirror_downloads": 0,
+      "download_breakdown": {
+        "tag": "v0.0.3",
+        "mirrors": "",
+        "firmware": [
+          {
+            "name": "sonora-pocket-y2-0.0.3.zip",
+            "url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.3/sonora-pocket-y2-0.0.3.zip",
+            "downloads": 8
+          },
+          {
+            "name": "sonora-pocket-y2-update-0.0.3.zip",
+            "url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.3/sonora-pocket-y2-update-0.0.3.zip",
+            "downloads": 10
+          }
+        ],
+        "portable": []
+      },
+      "assets": [
+        {
+          "id": 925373921,
+          "name": "sonora-pocket-y2-0.0.3.zip",
+          "browser_download_url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.3/sonora-pocket-y2-0.0.3.zip",
+          "size": 138262271,
+          "download_count": 8,
+          "content_type": "application/zip"
+        },
+        {
+          "id": 925373907,
+          "name": "sonora-pocket-y2-update-0.0.3.zip",
+          "browser_download_url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.3/sonora-pocket-y2-update-0.0.3.zip",
+          "size": 64409340,
+          "download_count": 10,
+          "content_type": "application/zip"
+        }
+      ]
+    },
+    {
+      "id": 493892231,
+      "tag_name": "v0.0.2",
+      "name": "Sonora Pocket 0.0.2",
+      "published_at": "2026-12-23T02:12:14Z",
+      "prerelease": false,
+      "html_url": "https://github.com/Bretteroo/SonoraPocket/releases/tag/v0.0.2",
+      "icon_url": "https://sonoracontroller.com/pocket/img/pocket-icon.png",
+      "icon_dark_url": "",
+      "body": "Sonora Pocket 0.0.2 for handheld music players.\n\n## What's new\n\n- A song on an album or playlist page has Play from Here in its menu. It plays the whole album or playlist starting at that song, and asks first if you've edited the queue.\n- Signing in to a music service shows a QR code to scan with your phone in place of a long address.\n- FM radio: tune the band by hand, and FM has a cover of its own.\n- The rooms of every system are listed by name on one ring.\n- A service opens on its home page, with its shelves, as CR300 does.\n- Radio by TuneIn is listed on an S1 system that has nothing saved from it.\n- Lyrics turn to each line as it's sung, and a light runs along the song's progress under a style in motion.\n- The player buzzes when a charger is plugged in.\n- An update makes room for itself by removing the version it replaces.\n- Now Playing no longer repeats the station's name under the song.\n- This device has no TV row, and keeps the FM cover after a restart.\n\n## Files\n\n### Innioasis Y2\n\n- `sonora-pocket-y2-0.0.2.zip` is for installing on a player for the first time, or for upgrading one from a computer. It puts Y2Linux 1.0 Beta 9.3.71 on the player with Sonora Pocket. To install, follow [devices/y2/INSTALL.md](https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md). To upgrade, follow its [Updating from a computer](https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md#updating-from-a-computer) section, which keeps your settings.\n- `sonora-pocket-y2-update-0.0.2.zip` is the update players install by themselves. You don't need to download it.\n\nThe package is about 60 MB smaller than 0.0.1's, because the update is now its own file. A player running 0.0.1 looks for its update inside the package, so it won't find this release on its own: install the package once.\n\nSonora Pocket updates only itself: a player that updates over the air keeps the Y2Linux it was first installed with. A newer Y2Linux comes only in a new first-install package, because a system update on its own puts Reborn back in front.\n\nSonora Pocket is free software under AGPL-3.0-only. It is not affiliated with Sonos, Inc. or Innioasis.\n\n\n\n",
+      "downloads": 6,
+      "mirror_downloads": 0,
+      "download_breakdown": {
+        "tag": "v0.0.2",
+        "mirrors": "",
+        "firmware": [
+          {
+            "name": "sonora-pocket-y2-0.0.2.zip",
+            "url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.2/sonora-pocket-y2-0.0.2.zip",
+            "downloads": 2
+          },
+          {
+            "name": "sonora-pocket-y2-update-0.0.2.zip",
+            "url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.2/sonora-pocket-y2-update-0.0.2.zip",
+            "downloads": 4
+          }
+        ],
+        "portable": []
+      },
+      "assets": [
+        {
+          "id": 925196130,
+          "name": "sonora-pocket-y2-0.0.2.zip",
+          "browser_download_url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.2/sonora-pocket-y2-0.0.2.zip",
+          "size": 137591431,
+          "download_count": 2,
+          "content_type": "application/zip"
+        },
+        {
+          "id": 925196128,
+          "name": "sonora-pocket-y2-update-0.0.2.zip",
+          "browser_download_url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.2/sonora-pocket-y2-update-0.0.2.zip",
+          "size": 63746940,
+          "download_count": 4,
+          "content_type": "application/zip"
+        }
+      ]
+    },
+    {
+      "id": 493891045,
+      "tag_name": "v0.0.1",
+      "name": "Sonora Pocket 0.0.1",
+      "published_at": "2026-12-23T02:10:56Z",
+      "prerelease": false,
+      "html_url": "https://github.com/Bretteroo/SonoraPocket/releases/tag/v0.0.1",
+      "icon_url": "https://sonoracontroller.com/pocket/img/pocket-icon.png",
+      "icon_dark_url": "",
+      "body": "The first release of Sonora Pocket, a controller for Sonos devices that runs on the Innioasis Y2 itself.\n\n`Sonora-Pocket-Y2-0.0.1.zip` is the whole release, built on Y2Linux 1.0 Beta 9.3.70.\n\n- To install on a stock player, follow [devices/y2/INSTALL.md](https://github.com/Bretteroo/SonoraPocket/blob/v0.0.1/devices/y2/INSTALL.md). It starts with a backup of your player.\n- A player that already runs Sonora Pocket needs nothing from here: it looks for a newer version once a week and offers it on the screen, and Settings, Online Updates looks at once. It reads its update out of the same file and downloads only the part it installs.\n- After a Y2Linux system update the player starts Reborn again. `RESTORE.txt` in the package says how to put Sonora Pocket back in front without erasing anything.\n\nSonora Pocket is free software under AGPL-3.0-only. It is not affiliated with Sonos, Inc. or Innioasis.\n\n\n",
+      "downloads": 2,
+      "mirror_downloads": 0,
+      "download_breakdown": {
+        "tag": "v0.0.1",
+        "mirrors": "",
+        "firmware": [
+          {
+            "name": "Sonora-Pocket-Y2-0.0.1.zip",
+            "url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.1/Sonora-Pocket-Y2-0.0.1.zip",
+            "downloads": 2
+          }
+        ],
+        "portable": []
+      },
+      "assets": [
+        {
+          "id": 925190552,
+          "name": "Sonora-Pocket-Y2-0.0.1.zip",
+          "browser_download_url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.1/Sonora-Pocket-Y2-0.0.1.zip",
+          "size": 200953868,
+          "download_count": 2,
+          "content_type": "application/zip"
+        }
+      ]
+    }
   ]
 };
 
 window.INNIOASIS_RELEASE_ICONS = {
+  "bretteroo/sonorapocket": "https://sonoracontroller.com/pocket/img/pocket-icon.png",
   "classyplayer/classy": "https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png",
   "jarvissax/rondo": "https://innioasis.app/assets/rondo_icon.jpg",
   "leska1337/better-y": "https://github.com/Leska1337/better-Y/raw/main/screenshots/plus_logo.png",
@@ -37099,6 +37281,13 @@ window.INNIOASIS_RELEASE_ICONS = {
 };
 
 window.INNIOASIS_REPO_STATS = {
+  "bretteroo/sonorapocket": {
+    "downloads": 40,
+    "forks": 0,
+    "release_count": 4,
+    "stars": 0,
+    "updated_at": "2026-12-23T02:56:17Z"
+  },
   "classyplayer/classy": {
     "downloads": 5246,
     "forks": 10,
@@ -37142,14 +37331,14 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-15T07:13:47Z"
   },
   "nugget-audio/nugget-y1": {
-    "downloads": 3753,
+    "downloads": 3757,
     "forks": 1,
     "release_count": 32,
     "stars": 13,
     "updated_at": "2026-12-23T19:00:55Z"
   },
   "rockbox-y1/rockbox": {
-    "downloads": 1875,
+    "downloads": 1880,
     "forks": 25,
     "release_count": 27,
     "stars": 88,
@@ -37170,7 +37359,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-12-23T10:50:08Z"
   },
   "schulzcode/y2linux": {
-    "downloads": 35108,
+    "downloads": 35123,
     "forks": 18,
     "release_count": 10,
     "stars": 86,
@@ -37184,7 +37373,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-12-23T18:05:14Z"
   },
   "spycemagic/y2-rockbox": {
-    "downloads": 8208,
+    "downloads": 8210,
     "forks": 3,
     "release_count": 3,
     "stars": 16,
@@ -37240,7 +37429,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-12T16:20:12Z"
   },
   "y1-community/g5-stock-rom": {
-    "downloads": 337,
+    "downloads": 338,
     "forks": 0,
     "release_count": 1,
     "stars": 0,
@@ -37261,7 +37450,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-12T15:54:16Z"
   },
   "y1-community/innioasis-updater": {
-    "downloads": 78869,
+    "downloads": 78874,
     "forks": 16,
     "release_count": 75,
     "stars": 56,
@@ -37282,7 +37471,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-14T04:57:21Z"
   },
   "y1-community/nugget-y1-mirror": {
-    "downloads": 356,
+    "downloads": 358,
     "forks": 0,
     "release_count": 29,
     "stars": 0,
@@ -37351,6 +37540,13 @@ window.INNIOASIS_REPO_STATS = {
     "stars": 0,
     "updated_at": "2026-11-12T14:01:41Z"
   },
+  "y1-community/sonorapocket-mirror": {
+    "downloads": 0,
+    "forks": 0,
+    "release_count": 0,
+    "stars": 0,
+    "updated_at": ""
+  },
   "y1-community/sr1-stock-rom": {
     "downloads": 43,
     "forks": 0,
@@ -37394,7 +37590,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-12T13:41:34Z"
   },
   "y1-community/y1-stock-rom": {
-    "downloads": 125016,
+    "downloads": 125041,
     "forks": 0,
     "release_count": 11,
     "stars": 9,

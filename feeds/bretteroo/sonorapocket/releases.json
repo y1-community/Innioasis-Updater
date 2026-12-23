@@ -1,0 +1,210 @@
+[
+  {
+    "id": 495214870,
+    "tag_name": "v0.0.4",
+    "name": "Sonora Pocket 0.0.4",
+    "body": "Sonora Pocket 0.0.4 improves the onboarding process for fresh flashes, adds two new branded styles, and can save battery with a lower frame rate option.\n\n## What's new\n\n* After installing, the player says what's left to do: copy one file to it so that Wi-Fi works. It follows the file as it's copied and installed, and then offers your networks.\n* Two new dark styles: Afterglow, which stands still, and Running Neon, which moves. Running Neon is the new default style for fresh installs.\n* Power Settings now has a Frame Rate cap selector.  (It wasn't capped before)  60fps is buttery smooth everywhere. 30 fps saves battery, but you'll lose out on the smoothness.\n* The wheel now clicks only when it moves something, so it's silent at the end of a list.\n* The first click after a rest is no longer missing or too loud. (The internal amp took too long to start up.)\n* The light on a list's edge now stays in place as pages slide.  Missed this earlier.\n* \"Connecting...\" and the other startup messages are larger, and \"No known Wi-Fi network was found\" is gone.  The first boot and \"I don't see wifi that I recognize\" experience is now much less scary.\n* The \"Old Player Files\" folder is removed from the player's storage. Y2Linux moves the original player's files there when it's first installed. Docs already tell users we're wiping everything, so now we actually do.\n\n## Files\n\n### Innioasis Y2\n\n- `sonora-pocket-y2-0.0.4.zip` is for installing on a player for the first time, or for upgrading one from a computer. It puts Y2Linux 1.0 Beta 9.3.71 on the player with Sonora Pocket. To install, follow [devices/y2/INSTALL.md](https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md). To upgrade, follow its [Updating from a computer](https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md#updating-from-a-computer) section, which keeps your settings.\n- `sonora-pocket-y2-update-0.0.4.zip` is the update players install by themselves. You don't need to download it.\n\nA player that updates by itself keeps the Y2Linux it was first installed with.\n\nSonora Pocket is free software under AGPL-3.0-only. It is not affiliated with Sonos, Inc. or Innioasis.\n",
+    "draft": false,
+    "prerelease": false,
+    "created_at": "2026-12-23T20:50:39Z",
+    "published_at": "2026-12-23T20:52:05Z",
+    "html_url": "https://github.com/Bretteroo/SonoraPocket/releases/tag/v0.0.4",
+    "icon_url": "https://sonoracontroller.com/pocket/img/pocket-icon.png",
+    "icon_dark_url": "",
+    "assets": [
+      {
+        "id": 930387904,
+        "name": "sonora-pocket-y2-0.0.4.zip",
+        "browser_download_url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.4/sonora-pocket-y2-0.0.4.zip",
+        "size": 138407879,
+        "download_count": 2,
+        "content_type": "application/zip",
+        "created_at": "2026-12-23T20:50:43Z",
+        "updated_at": "2026-12-23T20:51:59Z",
+        "url": "https://api.github.com/repos/Bretteroo/SonoraPocket/releases/assets/930387904"
+      },
+      {
+        "id": 930387905,
+        "name": "sonora-pocket-y2-update-0.0.4.zip",
+        "browser_download_url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.4/sonora-pocket-y2-update-0.0.4.zip",
+        "size": 64554491,
+        "download_count": 12,
+        "content_type": "application/zip",
+        "created_at": "2026-12-23T20:50:43Z",
+        "updated_at": "2026-12-23T20:51:32Z",
+        "url": "https://api.github.com/repos/Bretteroo/SonoraPocket/releases/assets/930387905"
+      }
+    ],
+    "mirror_downloads": 0,
+    "downloads": 14,
+    "download_breakdown": {
+      "tag": "v0.0.4",
+      "mirrors": "",
+      "firmware": [
+        {
+          "name": "sonora-pocket-y2-0.0.4.zip",
+          "url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.4/sonora-pocket-y2-0.0.4.zip",
+          "downloads": 2
+        },
+        {
+          "name": "sonora-pocket-y2-update-0.0.4.zip",
+          "url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.4/sonora-pocket-y2-update-0.0.4.zip",
+          "downloads": 12
+        }
+      ],
+      "portable": []
+    }
+  },
+  {
+    "id": 493930846,
+    "tag_name": "v0.0.3",
+    "name": "Sonora Pocket 0.0.3",
+    "body": "Sonora Pocket's first public release.\n\n## What's new\n\n- When an update is available, What's new? lists its changes before you choose whether to install it.\n- An update that fails to run now goes back to the version before by itself. It could stop at \"Couldn't Start\" instead.\n- The player uses less battery with the screen off: a moving style no longer keeps drawing in the dark.\n- Power Settings has separate times for when the player is plugged in and when it isn't. New settings put the player to sleep and choose how long Now Playing stays on the screen.\n- The player joins its Wi-Fi network again by itself after losing it.\n- Turning from page to page no longer flashes the screen.\n- The words at the left of a list are larger.\n- A song's thumbs and stars are drawn in the style's own colors.\n- Alarms and sources of S1 and S2 systems are listed together.\n- Hold Play/Pause for three seconds to mute every room.\n- Info & Options says more about a song, and shows its format on This device.\n- Check for Updates works when you choose it, and says so when it can't reach the server.\n- Every page in Settings says at the left what it is for, and Output is now called Sound Output.\n- Controller Sounds has a volume, for the ticks of the wheel and the buttons.\n\n## Files\n\n### Innioasis Y2\n\n- `sonora-pocket-y2-0.0.3.zip` is for installing on a player for the first time, or for upgrading one from a computer. It puts Y2Linux 1.0 Beta 9.3.71 on the player with Sonora Pocket. To install, follow [devices/y2/INSTALL.md](https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md).\n- `sonora-pocket-y2-update-0.0.3.zip` is the update players install by themselves. You don't need to download it.\n\nA player that updates itself OTA retains the Y2Linux version it was first installed with.\n\nSonora Pocket is free software under AGPL-3.0-only. It is not affiliated with Sonos, Inc. or Innioasis.\n\n",
+    "draft": false,
+    "prerelease": false,
+    "created_at": "2026-12-23T02:54:22Z",
+    "published_at": "2026-12-23T02:58:28Z",
+    "html_url": "https://github.com/Bretteroo/SonoraPocket/releases/tag/v0.0.3",
+    "icon_url": "https://sonoracontroller.com/pocket/img/pocket-icon.png",
+    "icon_dark_url": "",
+    "assets": [
+      {
+        "id": 925373921,
+        "name": "sonora-pocket-y2-0.0.3.zip",
+        "browser_download_url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.3/sonora-pocket-y2-0.0.3.zip",
+        "size": 138262271,
+        "download_count": 8,
+        "content_type": "application/zip",
+        "created_at": "2026-12-23T02:54:26Z",
+        "updated_at": "2026-12-23T02:55:43Z",
+        "url": "https://api.github.com/repos/Bretteroo/SonoraPocket/releases/assets/925373921"
+      },
+      {
+        "id": 925373907,
+        "name": "sonora-pocket-y2-update-0.0.3.zip",
+        "browser_download_url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.3/sonora-pocket-y2-update-0.0.3.zip",
+        "size": 64409340,
+        "download_count": 10,
+        "content_type": "application/zip",
+        "created_at": "2026-12-23T02:54:26Z",
+        "updated_at": "2026-12-23T02:55:13Z",
+        "url": "https://api.github.com/repos/Bretteroo/SonoraPocket/releases/assets/925373907"
+      }
+    ],
+    "mirror_downloads": 0,
+    "downloads": 18,
+    "download_breakdown": {
+      "tag": "v0.0.3",
+      "mirrors": "",
+      "firmware": [
+        {
+          "name": "sonora-pocket-y2-0.0.3.zip",
+          "url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.3/sonora-pocket-y2-0.0.3.zip",
+          "downloads": 8
+        },
+        {
+          "name": "sonora-pocket-y2-update-0.0.3.zip",
+          "url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.3/sonora-pocket-y2-update-0.0.3.zip",
+          "downloads": 10
+        }
+      ],
+      "portable": []
+    }
+  },
+  {
+    "id": 493892231,
+    "tag_name": "v0.0.2",
+    "name": "Sonora Pocket 0.0.2",
+    "body": "Sonora Pocket 0.0.2 for handheld music players.\n\n## What's new\n\n- A song on an album or playlist page has Play from Here in its menu. It plays the whole album or playlist starting at that song, and asks first if you've edited the queue.\n- Signing in to a music service shows a QR code to scan with your phone in place of a long address.\n- FM radio: tune the band by hand, and FM has a cover of its own.\n- The rooms of every system are listed by name on one ring.\n- A service opens on its home page, with its shelves, as CR300 does.\n- Radio by TuneIn is listed on an S1 system that has nothing saved from it.\n- Lyrics turn to each line as it's sung, and a light runs along the song's progress under a style in motion.\n- The player buzzes when a charger is plugged in.\n- An update makes room for itself by removing the version it replaces.\n- Now Playing no longer repeats the station's name under the song.\n- This device has no TV row, and keeps the FM cover after a restart.\n\n## Files\n\n### Innioasis Y2\n\n- `sonora-pocket-y2-0.0.2.zip` is for installing on a player for the first time, or for upgrading one from a computer. It puts Y2Linux 1.0 Beta 9.3.71 on the player with Sonora Pocket. To install, follow [devices/y2/INSTALL.md](https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md). To upgrade, follow its [Updating from a computer](https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md#updating-from-a-computer) section, which keeps your settings.\n- `sonora-pocket-y2-update-0.0.2.zip` is the update players install by themselves. You don't need to download it.\n\nThe package is about 60 MB smaller than 0.0.1's, because the update is now its own file. A player running 0.0.1 looks for its update inside the package, so it won't find this release on its own: install the package once.\n\nSonora Pocket updates only itself: a player that updates over the air keeps the Y2Linux it was first installed with. A newer Y2Linux comes only in a new first-install package, because a system update on its own puts Reborn back in front.\n\nSonora Pocket is free software under AGPL-3.0-only. It is not affiliated with Sonos, Inc. or Innioasis.\n\n\n\n",
+    "draft": false,
+    "prerelease": false,
+    "created_at": "2026-12-20T03:50:30Z",
+    "published_at": "2026-12-23T02:12:14Z",
+    "html_url": "https://github.com/Bretteroo/SonoraPocket/releases/tag/v0.0.2",
+    "icon_url": "https://sonoracontroller.com/pocket/img/pocket-icon.png",
+    "icon_dark_url": "",
+    "assets": [
+      {
+        "id": 925196130,
+        "name": "sonora-pocket-y2-0.0.2.zip",
+        "browser_download_url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.2/sonora-pocket-y2-0.0.2.zip",
+        "size": 137591431,
+        "download_count": 2,
+        "content_type": "application/zip",
+        "created_at": "2026-12-23T02:10:58Z",
+        "updated_at": "2026-12-23T02:12:13Z",
+        "url": "https://api.github.com/repos/Bretteroo/SonoraPocket/releases/assets/925196130"
+      },
+      {
+        "id": 925196128,
+        "name": "sonora-pocket-y2-update-0.0.2.zip",
+        "browser_download_url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.2/sonora-pocket-y2-update-0.0.2.zip",
+        "size": 63746940,
+        "download_count": 4,
+        "content_type": "application/zip",
+        "created_at": "2026-12-23T02:10:58Z",
+        "updated_at": "2026-12-23T02:11:45Z",
+        "url": "https://api.github.com/repos/Bretteroo/SonoraPocket/releases/assets/925196128"
+      }
+    ],
+    "mirror_downloads": 0,
+    "downloads": 6,
+    "download_breakdown": {
+      "tag": "v0.0.2",
+      "mirrors": "",
+      "firmware": [
+        {
+          "name": "sonora-pocket-y2-0.0.2.zip",
+          "url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.2/sonora-pocket-y2-0.0.2.zip",
+          "downloads": 2
+        },
+        {
+          "name": "sonora-pocket-y2-update-0.0.2.zip",
+          "url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.2/sonora-pocket-y2-update-0.0.2.zip",
+          "downloads": 4
+        }
+      ],
+      "portable": []
+    }
+  },
+  {
+    "id": 493891045,
+    "tag_name": "v0.0.1",
+    "name": "Sonora Pocket 0.0.1",
+    "body": "The first release of Sonora Pocket, a controller for Sonos devices that runs on the Innioasis Y2 itself.\n\n`Sonora-Pocket-Y2-0.0.1.zip` is the whole release, built on Y2Linux 1.0 Beta 9.3.70.\n\n- To install on a stock player, follow [devices/y2/INSTALL.md](https://github.com/Bretteroo/SonoraPocket/blob/v0.0.1/devices/y2/INSTALL.md). It starts with a backup of your player.\n- A player that already runs Sonora Pocket needs nothing from here: it looks for a newer version once a week and offers it on the screen, and Settings, Online Updates looks at once. It reads its update out of the same file and downloads only the part it installs.\n- After a Y2Linux system update the player starts Reborn again. `RESTORE.txt` in the package says how to put Sonora Pocket back in front without erasing anything.\n\nSonora Pocket is free software under AGPL-3.0-only. It is not affiliated with Sonos, Inc. or Innioasis.\n\n\n",
+    "draft": false,
+    "prerelease": false,
+    "created_at": "2026-12-18T18:13:05Z",
+    "published_at": "2026-12-23T02:10:56Z",
+    "html_url": "https://github.com/Bretteroo/SonoraPocket/releases/tag/v0.0.1",
+    "icon_url": "https://sonoracontroller.com/pocket/img/pocket-icon.png",
+    "icon_dark_url": "",
+    "assets": [
+      {
+        "id": 925190552,
+        "name": "Sonora-Pocket-Y2-0.0.1.zip",
+        "browser_download_url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.1/Sonora-Pocket-Y2-0.0.1.zip",
+        "size": 200953868,
+        "download_count": 2,
+        "content_type": "application/zip",
+        "created_at": "2026-12-23T02:09:39Z",
+        "updated_at": "2026-12-23T02:10:56Z",
+        "url": "https://api.github.com/repos/Bretteroo/SonoraPocket/releases/assets/925190552"
+      }
+    ],
+    "mirror_downloads": 0,
+    "downloads": 2,
+    "download_breakdown": {
+      "tag": "v0.0.1",
+      "mirrors": "",
+      "firmware": [
+        {
+          "name": "Sonora-Pocket-Y2-0.0.1.zip",
+          "url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.1/Sonora-Pocket-Y2-0.0.1.zip",
+          "downloads": 2
+        }
+      ],
+      "portable": []
+    }
+  }
+]

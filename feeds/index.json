@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T20:11:45Z",
+  "generated_at": "2026-12-23T23:19:52Z",
   "manifest_url": "https://innioasis.app/slidia_manifest.xml",
   "firmware_list_url": "https://innioasis.app/firmware-list.html",
   "feeds": {
@@ -308,6 +308,18 @@
       "releases_atom": "https://innioasis.app/feeds/y1-community/y1-linux-rom-mirror/releases.atom",
       "repo_json": "https://innioasis.app/feeds/y1-community/y1-linux-rom-mirror/repo.json"
     },
+    "Bretteroo/SonoraPocket": {
+      "repo": "Bretteroo/SonoraPocket",
+      "releases_json": "https://innioasis.app/feeds/bretteroo/sonorapocket/releases.json",
+      "releases_atom": "https://innioasis.app/feeds/bretteroo/sonorapocket/releases.atom",
+      "repo_json": "https://innioasis.app/feeds/bretteroo/sonorapocket/repo.json"
+    },
+    "y1-community/SonoraPocket-mirror": {
+      "repo": "y1-community/SonoraPocket-mirror",
+      "releases_json": "https://innioasis.app/feeds/y1-community/sonorapocket-mirror/releases.json",
+      "releases_atom": "https://innioasis.app/feeds/y1-community/sonorapocket-mirror/releases.atom",
+      "repo_json": "https://innioasis.app/feeds/y1-community/sonorapocket-mirror/repo.json"
+    },
     "y1-community/updater-ce-neo": {
       "repo": "y1-community/updater-ce-neo",
       "releases_json": "https://innioasis.app/feeds/y1-community/updater-ce-neo/releases.json",
@@ -377,6 +389,10 @@
     "y1-community/solar-mirror": {
       "source_repo": "thesolarproject/solar",
       "updated_at": "2026-12-01T11:52:30Z"
+    },
+    "y1-community/SonoraPocket-mirror": {
+      "source_repo": "bretteroo/sonorapocket",
+      "updated_at": "2026-12-23T23:19:52Z"
     },
     "y1-community/y1-ata-rom-mirror": {
       "source_repo": "y1-community/y1-ata-rom",
