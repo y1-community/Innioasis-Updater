@@ -1,1 +1,160 @@
-[]
+[
+  {
+    "id": 493666735,
+    "tag_name": "0.5.5",
+    "name": "Portable Flashing Package: RepriseOS 0.5.5 in vPod - Development Build",
+    "body": "<p align=\"center\">\n  <a href=\"https://innioasis.app/guide.html?repo=ryan-specter%2Fy2linux-vpod&amp;tag=0.5.5#download-updater\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-vpod-mirror/main/.mirror-assets/release-button-updater.svg\" width=\"400\" alt=\"Get it on Updater CE - with guided install\"></a>\n</p>\n\n### Downloads\n\n**Y2 \u00b7 Stock**\n\n<p align=\"center\">\n  <a href=\"https://innioasis.app/firmware.html?repo=ryan-specter%2Fy2linux-vpod&amp;tag=0.5.5&amp;asset=rom_y2.zip&amp;platform=windows&amp;mirror=y1-community%2Fy2linux-vpod-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-vpod-mirror/main/.mirror-assets/release-button-windows.svg\" width=\"400\" alt=\"Download .zip for Windows for Y2 \u00b7 Stock - x86-64 \u00b7 portable package\"></a>\n  <a href=\"https://innioasis.app/firmware.html?repo=ryan-specter%2Fy2linux-vpod&amp;tag=0.5.5&amp;asset=rom_y2.zip&amp;platform=windows-legacy&amp;mirror=y1-community%2Fy2linux-vpod-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-vpod-mirror/main/.mirror-assets/release-button-windows-legacy.svg\" width=\"400\" alt=\"Download .zip for Windows 7 for Y2 \u00b7 Stock - XP/7/8.1 \u00b7 SP Flash Tool guide\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://innioasis.app/firmware.html?repo=ryan-specter%2Fy2linux-vpod&amp;tag=0.5.5&amp;asset=rom_y2.zip&amp;platform=linux&amp;mirror=y1-community%2Fy2linux-vpod-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-vpod-mirror/main/.mirror-assets/release-button-linux.svg\" width=\"400\" alt=\"Download .zip for Linux for Y2 \u00b7 Stock - x86-64 \u00b7 portable package\"></a>\n  <a href=\"https://innioasis.app/firmware.html?repo=ryan-specter%2Fy2linux-vpod&amp;tag=0.5.5&amp;asset=rom_y2.zip&amp;platform=linux-arm64&amp;mirror=y1-community%2Fy2linux-vpod-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-vpod-mirror/main/.mirror-assets/release-button-linux-arm64.svg\" width=\"400\" alt=\"Download .zip for Linux arm64 for Y2 \u00b7 Stock - portable package\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://innioasis.app/firmware.html?repo=ryan-specter%2Fy2linux-vpod&amp;tag=0.5.5&amp;asset=rom_y2.zip&amp;platform=linux-legacy&amp;mirror=y1-community%2Fy2linux-vpod-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-vpod-mirror/main/.mirror-assets/release-button-linux-legacy.svg\" width=\"400\" alt=\"Download .zip for 32-bit Linux for Y2 \u00b7 Stock - pre-AppImage \u00b7 SP Flash Tool\"></a>\n  <a href=\"https://innioasis.app/firmware.html?repo=ryan-specter%2Fy2linux-vpod&amp;tag=0.5.5&amp;asset=rom_y2.zip&amp;platform=macos&amp;mirror=y1-community%2Fy2linux-vpod-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-vpod-mirror/main/.mirror-assets/release-button-macos.svg\" width=\"400\" alt=\"Download .zip for macOS 12+ for Y2 \u00b7 Stock - Intel + Apple silicon\"></a>\n</p>\n\n---\n\nDevelopment build of the vPod iPod classic emulator running @Igretis' RepriseOS 0.5.5 with bespoke Bluetooth and Wi-Fi extensions to allow control of the Y2's radio hardware stack. \r\n\r\nThis is not suitable for daily use at this stage and is recommended only for those looking to develop or contribute code to the project. Of course those willing to see what the current state of iPod classic emulation via vPod can take a look.\r\n\r\nWhat currently doesn't work at all or properly:\r\nVideo playback\r\niTunes sync (half-working - guest loses connection to your PC after syncing 11-13 tracks - libraries under this size sync as expected during vPod guest to host passthrough - takes a long time to enumerate device and mount on PC/Mac)\r\nFM Radio and Mic passthrough to vPod guests - when the iPod radio remote is more well understood, we can reimplement it as an emulated dock connector accessory for vPod guests allowing playback and listening of FM stations)\r\n\r\nWhat does work: \r\nPlaying unencrypted iPod scrollwheel games\r\nListening to music\r\nConnecting and pairing bluetooth headphones from within the RepriseOS UI\n\n<!-- portable-mirror:{\"assets\":[{\"model\":\"Y2\",\"name\":\"rom_y2-windows.zip\",\"platform\":\"windows\",\"sha256\":\"55bccb80045c8e21eda87ce737ab1922d46e5a62d942a43a735feabae19a395a\",\"size\":1721770651,\"source_asset\":\"rom_y2.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"rom_y2-windows-legacy.zip\",\"platform\":\"windows-legacy\",\"sha256\":\"78cfebc8db9ec3ba902e483705599177685b578bafd5399e374c56163a646d7e\",\"size\":1606863689,\"source_asset\":\"rom_y2.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"rom_y2-linux.zip\",\"platform\":\"linux\",\"sha256\":\"b57669a9fc86302b02410713212fa863ec84514401d1f044a3f319132239463a\",\"size\":1833707889,\"source_asset\":\"rom_y2.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"rom_y2-linux-arm64.zip\",\"platform\":\"linux-arm64\",\"sha256\":\"e183c251bb519a6cf4bc40a93300c06c69382c06fee95cc10cc8cc0db2ab6e52\",\"size\":1658610959,\"source_asset\":\"rom_y2.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"rom_y2-linux-legacy.zip\",\"platform\":\"linux-legacy\",\"sha256\":\"5c61d75f442d9016e7deb466d3ebac3696ed246a98f9cbea23b2cd09c9c531bd\",\"size\":1605277972,\"source_asset\":\"rom_y2.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"rom_y2-macos.zip\",\"platform\":\"macos\",\"sha256\":\"602b3d086452acf3820a91da5b4a9a2f67a0b29c100aa16019617822b6f1d195\",\"size\":1641280463,\"source_asset\":\"rom_y2.zip\",\"type\":\"Stock\"}],\"built_at\":\"2026-12-22T22:48:14Z\",\"button_assets\":[{\"name\":\"release-button-updater.svg\",\"size\":1540},{\"name\":\"release-button-windows.svg\",\"size\":1522},{\"name\":\"release-button-windows-legacy.svg\",\"size\":1536},{\"name\":\"release-button-linux.svg\",\"size\":1518},{\"name\":\"release-button-linux-arm64.svg\",\"size\":1510},{\"name\":\"release-button-linux-legacy.svg\",\"size\":1538},{\"name\":\"release-button-macos.svg\",\"size\":1516}],\"failures\":[],\"fingerprint\":\"18d931eb2438732fa82b5094804e58a296318d2f8395b96f88b9bb928ad2c243\",\"original_asset_sizes\":{\"rom_y2.zip\":1535456374,\"updater.png\":10716},\"original_assets\":[\"rom_y2.zip\",\"updater.png\"],\"platforms\":{\"linux\":\"c7c5badd13bf576816dfb705fba0976ba65535ab3019d9476f7972c97ce4b160\",\"linux-arm64\":\"bd919b8f496108364f45dba5aad525a1b65ed39a6fe979c7ffe7f8f626a516c1\",\"linux-legacy\":\"84cee8a11febcdcbf882c4c8351172fcb84da3ad733a91809879dfa30da043ea\",\"macos\":\"3ec297eee1539552149741fc6aaa97550dd1510d00f619281ba2c8d888101b49\",\"windows\":\"e5c78cd670c7439471d7ea155e049c040f70ae5d939bea4dce0da9b41883420c\",\"windows-legacy\":\"8592a9c9a7eb01b1b037ce083f57a0dab274a948cd1581e7f0fff7e7f562c6a6\"},\"skipped\":[],\"source_fingerprint\":\"3584904d739c599f333285771d8e793e6ff105076265318207d686eb9931c865\",\"stats\":{\"baseline\":{},\"generated_at\":\"2026-12-22T22:48:14Z\",\"retired\":{}},\"updater\":{\"linux\":{\"driver\":null,\"name\":\"UpdaterCE-Linux-Portable.zip\",\"size\":304397377,\"tag\":\"2.5.6.5\"},\"linux-arm64\":{\"driver\":null,\"name\":\"UpdaterCE-Linux-Portable-arm64.zip\",\"size\":128413832,\"tag\":\"2.5.6.5\"},\"linux-legacy\":{\"driver\":null,\"name\":\"flash_tool_linux.zip\",\"size\":73234593,\"tag\":\"flash_tool\"},\"macos\":{\"driver\":null,\"name\":\"Innioasis.Updater.for.Mac.dmg\",\"size\":109258325,\"tag\":\"2.5.6.5\"},\"windows\":{\"driver\":null,\"name\":\"UpdaterCE-Windows-Portable.zip\",\"size\":189956744,\"tag\":\"2.5.6.5\"},\"windows-legacy\":{\"driver\":{\"digest\":\"sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98\",\"id\":735816514,\"name\":\"1.Install.Driver.First.and.Reboot.PC.exe\",\"repo\":\"y1-community/innioasis-updater\",\"size\":9534578,\"tag\":\"flash_tool\",\"updated_at\":\"2026-11-11T14:32:21Z\",\"url\":\"https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe\"},\"name\":\"flash_tool_windows.zip\",\"size\":65386356,\"tag\":\"flash_tool\"}},\"v\":17} -->\n",
+    "draft": false,
+    "prerelease": false,
+    "created_at": "2026-12-22T22:06:11Z",
+    "published_at": "2026-12-22T22:48:16Z",
+    "html_url": "https://github.com/y1-community/y2linux-vpod-mirror/releases/tag/0.5.5",
+    "icon_url": "https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/updater.png",
+    "icon_dark_url": "",
+    "assets": [
+      {
+        "id": 924371918,
+        "name": "rom_y2-linux-arm64.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/rom_y2-linux-arm64.zip",
+        "size": 1658610959,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-22T22:48:17Z",
+        "updated_at": "2026-12-22T22:51:50Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-vpod-mirror/releases/assets/924371918"
+      },
+      {
+        "id": 924371917,
+        "name": "rom_y2-linux-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/rom_y2-linux-legacy.zip",
+        "size": 1605277972,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-22T22:48:17Z",
+        "updated_at": "2026-12-22T22:49:49Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-vpod-mirror/releases/assets/924371917"
+      },
+      {
+        "id": 924371920,
+        "name": "rom_y2-linux.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/rom_y2-linux.zip",
+        "size": 1833707889,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-22T22:48:17Z",
+        "updated_at": "2026-12-22T22:49:47Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-vpod-mirror/releases/assets/924371920"
+      },
+      {
+        "id": 924377453,
+        "name": "rom_y2-macos.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/rom_y2-macos.zip",
+        "size": 1641280463,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-22T22:49:39Z",
+        "updated_at": "2026-12-22T22:51:06Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-vpod-mirror/releases/assets/924377453"
+      },
+      {
+        "id": 924371914,
+        "name": "rom_y2-windows-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/rom_y2-windows-legacy.zip",
+        "size": 1606863689,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-22T22:48:17Z",
+        "updated_at": "2026-12-22T22:49:38Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-vpod-mirror/releases/assets/924371914"
+      },
+      {
+        "id": 924371910,
+        "name": "rom_y2-windows.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/rom_y2-windows.zip",
+        "size": 1721770651,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-22T22:48:17Z",
+        "updated_at": "2026-12-22T22:49:45Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-vpod-mirror/releases/assets/924371910"
+      },
+      {
+        "id": 924377888,
+        "name": "rom_y2.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/rom_y2.zip",
+        "size": 1535456374,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-22T22:49:46Z",
+        "updated_at": "2026-12-22T22:52:40Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-vpod-mirror/releases/assets/924377888"
+      },
+      {
+        "id": 925279512,
+        "name": "stats.txt",
+        "browser_download_url": "https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/stats.txt",
+        "size": 4052,
+        "download_count": 0,
+        "content_type": "text/plain; charset=utf-8",
+        "created_at": "2026-12-23T02:30:57Z",
+        "updated_at": "2026-12-23T02:30:57Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-vpod-mirror/releases/assets/925279512"
+      },
+      {
+        "id": 924378025,
+        "name": "updater.png",
+        "browser_download_url": "https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/updater.png",
+        "size": 10716,
+        "download_count": 1,
+        "content_type": "image/png",
+        "created_at": "2026-12-22T22:49:48Z",
+        "updated_at": "2026-12-22T22:49:48Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-vpod-mirror/releases/assets/924378025"
+      }
+    ],
+    "mirror_downloads": 0,
+    "downloads": 7,
+    "download_breakdown": {
+      "tag": "0.5.5",
+      "mirrors": "",
+      "firmware": [
+        {
+          "name": "rom_y2-linux-arm64.zip",
+          "url": "https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/rom_y2-linux-arm64.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-linux-legacy.zip",
+          "url": "https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/rom_y2-linux-legacy.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-linux.zip",
+          "url": "https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/rom_y2-linux.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-macos.zip",
+          "url": "https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/rom_y2-macos.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-windows-legacy.zip",
+          "url": "https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/rom_y2-windows-legacy.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-windows.zip",
+          "url": "https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/rom_y2-windows.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2.zip",
+          "url": "https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/rom_y2.zip",
+          "downloads": 1
+        }
+      ],
+      "portable": []
+    }
+  }
+]

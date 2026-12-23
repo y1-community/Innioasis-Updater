@@ -4,5 +4,66 @@
   <title>Release notes from y1-community/y2linux-vpod-mirror</title>
   <link rel="alternate" type="text/html" href="https://innioasis.app/firmware.html"/>
   <link rel="self" type="application/atom+xml" href="https://innioasis.app/feeds/y1-community/y2linux-vpod-mirror/releases.atom"/>
-  <updated>2026-12-17T19:08:33Z</updated>
+  <updated>2026-12-22T22:48:16Z</updated>
+  <entry>
+    <id>tag:innioasis.app,2026:y1-community/y2linux-vpod-mirror/0.5.5</id>
+    <updated>2026-12-22T22:48:16Z</updated>
+    <published>2026-12-22T22:48:16Z</published>
+    <title>Portable Flashing Package: RepriseOS 0.5.5 in vPod - Development Build</title>
+    <link rel="alternate" type="text/html" href="https://github.com/y1-community/y2linux-vpod-mirror/releases/tag/0.5.5"/>
+    <innioasis:tag_name>0.5.5</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>7</innioasis:downloads>
+    <innioasis:icon_url>https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/updater.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/rom_y2-linux-arm64.zip" title="rom_y2-linux-arm64.zip" length="1658610959" type="application/zip" innioasis:download_count="1" innioasis:asset_id="924371918"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/rom_y2-linux-legacy.zip" title="rom_y2-linux-legacy.zip" length="1605277972" type="application/zip" innioasis:download_count="1" innioasis:asset_id="924371917"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/rom_y2-linux.zip" title="rom_y2-linux.zip" length="1833707889" type="application/zip" innioasis:download_count="1" innioasis:asset_id="924371920"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/rom_y2-macos.zip" title="rom_y2-macos.zip" length="1641280463" type="application/zip" innioasis:download_count="1" innioasis:asset_id="924377453"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/rom_y2-windows-legacy.zip" title="rom_y2-windows-legacy.zip" length="1606863689" type="application/zip" innioasis:download_count="1" innioasis:asset_id="924371914"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/rom_y2-windows.zip" title="rom_y2-windows.zip" length="1721770651" type="application/zip" innioasis:download_count="1" innioasis:asset_id="924371910"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/rom_y2.zip" title="rom_y2.zip" length="1535456374" type="application/zip" innioasis:download_count="1" innioasis:asset_id="924377888"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/stats.txt" title="stats.txt" length="4052" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="925279512"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/updater.png" title="updater.png" length="10716" type="image/png" innioasis:download_count="1" innioasis:asset_id="924378025"/>
+    <content type="text">&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/guide.html?repo=ryan-specter%2Fy2linux-vpod&amp;amp;tag=0.5.5#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/y2linux-vpod-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+### Downloads
+
+**Y2 · Stock**
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=ryan-specter%2Fy2linux-vpod&amp;amp;tag=0.5.5&amp;amp;asset=rom_y2.zip&amp;amp;platform=windows&amp;amp;mirror=y1-community%2Fy2linux-vpod-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/y2linux-vpod-mirror/main/.mirror-assets/release-button-windows.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Windows for Y2 · Stock - x86-64 · portable package&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=ryan-specter%2Fy2linux-vpod&amp;amp;tag=0.5.5&amp;amp;asset=rom_y2.zip&amp;amp;platform=windows-legacy&amp;amp;mirror=y1-community%2Fy2linux-vpod-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/y2linux-vpod-mirror/main/.mirror-assets/release-button-windows-legacy.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Windows 7 for Y2 · Stock - XP/7/8.1 · SP Flash Tool guide&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=ryan-specter%2Fy2linux-vpod&amp;amp;tag=0.5.5&amp;amp;asset=rom_y2.zip&amp;amp;platform=linux&amp;amp;mirror=y1-community%2Fy2linux-vpod-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/y2linux-vpod-mirror/main/.mirror-assets/release-button-linux.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Linux for Y2 · Stock - x86-64 · portable package&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=ryan-specter%2Fy2linux-vpod&amp;amp;tag=0.5.5&amp;amp;asset=rom_y2.zip&amp;amp;platform=linux-arm64&amp;amp;mirror=y1-community%2Fy2linux-vpod-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/y2linux-vpod-mirror/main/.mirror-assets/release-button-linux-arm64.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Linux arm64 for Y2 · Stock - portable package&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=ryan-specter%2Fy2linux-vpod&amp;amp;tag=0.5.5&amp;amp;asset=rom_y2.zip&amp;amp;platform=linux-legacy&amp;amp;mirror=y1-community%2Fy2linux-vpod-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/y2linux-vpod-mirror/main/.mirror-assets/release-button-linux-legacy.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for 32-bit Linux for Y2 · Stock - pre-AppImage · SP Flash Tool&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=ryan-specter%2Fy2linux-vpod&amp;amp;tag=0.5.5&amp;amp;asset=rom_y2.zip&amp;amp;platform=macos&amp;amp;mirror=y1-community%2Fy2linux-vpod-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/y2linux-vpod-mirror/main/.mirror-assets/release-button-macos.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for macOS 12+ for Y2 · Stock - Intel + Apple silicon&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+---
+
+Development build of the vPod iPod classic emulator running @Igretis&#x27; RepriseOS 0.5.5 with bespoke Bluetooth and Wi-Fi extensions to allow control of the Y2&#x27;s radio hardware stack. 
+
+This is not suitable for daily use at this stage and is recommended only for those looking to develop or contribute code to the project. Of course those willing to see what the current state of iPod classic emulation via vPod can take a look.
+
+What currently doesn&#x27;t work at all or properly:
+Video playback
+iTunes sync (half-working - guest loses connection to your PC after syncing 11-13 tracks - libraries under this size sync as expected during vPod guest to host passthrough - takes a long time to enumerate device and mount on PC/Mac)
+FM Radio and Mic passthrough to vPod guests - when the iPod radio remote is more well understood, we can reimplement it as an emulated dock connector accessory for vPod guests allowing playback and listening of FM stations)
+
+What does work: 
+Playing unencrypted iPod scrollwheel games
+Listening to music
+Connecting and pairing bluetooth headphones from within the RepriseOS UI
+
+&lt;!-- portable-mirror:{&quot;assets&quot;:[{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-windows.zip&quot;,&quot;platform&quot;:&quot;windows&quot;,&quot;sha256&quot;:&quot;55bccb80045c8e21eda87ce737ab1922d46e5a62d942a43a735feabae19a395a&quot;,&quot;size&quot;:1721770651,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-windows-legacy.zip&quot;,&quot;platform&quot;:&quot;windows-legacy&quot;,&quot;sha256&quot;:&quot;78cfebc8db9ec3ba902e483705599177685b578bafd5399e374c56163a646d7e&quot;,&quot;size&quot;:1606863689,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-linux.zip&quot;,&quot;platform&quot;:&quot;linux&quot;,&quot;sha256&quot;:&quot;b57669a9fc86302b02410713212fa863ec84514401d1f044a3f319132239463a&quot;,&quot;size&quot;:1833707889,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-linux-arm64.zip&quot;,&quot;platform&quot;:&quot;linux-arm64&quot;,&quot;sha256&quot;:&quot;e183c251bb519a6cf4bc40a93300c06c69382c06fee95cc10cc8cc0db2ab6e52&quot;,&quot;size&quot;:1658610959,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-linux-legacy.zip&quot;,&quot;platform&quot;:&quot;linux-legacy&quot;,&quot;sha256&quot;:&quot;5c61d75f442d9016e7deb466d3ebac3696ed246a98f9cbea23b2cd09c9c531bd&quot;,&quot;size&quot;:1605277972,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-macos.zip&quot;,&quot;platform&quot;:&quot;macos&quot;,&quot;sha256&quot;:&quot;602b3d086452acf3820a91da5b4a9a2f67a0b29c100aa16019617822b6f1d195&quot;,&quot;size&quot;:1641280463,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;}],&quot;built_at&quot;:&quot;2026-12-22T22:48:14Z&quot;,&quot;button_assets&quot;:[{&quot;name&quot;:&quot;release-button-updater.svg&quot;,&quot;size&quot;:1540},{&quot;name&quot;:&quot;release-button-windows.svg&quot;,&quot;size&quot;:1522},{&quot;name&quot;:&quot;release-button-windows-legacy.svg&quot;,&quot;size&quot;:1536},{&quot;name&quot;:&quot;release-button-linux.svg&quot;,&quot;size&quot;:1518},{&quot;name&quot;:&quot;release-button-linux-arm64.svg&quot;,&quot;size&quot;:1510},{&quot;name&quot;:&quot;release-button-linux-legacy.svg&quot;,&quot;size&quot;:1538},{&quot;name&quot;:&quot;release-button-macos.svg&quot;,&quot;size&quot;:1516}],&quot;failures&quot;:[],&quot;fingerprint&quot;:&quot;18d931eb2438732fa82b5094804e58a296318d2f8395b96f88b9bb928ad2c243&quot;,&quot;original_asset_sizes&quot;:{&quot;rom_y2.zip&quot;:1535456374,&quot;updater.png&quot;:10716},&quot;original_assets&quot;:[&quot;rom_y2.zip&quot;,&quot;updater.png&quot;],&quot;platforms&quot;:{&quot;linux&quot;:&quot;c7c5badd13bf576816dfb705fba0976ba65535ab3019d9476f7972c97ce4b160&quot;,&quot;linux-arm64&quot;:&quot;bd919b8f496108364f45dba5aad525a1b65ed39a6fe979c7ffe7f8f626a516c1&quot;,&quot;linux-legacy&quot;:&quot;84cee8a11febcdcbf882c4c8351172fcb84da3ad733a91809879dfa30da043ea&quot;,&quot;macos&quot;:&quot;3ec297eee1539552149741fc6aaa97550dd1510d00f619281ba2c8d888101b49&quot;,&quot;windows&quot;:&quot;e5c78cd670c7439471d7ea155e049c040f70ae5d939bea4dce0da9b41883420c&quot;,&quot;windows-legacy&quot;:&quot;8592a9c9a7eb01b1b037ce083f57a0dab274a948cd1581e7f0fff7e7f562c6a6&quot;},&quot;skipped&quot;:[],&quot;source_fingerprint&quot;:&quot;3584904d739c599f333285771d8e793e6ff105076265318207d686eb9931c865&quot;,&quot;stats&quot;:{&quot;baseline&quot;:{},&quot;generated_at&quot;:&quot;2026-12-22T22:48:14Z&quot;,&quot;retired&quot;:{}},&quot;updater&quot;:{&quot;linux&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable.zip&quot;,&quot;size&quot;:304397377,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-arm64&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable-arm64.zip&quot;,&quot;size&quot;:128413832,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-legacy&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;flash_tool_linux.zip&quot;,&quot;size&quot;:73234593,&quot;tag&quot;:&quot;flash_tool&quot;},&quot;macos&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;Innioasis.Updater.for.Mac.dmg&quot;,&quot;size&quot;:109258325,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Windows-Portable.zip&quot;,&quot;size&quot;:189956744,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows-legacy&quot;:{&quot;driver&quot;:{&quot;digest&quot;:&quot;sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98&quot;,&quot;id&quot;:735816514,&quot;name&quot;:&quot;1.Install.Driver.First.and.Reboot.PC.exe&quot;,&quot;repo&quot;:&quot;y1-community/innioasis-updater&quot;,&quot;size&quot;:9534578,&quot;tag&quot;:&quot;flash_tool&quot;,&quot;updated_at&quot;:&quot;2026-11-11T14:32:21Z&quot;,&quot;url&quot;:&quot;https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe&quot;},&quot;name&quot;:&quot;flash_tool_windows.zip&quot;,&quot;size&quot;:65386356,&quot;tag&quot;:&quot;flash_tool&quot;}},&quot;v&quot;:17} --&gt;
+</content>
+  </entry>
 </feed>

@@ -17,7 +17,7 @@
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/rom_y2.zip",
         "size": 1556490365,
-        "download_count": 26,
+        "download_count": 27,
         "content_type": "application/zip",
         "created_at": "2026-12-17T13:28:03Z",
         "updated_at": "2026-12-17T13:41:00Z",
@@ -28,26 +28,70 @@
         "name": "updater.png",
         "browser_download_url": "https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/updater.png",
         "size": 10716,
-        "download_count": 92,
+        "download_count": 96,
         "content_type": "image/png",
         "created_at": "2026-12-17T13:44:39Z",
         "updated_at": "2026-12-17T13:44:39Z",
         "url": "https://api.github.com/repos/ryan-specter/y2linux-vpod/releases/assets/896033448"
       }
     ],
-    "mirror_downloads": 0,
-    "downloads": 26,
+    "mirror_downloads": 7,
+    "downloads": 34,
     "download_breakdown": {
       "tag": "0.5.5",
-      "mirrors": "",
+      "mirrors": "y1-community/y2linux-vpod-mirror",
       "firmware": [
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/rom_y2.zip",
-          "downloads": 26
+          "downloads": 28,
+          "mirror_downloads": 1
         }
       ],
-      "portable": []
+      "portable": [
+        {
+          "platform": "windows",
+          "name": "rom_y2-windows.zip",
+          "url": "https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/rom_y2-windows.zip",
+          "size": 1721770651,
+          "downloads": 1
+        },
+        {
+          "platform": "windows-legacy",
+          "name": "rom_y2-windows-legacy.zip",
+          "url": "https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/rom_y2-windows-legacy.zip",
+          "size": 1606863689,
+          "downloads": 1
+        },
+        {
+          "platform": "linux",
+          "name": "rom_y2-linux.zip",
+          "url": "https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/rom_y2-linux.zip",
+          "size": 1833707889,
+          "downloads": 1
+        },
+        {
+          "platform": "linux-arm64",
+          "name": "rom_y2-linux-arm64.zip",
+          "url": "https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/rom_y2-linux-arm64.zip",
+          "size": 1658610959,
+          "downloads": 1
+        },
+        {
+          "platform": "linux-legacy",
+          "name": "rom_y2-linux-legacy.zip",
+          "url": "https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/rom_y2-linux-legacy.zip",
+          "size": 1605277972,
+          "downloads": 1
+        },
+        {
+          "platform": "macos",
+          "name": "rom_y2-macos.zip",
+          "url": "https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/rom_y2-macos.zip",
+          "size": 1641280463,
+          "downloads": 1
+        }
+      ]
     }
   }
 ]
