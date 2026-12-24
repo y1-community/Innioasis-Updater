@@ -4,39 +4,40 @@
   <title>Release notes from ryan-specter/y2linux-vpod</title>
   <link rel="alternate" type="text/html" href="https://innioasis.app/firmware.html"/>
   <link rel="self" type="application/atom+xml" href="https://innioasis.app/feeds/ryan-specter/y2linux-vpod/releases.atom"/>
-  <updated>2026-12-23T14:51:41Z</updated>
+  <updated>2026-12-24T02:40:45Z</updated>
   <entry>
     <id>tag:innioasis.app,2026:ryan-specter/y2linux-vpod/0.9.0</id>
-    <updated>2026-12-23T14:51:41Z</updated>
-    <published>2026-12-23T14:51:41Z</published>
+    <updated>2026-12-24T02:40:45Z</updated>
+    <published>2026-12-24T02:40:45Z</published>
     <title>Preview development build: Iridium Full 0.9.0 (Y2Linux 1.0.0 beta 9.3.71)</title>
     <link rel="alternate" type="text/html" href="https://github.com/ryan-specter/y2linux-vpod/releases/tag/0.9.0"/>
     <innioasis:tag_name>0.9.0</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>4</innioasis:downloads>
+    <innioasis:downloads>0</innioasis:downloads>
     <innioasis:icon_url>https://github.com/ryan-specter/y2linux-vpod/releases/download/0.9.0/updater.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/ryan-specter/y2linux-vpod/releases/download/0.9.0/rom_y2.zip" title="rom_y2.zip" length="224559362" type="application/zip" innioasis:download_count="4" innioasis:asset_id="930384749"/>
-    <link rel="enclosure" href="https://github.com/ryan-specter/y2linux-vpod/releases/download/0.9.0/SHA256SUMS" title="SHA256SUMS" length="155" type="application/octet-stream" innioasis:download_count="8" innioasis:asset_id="930384745"/>
-    <link rel="enclosure" href="https://github.com/ryan-specter/y2linux-vpod/releases/download/0.9.0/updater.png" title="updater.png" length="10716" type="image/png" innioasis:download_count="5" innioasis:asset_id="930384751"/>
+    <link rel="enclosure" href="https://github.com/ryan-specter/y2linux-vpod/releases/download/0.9.0/rom_y2.zip" title="rom_y2.zip" length="224963793" type="application/zip" innioasis:download_count="0" innioasis:asset_id="931890804"/>
+    <link rel="enclosure" href="https://github.com/ryan-specter/y2linux-vpod/releases/download/0.9.0/SHA256SUMS" title="SHA256SUMS" length="77" type="application/octet-stream" innioasis:download_count="0" innioasis:asset_id="931890806"/>
+    <link rel="enclosure" href="https://github.com/ryan-specter/y2linux-vpod/releases/download/0.9.0/updater.png" title="updater.png" length="10716" type="image/png" innioasis:download_count="0" innioasis:asset_id="931890807"/>
     <content type="text">Preview development build. Not a finished release.
 
-Iridium Full for the Innioasis Y2: RepriseOS, Rockbox 6G, PodBox, RockPod and iPod classic 2.0.5. This first-install package does not stage the Linux desktop.
+Iridium Full for the Innioasis Y2: the master build with Iridium, vPod, all firmware choices and the Linux desktop. For power users and people who want to tinker with Linux on a Y2. If you simply want one iPod classic firmware, choose that firmware in Innioasis Updater instead.
 
 Install:
-1. Download rom_y2.zip from this release and flash it.
-2. After the player starts, put the microSD card in if it is out, then follow the questions.
-3. Select is Choose a Network. Menu is Don&#x27;t connect. If it offers newer software, Menu is Use this version.
-4. Back up your music and card first.
+1. In Innioasis Updater CE, choose Iridium (dev) for Y2 and click Install. These Updater CE entries are coming soon.
+2. Or download rom_y2.zip from this release and use it with Innioasis Updater, SP Flash Tool (Download Only), or mtkclient.
+3. Back up your card and music first. Flashing erases the player. A new microSD card is set up as FAT32.
 
-Includes RepriseOS 0.5.5 with 20 extensions, osos 2.0.5, Rockbox 4.0, PodBox and RockPod, each Rockbox fork with /.rockbox and Power Off plugins. First-install SSH is a password login shown on the player. This package has no owner SSH key.
+What changed in this build (24 December 2026):
+- Onboarding, erase and reset default to FAT32. The Developer erase row is now simply Erase. HFS+ stays experimental as Erase as HFS+ under Settings &gt; Developer.
+- Normal setup boots the prepared guest. If starting the guest fails, the ready page reads &quot;Your iPod is ready&quot; then &quot;Click start to begin, then connect to your computer to add music, videos, photos, games (or whatever you like)&quot;, with a Start button.
+- Our own RepriseOS extensions are published in repriseOS-extensions/packages/ in ryan-specter/y2linux-vpod and embedded in every image at /data/podium/own-extensions/. The player merges this catalog over the official RepriseOS catalog, so own ids win and offline use still works.
+- Own extensions can carry Linux files in a linux tar.gz payload. YouTube Music does this. The files stage with the extension, apply with backups, restore after a rootfs update, and restore on removal.
+- Added Update Extensions to RepriseOS Get More..., Iridium Get More and Quick Menu Get More. It updates all installed RepriseOS/Iridium/vPod extensions and our Rockbox add-ons. Rockbox add-ons go into every .rockbox and .rockbox-* profile, so they work on any Rockbox fork.
+- Official RepriseOS extensions, homebrew apps and games come from the same catalogs as the RepriseOS Installer desktop app. Click-wheel game zips come from ryan-specter/y2linux-vpod with the y1-community mirror as fallback.
+- All six first-install flavours carry the same host tools, runner, extensions, own packages/Linux payloads, Rockbox add-ons and HFS+ fixes. Only the curated firmware differs.
+- Extras (extension-manager) is version 0.5.0 and shows Update Extensions as its fifth category row. The bridge job for it is op 40.
 
-Iridium build: first-install t44u-chg, 23 December 2026. The runner reports charging cable state MBCS1 0x07 on external power. rom_y2.zip SHA-256 is in SHA256SUMS.
-
-Y2 rows: not run. The player was not flashed. Camera, Classic pair and iTunes sync were not run. USB passthrough attach, mount and eject were not rechecked on this runner.
-
-Host: payload inspect found every guest body, the onboarding Don&#x27;t connect strings and runner ba50ddb8.
-
-Colima: this exact t44u-chg Full zip was image-checked, not booted in Colima.
+Checks: the zip was rebuilt after freeing disk space and its images were checked: own extension catalog and packages, Linux payload, Rockbox add-ons, updated Extras, updated tools and HFS+ helpers are inside. The Y2 was not flashed and on-device behaviour is not verified. SHA-256 is in SHA256SUMS.
 </content>
   </entry>
   <entry>

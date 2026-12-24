@@ -17,7 +17,7 @@
         "name": "Innioasis.Updater.for.Mac.dmg",
         "browser_download_url": "https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/Innioasis.Updater.for.Mac.dmg",
         "size": 109258325,
-        "download_count": 2048,
+        "download_count": 2058,
         "content_type": "application/x-diskcopy",
         "created_at": "2026-11-22T20:38:05Z",
         "updated_at": "2026-11-22T20:38:29Z",
@@ -28,7 +28,7 @@
         "name": "installer.exe",
         "browser_download_url": "https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/installer.exe",
         "size": 98323238,
-        "download_count": 4980,
+        "download_count": 5002,
         "content_type": "application/x-msdownload",
         "created_at": "2026-11-22T20:52:29Z",
         "updated_at": "2026-11-22T20:52:56Z",
@@ -61,7 +61,7 @@
         "name": "UpdaterCE-arm64.appimage",
         "browser_download_url": "https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE-arm64.appimage",
         "size": 114379272,
-        "download_count": 29,
+        "download_count": 30,
         "content_type": "application/octet-stream",
         "created_at": "2026-11-24T16:50:39Z",
         "updated_at": "2026-11-24T16:52:28Z",
@@ -72,7 +72,7 @@
         "name": "UpdaterCE-arm64.appimage.sha256",
         "browser_download_url": "https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE-arm64.appimage.sha256",
         "size": 91,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/octet-stream",
         "created_at": "2026-11-24T16:50:40Z",
         "updated_at": "2026-11-24T16:50:41Z",
@@ -105,7 +105,7 @@
         "name": "UpdaterCE-Linux-Portable-arm64.zip",
         "browser_download_url": "https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE-Linux-Portable-arm64.zip",
         "size": 128413832,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/zip",
         "created_at": "2026-11-24T16:51:31Z",
         "updated_at": "2026-11-24T16:52:18Z",
@@ -204,7 +204,7 @@
         "name": "UpdaterCE.appimage",
         "browser_download_url": "https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE.appimage",
         "size": 247806456,
-        "download_count": 946,
+        "download_count": 954,
         "content_type": "application/octet-stream",
         "created_at": "2026-11-24T16:50:39Z",
         "updated_at": "2026-11-24T16:53:04Z",
@@ -223,7 +223,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 52,
+    "downloads": 53,
     "download_breakdown": {
       "tag": "2.5.6.5",
       "mirrors": "",
@@ -231,7 +231,7 @@
         {
           "name": "UpdaterCE-Linux-Portable-arm64.zip",
           "url": "https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE-Linux-Portable-arm64.zip",
-          "downloads": 3
+          "downloads": 4
         },
         {
           "name": "UpdaterCE-Linux-Portable.zip",
@@ -956,7 +956,7 @@
         "name": "flash_tool_linux.zip",
         "browser_download_url": "https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/flash_tool_linux.zip",
         "size": 73234593,
-        "download_count": 964,
+        "download_count": 965,
         "content_type": "application/zip",
         "created_at": "2026-10-27T09:21:19Z",
         "updated_at": "2026-10-27T09:21:32Z",
@@ -975,7 +975,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 1704,
+    "downloads": 1705,
     "download_breakdown": {
       "tag": "flash_tool",
       "mirrors": "",
@@ -983,7 +983,7 @@
         {
           "name": "flash_tool_linux.zip",
           "url": "https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/flash_tool_linux.zip",
-          "downloads": 964
+          "downloads": 965
         },
         {
           "name": "flash_tool_windows.zip",

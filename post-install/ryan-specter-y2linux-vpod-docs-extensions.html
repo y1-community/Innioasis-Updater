@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RepriseOS extensions, Linux components and Rockbox add-ons - Innioasis Updater</title>
+  <meta name="description" content="RepriseOS extensions, Linux components and Rockbox add-ons This is the developer guide for the parts of Iridium and vPod that live beside the firmware: our own RepriseOS">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-extensions.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="RepriseOS extensions, Linux components and Rockbox add-ons - Innioasis Updater">
+  <meta property="og:description" content="RepriseOS extensions, Linux components and Rockbox add-ons This is the developer guide for the parts of Iridium and vPod that live beside the firmware: our own RepriseOS">
+  <meta property="og:url" content="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-extensions.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="RepriseOS extensions, Linux components and Rockbox add-ons - Innioasis Updater">
+  <meta name="twitter:description" content="RepriseOS extensions, Linux components and Rockbox add-ons This is the developer guide for the parts of Iridium and vPod that live beside the firmware: our own RepriseOS">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-extensions.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-extensions.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · RepriseOS (for devs) · Y2</p><h1>RepriseOS extensions, Linux components and Rockbox add-ons</h1><p class="lumen-lead">Community firmware package for the Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=repriseos-for-devs-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="repriseos-extensions-linux-components-and-rockbox-add-ons">RepriseOS extensions, Linux components and Rockbox add-ons</h1>
+<p>This is the developer guide for the parts of Iridium and vPod that live beside the firmware: our own RepriseOS extensions, the Linux programs and scripts that travel inside those extensions, and the Rockbox add-ons that work with every Rockbox fork.</p>
+<p>The short version: our packaged extension repository lives in <code>repriseOS-extensions/packages/</code> in <code>ryan-specter/y2linux-vpod</code>. Every first-install zip carries a copy at <code>/data/podium/own-extensions/</code>, and the device also fetches it from the repository. Official RepriseOS extensions, homebrew apps and games come from the same catalogs the RepriseOS Installer desktop application reads. <strong>Get More &gt; Update Extensions</strong> refreshes all installed RepriseOS and Iridium/vPod extensions and all our Rockbox add-ons.</p>
+<h2 id="what-comes-from-where">What comes from where</h2>
+<table><thead><tr><th>Kind</th><th>Source</th><th>Notes</th></tr></thead><tbody><tr><td>Official RepriseOS extensions</td><td><code>https://raw.githubusercontent.com/RepriseOS/extensions/catalog/catalog-v2.json</code></td><td>The catalog branch and file the RepriseOS Installer desktop app reads. Packages are downloaded by the relative URL in each release and checked by SHA-256.</td></tr><tr><td>Official homebrew games and apps</td><td><code>https://raw.githubusercontent.com/RepriseOS/homebrew/catalog/catalog-v1.json</code></td><td>The same catalog file the desktop installer reads.</td></tr><tr><td>Click-wheel games</td><td><code>games/clickwheel-games/</code> in <code>ryan-specter/y2linux-vpod</code></td><td>Download zips with our repository first; the <code>y1-community/y2linux-vpod</code> mirror is the fallback. The zip catalog is <code>firmware/poc/games/catalog-clickwheel.tsv</code>.</td></tr><tr><td>Our own extensions</td><td><code>https://raw.githubusercontent.com/ryan-specter/y2linux-vpod/main/repriseOS-extensions/packages/catalog-v1.json</code></td><td>Packaged in this repository under <code>repriseOS-extensions/packages/</code>. Our ids take precedence over the official catalog. The <code>y1-community</code> repository is the mirror when it exists.</td></tr><tr><td>Our Linux payloads</td><td>Relative <code>linux.url</code> inside an own extension release</td><td>A tar.gz of rootfs files (<code>usr/bin/...</code>, etc.) that <code>iridium-install</code> installs beside the <code>.rvx</code>.</td></tr><tr><td>Our Rockbox add-ons</td><td><code>repriseOS-extensions/packages/rockbox/catalog-v1.tsv</code> and <code>*.rock</code></td><td>Installed into every <code>.rockbox</code> and <code>.rockbox-*</code> directory, so any Rockbox fork receives them.</td></tr><tr><td>The copy inside the image</td><td><code>/data/podium/own-extensions/</code></td><td>Packed into every first-install zip so a new card works without Wi-Fi.</td></tr></tbody></table>
+<p>The last live own catalog is cached at <code>/data/iridium/own-catalog.json</code> and the Rockbox catalog at <code>/data/iridium/rockbox-catalog.tsv</code>. A cached catalog is refreshed after five minutes or when it is missing. If the network is down, the last cache is used, then the copy in the image.</p>
+<h2 id="our-repository-folder">Our repository folder</h2>
+<p><code>repriseOS-extensions/packages/</code> is the complete download root:</p>
+<pre><code>repriseOS-extensions/packages/
+  catalog-v1.json                 own extensions, RepriseOS schema_version 2
+  bluetooth.rvx
+  credits.rvx
+  ext-diag.rvx
+  extension-manager.rvx           Get More... (0.5.0 adds Update Extensions)
+  power-off.rvx
+  reprise-update.rvx
+  voice-memos.rvx
+  wifi.rvx
+  youtube-music.rvx
+  linux/youtube-music.tar.gz      rootfs payload for the youtube-music release
+  rockbox/catalog-v1.tsv
+  rockbox/bluetooth.rock
+  rockbox/credits.rock
+  rockbox/power_off.rock
+  rockbox/wi-fi.rock
+  rockbox/youtube_music.rock
+  README.md</code></pre>
+<p>The catalog has the same shape as the official RepriseOS extension catalog:</p>
+<pre><code class="language-json">{
+  &quot;schema_version&quot;: 2,
+  &quot;name&quot;: &quot;vPod and Iridium RepriseOS extensions&quot;,
+  &quot;repository&quot;: &quot;https://github.com/ryan-specter/y2linux-vpod&quot;,
+  &quot;extensions&quot;: [
+    {
+      &quot;id&quot;: &quot;youtube-music&quot;,
+      &quot;name&quot;: &quot;YouTube Music&quot;,
+      &quot;description&quot;: &quot;Search YouTube Music and download songs to this iPod.&quot;,
+      &quot;author&quot;: &quot;vPod contributors&quot;,
+      &quot;repository&quot;: &quot;https://github.com/ryan-specter/y2linux-vpod&quot;,
+      &quot;releases&quot;: [
+        {
+          &quot;version&quot;: &quot;0.3.0&quot;,
+          &quot;api&quot;: &quot;2.12&quot;,
+          &quot;firmware_id&quot;: &quot;660eb6ff&quot;,
+          &quot;requires&quot;: [],
+          &quot;prerelease&quot;: false,
+          &quot;changelog&quot;: &quot;Current vPod and Iridium build.&quot;,
+          &quot;package&quot;: {
+            &quot;url&quot;: &quot;youtube-music.rvx&quot;,
+            &quot;sha256&quot;: &quot;&lt;64 hex digits&gt;&quot;,
+            &quot;size&quot;: 17656
+          },
+          &quot;linux&quot;: {
+            &quot;url&quot;: &quot;linux/youtube-music.tar.gz&quot;,
+            &quot;sha256&quot;: &quot;&lt;64 hex digits&gt;&quot;,
+            &quot;size&quot;: 12345
+          }
+        }
+      ]
+    }
+  ]
+}</code></pre>
+<p>Rules enforced when the device reads the catalog:</p>
+<ul><li>Only <code>firmware_id</code> <code>660eb6ff</code> (RepriseOS 2.0.5) is used.</li><li>The newest stable release (<code>prerelease</code> false) is chosen.</li><li>Package and Linux URLs are relative, use safe path characters, and may not contain <code>..</code>.</li><li>Every package and Linux archive is verified against its SHA-256 and size as reported by the catalog; a damaged download is refused.</li><li><code>requires</code> is followed before the package that needs it (for example Equalizer needs <code>dsp</code>).</li><li>An own id overrides the official entry with the same id, so shipping a fixed version here is enough to replace the official one on devices.</li></ul>
+<p>The folder is rebuilt deterministically by <code>tools/pack-own-extensions</code>. Do not edit the generated <code>.rvx</code>, <code>.rock</code> or <code>catalog-v1.json</code> files by hand.</p>
+<h2 id="linux-components-inside-an-extension">Linux components inside an extension</h2>
+<p>A RepriseOS extension is normally a screen and some logic in a <code>.rvx</code>. Some extensions also need a program, script or shared dependency in the Linux rootfs. The optional <code>linux</code> object in a release names a gzipped tar of root files:</p>
+<ul><li>Paths are relative to <code>/</code> (<code>usr/bin/podium-youtube</code>, <code>usr/lib/...</code>, <code>etc/...</code>). Absolute paths, <code>..</code>, symlinks, devices and other special entries are refused before anything is written.</li><li>On <code>--stage</code>, <code>iridium-install</code> downloads the <code>.rvx</code> and the Linux archive, checks both hashes, and keeps them in <code>/data/iridium/staged/extension/&lt;id&gt;.pkg</code> and <code>&lt;id&gt;.linux</code>.</li><li>On <code>--apply</code>, with the guest stopped, the archive is unpacked into <code>/data/iridium/extensions/&lt;id&gt;/root/</code>. Each file is copied into the rootfs. The previous rootfs file is saved once in <code>/data/iridium/extensions/&lt;id&gt;/backup/</code>.</li><li>The file list is stored in <code>/data/iridium/extensions/&lt;id&gt;/files.list</code> and the archive hash in <code>linux.sha</code>. A new <code>.rvx</code> with an unchanged package but a changed <code>linux.sha</code> is still treated as an update.</li><li>Removing the extension restores the saved rootfs files and deletes the extension&#x27;s working folder. Removing a file that the payload added and did not replace simply removes it.</li><li>At boot, <code>S90conduit</code> calls <code>/usr/bin/iridium-install --restore-linux</code>. After a rootfs update has replaced binaries, this copies the payload files back from the stored root snapshot. The extension therefore self-stages and survives system updates.</li><li>Extension payloads are ARMv7 hard-float programs or POSIX shell scripts. If they need a library or helper, include it in the tar or point at a helper already shipped by the image; there is no per-extension APK install yet. Distributing Iridium updates through Alpine Package Keeper is the long-term plan, not a current dependency of this mechanism.</li></ul>
+<p>The YouTube Music extension is the first real payload: <code>linux/youtube-music.tar.gz</code> carries <code>usr/bin/iridium-youtube-ctl</code>, <code>usr/bin/podium-youtube</code> and <code>usr/bin/podium-ytauth</code>. The extension calls them through the Linux bridge.</p>
+<h3 id="adding-a-linux-program-or-script">Adding a Linux program or script</h3>
+<ol><li>Build the ARM program with <code>tools/build-poc.sh</code> or put the shell script in the tree.</li><li>Add its files to <code>LINUX_PAYLOADS</code> in <code>tools/pack-own-extensions</code>:</li></ol>
+<pre><code class="language-python">LINUX_PAYLOADS = {
+    &quot;youtube-music&quot;: [
+        (&quot;usr/bin/iridium-youtube-ctl&quot;, POC / &quot;iridium-youtube-ctl&quot;),
+        (&quot;usr/bin/podium-youtube&quot;, POC / &quot;podium-youtube&quot;),
+        (&quot;usr/bin/podium-ytauth&quot;, POC / &quot;podium-ytauth&quot;),
+    ],
+    &quot;my-extension&quot;: [
+        (&quot;usr/bin/my-helper&quot;, POC / &quot;my-helper&quot;),
+        (&quot;usr/lib/my-helper/data.txt&quot;, POC / &quot;my-helper-data.txt&quot;),
+    ],
+}</code></pre>
+<ol><li>Bump the extension version in its RVX manifest and add it to <code>OWN</code> if it is new.</li><li>Run <code>python3 tools/pack-own-extensions</code>. It creates the tar.gz, writes its SHA-256 and size into <code>catalog-v1.json</code>, and copies the <code>.rvx</code> packages next to it.</li><li>Publish the updated <code>repriseOS-extensions/packages/</code> folder to <code>ryan-specter/y2linux-vpod</code> (and the <code>y1-community</code> mirror). On a device, the next Get More refresh shows Update; <strong>Update Extensions</strong> stages the new package and Linux archive and the next apply or restart installs them.</li></ol>
+<p>You can test the self-staging and restore path without a Y2: <code>sh firmware/poc/tests/test-own-extensions.sh</code> covers own-copy precedence, Linux stage/apply/restore/remove, path-traversal rejection, update-all, Rockbox forks and the offline image copy.</p>
+<h2 id="own-extensions-and-update-extensions">Own extensions and Update Extensions</h2>
+<p>The seeded own extensions are:</p>
+<table><thead><tr><th>Id</th><th>Name</th><th>What it adds</th></tr></thead><tbody><tr><td><code>wifi</code></td><td>Wi-Fi</td><td>Scan, join and manage saved networks from Settings.</td></tr><tr><td><code>bluetooth</code></td><td>Bluetooth</td><td>Pair, connect and switch Bluetooth audio from Settings.</td></tr><tr><td><code>youtube-music</code></td><td>YouTube Music</td><td>Search and download music to the iPod; carries its Linux payload.</td></tr><tr><td><code>credits</code></td><td>Credits</td><td>Donors, donated projects and the projects Iridium and vPod are built with.</td></tr><tr><td><code>power-off</code></td><td>Power Off</td><td>Settings row that asks the host to stop the iPod, unmount and power off the Y2.</td></tr><tr><td><code>reprise-update</code></td><td>Update RepriseOS</td><td>Asks Iridium to install the latest RepriseOS from Wi-Fi.</td></tr><tr><td><code>extension-manager</code></td><td>Get More...</td><td>Games, apps and extensions in one place; version 0.5.0 adds Update Extensions.</td></tr><tr><td><code>ext-diag</code></td><td>ExtDiag</td><td>Shows why an installed extension did or did not start.</td></tr><tr><td><code>voice-memos</code></td><td>Voice Memos</td><td>Shows the stock Voice Memos screen; microphone capture is not supported yet.</td></tr></tbody></table>
+<p>There are three places where a person can start the same operation:</p>
+<ul><li><strong>RepriseOS Get More... &gt; Update Extensions</strong> (fifth row). The extension sends job op <code>40</code> (<code>JOB_OP_UPDATE</code> in <code>repriseOS-extensions/extensions/shared/job.h</code>). The runner maps op 40 to <code>iridium-install --update-all</code> in the table in <code>firmware/runner/s5l8702.c</code>. The result page then restarts the guest into the normal staged-apply path.</li><li><strong>Iridium Get More &gt; Update Extensions</strong>. The front-end page runs <code>/usr/bin/iridium-install --update-all</code> followed by <code>--apply</code> while the guest is stopped, then shows a result page.</li><li><strong>Quick Menu &gt; Get More &gt; Update Extensions</strong>. The radio front end runs <code>iridium-install --update-all</code> with a progress screen and asks for Wi-Fi when there is no network. Restarting the iPod applies the staged items.</li></ul>
+<p>Backend behaviour of <code>--update-all</code>:</p>
+<ol><li>Refreshes the installed-state cache from the vPod drive (or uses the cached state if a guest is running).</li><li>Walks every extension in the merged catalog (own entries overriding official ones). For each extension that is installed, it stages the newest release, including its <code>requires</code> dependencies and Linux payload when its SHA-256 or Linux hash changed.</li><li>Walks the Rockbox add-on catalog and stages every add-on.</li><li>Prints <code>ok\tUpdates are ready</code> when anything is staged, or <code>ok\tEverything is up to date</code> when nothing needs staging.</li></ol>
+<p><code>--apply</code> is the only command that mounts the vPod volume for writing. It installs staged <code>.rvx</code> files into <code>/Reprise/Extensions/&lt;id&gt;.rvx</code> (and the seed copy when present), applies Linux payloads, and installs every staged Rockbox add-on. It is called by the Iridium menus, by the RepriseOS staged-apply/restart path (op 102), and by the boot flow.</p>
+<p>Install state is cached in <code>/run/iridium-install/installed-state.tsv</code> (override with <code>IRIDIUM_INSTALL_STATE</code>) so the Get More list can show Installed, Update and Staged while RepriseOS owns the disk. Staging downloads live in <code>/data/iridium/staged/&lt;kind&gt;/&lt;id&gt;.{meta,pkg,linux}</code> and are written atomically; a missing <code>.meta</code> means an incomplete stage is ignored.</p>
+<h2 id="rockbox-add-ons-for-every-fork">Rockbox add-ons for every fork</h2>
+<p>Our Rockbox additions are ordinary <code>.rock</code> plugins in <code>firmware/rockbox-plugins/</code>. <code>tools/pack-own-extensions</code> copies the built files into <code>packages/rockbox/</code> and writes a TSV catalog:</p>
+<pre><code>id&lt;TAB&gt;name&lt;TAB&gt;version&lt;TAB&gt;sha256&lt;TAB&gt;size&lt;TAB&gt;filename
+credits&lt;TAB&gt;Credits&lt;TAB&gt;1.0.0&lt;TAB&gt;&lt;sha256&gt;&lt;TAB&gt;1234&lt;TAB&gt;credits.rock</code></pre>
+<p><code>--stage rockbox &lt;id&gt;</code> downloads the file from <code>rockbox/&lt;filename&gt;</code> in our packages folder (with mirror and image fallbacks). <code>--apply</code> calls <code>apply_rockbox_addon</code> for each staged add-on:</p>
+<ul><li>It copies the plugin to <code>rocks/apps/&lt;filename&gt;</code> in every existing <code>.rockbox</code> and <code>.rockbox-*</code> directory on the mounted vPod drive.</li><li>If there is no profile yet, it creates <code>.rockbox/rocks/apps/</code>.</li><li>It repeats the copy for every <code>.rockbox*</code> directory in the internal disk copy at <code>/data/podium/disk/</code>.</li><li>It never writes into a specific fork only, so stock Rockbox, PodBox, RockPod and any future fork get the same add-on.</li></ul>
+<p>Rockbox add-ons update in place and are not removed by <code>--remove</code>; the next <code>--update-all</code> stages them again. Path-like or <code>..</code> ids and filenames are rejected when the catalog is read and again before copying.</p>
+<h2 id="rebuilding-our-packages-and-first-install-zips">Rebuilding our packages and first-install zips</h2>
+<p>Prerequisites on Linux, Docker or Colima on macOS: Python 3.11 or later, <code>git</code>, <code>curl</code>, <code>unzip</code>, GNU <code>make</code>, e2fsprogs (<code>debugfs</code>, <code>e2fsck</code>, <code>mke2fs</code>) and an ARM cross toolchain (<code>arm-linux-gnueabihf-gcc</code>, <code>arm-linux-gnueabihf-objcopy</code>, <code>arm-linux-gnueabihf-nm</code>). The RVX SDK needs a version that supports translations and <code>repository</code>, such as <code>firmware/.cache/rvx-sdk/repriseos-rvx-sdk-2.21.0</code> after <code>tools/fetch-first-install-inputs baseline-324</code>.</p>
+<pre><code class="language-sh"># 1. Inputs and ARM tools (Linux or an armv7 Linux container)
+tools/fetch-first-install-inputs baseline-324
+CROSS=arm-linux-gnueabihf- tools/build-poc.sh
+
+# 2. RVX extension and Rockbox plugin builds
+tools/build-rvx --sdk firmware/.cache/rvx-sdk/repriseos-rvx-sdk-2.21.0 \
+  firmware/rvx/extension-manager
+make -C firmware/rockbox-plugins rocks
+
+# 3. Pack our own extension catalog, Linux payloads and Rockbox add-ons
+python3 tools/pack-own-extensions
+
+# 4. Check the guest inputs that the builder embeds
+tools/classic-inputs
+
+# 5. Build a first-install zip (repeat for each experience)
+python3 firmware/make-flash-package.py --experience vpod-reprise \
+  --release firmware/.cache/ci-inputs/y2linux/Y2Linux-1.0.0-beta.9.3.71-first-install \
+  --radio-firmware firmware/.cache/ci-inputs/radiofw \
+  --classic-reprise firmware/guest/classic-2.0.5/reprise.bin \
+  --classic-osos firmware/guest/classic-2.0.5/osos.bin \
+  --classic-rvx firmware/guest/classic-2.0.5/extensions \
+  --no-owner-key --out firmware/out</code></pre>
+<p>Experiences are <code>iridium</code>, <code>vpod-reprise</code>, <code>vpod-rockbox</code>, <code>vpod-podbox</code>, <code>vpod-rockpod</code> and <code>vpod-classic</code>. Every flavour ships the same host tools, runner, RVX extensions, own packages, Linux payloads and Rockbox add-ons; only the curated guest firmware and its inputs differ. <code>firmware/install-vpod.py</code> stages <code>repriseOS-extensions/packages/**</code> into <code>/data/podium/own-extensions/</code> in every image, so the zips work offline and on first boot. The builder does not write the preloader, boot loader, NVRAM or calibration partitions. Use SP Flash Tool in <strong>Download Only</strong> mode. See <code>docs/EXPERIENCES.md</code>, <code>docs/CLASSIC-REPRISE.md</code> and <code>docs/PREVIEW.md</code> for the full builder options.</p>
+<p>When you change an extension that is also seeded in the Classic guest set:</p>
+<ol><li>Bump the version in its manifest (<code>firmware/rvx/&lt;id&gt;/manifest.toml</code> or <code>repriseOS-extensions/extensions/&lt;id&gt;/manifest.toml</code>).</li><li>Rebuild the <code>.rvx</code>, copy it into <code>firmware/guest/classic-2.0.5/extensions/&lt;id&gt;.rvx</code>, and update the matching lines in <code>firmware/guest/classic-2.0.5/MANIFEST.sha256</code> and <code>REPRISE-VERSION</code> (including the <code>REPRISE-VERSION</code> digest in <code>MANIFEST.sha256</code>).</li><li>Run <code>tools/classic-inputs</code> and <code>python3 tools/pack-own-extensions</code>.</li><li>Run <code>firmware/poc/tests/test-own-extensions.sh</code>, <code>test-iridium-install.sh</code>, <code>test-extension-catalog.sh</code>, <code>test-get-more-menu.sh</code>, <code>test-onboarding-offline.sh</code> and <code>tools/build-poc.sh</code>.</li><li>Rebuild and re-release the six first-install zips so the image copy matches the published catalog.</li></ol>
+<h2 id="extending-and-testing-without-a-player">Extending and testing without a player</h2>
+<p>The <code>iridium-install</code> environment variables make a complete fake device possible on a workstation:</p>
+<table><thead><tr><th>Variable</th><th>Default</th><th>Purpose</th></tr></thead><tbody><tr><td><code>IRIDIUM_VPOD</code></td><td><code>/usr/bin/iridium-vpod</code></td><td>Mount helper stub.</td></tr><tr><td><code>IRIDIUM_FETCH</code></td><td><code>/usr/bin/iridium-fetch</code></td><td>HTTP/file downloader stub.</td></tr><tr><td><code>IRIDIUM_STAGED</code></td><td><code>/data/iridium/staged</code></td><td>Staging area.</td></tr><tr><td><code>IRIDIUM_DATA</code></td><td><code>/data/iridium</code></td><td>Data root for Linux payloads and caches.</td></tr><tr><td><code>IRIDIUM_ROOT</code></td><td>empty</td><td>Alternate rootfs for <code>apply_linux</code> and <code>--restore-linux</code> tests.</td></tr><tr><td><code>IRIDIUM_LINUX_DIR</code></td><td><code>$IRIDIUM_DATA/extensions</code></td><td>Linux payload working/backup root.</td></tr><tr><td><code>IRIDIUM_RB_DISK</code></td><td><code>/data/podium/disk</code></td><td>Internal Rockbox profile copy.</td></tr><tr><td><code>IRIDIUM_INSTALL_STATE</code></td><td><code>/run/iridium-install/installed-state.tsv</code></td><td>Cached installed-state file.</td></tr><tr><td><code>IRIDIUM_OWN_PACKAGES</code></td><td>GitHub raw packages folder</td><td>Own package URL base.</td></tr><tr><td><code>IRIDIUM_OWN_CATALOG</code></td><td><code>$OWN_PACKAGES/catalog-v1.json</code></td><td>Own catalog URL.</td></tr><tr><td><code>IRIDIUM_OWN_SHIPPED</code></td><td><code>/data/podium/own-extensions</code></td><td>Shipped copy fallback.</td></tr><tr><td><code>IRIDIUM_OWN_CACHE</code></td><td><code>/data/iridium/own-catalog.json</code></td><td>Live own catalog cache.</td></tr><tr><td><code>IRIDIUM_ROCKBOX_CATALOG</code></td><td><code>$OWN_PACKAGES/rockbox/catalog-v1.tsv</code></td><td>Rockbox catalog URL.</td></tr><tr><td><code>IRIDIUM_ROCKBOX_CACHE</code></td><td><code>/data/iridium/rockbox-catalog.tsv</code></td><td>Rockbox catalog cache.</td></tr><tr><td><code>IRIDIUM_EXTENSION_CATALOG</code></td><td>RepriseOS extensions raw URL</td><td>Official extension catalog base.</td></tr><tr><td><code>IRIDIUM_HOMEBREW_CATALOG</code></td><td>RepriseOS homebrew raw URL</td><td>Official homebrew catalog.</td></tr></tbody></table>
+<p>Useful commands:</p>
+<pre><code class="language-sh">sh firmware/poc/tests/test-own-extensions.sh       # own catalog, Linux payloads, Rockbox, update-all
+sh firmware/poc/tests/test-iridium-install.sh      # install/info/stage/apply/remove/update
+sh firmware/poc/tests/test-extension-catalog.sh    # official catalog listing and fallback
+sh firmware/poc/tests/test-get-more-menu.sh        # menu labels, Erase wording, Update Extensions
+sh firmware/poc/tests/test-onboarding-offline.sh   # offline onboarding and fallback copy
+tools/classic-inputs                               # guest digest list
+python3 tools/site/gen.py &amp;&amp; tools/site-check      # website and no-dash/link checks</code></pre>
+<p>The on-device behaviour of the current preview zips was not checked on the Y2 at the time of writing; these tests cover the Linux tools and the pinned guest inputs.</p>
+<h2 id="adding-a-new-own-extension">Adding a new own extension</h2>
+<ol><li>Start from an existing extension under <code>firmware/rvx/</code> or <code>repriseOS-extensions/extensions/</code>; keep the shared helpers (<code>job.c</code>, <code>working.c</code>, <code>online.c</code>, <code>radio.c</code>) in <code>repriseOS-extensions/extensions/shared/</code>.</li><li>Give <code>manifest.toml</code> a unique lowercase <code>id</code>, a <code>version</code>, <code>api = &quot;2.12&quot;</code>, <code>firmware_id = &quot;660eb6ff&quot;</code> through the SDK, and a valid <code>repository</code> URL. The SDK rejects unknown keys and requires <code>repository</code> in this version.</li><li>Build it with <code>tools/build-rvx --sdk &lt;sdk&gt; &lt;source-dir&gt;</code>.</li><li>Add <code>(&quot;&lt;id&gt;&quot;, path-to-rvx)</code> to <code>OWN</code> in <code>tools/pack-own-extensions</code>; add <code>LINUX_PAYLOADS</code> when it carries Linux files.</li><li>Run <code>python3 tools/pack-own-extensions</code>. The new <code>.rvx</code> appears in <code>packages/</code>, the catalog entry appears, and the next first-install zip embeds it under <code>/data/podium/own-extensions/</code>.</li><li>Publish the packages folder in <code>ryan-specter/y2linux-vpod</code> and, if available, mirror to <code>y1-community/y2linux-vpod</code>. Existing devices see the new version on their next catalog refresh; Update Extensions or installing from Get More stages it.</li></ol>
+<p>Do not rename existing ids unless you also handle removals on devices: updates match by id, and an old install that disappears from the catalog is simply left in place.</p>
+<h2 id="preview-releases-and-where-to-report-issues">Preview releases and where to report issues</h2>
+<p>Each flavour has a GitHub repository with its own release notes and build instructions, and a small documentation site:</p>
+<table><thead><tr><th>Firmware</th><th>Preview tag</th><th>Repository</th><th>Documentation</th></tr></thead><tbody><tr><td>Iridium Full</td><td><code>0.9.0</code></td><td><code>https://github.com/ryan-specter/y2linux-vpod</code></td><td>Main site and this document</td></tr><tr><td>RepriseOS</td><td><code>0.5.5</code></td><td><code>https://github.com/y1-community/repriseos-vpod</code></td><td>Repository README and mini-site</td></tr><tr><td>Rockbox</td><td><code>4.0</code></td><td><code>https://github.com/y1-community/rockbox-vpod</code></td><td>Repository README and mini-site</td></tr><tr><td>PodBox</td><td><code>26.12.19</code></td><td><code>https://github.com/y1-community/podbox-vpod</code></td><td>Repository README and mini-site</td></tr><tr><td>RockPod</td><td><code>5.5</code></td><td><code>https://github.com/y1-community/rockpod-vpod</code></td><td>Repository README and mini-site</td></tr><tr><td>iPod classic</td><td><code>2.0.5</code></td><td><code>https://github.com/y1-community/ipod-classic-vpod</code></td><td>Repository README and mini-site</td></tr></tbody></table>
+<p>Each release publishes <code>rom_y2.zip</code> for Innioasis Updater CE and the documentation sites are published from <code>docs/</code> in those repositories. The repository READMEs contain the dependencies, the exact <code>make-flash-package.py</code> command for that firmware and the upstream policy.</p>
+<p>Improvements belong upstream in <code>ryan-specter/y2linux-vpod</code>, not in a flavour repository. A firmware-specific adaptation belongs in that firmware&#x27;s own project or in an ordinary extension/addon written against the documented bridge, with the same best practices used by the existing extensions. Flavour repositories carry only their release asset, site and README; they do not fork the runner or host tools.</p></article><p class="lumen-doc-footer-note">These are RepriseOS (for devs)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=repriseos-for-devs-y2">ryan-specter's <em>RepriseOS (for devs)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=ryan-specter%2Fy2linux-vpod&amp;software=repriseos-for-devs-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

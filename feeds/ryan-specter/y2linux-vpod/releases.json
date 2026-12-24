@@ -1,53 +1,53 @@
 [
   {
-    "id": 494747465,
+    "id": 495532541,
     "tag_name": "0.9.0",
     "name": "Preview development build: Iridium Full 0.9.0 (Y2Linux 1.0.0 beta 9.3.71)",
-    "body": "Preview development build. Not a finished release.\n\nIridium Full for the Innioasis Y2: RepriseOS, Rockbox 6G, PodBox, RockPod and iPod classic 2.0.5. This first-install package does not stage the Linux desktop.\n\nInstall:\n1. Download rom_y2.zip from this release and flash it.\n2. After the player starts, put the microSD card in if it is out, then follow the questions.\n3. Select is Choose a Network. Menu is Don't connect. If it offers newer software, Menu is Use this version.\n4. Back up your music and card first.\n\nIncludes RepriseOS 0.5.5 with 20 extensions, osos 2.0.5, Rockbox 4.0, PodBox and RockPod, each Rockbox fork with /.rockbox and Power Off plugins. First-install SSH is a password login shown on the player. This package has no owner SSH key.\n\nIridium build: first-install t44u-chg, 23 December 2026. The runner reports charging cable state MBCS1 0x07 on external power. rom_y2.zip SHA-256 is in SHA256SUMS.\n\nY2 rows: not run. The player was not flashed. Camera, Classic pair and iTunes sync were not run. USB passthrough attach, mount and eject were not rechecked on this runner.\n\nHost: payload inspect found every guest body, the onboarding Don't connect strings and runner ba50ddb8.\n\nColima: this exact t44u-chg Full zip was image-checked, not booted in Colima.\n",
+    "body": "Preview development build. Not a finished release.\n\nIridium Full for the Innioasis Y2: the master build with Iridium, vPod, all firmware choices and the Linux desktop. For power users and people who want to tinker with Linux on a Y2. If you simply want one iPod classic firmware, choose that firmware in Innioasis Updater instead.\n\nInstall:\n1. In Innioasis Updater CE, choose Iridium (dev) for Y2 and click Install. These Updater CE entries are coming soon.\n2. Or download rom_y2.zip from this release and use it with Innioasis Updater, SP Flash Tool (Download Only), or mtkclient.\n3. Back up your card and music first. Flashing erases the player. A new microSD card is set up as FAT32.\n\nWhat changed in this build (24 December 2026):\n- Onboarding, erase and reset default to FAT32. The Developer erase row is now simply Erase. HFS+ stays experimental as Erase as HFS+ under Settings > Developer.\n- Normal setup boots the prepared guest. If starting the guest fails, the ready page reads \"Your iPod is ready\" then \"Click start to begin, then connect to your computer to add music, videos, photos, games (or whatever you like)\", with a Start button.\n- Our own RepriseOS extensions are published in repriseOS-extensions/packages/ in ryan-specter/y2linux-vpod and embedded in every image at /data/podium/own-extensions/. The player merges this catalog over the official RepriseOS catalog, so own ids win and offline use still works.\n- Own extensions can carry Linux files in a linux tar.gz payload. YouTube Music does this. The files stage with the extension, apply with backups, restore after a rootfs update, and restore on removal.\n- Added Update Extensions to RepriseOS Get More..., Iridium Get More and Quick Menu Get More. It updates all installed RepriseOS/Iridium/vPod extensions and our Rockbox add-ons. Rockbox add-ons go into every .rockbox and .rockbox-* profile, so they work on any Rockbox fork.\n- Official RepriseOS extensions, homebrew apps and games come from the same catalogs as the RepriseOS Installer desktop app. Click-wheel game zips come from ryan-specter/y2linux-vpod with the y1-community mirror as fallback.\n- All six first-install flavours carry the same host tools, runner, extensions, own packages/Linux payloads, Rockbox add-ons and HFS+ fixes. Only the curated firmware differs.\n- Extras (extension-manager) is version 0.5.0 and shows Update Extensions as its fifth category row. The bridge job for it is op 40.\n\nChecks: the zip was rebuilt after freeing disk space and its images were checked: own extension catalog and packages, Linux payload, Rockbox add-ons, updated Extras, updated tools and HFS+ helpers are inside. The Y2 was not flashed and on-device behaviour is not verified. SHA-256 is in SHA256SUMS.\n",
     "draft": false,
     "prerelease": false,
     "created_at": "2026-12-23T14:42:22Z",
-    "published_at": "2026-12-23T14:51:41Z",
+    "published_at": "2026-12-24T02:40:45Z",
     "html_url": "https://github.com/ryan-specter/y2linux-vpod/releases/tag/0.9.0",
     "icon_url": "https://github.com/ryan-specter/y2linux-vpod/releases/download/0.9.0/updater.png",
     "icon_dark_url": "",
     "assets": [
       {
-        "id": 930384749,
+        "id": 931890804,
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/ryan-specter/y2linux-vpod/releases/download/0.9.0/rom_y2.zip",
-        "size": 224559362,
-        "download_count": 4,
+        "size": 224963793,
+        "download_count": 0,
         "content_type": "application/zip",
-        "created_at": "2026-12-23T20:50:02Z",
-        "updated_at": "2026-12-23T20:50:27Z",
-        "url": "https://api.github.com/repos/ryan-specter/y2linux-vpod/releases/assets/930384749"
+        "created_at": "2026-12-24T02:40:14Z",
+        "updated_at": "2026-12-24T02:40:44Z",
+        "url": "https://api.github.com/repos/ryan-specter/y2linux-vpod/releases/assets/931890804"
       },
       {
-        "id": 930384745,
+        "id": 931890806,
         "name": "SHA256SUMS",
         "browser_download_url": "https://github.com/ryan-specter/y2linux-vpod/releases/download/0.9.0/SHA256SUMS",
-        "size": 155,
-        "download_count": 8,
+        "size": 77,
+        "download_count": 0,
         "content_type": "application/octet-stream",
-        "created_at": "2026-12-23T20:50:02Z",
-        "updated_at": "2026-12-23T20:50:03Z",
-        "url": "https://api.github.com/repos/ryan-specter/y2linux-vpod/releases/assets/930384745"
+        "created_at": "2026-12-24T02:40:14Z",
+        "updated_at": "2026-12-24T02:40:14Z",
+        "url": "https://api.github.com/repos/ryan-specter/y2linux-vpod/releases/assets/931890806"
       },
       {
-        "id": 930384751,
+        "id": 931890807,
         "name": "updater.png",
         "browser_download_url": "https://github.com/ryan-specter/y2linux-vpod/releases/download/0.9.0/updater.png",
         "size": 10716,
-        "download_count": 5,
+        "download_count": 0,
         "content_type": "image/png",
-        "created_at": "2026-12-23T20:50:02Z",
-        "updated_at": "2026-12-23T20:50:03Z",
-        "url": "https://api.github.com/repos/ryan-specter/y2linux-vpod/releases/assets/930384751"
+        "created_at": "2026-12-24T02:40:14Z",
+        "updated_at": "2026-12-24T02:40:14Z",
+        "url": "https://api.github.com/repos/ryan-specter/y2linux-vpod/releases/assets/931890807"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 4,
+    "downloads": 0,
     "download_breakdown": {
       "tag": "0.9.0",
       "mirrors": "",
@@ -55,7 +55,7 @@
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/ryan-specter/y2linux-vpod/releases/download/0.9.0/rom_y2.zip",
-          "downloads": 4
+          "downloads": 0
         }
       ],
       "portable": []
