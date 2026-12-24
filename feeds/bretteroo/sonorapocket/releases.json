@@ -17,7 +17,7 @@
         "name": "sonora-pocket-y2-0.0.4.zip",
         "browser_download_url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.4/sonora-pocket-y2-0.0.4.zip",
         "size": 138407879,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-12-23T20:50:43Z",
         "updated_at": "2026-12-23T20:51:59Z",
@@ -28,31 +28,76 @@
         "name": "sonora-pocket-y2-update-0.0.4.zip",
         "browser_download_url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.4/sonora-pocket-y2-update-0.0.4.zip",
         "size": 64554491,
-        "download_count": 14,
+        "download_count": 15,
         "content_type": "application/zip",
         "created_at": "2026-12-23T20:50:43Z",
         "updated_at": "2026-12-23T20:51:32Z",
         "url": "https://api.github.com/repos/Bretteroo/SonoraPocket/releases/assets/930387905"
       }
     ],
-    "mirror_downloads": 0,
-    "downloads": 16,
+    "mirror_downloads": 8,
+    "downloads": 26,
     "download_breakdown": {
       "tag": "v0.0.4",
-      "mirrors": "",
+      "mirrors": "y1-community/sonorapocket-mirror",
       "firmware": [
         {
           "name": "sonora-pocket-y2-0.0.4.zip",
           "url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.4/sonora-pocket-y2-0.0.4.zip",
-          "downloads": 2
+          "downloads": 4,
+          "mirror_downloads": 1
         },
         {
           "name": "sonora-pocket-y2-update-0.0.4.zip",
           "url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.4/sonora-pocket-y2-update-0.0.4.zip",
-          "downloads": 14
+          "downloads": 16,
+          "mirror_downloads": 1
         }
       ],
-      "portable": []
+      "portable": [
+        {
+          "platform": "windows",
+          "name": "sonora-pocket-y2-0.0.4-windows.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.4/sonora-pocket-y2-0.0.4-windows.zip",
+          "size": 328681975,
+          "downloads": 1
+        },
+        {
+          "platform": "windows-legacy",
+          "name": "sonora-pocket-y2-0.0.4-windows-legacy.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.4/sonora-pocket-y2-0.0.4-windows-legacy.zip",
+          "size": 213774995,
+          "downloads": 1
+        },
+        {
+          "platform": "linux",
+          "name": "sonora-pocket-y2-0.0.4-linux.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.4/sonora-pocket-y2-0.0.4-linux.zip",
+          "size": 440619213,
+          "downloads": 1
+        },
+        {
+          "platform": "linux-arm64",
+          "name": "sonora-pocket-y2-0.0.4-linux-arm64.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.4/sonora-pocket-y2-0.0.4-linux-arm64.zip",
+          "size": 265522283,
+          "downloads": 1
+        },
+        {
+          "platform": "linux-legacy",
+          "name": "sonora-pocket-y2-0.0.4-linux-legacy.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.4/sonora-pocket-y2-0.0.4-linux-legacy.zip",
+          "size": 212189280,
+          "downloads": 1
+        },
+        {
+          "platform": "macos",
+          "name": "sonora-pocket-y2-0.0.4-macos.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.4/sonora-pocket-y2-0.0.4-macos.zip",
+          "size": 248191857,
+          "downloads": 1
+        }
+      ]
     }
   },
   {
@@ -73,7 +118,7 @@
         "name": "sonora-pocket-y2-0.0.3.zip",
         "browser_download_url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.3/sonora-pocket-y2-0.0.3.zip",
         "size": 138262271,
-        "download_count": 8,
+        "download_count": 9,
         "content_type": "application/zip",
         "created_at": "2026-12-23T02:54:26Z",
         "updated_at": "2026-12-23T02:55:43Z",
@@ -84,31 +129,76 @@
         "name": "sonora-pocket-y2-update-0.0.3.zip",
         "browser_download_url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.3/sonora-pocket-y2-update-0.0.3.zip",
         "size": 64409340,
-        "download_count": 10,
+        "download_count": 11,
         "content_type": "application/zip",
         "created_at": "2026-12-23T02:54:26Z",
         "updated_at": "2026-12-23T02:55:13Z",
         "url": "https://api.github.com/repos/Bretteroo/SonoraPocket/releases/assets/925373907"
       }
     ],
-    "mirror_downloads": 0,
-    "downloads": 18,
+    "mirror_downloads": 8,
+    "downloads": 28,
     "download_breakdown": {
       "tag": "v0.0.3",
-      "mirrors": "",
+      "mirrors": "y1-community/sonorapocket-mirror",
       "firmware": [
         {
           "name": "sonora-pocket-y2-0.0.3.zip",
           "url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.3/sonora-pocket-y2-0.0.3.zip",
-          "downloads": 8
+          "downloads": 10,
+          "mirror_downloads": 1
         },
         {
           "name": "sonora-pocket-y2-update-0.0.3.zip",
           "url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.3/sonora-pocket-y2-update-0.0.3.zip",
-          "downloads": 10
+          "downloads": 12,
+          "mirror_downloads": 1
         }
       ],
-      "portable": []
+      "portable": [
+        {
+          "platform": "windows",
+          "name": "sonora-pocket-y2-0.0.3-windows.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.3/sonora-pocket-y2-0.0.3-windows.zip",
+          "size": 328538912,
+          "downloads": 1
+        },
+        {
+          "platform": "windows-legacy",
+          "name": "sonora-pocket-y2-0.0.3-windows-legacy.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.3/sonora-pocket-y2-0.0.3-windows-legacy.zip",
+          "size": 213631932,
+          "downloads": 1
+        },
+        {
+          "platform": "linux",
+          "name": "sonora-pocket-y2-0.0.3-linux.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.3/sonora-pocket-y2-0.0.3-linux.zip",
+          "size": 440476150,
+          "downloads": 1
+        },
+        {
+          "platform": "linux-arm64",
+          "name": "sonora-pocket-y2-0.0.3-linux-arm64.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.3/sonora-pocket-y2-0.0.3-linux-arm64.zip",
+          "size": 265379220,
+          "downloads": 1
+        },
+        {
+          "platform": "linux-legacy",
+          "name": "sonora-pocket-y2-0.0.3-linux-legacy.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.3/sonora-pocket-y2-0.0.3-linux-legacy.zip",
+          "size": 212046217,
+          "downloads": 1
+        },
+        {
+          "platform": "macos",
+          "name": "sonora-pocket-y2-0.0.3-macos.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.3/sonora-pocket-y2-0.0.3-macos.zip",
+          "size": 248048794,
+          "downloads": 1
+        }
+      ]
     }
   },
   {
@@ -129,7 +219,7 @@
         "name": "sonora-pocket-y2-0.0.2.zip",
         "browser_download_url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.2/sonora-pocket-y2-0.0.2.zip",
         "size": 137591431,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-12-23T02:10:58Z",
         "updated_at": "2026-12-23T02:12:13Z",
@@ -140,31 +230,76 @@
         "name": "sonora-pocket-y2-update-0.0.2.zip",
         "browser_download_url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.2/sonora-pocket-y2-update-0.0.2.zip",
         "size": 63746940,
-        "download_count": 4,
+        "download_count": 5,
         "content_type": "application/zip",
         "created_at": "2026-12-23T02:10:58Z",
         "updated_at": "2026-12-23T02:11:45Z",
         "url": "https://api.github.com/repos/Bretteroo/SonoraPocket/releases/assets/925196128"
       }
     ],
-    "mirror_downloads": 0,
-    "downloads": 6,
+    "mirror_downloads": 8,
+    "downloads": 16,
     "download_breakdown": {
       "tag": "v0.0.2",
-      "mirrors": "",
+      "mirrors": "y1-community/sonorapocket-mirror",
       "firmware": [
         {
           "name": "sonora-pocket-y2-0.0.2.zip",
           "url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.2/sonora-pocket-y2-0.0.2.zip",
-          "downloads": 2
+          "downloads": 4,
+          "mirror_downloads": 1
         },
         {
           "name": "sonora-pocket-y2-update-0.0.2.zip",
           "url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.2/sonora-pocket-y2-update-0.0.2.zip",
-          "downloads": 4
+          "downloads": 6,
+          "mirror_downloads": 1
         }
       ],
-      "portable": []
+      "portable": [
+        {
+          "platform": "windows",
+          "name": "sonora-pocket-y2-0.0.2-windows.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.2/sonora-pocket-y2-0.0.2-windows.zip",
+          "size": 327866290,
+          "downloads": 1
+        },
+        {
+          "platform": "windows-legacy",
+          "name": "sonora-pocket-y2-0.0.2-windows-legacy.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.2/sonora-pocket-y2-0.0.2-windows-legacy.zip",
+          "size": 212959308,
+          "downloads": 1
+        },
+        {
+          "platform": "linux",
+          "name": "sonora-pocket-y2-0.0.2-linux.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.2/sonora-pocket-y2-0.0.2-linux.zip",
+          "size": 439803528,
+          "downloads": 1
+        },
+        {
+          "platform": "linux-arm64",
+          "name": "sonora-pocket-y2-0.0.2-linux-arm64.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.2/sonora-pocket-y2-0.0.2-linux-arm64.zip",
+          "size": 264706598,
+          "downloads": 1
+        },
+        {
+          "platform": "linux-legacy",
+          "name": "sonora-pocket-y2-0.0.2-linux-legacy.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.2/sonora-pocket-y2-0.0.2-linux-legacy.zip",
+          "size": 211373593,
+          "downloads": 1
+        },
+        {
+          "platform": "macos",
+          "name": "sonora-pocket-y2-0.0.2-macos.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.2/sonora-pocket-y2-0.0.2-macos.zip",
+          "size": 247376184,
+          "downloads": 1
+        }
+      ]
     }
   },
   {
@@ -185,26 +320,70 @@
         "name": "Sonora-Pocket-Y2-0.0.1.zip",
         "browser_download_url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.1/Sonora-Pocket-Y2-0.0.1.zip",
         "size": 200953868,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-12-23T02:09:39Z",
         "updated_at": "2026-12-23T02:10:56Z",
         "url": "https://api.github.com/repos/Bretteroo/SonoraPocket/releases/assets/925190552"
       }
     ],
-    "mirror_downloads": 0,
-    "downloads": 2,
+    "mirror_downloads": 7,
+    "downloads": 10,
     "download_breakdown": {
       "tag": "v0.0.1",
-      "mirrors": "",
+      "mirrors": "y1-community/sonorapocket-mirror",
       "firmware": [
         {
           "name": "Sonora-Pocket-Y2-0.0.1.zip",
           "url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.1/Sonora-Pocket-Y2-0.0.1.zip",
-          "downloads": 2
+          "downloads": 4,
+          "mirror_downloads": 1
         }
       ],
-      "portable": []
+      "portable": [
+        {
+          "platform": "windows",
+          "name": "Sonora-Pocket-Y2-0.0.1-windows.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.1/Sonora-Pocket-Y2-0.0.1-windows.zip",
+          "size": 327676306,
+          "downloads": 1
+        },
+        {
+          "platform": "windows-legacy",
+          "name": "Sonora-Pocket-Y2-0.0.1-windows-legacy.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.1/Sonora-Pocket-Y2-0.0.1-windows-legacy.zip",
+          "size": 212769320,
+          "downloads": 1
+        },
+        {
+          "platform": "linux",
+          "name": "Sonora-Pocket-Y2-0.0.1-linux.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.1/Sonora-Pocket-Y2-0.0.1-linux.zip",
+          "size": 439613544,
+          "downloads": 1
+        },
+        {
+          "platform": "linux-arm64",
+          "name": "Sonora-Pocket-Y2-0.0.1-linux-arm64.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.1/Sonora-Pocket-Y2-0.0.1-linux-arm64.zip",
+          "size": 264516614,
+          "downloads": 1
+        },
+        {
+          "platform": "linux-legacy",
+          "name": "Sonora-Pocket-Y2-0.0.1-linux-legacy.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.1/Sonora-Pocket-Y2-0.0.1-linux-legacy.zip",
+          "size": 211183603,
+          "downloads": 1
+        },
+        {
+          "platform": "macos",
+          "name": "Sonora-Pocket-Y2-0.0.1-macos.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.1/Sonora-Pocket-Y2-0.0.1-macos.zip",
+          "size": 247186200,
+          "downloads": 1
+        }
+      ]
     }
   }
 ]
