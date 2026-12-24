@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T20:39:00Z",
+  "generated_at": "2026-12-24T21:26:15Z",
   "manifest_url": "https://innioasis.app/slidia_manifest.xml",
   "firmware_list_url": "https://innioasis.app/firmware-list.html",
   "feed_urls": {
@@ -162,6 +162,7 @@
     {
       "name": "Rockbox (240p)",
       "brand": "Innioasis",
+      "do_not_keep_data": "true",
       "repo": "y1-community/rockbox-vpod",
       "portable_zips": "y1-community/rockbox-vpod-mirror",
       "is_240p_themes": "true",
@@ -390,15 +391,15 @@
             "name": "rom_y2.zip",
             "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.8-fm/rom_y2.zip",
             "size": 343937239,
-            "download_count": 3454,
+            "download_count": 3477,
             "content_type": "application/zip",
             "created_at": "2026-11-27T11:38:43Z",
             "updated_at": "2026-11-27T11:39:29Z",
             "url": "https://api.github.com/repos/y1-community/y1-stock-rom/releases/assets/800253406"
           }
         ],
-        "mirror_downloads": 284,
-        "downloads": 3738,
+        "mirror_downloads": 285,
+        "downloads": 3762,
         "download_breakdown": {
           "tag": "3.2.8-fm",
           "mirrors": "y1-community/y1-stock-rom-mirror",
@@ -406,7 +407,7 @@
             {
               "name": "rom_y2.zip",
               "url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.8-fm/rom_y2.zip",
-              "downloads": 3462,
+              "downloads": 3485,
               "mirror_downloads": 8
             }
           ],
@@ -416,7 +417,7 @@
               "name": "rom_y2-windows.zip",
               "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-windows.zip",
               "size": 533097158,
-              "downloads": 156
+              "downloads": 157
             },
             {
               "platform": "windows-legacy",
@@ -485,7 +486,7 @@
             "name": "updater.jpg",
             "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg",
             "size": 30612,
-            "download_count": 14050,
+            "download_count": 14082,
             "content_type": "image/jpeg",
             "created_at": "2026-11-14T02:48:48Z",
             "updated_at": "2026-11-14T02:48:49Z",
@@ -580,7 +581,7 @@
             "name": "updater.jpg",
             "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.1/updater.jpg",
             "size": 30612,
-            "download_count": 6054,
+            "download_count": 6060,
             "content_type": "image/jpeg",
             "created_at": "2026-10-10T09:17:30Z",
             "updated_at": "2026-10-10T09:17:30Z",
@@ -675,7 +676,7 @@
             "name": "system.img",
             "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/system.img",
             "size": 859826928,
-            "download_count": 2482,
+            "download_count": 2484,
             "content_type": "application/x-apple-diskimage",
             "created_at": "2026-11-02T20:10:34Z",
             "updated_at": "2026-11-02T20:14:19Z",
@@ -686,7 +687,7 @@
             "name": "updater.jpg",
             "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/updater.jpg",
             "size": 30612,
-            "download_count": 5634,
+            "download_count": 5640,
             "content_type": "image/jpeg",
             "created_at": "2026-10-10T09:17:43Z",
             "updated_at": "2026-10-10T09:17:43Z",
@@ -781,7 +782,7 @@
             "name": "updater.jpg",
             "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.1.7/updater.jpg",
             "size": 30612,
-            "download_count": 5315,
+            "download_count": 5322,
             "content_type": "image/jpeg",
             "created_at": "2026-10-10T09:17:57Z",
             "updated_at": "2026-10-10T09:17:57Z",
@@ -851,7 +852,7 @@
             "name": "rom.zip",
             "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/rom.zip",
             "size": 250125316,
-            "download_count": 12606,
+            "download_count": 12617,
             "content_type": "application/zip",
             "created_at": "2026-07-16T02:03:01Z",
             "updated_at": "2026-07-16T02:03:27Z",
@@ -862,7 +863,7 @@
             "name": "updater.jpg",
             "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/updater.jpg",
             "size": 30612,
-            "download_count": 22340,
+            "download_count": 22378,
             "content_type": "image/jpeg",
             "created_at": "2026-10-10T09:19:27Z",
             "updated_at": "2026-10-10T09:19:27Z",
@@ -870,7 +871,7 @@
           }
         ],
         "mirror_downloads": 810,
-        "downloads": 13416,
+        "downloads": 13427,
         "download_breakdown": {
           "tag": "3.1.2",
           "mirrors": "y1-community/y1-stock-rom-mirror",
@@ -878,7 +879,7 @@
             {
               "name": "rom.zip",
               "url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/rom.zip",
-              "downloads": 12639,
+              "downloads": 12650,
               "mirror_downloads": 33
             }
           ],
@@ -957,7 +958,7 @@
             "name": "updater.jpg",
             "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.0.7/updater.jpg",
             "size": 30612,
-            "download_count": 18281,
+            "download_count": 18306,
             "content_type": "image/jpeg",
             "created_at": "2026-10-10T09:18:17Z",
             "updated_at": "2026-10-10T09:18:17Z",
@@ -2698,7 +2699,7 @@
             "name": "rom_pr1.zip",
             "browser_download_url": "https://github.com/y1-community/pr1-stock-rom/releases/download/R2-V1.34-20260208/rom_pr1.zip",
             "size": 754108851,
-            "download_count": 126,
+            "download_count": 127,
             "content_type": "application/octet-stream",
             "created_at": "2026-11-05T06:28:09Z",
             "updated_at": "2026-11-05T06:29:19Z",
@@ -2750,7 +2751,7 @@
           }
         ],
         "mirror_downloads": 0,
-        "downloads": 126,
+        "downloads": 127,
         "download_breakdown": {
           "tag": "R2-V1.34-20260208",
           "mirrors": "",
@@ -2758,7 +2759,7 @@
             {
               "name": "rom_pr1.zip",
               "url": "https://github.com/y1-community/pr1-stock-rom/releases/download/R2-V1.34-20260208/rom_pr1.zip",
-              "downloads": 126
+              "downloads": 127
             }
           ],
           "portable": []
@@ -3432,7 +3433,7 @@
             "name": "manifest.json",
             "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/manifest.json",
             "size": 4268,
-            "download_count": 2136,
+            "download_count": 2150,
             "content_type": "application/json",
             "created_at": "2026-12-19T17:15:58Z",
             "updated_at": "2026-12-19T17:15:59Z",
@@ -3443,7 +3444,7 @@
             "name": "manifest.sig",
             "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/manifest.sig",
             "size": 64,
-            "download_count": 2087,
+            "download_count": 2101,
             "content_type": "application/pgp-signature",
             "created_at": "2026-12-19T17:16:00Z",
             "updated_at": "2026-12-19T17:16:00Z",
@@ -3465,7 +3466,7 @@
             "name": "releases.json",
             "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/releases.json",
             "size": 303,
-            "download_count": 2021,
+            "download_count": 2033,
             "content_type": "application/json",
             "created_at": "2026-12-19T17:16:10Z",
             "updated_at": "2026-12-19T17:16:11Z",
@@ -3476,7 +3477,7 @@
             "name": "releases.sig",
             "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/releases.sig",
             "size": 64,
-            "download_count": 2010,
+            "download_count": 2023,
             "content_type": "application/pgp-signature",
             "created_at": "2026-12-19T17:16:12Z",
             "updated_at": "2026-12-19T17:16:12Z",
@@ -3509,7 +3510,7 @@
             "name": "Y2Linux-1.0.0-beta.9.3.71-first-install.zip",
             "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/Y2Linux-1.0.0-beta.9.3.71-first-install.zip",
             "size": 73893065,
-            "download_count": 791,
+            "download_count": 797,
             "content_type": "application/zip",
             "created_at": "2026-12-19T17:15:33Z",
             "updated_at": "2026-12-19T17:16:40Z",
@@ -3550,7 +3551,7 @@
           }
         ],
         "mirror_downloads": 36,
-        "downloads": 827,
+        "downloads": 833,
         "download_breakdown": {
           "tag": "baseline-324",
           "mirrors": "y1-community/y2linux-mirror",
@@ -3558,7 +3559,7 @@
             {
               "name": "Y2Linux-1.0.0-beta.9.3.71-first-install.zip",
               "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/Y2Linux-1.0.0-beta.9.3.71-first-install.zip",
-              "downloads": 793,
+              "downloads": 799,
               "mirror_downloads": 2
             }
           ],
@@ -7460,7 +7461,7 @@
             "name": "updater.png",
             "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v3.0.3/updater.png",
             "size": 12952,
-            "download_count": 154,
+            "download_count": 155,
             "content_type": "image/png",
             "created_at": "2026-11-14T16:11:01Z",
             "updated_at": "2026-11-14T16:11:01Z",
@@ -9461,7 +9462,7 @@
             "name": "rom_y2.zip",
             "browser_download_url": "https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.1.0-beta/rom_y2.zip",
             "size": 366781486,
-            "download_count": 955,
+            "download_count": 956,
             "content_type": "application/zip",
             "created_at": "2026-09-29T12:16:31Z",
             "updated_at": "2026-09-29T12:17:45Z",
@@ -9505,7 +9506,7 @@
             "name": "Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater.zip",
             "browser_download_url": "https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.1.0-beta/Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater.zip",
             "size": 366781486,
-            "download_count": 304,
+            "download_count": 305,
             "content_type": "application/zip",
             "created_at": "2026-07-29T08:55:08Z",
             "updated_at": "2026-07-29T09:00:07Z",
@@ -9513,7 +9514,7 @@
           }
         ],
         "mirror_downloads": 0,
-        "downloads": 1259,
+        "downloads": 1261,
         "download_breakdown": {
           "tag": "v0.1.0-beta",
           "mirrors": "",
@@ -9521,12 +9522,12 @@
             {
               "name": "rom_y2.zip",
               "url": "https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.1.0-beta/rom_y2.zip",
-              "downloads": 955
+              "downloads": 956
             },
             {
               "name": "Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater.zip",
               "url": "https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.1.0-beta/Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater.zip",
-              "downloads": 304
+              "downloads": 305
             }
           ],
           "portable": []
@@ -26597,7 +26598,7 @@
             "name": "rom.zip",
             "browser_download_url": "https://github.com/FabianZettl/inniclassic/releases/download/v1.5.2/rom.zip",
             "size": 463695576,
-            "download_count": 302,
+            "download_count": 303,
             "content_type": "application/zip",
             "created_at": "2026-11-24T14:57:03Z",
             "updated_at": "2026-11-24T14:58:31Z",
@@ -26605,7 +26606,7 @@
           }
         ],
         "mirror_downloads": 30,
-        "downloads": 332,
+        "downloads": 333,
         "download_breakdown": {
           "tag": "v1.5.2",
           "mirrors": "y1-community/inniclassic-mirror",
@@ -26613,7 +26614,7 @@
             {
               "name": "rom.zip",
               "url": "https://github.com/FabianZettl/inniclassic/releases/download/v1.5.2/rom.zip",
-              "downloads": 305,
+              "downloads": 306,
               "mirror_downloads": 3
             }
           ],
@@ -27913,7 +27914,7 @@
             "name": "rom_y1_type_a.zip",
             "browser_download_url": "https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/rom_y1_type_a.zip",
             "size": 463889710,
-            "download_count": 47,
+            "download_count": 48,
             "content_type": "application/zip",
             "created_at": "2026-12-21T22:29:36Z",
             "updated_at": "2026-12-21T22:29:50Z",
@@ -27935,7 +27936,7 @@
             "name": "rom_y2.zip",
             "browser_download_url": "https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/rom_y2.zip",
             "size": 487322915,
-            "download_count": 45,
+            "download_count": 46,
             "content_type": "application/zip",
             "created_at": "2026-12-21T22:29:36Z",
             "updated_at": "2026-12-21T22:29:54Z",
@@ -27968,7 +27969,7 @@
             "name": "update.json",
             "browser_download_url": "https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/update.json",
             "size": 348,
-            "download_count": 16,
+            "download_count": 17,
             "content_type": "application/json",
             "created_at": "2026-12-21T22:29:36Z",
             "updated_at": "2026-12-21T22:29:37Z",
@@ -27976,7 +27977,7 @@
           }
         ],
         "mirror_downloads": 22,
-        "downloads": 118,
+        "downloads": 120,
         "download_breakdown": {
           "tag": "20261221-beta",
           "mirrors": "y1-community/classy-mirror",
@@ -27984,7 +27985,7 @@
             {
               "name": "rom_y1_type_a.zip",
               "url": "https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/rom_y1_type_a.zip",
-              "downloads": 48,
+              "downloads": 49,
               "mirror_downloads": 1
             },
             {
@@ -27996,7 +27997,7 @@
             {
               "name": "rom_y2.zip",
               "url": "https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/rom_y2.zip",
-              "downloads": 46,
+              "downloads": 47,
               "mirror_downloads": 1
             }
           ],
@@ -31863,7 +31864,7 @@
             "name": "Classy-20261117.apk",
             "browser_download_url": "https://github.com/ClassyPlayer/Classy/releases/download/20261117/Classy-20261117.apk",
             "size": 25264576,
-            "download_count": 64,
+            "download_count": 65,
             "content_type": "application/vnd.android.package-archive",
             "created_at": "2026-11-17T19:16:55Z",
             "updated_at": "2026-11-17T19:16:56Z",
@@ -35274,7 +35275,7 @@
             "name": "rom_y2.zip",
             "browser_download_url": "https://github.com/SchulzCode/Y2Player/releases/download/Release2.5/rom_y2.zip",
             "size": 296365314,
-            "download_count": 1574,
+            "download_count": 1580,
             "content_type": "application/zip",
             "created_at": "2026-09-04T19:37:37Z",
             "updated_at": "2026-09-04T19:38:42Z",
@@ -35285,7 +35286,7 @@
             "name": "system.img",
             "browser_download_url": "https://github.com/SchulzCode/Y2Player/releases/download/Release2.5/system.img",
             "size": 369235868,
-            "download_count": 83,
+            "download_count": 85,
             "content_type": "application/octet-stream",
             "created_at": "2026-09-04T19:35:24Z",
             "updated_at": "2026-09-04T19:37:34Z",
@@ -35293,7 +35294,7 @@
           }
         ],
         "mirror_downloads": 75,
-        "downloads": 1649,
+        "downloads": 1655,
         "download_breakdown": {
           "tag": "Release2.5",
           "mirrors": "y1-community/y2player-mirror",
@@ -35301,7 +35302,7 @@
             {
               "name": "rom_y2.zip",
               "url": "https://github.com/SchulzCode/Y2Player/releases/download/Release2.5/rom_y2.zip",
-              "downloads": 1587,
+              "downloads": 1593,
               "mirror_downloads": 13
             }
           ],
@@ -36793,7 +36794,7 @@
             "name": "rom_y2-windows.zip",
             "browser_download_url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-windows.zip",
             "size": 533097158,
-            "download_count": 156,
+            "download_count": 157,
             "content_type": "application/zip",
             "created_at": "2026-11-27T16:19:57Z",
             "updated_at": "2026-11-27T16:20:42Z",
@@ -36823,7 +36824,7 @@
           }
         ],
         "mirror_downloads": 0,
-        "downloads": 284,
+        "downloads": 285,
         "download_breakdown": {
           "tag": "3.2.8-fm",
           "mirrors": "",
@@ -36856,7 +36857,7 @@
             {
               "name": "rom_y2-windows.zip",
               "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-windows.zip",
-              "downloads": 156
+              "downloads": 157
             },
             {
               "name": "rom_y2.zip",
@@ -38523,7 +38524,7 @@
             "name": "rom.zip",
             "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/rom.zip",
             "size": 6172639,
-            "download_count": 494,
+            "download_count": 506,
             "content_type": "application/x-zip-compressed",
             "created_at": "2026-12-21T17:56:31Z",
             "updated_at": "2026-12-21T17:56:33Z",
@@ -38531,7 +38532,7 @@
           }
         ],
         "mirror_downloads": 13,
-        "downloads": 599,
+        "downloads": 611,
         "download_breakdown": {
           "tag": "2.2.2",
           "mirrors": "y1-community/nugget-y1-mirror",
@@ -38563,7 +38564,7 @@
             {
               "name": "rom.zip",
               "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/rom.zip",
-              "downloads": 495,
+              "downloads": 507,
               "mirror_downloads": 1
             }
           ],
@@ -59159,7 +59160,7 @@
             "name": "Lithium.Beta.v7.1.06.13.25.zip",
             "browser_download_url": "https://github.com/NoahDomingues/Lithium/releases/download/v7.1.06.13.25/Lithium.Beta.v7.1.06.13.25.zip",
             "size": 307094451,
-            "download_count": 1441,
+            "download_count": 1442,
             "content_type": "application/x-zip-compressed",
             "created_at": "2025-06-13T12:52:32Z",
             "updated_at": "2025-06-13T12:54:48Z",
@@ -59167,7 +59168,7 @@
           }
         ],
         "mirror_downloads": 0,
-        "downloads": 1441,
+        "downloads": 1442,
         "download_breakdown": {
           "tag": "v7.1.06.13.25",
           "mirrors": "",
@@ -59175,7 +59176,7 @@
             {
               "name": "Lithium.Beta.v7.1.06.13.25.zip",
               "url": "https://github.com/NoahDomingues/Lithium/releases/download/v7.1.06.13.25/Lithium.Beta.v7.1.06.13.25.zip",
-              "downloads": 1441
+              "downloads": 1442
             }
           ],
           "portable": []
@@ -59820,7 +59821,7 @@
             "name": "rom_y2.zip",
             "browser_download_url": "https://github.com/y1-community/rockbox-vpod/releases/download/4.0/rom_y2.zip",
             "size": 107086360,
-            "download_count": 25,
+            "download_count": 40,
             "content_type": "application/zip",
             "created_at": "2026-12-24T17:42:48Z",
             "updated_at": "2026-12-24T17:43:15Z",
@@ -59839,7 +59840,7 @@
           }
         ],
         "mirror_downloads": 7,
-        "downloads": 32,
+        "downloads": 47,
         "download_breakdown": {
           "tag": "4.0",
           "mirrors": "y1-community/rockbox-vpod-mirror",
@@ -59847,7 +59848,7 @@
             {
               "name": "rom_y2.zip",
               "url": "https://github.com/y1-community/rockbox-vpod/releases/download/4.0/rom_y2.zip",
-              "downloads": 26,
+              "downloads": 41,
               "mirror_downloads": 1
             }
           ],
@@ -60077,7 +60078,7 @@
             "name": "rom_y2.zip",
             "browser_download_url": "https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/rom_y2.zip",
             "size": 169436109,
-            "download_count": 3,
+            "download_count": 6,
             "content_type": "application/zip",
             "created_at": "2026-12-24T17:42:06Z",
             "updated_at": "2026-12-24T17:42:45Z",
@@ -60096,7 +60097,7 @@
           }
         ],
         "mirror_downloads": 7,
-        "downloads": 10,
+        "downloads": 13,
         "download_breakdown": {
           "tag": "0.5.5",
           "mirrors": "y1-community/repriseos-vpod-mirror",
@@ -60104,7 +60105,7 @@
             {
               "name": "rom_y2.zip",
               "url": "https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/rom_y2.zip",
-              "downloads": 4,
+              "downloads": 7,
               "mirror_downloads": 1
             }
           ],
@@ -129129,15 +129130,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/918565778"
           },
           {
-            "id": 935107772,
+            "id": 936678556,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261221-beta/stats.txt",
             "size": 8307,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:57:29Z",
-            "updated_at": "2026-12-24T14:57:29Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935107772"
+            "created_at": "2026-12-24T20:44:47Z",
+            "updated_at": "2026-12-24T20:44:48Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936678556"
           },
           {
             "id": 918565777,
@@ -129555,15 +129556,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/887950327"
           },
           {
-            "id": 935107518,
+            "id": 936678396,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261215-beta.2/stats.txt",
             "size": 8313,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:57:26Z",
-            "updated_at": "2026-12-24T14:57:26Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935107518"
+            "created_at": "2026-12-24T20:44:45Z",
+            "updated_at": "2026-12-24T20:44:45Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936678396"
           },
           {
             "id": 887950325,
@@ -129981,15 +129982,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/885218190"
           },
           {
-            "id": 935107268,
+            "id": 936678211,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261215-beta/stats.txt",
             "size": 8303,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:57:23Z",
-            "updated_at": "2026-12-24T14:57:23Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935107268"
+            "created_at": "2026-12-24T20:44:42Z",
+            "updated_at": "2026-12-24T20:44:43Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936678211"
           },
           {
             "id": 885218204,
@@ -130407,15 +130408,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/874214518"
           },
           {
-            "id": 935107000,
+            "id": 936678067,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261213-beta/stats.txt",
             "size": 8305,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:57:19Z",
-            "updated_at": "2026-12-24T14:57:20Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935107000"
+            "created_at": "2026-12-24T20:44:40Z",
+            "updated_at": "2026-12-24T20:44:40Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936678067"
           },
           {
             "id": 874214526,
@@ -130833,15 +130834,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/825703420"
           },
           {
-            "id": 935106739,
+            "id": 936677916,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261202-beta/stats.txt",
             "size": 8314,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:57:16Z",
-            "updated_at": "2026-12-24T14:57:16Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935106739"
+            "created_at": "2026-12-24T20:44:38Z",
+            "updated_at": "2026-12-24T20:44:38Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936677916"
           },
           {
             "id": 825703421,
@@ -131259,15 +131260,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/816244963"
           },
           {
-            "id": 935106469,
+            "id": 936677778,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261201-beta/stats.txt",
             "size": 8307,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:57:13Z",
-            "updated_at": "2026-12-24T14:57:13Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935106469"
+            "created_at": "2026-12-24T20:44:36Z",
+            "updated_at": "2026-12-24T20:44:36Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936677778"
           },
           {
             "id": 816244965,
@@ -131685,15 +131686,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/810616743"
           },
           {
-            "id": 935106250,
+            "id": 936677617,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261129-beta.2/stats.txt",
             "size": 8307,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:57:09Z",
-            "updated_at": "2026-12-24T14:57:10Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935106250"
+            "created_at": "2026-12-24T20:44:34Z",
+            "updated_at": "2026-12-24T20:44:34Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936677617"
           },
           {
             "id": 810616737,
@@ -132111,15 +132112,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/808543297"
           },
           {
-            "id": 935106036,
+            "id": 936677433,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261129-beta/stats.txt",
             "size": 8309,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:57:06Z",
-            "updated_at": "2026-12-24T14:57:07Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935106036"
+            "created_at": "2026-12-24T20:44:31Z",
+            "updated_at": "2026-12-24T20:44:32Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936677433"
           },
           {
             "id": 808543303,
@@ -132537,15 +132538,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/798297661"
           },
           {
-            "id": 935105828,
+            "id": 936677242,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261126-beta.2/stats.txt",
             "size": 8311,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:57:03Z",
-            "updated_at": "2026-12-24T14:57:04Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935105828"
+            "created_at": "2026-12-24T20:44:29Z",
+            "updated_at": "2026-12-24T20:44:30Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936677242"
           },
           {
             "id": 798297664,
@@ -132963,15 +132964,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/792081925"
           },
           {
-            "id": 935105616,
+            "id": 936677098,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261125-beta/stats.txt",
             "size": 8304,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:57:00Z",
-            "updated_at": "2026-12-24T14:57:01Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935105616"
+            "created_at": "2026-12-24T20:44:27Z",
+            "updated_at": "2026-12-24T20:44:27Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936677098"
           },
           {
             "id": 792081923,
@@ -133389,15 +133390,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/789373677"
           },
           {
-            "id": 935105395,
+            "id": 936676959,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261124-beta.4/stats.txt",
             "size": 8306,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:56:57Z",
-            "updated_at": "2026-12-24T14:56:57Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935105395"
+            "created_at": "2026-12-24T20:44:25Z",
+            "updated_at": "2026-12-24T20:44:25Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936676959"
           },
           {
             "id": 789373689,
@@ -134241,15 +134242,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/785354401"
           },
           {
-            "id": 935105209,
+            "id": 936676765,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261123-beta/stats.txt",
             "size": 8304,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:56:54Z",
-            "updated_at": "2026-12-24T14:56:54Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935105209"
+            "created_at": "2026-12-24T20:44:23Z",
+            "updated_at": "2026-12-24T20:44:23Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936676765"
           },
           {
             "id": 785354396,
@@ -134667,15 +134668,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/778386079"
           },
           {
-            "id": 935104799,
+            "id": 936676597,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261122-beta/stats.txt",
             "size": 8315,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:56:51Z",
-            "updated_at": "2026-12-24T14:56:51Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935104799"
+            "created_at": "2026-12-24T20:44:21Z",
+            "updated_at": "2026-12-24T20:44:21Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936676597"
           },
           {
             "id": 778386086,
@@ -135093,15 +135094,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/772197306"
           },
           {
-            "id": 935104563,
+            "id": 936676462,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261120-beta/stats.txt",
             "size": 8314,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:56:48Z",
-            "updated_at": "2026-12-24T14:56:48Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935104563"
+            "created_at": "2026-12-24T20:44:18Z",
+            "updated_at": "2026-12-24T20:44:19Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936676462"
           },
           {
             "id": 772197302,
@@ -135519,15 +135520,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/767845925"
           },
           {
-            "id": 935104248,
+            "id": 936676312,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261119-beta/stats.txt",
             "size": 8315,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:56:44Z",
-            "updated_at": "2026-12-24T14:56:45Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935104248"
+            "created_at": "2026-12-24T20:44:16Z",
+            "updated_at": "2026-12-24T20:44:17Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936676312"
           },
           {
             "id": 767845927,
@@ -135780,15 +135781,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/764817409"
           },
           {
-            "id": 935104010,
+            "id": 936676177,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261118-beta/stats.txt",
             "size": 4293,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:56:41Z",
-            "updated_at": "2026-12-24T14:56:42Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935104010"
+            "created_at": "2026-12-24T20:44:14Z",
+            "updated_at": "2026-12-24T20:44:15Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936676177"
           },
           {
             "id": 764817448,
@@ -135960,15 +135961,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/760813256"
           },
           {
-            "id": 935103786,
+            "id": 936676037,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261117/stats.txt",
             "size": 4299,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:56:38Z",
-            "updated_at": "2026-12-24T14:56:39Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935103786"
+            "created_at": "2026-12-24T20:44:12Z",
+            "updated_at": "2026-12-24T20:44:13Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936676037"
           },
           {
             "id": 760813317,
@@ -136140,15 +136141,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/756678731"
           },
           {
-            "id": 935103618,
+            "id": 936675928,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261116-beta.2/stats.txt",
             "size": 4295,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:56:35Z",
-            "updated_at": "2026-12-24T14:56:36Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935103618"
+            "created_at": "2026-12-24T20:44:10Z",
+            "updated_at": "2026-12-24T20:44:10Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936675928"
           },
           {
             "id": 756678832,
@@ -136320,15 +136321,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/755156435"
           },
           {
-            "id": 935103335,
+            "id": 936675777,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261116-beta/stats.txt",
             "size": 4293,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:56:32Z",
-            "updated_at": "2026-12-24T14:56:32Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935103335"
+            "created_at": "2026-12-24T20:44:08Z",
+            "updated_at": "2026-12-24T20:44:08Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936675777"
           },
           {
             "id": 755156473,
@@ -136654,15 +136655,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/755131246"
           },
           {
-            "id": 935103109,
+            "id": 936675642,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261115-beta/stats.txt",
             "size": 5641,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:56:29Z",
-            "updated_at": "2026-12-24T14:56:30Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935103109"
+            "created_at": "2026-12-24T20:44:06Z",
+            "updated_at": "2026-12-24T20:44:06Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936675642"
           },
           {
             "id": 752232481,
@@ -136981,15 +136982,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/742490318"
           },
           {
-            "id": 935102826,
+            "id": 936675535,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/y1-exp.2/stats.txt",
             "size": 6504,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:56:26Z",
-            "updated_at": "2026-12-24T14:56:26Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935102826"
+            "created_at": "2026-12-24T20:44:04Z",
+            "updated_at": "2026-12-24T20:44:04Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936675535"
           },
           {
             "id": 742490338,
@@ -137361,15 +137362,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/755106458"
           },
           {
-            "id": 935102553,
+            "id": 936675393,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261113-beta/stats.txt",
             "size": 5646,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:56:23Z",
-            "updated_at": "2026-12-24T14:56:23Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935102553"
+            "created_at": "2026-12-24T20:44:02Z",
+            "updated_at": "2026-12-24T20:44:02Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936675393"
           },
           {
             "id": 745504657,
@@ -137930,15 +137931,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/755080942"
           },
           {
-            "id": 935102280,
+            "id": 936675270,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261112/stats.txt",
             "size": 6973,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:56:20Z",
-            "updated_at": "2026-12-24T14:56:20Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935102280"
+            "created_at": "2026-12-24T20:43:59Z",
+            "updated_at": "2026-12-24T20:44:00Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936675270"
           },
           {
             "id": 740289585,
@@ -138569,15 +138570,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/755055445"
           },
           {
-            "id": 935101597,
+            "id": 936675024,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261111/stats.txt",
             "size": 6967,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:56:13Z",
-            "updated_at": "2026-12-24T14:56:14Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935101597"
+            "created_at": "2026-12-24T20:43:55Z",
+            "updated_at": "2026-12-24T20:43:55Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936675024"
           },
           {
             "id": 735642988,
@@ -138966,15 +138967,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/737202102"
           },
           {
-            "id": 935101855,
+            "id": 936675127,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/y1-exp.1/stats.txt",
             "size": 6365,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:56:16Z",
-            "updated_at": "2026-12-24T14:56:17Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935101855"
+            "created_at": "2026-12-24T20:43:57Z",
+            "updated_at": "2026-12-24T20:43:57Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936675127"
           },
           {
             "id": 737202120,
@@ -139511,15 +139512,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/755032262"
           },
           {
-            "id": 935101342,
+            "id": 936674885,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261110/stats.txt",
             "size": 7026,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:56:10Z",
-            "updated_at": "2026-12-24T14:56:10Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935101342"
+            "created_at": "2026-12-24T20:43:53Z",
+            "updated_at": "2026-12-24T20:43:53Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936674885"
           },
           {
             "id": 733559900,
@@ -140150,15 +140151,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/754979032"
           },
           {
-            "id": 935100744,
+            "id": 936674610,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261107/stats.txt",
             "size": 6969,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:56:04Z",
-            "updated_at": "2026-12-24T14:56:04Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935100744"
+            "created_at": "2026-12-24T20:43:48Z",
+            "updated_at": "2026-12-24T20:43:49Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936674610"
           },
           {
             "id": 722350540,
@@ -140789,15 +140790,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/754957894"
           },
           {
-            "id": 935100513,
+            "id": 936674463,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261106/stats.txt",
             "size": 7027,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:56:00Z",
-            "updated_at": "2026-12-24T14:56:01Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935100513"
+            "created_at": "2026-12-24T20:43:46Z",
+            "updated_at": "2026-12-24T20:43:47Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936674463"
           },
           {
             "id": 722335896,
@@ -141428,15 +141429,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/754936002"
           },
           {
-            "id": 935100315,
+            "id": 936674261,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261105/stats.txt",
             "size": 7031,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:55:57Z",
-            "updated_at": "2026-12-24T14:55:58Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935100315"
+            "created_at": "2026-12-24T20:43:44Z",
+            "updated_at": "2026-12-24T20:43:45Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936674261"
           },
           {
             "id": 722320933,
@@ -142067,15 +142068,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/754912699"
           },
           {
-            "id": 935100090,
+            "id": 936674092,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261104/stats.txt",
             "size": 6973,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:55:54Z",
-            "updated_at": "2026-12-24T14:55:55Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935100090"
+            "created_at": "2026-12-24T20:43:42Z",
+            "updated_at": "2026-12-24T20:43:42Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936674092"
           },
           {
             "id": 722306136,
@@ -142706,15 +142707,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/754889382"
           },
           {
-            "id": 935099909,
+            "id": 936673911,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261017/stats.txt",
             "size": 7032,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:55:51Z",
-            "updated_at": "2026-12-24T14:55:51Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935099909"
+            "created_at": "2026-12-24T20:43:39Z",
+            "updated_at": "2026-12-24T20:43:40Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936673911"
           },
           {
             "id": 722290187,
@@ -143334,15 +143335,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/754862709"
           },
           {
-            "id": 935099702,
+            "id": 936673728,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261013/stats.txt",
             "size": 6909,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:55:48Z",
-            "updated_at": "2026-12-24T14:55:49Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935099702"
+            "created_at": "2026-12-24T20:43:36Z",
+            "updated_at": "2026-12-24T20:43:37Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936673728"
           },
           {
             "id": 722274713,
@@ -143962,15 +143963,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/754839834"
           },
           {
-            "id": 935099472,
+            "id": 936673513,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261012/stats.txt",
             "size": 6971,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:55:45Z",
-            "updated_at": "2026-12-24T14:55:45Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935099472"
+            "created_at": "2026-12-24T20:43:34Z",
+            "updated_at": "2026-12-24T20:43:34Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936673513"
           },
           {
             "id": 722259875,
@@ -144590,15 +144591,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/754820304"
           },
           {
-            "id": 935099250,
+            "id": 936673320,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261011/stats.txt",
             "size": 6847,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:55:42Z",
-            "updated_at": "2026-12-24T14:55:42Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935099250"
+            "created_at": "2026-12-24T20:43:31Z",
+            "updated_at": "2026-12-24T20:43:31Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936673320"
           },
           {
             "id": 722243869,
@@ -145218,15 +145219,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/754795361"
           },
           {
-            "id": 935099012,
+            "id": 936673142,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261008/stats.txt",
             "size": 6968,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:55:39Z",
-            "updated_at": "2026-12-24T14:55:40Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935099012"
+            "created_at": "2026-12-24T20:43:28Z",
+            "updated_at": "2026-12-24T20:43:29Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936673142"
           },
           {
             "id": 722225923,
@@ -145846,15 +145847,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/754771784"
           },
           {
-            "id": 935098784,
+            "id": 936672981,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261007/stats.txt",
             "size": 6907,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:55:36Z",
-            "updated_at": "2026-12-24T14:55:37Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935098784"
+            "created_at": "2026-12-24T20:43:26Z",
+            "updated_at": "2026-12-24T20:43:26Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936672981"
           },
           {
             "id": 722208656,
@@ -146474,15 +146475,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/754750509"
           },
           {
-            "id": 935098558,
+            "id": 936672845,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261006/stats.txt",
             "size": 6909,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:55:33Z",
-            "updated_at": "2026-12-24T14:55:34Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935098558"
+            "created_at": "2026-12-24T20:43:23Z",
+            "updated_at": "2026-12-24T20:43:23Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936672845"
           },
           {
             "id": 722193347,
@@ -147102,15 +147103,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/754725368"
           },
           {
-            "id": 935098342,
+            "id": 936672687,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261001/stats.txt",
             "size": 6971,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:55:30Z",
-            "updated_at": "2026-12-24T14:55:31Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935098342"
+            "created_at": "2026-12-24T20:43:20Z",
+            "updated_at": "2026-12-24T20:43:21Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936672687"
           },
           {
             "id": 722174982,
@@ -147730,15 +147731,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/754707218"
           },
           {
-            "id": 935098118,
+            "id": 936672509,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20260929/stats.txt",
             "size": 6846,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:55:27Z",
-            "updated_at": "2026-12-24T14:55:28Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935098118"
+            "created_at": "2026-12-24T20:43:17Z",
+            "updated_at": "2026-12-24T20:43:18Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936672509"
           },
           {
             "id": 722157712,
@@ -148358,15 +148359,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/754686465"
           },
           {
-            "id": 935097881,
+            "id": 936672348,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20260928/stats.txt",
             "size": 6848,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:55:24Z",
-            "updated_at": "2026-12-24T14:55:25Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935097881"
+            "created_at": "2026-12-24T20:43:14Z",
+            "updated_at": "2026-12-24T20:43:15Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936672348"
           },
           {
             "id": 722139805,
@@ -148986,15 +148987,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/754649964"
           },
           {
-            "id": 935097466,
+            "id": 936671987,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20260927/stats.txt",
             "size": 6788,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:55:18Z",
-            "updated_at": "2026-12-24T14:55:19Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935097466"
+            "created_at": "2026-12-24T20:43:09Z",
+            "updated_at": "2026-12-24T20:43:09Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936671987"
           }
         ],
         "mirror_downloads": 0,
@@ -149614,15 +149615,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/755005914"
           },
           {
-            "id": 935100942,
+            "id": 936674752,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20261107-v2/stats.txt",
             "size": 7036,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:56:07Z",
-            "updated_at": "2026-12-24T14:56:07Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935100942"
+            "created_at": "2026-12-24T20:43:50Z",
+            "updated_at": "2026-12-24T20:43:51Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936674752"
           },
           {
             "id": 722367271,
@@ -150242,15 +150243,15 @@
             "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/754669352"
           },
           {
-            "id": 935097702,
+            "id": 936672186,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/classy-mirror/releases/download/20260928-build.6/stats.txt",
             "size": 6976,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:55:21Z",
-            "updated_at": "2026-12-24T14:55:22Z",
-            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/935097702"
+            "created_at": "2026-12-24T20:43:12Z",
+            "updated_at": "2026-12-24T20:43:12Z",
+            "url": "https://api.github.com/repos/y1-community/classy-mirror/releases/assets/936672186"
           },
           {
             "id": 722123547,
@@ -151274,15 +151275,15 @@
             "url": "https://api.github.com/repos/y1-community/better-y-mirror/releases/assets/832968734"
           },
           {
-            "id": 935095857,
+            "id": 936671146,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/stats.txt",
             "size": 5889,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:54:59Z",
-            "updated_at": "2026-12-24T14:54:59Z",
-            "url": "https://api.github.com/repos/y1-community/better-y-mirror/releases/assets/935095857"
+            "created_at": "2026-12-24T20:42:53Z",
+            "updated_at": "2026-12-24T20:42:53Z",
+            "url": "https://api.github.com/repos/y1-community/better-y-mirror/releases/assets/936671146"
           }
         ],
         "mirror_downloads": 0,
@@ -151467,15 +151468,15 @@
             "url": "https://api.github.com/repos/y1-community/better-y-mirror/releases/assets/706111766"
           },
           {
-            "id": 935095691,
+            "id": 936671013,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.1.0/stats.txt",
             "size": 4035,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:54:57Z",
-            "updated_at": "2026-12-24T14:54:57Z",
-            "url": "https://api.github.com/repos/y1-community/better-y-mirror/releases/assets/935095691"
+            "created_at": "2026-12-24T20:42:51Z",
+            "updated_at": "2026-12-24T20:42:51Z",
+            "url": "https://api.github.com/repos/y1-community/better-y-mirror/releases/assets/936671013"
           }
         ],
         "mirror_downloads": 0,
@@ -151614,15 +151615,15 @@
             "url": "https://api.github.com/repos/y1-community/better-y-mirror/releases/assets/733008365"
           },
           {
-            "id": 935095508,
+            "id": 936670882,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.0.0/stats.txt",
             "size": 3848,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T14:54:55Z",
-            "updated_at": "2026-12-24T14:54:55Z",
-            "url": "https://api.github.com/repos/y1-community/better-y-mirror/releases/assets/935095508"
+            "created_at": "2026-12-24T20:42:48Z",
+            "updated_at": "2026-12-24T20:42:49Z",
+            "url": "https://api.github.com/repos/y1-community/better-y-mirror/releases/assets/936670882"
           }
         ],
         "mirror_downloads": 0,
@@ -153244,7 +153245,7 @@
             "name": "installer.exe",
             "browser_download_url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/installer.exe",
             "size": 98323238,
-            "download_count": 424,
+            "download_count": 425,
             "content_type": "application/x-msdownload",
             "created_at": "2026-11-22T20:54:58Z",
             "updated_at": "2026-11-22T20:55:37Z",
@@ -154153,7 +154154,7 @@
             "name": "Innioasis.Updater.for.Mac.dmg",
             "browser_download_url": "https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/Innioasis.Updater.for.Mac.dmg",
             "size": 109258325,
-            "download_count": 2140,
+            "download_count": 2143,
             "content_type": "application/x-diskcopy",
             "created_at": "2026-11-22T20:38:05Z",
             "updated_at": "2026-11-22T20:38:29Z",
@@ -154164,7 +154165,7 @@
             "name": "installer.exe",
             "browser_download_url": "https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/installer.exe",
             "size": 98323238,
-            "download_count": 5178,
+            "download_count": 5192,
             "content_type": "application/x-msdownload",
             "created_at": "2026-11-22T20:52:29Z",
             "updated_at": "2026-11-22T20:52:56Z",
@@ -154340,7 +154341,7 @@
             "name": "UpdaterCE.appimage",
             "browser_download_url": "https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE.appimage",
             "size": 247806456,
-            "download_count": 990,
+            "download_count": 991,
             "content_type": "application/octet-stream",
             "created_at": "2026-11-24T16:50:39Z",
             "updated_at": "2026-11-24T16:53:04Z",
@@ -158276,7 +158277,7 @@
       "default_branch": "main",
       "stargazers_count": 86,
       "forks_count": 17,
-      "open_issues_count": 24,
+      "open_issues_count": 25,
       "updated_at": "2026-12-23T03:56:14Z",
       "pushed_at": "2026-12-20T18:31:23Z",
       "license": ""
@@ -158722,7 +158723,7 @@
       "forks_count": 0,
       "open_issues_count": 0,
       "updated_at": "2026-11-22T17:23:36Z",
-      "pushed_at": "2026-12-24T14:54:50Z",
+      "pushed_at": "2026-12-24T20:42:43Z",
       "license": "NOASSERTION"
     },
     "y1-community/y1-ata-rom-mirror": {
@@ -158770,7 +158771,7 @@
       "forks_count": 0,
       "open_issues_count": 0,
       "updated_at": "2026-12-24T01:04:09Z",
-      "pushed_at": "2026-12-24T19:38:43Z",
+      "pushed_at": "2026-12-24T21:08:08Z",
       "license": "AGPL-3.0"
     },
     "y1-community/sonorapocket-mirror": {
@@ -158806,7 +158807,7 @@
       "forks_count": 16,
       "open_issues_count": 5,
       "updated_at": "2026-11-18T23:37:51Z",
-      "pushed_at": "2026-12-24T20:38:21Z",
+      "pushed_at": "2026-12-24T21:25:30Z",
       "license": "GPL-3.0"
     }
   },
@@ -191880,7 +191881,7 @@
                   "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-windows.zip",
                   "size": 533097158,
                   "sha256": "8a253d1a66f7356d50df0f9d063140f3ac44ab0f3142f660d6a0c9a64bb07035",
-                  "download_count": 156,
+                  "download_count": 157,
                   "fallback_url": "https://github.com/ryan-specter/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-windows.zip"
                 },
                 "windows-legacy": {
@@ -208068,7 +208069,7 @@
             "name": "installer.exe",
             "browser_download_url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/installer.exe",
             "size": 98323238,
-            "download_count": 424,
+            "download_count": 425,
             "content_type": "application/x-msdownload",
             "created_at": "2026-11-22T20:54:58Z",
             "updated_at": "2026-11-22T20:55:37Z",
@@ -208977,7 +208978,7 @@
             "name": "Innioasis.Updater.for.Mac.dmg",
             "browser_download_url": "https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/Innioasis.Updater.for.Mac.dmg",
             "size": 109258325,
-            "download_count": 2140,
+            "download_count": 2143,
             "content_type": "application/x-diskcopy",
             "created_at": "2026-11-22T20:38:05Z",
             "updated_at": "2026-11-22T20:38:29Z",
@@ -208988,7 +208989,7 @@
             "name": "installer.exe",
             "browser_download_url": "https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/installer.exe",
             "size": 98323238,
-            "download_count": 5178,
+            "download_count": 5192,
             "content_type": "application/x-msdownload",
             "created_at": "2026-11-22T20:52:29Z",
             "updated_at": "2026-11-22T20:52:56Z",
@@ -209164,7 +209165,7 @@
             "name": "UpdaterCE.appimage",
             "browser_download_url": "https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE.appimage",
             "size": 247806456,
-            "download_count": 990,
+            "download_count": 991,
             "content_type": "application/octet-stream",
             "created_at": "2026-11-24T16:50:39Z",
             "updated_at": "2026-11-24T16:53:04Z",

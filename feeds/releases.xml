@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<releases_backup generated_at="2026-12-24T20:39:00Z">
-  <repository name="y1-community/y1-stock-rom" downloads="127290" release_count="11" stars="9" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark="">
+<releases_backup generated_at="2026-12-24T21:26:15Z">
+  <repository name="y1-community/y1-stock-rom" downloads="127440" release_count="11" stars="9" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark="">
     <release id="460526281" tag_name="3.2.8-fm" name="System Software 3.2.8 for Innioasis Y2" published_at="2026-11-27T11:39:40Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.2.8-fm" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark_url="">
       <body>## What&#x27;s in this update?
 
@@ -37,7 +37,7 @@ The current Y2 firmware, and the one to install. It fixes the two cosmetic bugs 
 Install it with Updater CE (https://innioasis.app/guide.html), or flash the release ZIP with SP Flash Tool or MTK Client using the drivers for your system. Downloads, notes and guides: https://innioasis.app/firmware.html?model=Y2&amp;software=original-y1
 </body>
       <assets>
-        <asset id="800253406" name="rom_y2.zip" size="343937239" download_count="3454" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.8-fm/rom_y2.zip"/>
+        <asset id="800253406" name="rom_y2.zip" size="343937239" download_count="3477" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.8-fm/rom_y2.zip"/>
       </assets>
     </release>
     <release id="444843295" tag_name="3.2.4-fm" name="Original System Software 3.2.4 for Innioasis Y2" published_at="2026-11-13T23:34:58Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.2.4-fm" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark_url="">
@@ -80,7 +80,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
 </body>
       <assets>
         <asset id="748854114" name="rom_y2.zip" size="343742697" download_count="1122" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/rom_y2.zip"/>
-        <asset id="746061830" name="updater.jpg" size="30612" download_count="14050" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg"/>
+        <asset id="746061830" name="updater.jpg" size="30612" download_count="14082" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg"/>
       </assets>
     </release>
     <release id="387902888" tag_name="3.2.1" name="System Software 3.2.1 for Innioasis Y2" published_at="2026-09-13T13:11:31Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.2.1" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.1/updater.jpg" icon_dark_url="">
@@ -113,7 +113,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
 </body>
       <assets>
         <asset id="561232474" name="rom_y2.zip" size="355560849" download_count="2411" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.1/rom_y2.zip"/>
-        <asset id="627525120" name="updater.jpg" size="30612" download_count="6054" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.1/updater.jpg"/>
+        <asset id="627525120" name="updater.jpg" size="30612" download_count="6060" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.1/updater.jpg"/>
       </assets>
     </release>
     <release id="387891487" tag_name="3.2.0-fm" name="System Software 3.2.0 for Innioasis Y2 with FM Radio" published_at="2026-09-13T12:42:26Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.2.0-fm" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/updater.jpg" icon_dark_url="">
@@ -156,8 +156,8 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
 </body>
       <assets>
         <asset id="561172655" name="rom_y2.zip" size="355558382" download_count="1180" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/rom_y2.zip"/>
-        <asset id="703033870" name="system.img" size="859826928" download_count="2482" content_type="application/x-apple-diskimage" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/system.img"/>
-        <asset id="627525519" name="updater.jpg" size="30612" download_count="5634" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/updater.jpg"/>
+        <asset id="703033870" name="system.img" size="859826928" download_count="2484" content_type="application/x-apple-diskimage" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/system.img"/>
+        <asset id="627525519" name="updater.jpg" size="30612" download_count="5640" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/updater.jpg"/>
       </assets>
     </release>
     <release id="343049934" tag_name="3.1.7" name="Original System Software 3.1.7 for Innioasis Y2" published_at="2026-06-22T17:03:20Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.1.7" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.7/updater.jpg" icon_dark_url="">
@@ -202,7 +202,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
 </body>
       <assets>
         <asset id="454784243" name="rom_y2.zip" size="354780496" download_count="1674" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.7/rom_y2.zip"/>
-        <asset id="627526019" name="updater.jpg" size="30612" download_count="5315" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.7/updater.jpg"/>
+        <asset id="627526019" name="updater.jpg" size="30612" download_count="5322" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.7/updater.jpg"/>
       </assets>
     </release>
     <release id="354826587" tag_name="3.1.2" name="Original System Software 3.1.2 for Innioasis Y1" published_at="2026-07-16T02:03:48Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.1.2" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/updater.jpg" icon_dark_url="">
@@ -242,8 +242,8 @@ The final Y1 stock release, and the one to be on. It features improved support f
 Install it with Updater CE (https://innioasis.app/guide.html), or flash the release ZIP with SP Flash Tool or MTK Client using the drivers for your system. Downloads, notes and guides: https://innioasis.app/firmware.html?model=Y1&amp;software=original-y1
 </body>
       <assets>
-        <asset id="478638297" name="rom.zip" size="250125316" download_count="12606" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/rom.zip"/>
-        <asset id="627528645" name="updater.jpg" size="30612" download_count="22340" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/updater.jpg"/>
+        <asset id="478638297" name="rom.zip" size="250125316" download_count="12617" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/rom.zip"/>
+        <asset id="627528645" name="updater.jpg" size="30612" download_count="22378" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/updater.jpg"/>
       </assets>
     </release>
     <release id="312645750" tag_name="3.0.7" name="System Software 3.0.7 for Innioasis Y1" published_at="2026-04-23T09:52:31Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.0.7" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.0.7/updater.jpg" icon_dark_url="">
@@ -280,7 +280,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
 </body>
       <assets>
         <asset id="404575917" name="rom.zip" size="249544334" download_count="8329" content_type="application/x-zip-compressed" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.0.7/rom.zip"/>
-        <asset id="627526526" name="updater.jpg" size="30612" download_count="18281" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.0.7/updater.jpg"/>
+        <asset id="627526526" name="updater.jpg" size="30612" download_count="18306" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.0.7/updater.jpg"/>
       </assets>
     </release>
     <release id="269918612" tag_name="3.0.2" name="System Software 3.0.2" published_at="2025-12-12T15:15:38Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.0.2" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.0.2/updater.jpg" icon_dark_url="">
@@ -887,7 +887,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=R1&gt;</body>
       </assets>
     </release>
   </repository>
-  <repository name="y1-community/pr1-stock-rom" downloads="145" release_count="1" stars="0" icon="" icon_dark="">
+  <repository name="y1-community/pr1-stock-rom" downloads="146" release_count="1" stars="0" icon="" icon_dark="">
     <release id="434833381" tag_name="R2-V1.34-20260208" name="R2-V1.34-20260208" published_at="2026-11-05T05:58:34Z" prerelease="false" html_url="https://github.com/y1-community/pr1-stock-rom/releases/tag/R2-V1.34-20260208" icon_url="" icon_dark_url="">
       <body>Original Innioasis PR1 software **R2-V1.34-20260208**.
 
@@ -916,7 +916,7 @@ This wipes the player. Back up music and recordings first.
 
 Full archive: &lt;https://innioasis.app/firmware.html?model=PR1&gt;</body>
       <assets>
-        <asset id="712334003" name="rom_pr1.zip" size="754108851" download_count="126" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/pr1-stock-rom/releases/download/R2-V1.34-20260208/rom_pr1.zip"/>
+        <asset id="712334003" name="rom_pr1.zip" size="754108851" download_count="127" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/pr1-stock-rom/releases/download/R2-V1.34-20260208/rom_pr1.zip"/>
         <asset id="712353469" name="rom_pr1.zip.001" size="1992294400" download_count="6" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/pr1-stock-rom/releases/download/R2-V1.34-20260208/rom_pr1.zip.001"/>
         <asset id="712361350" name="rom_pr1.zip.002" size="1992294400" download_count="4" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/pr1-stock-rom/releases/download/R2-V1.34-20260208/rom_pr1.zip.002"/>
         <asset id="712368918" name="rom_pr1.zip.003" size="659716186" download_count="6" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/pr1-stock-rom/releases/download/R2-V1.34-20260208/rom_pr1.zip.003"/>
@@ -1140,7 +1140,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=Q5&gt;</body>
       </assets>
     </release>
   </repository>
-  <repository name="schulzcode/y2linux" downloads="36961" release_count="10" stars="86" icon="https://innioasis.app/assets/reborn_icon.jpg" icon_dark="">
+  <repository name="schulzcode/y2linux" downloads="37020" release_count="10" stars="86" icon="https://innioasis.app/assets/reborn_icon.jpg" icon_dark="">
     <release id="489284088" tag_name="baseline-324" name="Y2Linux 1.0 Beta 9.3.71" published_at="2026-12-19T17:18:23Z" prerelease="false" html_url="https://github.com/SchulzCode/Y2Linux/releases/tag/baseline-324" icon_url="https://innioasis.app/assets/reborn_icon.jpg" icon_dark_url="">
       <body>**Y2Linux 1.0 Beta 9.3.71**: internet radio keeps playing with the screen off.
 
@@ -1206,14 +1206,14 @@ The platform gate, the Reborn tests and the release image tests passed. New test
       <assets>
         <asset id="906918200" name="bootimg.img.gz" size="7608415" download_count="417" content_type="application/gzip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/bootimg.img.gz"/>
         <asset id="906918647" name="linux-6.18.56.tar.xz" size="154807564" download_count="5" content_type="application/x-xz" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/linux-6.18.56.tar.xz"/>
-        <asset id="906919460" name="manifest.json" size="4268" download_count="2136" content_type="application/json" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/manifest.json"/>
-        <asset id="906919547" name="manifest.sig" size="64" download_count="2087" content_type="application/pgp-signature" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/manifest.sig"/>
+        <asset id="906919460" name="manifest.json" size="4268" download_count="2150" content_type="application/json" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/manifest.json"/>
+        <asset id="906919547" name="manifest.sig" size="64" download_count="2101" content_type="application/pgp-signature" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/manifest.sig"/>
         <asset id="906919625" name="recovery.img.gz" size="7608425" download_count="395" content_type="application/gzip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/recovery.img.gz"/>
-        <asset id="906920122" name="releases.json" size="303" download_count="2021" content_type="application/json" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/releases.json"/>
-        <asset id="906920217" name="releases.sig" size="64" download_count="2010" content_type="application/pgp-signature" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/releases.sig"/>
+        <asset id="906920122" name="releases.json" size="303" download_count="2033" content_type="application/json" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/releases.json"/>
+        <asset id="906920217" name="releases.sig" size="64" download_count="2023" content_type="application/pgp-signature" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/releases.sig"/>
         <asset id="906920304" name="rootfs.ext4.gz" size="57665133" download_count="399" content_type="application/gzip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/rootfs.ext4.gz"/>
         <asset id="906918147" name="SHA256SUMS" size="945" download_count="34" content_type="application/octet-stream" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/SHA256SUMS"/>
-        <asset id="906918151" name="Y2Linux-1.0.0-beta.9.3.71-first-install.zip" size="73893065" download_count="791" content_type="application/zip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/Y2Linux-1.0.0-beta.9.3.71-first-install.zip"/>
+        <asset id="906918151" name="Y2Linux-1.0.0-beta.9.3.71-first-install.zip" size="73893065" download_count="797" content_type="application/zip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/Y2Linux-1.0.0-beta.9.3.71-first-install.zip"/>
         <asset id="906918152" name="Y2Linux-1.0.0-beta.9.3.71-sources-buildroot-legal-info.tar" size="22947840" download_count="4" content_type="application/x-tar" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/Y2Linux-1.0.0-beta.9.3.71-sources-buildroot-legal-info.tar"/>
         <asset id="906918149" name="Y2Linux-sources-third-party-8b306cd5181e.tar" size="381706240" download_count="4" content_type="application/x-tar" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/Y2Linux-sources-third-party-8b306cd5181e.tar"/>
         <asset id="906918146" name="Y2Linux-sources-toolchain-f7cda4c7d213.tar" size="142807040" download_count="5" content_type="application/x-tar" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/Y2Linux-sources-toolchain-f7cda4c7d213.tar"/>
@@ -1934,7 +1934,7 @@ The platform gate, the Reborn tests and the release image tests passed. The rele
       </assets>
     </release>
   </repository>
-  <repository name="jarvissax/rondo" downloads="10014" release_count="40" stars="8" icon="https://innioasis.app/assets/rondo_icon.jpg" icon_dark="">
+  <repository name="jarvissax/rondo" downloads="10015" release_count="40" stars="8" icon="https://innioasis.app/assets/rondo_icon.jpg" icon_dark="">
     <release id="464755768" tag_name="v4.4.1" name="Rondo 4.4.1" published_at="2026-12-01T12:41:36Z" prerelease="false" html_url="https://github.com/jarvissax/rondo/releases/tag/v4.4.1" icon_url="https://github.com/jarvissax/rondo/releases/download/v4.4.1/updater.png" icon_dark_url="">
       <body>Whole Spotify playlists and your Spotify account, and podcasts that play again at once after a pause.
 An update for the 4.0 firmware: Settings › System › Software update, the dashboard or the
@@ -2716,7 +2716,7 @@ The full list is in [CHANGELOG.md](https://github.com/jarvissax/rondo/blob/main/
 Files: `rondo-3.0.3.rondo` is the signed update bundle; `rom.zip` (the firmware) and `updater.png` are added by the release workflow a few minutes after publishing. Everything else: [changelog](https://github.com/jarvissax/rondo/blob/main/CHANGELOG.md#303-november-14-2026).
 </body>
       <assets>
-        <asset id="748024900" name="updater.png" size="12952" download_count="154" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v3.0.3/updater.png"/>
+        <asset id="748024900" name="updater.png" size="12952" download_count="155" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v3.0.3/updater.png"/>
       </assets>
     </release>
     <release id="445416617" tag_name="server-v3.2.0" name="Rondo server 3.2.0" published_at="2026-11-14T16:07:20Z" prerelease="false" html_url="https://github.com/jarvissax/rondo/releases/tag/server-v3.2.0" icon_url="https://innioasis.app/assets/rondo_icon.jpg" icon_dark_url="">
@@ -3357,7 +3357,7 @@ Includes these languages:
       </assets>
     </release>
   </repository>
-  <repository name="spycemagic/y2-rockbox" downloads="8303" release_count="3" stars="16" icon="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark="">
+  <repository name="spycemagic/y2-rockbox" downloads="8305" release_count="3" stars="16" icon="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark="">
     <release id="399114725" tag_name="v0.2.5-beta" name="V2.5" published_at="2026-09-29T12:16:14Z" prerelease="true" html_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/tag/v0.2.5-beta" icon_url="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark_url="">
       <body># Rockbox Y2 V2.5
 
@@ -3529,11 +3529,11 @@ The release includes the complete corresponding source, GPL license, and project
         <asset id="493822769" name="LICENSE.txt" size="15407" download_count="28" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.1.0-beta/LICENSE.txt"/>
         <asset id="493822789" name="NOTICE.txt" size="1010" download_count="28" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.1.0-beta/NOTICE.txt"/>
         <asset id="493822745" name="README-FIRST.txt" size="3453" download_count="97" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.1.0-beta/README-FIRST.txt"/>
-        <asset id="598141451" name="rom_y2.zip" size="366781486" download_count="955" content_type="application/zip" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.1.0-beta/rom_y2.zip"/>
+        <asset id="598141451" name="rom_y2.zip" size="366781486" download_count="956" content_type="application/zip" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.1.0-beta/rom_y2.zip"/>
         <asset id="493822756" name="SHA256SUMS.txt" size="650" download_count="54" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.1.0-beta/SHA256SUMS.txt"/>
         <asset id="493822744" name="Y2-Rockbox-Beta-v0.1.0-Guide.pdf" size="1061516" download_count="131" content_type="application/pdf" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.1.0-beta/Y2-Rockbox-Beta-v0.1.0-Guide.pdf"/>
         <asset id="493822746" name="Y2-Rockbox-Beta-v0.1.0-Source.zip" size="68049228" download_count="82" content_type="application/zip" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.1.0-beta/Y2-Rockbox-Beta-v0.1.0-Source.zip"/>
-        <asset id="493824493" name="Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater.zip" size="366781486" download_count="304" content_type="application/zip" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.1.0-beta/Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater.zip"/>
+        <asset id="493824493" name="Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater.zip" size="366781486" download_count="305" content_type="application/zip" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.1.0-beta/Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater.zip"/>
       </assets>
     </release>
   </repository>
@@ -6945,7 +6945,7 @@ adb shell pm grant com.themoon.y1 android.permission.WRITE_SECURE_SETTINGS</body
       </assets>
     </release>
   </repository>
-  <repository name="FabianZettl/inniclassic" downloads="3258" release_count="15" stars="18" icon="" icon_dark="">
+  <repository name="FabianZettl/inniclassic" downloads="3259" release_count="15" stars="18" icon="" icon_dark="">
     <release id="456915471" tag_name="v1.5.2" name="InniClassic 1.5.2" published_at="2026-11-24T14:58:32Z" prerelease="false" html_url="https://github.com/FabianZettl/inniclassic/releases/tag/v1.5.2" icon_url="" icon_dark_url="">
       <body>**Fixed**
 - Battery Percentage is now a readable text to the left of the battery icon instead of tiny digits inside it (#23)
@@ -6957,7 +6957,7 @@ adb shell pm grant com.themoon.y1 android.permission.WRITE_SECURE_SETTINGS</body
 Includes everything from 1.5.1. rom.zip is for the Innioasis Updater (keep the filename); the APK updates an existing install.</body>
       <assets>
         <asset id="787623893" name="InniClassic-1.5.2.apk" size="27376621" download_count="21" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/FabianZettl/inniclassic/releases/download/v1.5.2/InniClassic-1.5.2.apk"/>
-        <asset id="787623878" name="rom.zip" size="463695576" download_count="302" content_type="application/zip" browser_download_url="https://github.com/FabianZettl/inniclassic/releases/download/v1.5.2/rom.zip"/>
+        <asset id="787623878" name="rom.zip" size="463695576" download_count="303" content_type="application/zip" browser_download_url="https://github.com/FabianZettl/inniclassic/releases/download/v1.5.2/rom.zip"/>
       </assets>
     </release>
     <release id="455588101" tag_name="v1.5.1" name="InniClassic 1.5.1" published_at="2026-11-23T15:11:54Z" prerelease="false" html_url="https://github.com/FabianZettl/inniclassic/releases/tag/v1.5.1" icon_url="" icon_dark_url="">
@@ -7332,7 +7332,7 @@ See [CHANGELOG.md](https://github.com/FabianZettl/jj-launcher-classic/blob/maste
       </assets>
     </release>
   </repository>
-  <repository name="ClassyPlayer/Classy" downloads="5309" release_count="43" stars="32" icon="https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png" icon_dark="">
+  <repository name="ClassyPlayer/Classy" downloads="5313" release_count="43" stars="32" icon="https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png" icon_dark="">
     <release id="491951646" tag_name="20261221-beta" name="Classy 20261221 (beta)" published_at="2026-12-21T22:29:35Z" prerelease="true" html_url="https://github.com/ClassyPlayer/Classy/releases/tag/20261221-beta" icon_url="https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png" icon_dark_url="">
       <body>&gt; [!WARNING]
 &gt; **This is a beta.** It may have bugs that are not in the stable release. Players get it in **Settings → About → Update Channel → Beta** (older releases: **Settings → General → System Update → Update Channel → Beta**).
@@ -7376,12 +7376,12 @@ Automated build with full support for **Innioasis Y1** (Type A &amp; Type B) and
       <assets>
         <asset id="918217587" name="Classy-20261221-beta-y1.apk" size="33839233" download_count="15" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/Classy-20261221-beta-y1.apk"/>
         <asset id="918217583" name="Classy-20261221-beta.apk" size="33825856" download_count="15" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/Classy-20261221-beta.apk"/>
-        <asset id="918217585" name="rom_y1_type_a.zip" size="463889710" download_count="47" content_type="application/zip" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/rom_y1_type_a.zip"/>
+        <asset id="918217585" name="rom_y1_type_a.zip" size="463889710" download_count="48" content_type="application/zip" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/rom_y1_type_a.zip"/>
         <asset id="918217588" name="rom_y1_type_b.zip" size="454331121" download_count="4" content_type="application/zip" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/rom_y1_type_b.zip"/>
-        <asset id="918217582" name="rom_y2.zip" size="487322915" download_count="45" content_type="application/zip" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/rom_y2.zip"/>
+        <asset id="918217582" name="rom_y2.zip" size="487322915" download_count="46" content_type="application/zip" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/rom_y2.zip"/>
         <asset id="918217586" name="SHA256SUMS.txt" size="430" download_count="6" content_type="text/plain" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/SHA256SUMS.txt"/>
         <asset id="918217581" name="update-y1.json" size="357" download_count="26" content_type="application/json" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/update-y1.json"/>
-        <asset id="918217589" name="update.json" size="348" download_count="16" content_type="application/json" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/update.json"/>
+        <asset id="918217589" name="update.json" size="348" download_count="17" content_type="application/json" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/update.json"/>
       </assets>
     </release>
     <release id="483894846" tag_name="20261215-beta.2" name="Classy 20261215 (beta 2)" published_at="2026-12-15T21:14:19Z" prerelease="true" html_url="https://github.com/ClassyPlayer/Classy/releases/tag/20261215-beta.2" icon_url="https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png" icon_dark_url="">
@@ -8033,7 +8033,7 @@ Y1 firmware is not in this release. Y1 builds are in the Y1 experimental pre-rel
 
 **Full Changelog**: https://github.com/ClassyPlayer/Classy/compare/20261112...20261117</body>
       <assets>
-        <asset id="760307934" name="Classy-20261117.apk" size="25264576" download_count="64" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261117/Classy-20261117.apk"/>
+        <asset id="760307934" name="Classy-20261117.apk" size="25264576" download_count="65" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261117/Classy-20261117.apk"/>
         <asset id="760307932" name="rom_y2.zip" size="483284092" download_count="244" content_type="application/zip" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261117/rom_y2.zip"/>
         <asset id="760307931" name="SHA256SUMS.txt" size="163" download_count="16" content_type="text/plain" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261117/SHA256SUMS.txt"/>
         <asset id="760307928" name="update.json" size="318" download_count="129" content_type="application/json" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261117/update.json"/>
@@ -8768,7 +8768,7 @@ Full changelog: https://github.com/JonaszPotoniec/inniclassic-y2/compare/v1.5.0.
       </assets>
     </release>
   </repository>
-  <repository name="schulzcode/Y2Player" downloads="3450" release_count="10" stars="32" icon="" icon_dark="">
+  <repository name="schulzcode/Y2Player" downloads="3458" release_count="10" stars="32" icon="" icon_dark="">
     <release id="382972860" tag_name="Release2.5" name="Y2Player V2.5" published_at="2026-09-04T19:40:36Z" prerelease="false" html_url="https://github.com/SchulzCode/Y2Player/releases/tag/Release2.5" icon_url="" icon_dark_url="">
       <body># Y2Player v2.5 - Search, FM Radio, Faster Navigation, and Playback Reliability
 
@@ -9084,8 +9084,8 @@ For FM problems, also mention whether wired headphones were connected and whethe
 Thank you to everyone who submitted issues, tested builds, provided diagnostics, and helped investigate the Y2’s different hardware revisions. Your reports directly shaped the Search interface, navigation improvements, timer redesign, playback fixes, and hardware compatibility behavior in this release.
 </body>
       <assets>
-        <asset id="544807385" name="rom_y2.zip" size="296365314" download_count="1574" content_type="application/zip" browser_download_url="https://github.com/SchulzCode/Y2Player/releases/download/Release2.5/rom_y2.zip"/>
-        <asset id="544805127" name="system.img" size="369235868" download_count="83" content_type="application/octet-stream" browser_download_url="https://github.com/SchulzCode/Y2Player/releases/download/Release2.5/system.img"/>
+        <asset id="544807385" name="rom_y2.zip" size="296365314" download_count="1580" content_type="application/zip" browser_download_url="https://github.com/SchulzCode/Y2Player/releases/download/Release2.5/rom_y2.zip"/>
+        <asset id="544805127" name="system.img" size="369235868" download_count="85" content_type="application/octet-stream" browser_download_url="https://github.com/SchulzCode/Y2Player/releases/download/Release2.5/system.img"/>
       </assets>
     </release>
     <release id="371018881" tag_name="ReleaseV2.3" name="Y2Player V2.3" published_at="2026-08-15T10:24:16Z" prerelease="false" html_url="https://github.com/SchulzCode/Y2Player/releases/tag/ReleaseV2.3" icon_url="" icon_dark_url="">
@@ -10868,7 +10868,7 @@ Credit to @palutenfan123 for building this.</body>
       </assets>
     </release>
   </repository>
-  <repository name="y1-community/y1-stock-rom-mirror" downloads="1099" release_count="11" stars="0" icon="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.4-fm/updater.jpg" icon_dark="">
+  <repository name="y1-community/y1-stock-rom-mirror" downloads="1100" release_count="11" stars="0" icon="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.4-fm/updater.jpg" icon_dark="">
     <release id="460829293" tag_name="3.2.8-fm" name="Portable Flashing Package: System Software 3.2.8 for Innioasis Y2" published_at="2026-11-27T16:19:55Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom-mirror/releases/tag/3.2.8-fm" icon_url="" icon_dark_url="">
       <body>&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=y1-community%2Fy1-stock-rom&amp;amp;tag=3.2.8-fm#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/y1-stock-rom-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
@@ -10937,7 +10937,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
         <asset id="801178061" name="rom_y2-linux.zip" size="645034396" download_count="59" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-linux.zip"/>
         <asset id="801180274" name="rom_y2-macos.zip" size="452606972" download_count="44" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-macos.zip"/>
         <asset id="801178066" name="rom_y2-windows-legacy.zip" size="418190158" download_count="13" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-windows-legacy.zip"/>
-        <asset id="801178062" name="rom_y2-windows.zip" size="533097158" download_count="156" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-windows.zip"/>
+        <asset id="801178062" name="rom_y2-windows.zip" size="533097158" download_count="157" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-windows.zip"/>
         <asset id="801180476" name="rom_y2.zip" size="343322575" download_count="8" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2.zip"/>
         <asset id="935901365" name="stats.txt" size="3897" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/stats.txt"/>
       </assets>
@@ -11659,7 +11659,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
       </assets>
     </release>
   </repository>
-  <repository name="nugget-audio/nugget-y1" downloads="3937" release_count="32" stars="13" icon="https://nugget-audio.github.io/y1/inupdater/icn.png" icon_dark="">
+  <repository name="nugget-audio/nugget-y1" downloads="3949" release_count="32" stars="13" icon="https://nugget-audio.github.io/y1/inupdater/icn.png" icon_dark="">
     <release id="491618025" tag_name="2.2.2" name="2.2.2" published_at="2026-12-21T17:57:27Z" prerelease="false" html_url="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.2.2" icon_url="https://nugget-audio.github.io/y1/inupdater/icn.png" icon_dark_url="">
       <body>_🇺🇸 EN_
 # [Welcome to Nugget/Rockbox (240p)!](https://nugget-audio.github.io/y1/) 
@@ -11701,7 +11701,7 @@ Ver 2.2.2
         <asset id="917154638" name="logo.bin" size="98733" download_count="2" content_type="application/octet-stream" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/logo.bin"/>
         <asset id="917154671" name="meui_pkg.zip" size="27451025" download_count="26" content_type="application/x-zip-compressed" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/meui_pkg.zip"/>
         <asset id="917154810" name="nugget_system.zip" size="198369439" download_count="29" content_type="application/x-zip-compressed" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/nugget_system.zip"/>
-        <asset id="917153996" name="rom.zip" size="6172639" download_count="494" content_type="application/x-zip-compressed" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/rom.zip"/>
+        <asset id="917153996" name="rom.zip" size="6172639" download_count="506" content_type="application/x-zip-compressed" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/rom.zip"/>
       </assets>
     </release>
     <release id="491454315" tag_name="2.2.1" name="2.2.1" published_at="2026-12-21T15:50:47Z" prerelease="false" html_url="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.2.1" icon_url="https://nugget-audio.github.io/y1/inupdater/icn.png" icon_dark_url="">
@@ -16947,7 +16947,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=Q3&gt;
       </assets>
     </release>
   </repository>
-  <repository name="NoahDomingues/Lithium" downloads="1932" release_count="5" stars="11" icon="https://innioasis.app/assets/lithium_icon.jpg" icon_dark="">
+  <repository name="NoahDomingues/Lithium" downloads="1933" release_count="5" stars="11" icon="https://innioasis.app/assets/lithium_icon.jpg" icon_dark="">
     <release id="225161267" tag_name="v7.1.06.13.25" name="Lithium 7 Beta" published_at="2025-06-13T12:57:19Z" prerelease="false" html_url="https://github.com/NoahDomingues/Lithium/releases/tag/v7.1.06.13.25" icon_url="https://innioasis.app/assets/lithium_icon.jpg" icon_dark_url="">
       <body>## Lithium 7 Beta (pre-release) v7.1.06.13.25
 
@@ -16968,7 +16968,7 @@ If you have any issues, feel free to join the **[discussion](https://github.com/
 
 #### A massive thank you to **Meowing Kibble** for the new initial boot logo, and for other contributions (and for working on the speaker issue)!</body>
       <assets>
-        <asset id="263633229" name="Lithium.Beta.v7.1.06.13.25.zip" size="307094451" download_count="1441" content_type="application/x-zip-compressed" browser_download_url="https://github.com/NoahDomingues/Lithium/releases/download/v7.1.06.13.25/Lithium.Beta.v7.1.06.13.25.zip"/>
+        <asset id="263633229" name="Lithium.Beta.v7.1.06.13.25.zip" size="307094451" download_count="1442" content_type="application/x-zip-compressed" browser_download_url="https://github.com/NoahDomingues/Lithium/releases/download/v7.1.06.13.25/Lithium.Beta.v7.1.06.13.25.zip"/>
       </assets>
     </release>
     <release id="224055014" tag_name="v7.1.06.09.25" name="Lithium 7 Beta" published_at="2025-06-09T14:45:37Z" prerelease="true" html_url="https://github.com/NoahDomingues/Lithium/releases/tag/v7.1.06.09.25" icon_url="https://innioasis.app/assets/lithium_icon.jpg" icon_dark_url="">
@@ -17265,7 +17265,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=Q5&gt;
       </assets>
     </release>
   </repository>
-  <repository name="y1-community/rockbox-vpod" downloads="26" release_count="1" stars="0" icon="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark="">
+  <repository name="y1-community/rockbox-vpod" downloads="41" release_count="1" stars="0" icon="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark="">
     <release id="495582189" tag_name="4.0" name="Rockbox 4.0 Stable" published_at="2026-12-24T03:41:02Z" prerelease="false" html_url="https://github.com/y1-community/rockbox-vpod/releases/tag/4.0" icon_url="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark_url="">
       <body>Preview development build. Not a finished release.
 
@@ -17296,7 +17296,7 @@ Other changes in this build:
 Checks: the zip was rebuilt after the 24 December video fixes and re-uploaded as rom_y2.zip. Rockbox video playback and held Previous/Next seek were verified on the Colima test bench only. The Y2 was not flashed or measured for Rockbox video on this build. SHA-256 is in SHA256SUMS.
 </body>
       <assets>
-        <asset id="935894888" name="rom_y2.zip" size="107086360" download_count="25" content_type="application/zip" browser_download_url="https://github.com/y1-community/rockbox-vpod/releases/download/4.0/rom_y2.zip"/>
+        <asset id="935894888" name="rom_y2.zip" size="107086360" download_count="40" content_type="application/zip" browser_download_url="https://github.com/y1-community/rockbox-vpod/releases/download/4.0/rom_y2.zip"/>
         <asset id="935894889" name="SHA256SUMS" size="77" download_count="1" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/rockbox-vpod/releases/download/4.0/SHA256SUMS"/>
       </assets>
     </release>
@@ -17349,7 +17349,7 @@ The first time you set this up you&#x27;ll be asked to assign MicroSD space to R
       </assets>
     </release>
   </repository>
-  <repository name="y1-community/repriseos-vpod" downloads="4" release_count="1" stars="0" icon="https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/updater.png" icon_dark="">
+  <repository name="y1-community/repriseos-vpod" downloads="7" release_count="1" stars="0" icon="https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/updater.png" icon_dark="">
     <release id="495581872" tag_name="0.5.5" name="RepriseOS 0.5.5 for Innioasis Y2" published_at="2026-12-24T03:40:45Z" prerelease="false" html_url="https://github.com/y1-community/repriseos-vpod/releases/tag/0.5.5" icon_url="https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/updater.png" icon_dark_url="">
       <body>Preview development build. Not a finished release.
 
@@ -17379,7 +17379,7 @@ Other changes in this build:
 Checks: the zip was rebuilt after the video fixes. Video was verified on the Y2 on 24 December with the rebuilt runner and helper: changing frames through a full playthrough, pause holding the picture, resume advancing it, replay from the start, and scrubber-OSD seeking. USB passthrough was confirmed working on the Y2 by the owner on 24 December. Not every other row has been re-tested on this exact build; the project website lists what is verified. SHA-256 is in SHA256SUMS.
 </body>
       <assets>
-        <asset id="935891159" name="rom_y2.zip" size="169436109" download_count="3" content_type="application/zip" browser_download_url="https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/rom_y2.zip"/>
+        <asset id="935891159" name="rom_y2.zip" size="169436109" download_count="6" content_type="application/zip" browser_download_url="https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/rom_y2.zip"/>
         <asset id="935891162" name="SHA256SUMS" size="77" download_count="1" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/SHA256SUMS"/>
       </assets>
     </release>
@@ -42825,7 +42825,7 @@ Automated build with full support for **Innioasis Y1** (Type A &amp; Type B) and
         <asset id="918560480" name="rom_y2-windows.zip" size="615071538" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261221-beta/rom_y2-windows.zip"/>
         <asset id="918565783" name="rom_y2.zip" size="486614718" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261221-beta/rom_y2.zip"/>
         <asset id="918565778" name="SHA256SUMS.txt" size="430" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261221-beta/SHA256SUMS.txt"/>
-        <asset id="935107772" name="stats.txt" size="8307" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261221-beta/stats.txt"/>
+        <asset id="936678556" name="stats.txt" size="8307" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261221-beta/stats.txt"/>
         <asset id="918565777" name="update-y1.json" size="357" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261221-beta/update-y1.json"/>
         <asset id="918565822" name="update.json" size="348" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261221-beta/update.json"/>
       </assets>
@@ -42943,7 +42943,7 @@ Full changelog: https://github.com/ClassyPlayer/Classy/compare/20261215-beta...2
         <asset id="887945842" name="rom_y2-windows.zip" size="615023171" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261215-beta.2/rom_y2-windows.zip"/>
         <asset id="887950328" name="rom_y2.zip" size="486566347" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261215-beta.2/rom_y2.zip"/>
         <asset id="887950327" name="SHA256SUMS.txt" size="434" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261215-beta.2/SHA256SUMS.txt"/>
-        <asset id="935107518" name="stats.txt" size="8313" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261215-beta.2/stats.txt"/>
+        <asset id="936678396" name="stats.txt" size="8313" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261215-beta.2/stats.txt"/>
         <asset id="887950325" name="update-y1.json" size="369" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261215-beta.2/update-y1.json"/>
         <asset id="887950375" name="update.json" size="360" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261215-beta.2/update.json"/>
       </assets>
@@ -43063,7 +43063,7 @@ Full changelog: https://github.com/ClassyPlayer/Classy/compare/20261213-beta...2
         <asset id="885213776" name="rom_y2-windows.zip" size="614986916" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261215-beta/rom_y2-windows.zip"/>
         <asset id="885218193" name="rom_y2.zip" size="498671971" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261215-beta/rom_y2.zip"/>
         <asset id="885218190" name="SHA256SUMS.txt" size="430" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261215-beta/SHA256SUMS.txt"/>
-        <asset id="935107268" name="stats.txt" size="8303" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261215-beta/stats.txt"/>
+        <asset id="936678211" name="stats.txt" size="8303" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261215-beta/stats.txt"/>
         <asset id="885218204" name="update-y1.json" size="357" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261215-beta/update-y1.json"/>
         <asset id="885218245" name="update.json" size="348" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261215-beta/update.json"/>
       </assets>
@@ -43180,7 +43180,7 @@ Full changelog: https://github.com/ClassyPlayer/Classy/compare/20261202-beta...2
         <asset id="874211826" name="rom_y2-windows.zip" size="614461958" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261213-beta/rom_y2-windows.zip"/>
         <asset id="874214519" name="rom_y2.zip" size="498147013" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261213-beta/rom_y2.zip"/>
         <asset id="874214518" name="SHA256SUMS.txt" size="430" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261213-beta/SHA256SUMS.txt"/>
-        <asset id="935107000" name="stats.txt" size="8305" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261213-beta/stats.txt"/>
+        <asset id="936678067" name="stats.txt" size="8305" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261213-beta/stats.txt"/>
         <asset id="874214526" name="update-y1.json" size="357" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261213-beta/update-y1.json"/>
         <asset id="874214544" name="update.json" size="348" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261213-beta/update.json"/>
       </assets>
@@ -43298,7 +43298,7 @@ Full changelog: https://github.com/ClassyPlayer/Classy/compare/20261201-beta...2
         <asset id="825701316" name="rom_y2-windows.zip" size="598981817" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261202-beta/rom_y2-windows.zip"/>
         <asset id="825703424" name="rom_y2.zip" size="482666876" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261202-beta/rom_y2.zip"/>
         <asset id="825703420" name="SHA256SUMS.txt" size="430" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261202-beta/SHA256SUMS.txt"/>
-        <asset id="935106739" name="stats.txt" size="8314" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261202-beta/stats.txt"/>
+        <asset id="936677916" name="stats.txt" size="8314" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261202-beta/stats.txt"/>
         <asset id="825703421" name="update-y1.json" size="357" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261202-beta/update-y1.json"/>
         <asset id="825703457" name="update.json" size="348" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261202-beta/update.json"/>
       </assets>
@@ -43414,7 +43414,7 @@ Full changelog: https://github.com/ClassyPlayer/Classy/compare/20261129-beta.2..
         <asset id="816243282" name="rom_y2-windows.zip" size="598887062" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261201-beta/rom_y2-windows.zip"/>
         <asset id="816244967" name="rom_y2.zip" size="482572119" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261201-beta/rom_y2.zip"/>
         <asset id="816244963" name="SHA256SUMS.txt" size="430" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261201-beta/SHA256SUMS.txt"/>
-        <asset id="935106469" name="stats.txt" size="8307" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261201-beta/stats.txt"/>
+        <asset id="936677778" name="stats.txt" size="8307" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261201-beta/stats.txt"/>
         <asset id="816244965" name="update-y1.json" size="357" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261201-beta/update-y1.json"/>
         <asset id="816244992" name="update.json" size="348" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261201-beta/update.json"/>
       </assets>
@@ -43536,7 +43536,7 @@ Full changelog: https://github.com/ClassyPlayer/Classy/compare/20261129-beta...2
         <asset id="810614554" name="rom_y2-windows.zip" size="542546881" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261129-beta.2/rom_y2-windows.zip"/>
         <asset id="810616745" name="rom_y2.zip" size="426231930" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261129-beta.2/rom_y2.zip"/>
         <asset id="810616743" name="SHA256SUMS.txt" size="434" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261129-beta.2/SHA256SUMS.txt"/>
-        <asset id="935106250" name="stats.txt" size="8307" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261129-beta.2/stats.txt"/>
+        <asset id="936677617" name="stats.txt" size="8307" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261129-beta.2/stats.txt"/>
         <asset id="810616737" name="update-y1.json" size="369" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261129-beta.2/update-y1.json"/>
         <asset id="810616769" name="update.json" size="360" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261129-beta.2/update.json"/>
       </assets>
@@ -43662,7 +43662,7 @@ Full changelog: https://github.com/ClassyPlayer/Classy/compare/20261126-beta.2..
         <asset id="809590672" name="rom_y2-windows.zip" size="598965404" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261129-beta/rom_y2-windows.zip"/>
         <asset id="808543298" name="rom_y2.zip" size="482650457" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261129-beta/rom_y2.zip"/>
         <asset id="808543297" name="SHA256SUMS.txt" size="430" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261129-beta/SHA256SUMS.txt"/>
-        <asset id="935106036" name="stats.txt" size="8309" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261129-beta/stats.txt"/>
+        <asset id="936677433" name="stats.txt" size="8309" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261129-beta/stats.txt"/>
         <asset id="808543303" name="update-y1.json" size="357" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261129-beta/update-y1.json"/>
         <asset id="808543338" name="update.json" size="348" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261129-beta/update.json"/>
       </assets>
@@ -43782,7 +43782,7 @@ Full changelog: https://github.com/ClassyPlayer/Classy/compare/20261125-beta...2
         <asset id="798295240" name="rom_y2-windows.zip" size="598924374" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261126-beta.2/rom_y2-windows.zip"/>
         <asset id="798297660" name="rom_y2.zip" size="482609423" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261126-beta.2/rom_y2.zip"/>
         <asset id="798297661" name="SHA256SUMS.txt" size="434" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261126-beta.2/SHA256SUMS.txt"/>
-        <asset id="935105828" name="stats.txt" size="8311" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261126-beta.2/stats.txt"/>
+        <asset id="936677242" name="stats.txt" size="8311" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261126-beta.2/stats.txt"/>
         <asset id="798297664" name="update-y1.json" size="369" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261126-beta.2/update-y1.json"/>
         <asset id="798297689" name="update.json" size="360" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261126-beta.2/update.json"/>
       </assets>
@@ -43899,7 +43899,7 @@ Full changelog: https://github.com/ClassyPlayer/Classy/compare/20261124-beta.4..
         <asset id="792079174" name="rom_y2-windows.zip" size="598806399" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261125-beta/rom_y2-windows.zip"/>
         <asset id="792081922" name="rom_y2.zip" size="482491452" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261125-beta/rom_y2.zip"/>
         <asset id="792081925" name="SHA256SUMS.txt" size="430" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261125-beta/SHA256SUMS.txt"/>
-        <asset id="935105616" name="stats.txt" size="8304" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261125-beta/stats.txt"/>
+        <asset id="936677098" name="stats.txt" size="8304" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261125-beta/stats.txt"/>
         <asset id="792081923" name="update-y1.json" size="357" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261125-beta/update-y1.json"/>
         <asset id="792081978" name="update.json" size="348" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261125-beta/update.json"/>
       </assets>
@@ -44026,7 +44026,7 @@ Full changelog: https://github.com/ClassyPlayer/Classy/compare/20261123-beta...2
         <asset id="789370256" name="rom_y2-windows.zip" size="598792701" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261124-beta.4/rom_y2-windows.zip"/>
         <asset id="789373690" name="rom_y2.zip" size="482477750" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261124-beta.4/rom_y2.zip"/>
         <asset id="789373677" name="SHA256SUMS.txt" size="434" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261124-beta.4/SHA256SUMS.txt"/>
-        <asset id="935105395" name="stats.txt" size="8306" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261124-beta.4/stats.txt"/>
+        <asset id="936676959" name="stats.txt" size="8306" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261124-beta.4/stats.txt"/>
         <asset id="789373689" name="update-y1.json" size="369" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261124-beta.4/update-y1.json"/>
         <asset id="789373724" name="update.json" size="360" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261124-beta.4/update.json"/>
       </assets>
@@ -44261,7 +44261,7 @@ Full changelog: https://github.com/ClassyPlayer/Classy/compare/20261122-beta...2
         <asset id="785353080" name="rom_y2-windows.zip" size="599155457" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261123-beta/rom_y2-windows.zip"/>
         <asset id="785354402" name="rom_y2.zip" size="482840510" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261123-beta/rom_y2.zip"/>
         <asset id="785354401" name="SHA256SUMS.txt" size="430" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261123-beta/SHA256SUMS.txt"/>
-        <asset id="935105209" name="stats.txt" size="8304" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261123-beta/stats.txt"/>
+        <asset id="936676765" name="stats.txt" size="8304" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261123-beta/stats.txt"/>
         <asset id="785354396" name="update-y1.json" size="357" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261123-beta/update-y1.json"/>
         <asset id="785354410" name="update.json" size="348" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261123-beta/update.json"/>
       </assets>
@@ -44379,7 +44379,7 @@ Full changelog: https://github.com/ClassyPlayer/Classy/compare/20261120-beta...2
         <asset id="781030881" name="rom_y2-windows.zip" size="598707865" download_count="4" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261122-beta/rom_y2-windows.zip"/>
         <asset id="778386080" name="rom_y2.zip" size="482392918" download_count="3" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261122-beta/rom_y2.zip"/>
         <asset id="778386079" name="SHA256SUMS.txt" size="430" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261122-beta/SHA256SUMS.txt"/>
-        <asset id="935104799" name="stats.txt" size="8315" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261122-beta/stats.txt"/>
+        <asset id="936676597" name="stats.txt" size="8315" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261122-beta/stats.txt"/>
         <asset id="778386086" name="update-y1.json" size="357" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261122-beta/update-y1.json"/>
         <asset id="778386109" name="update.json" size="348" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261122-beta/update.json"/>
       </assets>
@@ -44507,7 +44507,7 @@ Enable books and photos in Settings → Menus → Main Menu Items
         <asset id="780998329" name="rom_y2-windows.zip" size="599255832" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261120-beta/rom_y2-windows.zip"/>
         <asset id="772197298" name="rom_y2.zip" size="482940887" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261120-beta/rom_y2.zip"/>
         <asset id="772197306" name="SHA256SUMS.txt" size="430" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261120-beta/SHA256SUMS.txt"/>
-        <asset id="935104563" name="stats.txt" size="8314" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261120-beta/stats.txt"/>
+        <asset id="936676462" name="stats.txt" size="8314" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261120-beta/stats.txt"/>
         <asset id="772197302" name="update-y1.json" size="357" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261120-beta/update-y1.json"/>
         <asset id="772197330" name="update.json" size="348" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261120-beta/update.json"/>
       </assets>
@@ -44637,7 +44637,7 @@ Automated build with full support for **Innioasis Y1** (Type A &amp; Type B) and
         <asset id="780963519" name="rom_y2-windows.zip" size="598548690" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261119-beta/rom_y2-windows.zip"/>
         <asset id="767845926" name="rom_y2.zip" size="482233737" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261119-beta/rom_y2.zip"/>
         <asset id="767845925" name="SHA256SUMS.txt" size="430" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261119-beta/SHA256SUMS.txt"/>
-        <asset id="935104248" name="stats.txt" size="8315" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261119-beta/stats.txt"/>
+        <asset id="936676312" name="stats.txt" size="8315" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261119-beta/stats.txt"/>
         <asset id="767845927" name="update-y1.json" size="357" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261119-beta/update-y1.json"/>
         <asset id="767845958" name="update.json" size="348" download_count="2" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261119-beta/update.json"/>
       </assets>
@@ -44702,7 +44702,7 @@ Y1 firmware is not in this release. Y1 builds are in the Y1 experimental pre-rel
         <asset id="780932973" name="rom_y2-windows.zip" size="598631616" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261118-beta/rom_y2-windows.zip"/>
         <asset id="764817178" name="rom_y2.zip" size="482316669" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261118-beta/rom_y2.zip"/>
         <asset id="764817409" name="SHA256SUMS.txt" size="168" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261118-beta/SHA256SUMS.txt"/>
-        <asset id="935104010" name="stats.txt" size="4293" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261118-beta/stats.txt"/>
+        <asset id="936676177" name="stats.txt" size="4293" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261118-beta/stats.txt"/>
         <asset id="764817448" name="update.json" size="348" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261118-beta/update.json"/>
       </assets>
     </release>
@@ -44785,7 +44785,7 @@ Y1 firmware is not in this release. Y1 builds are in the Y1 experimental pre-rel
         <asset id="780918805" name="rom_y2-windows.zip" size="598883725" download_count="11" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261117/rom_y2-windows.zip"/>
         <asset id="760813209" name="rom_y2.zip" size="482568788" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261117/rom_y2.zip"/>
         <asset id="760813256" name="SHA256SUMS.txt" size="163" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261117/SHA256SUMS.txt"/>
-        <asset id="935103786" name="stats.txt" size="4299" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261117/stats.txt"/>
+        <asset id="936676037" name="stats.txt" size="4299" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261117/stats.txt"/>
         <asset id="760813317" name="update.json" size="318" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261117/update.json"/>
       </assets>
     </release>
@@ -44845,7 +44845,7 @@ Full changelog: https://github.com/ClassyPlayer/Classy/compare/20261116-beta...2
         <asset id="780907811" name="rom_y2-windows.zip" size="598895841" download_count="3" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261116-beta.2/rom_y2-windows.zip"/>
         <asset id="756678719" name="rom_y2.zip" size="482580890" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261116-beta.2/rom_y2.zip"/>
         <asset id="756678731" name="SHA256SUMS.txt" size="170" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261116-beta.2/SHA256SUMS.txt"/>
-        <asset id="935103618" name="stats.txt" size="4295" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261116-beta.2/stats.txt"/>
+        <asset id="936675928" name="stats.txt" size="4295" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261116-beta.2/stats.txt"/>
         <asset id="756678832" name="update.json" size="360" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261116-beta.2/update.json"/>
       </assets>
     </release>
@@ -44909,7 +44909,7 @@ Full changelog: https://github.com/ClassyPlayer/Classy/compare/20261115-beta...2
         <asset id="780897118" name="rom_y2-windows.zip" size="598864021" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261116-beta/rom_y2-windows.zip"/>
         <asset id="755156281" name="rom_y2.zip" size="482549074" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261116-beta/rom_y2.zip"/>
         <asset id="755156435" name="SHA256SUMS.txt" size="168" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261116-beta/SHA256SUMS.txt"/>
-        <asset id="935103335" name="stats.txt" size="4293" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261116-beta/stats.txt"/>
+        <asset id="936675777" name="stats.txt" size="4293" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261116-beta/stats.txt"/>
         <asset id="755156473" name="update.json" size="348" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261116-beta/update.json"/>
       </assets>
     </release>
@@ -44986,7 +44986,7 @@ Full changelog: https://github.com/ClassyPlayer/Classy/compare/20261113-beta...2
         <asset id="780885493" name="rom_y2-windows.zip" size="598422803" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261115-beta/rom_y2-windows.zip"/>
         <asset id="752232484" name="rom_y2.zip" size="482107856" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261115-beta/rom_y2.zip"/>
         <asset id="755131246" name="SHA256SUMS.txt" size="168" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261115-beta/SHA256SUMS.txt"/>
-        <asset id="935103109" name="stats.txt" size="5641" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261115-beta/stats.txt"/>
+        <asset id="936675642" name="stats.txt" size="5641" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261115-beta/stats.txt"/>
         <asset id="752232481" name="update.json" size="348" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261115-beta/update.json"/>
       </assets>
     </release>
@@ -45061,7 +45061,7 @@ Experimental build for the Innioasis Y1 (Android 4.2), to collect test results f
         <asset id="780874112" name="classy-y1-exp.2-type-b-windows.zip" size="625960475" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/y1-exp.2/classy-y1-exp.2-type-b-windows.zip"/>
         <asset id="742490264" name="classy-y1-exp.2-type-b.zip" size="436163632" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/y1-exp.2/classy-y1-exp.2-type-b.zip"/>
         <asset id="742490318" name="SHA256SUMS.txt" size="436" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/y1-exp.2/SHA256SUMS.txt"/>
-        <asset id="935102826" name="stats.txt" size="6504" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/y1-exp.2/stats.txt"/>
+        <asset id="936675535" name="stats.txt" size="6504" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/y1-exp.2/stats.txt"/>
         <asset id="742490338" name="y1-logs.bat" size="2229" download_count="1" content_type="application/x-bat" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/y1-exp.2/y1-logs.bat"/>
         <asset id="742490355" name="y1-logs.sh" size="2000" download_count="1" content_type="application/x-shellscript" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/y1-exp.2/y1-logs.sh"/>
       </assets>
@@ -45144,7 +45144,7 @@ Full changelog: https://github.com/ClassyPlayer/Classy/compare/20261112...202611
         <asset id="780850893" name="rom_y2-windows.zip" size="598497925" download_count="6" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261113-beta/rom_y2-windows.zip"/>
         <asset id="745504660" name="rom_y2.zip" size="482182978" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261113-beta/rom_y2.zip"/>
         <asset id="755106458" name="SHA256SUMS.txt" size="168" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261113-beta/SHA256SUMS.txt"/>
-        <asset id="935102553" name="stats.txt" size="5646" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261113-beta/stats.txt"/>
+        <asset id="936675393" name="stats.txt" size="5646" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261113-beta/stats.txt"/>
         <asset id="745504657" name="update.json" size="326" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261113-beta/update.json"/>
       </assets>
     </release>
@@ -45231,7 +45231,7 @@ Full changelog: https://github.com/ClassyPlayer/Classy/compare/20261111...202611
         <asset id="780840645" name="rom_y2-windows.zip" size="542364921" download_count="4" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261112/rom_y2-windows.zip"/>
         <asset id="740286805" name="rom_y2.zip" size="426049986" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261112/rom_y2.zip"/>
         <asset id="755080942" name="SHA256SUMS.txt" size="163" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261112/SHA256SUMS.txt"/>
-        <asset id="935102280" name="stats.txt" size="6973" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261112/stats.txt"/>
+        <asset id="936675270" name="stats.txt" size="6973" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261112/stats.txt"/>
         <asset id="740289585" name="update.json" size="271" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261112/update.json"/>
       </assets>
     </release>
@@ -45319,7 +45319,7 @@ Full changelog: https://github.com/ClassyPlayer/Classy/compare/20261110...202611
         <asset id="780804154" name="rom_y2-windows.zip" size="598027541" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261111/rom_y2-windows.zip"/>
         <asset id="735642112" name="rom_y2.zip" size="481712606" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261111/rom_y2.zip"/>
         <asset id="755055445" name="SHA256SUMS.txt" size="163" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261111/SHA256SUMS.txt"/>
-        <asset id="935101597" name="stats.txt" size="6967" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261111/stats.txt"/>
+        <asset id="936675024" name="stats.txt" size="6967" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261111/stats.txt"/>
         <asset id="735642988" name="update.json" size="271" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261111/update.json"/>
       </assets>
     </release>
@@ -45392,7 +45392,7 @@ Very experimental build for the Innioasis Y1 (Android 4.2), to collect logs for 
         <asset id="780827793" name="rom_y1_type_b-windows.zip" size="625982061" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/y1-exp.1/rom_y1_type_b-windows.zip"/>
         <asset id="737202001" name="rom_y1_type_b.zip" size="436185228" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/y1-exp.1/rom_y1_type_b.zip"/>
         <asset id="737202102" name="SHA256SUMS.txt" size="418" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/y1-exp.1/SHA256SUMS.txt"/>
-        <asset id="935101855" name="stats.txt" size="6365" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/y1-exp.1/stats.txt"/>
+        <asset id="936675127" name="stats.txt" size="6365" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/y1-exp.1/stats.txt"/>
         <asset id="737202120" name="y1-logs.bat" size="1878" download_count="1" content_type="application/x-bat" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/y1-exp.1/y1-logs.bat"/>
         <asset id="737202143" name="y1-logs.sh" size="1694" download_count="1" content_type="application/x-shellscript" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/y1-exp.1/y1-logs.sh"/>
       </assets>
@@ -45482,7 +45482,7 @@ Full changelog: https://github.com/ClassyPlayer/Classy/compare/20261107-v2...202
         <asset id="780793258" name="rom_y2-windows.zip" size="597930297" download_count="5" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261110/rom_y2-windows.zip"/>
         <asset id="733559301" name="rom_y2.zip" size="481615360" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261110/rom_y2.zip"/>
         <asset id="755032262" name="SHA256SUMS.txt" size="163" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261110/SHA256SUMS.txt"/>
-        <asset id="935101342" name="stats.txt" size="7026" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261110/stats.txt"/>
+        <asset id="936674885" name="stats.txt" size="7026" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261110/stats.txt"/>
         <asset id="733559900" name="update.json" size="269" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261110/update.json"/>
       </assets>
     </release>
@@ -45572,7 +45572,7 @@ Full changelog: https://github.com/ClassyPlayer/Classy/compare/20261106...202611
         <asset id="780772639" name="rom_y2-windows.zip" size="597831582" download_count="6" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261107/rom_y2-windows.zip"/>
         <asset id="733505957" name="rom_y2.zip" size="481516645" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261107/rom_y2.zip"/>
         <asset id="754979032" name="SHA256SUMS.txt" size="163" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261107/SHA256SUMS.txt"/>
-        <asset id="935100744" name="stats.txt" size="6969" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261107/stats.txt"/>
+        <asset id="936674610" name="stats.txt" size="6969" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261107/stats.txt"/>
         <asset id="722350540" name="update.json" size="269" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261107/update.json"/>
       </assets>
     </release>
@@ -45663,7 +45663,7 @@ Full changelog: https://github.com/ClassyPlayer/Classy/compare/20261105...202611
         <asset id="780760882" name="rom_y2-windows.zip" size="581634059" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261106/rom_y2-windows.zip"/>
         <asset id="733512235" name="rom_y2.zip" size="465319124" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261106/rom_y2.zip"/>
         <asset id="754957894" name="SHA256SUMS.txt" size="163" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261106/SHA256SUMS.txt"/>
-        <asset id="935100513" name="stats.txt" size="7027" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261106/stats.txt"/>
+        <asset id="936674463" name="stats.txt" size="7027" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261106/stats.txt"/>
         <asset id="722335896" name="update.json" size="269" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261106/update.json"/>
       </assets>
     </release>
@@ -45767,7 +45767,7 @@ Automated build with full support for **Innioasis Y1** (Type A &amp; Type B) and
         <asset id="780750233" name="rom_y2-windows.zip" size="581554324" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261105/rom_y2-windows.zip"/>
         <asset id="733493537" name="rom_y2.zip" size="465239377" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261105/rom_y2.zip"/>
         <asset id="754936002" name="SHA256SUMS.txt" size="168" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261105/SHA256SUMS.txt"/>
-        <asset id="935100315" name="stats.txt" size="7031" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261105/stats.txt"/>
+        <asset id="936674261" name="stats.txt" size="7031" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261105/stats.txt"/>
         <asset id="722320933" name="update.json" size="299" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261105/update.json"/>
       </assets>
     </release>
@@ -45869,7 +45869,7 @@ Full changelog: https://github.com/JonaszPotoniec/inniclassic-y2/compare/2026101
         <asset id="780739152" name="rom_y2-windows.zip" size="581553938" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261104/rom_y2-windows.zip"/>
         <asset id="733501017" name="rom_y2.zip" size="465238991" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261104/rom_y2.zip"/>
         <asset id="754912699" name="SHA256SUMS.txt" size="168" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261104/SHA256SUMS.txt"/>
-        <asset id="935100090" name="stats.txt" size="6973" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261104/stats.txt"/>
+        <asset id="936674092" name="stats.txt" size="6973" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261104/stats.txt"/>
         <asset id="722306136" name="update.json" size="299" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261104/update.json"/>
       </assets>
     </release>
@@ -45968,7 +45968,7 @@ Full changelog: https://github.com/JonaszPotoniec/inniclassic-y2/compare/2026101
         <asset id="780727612" name="rom_y2-windows.zip" size="574301424" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261017/rom_y2-windows.zip"/>
         <asset id="733505272" name="rom_y2.zip" size="457986477" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261017/rom_y2.zip"/>
         <asset id="754889382" name="SHA256SUMS.txt" size="168" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261017/SHA256SUMS.txt"/>
-        <asset id="935099909" name="stats.txt" size="7032" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261017/stats.txt"/>
+        <asset id="936673911" name="stats.txt" size="7032" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261017/stats.txt"/>
         <asset id="722290187" name="update.json" size="299" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261017/update.json"/>
       </assets>
     </release>
@@ -46053,7 +46053,7 @@ Full changelog: https://github.com/JonaszPotoniec/inniclassic-y2/compare/2026101
         <asset id="780717270" name="rom_y2-windows.zip" size="575145881" download_count="6" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261013/rom_y2-windows.zip"/>
         <asset id="733413102" name="rom_y2.zip" size="458830936" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261013/rom_y2.zip"/>
         <asset id="754862709" name="SHA256SUMS.txt" size="168" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261013/SHA256SUMS.txt"/>
-        <asset id="935099702" name="stats.txt" size="6909" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261013/stats.txt"/>
+        <asset id="936673728" name="stats.txt" size="6909" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261013/stats.txt"/>
         <asset id="722274713" name="update.json" size="299" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261013/update.json"/>
       </assets>
     </release>
@@ -46143,7 +46143,7 @@ Full changelog: https://github.com/JonaszPotoniec/inniclassic-y2/compare/2026101
         <asset id="780705199" name="rom_y2-windows.zip" size="575129265" download_count="3" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261012/rom_y2-windows.zip"/>
         <asset id="733385543" name="rom_y2.zip" size="458814320" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261012/rom_y2.zip"/>
         <asset id="754839834" name="SHA256SUMS.txt" size="168" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261012/SHA256SUMS.txt"/>
-        <asset id="935099472" name="stats.txt" size="6971" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261012/stats.txt"/>
+        <asset id="936673513" name="stats.txt" size="6971" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261012/stats.txt"/>
         <asset id="722259875" name="update.json" size="299" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261012/update.json"/>
       </assets>
     </release>
@@ -46233,7 +46233,7 @@ Full changelog: https://github.com/JonaszPotoniec/inniclassic-y2/compare/2026100
         <asset id="780694281" name="rom_y2-windows.zip" size="575102974" download_count="3" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261011/rom_y2-windows.zip"/>
         <asset id="733388610" name="rom_y2.zip" size="458788029" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261011/rom_y2.zip"/>
         <asset id="754820304" name="SHA256SUMS.txt" size="168" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261011/SHA256SUMS.txt"/>
-        <asset id="935099250" name="stats.txt" size="6847" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261011/stats.txt"/>
+        <asset id="936673320" name="stats.txt" size="6847" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261011/stats.txt"/>
         <asset id="722243869" name="update.json" size="299" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261011/update.json"/>
       </assets>
     </release>
@@ -46320,7 +46320,7 @@ Full changelog: https://github.com/JonaszPotoniec/inniclassic-y2/compare/2026100
         <asset id="780683970" name="rom_y2-windows.zip" size="575089657" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261008/rom_y2-windows.zip"/>
         <asset id="733398244" name="rom_y2.zip" size="458774714" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261008/rom_y2.zip"/>
         <asset id="754795361" name="SHA256SUMS.txt" size="168" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261008/SHA256SUMS.txt"/>
-        <asset id="935099012" name="stats.txt" size="6968" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261008/stats.txt"/>
+        <asset id="936673142" name="stats.txt" size="6968" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261008/stats.txt"/>
         <asset id="722225923" name="update.json" size="299" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261008/update.json"/>
       </assets>
     </release>
@@ -46406,7 +46406,7 @@ Full changelog: https://github.com/JonaszPotoniec/inniclassic-y2/compare/2026100
         <asset id="780672171" name="rom_y2-windows.zip" size="575115250" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261007/rom_y2-windows.zip"/>
         <asset id="733402563" name="rom_y2.zip" size="458800307" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261007/rom_y2.zip"/>
         <asset id="754771784" name="SHA256SUMS.txt" size="168" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261007/SHA256SUMS.txt"/>
-        <asset id="935098784" name="stats.txt" size="6907" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261007/stats.txt"/>
+        <asset id="936672981" name="stats.txt" size="6907" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261007/stats.txt"/>
         <asset id="722208656" name="update.json" size="299" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261007/update.json"/>
       </assets>
     </release>
@@ -46492,7 +46492,7 @@ Full changelog: https://github.com/JonaszPotoniec/inniclassic-y2/compare/2026100
         <asset id="780660722" name="rom_y2-windows.zip" size="575083720" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261006/rom_y2-windows.zip"/>
         <asset id="733364239" name="rom_y2.zip" size="458768777" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261006/rom_y2.zip"/>
         <asset id="754750509" name="SHA256SUMS.txt" size="168" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261006/SHA256SUMS.txt"/>
-        <asset id="935098558" name="stats.txt" size="6909" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261006/stats.txt"/>
+        <asset id="936672845" name="stats.txt" size="6909" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261006/stats.txt"/>
         <asset id="722193347" name="update.json" size="299" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261006/update.json"/>
       </assets>
     </release>
@@ -46582,7 +46582,7 @@ Full changelog: https://github.com/JonaszPotoniec/inniclassic-y2/compare/2026092
         <asset id="780648388" name="rom_y2-windows.zip" size="575093308" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261001/rom_y2-windows.zip"/>
         <asset id="733306283" name="rom_y2.zip" size="458778365" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261001/rom_y2.zip"/>
         <asset id="754725368" name="SHA256SUMS.txt" size="168" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261001/SHA256SUMS.txt"/>
-        <asset id="935098342" name="stats.txt" size="6971" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261001/stats.txt"/>
+        <asset id="936672687" name="stats.txt" size="6971" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261001/stats.txt"/>
         <asset id="722174982" name="update.json" size="299" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261001/update.json"/>
       </assets>
     </release>
@@ -46667,7 +46667,7 @@ Full changelog: https://github.com/JonaszPotoniec/inniclassic-y2/compare/2026092
         <asset id="780637181" name="rom_y2-windows.zip" size="575055638" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20260929/rom_y2-windows.zip"/>
         <asset id="733252906" name="rom_y2.zip" size="458740691" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20260929/rom_y2.zip"/>
         <asset id="754707218" name="SHA256SUMS.txt" size="168" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20260929/SHA256SUMS.txt"/>
-        <asset id="935098118" name="stats.txt" size="6846" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20260929/stats.txt"/>
+        <asset id="936672509" name="stats.txt" size="6846" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20260929/stats.txt"/>
         <asset id="722157712" name="update.json" size="299" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20260929/update.json"/>
       </assets>
     </release>
@@ -46754,7 +46754,7 @@ Full changelog: https://github.com/JonaszPotoniec/inniclassic-y2/compare/2026092
         <asset id="780627170" name="rom_y2-windows.zip" size="560348838" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20260928/rom_y2-windows.zip"/>
         <asset id="733197197" name="rom_y2.zip" size="444033891" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20260928/rom_y2.zip"/>
         <asset id="754686465" name="SHA256SUMS.txt" size="168" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20260928/SHA256SUMS.txt"/>
-        <asset id="935097881" name="stats.txt" size="6848" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20260928/stats.txt"/>
+        <asset id="936672348" name="stats.txt" size="6848" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20260928/stats.txt"/>
         <asset id="722139805" name="update.json" size="299" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20260928/update.json"/>
       </assets>
     </release>
@@ -46844,7 +46844,7 @@ Full changelog: https://github.com/JonaszPotoniec/inniclassic-y2/compare/v1.5.0.
         <asset id="780604116" name="rom_y2-windows.zip" size="560361774" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20260927/rom_y2-windows.zip"/>
         <asset id="733064762" name="rom_y2.zip" size="444046827" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20260927/rom_y2.zip"/>
         <asset id="754649964" name="SHA256SUMS.txt" size="168" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20260927/SHA256SUMS.txt"/>
-        <asset id="935097466" name="stats.txt" size="6788" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20260927/stats.txt"/>
+        <asset id="936671987" name="stats.txt" size="6788" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20260927/stats.txt"/>
       </assets>
     </release>
     <release id="437930865" tag_name="20261107-v2" name="Portable Flashing Package: Classy 20261107" published_at="2026-11-08T00:13:45Z" prerelease="false" html_url="https://github.com/y1-community/classy-mirror/releases/tag/20261107-v2" icon_url="" icon_dark_url="">
@@ -46929,7 +46929,7 @@ Full changelog: https://github.com/ClassyPlayer/Classy/compare/20261107...202611
         <asset id="780783120" name="rom_y2-windows.zip" size="597831600" download_count="4" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261107-v2/rom_y2-windows.zip"/>
         <asset id="733566675" name="rom_y2.zip" size="481516663" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261107-v2/rom_y2.zip"/>
         <asset id="755005914" name="SHA256SUMS.txt" size="166" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261107-v2/SHA256SUMS.txt"/>
-        <asset id="935100942" name="stats.txt" size="7036" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261107-v2/stats.txt"/>
+        <asset id="936674752" name="stats.txt" size="7036" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261107-v2/stats.txt"/>
         <asset id="722367271" name="update.json" size="288" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20261107-v2/update.json"/>
       </assets>
     </release>
@@ -47015,7 +47015,7 @@ Full changelog: https://github.com/JonaszPotoniec/inniclassic-y2/compare/2026092
         <asset id="780617219" name="rom_y2-windows.zip" size="575070450" download_count="6" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20260928-build.6/rom_y2-windows.zip"/>
         <asset id="733135103" name="rom_y2.zip" size="458755483" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20260928-build.6/rom_y2.zip"/>
         <asset id="754669352" name="SHA256SUMS.txt" size="176" download_count="1" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20260928-build.6/SHA256SUMS.txt"/>
-        <asset id="935097702" name="stats.txt" size="6976" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20260928-build.6/stats.txt"/>
+        <asset id="936672186" name="stats.txt" size="6976" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20260928-build.6/stats.txt"/>
         <asset id="722123547" name="update.json" size="341" download_count="1" content_type="application/json" browser_download_url="https://github.com/y1-community/classy-mirror/releases/download/20260928-build.6/update.json"/>
       </assets>
     </release>
@@ -48341,7 +48341,7 @@ Type B is a Y1 that shipped from the factory with an OS older than 2.0.0. On suc
         <asset id="832967533" name="rom_type_b-windows-legacy.zip" size="255837184" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom_type_b-windows-legacy.zip"/>
         <asset id="832967431" name="rom_type_b-windows.zip" size="370744194" download_count="5" content_type="application/zip" browser_download_url="https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom_type_b-windows.zip"/>
         <asset id="832968734" name="rom_type_b.zip" size="180938879" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom_type_b.zip"/>
-        <asset id="935095857" name="stats.txt" size="5889" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/stats.txt"/>
+        <asset id="936671146" name="stats.txt" size="5889" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/stats.txt"/>
       </assets>
     </release>
     <release id="432885934" tag_name="v1.1.0" name="Portable Flashing Package: Version 1.1.0" published_at="2026-11-03T15:35:41Z" prerelease="false" html_url="https://github.com/y1-community/better-y-mirror/releases/tag/v1.1.0" icon_url="" icon_dark_url="">
@@ -48567,7 +48567,7 @@ it re-reads every MP3 whose tag is over the limit, even if the file has not chan
         <asset id="780609714" name="rom-windows-legacy.zip" size="256142250" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/better-y-mirror/releases/download/v1.1.0/rom-windows-legacy.zip"/>
         <asset id="780609703" name="rom-windows.zip" size="371049278" download_count="9" content_type="application/zip" browser_download_url="https://github.com/y1-community/better-y-mirror/releases/download/v1.1.0/rom-windows.zip"/>
         <asset id="706111766" name="rom.zip" size="181243963" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/better-y-mirror/releases/download/v1.1.0/rom.zip"/>
-        <asset id="935095691" name="stats.txt" size="4035" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/better-y-mirror/releases/download/v1.1.0/stats.txt"/>
+        <asset id="936671013" name="stats.txt" size="4035" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/better-y-mirror/releases/download/v1.1.0/stats.txt"/>
       </assets>
     </release>
     <release id="432920895" tag_name="v1.0.0" name="Portable Flashing Package: Version 1.0.0 - Initial release" published_at="2026-11-03T16:05:41Z" prerelease="false" html_url="https://github.com/y1-community/better-y-mirror/releases/tag/v1.0.0" icon_url="" icon_dark_url="">
@@ -48609,7 +48609,7 @@ it re-reads every MP3 whose tag is over the limit, even if the file has not chan
         <asset id="780601413" name="rom-windows-legacy.zip" size="255723153" download_count="4" content_type="application/zip" browser_download_url="https://github.com/y1-community/better-y-mirror/releases/download/v1.0.0/rom-windows-legacy.zip"/>
         <asset id="780601420" name="rom-windows.zip" size="370630181" download_count="9" content_type="application/zip" browser_download_url="https://github.com/y1-community/better-y-mirror/releases/download/v1.0.0/rom-windows.zip"/>
         <asset id="733008365" name="rom.zip" size="180824832" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/better-y-mirror/releases/download/v1.0.0/rom.zip"/>
-        <asset id="935095508" name="stats.txt" size="3848" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/better-y-mirror/releases/download/v1.0.0/stats.txt"/>
+        <asset id="936670882" name="stats.txt" size="3848" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/better-y-mirror/releases/download/v1.0.0/stats.txt"/>
       </assets>
     </release>
   </repository>
@@ -49147,7 +49147,7 @@ Sonora Pocket is free software under AGPL-3.0-only. It is not affiliated with So
       </assets>
     </release>
   </repository>
-  <repository name="y1-community/updater-ce-neo" downloads="3943" release_count="6" stars="2" icon="" icon_dark="">
+  <repository name="y1-community/updater-ce-neo" downloads="3944" release_count="6" stars="2" icon="" icon_dark="">
     <release id="452611826" tag_name="2.5.6.5" name="Updater CE 2.5.6.5" published_at="2026-11-20T11:36:59Z" prerelease="false" html_url="https://github.com/y1-community/updater-ce-neo/releases/tag/2.5.6.5" icon_url="" icon_dark_url="">
       <body>In this release changes include:
 
@@ -49164,7 +49164,7 @@ Support for the full Innioasis and Timmkoo product line in Updater CE and Firmwa
 
 *Where two firmwares are compatible with eachother, for example if coming from the original software to a newer version of the original software, or a mod of it like Better-Y or Koensayr</body>
       <assets>
-        <asset id="780433246" name="installer.exe" size="98323238" download_count="424" content_type="application/x-msdownload" browser_download_url="https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/installer.exe"/>
+        <asset id="780433246" name="installer.exe" size="98323238" download_count="425" content_type="application/x-msdownload" browser_download_url="https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/installer.exe"/>
         <asset id="780433487" name="Innioasis.Updater.for.Mac.dmg" size="109258325" download_count="85" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/Innioasis.Updater.for.Mac.dmg"/>
         <asset id="780438148" name="UpdaterCE-Windows-Portable.zip" size="189956744" download_count="459" content_type="application/x-zip-compressed" browser_download_url="https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Windows-Portable.zip"/>
         <asset id="788015312" name="UpdaterCE.appimage" size="247806456" download_count="38" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE.appimage"/>
@@ -49269,7 +49269,7 @@ Support for the full Innioasis and Timmkoo product line in Updater CE and Firmwa
       </assets>
     </release>
   </repository>
-  <repository name="y1-community/Innioasis-Updater" downloads="79269" release_count="75" stars="56" icon="" icon_dark="">
+  <repository name="y1-community/Innioasis-Updater" downloads="79287" release_count="75" stars="56" icon="" icon_dark="">
     <release id="436409733" tag_name="2.5.6.5" name="Innioasis Updater, 2.5.6.5 for Windows, Mac and Linux" published_at="2026-11-06T11:18:33Z" prerelease="false" html_url="https://github.com/y1-community/Innioasis-Updater/releases/tag/2.5.6.5" icon_url="" icon_dark_url="">
       <body>In this release changes include:
 
@@ -49286,8 +49286,8 @@ Support for the full Innioasis and Timmkoo product line in Updater CE and Firmwa
 
 *Where two firmwares are compatible with eachother, for example if coming from the original software to a newer version of the original software, or a mod of it like Better-Y or Koensayr</body>
       <assets>
-        <asset id="780387263" name="Innioasis.Updater.for.Mac.dmg" size="109258325" download_count="2140" content_type="application/x-diskcopy" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/Innioasis.Updater.for.Mac.dmg"/>
-        <asset id="780426157" name="installer.exe" size="98323238" download_count="5178" content_type="application/x-msdownload" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/installer.exe"/>
+        <asset id="780387263" name="Innioasis.Updater.for.Mac.dmg" size="109258325" download_count="2143" content_type="application/x-diskcopy" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/Innioasis.Updater.for.Mac.dmg"/>
+        <asset id="780426157" name="installer.exe" size="98323238" download_count="5192" content_type="application/x-msdownload" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/installer.exe"/>
         <asset id="788023953" name="run_linux.sh" size="53935" download_count="34" content_type="application/x-sh" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/run_linux.sh"/>
         <asset id="788023952" name="run_linux.sh.sha256" size="79" download_count="4" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/run_linux.sh.sha256"/>
         <asset id="788023949" name="UpdaterCE-arm64.appimage" size="114379272" download_count="30" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE-arm64.appimage"/>
@@ -49303,7 +49303,7 @@ Support for the full Innioasis and Timmkoo product line in Updater CE and Firmwa
         <asset id="788030637" name="UpdaterCE-Lite.tar.gz" size="228617765" download_count="9" content_type="application/x-gtar" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE-Lite.tar.gz"/>
         <asset id="788030828" name="UpdaterCE-Lite.tar.gz.sha256" size="88" download_count="9" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE-Lite.tar.gz.sha256"/>
         <asset id="780449836" name="UpdaterCE-Windows-Portable.zip" size="189956744" download_count="45" content_type="application/x-zip-compressed" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE-Windows-Portable.zip"/>
-        <asset id="788023950" name="UpdaterCE.appimage" size="247806456" download_count="990" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE.appimage"/>
+        <asset id="788023950" name="UpdaterCE.appimage" size="247806456" download_count="991" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE.appimage"/>
         <asset id="788023956" name="UpdaterCE.appimage.sha256" size="85" download_count="44" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE.appimage.sha256"/>
       </assets>
     </release>
