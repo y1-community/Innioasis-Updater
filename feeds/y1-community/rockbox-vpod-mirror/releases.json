@@ -1,1 +1,160 @@
-[]
+[
+  {
+    "id": 496369955,
+    "tag_name": "4.0",
+    "name": "Portable Flashing Package: Rockbox 4.0 Stable",
+    "body": "<p align=\"center\">\n  <a href=\"https://innioasis.app/guide.html?repo=y1-community%2Frockbox-vpod&amp;tag=4.0#download-updater\"><img src=\"https://raw.githubusercontent.com/y1-community/rockbox-vpod-mirror/main/.mirror-assets/release-button-updater.svg\" width=\"400\" alt=\"Get it on Updater CE - with guided install\"></a>\n</p>\n\n### Downloads\n\n**Y2 \u00b7 Stock**\n\n<p align=\"center\">\n  <a href=\"https://innioasis.app/firmware.html?repo=y1-community%2Frockbox-vpod&amp;tag=4.0&amp;asset=rom_y2.zip&amp;platform=windows&amp;mirror=y1-community%2Frockbox-vpod-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/rockbox-vpod-mirror/main/.mirror-assets/release-button-windows.svg\" width=\"400\" alt=\"Download .zip for Windows for Y2 \u00b7 Stock - x86-64 \u00b7 portable package\"></a>\n  <a href=\"https://innioasis.app/firmware.html?repo=y1-community%2Frockbox-vpod&amp;tag=4.0&amp;asset=rom_y2.zip&amp;platform=windows-legacy&amp;mirror=y1-community%2Frockbox-vpod-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/rockbox-vpod-mirror/main/.mirror-assets/release-button-windows-legacy.svg\" width=\"400\" alt=\"Download .zip for Windows 7 for Y2 \u00b7 Stock - XP/7/8.1 \u00b7 SP Flash Tool guide\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://innioasis.app/firmware.html?repo=y1-community%2Frockbox-vpod&amp;tag=4.0&amp;asset=rom_y2.zip&amp;platform=linux&amp;mirror=y1-community%2Frockbox-vpod-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/rockbox-vpod-mirror/main/.mirror-assets/release-button-linux.svg\" width=\"400\" alt=\"Download .zip for Linux for Y2 \u00b7 Stock - x86-64 \u00b7 portable package\"></a>\n  <a href=\"https://innioasis.app/firmware.html?repo=y1-community%2Frockbox-vpod&amp;tag=4.0&amp;asset=rom_y2.zip&amp;platform=linux-arm64&amp;mirror=y1-community%2Frockbox-vpod-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/rockbox-vpod-mirror/main/.mirror-assets/release-button-linux-arm64.svg\" width=\"400\" alt=\"Download .zip for Linux arm64 for Y2 \u00b7 Stock - portable package\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://innioasis.app/firmware.html?repo=y1-community%2Frockbox-vpod&amp;tag=4.0&amp;asset=rom_y2.zip&amp;platform=linux-legacy&amp;mirror=y1-community%2Frockbox-vpod-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/rockbox-vpod-mirror/main/.mirror-assets/release-button-linux-legacy.svg\" width=\"400\" alt=\"Download .zip for 32-bit Linux for Y2 \u00b7 Stock - pre-AppImage \u00b7 SP Flash Tool\"></a>\n  <a href=\"https://innioasis.app/firmware.html?repo=y1-community%2Frockbox-vpod&amp;tag=4.0&amp;asset=rom_y2.zip&amp;platform=macos&amp;mirror=y1-community%2Frockbox-vpod-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/rockbox-vpod-mirror/main/.mirror-assets/release-button-macos.svg\" width=\"400\" alt=\"Download .zip for macOS 12+ for Y2 \u00b7 Stock - Intel + Apple silicon\"></a>\n</p>\n\n---\n\nRockbox 4.0\r\n\r\nThe latest iPod6G (240p) build running on Innioasis Y2.\r\n\r\nThe first time you set this up you'll be asked to assign MicroSD space to Rockbox in the iPod. Once you've done that you'll be taken into Rockbox where you can connect your USB to the PC and start loading songs and [iPod classic Rockbox themes](https://themes.rockbox.org/index.php?target=ipod6g)\n\n<!-- portable-mirror:{\"assets\":[{\"model\":\"Y2\",\"name\":\"rom_y2-windows.zip\",\"platform\":\"windows\",\"sha256\":\"cb317e0ebde5246faee9c275faa3a5c529978581cb147d73add271e88ff71f88\",\"size\":296676108,\"source_asset\":\"rom_y2.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"rom_y2-windows-legacy.zip\",\"platform\":\"windows-legacy\",\"sha256\":\"15ad986967726f27a19e4225d0097231ce803e29624b6a2111b05768d8544426\",\"size\":181769128,\"source_asset\":\"rom_y2.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"rom_y2-linux.zip\",\"platform\":\"linux\",\"sha256\":\"9627b6fad721d7a12bd9a6ca1f2ed9d131c84bf3ec2da1c31995ae564574d37f\",\"size\":408613391,\"source_asset\":\"rom_y2.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"rom_y2-linux-arm64.zip\",\"platform\":\"linux-arm64\",\"sha256\":\"3fff3fea93eb8272c6a006fdd6b84879a8299520cc537ab516305a6a1036632a\",\"size\":233516461,\"source_asset\":\"rom_y2.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"rom_y2-linux-legacy.zip\",\"platform\":\"linux-legacy\",\"sha256\":\"35cf383ddc2c43466f4ea6540bacd54923acce5871793c4ab485cb6cb2422f31\",\"size\":180183454,\"source_asset\":\"rom_y2.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"rom_y2-macos.zip\",\"platform\":\"macos\",\"sha256\":\"f3ed04545d8ab8bd1d68c1243637521b60de47efc82ffcd280bf8d1909bcff29\",\"size\":216186013,\"source_asset\":\"rom_y2.zip\",\"type\":\"Stock\"}],\"built_at\":\"2026-12-24T16:44:05Z\",\"button_assets\":[{\"name\":\"release-button-updater.svg\",\"size\":1540},{\"name\":\"release-button-windows.svg\",\"size\":1522},{\"name\":\"release-button-windows-legacy.svg\",\"size\":1536},{\"name\":\"release-button-linux.svg\",\"size\":1518},{\"name\":\"release-button-linux-arm64.svg\",\"size\":1510},{\"name\":\"release-button-linux-legacy.svg\",\"size\":1538},{\"name\":\"release-button-macos.svg\",\"size\":1516}],\"failures\":[],\"fingerprint\":\"fbe005dd2cae5eacbae03ca1e69305f54e51fe6acd5adc12f9bebf850e4c5e4c\",\"original_asset_sizes\":{\"SHA256SUMS\":77,\"rom_y2.zip\":106812099},\"original_assets\":[\"rom_y2.zip\",\"SHA256SUMS\"],\"platforms\":{\"linux\":\"ceafe0c1b428e54ebcc688fdfc402a87f53d55d0b087895544269c830d2fac36\",\"linux-arm64\":\"e92fd55eb3838beaff720dfd5366f8ea7a8a9e7e3150e772005d23c0020caeaa\",\"linux-legacy\":\"15df9545d03ec197cd5c3488b012733f3aa11b806e74b5458ae1cb07b6983bb7\",\"macos\":\"157f03ddbccc5999d50618f5985cb78d49d8985d2d777411b0b49843a73536a0\",\"windows\":\"0182e03935f411d077b8bea4c2652810cc4463fbf66d9cb9b829257f1a79b3e0\",\"windows-legacy\":\"edb7db3a7d4cdfc3958de34dc256b9e4166f62cad6415a563899cba011504c3c\"},\"skipped\":[],\"source_fingerprint\":\"0ec6561f854366f70ed884137bcf826d6c690589398fc9ae30cf21252e08649b\",\"stats\":{\"baseline\":{},\"generated_at\":\"2026-12-24T16:44:05Z\",\"retired\":{}},\"updater\":{\"linux\":{\"driver\":null,\"name\":\"UpdaterCE-Linux-Portable.zip\",\"size\":304397377,\"tag\":\"2.5.6.5\"},\"linux-arm64\":{\"driver\":null,\"name\":\"UpdaterCE-Linux-Portable-arm64.zip\",\"size\":128413832,\"tag\":\"2.5.6.5\"},\"linux-legacy\":{\"driver\":null,\"name\":\"flash_tool_linux.zip\",\"size\":73234593,\"tag\":\"flash_tool\"},\"macos\":{\"driver\":null,\"name\":\"Innioasis.Updater.for.Mac.dmg\",\"size\":109258325,\"tag\":\"2.5.6.5\"},\"windows\":{\"driver\":null,\"name\":\"UpdaterCE-Windows-Portable.zip\",\"size\":189956744,\"tag\":\"2.5.6.5\"},\"windows-legacy\":{\"driver\":{\"digest\":\"sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98\",\"id\":735816514,\"name\":\"1.Install.Driver.First.and.Reboot.PC.exe\",\"repo\":\"y1-community/innioasis-updater\",\"size\":9534578,\"tag\":\"flash_tool\",\"updated_at\":\"2026-11-11T14:32:21Z\",\"url\":\"https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe\"},\"name\":\"flash_tool_windows.zip\",\"size\":65386356,\"tag\":\"flash_tool\"}},\"v\":17} -->\n",
+    "draft": false,
+    "prerelease": false,
+    "created_at": "2026-12-24T09:41:11Z",
+    "published_at": "2026-12-24T16:44:08Z",
+    "html_url": "https://github.com/y1-community/rockbox-vpod-mirror/releases/tag/4.0",
+    "icon_url": "",
+    "icon_dark_url": "",
+    "assets": [
+      {
+        "id": 935617117,
+        "name": "rom_y2-linux-arm64.zip",
+        "browser_download_url": "https://github.com/y1-community/rockbox-vpod-mirror/releases/download/4.0/rom_y2-linux-arm64.zip",
+        "size": 233516461,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-24T16:44:09Z",
+        "updated_at": "2026-12-24T16:44:20Z",
+        "url": "https://api.github.com/repos/y1-community/rockbox-vpod-mirror/releases/assets/935617117"
+      },
+      {
+        "id": 935617122,
+        "name": "rom_y2-linux-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/rockbox-vpod-mirror/releases/download/4.0/rom_y2-linux-legacy.zip",
+        "size": 180183454,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-24T16:44:09Z",
+        "updated_at": "2026-12-24T16:44:29Z",
+        "url": "https://api.github.com/repos/y1-community/rockbox-vpod-mirror/releases/assets/935617122"
+      },
+      {
+        "id": 935617121,
+        "name": "rom_y2-linux.zip",
+        "browser_download_url": "https://github.com/y1-community/rockbox-vpod-mirror/releases/download/4.0/rom_y2-linux.zip",
+        "size": 408613391,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-24T16:44:09Z",
+        "updated_at": "2026-12-24T16:44:25Z",
+        "url": "https://api.github.com/repos/y1-community/rockbox-vpod-mirror/releases/assets/935617121"
+      },
+      {
+        "id": 935618009,
+        "name": "rom_y2-macos.zip",
+        "browser_download_url": "https://github.com/y1-community/rockbox-vpod-mirror/releases/download/4.0/rom_y2-macos.zip",
+        "size": 216186013,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-24T16:44:20Z",
+        "updated_at": "2026-12-24T16:44:42Z",
+        "url": "https://api.github.com/repos/y1-community/rockbox-vpod-mirror/releases/assets/935618009"
+      },
+      {
+        "id": 935617118,
+        "name": "rom_y2-windows-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/rockbox-vpod-mirror/releases/download/4.0/rom_y2-windows-legacy.zip",
+        "size": 181769128,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-24T16:44:09Z",
+        "updated_at": "2026-12-24T16:44:22Z",
+        "url": "https://api.github.com/repos/y1-community/rockbox-vpod-mirror/releases/assets/935617118"
+      },
+      {
+        "id": 935617127,
+        "name": "rom_y2-windows.zip",
+        "browser_download_url": "https://github.com/y1-community/rockbox-vpod-mirror/releases/download/4.0/rom_y2-windows.zip",
+        "size": 296676108,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-24T16:44:09Z",
+        "updated_at": "2026-12-24T16:44:23Z",
+        "url": "https://api.github.com/repos/y1-community/rockbox-vpod-mirror/releases/assets/935617127"
+      },
+      {
+        "id": 935618116,
+        "name": "rom_y2.zip",
+        "browser_download_url": "https://github.com/y1-community/rockbox-vpod-mirror/releases/download/4.0/rom_y2.zip",
+        "size": 106812099,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-24T16:44:22Z",
+        "updated_at": "2026-12-24T16:44:26Z",
+        "url": "https://api.github.com/repos/y1-community/rockbox-vpod-mirror/releases/assets/935618116"
+      },
+      {
+        "id": 935618261,
+        "name": "SHA256SUMS",
+        "browser_download_url": "https://github.com/y1-community/rockbox-vpod-mirror/releases/download/4.0/SHA256SUMS",
+        "size": 77,
+        "download_count": 1,
+        "content_type": "application/octet-stream",
+        "created_at": "2026-12-24T16:44:24Z",
+        "updated_at": "2026-12-24T16:44:24Z",
+        "url": "https://api.github.com/repos/y1-community/rockbox-vpod-mirror/releases/assets/935618261"
+      },
+      {
+        "id": 935776917,
+        "name": "stats.txt",
+        "browser_download_url": "https://github.com/y1-community/rockbox-vpod-mirror/releases/download/4.0/stats.txt",
+        "size": 4049,
+        "download_count": 0,
+        "content_type": "text/plain; charset=utf-8",
+        "created_at": "2026-12-24T17:18:08Z",
+        "updated_at": "2026-12-24T17:18:08Z",
+        "url": "https://api.github.com/repos/y1-community/rockbox-vpod-mirror/releases/assets/935776917"
+      }
+    ],
+    "mirror_downloads": 0,
+    "downloads": 7,
+    "download_breakdown": {
+      "tag": "4.0",
+      "mirrors": "",
+      "firmware": [
+        {
+          "name": "rom_y2-linux-arm64.zip",
+          "url": "https://github.com/y1-community/rockbox-vpod-mirror/releases/download/4.0/rom_y2-linux-arm64.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-linux-legacy.zip",
+          "url": "https://github.com/y1-community/rockbox-vpod-mirror/releases/download/4.0/rom_y2-linux-legacy.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-linux.zip",
+          "url": "https://github.com/y1-community/rockbox-vpod-mirror/releases/download/4.0/rom_y2-linux.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-macos.zip",
+          "url": "https://github.com/y1-community/rockbox-vpod-mirror/releases/download/4.0/rom_y2-macos.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-windows-legacy.zip",
+          "url": "https://github.com/y1-community/rockbox-vpod-mirror/releases/download/4.0/rom_y2-windows-legacy.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2-windows.zip",
+          "url": "https://github.com/y1-community/rockbox-vpod-mirror/releases/download/4.0/rom_y2-windows.zip",
+          "downloads": 1
+        },
+        {
+          "name": "rom_y2.zip",
+          "url": "https://github.com/y1-community/rockbox-vpod-mirror/releases/download/4.0/rom_y2.zip",
+          "downloads": 1
+        }
+      ],
+      "portable": []
+    }
+  }
+]

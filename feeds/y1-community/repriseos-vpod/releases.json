@@ -13,30 +13,30 @@
     "icon_dark_url": "",
     "assets": [
       {
-        "id": 933618305,
+        "id": 935891159,
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/rom_y2.zip",
-        "size": 169382457,
-        "download_count": 1,
+        "size": 169436109,
+        "download_count": 0,
         "content_type": "application/zip",
-        "created_at": "2026-12-24T09:40:08Z",
-        "updated_at": "2026-12-24T09:40:27Z",
-        "url": "https://api.github.com/repos/y1-community/repriseos-vpod/releases/assets/933618305"
+        "created_at": "2026-12-24T17:42:06Z",
+        "updated_at": "2026-12-24T17:42:45Z",
+        "url": "https://api.github.com/repos/y1-community/repriseos-vpod/releases/assets/935891159"
       },
       {
-        "id": 933618306,
+        "id": 935891162,
         "name": "SHA256SUMS",
         "browser_download_url": "https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/SHA256SUMS",
         "size": 77,
-        "download_count": 2,
+        "download_count": 1,
         "content_type": "application/octet-stream",
-        "created_at": "2026-12-24T09:40:08Z",
-        "updated_at": "2026-12-24T09:40:08Z",
-        "url": "https://api.github.com/repos/y1-community/repriseos-vpod/releases/assets/933618306"
+        "created_at": "2026-12-24T17:42:06Z",
+        "updated_at": "2026-12-24T17:42:06Z",
+        "url": "https://api.github.com/repos/y1-community/repriseos-vpod/releases/assets/935891162"
       }
     ],
     "mirror_downloads": 7,
-    "downloads": 8,
+    "downloads": 7,
     "download_breakdown": {
       "tag": "0.5.5",
       "mirrors": "y1-community/repriseos-vpod-mirror",
@@ -44,7 +44,7 @@
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/rom_y2.zip",
-          "downloads": 2,
+          "downloads": 1,
           "mirror_downloads": 1
         }
       ],
@@ -53,42 +53,42 @@
           "platform": "windows",
           "name": "rom_y2-windows.zip",
           "url": "https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-windows.zip",
-          "size": 358730802,
+          "size": 358734066,
           "downloads": 1
         },
         {
           "platform": "windows-legacy",
           "name": "rom_y2-windows-legacy.zip",
           "url": "https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-windows-legacy.zip",
-          "size": 243823786,
+          "size": 243827050,
           "downloads": 1
         },
         {
           "platform": "linux",
           "name": "rom_y2-linux.zip",
           "url": "https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-linux.zip",
-          "size": 470668088,
+          "size": 470671352,
           "downloads": 1
         },
         {
           "platform": "linux-arm64",
           "name": "rom_y2-linux-arm64.zip",
           "url": "https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-linux-arm64.zip",
-          "size": 295571158,
+          "size": 295574422,
           "downloads": 1
         },
         {
           "platform": "linux-legacy",
           "name": "rom_y2-linux-legacy.zip",
           "url": "https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-linux-legacy.zip",
-          "size": 242238117,
+          "size": 242241381,
           "downloads": 1
         },
         {
           "platform": "macos",
           "name": "rom_y2-macos.zip",
           "url": "https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-macos.zip",
-          "size": 278240744,
+          "size": 278244008,
           "downloads": 1
         }
       ]
