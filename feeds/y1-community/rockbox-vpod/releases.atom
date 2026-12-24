@@ -13,14 +13,37 @@
     <link rel="alternate" type="text/html" href="https://github.com/y1-community/rockbox-vpod/releases/tag/4.0"/>
     <innioasis:tag_name>4.0</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>17</innioasis:downloads>
+    <innioasis:downloads>32</innioasis:downloads>
     <innioasis:icon_url>https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/y1-community/rockbox-vpod/releases/download/4.0/rom_y2.zip" title="rom_y2.zip" length="107086360" type="application/zip" innioasis:download_count="10" innioasis:asset_id="935894888"/>
+    <link rel="enclosure" href="https://github.com/y1-community/rockbox-vpod/releases/download/4.0/rom_y2.zip" title="rom_y2.zip" length="107086360" type="application/zip" innioasis:download_count="25" innioasis:asset_id="935894888"/>
     <link rel="enclosure" href="https://github.com/y1-community/rockbox-vpod/releases/download/4.0/SHA256SUMS" title="SHA256SUMS" length="77" type="application/octet-stream" innioasis:download_count="1" innioasis:asset_id="935894889"/>
-    <content type="text">Rockbox 4.0
+    <content type="text">Preview development build. Not a finished release.
 
-The latest iPod6G (240p) build running on Innioasis Y2.
+Rockbox 4.0 on the Innioasis Y2 with Iridium and vPod. One firmware in this repository. Rockbox expects a Windows (FAT32) format card.
 
-The first time you set this up you&#x27;ll be asked to assign MicroSD space to Rockbox in the iPod. Once you&#x27;ve done that you&#x27;ll be taken into Rockbox where you can connect your USB to the PC and start loading songs and [iPod classic Rockbox themes](https://themes.rockbox.org/index.php?target=ipod6g)</content>
+Install:
+1. In Innioasis Updater CE, choose Rockbox for Y2 and click Install.
+2. Or download rom_y2.zip from this release and use it with Innioasis Updater, SP Flash Tool (Download Only), or mtkclient.
+3. Back up your card and music first. Flashing writes the player and leaves the microSD card as it is. A new microSD card is set up as FAT32.
+
+Video playback on this build (24 December 2026):
+- Rockbox&#x27;s own MPEG player plays MPEG-1 (320x240) video with picture and sound. Hold Previous to rewind and Next to fast-forward, then let go to carry on. The wheel changes volume, and Rockbox&#x27;s on-screen display shows time and volume.
+- Verified on the Colima test bench with stock Rockbox 4.0 for iPod Classic 6G: decoded frames advanced, audio output continued across seeks, and held Previous/Next seek showed the rewind and fast-forward OSD and resumed at the seek target. No Rockbox code was changed for video.
+- Not yet measured on the Y2 itself, and software MPEG-1 decoding is slow on the bench. Playback on Y2 hardware is still to come.
+- Evidence: https://github.com/ryan-specter/y2linux-vpod/blob/main/docs/evidence/2026-12-24-video-swarm/rockbox-video/README.md
+
+Other changes in this build:
+- The video decoder helper is at /data/podium/bin/podium-video in every first-install image. RepriseOS uses it; Rockbox uses its own MPEG player.
+- Onboarding, erase and reset default to FAT32. The Developer erase row is now simply Erase. HFS+ stays experimental as Erase as HFS+ under Settings &gt; Developer.
+- Normal setup boots the prepared guest. If starting the guest fails, the ready page reads &quot;Your iPod is ready&quot; then &quot;Click start to begin, then connect to your computer to add music, videos, photos, games (or whatever you like)&quot;, with a Start button.
+- Our own RepriseOS extensions are published in repriseOS-extensions/packages/ in ryan-specter/y2linux-vpod and embedded in every image at /data/podium/own-extensions/. The player merges this catalog over the official RepriseOS catalog, so own ids win and offline use still works.
+- Own extensions can carry Linux files in a linux tar.gz payload. YouTube Music does this. The files stage with the extension, apply with backups, restore after a rootfs update, and restore on removal.
+- Added Update Extensions to RepriseOS Get More..., Iridium Get More and Quick Menu Get More. It updates all installed RepriseOS/Iridium/vPod extensions and our Rockbox add-ons. Rockbox add-ons go into every .rockbox and .rockbox-* profile, so they work on any Rockbox fork.
+- Official RepriseOS extensions, homebrew apps and games come from the same catalogs as the RepriseOS Installer desktop app. Click-wheel game zips come from ryan-specter/y2linux-vpod with the y1-community mirror as fallback.
+- All six first-install flavours carry the same host tools, runner, extensions, own packages/Linux payloads, Rockbox add-ons and HFS+ fixes. Only the curated firmware differs.
+- Extras (extension-manager) is version 0.5.0 and shows Update Extensions as its fifth category row. The bridge job for it is op 40.
+
+Checks: the zip was rebuilt after the 24 December video fixes and re-uploaded as rom_y2.zip. Rockbox video playback and held Previous/Next seek were verified on the Colima test bench only. The Y2 was not flashed or measured for Rockbox video on this build. SHA-256 is in SHA256SUMS.
+</content>
   </entry>
 </feed>

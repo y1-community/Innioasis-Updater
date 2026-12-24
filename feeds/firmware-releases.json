@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T18:59:17Z",
+  "generated_at": "2026-12-24T20:34:19Z",
   "manifest_url": "https://innioasis.app/slidia_manifest.xml",
   "firmware_list_url": "https://innioasis.app/firmware-list.html",
   "feed_urls": {
@@ -166,6 +166,7 @@
       "is_240p_themes": "true",
       "device": "Y2",
       "url": "https://github.com/y1-community/rockbox-vpod",
+      "rockbox_no_themes": "true",
       "icon": "https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png",
       "type": "img",
       "handler": "Custom Firmware",
@@ -388,7 +389,7 @@
             "name": "rom_y2.zip",
             "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.8-fm/rom_y2.zip",
             "size": 343937239,
-            "download_count": 3420,
+            "download_count": 3453,
             "content_type": "application/zip",
             "created_at": "2026-11-27T11:38:43Z",
             "updated_at": "2026-11-27T11:39:29Z",
@@ -396,7 +397,7 @@
           }
         ],
         "mirror_downloads": 284,
-        "downloads": 3704,
+        "downloads": 3737,
         "download_breakdown": {
           "tag": "3.2.8-fm",
           "mirrors": "y1-community/y1-stock-rom-mirror",
@@ -404,7 +405,7 @@
             {
               "name": "rom_y2.zip",
               "url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.8-fm/rom_y2.zip",
-              "downloads": 3428,
+              "downloads": 3461,
               "mirror_downloads": 8
             }
           ],
@@ -472,7 +473,7 @@
             "name": "rom_y2.zip",
             "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/rom_y2.zip",
             "size": 343742697,
-            "download_count": 1120,
+            "download_count": 1122,
             "content_type": "application/zip",
             "created_at": "2026-11-14T21:37:53Z",
             "updated_at": "2026-11-14T21:39:01Z",
@@ -483,7 +484,7 @@
             "name": "updater.jpg",
             "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg",
             "size": 30612,
-            "download_count": 13976,
+            "download_count": 14050,
             "content_type": "image/jpeg",
             "created_at": "2026-11-14T02:48:48Z",
             "updated_at": "2026-11-14T02:48:49Z",
@@ -491,7 +492,7 @@
           }
         ],
         "mirror_downloads": 101,
-        "downloads": 1221,
+        "downloads": 1223,
         "download_breakdown": {
           "tag": "3.2.4-fm",
           "mirrors": "y1-community/y1-stock-rom-mirror",
@@ -499,7 +500,7 @@
             {
               "name": "rom_y2.zip",
               "url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/rom_y2.zip",
-              "downloads": 1127,
+              "downloads": 1129,
               "mirror_downloads": 7
             }
           ],
@@ -567,7 +568,7 @@
             "name": "rom_y2.zip",
             "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.1/rom_y2.zip",
             "size": 355560849,
-            "download_count": 2410,
+            "download_count": 2411,
             "content_type": "application/zip",
             "created_at": "2026-09-13T13:05:57Z",
             "updated_at": "2026-09-13T13:10:01Z",
@@ -578,7 +579,7 @@
             "name": "updater.jpg",
             "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.1/updater.jpg",
             "size": 30612,
-            "download_count": 6028,
+            "download_count": 6054,
             "content_type": "image/jpeg",
             "created_at": "2026-10-10T09:17:30Z",
             "updated_at": "2026-10-10T09:17:30Z",
@@ -586,7 +587,7 @@
           }
         ],
         "mirror_downloads": 273,
-        "downloads": 2683,
+        "downloads": 2684,
         "download_breakdown": {
           "tag": "3.2.1",
           "mirrors": "y1-community/y1-stock-rom-mirror",
@@ -594,7 +595,7 @@
             {
               "name": "rom_y2.zip",
               "url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.1/rom_y2.zip",
-              "downloads": 2425,
+              "downloads": 2426,
               "mirror_downloads": 15
             }
           ],
@@ -662,7 +663,7 @@
             "name": "rom_y2.zip",
             "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/rom_y2.zip",
             "size": 355558382,
-            "download_count": 1178,
+            "download_count": 1180,
             "content_type": "application/zip",
             "created_at": "2026-09-13T12:22:13Z",
             "updated_at": "2026-09-13T12:29:02Z",
@@ -673,7 +674,7 @@
             "name": "system.img",
             "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/system.img",
             "size": 859826928,
-            "download_count": 2467,
+            "download_count": 2480,
             "content_type": "application/x-apple-diskimage",
             "created_at": "2026-11-02T20:10:34Z",
             "updated_at": "2026-11-02T20:14:19Z",
@@ -684,7 +685,7 @@
             "name": "updater.jpg",
             "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/updater.jpg",
             "size": 30612,
-            "download_count": 5607,
+            "download_count": 5634,
             "content_type": "image/jpeg",
             "created_at": "2026-10-10T09:17:43Z",
             "updated_at": "2026-10-10T09:17:43Z",
@@ -692,7 +693,7 @@
           }
         ],
         "mirror_downloads": 297,
-        "downloads": 1475,
+        "downloads": 1477,
         "download_breakdown": {
           "tag": "3.2.0-fm",
           "mirrors": "y1-community/y1-stock-rom-mirror",
@@ -700,7 +701,7 @@
             {
               "name": "rom_y2.zip",
               "url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/rom_y2.zip",
-              "downloads": 1198,
+              "downloads": 1200,
               "mirror_downloads": 20
             }
           ],
@@ -779,7 +780,7 @@
             "name": "updater.jpg",
             "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.1.7/updater.jpg",
             "size": 30612,
-            "download_count": 5290,
+            "download_count": 5315,
             "content_type": "image/jpeg",
             "created_at": "2026-10-10T09:17:57Z",
             "updated_at": "2026-10-10T09:17:57Z",
@@ -849,7 +850,7 @@
             "name": "rom.zip",
             "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/rom.zip",
             "size": 250125316,
-            "download_count": 12595,
+            "download_count": 12606,
             "content_type": "application/zip",
             "created_at": "2026-07-16T02:03:01Z",
             "updated_at": "2026-07-16T02:03:27Z",
@@ -860,15 +861,15 @@
             "name": "updater.jpg",
             "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/updater.jpg",
             "size": 30612,
-            "download_count": 22251,
+            "download_count": 22340,
             "content_type": "image/jpeg",
             "created_at": "2026-10-10T09:19:27Z",
             "updated_at": "2026-10-10T09:19:27Z",
             "url": "https://api.github.com/repos/y1-community/y1-stock-rom/releases/assets/627528645"
           }
         ],
-        "mirror_downloads": 809,
-        "downloads": 13404,
+        "mirror_downloads": 810,
+        "downloads": 13416,
         "download_breakdown": {
           "tag": "3.1.2",
           "mirrors": "y1-community/y1-stock-rom-mirror",
@@ -876,7 +877,7 @@
             {
               "name": "rom.zip",
               "url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/rom.zip",
-              "downloads": 12628,
+              "downloads": 12639,
               "mirror_downloads": 33
             }
           ],
@@ -886,7 +887,7 @@
               "name": "rom-windows.zip",
               "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.2/rom-windows.zip",
               "size": 368230121,
-              "downloads": 451
+              "downloads": 452
             },
             {
               "platform": "windows-legacy",
@@ -944,7 +945,7 @@
             "name": "rom.zip",
             "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.0.7/rom.zip",
             "size": 249544334,
-            "download_count": 8328,
+            "download_count": 8329,
             "content_type": "application/x-zip-compressed",
             "created_at": "2026-04-24T15:57:45Z",
             "updated_at": "2026-04-24T15:58:09Z",
@@ -955,7 +956,7 @@
             "name": "updater.jpg",
             "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.0.7/updater.jpg",
             "size": 30612,
-            "download_count": 18216,
+            "download_count": 18281,
             "content_type": "image/jpeg",
             "created_at": "2026-10-10T09:18:17Z",
             "updated_at": "2026-10-10T09:18:17Z",
@@ -963,7 +964,7 @@
           }
         ],
         "mirror_downloads": 460,
-        "downloads": 8788,
+        "downloads": 8789,
         "download_breakdown": {
           "tag": "3.0.7",
           "mirrors": "y1-community/y1-stock-rom-mirror",
@@ -971,7 +972,7 @@
             {
               "name": "rom.zip",
               "url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.0.7/rom.zip",
-              "downloads": 8343,
+              "downloads": 8344,
               "mirror_downloads": 15
             }
           ],
@@ -1039,7 +1040,7 @@
             "name": "rom.zip",
             "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.0.2/rom.zip",
             "size": 259502414,
-            "download_count": 11146,
+            "download_count": 11147,
             "content_type": "application/x-zip-compressed",
             "created_at": "2025-12-12T15:08:22Z",
             "updated_at": "2025-12-12T15:15:24Z",
@@ -1050,7 +1051,7 @@
             "name": "updater.jpg",
             "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.0.2/updater.jpg",
             "size": 30612,
-            "download_count": 932,
+            "download_count": 934,
             "content_type": "image/jpeg",
             "created_at": "2026-10-10T09:18:30Z",
             "updated_at": "2026-10-10T09:18:30Z",
@@ -1058,7 +1059,7 @@
           }
         ],
         "mirror_downloads": 75,
-        "downloads": 11221,
+        "downloads": 11222,
         "download_breakdown": {
           "tag": "3.0.2",
           "mirrors": "y1-community/y1-stock-rom-mirror",
@@ -1066,7 +1067,7 @@
             {
               "name": "rom.zip",
               "url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.0.2/rom.zip",
-              "downloads": 11160,
+              "downloads": 11161,
               "mirror_downloads": 14
             }
           ],
@@ -1145,7 +1146,7 @@
             "name": "updater.jpg",
             "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/2.8.2/updater.jpg",
             "size": 30612,
-            "download_count": 917,
+            "download_count": 918,
             "content_type": "image/jpeg",
             "created_at": "2026-10-10T09:18:55Z",
             "updated_at": "2026-10-10T09:18:55Z",
@@ -1240,7 +1241,7 @@
             "name": "updater.jpg",
             "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/type-b-1.7.6/updater.jpg",
             "size": 30612,
-            "download_count": 606,
+            "download_count": 608,
             "content_type": "image/jpeg",
             "created_at": "2026-10-10T09:19:10Z",
             "updated_at": "2026-10-10T09:19:11Z",
@@ -1346,7 +1347,7 @@
             "name": "updater.jpg",
             "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/ADB-2.1.9/updater.jpg",
             "size": 30612,
-            "download_count": 888,
+            "download_count": 889,
             "content_type": "image/jpeg",
             "created_at": "2026-10-10T09:17:17Z",
             "updated_at": "2026-10-10T09:17:18Z",
@@ -1432,7 +1433,7 @@
             "name": "rom_g1.zip",
             "browser_download_url": "https://github.com/y1-community/g1-stock-rom/releases/download/MX3-G1-EN-WM-V5.01-20260805/rom_g1.zip",
             "size": 1645800503,
-            "download_count": 452,
+            "download_count": 454,
             "content_type": "application/octet-stream",
             "created_at": "2026-11-05T05:05:06Z",
             "updated_at": "2026-11-05T05:07:52Z",
@@ -1451,7 +1452,7 @@
           }
         ],
         "mirror_downloads": 129,
-        "downloads": 581,
+        "downloads": 583,
         "download_breakdown": {
           "tag": "MX3-G1-EN-WM-V5.01-20260805",
           "mirrors": "y1-community/g1-stock-rom-mirror",
@@ -1459,7 +1460,7 @@
             {
               "name": "rom_g1.zip",
               "url": "https://github.com/y1-community/g1-stock-rom/releases/download/MX3-G1-EN-WM-V5.01-20260805/rom_g1.zip",
-              "downloads": 471,
+              "downloads": 473,
               "mirror_downloads": 19
             }
           ],
@@ -1640,8 +1641,8 @@
             "url": "https://api.github.com/repos/y1-community/g1-stock-rom/releases/assets/712114674"
           }
         ],
-        "mirror_downloads": 93,
-        "downloads": 220,
+        "mirror_downloads": 95,
+        "downloads": 222,
         "download_breakdown": {
           "tag": "MX3-9_G1_MULTI-V3.03-20260826",
           "mirrors": "y1-community/g1-stock-rom-mirror",
@@ -1658,7 +1659,7 @@
               "name": "rom_g1-windows.zip",
               "url": "https://github.com/y1-community/g1-stock-rom-mirror/releases/download/MX3-9_G1_MULTI-V3.03-20260826/rom_g1-windows.zip",
               "size": 1763000406,
-              "downloads": 56
+              "downloads": 58
             },
             {
               "platform": "windows-legacy",
@@ -2573,7 +2574,7 @@
             "name": "rom_g5.zip",
             "browser_download_url": "https://github.com/y1-community/g5-stock-rom/releases/download/MX4_EN-V1.11-20260727/rom_g5.zip",
             "size": 2048654340,
-            "download_count": 300,
+            "download_count": 301,
             "content_type": "application/octet-stream",
             "created_at": "2026-11-05T04:21:09Z",
             "updated_at": "2026-11-05T04:24:41Z",
@@ -2592,7 +2593,7 @@
           }
         ],
         "mirror_downloads": 40,
-        "downloads": 340,
+        "downloads": 341,
         "download_breakdown": {
           "tag": "MX4_EN-V1.11-20260727",
           "mirrors": "y1-community/g5-stock-rom-mirror",
@@ -2600,7 +2601,7 @@
             {
               "name": "rom_g5.zip",
               "url": "https://github.com/y1-community/g5-stock-rom/releases/download/MX4_EN-V1.11-20260727/rom_g5.zip",
-              "downloads": 331,
+              "downloads": 332,
               "mirror_downloads": 31,
               "mirror_unallocated": 26
             }
@@ -2930,7 +2931,7 @@
             "name": "rom_q3.zip",
             "browser_download_url": "https://github.com/y1-community/q3-stock-rom/releases/download/MX2D-WVGA_TM-WV3.20-20250618/rom_q3.zip",
             "size": 280175608,
-            "download_count": 45,
+            "download_count": 46,
             "content_type": "application/octet-stream",
             "created_at": "2026-11-05T06:32:26Z",
             "updated_at": "2026-11-05T06:32:53Z",
@@ -2949,7 +2950,7 @@
           }
         ],
         "mirror_downloads": 35,
-        "downloads": 80,
+        "downloads": 81,
         "download_breakdown": {
           "tag": "MX2D-WVGA_TM-WV3.20-20250618",
           "mirrors": "y1-community/q3-stock-rom-mirror",
@@ -2957,7 +2958,7 @@
             {
               "name": "rom_q3.zip",
               "url": "https://github.com/y1-community/q3-stock-rom/releases/download/MX2D-WVGA_TM-WV3.20-20250618/rom_q3.zip",
-              "downloads": 50,
+              "downloads": 51,
               "mirror_downloads": 5
             }
           ],
@@ -3025,7 +3026,7 @@
             "name": "rom_q3.zip",
             "browser_download_url": "https://github.com/y1-community/q3-stock-rom/releases/download/MX2-ES-WV4.01-20250619/rom_q3.zip",
             "size": 282112139,
-            "download_count": 63,
+            "download_count": 64,
             "content_type": "application/octet-stream",
             "created_at": "2026-11-05T06:31:55Z",
             "updated_at": "2026-11-05T06:32:23Z",
@@ -3044,7 +3045,7 @@
           }
         ],
         "mirror_downloads": 34,
-        "downloads": 97,
+        "downloads": 98,
         "download_breakdown": {
           "tag": "MX2-ES-WV4.01-20250619",
           "mirrors": "y1-community/q3-stock-rom-mirror",
@@ -3052,7 +3053,7 @@
             {
               "name": "rom_q3.zip",
               "url": "https://github.com/y1-community/q3-stock-rom/releases/download/MX2-ES-WV4.01-20250619/rom_q3.zip",
-              "downloads": 63
+              "downloads": 64
             }
           ],
           "portable": [
@@ -3408,7 +3409,7 @@
             "name": "bootimg.img.gz",
             "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/bootimg.img.gz",
             "size": 7608415,
-            "download_count": 407,
+            "download_count": 417,
             "content_type": "application/gzip",
             "created_at": "2026-12-19T17:15:34Z",
             "updated_at": "2026-12-19T17:15:41Z",
@@ -3430,7 +3431,7 @@
             "name": "manifest.json",
             "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/manifest.json",
             "size": 4268,
-            "download_count": 2096,
+            "download_count": 2136,
             "content_type": "application/json",
             "created_at": "2026-12-19T17:15:58Z",
             "updated_at": "2026-12-19T17:15:59Z",
@@ -3441,7 +3442,7 @@
             "name": "manifest.sig",
             "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/manifest.sig",
             "size": 64,
-            "download_count": 2049,
+            "download_count": 2087,
             "content_type": "application/pgp-signature",
             "created_at": "2026-12-19T17:16:00Z",
             "updated_at": "2026-12-19T17:16:00Z",
@@ -3452,7 +3453,7 @@
             "name": "recovery.img.gz",
             "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/recovery.img.gz",
             "size": 7608425,
-            "download_count": 390,
+            "download_count": 395,
             "content_type": "application/gzip",
             "created_at": "2026-12-19T17:16:01Z",
             "updated_at": "2026-12-19T17:16:09Z",
@@ -3463,7 +3464,7 @@
             "name": "releases.json",
             "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/releases.json",
             "size": 303,
-            "download_count": 1982,
+            "download_count": 2021,
             "content_type": "application/json",
             "created_at": "2026-12-19T17:16:10Z",
             "updated_at": "2026-12-19T17:16:11Z",
@@ -3474,7 +3475,7 @@
             "name": "releases.sig",
             "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/releases.sig",
             "size": 64,
-            "download_count": 1971,
+            "download_count": 2010,
             "content_type": "application/pgp-signature",
             "created_at": "2026-12-19T17:16:12Z",
             "updated_at": "2026-12-19T17:16:12Z",
@@ -3485,7 +3486,7 @@
             "name": "rootfs.ext4.gz",
             "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/rootfs.ext4.gz",
             "size": 57665133,
-            "download_count": 394,
+            "download_count": 399,
             "content_type": "application/gzip",
             "created_at": "2026-12-19T17:16:13Z",
             "updated_at": "2026-12-19T17:17:02Z",
@@ -3507,7 +3508,7 @@
             "name": "Y2Linux-1.0.0-beta.9.3.71-first-install.zip",
             "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/Y2Linux-1.0.0-beta.9.3.71-first-install.zip",
             "size": 73893065,
-            "download_count": 770,
+            "download_count": 791,
             "content_type": "application/zip",
             "created_at": "2026-12-19T17:15:33Z",
             "updated_at": "2026-12-19T17:16:40Z",
@@ -3548,7 +3549,7 @@
           }
         ],
         "mirror_downloads": 36,
-        "downloads": 806,
+        "downloads": 827,
         "download_breakdown": {
           "tag": "baseline-324",
           "mirrors": "y1-community/y2linux-mirror",
@@ -3556,7 +3557,7 @@
             {
               "name": "Y2Linux-1.0.0-beta.9.3.71-first-install.zip",
               "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/Y2Linux-1.0.0-beta.9.3.71-first-install.zip",
-              "downloads": 772,
+              "downloads": 793,
               "mirror_downloads": 2
             }
           ],
@@ -3723,7 +3724,7 @@
             "name": "Y2Linux-1.0.0-beta.9.3.70-first-install.zip",
             "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-323/Y2Linux-1.0.0-beta.9.3.70-first-install.zip",
             "size": 73894293,
-            "download_count": 745,
+            "download_count": 746,
             "content_type": "application/zip",
             "created_at": "2026-12-15T14:25:22Z",
             "updated_at": "2026-12-15T14:27:35Z",
@@ -3764,7 +3765,7 @@
           }
         ],
         "mirror_downloads": 22,
-        "downloads": 767,
+        "downloads": 768,
         "download_breakdown": {
           "tag": "baseline-323",
           "mirrors": "y1-community/y2linux-mirror",
@@ -3772,7 +3773,7 @@
             {
               "name": "Y2Linux-1.0.0-beta.9.3.70-first-install.zip",
               "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-323/Y2Linux-1.0.0-beta.9.3.70-first-install.zip",
-              "downloads": 747,
+              "downloads": 748,
               "mirror_downloads": 2
             }
           ],
@@ -5592,7 +5593,7 @@
             "name": "updater.png",
             "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v4.4.1/updater.png",
             "size": 12952,
-            "download_count": 518,
+            "download_count": 519,
             "content_type": "image/png",
             "created_at": "2026-12-01T12:43:39Z",
             "updated_at": "2026-12-01T12:43:39Z",
@@ -5720,7 +5721,7 @@
             "name": "updater.png",
             "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v4.4.0/updater.png",
             "size": 12952,
-            "download_count": 321,
+            "download_count": 324,
             "content_type": "image/png",
             "created_at": "2026-11-30T12:33:57Z",
             "updated_at": "2026-11-30T12:33:57Z",
@@ -7514,7 +7515,7 @@
             "name": "updater.png",
             "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v3.0.2/updater.png",
             "size": 12952,
-            "download_count": 175,
+            "download_count": 176,
             "content_type": "image/png",
             "created_at": "2026-11-12T11:50:03Z",
             "updated_at": "2026-11-12T11:50:03Z",
@@ -7582,7 +7583,7 @@
             "name": "updater.png",
             "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v3.0.0/updater.png",
             "size": 12952,
-            "download_count": 148,
+            "download_count": 149,
             "content_type": "image/png",
             "created_at": "2026-11-12T07:40:31Z",
             "updated_at": "2026-11-12T07:40:31Z",
@@ -7694,7 +7695,7 @@
             "name": "updater.png",
             "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v2.0.0/updater.png",
             "size": 12952,
-            "download_count": 185,
+            "download_count": 186,
             "content_type": "image/png",
             "created_at": "2026-11-11T12:35:04Z",
             "updated_at": "2026-11-11T12:35:04Z",
@@ -8059,7 +8060,7 @@
             "name": "update.zip",
             "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7/update.zip",
             "size": 33575121,
-            "download_count": 73,
+            "download_count": 76,
             "content_type": "application/zip",
             "created_at": "2026-12-15T02:58:28Z",
             "updated_at": "2026-12-15T02:58:30Z",
@@ -8067,7 +8068,7 @@
           }
         ],
         "mirror_downloads": 0,
-        "downloads": 73,
+        "downloads": 76,
         "download_breakdown": {
           "tag": "nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7",
           "mirrors": "",
@@ -8075,7 +8076,7 @@
             {
               "name": "update.zip",
               "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7/update.zip",
-              "downloads": 73
+              "downloads": 76
             }
           ],
           "portable": []
@@ -8106,8 +8107,8 @@
             "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/739536420"
           }
         ],
-        "mirror_downloads": 274,
-        "downloads": 274,
+        "mirror_downloads": 276,
+        "downloads": 276,
         "download_breakdown": {
           "tag": "stable-v0.6.1",
           "mirrors": "y1-community/rockbox-mirror",
@@ -8665,7 +8666,7 @@
             "name": "voices.zip",
             "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.4/voices.zip",
             "size": 76500020,
-            "download_count": 91,
+            "download_count": 92,
             "content_type": "application/zip",
             "created_at": "2026-03-26T11:34:45Z",
             "updated_at": "2026-03-26T11:35:02Z",
@@ -8673,7 +8674,7 @@
           }
         ],
         "mirror_downloads": 239,
-        "downloads": 330,
+        "downloads": 331,
         "download_breakdown": {
           "tag": "stable-v0.4",
           "mirrors": "y1-community/rockbox-mirror",
@@ -8681,7 +8682,7 @@
             {
               "name": "voices.zip",
               "url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.4/voices.zip",
-              "downloads": 330,
+              "downloads": 331,
               "mirror_downloads": 239,
               "mirror_unallocated": 226
             }
@@ -8842,7 +8843,7 @@
             "name": "voices.zip",
             "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/voices-22511894870/voices.zip",
             "size": 76500020,
-            "download_count": 150,
+            "download_count": 151,
             "content_type": "application/zip",
             "created_at": "2026-02-28T03:30:40Z",
             "updated_at": "2026-02-28T03:30:43Z",
@@ -8850,7 +8851,7 @@
           }
         ],
         "mirror_downloads": 0,
-        "downloads": 150,
+        "downloads": 151,
         "download_breakdown": {
           "tag": "voices-22511894870",
           "mirrors": "",
@@ -8858,7 +8859,7 @@
             {
               "name": "voices.zip",
               "url": "https://github.com/rockbox-y1/rockbox/releases/download/voices-22511894870/voices.zip",
-              "downloads": 150
+              "downloads": 151
             }
           ],
           "portable": []
@@ -8949,7 +8950,7 @@
             "name": "libs.zip",
             "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/16761617720/libs.zip",
             "size": 3996666,
-            "download_count": 200,
+            "download_count": 201,
             "content_type": "application/zip",
             "created_at": "2025-08-05T21:26:14Z",
             "updated_at": "2025-08-05T21:26:15Z",
@@ -8968,7 +8969,7 @@
           }
         ],
         "mirror_downloads": 0,
-        "downloads": 200,
+        "downloads": 201,
         "download_breakdown": {
           "tag": "16761617720",
           "mirrors": "",
@@ -8976,7 +8977,7 @@
             {
               "name": "libs.zip",
               "url": "https://github.com/rockbox-y1/rockbox/releases/download/16761617720/libs.zip",
-              "downloads": 200
+              "downloads": 201
             }
           ],
           "portable": []
@@ -9000,7 +9001,7 @@
             "name": "voices.zip",
             "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/016733367579/voices.zip",
             "size": 76155485,
-            "download_count": 269,
+            "download_count": 270,
             "content_type": "application/zip",
             "created_at": "2025-08-04T20:57:06Z",
             "updated_at": "2025-08-04T20:57:08Z",
@@ -9008,7 +9009,7 @@
           }
         ],
         "mirror_downloads": 0,
-        "downloads": 269,
+        "downloads": 270,
         "download_breakdown": {
           "tag": "016733367579",
           "mirrors": "",
@@ -9016,7 +9017,7 @@
             {
               "name": "voices.zip",
               "url": "https://github.com/rockbox-y1/rockbox/releases/download/016733367579/voices.zip",
-              "downloads": 269
+              "downloads": 270
             }
           ],
           "portable": []
@@ -9176,7 +9177,7 @@
             "name": "rom_y2.zip",
             "browser_download_url": "https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/rom_y2.zip",
             "size": 361644736,
-            "download_count": 3407,
+            "download_count": 3409,
             "content_type": "application/zip",
             "created_at": "2026-09-29T12:14:45Z",
             "updated_at": "2026-09-29T12:16:13Z",
@@ -9206,7 +9207,7 @@
           }
         ],
         "mirror_downloads": 0,
-        "downloads": 3407,
+        "downloads": 3409,
         "download_breakdown": {
           "tag": "v0.2.5-beta",
           "mirrors": "",
@@ -9214,7 +9215,7 @@
             {
               "name": "rom_y2.zip",
               "url": "https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/rom_y2.zip",
-              "downloads": 3407
+              "downloads": 3409
             }
           ],
           "portable": []
@@ -9459,7 +9460,7 @@
             "name": "rom_y2.zip",
             "browser_download_url": "https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.1.0-beta/rom_y2.zip",
             "size": 366781486,
-            "download_count": 951,
+            "download_count": 955,
             "content_type": "application/zip",
             "created_at": "2026-09-29T12:16:31Z",
             "updated_at": "2026-09-29T12:17:45Z",
@@ -9511,7 +9512,7 @@
           }
         ],
         "mirror_downloads": 0,
-        "downloads": 1255,
+        "downloads": 1259,
         "download_breakdown": {
           "tag": "v0.1.0-beta",
           "mirrors": "",
@@ -9519,7 +9520,7 @@
             {
               "name": "rom_y2.zip",
               "url": "https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.1.0-beta/rom_y2.zip",
-              "downloads": 951
+              "downloads": 955
             },
             {
               "name": "Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater.zip",
@@ -9561,7 +9562,7 @@
             "name": "rom.zip",
             "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261201-0314/rom.zip",
             "size": 976693063,
-            "download_count": 189,
+            "download_count": 191,
             "content_type": "application/zip",
             "created_at": "2026-12-01T03:25:48Z",
             "updated_at": "2026-12-01T03:26:27Z",
@@ -9602,7 +9603,7 @@
           }
         ],
         "mirror_downloads": 52,
-        "downloads": 466,
+        "downloads": 468,
         "download_breakdown": {
           "tag": "20261201-0314",
           "mirrors": "y1-community/solar-mirror",
@@ -9610,7 +9611,7 @@
             {
               "name": "rom.zip",
               "url": "https://github.com/y1-community/solar/releases/download/20261201-0314/rom.zip",
-              "downloads": 190,
+              "downloads": 192,
               "mirror_downloads": 1
             },
             {
@@ -26595,7 +26596,7 @@
             "name": "rom.zip",
             "browser_download_url": "https://github.com/FabianZettl/inniclassic/releases/download/v1.5.2/rom.zip",
             "size": 463695576,
-            "download_count": 299,
+            "download_count": 302,
             "content_type": "application/zip",
             "created_at": "2026-11-24T14:57:03Z",
             "updated_at": "2026-11-24T14:58:31Z",
@@ -26603,7 +26604,7 @@
           }
         ],
         "mirror_downloads": 30,
-        "downloads": 329,
+        "downloads": 332,
         "download_breakdown": {
           "tag": "v1.5.2",
           "mirrors": "y1-community/inniclassic-mirror",
@@ -26611,7 +26612,7 @@
             {
               "name": "rom.zip",
               "url": "https://github.com/FabianZettl/inniclassic/releases/download/v1.5.2/rom.zip",
-              "downloads": 302,
+              "downloads": 305,
               "mirror_downloads": 3
             }
           ],
@@ -26785,7 +26786,7 @@
             "name": "rom.zip",
             "browser_download_url": "https://github.com/FabianZettl/inniclassic/releases/download/v1.4.5/rom.zip",
             "size": 463531481,
-            "download_count": 721,
+            "download_count": 722,
             "content_type": "application/zip",
             "created_at": "2026-09-29T12:14:46Z",
             "updated_at": "2026-09-29T12:16:11Z",
@@ -26793,7 +26794,7 @@
           }
         ],
         "mirror_downloads": 109,
-        "downloads": 830,
+        "downloads": 831,
         "download_breakdown": {
           "tag": "v1.4.5",
           "mirrors": "y1-community/inniclassic-mirror",
@@ -26801,7 +26802,7 @@
             {
               "name": "rom.zip",
               "url": "https://github.com/FabianZettl/inniclassic/releases/download/v1.4.5/rom.zip",
-              "downloads": 735,
+              "downloads": 736,
               "mirror_downloads": 14
             }
           ],
@@ -27911,7 +27912,7 @@
             "name": "rom_y1_type_a.zip",
             "browser_download_url": "https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/rom_y1_type_a.zip",
             "size": 463889710,
-            "download_count": 45,
+            "download_count": 47,
             "content_type": "application/zip",
             "created_at": "2026-12-21T22:29:36Z",
             "updated_at": "2026-12-21T22:29:50Z",
@@ -27933,7 +27934,7 @@
             "name": "rom_y2.zip",
             "browser_download_url": "https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/rom_y2.zip",
             "size": 487322915,
-            "download_count": 39,
+            "download_count": 45,
             "content_type": "application/zip",
             "created_at": "2026-12-21T22:29:36Z",
             "updated_at": "2026-12-21T22:29:54Z",
@@ -27974,7 +27975,7 @@
           }
         ],
         "mirror_downloads": 22,
-        "downloads": 110,
+        "downloads": 118,
         "download_breakdown": {
           "tag": "20261221-beta",
           "mirrors": "y1-community/classy-mirror",
@@ -27982,7 +27983,7 @@
             {
               "name": "rom_y1_type_a.zip",
               "url": "https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/rom_y1_type_a.zip",
-              "downloads": 46,
+              "downloads": 48,
               "mirror_downloads": 1
             },
             {
@@ -27994,7 +27995,7 @@
             {
               "name": "rom_y2.zip",
               "url": "https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/rom_y2.zip",
-              "downloads": 40,
+              "downloads": 46,
               "mirror_downloads": 1
             }
           ],
@@ -31872,7 +31873,7 @@
             "name": "rom_y2.zip",
             "browser_download_url": "https://github.com/ClassyPlayer/Classy/releases/download/20261117/rom_y2.zip",
             "size": 483284092,
-            "download_count": 242,
+            "download_count": 244,
             "content_type": "application/zip",
             "created_at": "2026-11-17T19:16:55Z",
             "updated_at": "2026-11-17T19:17:14Z",
@@ -31902,7 +31903,7 @@
           }
         ],
         "mirror_downloads": 50,
-        "downloads": 292,
+        "downloads": 294,
         "download_breakdown": {
           "tag": "20261117",
           "mirrors": "y1-community/classy-mirror",
@@ -31910,7 +31911,7 @@
             {
               "name": "rom_y2.zip",
               "url": "https://github.com/ClassyPlayer/Classy/releases/download/20261117/rom_y2.zip",
-              "downloads": 246,
+              "downloads": 248,
               "mirror_downloads": 4
             }
           ],
@@ -35272,7 +35273,7 @@
             "name": "rom_y2.zip",
             "browser_download_url": "https://github.com/SchulzCode/Y2Player/releases/download/Release2.5/rom_y2.zip",
             "size": 296365314,
-            "download_count": 1572,
+            "download_count": 1574,
             "content_type": "application/zip",
             "created_at": "2026-09-04T19:37:37Z",
             "updated_at": "2026-09-04T19:38:42Z",
@@ -35291,7 +35292,7 @@
           }
         ],
         "mirror_downloads": 75,
-        "downloads": 1647,
+        "downloads": 1649,
         "download_breakdown": {
           "tag": "Release2.5",
           "mirrors": "y1-community/y2player-mirror",
@@ -35299,7 +35300,7 @@
             {
               "name": "rom_y2.zip",
               "url": "https://github.com/SchulzCode/Y2Player/releases/download/Release2.5/rom_y2.zip",
-              "downloads": 1585,
+              "downloads": 1587,
               "mirror_downloads": 13
             }
           ],
@@ -36012,7 +36013,7 @@
             "name": "rom.zip",
             "browser_download_url": "https://github.com/ryan-specter/koensayr-auto/releases/download/2.4.0-koensayr-3.0.2/rom.zip",
             "size": 329013283,
-            "download_count": 262,
+            "download_count": 263,
             "content_type": "application/zip",
             "created_at": "2026-05-22T23:50:43Z",
             "updated_at": "2026-05-22T23:50:52Z",
@@ -36020,7 +36021,7 @@
           }
         ],
         "mirror_downloads": 51,
-        "downloads": 313,
+        "downloads": 314,
         "download_breakdown": {
           "tag": "2.4.0-koensayr-3.0.2",
           "mirrors": "y1-community/koensayr-auto-mirror",
@@ -36028,7 +36029,7 @@
             {
               "name": "rom.zip",
               "url": "https://github.com/ryan-specter/koensayr-auto/releases/download/2.4.0-koensayr-3.0.2/rom.zip",
-              "downloads": 273,
+              "downloads": 274,
               "mirror_downloads": 11
             }
           ],
@@ -36109,7 +36110,7 @@
             "name": "rom.zip",
             "browser_download_url": "https://github.com/Leska1337/better-Y/releases/download/v1.2.1/rom.zip",
             "size": 180919261,
-            "download_count": 390,
+            "download_count": 399,
             "content_type": "application/x-zip-compressed",
             "created_at": "2026-12-04T15:28:20Z",
             "updated_at": "2026-12-04T15:28:36Z",
@@ -36120,15 +36121,15 @@
             "name": "rom_type_b.zip",
             "browser_download_url": "https://github.com/Leska1337/better-Y/releases/download/v1.2.1/rom_type_b.zip",
             "size": 180938879,
-            "download_count": 12,
+            "download_count": 13,
             "content_type": "application/x-zip-compressed",
             "created_at": "2026-12-04T15:28:01Z",
             "updated_at": "2026-12-04T15:28:20Z",
             "url": "https://api.github.com/repos/Leska1337/better-Y/releases/assets/832744014"
           }
         ],
-        "mirror_downloads": 97,
-        "downloads": 499,
+        "mirror_downloads": 98,
+        "downloads": 510,
         "download_breakdown": {
           "tag": "v1.2.1",
           "mirrors": "y1-community/better-y-mirror",
@@ -36136,13 +36137,13 @@
             {
               "name": "rom.zip",
               "url": "https://github.com/Leska1337/better-Y/releases/download/v1.2.1/rom.zip",
-              "downloads": 397,
+              "downloads": 406,
               "mirror_downloads": 7
             },
             {
               "name": "rom_type_b.zip",
               "url": "https://github.com/Leska1337/better-Y/releases/download/v1.2.1/rom_type_b.zip",
-              "downloads": 13,
+              "downloads": 14,
               "mirror_downloads": 1
             }
           ],
@@ -36152,7 +36153,7 @@
               "name": "rom-windows.zip",
               "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom-windows.zip",
               "size": 370724576,
-              "downloads": 43
+              "downloads": 44
             },
             {
               "platform": "windows-legacy",
@@ -36451,8 +36452,8 @@
             "url": "https://api.github.com/repos/y1-community/y1-ata-rom/releases/assets/477970033"
           }
         ],
-        "mirror_downloads": 118,
-        "downloads": 1291,
+        "mirror_downloads": 120,
+        "downloads": 1293,
         "download_breakdown": {
           "tag": "0.1",
           "mirrors": "y1-community/y1-ata-rom-mirror",
@@ -36476,7 +36477,7 @@
               "name": "rom-windows.zip",
               "url": "https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom-windows.zip",
               "size": 643905911,
-              "downloads": 28
+              "downloads": 30
             },
             {
               "platform": "windows-legacy",
@@ -37549,7 +37550,7 @@
             "name": "rom-windows.zip",
             "browser_download_url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.2/rom-windows.zip",
             "size": 368230121,
-            "download_count": 120,
+            "download_count": 121,
             "content_type": "application/zip",
             "created_at": "2026-11-22T22:22:47Z",
             "updated_at": "2026-11-22T22:23:00Z",
@@ -37590,7 +37591,7 @@
           }
         ],
         "mirror_downloads": 0,
-        "downloads": 239,
+        "downloads": 240,
         "download_breakdown": {
           "tag": "3.1.2",
           "mirrors": "",
@@ -37623,7 +37624,7 @@
             {
               "name": "rom-windows.zip",
               "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.2/rom-windows.zip",
-              "downloads": 120
+              "downloads": 121
             },
             {
               "name": "rom.zip",
@@ -38455,7 +38456,7 @@
             "name": "allsdcard.zip",
             "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/allsdcard.zip",
             "size": 231175732,
-            "download_count": 30,
+            "download_count": 32,
             "content_type": "application/x-zip-compressed",
             "created_at": "2026-12-21T17:56:33Z",
             "updated_at": "2026-12-21T17:56:41Z",
@@ -38499,7 +38500,7 @@
             "name": "meui_pkg.zip",
             "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/meui_pkg.zip",
             "size": 27451025,
-            "download_count": 25,
+            "download_count": 26,
             "content_type": "application/x-zip-compressed",
             "created_at": "2026-12-21T17:56:44Z",
             "updated_at": "2026-12-21T17:56:46Z",
@@ -38510,7 +38511,7 @@
             "name": "nugget_system.zip",
             "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/nugget_system.zip",
             "size": 198369439,
-            "download_count": 27,
+            "download_count": 29,
             "content_type": "application/x-zip-compressed",
             "created_at": "2026-12-21T17:56:46Z",
             "updated_at": "2026-12-21T17:56:54Z",
@@ -38521,7 +38522,7 @@
             "name": "rom.zip",
             "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/rom.zip",
             "size": 6172639,
-            "download_count": 479,
+            "download_count": 494,
             "content_type": "application/x-zip-compressed",
             "created_at": "2026-12-21T17:56:31Z",
             "updated_at": "2026-12-21T17:56:33Z",
@@ -38529,7 +38530,7 @@
           }
         ],
         "mirror_downloads": 13,
-        "downloads": 578,
+        "downloads": 598,
         "download_breakdown": {
           "tag": "2.2.2",
           "mirrors": "y1-community/nugget-y1-mirror",
@@ -38537,7 +38538,7 @@
             {
               "name": "allsdcard.zip",
               "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/allsdcard.zip",
-              "downloads": 31,
+              "downloads": 33,
               "mirror_downloads": 1
             },
             {
@@ -38549,19 +38550,19 @@
             {
               "name": "meui_pkg.zip",
               "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/meui_pkg.zip",
-              "downloads": 26,
+              "downloads": 27,
               "mirror_downloads": 1
             },
             {
               "name": "nugget_system.zip",
               "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/nugget_system.zip",
-              "downloads": 28,
+              "downloads": 30,
               "mirror_downloads": 1
             },
             {
               "name": "rom.zip",
               "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/rom.zip",
-              "downloads": 480,
+              "downloads": 495,
               "mirror_downloads": 1
             }
           ],
@@ -41951,7 +41952,7 @@
             "name": "liby1-sdk.zip",
             "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.1/liby1-sdk.zip",
             "size": 99696,
-            "download_count": 129,
+            "download_count": 130,
             "content_type": "application/x-zip-compressed",
             "created_at": "2026-11-19T18:27:53Z",
             "updated_at": "2026-11-19T18:27:54Z",
@@ -41970,7 +41971,7 @@
           }
         ],
         "mirror_downloads": 0,
-        "downloads": 129,
+        "downloads": 130,
         "download_breakdown": {
           "tag": "2.1.1",
           "mirrors": "",
@@ -41978,7 +41979,7 @@
             {
               "name": "liby1-sdk.zip",
               "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.1/liby1-sdk.zip",
-              "downloads": 129
+              "downloads": 130
             }
           ],
           "portable": []
@@ -42013,7 +42014,7 @@
             "name": "liby1-sdk.zip",
             "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1/liby1-sdk.zip",
             "size": 99696,
-            "download_count": 127,
+            "download_count": 128,
             "content_type": "application/x-zip-compressed",
             "created_at": "2026-11-18T21:31:54Z",
             "updated_at": "2026-11-18T21:31:55Z",
@@ -42032,7 +42033,7 @@
           }
         ],
         "mirror_downloads": 0,
-        "downloads": 127,
+        "downloads": 128,
         "download_breakdown": {
           "tag": "2.1",
           "mirrors": "",
@@ -42040,7 +42041,7 @@
             {
               "name": "liby1-sdk.zip",
               "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1/liby1-sdk.zip",
-              "downloads": 127
+              "downloads": 128
             }
           ],
           "portable": []
@@ -48691,7 +48692,7 @@
             "name": "rom.zip",
             "browser_download_url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom.zip",
             "size": 580899192,
-            "download_count": 10,
+            "download_count": 12,
             "content_type": "application/zip",
             "created_at": "2026-11-13T01:24:19Z",
             "updated_at": "2026-11-13T01:24:35Z",
@@ -48779,7 +48780,7 @@
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/stats.txt",
             "size": 6329,
-            "download_count": 2,
+            "download_count": 3,
             "content_type": "text/plain; charset=utf-8",
             "created_at": "2026-12-14T17:35:02Z",
             "updated_at": "2026-12-14T17:35:02Z",
@@ -48798,7 +48799,7 @@
           }
         ],
         "mirror_downloads": 0,
-        "downloads": 125,
+        "downloads": 127,
         "download_breakdown": {
           "tag": "stable-v0.6.1",
           "mirrors": "",
@@ -48836,7 +48837,7 @@
             {
               "name": "rom.zip",
               "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom.zip",
-              "downloads": 10
+              "downloads": 12
             },
             {
               "name": "rom_type_b-linux-arm64.zip",
@@ -56721,15 +56722,15 @@
             "url": "https://api.github.com/repos/y1-community/g1-stock-rom-mirror/releases/assets/717749746"
           },
           {
-            "id": 934763176,
+            "id": 936486015,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/g1-stock-rom-mirror/releases/download/MX3-G1-EN-WM-V5.01-20260805/stats.txt",
             "size": 4093,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T13:46:09Z",
-            "updated_at": "2026-12-24T13:46:10Z",
-            "url": "https://api.github.com/repos/y1-community/g1-stock-rom-mirror/releases/assets/934763176"
+            "created_at": "2026-12-24T19:58:08Z",
+            "updated_at": "2026-12-24T19:58:08Z",
+            "url": "https://api.github.com/repos/y1-community/g1-stock-rom-mirror/releases/assets/936486015"
           }
         ],
         "mirror_downloads": 0,
@@ -56879,15 +56880,15 @@
             "url": "https://api.github.com/repos/y1-community/g1-stock-rom-mirror/releases/assets/717730287"
           },
           {
-            "id": 934763017,
+            "id": 936485812,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/g1-stock-rom-mirror/releases/download/MX3-G1-EN-WM-V5.00-20260722/stats.txt",
             "size": 4083,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T13:46:07Z",
-            "updated_at": "2026-12-24T13:46:07Z",
-            "url": "https://api.github.com/repos/y1-community/g1-stock-rom-mirror/releases/assets/934763017"
+            "created_at": "2026-12-24T19:58:06Z",
+            "updated_at": "2026-12-24T19:58:06Z",
+            "url": "https://api.github.com/repos/y1-community/g1-stock-rom-mirror/releases/assets/936485812"
           }
         ],
         "mirror_downloads": 0,
@@ -57008,7 +57009,7 @@
             "name": "rom_g1-windows.zip",
             "browser_download_url": "https://github.com/y1-community/g1-stock-rom-mirror/releases/download/MX3-9_G1_MULTI-V3.03-20260826/rom_g1-windows.zip",
             "size": 1763000406,
-            "download_count": 41,
+            "download_count": 43,
             "content_type": "application/zip",
             "created_at": "2026-11-22T23:29:30Z",
             "updated_at": "2026-11-22T23:32:19Z",
@@ -57037,19 +57038,19 @@
             "url": "https://api.github.com/repos/y1-community/g1-stock-rom-mirror/releases/assets/717713241"
           },
           {
-            "id": 934762850,
+            "id": 936485642,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/g1-stock-rom-mirror/releases/download/MX3-9_G1_MULTI-V3.03-20260826/stats.txt",
             "size": 4031,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T13:46:05Z",
-            "updated_at": "2026-12-24T13:46:05Z",
-            "url": "https://api.github.com/repos/y1-community/g1-stock-rom-mirror/releases/assets/934762850"
+            "created_at": "2026-12-24T19:58:03Z",
+            "updated_at": "2026-12-24T19:58:03Z",
+            "url": "https://api.github.com/repos/y1-community/g1-stock-rom-mirror/releases/assets/936485642"
           }
         ],
         "mirror_downloads": 0,
-        "downloads": 65,
+        "downloads": 67,
         "download_breakdown": {
           "tag": "MX3-9_G1_MULTI-V3.03-20260826",
           "mirrors": "",
@@ -57082,7 +57083,7 @@
             {
               "name": "rom_g1-windows.zip",
               "url": "https://github.com/y1-community/g1-stock-rom-mirror/releases/download/MX3-9_G1_MULTI-V3.03-20260826/rom_g1-windows.zip",
-              "downloads": 41
+              "downloads": 43
             },
             {
               "name": "rom_g1.zip",
@@ -57195,15 +57196,15 @@
             "url": "https://api.github.com/repos/y1-community/g1-stock-rom-mirror/releases/assets/717696541"
           },
           {
-            "id": 934762655,
+            "id": 936485499,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/g1-stock-rom-mirror/releases/download/MX3-9_G1_MULTI-V3.01-20260720/stats.txt",
             "size": 4085,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T13:46:02Z",
-            "updated_at": "2026-12-24T13:46:03Z",
-            "url": "https://api.github.com/repos/y1-community/g1-stock-rom-mirror/releases/assets/934762655"
+            "created_at": "2026-12-24T19:58:01Z",
+            "updated_at": "2026-12-24T19:58:01Z",
+            "url": "https://api.github.com/repos/y1-community/g1-stock-rom-mirror/releases/assets/936485499"
           }
         ],
         "mirror_downloads": 0,
@@ -57353,15 +57354,15 @@
             "url": "https://api.github.com/repos/y1-community/g1-stock-rom-mirror/releases/assets/717678114"
           },
           {
-            "id": 934762462,
+            "id": 936485354,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/g1-stock-rom-mirror/releases/download/MX3-9_EN-V1.04-20260805/stats.txt",
             "size": 4082,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T13:46:00Z",
-            "updated_at": "2026-12-24T13:46:01Z",
-            "url": "https://api.github.com/repos/y1-community/g1-stock-rom-mirror/releases/assets/934762462"
+            "created_at": "2026-12-24T19:57:58Z",
+            "updated_at": "2026-12-24T19:57:58Z",
+            "url": "https://api.github.com/repos/y1-community/g1-stock-rom-mirror/releases/assets/936485354"
           }
         ],
         "mirror_downloads": 0,
@@ -57511,15 +57512,15 @@
             "url": "https://api.github.com/repos/y1-community/g1-stock-rom-mirror/releases/assets/717658742"
           },
           {
-            "id": 934762272,
+            "id": 936485186,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/g1-stock-rom-mirror/releases/download/MX3-9_EN-V1.03-20260707/stats.txt",
             "size": 4017,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T13:45:58Z",
-            "updated_at": "2026-12-24T13:45:58Z",
-            "url": "https://api.github.com/repos/y1-community/g1-stock-rom-mirror/releases/assets/934762272"
+            "created_at": "2026-12-24T19:57:55Z",
+            "updated_at": "2026-12-24T19:57:56Z",
+            "url": "https://api.github.com/repos/y1-community/g1-stock-rom-mirror/releases/assets/936485186"
           }
         ],
         "mirror_downloads": 0,
@@ -58523,7 +58524,7 @@
         "id": 445036394,
         "tag_name": "MX4_EN-V1.11-20260727",
         "name": "Portable Flashing Package: MX4_EN-V1.11-20260727",
-        "body": "<p align=\"center\">\n  <a href=\"https://innioasis.app/guide.html?repo=y1-community%2Fg5-stock-rom&amp;tag=MX4_EN-V1.11-20260727#download-updater\"><img src=\"https://raw.githubusercontent.com/y1-community/g5-stock-rom-mirror/main/.mirror-assets/release-button-updater.svg\" width=\"400\" alt=\"Get it on Updater CE - with guided install\"></a>\n</p>\n\n### Downloads\n\n**G5 \u00b7 Stock**\n\n<p align=\"center\">\n  <a href=\"https://innioasis.app/firmware.html?repo=y1-community%2Fg5-stock-rom&amp;tag=MX4_EN-V1.11-20260727&amp;asset=rom_g5.zip&amp;platform=windows-legacy&amp;mirror=y1-community%2Fg5-stock-rom-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/g5-stock-rom-mirror/main/.mirror-assets/release-button-windows-legacy.svg\" width=\"400\" alt=\"Download .zip for Windows 7 for G5 \u00b7 Stock - XP/7/8.1 \u00b7 SP Flash Tool guide\"></a>\n  <a href=\"https://innioasis.app/firmware.html?repo=y1-community%2Fg5-stock-rom&amp;tag=MX4_EN-V1.11-20260727&amp;asset=rom_g5.zip&amp;platform=linux-legacy&amp;mirror=y1-community%2Fg5-stock-rom-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/g5-stock-rom-mirror/main/.mirror-assets/release-button-linux-legacy.svg\" width=\"400\" alt=\"Download .zip for 32-bit Linux for G5 \u00b7 Stock - pre-AppImage \u00b7 SP Flash Tool\"></a>\n</p>\n\n---\n\nOriginal Innioasis G5 software **MX4_EN-V1.11-20260727**.\n\n- Model: **G5** (Innioasis)\n- Package: `rom_g5.zip`\n- Build tag: `MX4_EN-V1.11-20260727`\n- Build date: 2026-07-27\n\n## Install\n\n1. Download `rom_g5.zip` (every numbered volume if the release has more than one, then `cat rom_g5.zip.* > rom_g5.zip`).\n2. Unzip it. Keep the scatter file next to the images.\n3. Open SP Flash Tool, choose **Download Only**, load the scatter file from the archive and flash.\n4. Or use Innioasis Updater CE: <https://innioasis.app/guide.html>\n\nThis wipes the player. Back up music and recordings first.\n\n## Files\n\n| File | Size |\n| --- | --- |\n| `rom_g5.zip` | 1953.7 MB |\n| `SHA256SUMS` | 0.0 MB |\n\nFull archive: <https://innioasis.app/firmware.html?model=G5>\n\n<!-- portable-mirror:{\"assets\":[{\"model\":\"G5\",\"name\":\"rom_g5-windows-legacy.zip\",\"platform\":\"windows-legacy\",\"sha256\":\"660a8159f7c387b11902502b34274c1babc49722073fb51e619e36394bbecb05\",\"size\":2123522079,\"source_asset\":\"rom_g5.zip\",\"type\":\"Stock\"},{\"model\":\"G5\",\"name\":\"rom_g5-linux-legacy.zip\",\"platform\":\"linux-legacy\",\"sha256\":\"56c86c67be9dcab90e27e4a7103297ea3e90f0b7149103dbfaa24d6321c94c3c\",\"size\":2121936364,\"source_asset\":\"rom_g5.zip\",\"type\":\"Stock\"}],\"built_at\":\"2026-12-24T11:59:27Z\",\"button_assets\":[{\"name\":\"release-button-updater.svg\",\"size\":1540},{\"name\":\"release-button-windows-legacy.svg\",\"size\":1536},{\"name\":\"release-button-linux-legacy.svg\",\"size\":1538}],\"failures\":[\"rom_g5-windows.zip is 2238429281 bytes, over the 2147483648 byte GitHub asset limit\",\"rom_g5-linux.zip is 2350366519 bytes, over the 2147483648 byte GitHub asset limit\",\"rom_g5-linux-arm64.zip is 2175269577 bytes, over the 2147483648 byte GitHub asset limit\",\"rom_g5-macos.zip is 2157939026 bytes, over the 2147483648 byte GitHub asset limit\"],\"fingerprint\":\"7e6562938340e55e933009f473f6c0f780271ce14231c6e2da92eaf2d2fb3e74\",\"original_asset_sizes\":{\"SHA256SUMS.MX4_EN-V1.11-20260727\":78,\"rom_g5.zip\":2048654340},\"original_assets\":[\"rom_g5.zip\",\"SHA256SUMS.MX4_EN-V1.11-20260727\"],\"platforms\":{\"linux\":\"652374f52d39633e1ee65a857c259399a23c1c8b72a6c0ae1abd8c6a5d1f580e\",\"linux-arm64\":\"afdfb2a33b75b7e8986a685d20da5cc995584a9241df796f8a855edba2a5c99a\",\"linux-legacy\":\"ab4aba51d03d9037dcf8957f7ddb93969fb2372d7ac7da359d788d7a10946e03\",\"macos\":\"3722d1a73d601c9e5c8a7261153546ad8235d15e82d31117c41b8149d61e91e9\",\"windows\":\"736db53f566f286e4843feaaa7a9a35e8b3ee72eaaff0ac6e8f75750c36a6342\",\"windows-legacy\":\"5e74870d6ce4708e17bfb09241573b7e34d076c0b4c172946d90da69186fe0dd\"},\"skipped\":[],\"source_fingerprint\":\"a76e4ac59ce08f4940af21440c08140a5853ade478cf23734f744c6cc1be05e3\",\"stats\":{\"baseline\":{\"SHA256SUMS.MX4_EN-V1.11-20260727\":3,\"rom_g5-linux-legacy.zip\":4,\"rom_g5-linux.zip\":4,\"rom_g5-macos.zip\":4,\"rom_g5-windows-legacy.zip\":5,\"rom_g5-windows.zip\":2,\"rom_g5.zip\":3},\"generated_at\":\"2026-12-24T11:59:27Z\",\"retired\":{}},\"updater\":{\"linux\":{\"driver\":null,\"name\":\"UpdaterCE-Linux-Portable.zip\",\"size\":304397377,\"tag\":\"2.5.6.5\"},\"linux-arm64\":{\"driver\":null,\"name\":\"UpdaterCE-Linux-Portable-arm64.zip\",\"size\":128413832,\"tag\":\"2.5.6.5\"},\"linux-legacy\":{\"driver\":null,\"name\":\"flash_tool_linux.zip\",\"size\":73234593,\"tag\":\"flash_tool\"},\"macos\":{\"driver\":null,\"name\":\"Innioasis.Updater.for.Mac.dmg\",\"size\":109258325,\"tag\":\"2.5.6.5\"},\"windows\":{\"driver\":null,\"name\":\"UpdaterCE-Windows-Portable.zip\",\"size\":189956744,\"tag\":\"2.5.6.5\"},\"windows-legacy\":{\"driver\":{\"digest\":\"sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98\",\"id\":735816514,\"name\":\"1.Install.Driver.First.and.Reboot.PC.exe\",\"repo\":\"y1-community/innioasis-updater\",\"size\":9534578,\"tag\":\"flash_tool\",\"updated_at\":\"2026-11-11T14:32:21Z\",\"url\":\"https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe\"},\"name\":\"flash_tool_windows.zip\",\"size\":65386356,\"tag\":\"flash_tool\"}},\"v\":17} -->\n",
+        "body": "<p align=\"center\">\n  <a href=\"https://innioasis.app/guide.html?repo=y1-community%2Fg5-stock-rom&amp;tag=MX4_EN-V1.11-20260727#download-updater\"><img src=\"https://raw.githubusercontent.com/y1-community/g5-stock-rom-mirror/main/.mirror-assets/release-button-updater.svg\" width=\"400\" alt=\"Get it on Updater CE - with guided install\"></a>\n</p>\n\n### Downloads\n\n**G5 \u00b7 Stock**\n\n<p align=\"center\">\n  <a href=\"https://innioasis.app/firmware.html?repo=y1-community%2Fg5-stock-rom&amp;tag=MX4_EN-V1.11-20260727&amp;asset=rom_g5.zip&amp;platform=windows-legacy&amp;mirror=y1-community%2Fg5-stock-rom-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/g5-stock-rom-mirror/main/.mirror-assets/release-button-windows-legacy.svg\" width=\"400\" alt=\"Download .zip for Windows 7 for G5 \u00b7 Stock - XP/7/8.1 \u00b7 SP Flash Tool guide\"></a>\n  <a href=\"https://innioasis.app/firmware.html?repo=y1-community%2Fg5-stock-rom&amp;tag=MX4_EN-V1.11-20260727&amp;asset=rom_g5.zip&amp;platform=linux-legacy&amp;mirror=y1-community%2Fg5-stock-rom-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/g5-stock-rom-mirror/main/.mirror-assets/release-button-linux-legacy.svg\" width=\"400\" alt=\"Download .zip for 32-bit Linux for G5 \u00b7 Stock - pre-AppImage \u00b7 SP Flash Tool\"></a>\n</p>\n\n---\n\nOriginal Innioasis G5 software **MX4_EN-V1.11-20260727**.\n\n- Model: **G5** (Innioasis)\n- Package: `rom_g5.zip`\n- Build tag: `MX4_EN-V1.11-20260727`\n- Build date: 2026-07-27\n\n## Install\n\n1. Download `rom_g5.zip` (every numbered volume if the release has more than one, then `cat rom_g5.zip.* > rom_g5.zip`).\n2. Unzip it. Keep the scatter file next to the images.\n3. Open SP Flash Tool, choose **Download Only**, load the scatter file from the archive and flash.\n4. Or use Innioasis Updater CE: <https://innioasis.app/guide.html>\n\nThis wipes the player. Back up music and recordings first.\n\n## Files\n\n| File | Size |\n| --- | --- |\n| `rom_g5.zip` | 1953.7 MB |\n| `SHA256SUMS` | 0.0 MB |\n\nFull archive: <https://innioasis.app/firmware.html?model=G5>\n\n<!-- portable-mirror:{\"assets\":[{\"model\":\"G5\",\"name\":\"rom_g5-windows-legacy.zip\",\"platform\":\"windows-legacy\",\"sha256\":\"743aeab6075436193fe6a352a131d33a93635249799248fe9ca5a3d754db95d4\",\"size\":2123522079,\"source_asset\":\"rom_g5.zip\",\"type\":\"Stock\"},{\"model\":\"G5\",\"name\":\"rom_g5-linux-legacy.zip\",\"platform\":\"linux-legacy\",\"sha256\":\"df35f62d29a6ef21f0313a0271a7557951835625e30f0a18bd07e0ca9c07ad40\",\"size\":2121936364,\"source_asset\":\"rom_g5.zip\",\"type\":\"Stock\"}],\"built_at\":\"2026-12-24T19:11:29Z\",\"button_assets\":[{\"name\":\"release-button-updater.svg\",\"size\":1540},{\"name\":\"release-button-windows-legacy.svg\",\"size\":1536},{\"name\":\"release-button-linux-legacy.svg\",\"size\":1538}],\"failures\":[\"rom_g5-windows.zip is 2238429281 bytes, over the 2147483648 byte GitHub asset limit\",\"rom_g5-linux.zip is 2350366519 bytes, over the 2147483648 byte GitHub asset limit\",\"rom_g5-linux-arm64.zip is 2175269577 bytes, over the 2147483648 byte GitHub asset limit\",\"rom_g5-macos.zip is 2157939026 bytes, over the 2147483648 byte GitHub asset limit\"],\"fingerprint\":\"7e6562938340e55e933009f473f6c0f780271ce14231c6e2da92eaf2d2fb3e74\",\"original_asset_sizes\":{\"SHA256SUMS.MX4_EN-V1.11-20260727\":78,\"rom_g5.zip\":2048654340},\"original_assets\":[\"rom_g5.zip\",\"SHA256SUMS.MX4_EN-V1.11-20260727\"],\"platforms\":{\"linux\":\"652374f52d39633e1ee65a857c259399a23c1c8b72a6c0ae1abd8c6a5d1f580e\",\"linux-arm64\":\"afdfb2a33b75b7e8986a685d20da5cc995584a9241df796f8a855edba2a5c99a\",\"linux-legacy\":\"ab4aba51d03d9037dcf8957f7ddb93969fb2372d7ac7da359d788d7a10946e03\",\"macos\":\"3722d1a73d601c9e5c8a7261153546ad8235d15e82d31117c41b8149d61e91e9\",\"windows\":\"736db53f566f286e4843feaaa7a9a35e8b3ee72eaaff0ac6e8f75750c36a6342\",\"windows-legacy\":\"5e74870d6ce4708e17bfb09241573b7e34d076c0b4c172946d90da69186fe0dd\"},\"skipped\":[],\"source_fingerprint\":\"a76e4ac59ce08f4940af21440c08140a5853ade478cf23734f744c6cc1be05e3\",\"stats\":{\"baseline\":{\"SHA256SUMS.MX4_EN-V1.11-20260727\":3,\"rom_g5-linux-legacy.zip\":4,\"rom_g5-linux.zip\":4,\"rom_g5-macos.zip\":4,\"rom_g5-windows-legacy.zip\":5,\"rom_g5-windows.zip\":2,\"rom_g5.zip\":3},\"generated_at\":\"2026-12-24T19:11:29Z\",\"retired\":{}},\"updater\":{\"linux\":{\"driver\":null,\"name\":\"UpdaterCE-Linux-Portable.zip\",\"size\":304397377,\"tag\":\"2.5.6.5\"},\"linux-arm64\":{\"driver\":null,\"name\":\"UpdaterCE-Linux-Portable-arm64.zip\",\"size\":128413832,\"tag\":\"2.5.6.5\"},\"linux-legacy\":{\"driver\":null,\"name\":\"flash_tool_linux.zip\",\"size\":73234593,\"tag\":\"flash_tool\"},\"macos\":{\"driver\":null,\"name\":\"Innioasis.Updater.for.Mac.dmg\",\"size\":109258325,\"tag\":\"2.5.6.5\"},\"windows\":{\"driver\":null,\"name\":\"UpdaterCE-Windows-Portable.zip\",\"size\":189956744,\"tag\":\"2.5.6.5\"},\"windows-legacy\":{\"driver\":{\"digest\":\"sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98\",\"id\":735816514,\"name\":\"1.Install.Driver.First.and.Reboot.PC.exe\",\"repo\":\"y1-community/innioasis-updater\",\"size\":9534578,\"tag\":\"flash_tool\",\"updated_at\":\"2026-11-11T14:32:21Z\",\"url\":\"https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe\"},\"name\":\"flash_tool_windows.zip\",\"size\":65386356,\"tag\":\"flash_tool\"}},\"v\":17} -->\n",
         "draft": false,
         "prerelease": false,
         "created_at": "2026-11-11T22:56:49Z",
@@ -58533,15 +58534,15 @@
         "icon_dark_url": "",
         "assets": [
           {
-            "id": 934261801,
+            "id": 936291574,
             "name": "rom_g5-linux-legacy.zip",
             "browser_download_url": "https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-linux-legacy.zip",
             "size": 2121936364,
             "download_count": 0,
             "content_type": "application/zip",
-            "created_at": "2026-12-24T11:59:35Z",
-            "updated_at": "2026-12-24T12:00:45Z",
-            "url": "https://api.github.com/repos/y1-community/g5-stock-rom-mirror/releases/assets/934261801"
+            "created_at": "2026-12-24T19:11:36Z",
+            "updated_at": "2026-12-24T19:15:41Z",
+            "url": "https://api.github.com/repos/y1-community/g5-stock-rom-mirror/releases/assets/936291574"
           },
           {
             "id": 780627846,
@@ -58566,15 +58567,15 @@
             "url": "https://api.github.com/repos/y1-community/g5-stock-rom-mirror/releases/assets/780627838"
           },
           {
-            "id": 934261803,
+            "id": 936291573,
             "name": "rom_g5-windows-legacy.zip",
             "browser_download_url": "https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-windows-legacy.zip",
             "size": 2123522079,
             "download_count": 0,
             "content_type": "application/zip",
-            "created_at": "2026-12-24T11:59:35Z",
-            "updated_at": "2026-12-24T12:01:04Z",
-            "url": "https://api.github.com/repos/y1-community/g5-stock-rom-mirror/releases/assets/934261803"
+            "created_at": "2026-12-24T19:11:36Z",
+            "updated_at": "2026-12-24T19:15:24Z",
+            "url": "https://api.github.com/repos/y1-community/g5-stock-rom-mirror/releases/assets/936291573"
           },
           {
             "id": 780627836,
@@ -58610,15 +58611,15 @@
             "url": "https://api.github.com/repos/y1-community/g5-stock-rom-mirror/releases/assets/746405052"
           },
           {
-            "id": 934261804,
+            "id": 936291572,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/stats.txt",
             "size": 3335,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T11:59:35Z",
-            "updated_at": "2026-12-24T11:59:35Z",
-            "url": "https://api.github.com/repos/y1-community/g5-stock-rom-mirror/releases/assets/934261804"
+            "created_at": "2026-12-24T19:11:36Z",
+            "updated_at": "2026-12-24T19:11:37Z",
+            "url": "https://api.github.com/repos/y1-community/g5-stock-rom-mirror/releases/assets/936291572"
           }
         ],
         "mirror_downloads": 0,
@@ -59804,7 +59805,7 @@
         "id": 495582189,
         "tag_name": "4.0",
         "name": "Rockbox 4.0 Stable",
-        "body": "Rockbox 4.0\r\n\r\nThe latest iPod6G (240p) build running on Innioasis Y2.\r\n\r\nThe first time you set this up you'll be asked to assign MicroSD space to Rockbox in the iPod. Once you've done that you'll be taken into Rockbox where you can connect your USB to the PC and start loading songs and [iPod classic Rockbox themes](https://themes.rockbox.org/index.php?target=ipod6g)",
+        "body": "Preview development build. Not a finished release.\n\nRockbox 4.0 on the Innioasis Y2 with Iridium and vPod. One firmware in this repository. Rockbox expects a Windows (FAT32) format card.\n\nInstall:\n1. In Innioasis Updater CE, choose Rockbox for Y2 and click Install.\n2. Or download rom_y2.zip from this release and use it with Innioasis Updater, SP Flash Tool (Download Only), or mtkclient.\n3. Back up your card and music first. Flashing writes the player and leaves the microSD card as it is. A new microSD card is set up as FAT32.\n\nVideo playback on this build (24 December 2026):\n- Rockbox's own MPEG player plays MPEG-1 (320x240) video with picture and sound. Hold Previous to rewind and Next to fast-forward, then let go to carry on. The wheel changes volume, and Rockbox's on-screen display shows time and volume.\n- Verified on the Colima test bench with stock Rockbox 4.0 for iPod Classic 6G: decoded frames advanced, audio output continued across seeks, and held Previous/Next seek showed the rewind and fast-forward OSD and resumed at the seek target. No Rockbox code was changed for video.\n- Not yet measured on the Y2 itself, and software MPEG-1 decoding is slow on the bench. Playback on Y2 hardware is still to come.\n- Evidence: https://github.com/ryan-specter/y2linux-vpod/blob/main/docs/evidence/2026-12-24-video-swarm/rockbox-video/README.md\n\nOther changes in this build:\n- The video decoder helper is at /data/podium/bin/podium-video in every first-install image. RepriseOS uses it; Rockbox uses its own MPEG player.\n- Onboarding, erase and reset default to FAT32. The Developer erase row is now simply Erase. HFS+ stays experimental as Erase as HFS+ under Settings > Developer.\n- Normal setup boots the prepared guest. If starting the guest fails, the ready page reads \"Your iPod is ready\" then \"Click start to begin, then connect to your computer to add music, videos, photos, games (or whatever you like)\", with a Start button.\n- Our own RepriseOS extensions are published in repriseOS-extensions/packages/ in ryan-specter/y2linux-vpod and embedded in every image at /data/podium/own-extensions/. The player merges this catalog over the official RepriseOS catalog, so own ids win and offline use still works.\n- Own extensions can carry Linux files in a linux tar.gz payload. YouTube Music does this. The files stage with the extension, apply with backups, restore after a rootfs update, and restore on removal.\n- Added Update Extensions to RepriseOS Get More..., Iridium Get More and Quick Menu Get More. It updates all installed RepriseOS/Iridium/vPod extensions and our Rockbox add-ons. Rockbox add-ons go into every .rockbox and .rockbox-* profile, so they work on any Rockbox fork.\n- Official RepriseOS extensions, homebrew apps and games come from the same catalogs as the RepriseOS Installer desktop app. Click-wheel game zips come from ryan-specter/y2linux-vpod with the y1-community mirror as fallback.\n- All six first-install flavours carry the same host tools, runner, extensions, own packages/Linux payloads, Rockbox add-ons and HFS+ fixes. Only the curated firmware differs.\n- Extras (extension-manager) is version 0.5.0 and shows Update Extensions as its fifth category row. The bridge job for it is op 40.\n\nChecks: the zip was rebuilt after the 24 December video fixes and re-uploaded as rom_y2.zip. Rockbox video playback and held Previous/Next seek were verified on the Colima test bench only. The Y2 was not flashed or measured for Rockbox video on this build. SHA-256 is in SHA256SUMS.\n",
         "draft": false,
         "prerelease": false,
         "created_at": "2026-12-23T14:25:55Z",
@@ -59818,7 +59819,7 @@
             "name": "rom_y2.zip",
             "browser_download_url": "https://github.com/y1-community/rockbox-vpod/releases/download/4.0/rom_y2.zip",
             "size": 107086360,
-            "download_count": 10,
+            "download_count": 25,
             "content_type": "application/zip",
             "created_at": "2026-12-24T17:42:48Z",
             "updated_at": "2026-12-24T17:43:15Z",
@@ -59837,7 +59838,7 @@
           }
         ],
         "mirror_downloads": 7,
-        "downloads": 17,
+        "downloads": 32,
         "download_breakdown": {
           "tag": "4.0",
           "mirrors": "y1-community/rockbox-vpod-mirror",
@@ -59845,7 +59846,7 @@
             {
               "name": "rom_y2.zip",
               "url": "https://github.com/y1-community/rockbox-vpod/releases/download/4.0/rom_y2.zip",
-              "downloads": 11,
+              "downloads": 26,
               "mirror_downloads": 1
             }
           ],
@@ -60061,7 +60062,7 @@
         "id": 495581872,
         "tag_name": "0.5.5",
         "name": "RepriseOS 0.5.5 for Innioasis Y2",
-        "body": "# RepriseOS for Innioasis Y2 (vPod Preview)\r\n\r\nThis preview brings **RepriseOS** to the Innioasis Y2 via **vPod**, our iPod classic emulator on Iridium.\r\n\r\nCreated by `@lgreitis` and contributors, RepriseOS is Apple's original iPod classic 2.0.5 firmware, patched and extended with native add-ons. vPod runs it untouched on the Y2, alongside a small set of our own extensions for the Y2's wireless hardware.\r\n\r\n## iPod classic fundamentals\r\n* **Real iPod firmware:** Stock menus, Cover Flow, On-The-Go playlists, and Click Wheel navigation.\r\n* **Standard syncing:** Works with iTunes, Finder, and third-party tools like iOpenPod.\r\n* **Click Wheel games:** Plays original iPod Click Wheel games alongside community ports (Doom, 2048, Bounce, Gravity Defied, and more).\r\n\r\n## What RepriseOS adds (core & extensions)\r\n* **Drag-and-drop music:** Use **Folder Sync** to copy tracks, TV shows, and playlists straight onto the player without iTunes.\r\n* **Extra audio formats:** Native playback for **FLAC, Opus, Vorbis, WavPack, and Hi-Res WAV/AIFF** alongside Apple's built-in codecs.\r\n* **Queueing & library tools:** **Play Next / Play Last / Up Next** queueing, **Album Artist** browsing, **Cover Grid**, custom library sorting, **File Info**, and raised library size limits.\r\n* **Podcasts, audiobooks & stats:** Fast seeking in long AAC/ALAC files, chapter menus, a fix for files over 13.5 hours, partial-play indicators, Now Playing sleep timer, **Last.fm / ListenBrainz** scrobbling, and a yearly **Music Recap**.\r\n* **EQ & audio effects:** Distortion-free stock EQ presets, a **five-band Custom EQ**, **Crossfeed**, **Bass Enhancement**, **Compressor**, **Fatigue Reduction**, **Surround**, balance/channel controls, and **EU volume limit** removal.\r\n* **Appearance & system:** Instant **Dark Mode**, custom themes and accent colours, **Night Shift**, a **Lock Screen** clock, battery percentage, custom clicker routing, extra languages, and **Homebrew** apps/games under Extras.\r\n\r\n## Built for the Innioasis Y2\r\n* **Wi-Fi & Bluetooth controls:** Manage the Y2's wireless connections and pair headphones directly from Settings.\r\n* **Get More (over Wi-Fi):** Browse and install Click Wheel games, homebrew apps, and RepriseOS extensions right on the player.\r\n* **YouTube Music (experimental):** Search tracks with the click wheel and download them to the player for offline playback.\r\n\r\n## Preview status & known issues\r\nThis is an early preview for testing. Back up your music and microSD card before flashing (a fresh card is formatted on first boot; an existing vPod card is left alone).\r\n\r\n* **Working:** Booting RepriseOS in vPod, stock playback and syncing, Click Wheel and homebrew games, RepriseOS extensions, and the Y2 Wi-Fi, Bluetooth, Get More, and YouTube Music extensions.\r\n* **Not available yet:** Voice recording and FM radio (missing on both Y2 and real iPod classic hardware).\r\n* **Known rough edges:** Stacking software codecs (like FLAC) with multiple audio effects can cause stutter, and huge libraries with many extensions can run short on RAM (turning off Menu Covers in `Settings \u203a Appearance` helps). Wireless pairing, sleep behaviour, and general emulator stability are still being refined.\r\n* **Crash recovery:** If an extension crashes, RepriseOS logs it to `/Reprise/Crashes/` and skips it on the next boot. Attach that log when opening an issue.\r\n\r\n---\r\n\r\n**Links:** [RepriseOS](https://repriseos.com) (`@lgreitis` & contributors) \u00b7 [Iridium & vPod site](https://ryan-specter.github.io/y2linux-vpod/repriseos)",
+        "body": "Preview development build. Not a finished release.\n\nRepriseOS 0.5.5 on the Innioasis Y2 with Iridium and vPod. One firmware in this repository.\n\nInstall:\n1. In Innioasis Updater CE, choose RepriseOS for Y2 and click Install.\n2. Or download rom_y2.zip from this release and use it with Innioasis Updater, SP Flash Tool (Download Only), or mtkclient.\n3. Back up your card and music first. Flashing writes the player and leaves the microSD card as it is. A new microSD card is set up as FAT32.\n\nVideo playback fixed in this build (24 December 2026):\n- Playback, pause and resume, replay, and seeking with the scrubber now work on the Y2. Press Select/OK while a film plays to open the scrubber, turn the wheel to move the playhead, and press Select/OK to jump. The runner log shows the helper restarting at 5,068 ms and decoding the remaining 749 frames of the test film.\n- Three audio-clock sync bugs were fixed in firmware/runner/video.c: AAC sample hashing now covers every sample, first-sync tracking uses the last started or displayed picture time, and the guest audio clock resets at end of film and when the movie changes. The video decoder helper podium-video is at /data/podium/bin/podium-video.\n- Known gap: holding Next/Previous while a film plays still leaves a green picture after release. Scrubber-OSD seeking is the working gesture for now.\n- Evidence: https://github.com/ryan-specter/y2linux-vpod/blob/main/docs/evidence/2026-12-24-video-swarm/repriseos-y2/README.md\n\nOther changes in this build:\n- Onboarding, erase and reset default to FAT32. The Developer erase row is now simply Erase. HFS+ stays experimental as Erase as HFS+ under Settings > Developer.\n- Normal setup boots the prepared guest. If starting the guest fails, the ready page reads \"Your iPod is ready\" then \"Click start to begin, then connect to your computer to add music, videos, photos, games (or whatever you like)\", with a Start button.\n- Our own RepriseOS extensions are published in repriseOS-extensions/packages/ in ryan-specter/y2linux-vpod and embedded in every image at /data/podium/own-extensions/. The player merges this catalog over the official RepriseOS catalog, so own ids win and offline use still works.\n- Own extensions can carry Linux files in a linux tar.gz payload. YouTube Music does this. The files stage with the extension, apply with backups, restore after a rootfs update, and restore on removal.\n- Added Update Extensions to RepriseOS Get More..., Iridium Get More and Quick Menu Get More. It updates all installed RepriseOS/Iridium/vPod extensions and our Rockbox add-ons. Rockbox add-ons go into every .rockbox and .rockbox-* profile, so they work on any Rockbox fork.\n- Official RepriseOS extensions, homebrew apps and games come from the same catalogs as the RepriseOS Installer desktop app. Click-wheel game zips come from ryan-specter/y2linux-vpod with the y1-community mirror as fallback.\n- All six first-install flavours carry the same host tools, runner, extensions, own packages/Linux payloads, Rockbox add-ons and HFS+ fixes. Only the curated firmware differs.\n- Extras (extension-manager) is version 0.5.0 and shows Update Extensions as its fifth category row. The bridge job for it is op 40.\n\nChecks: the zip was rebuilt after the video fixes. Video was verified on the Y2 on 24 December with the rebuilt runner and helper: changing frames through a full playthrough, pause holding the picture, resume advancing it, replay from the start, and scrubber-OSD seeking. USB passthrough was confirmed working on the Y2 by the owner on 24 December. Not every other row has been re-tested on this exact build; the project website lists what is verified. SHA-256 is in SHA256SUMS.\n",
         "draft": false,
         "prerelease": false,
         "created_at": "2026-12-23T14:25:41Z",
@@ -60075,7 +60076,7 @@
             "name": "rom_y2.zip",
             "browser_download_url": "https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/rom_y2.zip",
             "size": 169436109,
-            "download_count": 0,
+            "download_count": 3,
             "content_type": "application/zip",
             "created_at": "2026-12-24T17:42:06Z",
             "updated_at": "2026-12-24T17:42:45Z",
@@ -60094,7 +60095,7 @@
           }
         ],
         "mirror_downloads": 7,
-        "downloads": 7,
+        "downloads": 10,
         "download_breakdown": {
           "tag": "0.5.5",
           "mirrors": "y1-community/repriseos-vpod-mirror",
@@ -60102,7 +60103,7 @@
             {
               "name": "rom_y2.zip",
               "url": "https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/rom_y2.zip",
-              "downloads": 1,
+              "downloads": 4,
               "mirror_downloads": 1
             }
           ],
@@ -92400,15 +92401,15 @@
             "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/820604681"
           },
           {
-            "id": 934765474,
+            "id": 936488113,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/rondo-mirror/releases/download/v4.4.1/stats.txt",
             "size": 4143,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T13:46:40Z",
-            "updated_at": "2026-12-24T13:46:40Z",
-            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/934765474"
+            "created_at": "2026-12-24T19:58:41Z",
+            "updated_at": "2026-12-24T19:58:41Z",
+            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/936488113"
           },
           {
             "id": 820604688,
@@ -92569,15 +92570,15 @@
             "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/813253884"
           },
           {
-            "id": 934765170,
+            "id": 936487952,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/rondo-mirror/releases/download/v4.4.0/stats.txt",
             "size": 4133,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T13:46:36Z",
-            "updated_at": "2026-12-24T13:46:37Z",
-            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/934765170"
+            "created_at": "2026-12-24T19:58:38Z",
+            "updated_at": "2026-12-24T19:58:39Z",
+            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/936487952"
           },
           {
             "id": 813254001,
@@ -92738,15 +92739,15 @@
             "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/792066777"
           },
           {
-            "id": 934764893,
+            "id": 936487766,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/rondo-mirror/releases/download/v4.3.0/stats.txt",
             "size": 4135,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T13:46:33Z",
-            "updated_at": "2026-12-24T13:46:33Z",
-            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/934764893"
+            "created_at": "2026-12-24T19:58:36Z",
+            "updated_at": "2026-12-24T19:58:36Z",
+            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/936487766"
           },
           {
             "id": 792066882,
@@ -92907,15 +92908,15 @@
             "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/792044933"
           },
           {
-            "id": 934764682,
+            "id": 936487644,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/rondo-mirror/releases/download/v4.2.0/stats.txt",
             "size": 4132,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T13:46:30Z",
-            "updated_at": "2026-12-24T13:46:30Z",
-            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/934764682"
+            "created_at": "2026-12-24T19:58:34Z",
+            "updated_at": "2026-12-24T19:58:34Z",
+            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/936487644"
           },
           {
             "id": 792044940,
@@ -93076,15 +93077,15 @@
             "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/787841396"
           },
           {
-            "id": 934764317,
+            "id": 936487464,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/rondo-mirror/releases/download/v4.1.2/stats.txt",
             "size": 4135,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T13:46:26Z",
-            "updated_at": "2026-12-24T13:46:26Z",
-            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/934764317"
+            "created_at": "2026-12-24T19:58:31Z",
+            "updated_at": "2026-12-24T19:58:31Z",
+            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/936487464"
           },
           {
             "id": 787841532,
@@ -93245,15 +93246,15 @@
             "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/786967041"
           },
           {
-            "id": 934764111,
+            "id": 936487340,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/rondo-mirror/releases/download/v4.1.1/stats.txt",
             "size": 4133,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T13:46:23Z",
-            "updated_at": "2026-12-24T13:46:23Z",
-            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/934764111"
+            "created_at": "2026-12-24T19:58:29Z",
+            "updated_at": "2026-12-24T19:58:29Z",
+            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/936487340"
           },
           {
             "id": 786967175,
@@ -93414,15 +93415,15 @@
             "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/780122473"
           },
           {
-            "id": 934763915,
+            "id": 936487177,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/rondo-mirror/releases/download/v4.1.0/stats.txt",
             "size": 4136,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T13:46:20Z",
-            "updated_at": "2026-12-24T13:46:20Z",
-            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/934763915"
+            "created_at": "2026-12-24T19:58:26Z",
+            "updated_at": "2026-12-24T19:58:27Z",
+            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/936487177"
           },
           {
             "id": 780122528,
@@ -93583,15 +93584,15 @@
             "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/776351411"
           },
           {
-            "id": 934763658,
+            "id": 936487060,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/rondo-mirror/releases/download/v4.0.3/stats.txt",
             "size": 4136,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T13:46:16Z",
-            "updated_at": "2026-12-24T13:46:17Z",
-            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/934763658"
+            "created_at": "2026-12-24T19:58:24Z",
+            "updated_at": "2026-12-24T19:58:24Z",
+            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/936487060"
           },
           {
             "id": 776351465,
@@ -93752,15 +93753,15 @@
             "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/776335793"
           },
           {
-            "id": 934763498,
+            "id": 936486925,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/rondo-mirror/releases/download/v4.0.2/stats.txt",
             "size": 4136,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T13:46:13Z",
-            "updated_at": "2026-12-24T13:46:14Z",
-            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/934763498"
+            "created_at": "2026-12-24T19:58:22Z",
+            "updated_at": "2026-12-24T19:58:22Z",
+            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/936486925"
           },
           {
             "id": 776335864,
@@ -93921,15 +93922,15 @@
             "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/763453465"
           },
           {
-            "id": 934763310,
+            "id": 936486765,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/rondo-mirror/releases/download/v4.0.1/stats.txt",
             "size": 4139,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T13:46:11Z",
-            "updated_at": "2026-12-24T13:46:11Z",
-            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/934763310"
+            "created_at": "2026-12-24T19:58:20Z",
+            "updated_at": "2026-12-24T19:58:20Z",
+            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/936486765"
           },
           {
             "id": 763453557,
@@ -94090,15 +94091,15 @@
             "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/759171757"
           },
           {
-            "id": 934763094,
+            "id": 936486650,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/rondo-mirror/releases/download/v4.0.0/stats.txt",
             "size": 4136,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T13:46:08Z",
-            "updated_at": "2026-12-24T13:46:08Z",
-            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/934763094"
+            "created_at": "2026-12-24T19:58:18Z",
+            "updated_at": "2026-12-24T19:58:18Z",
+            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/936486650"
           },
           {
             "id": 759172074,
@@ -94259,15 +94260,15 @@
             "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/754875921"
           },
           {
-            "id": 934762885,
+            "id": 936486524,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/rondo-mirror/releases/download/v3.1.2/stats.txt",
             "size": 4138,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T13:46:05Z",
-            "updated_at": "2026-12-24T13:46:06Z",
-            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/934762885"
+            "created_at": "2026-12-24T19:58:16Z",
+            "updated_at": "2026-12-24T19:58:16Z",
+            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/936486524"
           },
           {
             "id": 754876107,
@@ -94428,15 +94429,15 @@
             "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/754854647"
           },
           {
-            "id": 934762661,
+            "id": 936486369,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/rondo-mirror/releases/download/v3.1.1/stats.txt",
             "size": 4136,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T13:46:02Z",
-            "updated_at": "2026-12-24T13:46:03Z",
-            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/934762661"
+            "created_at": "2026-12-24T19:58:14Z",
+            "updated_at": "2026-12-24T19:58:14Z",
+            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/936486369"
           },
           {
             "id": 754854724,
@@ -94597,15 +94598,15 @@
             "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/754833738"
           },
           {
-            "id": 934762407,
+            "id": 936486223,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/rondo-mirror/releases/download/v3.1.0/stats.txt",
             "size": 4136,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T13:46:00Z",
-            "updated_at": "2026-12-24T13:46:00Z",
-            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/934762407"
+            "created_at": "2026-12-24T19:58:12Z",
+            "updated_at": "2026-12-24T19:58:12Z",
+            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/936486223"
           },
           {
             "id": 754833865,
@@ -94766,15 +94767,15 @@
             "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/754277922"
           },
           {
-            "id": 934762187,
+            "id": 936486095,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/rondo-mirror/releases/download/v3.0.5/stats.txt",
             "size": 4136,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T13:45:57Z",
-            "updated_at": "2026-12-24T13:45:57Z",
-            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/934762187"
+            "created_at": "2026-12-24T19:58:10Z",
+            "updated_at": "2026-12-24T19:58:10Z",
+            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/936486095"
           },
           {
             "id": 754278050,
@@ -96118,15 +96119,15 @@
             "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/706101039"
           },
           {
-            "id": 934761456,
+            "id": 936485690,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/rondo-mirror/releases/download/v1.0.2/stats.txt",
             "size": 4149,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T13:45:48Z",
-            "updated_at": "2026-12-24T13:45:49Z",
-            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/934761456"
+            "created_at": "2026-12-24T19:58:04Z",
+            "updated_at": "2026-12-24T19:58:04Z",
+            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/936485690"
           },
           {
             "id": 706101141,
@@ -96287,15 +96288,15 @@
             "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/706172992"
           },
           {
-            "id": 934761252,
+            "id": 936485569,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/rondo-mirror/releases/download/v1.0.1/stats.txt",
             "size": 4148,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T13:45:46Z",
-            "updated_at": "2026-12-24T13:45:46Z",
-            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/934761252"
+            "created_at": "2026-12-24T19:58:02Z",
+            "updated_at": "2026-12-24T19:58:02Z",
+            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/936485569"
           },
           {
             "id": 706173138,
@@ -96456,15 +96457,15 @@
             "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/706152267"
           },
           {
-            "id": 934761024,
+            "id": 936485431,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/rondo-mirror/releases/download/v1.0.0/stats.txt",
             "size": 4149,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T13:45:43Z",
-            "updated_at": "2026-12-24T13:45:43Z",
-            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/934761024"
+            "created_at": "2026-12-24T19:58:00Z",
+            "updated_at": "2026-12-24T19:58:00Z",
+            "url": "https://api.github.com/repos/y1-community/rondo-mirror/releases/assets/936485431"
           },
           {
             "id": 706152472,
@@ -96627,15 +96628,15 @@
             "url": "https://api.github.com/repos/y1-community/koensayr-auto-mirror/releases/assets/733043515"
           },
           {
-            "id": 934779639,
+            "id": 936485394,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/koensayr-auto-mirror/releases/download/2.4.0-koensayr-3.0.7/stats.txt",
             "size": 4061,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T13:49:39Z",
-            "updated_at": "2026-12-24T13:49:39Z",
-            "url": "https://api.github.com/repos/y1-community/koensayr-auto-mirror/releases/assets/934779639"
+            "created_at": "2026-12-24T19:57:59Z",
+            "updated_at": "2026-12-24T19:57:59Z",
+            "url": "https://api.github.com/repos/y1-community/koensayr-auto-mirror/releases/assets/936485394"
           }
         ],
         "mirror_downloads": 0,
@@ -96785,15 +96786,15 @@
             "url": "https://api.github.com/repos/y1-community/koensayr-auto-mirror/releases/assets/733031642"
           },
           {
-            "id": 934779378,
+            "id": 936485273,
             "name": "stats.txt",
             "browser_download_url": "https://github.com/y1-community/koensayr-auto-mirror/releases/download/2.4.0-koensayr-3.0.2/stats.txt",
             "size": 4057,
             "download_count": 0,
             "content_type": "text/plain; charset=utf-8",
-            "created_at": "2026-12-24T13:49:36Z",
-            "updated_at": "2026-12-24T13:49:36Z",
-            "url": "https://api.github.com/repos/y1-community/koensayr-auto-mirror/releases/assets/934779378"
+            "created_at": "2026-12-24T19:57:57Z",
+            "updated_at": "2026-12-24T19:57:57Z",
+            "url": "https://api.github.com/repos/y1-community/koensayr-auto-mirror/releases/assets/936485273"
           }
         ],
         "mirror_downloads": 0,
@@ -151177,7 +151178,7 @@
             "name": "rom-windows.zip",
             "browser_download_url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom-windows.zip",
             "size": 370724576,
-            "download_count": 43,
+            "download_count": 44,
             "content_type": "application/zip",
             "created_at": "2026-12-04T16:26:01Z",
             "updated_at": "2026-12-04T16:26:15Z",
@@ -151284,7 +151285,7 @@
           }
         ],
         "mirror_downloads": 0,
-        "downloads": 97,
+        "downloads": 98,
         "download_breakdown": {
           "tag": "v1.2.1",
           "mirrors": "",
@@ -151317,7 +151318,7 @@
             {
               "name": "rom-windows.zip",
               "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom-windows.zip",
-              "downloads": 43
+              "downloads": 44
             },
             {
               "name": "rom.zip",
@@ -151743,7 +151744,7 @@
             "name": "rom-windows.zip",
             "browser_download_url": "https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom-windows.zip",
             "size": 643905911,
-            "download_count": 3,
+            "download_count": 5,
             "content_type": "application/zip",
             "created_at": "2026-11-22T22:08:02Z",
             "updated_at": "2026-11-22T22:08:22Z",
@@ -151850,7 +151851,7 @@
           }
         ],
         "mirror_downloads": 0,
-        "downloads": 15,
+        "downloads": 17,
         "download_breakdown": {
           "tag": "0.1",
           "mirrors": "",
@@ -151883,7 +151884,7 @@
             {
               "name": "rom-windows.zip",
               "url": "https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom-windows.zip",
-              "downloads": 3
+              "downloads": 5
             },
             {
               "name": "rom.zip",
@@ -152226,7 +152227,7 @@
             "name": "sonora-pocket-y2-update-0.0.4.zip",
             "browser_download_url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.4/sonora-pocket-y2-update-0.0.4.zip",
             "size": 64554491,
-            "download_count": 15,
+            "download_count": 16,
             "content_type": "application/zip",
             "created_at": "2026-12-23T20:50:43Z",
             "updated_at": "2026-12-23T20:51:32Z",
@@ -152234,7 +152235,7 @@
           }
         ],
         "mirror_downloads": 8,
-        "downloads": 28,
+        "downloads": 29,
         "download_breakdown": {
           "tag": "v0.0.4",
           "mirrors": "y1-community/sonorapocket-mirror",
@@ -152248,7 +152249,7 @@
             {
               "name": "sonora-pocket-y2-update-0.0.4.zip",
               "url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.4/sonora-pocket-y2-update-0.0.4.zip",
-              "downloads": 16,
+              "downloads": 17,
               "mirror_downloads": 1
             }
           ],
@@ -153242,7 +153243,7 @@
             "name": "installer.exe",
             "browser_download_url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/installer.exe",
             "size": 98323238,
-            "download_count": 423,
+            "download_count": 424,
             "content_type": "application/x-msdownload",
             "created_at": "2026-11-22T20:54:58Z",
             "updated_at": "2026-11-22T20:55:37Z",
@@ -153264,7 +153265,7 @@
             "name": "UpdaterCE-Windows-Portable.zip",
             "browser_download_url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Windows-Portable.zip",
             "size": 189956744,
-            "download_count": 458,
+            "download_count": 459,
             "content_type": "application/x-zip-compressed",
             "created_at": "2026-11-22T20:56:53Z",
             "updated_at": "2026-11-22T20:59:52Z",
@@ -153363,7 +153364,7 @@
             "name": "UpdaterCE-Linux-Portable.zip",
             "browser_download_url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Linux-Portable.zip",
             "size": 304397377,
-            "download_count": 417,
+            "download_count": 418,
             "content_type": "application/zip",
             "created_at": "2026-11-24T16:48:02Z",
             "updated_at": "2026-11-24T16:49:56Z",
@@ -153407,7 +153408,7 @@
             "name": "UpdaterCE-Linux-Portable-arm64.zip",
             "browser_download_url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Linux-Portable-arm64.zip",
             "size": 128413832,
-            "download_count": 416,
+            "download_count": 417,
             "content_type": "application/zip",
             "created_at": "2026-11-24T16:48:57Z",
             "updated_at": "2026-11-24T16:49:48Z",
@@ -153448,7 +153449,7 @@
           }
         ],
         "mirror_downloads": 0,
-        "downloads": 1291,
+        "downloads": 1294,
         "download_breakdown": {
           "tag": "2.5.6.5",
           "mirrors": "",
@@ -153456,17 +153457,17 @@
             {
               "name": "UpdaterCE-Windows-Portable.zip",
               "url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Windows-Portable.zip",
-              "downloads": 458
+              "downloads": 459
             },
             {
               "name": "UpdaterCE-Linux-Portable.zip",
               "url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Linux-Portable.zip",
-              "downloads": 417
+              "downloads": 418
             },
             {
               "name": "UpdaterCE-Linux-Portable-arm64.zip",
               "url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Linux-Portable-arm64.zip",
-              "downloads": 416
+              "downloads": 417
             }
           ],
           "portable": []
@@ -154151,7 +154152,7 @@
             "name": "Innioasis.Updater.for.Mac.dmg",
             "browser_download_url": "https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/Innioasis.Updater.for.Mac.dmg",
             "size": 109258325,
-            "download_count": 2125,
+            "download_count": 2139,
             "content_type": "application/x-diskcopy",
             "created_at": "2026-11-22T20:38:05Z",
             "updated_at": "2026-11-22T20:38:29Z",
@@ -154162,7 +154163,7 @@
             "name": "installer.exe",
             "browser_download_url": "https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/installer.exe",
             "size": 98323238,
-            "download_count": 5149,
+            "download_count": 5178,
             "content_type": "application/x-msdownload",
             "created_at": "2026-11-22T20:52:29Z",
             "updated_at": "2026-11-22T20:52:56Z",
@@ -154338,7 +154339,7 @@
             "name": "UpdaterCE.appimage",
             "browser_download_url": "https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE.appimage",
             "size": 247806456,
-            "download_count": 985,
+            "download_count": 990,
             "content_type": "application/octet-stream",
             "created_at": "2026-11-24T16:50:39Z",
             "updated_at": "2026-11-24T16:53:04Z",
@@ -155079,7 +155080,7 @@
             "name": "1.Install.Driver.First.and.Reboot.PC.exe",
             "browser_download_url": "https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe",
             "size": 9534578,
-            "download_count": 752,
+            "download_count": 753,
             "content_type": "application/octet-stream",
             "created_at": "2026-11-11T14:32:18Z",
             "updated_at": "2026-11-11T14:32:21Z",
@@ -155090,7 +155091,7 @@
             "name": "flash_tool_linux.zip",
             "browser_download_url": "https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/flash_tool_linux.zip",
             "size": 73234593,
-            "download_count": 980,
+            "download_count": 981,
             "content_type": "application/zip",
             "created_at": "2026-10-27T09:21:19Z",
             "updated_at": "2026-10-27T09:21:32Z",
@@ -155101,7 +155102,7 @@
             "name": "flash_tool_windows.zip",
             "browser_download_url": "https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/flash_tool_windows.zip",
             "size": 65386356,
-            "download_count": 755,
+            "download_count": 756,
             "content_type": "application/x-zip-compressed",
             "created_at": "2026-11-07T19:09:32Z",
             "updated_at": "2026-11-07T19:09:55Z",
@@ -155109,7 +155110,7 @@
           }
         ],
         "mirror_downloads": 0,
-        "downloads": 1735,
+        "downloads": 1737,
         "download_breakdown": {
           "tag": "flash_tool",
           "mirrors": "",
@@ -155117,12 +155118,12 @@
             {
               "name": "flash_tool_linux.zip",
               "url": "https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/flash_tool_linux.zip",
-              "downloads": 980
+              "downloads": 981
             },
             {
               "name": "flash_tool_windows.zip",
               "url": "https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/flash_tool_windows.zip",
-              "downloads": 755
+              "downloads": 756
             }
           ],
           "portable": []
@@ -158516,7 +158517,7 @@
       "forks_count": 0,
       "open_issues_count": 0,
       "updated_at": "2026-11-11T22:56:53Z",
-      "pushed_at": "2026-12-24T12:01:06Z",
+      "pushed_at": "2026-12-24T19:15:43Z",
       "license": ""
     },
     "y1-community/q3-stock-rom-mirror": {
@@ -158576,7 +158577,7 @@
       "forks_count": 0,
       "open_issues_count": 0,
       "updated_at": "2026-12-23T15:41:36Z",
-      "pushed_at": "2026-12-24T09:15:44Z",
+      "pushed_at": "2026-12-24T19:33:39Z",
       "license": ""
     },
     "y1-community/rockbox-vpod-mirror": {
@@ -158600,7 +158601,7 @@
       "forks_count": 0,
       "open_issues_count": 0,
       "updated_at": "2026-12-23T15:41:33Z",
-      "pushed_at": "2026-12-24T09:15:42Z",
+      "pushed_at": "2026-12-24T19:33:37Z",
       "license": ""
     },
     "y1-community/repriseos-vpod-mirror": {
@@ -158768,7 +158769,7 @@
       "forks_count": 0,
       "open_issues_count": 0,
       "updated_at": "2026-12-24T01:04:09Z",
-      "pushed_at": "2026-12-24T18:51:51Z",
+      "pushed_at": "2026-12-24T19:38:43Z",
       "license": "AGPL-3.0"
     },
     "y1-community/sonorapocket-mirror": {
@@ -158804,7 +158805,7 @@
       "forks_count": 16,
       "open_issues_count": 5,
       "updated_at": "2026-11-18T23:37:51Z",
-      "pushed_at": "2026-12-24T12:26:46Z",
+      "pushed_at": "2026-12-24T20:34:29Z",
       "license": "GPL-3.0"
     }
   },
@@ -158895,7 +158896,7 @@
                   "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom-windows.zip",
                   "size": 370724576,
                   "sha256": "3c47d84f0e723f2500f655290e6e1b3b30df473549cd82ca33f113020b08fbcd",
-                  "download_count": 43,
+                  "download_count": 44,
                   "fallback_url": "https://github.com/ryan-specter/better-y-mirror/releases/download/v1.2.1/rom-windows.zip"
                 },
                 "windows-legacy": {
@@ -168249,7 +168250,7 @@
                   "url": "https://github.com/y1-community/g1-stock-rom-mirror/releases/download/MX3-9_G1_MULTI-V3.03-20260826/rom_g1-windows.zip",
                   "size": 1763000406,
                   "sha256": "9a21f6f0b1c8337a0dfe5532cdc3bf1ec81bd3247296a8879308b9b68073af8b",
-                  "download_count": 56,
+                  "download_count": 58,
                   "fallback_url": "https://github.com/ryan-specter/g1-stock-rom-mirror/releases/download/MX3-9_G1_MULTI-V3.03-20260826/rom_g1-windows.zip"
                 },
                 "windows-legacy": {
@@ -168954,7 +168955,7 @@
       ],
       "mirror_repo": "y1-community/g5-stock-rom-mirror",
       "fallback_repo": "ryan-specter/g5-stock-rom-mirror",
-      "updated_at": "2026-12-24T12:01:05Z",
+      "updated_at": "2026-12-24T19:15:42Z",
       "platforms": [
         {
           "key": "windows",
@@ -169030,7 +169031,7 @@
                   "name": "rom_g5-windows-legacy.zip",
                   "url": "https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-windows-legacy.zip",
                   "size": 2123522079,
-                  "sha256": "660a8159f7c387b11902502b34274c1babc49722073fb51e619e36394bbecb05",
+                  "sha256": "743aeab6075436193fe6a352a131d33a93635249799248fe9ca5a3d754db95d4",
                   "download_count": 5,
                   "fallback_url": "https://github.com/ryan-specter/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-windows-legacy.zip"
                 },
@@ -169038,7 +169039,7 @@
                   "name": "rom_g5-linux-legacy.zip",
                   "url": "https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-linux-legacy.zip",
                   "size": 2121936364,
-                  "sha256": "56c86c67be9dcab90e27e4a7103297ea3e90f0b7149103dbfaa24d6321c94c3c",
+                  "sha256": "df35f62d29a6ef21f0313a0271a7557951835625e30f0a18bd07e0ca9c07ad40",
                   "download_count": 4,
                   "fallback_url": "https://github.com/ryan-specter/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-linux-legacy.zip"
                 }
@@ -173805,7 +173806,7 @@
               "original_url": "",
               "original_size": 580899192,
               "mirror_original_url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom.zip",
-              "mirror_original_downloads": 12,
+              "mirror_original_downloads": 14,
               "packages": {
                 "windows": {
                   "name": "rom-windows.zip",
@@ -191552,7 +191553,7 @@
                   "url": "https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom-windows.zip",
                   "size": 643905911,
                   "sha256": "3b21f4eeeb300a6ca41f0bc563be2091685e271ceca1b6f48cf00ce79cb41581",
-                  "download_count": 28,
+                  "download_count": 30,
                   "fallback_url": "https://github.com/ryan-specter/y1-ata-rom-mirror/releases/download/0.1/rom-windows.zip"
                 },
                 "windows-legacy": {
@@ -192189,7 +192190,7 @@
                   "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.2/rom-windows.zip",
                   "size": 368230121,
                   "sha256": "e57614b55b5e8fb521c4f1e894e0ffdf0d0a14962dec049d596304a23cf75a7c",
-                  "download_count": 451,
+                  "download_count": 452,
                   "fallback_url": "https://github.com/ryan-specter/y1-stock-rom-mirror/releases/download/3.1.2/rom-windows.zip"
                 },
                 "windows-legacy": {
@@ -208066,7 +208067,7 @@
             "name": "installer.exe",
             "browser_download_url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/installer.exe",
             "size": 98323238,
-            "download_count": 423,
+            "download_count": 424,
             "content_type": "application/x-msdownload",
             "created_at": "2026-11-22T20:54:58Z",
             "updated_at": "2026-11-22T20:55:37Z",
@@ -208088,7 +208089,7 @@
             "name": "UpdaterCE-Windows-Portable.zip",
             "browser_download_url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Windows-Portable.zip",
             "size": 189956744,
-            "download_count": 458,
+            "download_count": 459,
             "content_type": "application/x-zip-compressed",
             "created_at": "2026-11-22T20:56:53Z",
             "updated_at": "2026-11-22T20:59:52Z",
@@ -208187,7 +208188,7 @@
             "name": "UpdaterCE-Linux-Portable.zip",
             "browser_download_url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Linux-Portable.zip",
             "size": 304397377,
-            "download_count": 417,
+            "download_count": 418,
             "content_type": "application/zip",
             "created_at": "2026-11-24T16:48:02Z",
             "updated_at": "2026-11-24T16:49:56Z",
@@ -208231,7 +208232,7 @@
             "name": "UpdaterCE-Linux-Portable-arm64.zip",
             "browser_download_url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Linux-Portable-arm64.zip",
             "size": 128413832,
-            "download_count": 416,
+            "download_count": 417,
             "content_type": "application/zip",
             "created_at": "2026-11-24T16:48:57Z",
             "updated_at": "2026-11-24T16:49:48Z",
@@ -208272,7 +208273,7 @@
           }
         ],
         "mirror_downloads": 0,
-        "downloads": 1291,
+        "downloads": 1294,
         "download_breakdown": {
           "tag": "2.5.6.5",
           "mirrors": "",
@@ -208280,17 +208281,17 @@
             {
               "name": "UpdaterCE-Windows-Portable.zip",
               "url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Windows-Portable.zip",
-              "downloads": 458
+              "downloads": 459
             },
             {
               "name": "UpdaterCE-Linux-Portable.zip",
               "url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Linux-Portable.zip",
-              "downloads": 417
+              "downloads": 418
             },
             {
               "name": "UpdaterCE-Linux-Portable-arm64.zip",
               "url": "https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Linux-Portable-arm64.zip",
-              "downloads": 416
+              "downloads": 417
             }
           ],
           "portable": []
@@ -208975,7 +208976,7 @@
             "name": "Innioasis.Updater.for.Mac.dmg",
             "browser_download_url": "https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/Innioasis.Updater.for.Mac.dmg",
             "size": 109258325,
-            "download_count": 2125,
+            "download_count": 2139,
             "content_type": "application/x-diskcopy",
             "created_at": "2026-11-22T20:38:05Z",
             "updated_at": "2026-11-22T20:38:29Z",
@@ -208986,7 +208987,7 @@
             "name": "installer.exe",
             "browser_download_url": "https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/installer.exe",
             "size": 98323238,
-            "download_count": 5149,
+            "download_count": 5178,
             "content_type": "application/x-msdownload",
             "created_at": "2026-11-22T20:52:29Z",
             "updated_at": "2026-11-22T20:52:56Z",
@@ -209162,7 +209163,7 @@
             "name": "UpdaterCE.appimage",
             "browser_download_url": "https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE.appimage",
             "size": 247806456,
-            "download_count": 985,
+            "download_count": 990,
             "content_type": "application/octet-stream",
             "created_at": "2026-11-24T16:50:39Z",
             "updated_at": "2026-11-24T16:53:04Z",
@@ -209903,7 +209904,7 @@
             "name": "1.Install.Driver.First.and.Reboot.PC.exe",
             "browser_download_url": "https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe",
             "size": 9534578,
-            "download_count": 752,
+            "download_count": 753,
             "content_type": "application/octet-stream",
             "created_at": "2026-11-11T14:32:18Z",
             "updated_at": "2026-11-11T14:32:21Z",
@@ -209914,7 +209915,7 @@
             "name": "flash_tool_linux.zip",
             "browser_download_url": "https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/flash_tool_linux.zip",
             "size": 73234593,
-            "download_count": 980,
+            "download_count": 981,
             "content_type": "application/zip",
             "created_at": "2026-10-27T09:21:19Z",
             "updated_at": "2026-10-27T09:21:32Z",
@@ -209925,7 +209926,7 @@
             "name": "flash_tool_windows.zip",
             "browser_download_url": "https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/flash_tool_windows.zip",
             "size": 65386356,
-            "download_count": 755,
+            "download_count": 756,
             "content_type": "application/x-zip-compressed",
             "created_at": "2026-11-07T19:09:32Z",
             "updated_at": "2026-11-07T19:09:55Z",
@@ -209933,7 +209934,7 @@
           }
         ],
         "mirror_downloads": 0,
-        "downloads": 1735,
+        "downloads": 1737,
         "download_breakdown": {
           "tag": "flash_tool",
           "mirrors": "",
@@ -209941,12 +209942,12 @@
             {
               "name": "flash_tool_linux.zip",
               "url": "https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/flash_tool_linux.zip",
-              "downloads": 980
+              "downloads": 981
             },
             {
               "name": "flash_tool_windows.zip",
               "url": "https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/flash_tool_windows.zip",
-              "downloads": 755
+              "downloads": 756
             }
           ],
           "portable": []
