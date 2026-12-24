@@ -312,7 +312,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg",
       "icon_dark_url": "",
       "body": "## What's in this update?\n\nThe current Y2 firmware, and the one to install. It fixes the two cosmetic bugs reported most often since launch, and keeps every feature from 3.2.0 onward.\n\n- **The player is called Y2 again.** The launcher name had accidentally been left as `\u6536\u97f3\u673a` \u2014 Chinese for \"radio\" \u2014 since the first Y2 build. It now reports **Y2** wherever the system asks for the app name, so launchers, settings screens and connected tools show the right thing.\n- **The Unseen theme no longer draws a stray File Manager icon.** With native icon fallback enabled, Unseen was silently pulling the system File Manager icon into the home screen. The theme now explicitly blanks that slot, so its hidden layout stays hidden.\n- **General performance, bug and stability fixes** across the player.\n- **All five bundled themes are consistent.** HoloBubble, Unseen, Melody Munchkin, HoloFacet and Classic each ship a complete settings set and are identical whether loaded from the firmware or copied out to `/Themes/` on USB storage.\n\n## For theme creators\n\n- The theme format is the same as 3.2.0, so no theme needs rewriting.\n- If a theme relies on native icon fallback for the File Manager slot but wants it empty, declare the slot explicitly as transparent. That is exactly the fix Unseen received in this release, and the pattern to copy.\n- Themes from 3.1.7 and later load unchanged; Y1 themes still will not install, because the two formats differ.\n\n## Good to know\n\n- The **ROM version is 3.2.8** while the launcher reports **3.2.9**; both are correct for this release.\n- This is the newest Y2 stock firmware. Y1 owners should look at Y1 3.1.2 instead \u2014 the two firmwares are not interchangeable.\n\n## Details\n\n| | |\n| --- | --- |\n| Platform | Innioasis Y2 |\n| ROM version | 3.2.8 |\n| Launcher version | 3.2.9 |\n| Published | 27 November 2026 |\n| Android base | 4.4.4 |\n\n## Install\n\nInstall it with Updater CE (https://innioasis.app/guide.html), or flash the release ZIP with SP Flash Tool or MTK Client using the drivers for your system. Downloads, notes and guides: https://innioasis.app/firmware.html?model=Y2&software=original-y1\n",
-      "downloads": 3737,
+      "downloads": 3738,
       "mirror_downloads": 284,
       "download_breakdown": {
         "tag": "3.2.8-fm",
@@ -321,7 +321,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_y2.zip",
             "url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.8-fm/rom_y2.zip",
-            "downloads": 3461,
+            "downloads": 3462,
             "mirror_downloads": 8
           }
         ],
@@ -376,7 +376,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_y2.zip",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.8-fm/rom_y2.zip",
           "size": 343937239,
-          "download_count": 3453,
+          "download_count": 3454,
           "content_type": "application/zip"
         }
       ]
@@ -637,7 +637,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "system.img",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/system.img",
           "size": 859826928,
-          "download_count": 2480,
+          "download_count": 2482,
           "content_type": "application/x-apple-diskimage"
         },
         {
@@ -979,7 +979,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.jpg",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.0.2/updater.jpg",
           "size": 30612,
-          "download_count": 934,
+          "download_count": 935,
           "content_type": "image/jpeg"
         }
       ]
@@ -1066,7 +1066,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.jpg",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/2.8.2/updater.jpg",
           "size": 30612,
-          "download_count": 918,
+          "download_count": 919,
           "content_type": "image/jpeg"
         }
       ]
@@ -1248,7 +1248,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.jpg",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/ADB-2.1.9/updater.jpg",
           "size": 30612,
-          "download_count": 889,
+          "download_count": 890,
           "content_type": "image/jpeg"
         }
       ]
@@ -33238,7 +33238,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://nugget-audio.github.io/y1/inupdater/icn.png",
       "icon_dark_url": "",
       "body": "_\ud83c\uddfa\ud83c\uddf8 EN_\r\n# [Welcome to Nugget/Rockbox (240p)!](https://nugget-audio.github.io/y1/) \r\nVer 2.2.2\r\n\r\n> \u26a0\ufe0f **Report issues at https://github.com/nugget-audio/nugget-y1/issues**\r\n\r\n**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.2.1...2.2.2\r\n\r\n1. Optimize UI lists \r\n\r\n## \u2b07\ufe0f Download software\r\n- [Rockbox](https://github.com/Nugget-Audio/rockbox/releases/tag/2.2)\r\n- [MyLunch](https://github.com/Nugget-Audio/mylunch/releases/tag/1.0)\r\n- [Pear](https://github.com/Nugget-Audio/pear/releases/tag/1.0)\r\n- MeUI: It is in this release.\r\n\r\n---\r\n\r\n_\ud83c\uddf0\ud83c\uddf7 KR_\r\n# [Nugget/Rockbox(240p)\uc5d0 \uc624\uc2e0 \uac83\uc744 \ud658\uc601\ud569\ub2c8\ub2e4!](https://nugget-audio.github.io/y1/)\r\nVer 2.2.2\r\n\r\n> \u26a0\ufe0f **\ubb38\uc81c \ubc0f \uc624\ub958 \uc2e0\uace0: https://github.com/nugget-audio/nugget-y1/issues**\r\n\r\n**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.2.1...2.2.2\r\n\r\n1. UI \ubaa9\ub85d \ucd5c\uc801\ud654\r\n\r\n## \u2b07\ufe0f \uc18c\ud504\ud2b8\uc6e8\uc5b4 \ub2e4\uc6b4\ub85c\ub4dc\r\n- [Rockbox](https://github.com/Nugget-Audio/rockbox/releases/tag/2.2)\r\n- [MyLunch](https://github.com/Nugget-Audio/mylunch/releases/tag/1.0)\r\n- [Pear](https://github.com/Nugget-Audio/pear/releases/tag/1.0)\r\n- MeUI: \ud574\ub2f9 \ub9b4\ub9ac\uc2a4\uc5d0 \ud3ec\ud568\ub418\uc5b4 \uc788\uc2b5\ub2c8\ub2e4.",
-      "downloads": 598,
+      "downloads": 599,
       "mirror_downloads": 13,
       "download_breakdown": {
         "tag": "2.2.2",
@@ -33247,7 +33247,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "allsdcard.zip",
             "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/allsdcard.zip",
-            "downloads": 33,
+            "downloads": 34,
             "mirror_downloads": 1
           },
           {
@@ -33326,7 +33326,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "allsdcard.zip",
           "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/allsdcard.zip",
           "size": 231175732,
-          "download_count": 32,
+          "download_count": 33,
           "content_type": "application/x-zip-compressed"
         },
         {
@@ -37332,7 +37332,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-15T07:13:47Z"
   },
   "nugget-audio/nugget-y1": {
-    "downloads": 3936,
+    "downloads": 3937,
     "forks": 1,
     "release_count": 32,
     "stars": 13,
@@ -37444,7 +37444,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-12T15:54:16Z"
   },
   "y1-community/innioasis-updater": {
-    "downloads": 79268,
+    "downloads": 79269,
     "forks": 16,
     "release_count": 75,
     "stars": 56,
@@ -37612,7 +37612,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-12T13:41:34Z"
   },
   "y1-community/y1-stock-rom": {
-    "downloads": 127284,
+    "downloads": 127290,
     "forks": 0,
     "release_count": 11,
     "stars": 9,

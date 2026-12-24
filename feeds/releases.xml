@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<releases_backup generated_at="2026-12-24T20:34:19Z">
-  <repository name="y1-community/y1-stock-rom" downloads="127284" release_count="11" stars="9" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark="">
+<releases_backup generated_at="2026-12-24T20:39:00Z">
+  <repository name="y1-community/y1-stock-rom" downloads="127290" release_count="11" stars="9" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark="">
     <release id="460526281" tag_name="3.2.8-fm" name="System Software 3.2.8 for Innioasis Y2" published_at="2026-11-27T11:39:40Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.2.8-fm" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark_url="">
       <body>## What&#x27;s in this update?
 
@@ -37,7 +37,7 @@ The current Y2 firmware, and the one to install. It fixes the two cosmetic bugs 
 Install it with Updater CE (https://innioasis.app/guide.html), or flash the release ZIP with SP Flash Tool or MTK Client using the drivers for your system. Downloads, notes and guides: https://innioasis.app/firmware.html?model=Y2&amp;software=original-y1
 </body>
       <assets>
-        <asset id="800253406" name="rom_y2.zip" size="343937239" download_count="3453" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.8-fm/rom_y2.zip"/>
+        <asset id="800253406" name="rom_y2.zip" size="343937239" download_count="3454" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.8-fm/rom_y2.zip"/>
       </assets>
     </release>
     <release id="444843295" tag_name="3.2.4-fm" name="Original System Software 3.2.4 for Innioasis Y2" published_at="2026-11-13T23:34:58Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.2.4-fm" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark_url="">
@@ -156,7 +156,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
 </body>
       <assets>
         <asset id="561172655" name="rom_y2.zip" size="355558382" download_count="1180" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/rom_y2.zip"/>
-        <asset id="703033870" name="system.img" size="859826928" download_count="2480" content_type="application/x-apple-diskimage" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/system.img"/>
+        <asset id="703033870" name="system.img" size="859826928" download_count="2482" content_type="application/x-apple-diskimage" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/system.img"/>
         <asset id="627525519" name="updater.jpg" size="30612" download_count="5634" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/updater.jpg"/>
       </assets>
     </release>
@@ -318,7 +318,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
 </body>
       <assets>
         <asset id="327883399" name="rom.zip" size="259502414" download_count="11147" content_type="application/x-zip-compressed" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.0.2/rom.zip"/>
-        <asset id="627526996" name="updater.jpg" size="30612" download_count="934" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.0.2/updater.jpg"/>
+        <asset id="627526996" name="updater.jpg" size="30612" download_count="935" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.0.2/updater.jpg"/>
       </assets>
     </release>
     <release id="257931800" tag_name="2.8.2" name="System Software Update 2.8.2" published_at="2025-10-28T18:47:56Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/2.8.2" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/2.8.2/updater.jpg" icon_dark_url="">
@@ -383,7 +383,7 @@ Downloads, notes and guides: https://innioasis.app/firmware.html?model=Y1&amp;so
 </body>
       <assets>
         <asset id="313062124" name="rom.zip" size="234564048" download_count="4988" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/2.8.2/rom.zip"/>
-        <asset id="627527758" name="updater.jpg" size="30612" download_count="918" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/2.8.2/updater.jpg"/>
+        <asset id="627527758" name="updater.jpg" size="30612" download_count="919" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/2.8.2/updater.jpg"/>
       </assets>
     </release>
     <release id="252878260" tag_name="type-b-1.7.6" name="System Software Update 1.7.6 (for type B Y1)" published_at="2025-10-08T00:22:11Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/type-b-1.7.6" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/type-b-1.7.6/updater.jpg" icon_dark_url="">
@@ -455,7 +455,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
       <assets>
         <asset id="291002806" name="com.innioasis.y1_2.1.9.apk" size="50514056" download_count="56" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/ADB-2.1.9/com.innioasis.y1_2.1.9.apk"/>
         <asset id="300431681" name="rom.zip" size="241163025" download_count="1537" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/ADB-2.1.9/rom.zip"/>
-        <asset id="627524721" name="updater.jpg" size="30612" download_count="889" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/ADB-2.1.9/updater.jpg"/>
+        <asset id="627524721" name="updater.jpg" size="30612" download_count="890" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/ADB-2.1.9/updater.jpg"/>
       </assets>
     </release>
   </repository>
@@ -11659,7 +11659,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
       </assets>
     </release>
   </repository>
-  <repository name="nugget-audio/nugget-y1" downloads="3936" release_count="32" stars="13" icon="https://nugget-audio.github.io/y1/inupdater/icn.png" icon_dark="">
+  <repository name="nugget-audio/nugget-y1" downloads="3937" release_count="32" stars="13" icon="https://nugget-audio.github.io/y1/inupdater/icn.png" icon_dark="">
     <release id="491618025" tag_name="2.2.2" name="2.2.2" published_at="2026-12-21T17:57:27Z" prerelease="false" html_url="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.2.2" icon_url="https://nugget-audio.github.io/y1/inupdater/icn.png" icon_dark_url="">
       <body>_🇺🇸 EN_
 # [Welcome to Nugget/Rockbox (240p)!](https://nugget-audio.github.io/y1/) 
@@ -11695,7 +11695,7 @@ Ver 2.2.2
 - [Pear](https://github.com/Nugget-Audio/pear/releases/tag/1.0)
 - MeUI: 해당 릴리스에 포함되어 있습니다.</body>
       <assets>
-        <asset id="917154105" name="allsdcard.zip" size="231175732" download_count="32" content_type="application/x-zip-compressed" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/allsdcard.zip"/>
+        <asset id="917154105" name="allsdcard.zip" size="231175732" download_count="33" content_type="application/x-zip-compressed" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/allsdcard.zip"/>
         <asset id="917154521" name="boot_nugget.img" size="6119424" download_count="6" content_type="image/img" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/boot_nugget.img"/>
         <asset id="917154593" name="liby1-sdk.zip" size="833526" download_count="4" content_type="application/x-zip-compressed" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/liby1-sdk.zip"/>
         <asset id="917154638" name="logo.bin" size="98733" download_count="2" content_type="application/octet-stream" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/logo.bin"/>
@@ -49269,7 +49269,7 @@ Support for the full Innioasis and Timmkoo product line in Updater CE and Firmwa
       </assets>
     </release>
   </repository>
-  <repository name="y1-community/Innioasis-Updater" downloads="79268" release_count="75" stars="56" icon="" icon_dark="">
+  <repository name="y1-community/Innioasis-Updater" downloads="79269" release_count="75" stars="56" icon="" icon_dark="">
     <release id="436409733" tag_name="2.5.6.5" name="Innioasis Updater, 2.5.6.5 for Windows, Mac and Linux" published_at="2026-11-06T11:18:33Z" prerelease="false" html_url="https://github.com/y1-community/Innioasis-Updater/releases/tag/2.5.6.5" icon_url="" icon_dark_url="">
       <body>In this release changes include:
 
@@ -49286,7 +49286,7 @@ Support for the full Innioasis and Timmkoo product line in Updater CE and Firmwa
 
 *Where two firmwares are compatible with eachother, for example if coming from the original software to a newer version of the original software, or a mod of it like Better-Y or Koensayr</body>
       <assets>
-        <asset id="780387263" name="Innioasis.Updater.for.Mac.dmg" size="109258325" download_count="2139" content_type="application/x-diskcopy" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/Innioasis.Updater.for.Mac.dmg"/>
+        <asset id="780387263" name="Innioasis.Updater.for.Mac.dmg" size="109258325" download_count="2140" content_type="application/x-diskcopy" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/Innioasis.Updater.for.Mac.dmg"/>
         <asset id="780426157" name="installer.exe" size="98323238" download_count="5178" content_type="application/x-msdownload" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/installer.exe"/>
         <asset id="788023953" name="run_linux.sh" size="53935" download_count="34" content_type="application/x-sh" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/run_linux.sh"/>
         <asset id="788023952" name="run_linux.sh.sha256" size="79" download_count="4" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/run_linux.sh.sha256"/>
