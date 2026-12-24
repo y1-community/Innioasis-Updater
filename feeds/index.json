@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T05:47:06Z",
+  "generated_at": "2026-12-24T08:42:34Z",
   "manifest_url": "https://innioasis.app/slidia_manifest.xml",
   "firmware_list_url": "https://innioasis.app/firmware-list.html",
   "feeds": {
@@ -218,23 +218,29 @@
       "releases_atom": "https://innioasis.app/feeds/y1-community/q5-stock-rom-mirror/releases.atom",
       "repo_json": "https://innioasis.app/feeds/y1-community/q5-stock-rom-mirror/repo.json"
     },
+    "y1-community/rockbox-vpod": {
+      "repo": "y1-community/rockbox-vpod",
+      "releases_json": "https://innioasis.app/feeds/y1-community/rockbox-vpod/releases.json",
+      "releases_atom": "https://innioasis.app/feeds/y1-community/rockbox-vpod/releases.atom",
+      "repo_json": "https://innioasis.app/feeds/y1-community/rockbox-vpod/repo.json"
+    },
     "y1-community/repriseos-vpod": {
       "repo": "y1-community/repriseos-vpod",
       "releases_json": "https://innioasis.app/feeds/y1-community/repriseos-vpod/releases.json",
       "releases_atom": "https://innioasis.app/feeds/y1-community/repriseos-vpod/releases.atom",
       "repo_json": "https://innioasis.app/feeds/y1-community/repriseos-vpod/repo.json"
     },
+    "y1-community/repriseos-vpod-mirror": {
+      "repo": "y1-community/repriseos-vpod-mirror",
+      "releases_json": "https://innioasis.app/feeds/y1-community/repriseos-vpod-mirror/releases.json",
+      "releases_atom": "https://innioasis.app/feeds/y1-community/repriseos-vpod-mirror/releases.atom",
+      "repo_json": "https://innioasis.app/feeds/y1-community/repriseos-vpod-mirror/repo.json"
+    },
     "y1-community/y2linux-mirror": {
       "repo": "y1-community/y2linux-mirror",
       "releases_json": "https://innioasis.app/feeds/y1-community/y2linux-mirror/releases.json",
       "releases_atom": "https://innioasis.app/feeds/y1-community/y2linux-mirror/releases.atom",
       "repo_json": "https://innioasis.app/feeds/y1-community/y2linux-mirror/repo.json"
-    },
-    "y1-community/y2-rockbox-mirror": {
-      "repo": "y1-community/y2-rockbox-mirror",
-      "releases_json": "https://innioasis.app/feeds/y1-community/y2-rockbox-mirror/releases.json",
-      "releases_atom": "https://innioasis.app/feeds/y1-community/y2-rockbox-mirror/releases.atom",
-      "repo_json": "https://innioasis.app/feeds/y1-community/y2-rockbox-mirror/repo.json"
     },
     "y1-community/rondo-mirror": {
       "repo": "y1-community/rondo-mirror",
@@ -372,6 +378,10 @@
       "source_repo": "y1-community/q5-stock-rom",
       "updated_at": "2026-11-24T17:52:44Z"
     },
+    "y1-community/repriseos-vpod-mirror": {
+      "source_repo": "y1-community/repriseos-vpod",
+      "updated_at": "2026-12-24T08:42:34Z"
+    },
     "y1-community/rockbox-mirror": {
       "source_repo": "rockbox-y1/rockbox",
       "updated_at": "2026-12-15T12:56:50Z"
@@ -407,10 +417,6 @@
     "y1-community/y2-ata-rom-mirror": {
       "source_repo": "y1-community/y2-ata-rom",
       "updated_at": "2026-11-11T21:38:32Z"
-    },
-    "y1-community/y2-rockbox-mirror": {
-      "source_repo": "spycemagic/y2-rockbox",
-      "updated_at": "2026-11-24T21:42:23Z"
     },
     "y1-community/y2linux-mirror": {
       "source_repo": "schulzcode/y2linux",

@@ -1,0 +1,64 @@
+[
+  {
+    "id": 495582189,
+    "tag_name": "4.0",
+    "name": "Rockbox 4.0 Stable",
+    "body": "Rockbox 4.0\r\n\r\nThe latest iPod6G (240p) build running on Innioasis Y2.\r\n\r\nThe first time you set this up you'll be asked to assign MicroSD space to Rockbox in the iPod. Once you've done that you'll be taken into Rockbox where you can connect your USB to the PC and start loading songs and [iPod classic Rockbox themes](https://themes.rockbox.org/index.php?target=ipod6g)",
+    "draft": false,
+    "prerelease": false,
+    "created_at": "2026-12-23T14:25:55Z",
+    "published_at": "2026-12-24T03:41:02Z",
+    "html_url": "https://github.com/y1-community/rockbox-vpod/releases/tag/4.0",
+    "icon_url": "https://github.com/y1-community/rockbox-vpod/releases/download/4.0/updater.png",
+    "icon_dark_url": "",
+    "assets": [
+      {
+        "id": 933133700,
+        "name": "rom_y2.zip",
+        "browser_download_url": "https://github.com/y1-community/rockbox-vpod/releases/download/4.0/rom_y2.zip",
+        "size": 107039493,
+        "download_count": 2,
+        "content_type": "application/zip",
+        "created_at": "2026-12-24T07:52:31Z",
+        "updated_at": "2026-12-24T07:52:54Z",
+        "url": "https://api.github.com/repos/y1-community/rockbox-vpod/releases/assets/933133700"
+      },
+      {
+        "id": 933133705,
+        "name": "SHA256SUMS",
+        "browser_download_url": "https://github.com/y1-community/rockbox-vpod/releases/download/4.0/SHA256SUMS",
+        "size": 155,
+        "download_count": 0,
+        "content_type": "application/octet-stream",
+        "created_at": "2026-12-24T07:52:31Z",
+        "updated_at": "2026-12-24T07:52:31Z",
+        "url": "https://api.github.com/repos/y1-community/rockbox-vpod/releases/assets/933133705"
+      },
+      {
+        "id": 933133701,
+        "name": "updater.png",
+        "browser_download_url": "https://github.com/y1-community/rockbox-vpod/releases/download/4.0/updater.png",
+        "size": 5141,
+        "download_count": 1,
+        "content_type": "image/png",
+        "created_at": "2026-12-24T07:52:31Z",
+        "updated_at": "2026-12-24T07:52:31Z",
+        "url": "https://api.github.com/repos/y1-community/rockbox-vpod/releases/assets/933133701"
+      }
+    ],
+    "mirror_downloads": 0,
+    "downloads": 2,
+    "download_breakdown": {
+      "tag": "4.0",
+      "mirrors": "",
+      "firmware": [
+        {
+          "name": "rom_y2.zip",
+          "url": "https://github.com/y1-community/rockbox-vpod/releases/download/4.0/rom_y2.zip",
+          "downloads": 2
+        }
+      ],
+      "portable": []
+    }
+  }
+]

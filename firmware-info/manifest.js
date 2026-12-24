@@ -160,6 +160,13 @@ window.INNIOASIS_README_PAGES = {
       "repriseos-y2"
     ]
   },
+  "y1-community/rockbox-vpod": {
+    "name": "Rockbox (240p)",
+    "page": "firmware-info/y1-community-rockbox-vpod.html",
+    "slugs": [
+      "rockbox-240p-y2"
+    ]
+  },
   "y1-community/sr1-stock-rom": {
     "name": "Original Software",
     "page": "firmware-info/y1-community-sr1-stock-rom.html",

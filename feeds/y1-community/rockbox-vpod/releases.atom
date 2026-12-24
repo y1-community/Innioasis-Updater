@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:innioasis="https://innioasis.app/ns/feeds/1.0">
+  <id>https://innioasis.app/feeds/y1-community/rockbox-vpod/releases.atom</id>
+  <title>Release notes from y1-community/rockbox-vpod</title>
+  <link rel="alternate" type="text/html" href="https://innioasis.app/firmware.html"/>
+  <link rel="self" type="application/atom+xml" href="https://innioasis.app/feeds/y1-community/rockbox-vpod/releases.atom"/>
+  <updated>2026-12-24T03:41:02Z</updated>
+  <entry>
+    <id>tag:innioasis.app,2026:y1-community/rockbox-vpod/4.0</id>
+    <updated>2026-12-24T03:41:02Z</updated>
+    <published>2026-12-24T03:41:02Z</published>
+    <title>Rockbox 4.0 Stable</title>
+    <link rel="alternate" type="text/html" href="https://github.com/y1-community/rockbox-vpod/releases/tag/4.0"/>
+    <innioasis:tag_name>4.0</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>2</innioasis:downloads>
+    <innioasis:icon_url>https://github.com/y1-community/rockbox-vpod/releases/download/4.0/updater.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/y1-community/rockbox-vpod/releases/download/4.0/rom_y2.zip" title="rom_y2.zip" length="107039493" type="application/zip" innioasis:download_count="2" innioasis:asset_id="933133700"/>
+    <link rel="enclosure" href="https://github.com/y1-community/rockbox-vpod/releases/download/4.0/SHA256SUMS" title="SHA256SUMS" length="155" type="application/octet-stream" innioasis:download_count="0" innioasis:asset_id="933133705"/>
+    <link rel="enclosure" href="https://github.com/y1-community/rockbox-vpod/releases/download/4.0/updater.png" title="updater.png" length="5141" type="image/png" innioasis:download_count="1" innioasis:asset_id="933133701"/>
+    <content type="text">Rockbox 4.0
+
+The latest iPod6G (240p) build running on Innioasis Y2.
+
+The first time you set this up you&#x27;ll be asked to assign MicroSD space to Rockbox in the iPod. Once you&#x27;ve done that you&#x27;ll be taken into Rockbox where you can connect your USB to the PC and start loading songs and [iPod classic Rockbox themes](https://themes.rockbox.org/index.php?target=ipod6g)</content>
+  </entry>
+</feed>

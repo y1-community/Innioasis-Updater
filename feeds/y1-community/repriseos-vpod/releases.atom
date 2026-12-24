@@ -9,36 +9,49 @@
     <id>tag:innioasis.app,2026:y1-community/repriseos-vpod/0.5.5</id>
     <updated>2026-12-24T03:40:45Z</updated>
     <published>2026-12-24T03:40:45Z</published>
-    <title>Preview development build: RepriseOS 0.5.5 for Innioasis Y2</title>
+    <title>RepriseOS 0.5.5 for Innioasis Y2</title>
     <link rel="alternate" type="text/html" href="https://github.com/y1-community/repriseos-vpod/releases/tag/0.5.5"/>
     <innioasis:tag_name>0.5.5</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>2</innioasis:downloads>
+    <innioasis:downloads>1</innioasis:downloads>
     <innioasis:icon_url>https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/updater.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/rom_y2.zip" title="rom_y2.zip" length="169467289" type="application/zip" innioasis:download_count="2" innioasis:asset_id="932134966"/>
-    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/SHA256SUMS" title="SHA256SUMS" length="77" type="application/octet-stream" innioasis:download_count="1" innioasis:asset_id="932134962"/>
-    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/updater.png" title="updater.png" length="10716" type="image/png" innioasis:download_count="0" innioasis:asset_id="932134963"/>
-    <content type="text">Preview development build. Not a finished release.
+    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/rom_y2.zip" title="rom_y2.zip" length="169469242" type="application/zip" innioasis:download_count="1" innioasis:asset_id="933132390"/>
+    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/SHA256SUMS" title="SHA256SUMS" length="155" type="application/octet-stream" innioasis:download_count="0" innioasis:asset_id="933132391"/>
+    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/updater.png" title="updater.png" length="5141" type="image/png" innioasis:download_count="2" innioasis:asset_id="933132392"/>
+    <content type="text"># RepriseOS for Innioasis Y2 (vPod Preview)
 
-RepriseOS 0.5.5 on the Innioasis Y2 with Iridium and vPod. One firmware in this repository.
+This preview brings **RepriseOS** to the Innioasis Y2 via **vPod**, our iPod classic emulator on Iridium.
 
-Install:
-1. In Innioasis Updater CE, choose RepriseOS 0.5.5 for Y2 and click Install. These Updater CE entries are coming soon.
-2. Or download rom_y2.zip from this release and use it with Innioasis Updater, SP Flash Tool (Download Only), or mtkclient.
-3. Back up your card and music first. Flashing erases the player. A new microSD card is set up as FAT32.
+Created by `@lgreitis` and contributors, RepriseOS is Apple&#x27;s original iPod classic 2.0.5 firmware, patched and extended with native add-ons. vPod runs it untouched on the Y2, alongside a small set of our own extensions for the Y2&#x27;s wireless hardware.
 
-What changed in this build (24 December 2026):
-- Restored the video decoder helper at /data/podium/bin/podium-video in every first-install image. The iPod Videos menu now decodes movies to proper frames instead of green corrupted pixels. The helper reports the film&#x27;s audio rate: 48 kHz movie sound plays through the guest and the output returns to 44.1 kHz for music. The builder now refuses to make a guest image without the helper.
-- Onboarding, erase and reset default to FAT32. The Developer erase row is now simply Erase. HFS+ stays experimental as Erase as HFS+ under Settings &gt; Developer.
-- Normal setup boots the prepared guest. If starting the guest fails, the ready page reads &quot;Your iPod is ready&quot; then &quot;Click start to begin, then connect to your computer to add music, videos, photos, games (or whatever you like)&quot;, with a Start button.
-- Our own RepriseOS extensions are published in repriseOS-extensions/packages/ in ryan-specter/y2linux-vpod and embedded in every image at /data/podium/own-extensions/. The player merges this catalog over the official RepriseOS catalog, so own ids win and offline use still works.
-- Own extensions can carry Linux files in a linux tar.gz payload. YouTube Music does this. The files stage with the extension, apply with backups, restore after a rootfs update, and restore on removal.
-- Added Update Extensions to RepriseOS Get More..., Iridium Get More and Quick Menu Get More. It updates all installed RepriseOS/Iridium/vPod extensions and our Rockbox add-ons. Rockbox add-ons go into every .rockbox and .rockbox-* profile, so they work on any Rockbox fork.
-- Official RepriseOS extensions, homebrew apps and games come from the same catalogs as the RepriseOS Installer desktop app. Click-wheel game zips come from ryan-specter/y2linux-vpod with the y1-community mirror as fallback.
-- All six first-install flavours carry the same host tools, runner, extensions, own packages/Linux payloads, Rockbox add-ons and HFS+ fixes. Only the curated firmware differs.
-- Extras (extension-manager) is version 0.5.0 and shows Update Extensions as its fifth category row. The bridge job for it is op 40.
+## iPod classic fundamentals
+* **Real iPod firmware:** Stock menus, Cover Flow, On-The-Go playlists, and Click Wheel navigation.
+* **Standard syncing:** Works with iTunes, Finder, and third-party tools like iOpenPod.
+* **Click Wheel games:** Plays original iPod Click Wheel games alongside community ports (Doom, 2048, Bounce, Gravity Defied, and more).
 
-Checks: the zip was rebuilt on the Mac from the working tree after the previous build was found to lack the movie helper. Every image was checked for the helper at /usr/share/podium/seed/podium/bin/podium-video with SHA-256 10158cac6ba9543185334fde9b6f8684e95fac179676a0f58dfd059676d66089. The helper decoded a 640x360 H.264 movie with 48 kHz AAC using the rootfs libraries, produced 320x240 RGB565 frames and wrote audio_rate=48000. Own extension catalog and packages, Linux payload, Rockbox add-ons, updated Extras, updated tools and HFS+ helpers are inside. The Y2 was not flashed and on-device behaviour is not verified. SHA-256 is in SHA256SUMS.
-</content>
+## What RepriseOS adds (core &amp; extensions)
+* **Drag-and-drop music:** Use **Folder Sync** to copy tracks, TV shows, and playlists straight onto the player without iTunes.
+* **Extra audio formats:** Native playback for **FLAC, Opus, Vorbis, WavPack, and Hi-Res WAV/AIFF** alongside Apple&#x27;s built-in codecs.
+* **Queueing &amp; library tools:** **Play Next / Play Last / Up Next** queueing, **Album Artist** browsing, **Cover Grid**, custom library sorting, **File Info**, and raised library size limits.
+* **Podcasts, audiobooks &amp; stats:** Fast seeking in long AAC/ALAC files, chapter menus, a fix for files over 13.5 hours, partial-play indicators, Now Playing sleep timer, **Last.fm / ListenBrainz** scrobbling, and a yearly **Music Recap**.
+* **EQ &amp; audio effects:** Distortion-free stock EQ presets, a **five-band Custom EQ**, **Crossfeed**, **Bass Enhancement**, **Compressor**, **Fatigue Reduction**, **Surround**, balance/channel controls, and **EU volume limit** removal.
+* **Appearance &amp; system:** Instant **Dark Mode**, custom themes and accent colours, **Night Shift**, a **Lock Screen** clock, battery percentage, custom clicker routing, extra languages, and **Homebrew** apps/games under Extras.
+
+## Built for the Innioasis Y2
+* **Wi-Fi &amp; Bluetooth controls:** Manage the Y2&#x27;s wireless connections and pair headphones directly from Settings.
+* **Get More (over Wi-Fi):** Browse and install Click Wheel games, homebrew apps, and RepriseOS extensions right on the player.
+* **YouTube Music (experimental):** Search tracks with the click wheel and download them to the player for offline playback.
+
+## Preview status &amp; known issues
+This is an early preview for testing. Back up your music and microSD card before flashing (a fresh card is formatted on first boot; an existing vPod card is left alone).
+
+* **Working:** Booting RepriseOS in vPod, stock playback and syncing, Click Wheel and homebrew games, RepriseOS extensions, and the Y2 Wi-Fi, Bluetooth, Get More, and YouTube Music extensions.
+* **Not available yet:** Voice recording and FM radio (missing on both Y2 and real iPod classic hardware).
+* **Known rough edges:** Stacking software codecs (like FLAC) with multiple audio effects can cause stutter, and huge libraries with many extensions can run short on RAM (turning off Menu Covers in `Settings › Appearance` helps). Wireless pairing, sleep behaviour, and general emulator stability are still being refined.
+* **Crash recovery:** If an extension crashes, RepriseOS logs it to `/Reprise/Crashes/` and skips it on the next boot. Attach that log when opening an issue.
+
+---
+
+**Links:** [RepriseOS](https://repriseos.com) (`@lgreitis` &amp; contributors) · [Iridium &amp; vPod site](https://ryan-specter.github.io/y2linux-vpod/repriseos)</content>
   </entry>
 </feed>
