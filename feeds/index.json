@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T08:42:34Z",
+  "generated_at": "2026-12-24T11:44:50Z",
   "manifest_url": "https://innioasis.app/slidia_manifest.xml",
   "firmware_list_url": "https://innioasis.app/firmware-list.html",
   "feeds": {
@@ -224,6 +224,12 @@
       "releases_atom": "https://innioasis.app/feeds/y1-community/rockbox-vpod/releases.atom",
       "repo_json": "https://innioasis.app/feeds/y1-community/rockbox-vpod/repo.json"
     },
+    "y1-community/rockbox-vpod-mirror": {
+      "repo": "y1-community/rockbox-vpod-mirror",
+      "releases_json": "https://innioasis.app/feeds/y1-community/rockbox-vpod-mirror/releases.json",
+      "releases_atom": "https://innioasis.app/feeds/y1-community/rockbox-vpod-mirror/releases.atom",
+      "repo_json": "https://innioasis.app/feeds/y1-community/rockbox-vpod-mirror/repo.json"
+    },
     "y1-community/repriseos-vpod": {
       "repo": "y1-community/repriseos-vpod",
       "releases_json": "https://innioasis.app/feeds/y1-community/repriseos-vpod/releases.json",
@@ -380,11 +386,15 @@
     },
     "y1-community/repriseos-vpod-mirror": {
       "source_repo": "y1-community/repriseos-vpod",
-      "updated_at": "2026-12-24T08:42:34Z"
+      "updated_at": "2026-12-24T09:44:29Z"
     },
     "y1-community/rockbox-mirror": {
       "source_repo": "rockbox-y1/rockbox",
       "updated_at": "2026-12-15T12:56:50Z"
+    },
+    "y1-community/rockbox-vpod-mirror": {
+      "source_repo": "y1-community/rockbox-vpod",
+      "updated_at": "2026-12-24T09:41:07Z"
     },
     "y1-community/rondo-mirror": {
       "source_repo": "jarvissax/rondo",

@@ -4,5 +4,87 @@
   <title>Release notes from y1-community/repriseos-vpod-mirror</title>
   <link rel="alternate" type="text/html" href="https://innioasis.app/firmware.html"/>
   <link rel="self" type="application/atom+xml" href="https://innioasis.app/feeds/y1-community/repriseos-vpod-mirror/releases.atom"/>
-  <updated>2026-12-24T08:42:34Z</updated>
+  <updated>2026-12-24T09:43:53Z</updated>
+  <entry>
+    <id>tag:innioasis.app,2026:y1-community/repriseos-vpod-mirror/0.5.5</id>
+    <updated>2026-12-24T09:43:53Z</updated>
+    <published>2026-12-24T09:43:53Z</published>
+    <title>Portable Flashing Package: RepriseOS 0.5.5 for Innioasis Y2</title>
+    <link rel="alternate" type="text/html" href="https://github.com/y1-community/repriseos-vpod-mirror/releases/tag/0.5.5"/>
+    <innioasis:tag_name>0.5.5</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>7</innioasis:downloads>
+    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-linux-arm64.zip" title="rom_y2-linux-arm64.zip" length="295571158" type="application/zip" innioasis:download_count="1" innioasis:asset_id="933634800"/>
+    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-linux-legacy.zip" title="rom_y2-linux-legacy.zip" length="242238117" type="application/zip" innioasis:download_count="1" innioasis:asset_id="933634797"/>
+    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-linux.zip" title="rom_y2-linux.zip" length="470668088" type="application/zip" innioasis:download_count="1" innioasis:asset_id="933634794"/>
+    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-macos.zip" title="rom_y2-macos.zip" length="278240744" type="application/zip" innioasis:download_count="1" innioasis:asset_id="933635691"/>
+    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-windows-legacy.zip" title="rom_y2-windows-legacy.zip" length="243823786" type="application/zip" innioasis:download_count="1" innioasis:asset_id="933634796"/>
+    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-windows.zip" title="rom_y2-windows.zip" length="358730802" type="application/zip" innioasis:download_count="1" innioasis:asset_id="933634798"/>
+    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2.zip" title="rom_y2.zip" length="169047105" type="application/zip" innioasis:download_count="1" innioasis:asset_id="933635790"/>
+    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/SHA256SUMS" title="SHA256SUMS" length="77" type="application/octet-stream" innioasis:download_count="1" innioasis:asset_id="933636288"/>
+    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/stats.txt" title="stats.txt" length="2359" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="933636371"/>
+    <content type="text">&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/guide.html?repo=y1-community%2Frepriseos-vpod&amp;amp;tag=0.5.5#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/repriseos-vpod-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+### Downloads
+
+**Y2 · Stock**
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=y1-community%2Frepriseos-vpod&amp;amp;tag=0.5.5&amp;amp;asset=rom_y2.zip&amp;amp;platform=windows&amp;amp;mirror=y1-community%2Frepriseos-vpod-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/repriseos-vpod-mirror/main/.mirror-assets/release-button-windows.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Windows for Y2 · Stock - x86-64 · portable package&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=y1-community%2Frepriseos-vpod&amp;amp;tag=0.5.5&amp;amp;asset=rom_y2.zip&amp;amp;platform=windows-legacy&amp;amp;mirror=y1-community%2Frepriseos-vpod-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/repriseos-vpod-mirror/main/.mirror-assets/release-button-windows-legacy.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Windows 7 for Y2 · Stock - XP/7/8.1 · SP Flash Tool guide&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=y1-community%2Frepriseos-vpod&amp;amp;tag=0.5.5&amp;amp;asset=rom_y2.zip&amp;amp;platform=linux&amp;amp;mirror=y1-community%2Frepriseos-vpod-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/repriseos-vpod-mirror/main/.mirror-assets/release-button-linux.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Linux for Y2 · Stock - x86-64 · portable package&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=y1-community%2Frepriseos-vpod&amp;amp;tag=0.5.5&amp;amp;asset=rom_y2.zip&amp;amp;platform=linux-arm64&amp;amp;mirror=y1-community%2Frepriseos-vpod-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/repriseos-vpod-mirror/main/.mirror-assets/release-button-linux-arm64.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Linux arm64 for Y2 · Stock - portable package&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=y1-community%2Frepriseos-vpod&amp;amp;tag=0.5.5&amp;amp;asset=rom_y2.zip&amp;amp;platform=linux-legacy&amp;amp;mirror=y1-community%2Frepriseos-vpod-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/repriseos-vpod-mirror/main/.mirror-assets/release-button-linux-legacy.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for 32-bit Linux for Y2 · Stock - pre-AppImage · SP Flash Tool&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=y1-community%2Frepriseos-vpod&amp;amp;tag=0.5.5&amp;amp;asset=rom_y2.zip&amp;amp;platform=macos&amp;amp;mirror=y1-community%2Frepriseos-vpod-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/repriseos-vpod-mirror/main/.mirror-assets/release-button-macos.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for macOS 12+ for Y2 · Stock - Intel + Apple silicon&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+---
+
+# RepriseOS for Innioasis Y2 (vPod Preview)
+
+This preview brings **RepriseOS** to the Innioasis Y2 via **vPod**, our iPod classic emulator on Iridium.
+
+Created by `@lgreitis` and contributors, RepriseOS is Apple&#x27;s original iPod classic 2.0.5 firmware, patched and extended with native add-ons. vPod runs it untouched on the Y2, alongside a small set of our own extensions for the Y2&#x27;s wireless hardware.
+
+## iPod classic fundamentals
+* **Real iPod firmware:** Stock menus, Cover Flow, On-The-Go playlists, and Click Wheel navigation.
+* **Standard syncing:** Works with iTunes, Finder, and third-party tools like iOpenPod.
+* **Click Wheel games:** Plays original iPod Click Wheel games alongside community ports (Doom, 2048, Bounce, Gravity Defied, and more).
+
+## What RepriseOS adds (core &amp; extensions)
+* **Drag-and-drop music:** Use **Folder Sync** to copy tracks, TV shows, and playlists straight onto the player without iTunes.
+* **Extra audio formats:** Native playback for **FLAC, Opus, Vorbis, WavPack, and Hi-Res WAV/AIFF** alongside Apple&#x27;s built-in codecs.
+* **Queueing &amp; library tools:** **Play Next / Play Last / Up Next** queueing, **Album Artist** browsing, **Cover Grid**, custom library sorting, **File Info**, and raised library size limits.
+* **Podcasts, audiobooks &amp; stats:** Fast seeking in long AAC/ALAC files, chapter menus, a fix for files over 13.5 hours, partial-play indicators, Now Playing sleep timer, **Last.fm / ListenBrainz** scrobbling, and a yearly **Music Recap**.
+* **EQ &amp; audio effects:** Distortion-free stock EQ presets, a **five-band Custom EQ**, **Crossfeed**, **Bass Enhancement**, **Compressor**, **Fatigue Reduction**, **Surround**, balance/channel controls, and **EU volume limit** removal.
+* **Appearance &amp; system:** Instant **Dark Mode**, custom themes and accent colours, **Night Shift**, a **Lock Screen** clock, battery percentage, custom clicker routing, extra languages, and **Homebrew** apps/games under Extras.
+
+## Built for the Innioasis Y2
+* **Wi-Fi &amp; Bluetooth controls:** Manage the Y2&#x27;s wireless connections and pair headphones directly from Settings.
+* **Get More (over Wi-Fi):** Browse and install Click Wheel games, homebrew apps, and RepriseOS extensions right on the player.
+* **YouTube Music (experimental):** Search tracks with the click wheel and download them to the player for offline playback.
+
+## Preview status &amp; known issues
+This is an early preview for testing. Back up your music and microSD card before flashing (a fresh card is formatted on first boot; an existing vPod card is left alone).
+
+* **Working:** Booting RepriseOS in vPod, stock playback and syncing, Click Wheel and homebrew games, RepriseOS extensions, and the Y2 Wi-Fi, Bluetooth, Get More, and YouTube Music extensions.
+* **Not available yet:** Voice recording and FM radio (missing on both Y2 and real iPod classic hardware).
+* **Known rough edges:** Stacking software codecs (like FLAC) with multiple audio effects can cause stutter, and huge libraries with many extensions can run short on RAM (turning off Menu Covers in `Settings › Appearance` helps). Wireless pairing, sleep behaviour, and general emulator stability are still being refined.
+* **Crash recovery:** If an extension crashes, RepriseOS logs it to `/Reprise/Crashes/` and skips it on the next boot. Attach that log when opening an issue.
+
+---
+
+**Links:** [RepriseOS](https://repriseos.com) (`@lgreitis` &amp; contributors) · [Iridium &amp; vPod site](https://ryan-specter.github.io/y2linux-vpod/repriseos)
+
+&lt;!-- portable-mirror:{&quot;assets&quot;:[{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-windows.zip&quot;,&quot;platform&quot;:&quot;windows&quot;,&quot;sha256&quot;:&quot;8c94d235e8e0b0d1c2aea7f8e0d1c0220763d52230d6183182b94b5606ab4c51&quot;,&quot;size&quot;:358730802,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-windows-legacy.zip&quot;,&quot;platform&quot;:&quot;windows-legacy&quot;,&quot;sha256&quot;:&quot;6abe430ef82c51f20c8574f0abc75133f013d91bff08d49aef65113fca7bc9ab&quot;,&quot;size&quot;:243823786,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-linux.zip&quot;,&quot;platform&quot;:&quot;linux&quot;,&quot;sha256&quot;:&quot;3966d7295a0b116b87e0dd23b0b8cdf36c538aa9bb896ad7adfbcfa6895c82cc&quot;,&quot;size&quot;:470668088,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-linux-arm64.zip&quot;,&quot;platform&quot;:&quot;linux-arm64&quot;,&quot;sha256&quot;:&quot;06a0990e789892e9451fea7fe71b3b20ad581bfe763e1342d9d088f1fbed5e43&quot;,&quot;size&quot;:295571158,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-linux-legacy.zip&quot;,&quot;platform&quot;:&quot;linux-legacy&quot;,&quot;sha256&quot;:&quot;6b512afb6d8d7779f8210424fdd81fd9549f4137428f912a2071f13c556a96fd&quot;,&quot;size&quot;:242238117,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-macos.zip&quot;,&quot;platform&quot;:&quot;macos&quot;,&quot;sha256&quot;:&quot;0a130fc2b96ef850a1e73271ed01b0fd253a414736a6b0b1ff13ef65601d2745&quot;,&quot;size&quot;:278240744,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;}],&quot;built_at&quot;:&quot;2026-12-24T09:43:52Z&quot;,&quot;button_assets&quot;:[{&quot;name&quot;:&quot;release-button-updater.svg&quot;,&quot;size&quot;:1540},{&quot;name&quot;:&quot;release-button-windows.svg&quot;,&quot;size&quot;:1522},{&quot;name&quot;:&quot;release-button-windows-legacy.svg&quot;,&quot;size&quot;:1536},{&quot;name&quot;:&quot;release-button-linux.svg&quot;,&quot;size&quot;:1518},{&quot;name&quot;:&quot;release-button-linux-arm64.svg&quot;,&quot;size&quot;:1510},{&quot;name&quot;:&quot;release-button-linux-legacy.svg&quot;,&quot;size&quot;:1538},{&quot;name&quot;:&quot;release-button-macos.svg&quot;,&quot;size&quot;:1516}],&quot;failures&quot;:[],&quot;fingerprint&quot;:&quot;e0e97cbed901b03e2d01ed7118ea452c4fed1b8e0085f2d5c5668ecc57889fce&quot;,&quot;original_asset_sizes&quot;:{&quot;SHA256SUMS&quot;:77,&quot;rom_y2.zip&quot;:169047105},&quot;original_assets&quot;:[&quot;rom_y2.zip&quot;,&quot;SHA256SUMS&quot;],&quot;platforms&quot;:{&quot;linux&quot;:&quot;8b654e1c44ea3b546e1eb78d81ec23c70c6e96f0885edea6ea95f98e96d569c5&quot;,&quot;linux-arm64&quot;:&quot;8235b2dc0cab0c94927c0041521e01f9293b6a6463d3b990e82f3308f1edd8da&quot;,&quot;linux-legacy&quot;:&quot;75d40c51a29e248754ec568fbb4b5b7919ab72d54b505042e13d813185deab3d&quot;,&quot;macos&quot;:&quot;b0eb812d3ab6c81a0454ecff8def2a1655671fe15a9ea3568fc637df5cb58b75&quot;,&quot;windows&quot;:&quot;cf8005093f870160231ae018662dc7d6f458fa044271a913f27bac4056278e8b&quot;,&quot;windows-legacy&quot;:&quot;067ad2edae550709d674b41dc9b129fcf3f7808b0fc182d9ad1849077121bf04&quot;},&quot;skipped&quot;:[],&quot;source_fingerprint&quot;:&quot;ad2767a2c18ee21a2c2b194d7f1f3c34a3bb57addb202e929fd8b7d84975b20a&quot;,&quot;stats&quot;:{&quot;baseline&quot;:{},&quot;generated_at&quot;:&quot;2026-12-24T09:43:52Z&quot;,&quot;retired&quot;:{}},&quot;updater&quot;:{&quot;linux&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable.zip&quot;,&quot;size&quot;:304397377,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-arm64&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable-arm64.zip&quot;,&quot;size&quot;:128413832,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-legacy&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;flash_tool_linux.zip&quot;,&quot;size&quot;:73234593,&quot;tag&quot;:&quot;flash_tool&quot;},&quot;macos&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;Innioasis.Updater.for.Mac.dmg&quot;,&quot;size&quot;:109258325,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Windows-Portable.zip&quot;,&quot;size&quot;:189956744,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows-legacy&quot;:{&quot;driver&quot;:{&quot;digest&quot;:&quot;sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98&quot;,&quot;id&quot;:735816514,&quot;name&quot;:&quot;1.Install.Driver.First.and.Reboot.PC.exe&quot;,&quot;repo&quot;:&quot;y1-community/innioasis-updater&quot;,&quot;size&quot;:9534578,&quot;tag&quot;:&quot;flash_tool&quot;,&quot;updated_at&quot;:&quot;2026-11-11T14:32:21Z&quot;,&quot;url&quot;:&quot;https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe&quot;},&quot;name&quot;:&quot;flash_tool_windows.zip&quot;,&quot;size&quot;:65386356,&quot;tag&quot;:&quot;flash_tool&quot;}},&quot;v&quot;:17} --&gt;
+</content>
+  </entry>
 </feed>
