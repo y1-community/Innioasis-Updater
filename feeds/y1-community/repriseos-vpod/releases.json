@@ -1,0 +1,64 @@
+[
+  {
+    "id": 495581872,
+    "tag_name": "0.5.5",
+    "name": "Preview development build: RepriseOS 0.5.5 for Innioasis Y2",
+    "body": "Preview development build. Not a finished release.\n\nRepriseOS 0.5.5 on the Innioasis Y2 with Iridium and vPod. One firmware in this repository.\n\nInstall:\n1. In Innioasis Updater CE, choose RepriseOS 0.5.5 for Y2 and click Install. These Updater CE entries are coming soon.\n2. Or download rom_y2.zip from this release and use it with Innioasis Updater, SP Flash Tool (Download Only), or mtkclient.\n3. Back up your card and music first. Flashing erases the player. A new microSD card is set up as FAT32.\n\nWhat changed in this build (24 December 2026):\n- Restored the video decoder helper at /data/podium/bin/podium-video in every first-install image. The iPod Videos menu now decodes movies to proper frames instead of green corrupted pixels. The helper reports the film's audio rate: 48 kHz movie sound plays through the guest and the output returns to 44.1 kHz for music. The builder now refuses to make a guest image without the helper.\n- Onboarding, erase and reset default to FAT32. The Developer erase row is now simply Erase. HFS+ stays experimental as Erase as HFS+ under Settings > Developer.\n- Normal setup boots the prepared guest. If starting the guest fails, the ready page reads \"Your iPod is ready\" then \"Click start to begin, then connect to your computer to add music, videos, photos, games (or whatever you like)\", with a Start button.\n- Our own RepriseOS extensions are published in repriseOS-extensions/packages/ in ryan-specter/y2linux-vpod and embedded in every image at /data/podium/own-extensions/. The player merges this catalog over the official RepriseOS catalog, so own ids win and offline use still works.\n- Own extensions can carry Linux files in a linux tar.gz payload. YouTube Music does this. The files stage with the extension, apply with backups, restore after a rootfs update, and restore on removal.\n- Added Update Extensions to RepriseOS Get More..., Iridium Get More and Quick Menu Get More. It updates all installed RepriseOS/Iridium/vPod extensions and our Rockbox add-ons. Rockbox add-ons go into every .rockbox and .rockbox-* profile, so they work on any Rockbox fork.\n- Official RepriseOS extensions, homebrew apps and games come from the same catalogs as the RepriseOS Installer desktop app. Click-wheel game zips come from ryan-specter/y2linux-vpod with the y1-community mirror as fallback.\n- All six first-install flavours carry the same host tools, runner, extensions, own packages/Linux payloads, Rockbox add-ons and HFS+ fixes. Only the curated firmware differs.\n- Extras (extension-manager) is version 0.5.0 and shows Update Extensions as its fifth category row. The bridge job for it is op 40.\n\nChecks: the zip was rebuilt on the Mac from the working tree after the previous build was found to lack the movie helper. Every image was checked for the helper at /usr/share/podium/seed/podium/bin/podium-video with SHA-256 10158cac6ba9543185334fde9b6f8684e95fac179676a0f58dfd059676d66089. The helper decoded a 640x360 H.264 movie with 48 kHz AAC using the rootfs libraries, produced 320x240 RGB565 frames and wrote audio_rate=48000. Own extension catalog and packages, Linux payload, Rockbox add-ons, updated Extras, updated tools and HFS+ helpers are inside. The Y2 was not flashed and on-device behaviour is not verified. SHA-256 is in SHA256SUMS.\n",
+    "draft": false,
+    "prerelease": false,
+    "created_at": "2026-12-23T14:25:41Z",
+    "published_at": "2026-12-24T03:40:45Z",
+    "html_url": "https://github.com/y1-community/repriseos-vpod/releases/tag/0.5.5",
+    "icon_url": "https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/updater.png",
+    "icon_dark_url": "",
+    "assets": [
+      {
+        "id": 932134966,
+        "name": "rom_y2.zip",
+        "browser_download_url": "https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/rom_y2.zip",
+        "size": 169467289,
+        "download_count": 2,
+        "content_type": "application/zip",
+        "created_at": "2026-12-24T03:40:25Z",
+        "updated_at": "2026-12-24T03:40:44Z",
+        "url": "https://api.github.com/repos/y1-community/repriseos-vpod/releases/assets/932134966"
+      },
+      {
+        "id": 932134962,
+        "name": "SHA256SUMS",
+        "browser_download_url": "https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/SHA256SUMS",
+        "size": 77,
+        "download_count": 1,
+        "content_type": "application/octet-stream",
+        "created_at": "2026-12-24T03:40:25Z",
+        "updated_at": "2026-12-24T03:40:25Z",
+        "url": "https://api.github.com/repos/y1-community/repriseos-vpod/releases/assets/932134962"
+      },
+      {
+        "id": 932134963,
+        "name": "updater.png",
+        "browser_download_url": "https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/updater.png",
+        "size": 10716,
+        "download_count": 0,
+        "content_type": "image/png",
+        "created_at": "2026-12-24T03:40:25Z",
+        "updated_at": "2026-12-24T03:40:25Z",
+        "url": "https://api.github.com/repos/y1-community/repriseos-vpod/releases/assets/932134963"
+      }
+    ],
+    "mirror_downloads": 0,
+    "downloads": 2,
+    "download_breakdown": {
+      "tag": "0.5.5",
+      "mirrors": "",
+      "firmware": [
+        {
+          "name": "rom_y2.zip",
+          "url": "https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/rom_y2.zip",
+          "downloads": 2
+        }
+      ],
+      "portable": []
+    }
+  }
+]

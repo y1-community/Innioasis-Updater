@@ -75,13 +75,6 @@ window.INNIOASIS_README_PAGES = {
       "koensayr-y1"
     ]
   },
-  "ryan-specter/y2linux-vpod": {
-    "name": "RepriseOS (for devs)",
-    "page": "firmware-info/ryan-specter-y2linux-vpod.html",
-    "slugs": [
-      "repriseos-for-devs-y2"
-    ]
-  },
   "schulzcode/y2linux": {
     "name": "Reborn (Y2Linux)",
     "page": "firmware-info/schulzcode-y2linux.html",
@@ -158,6 +151,13 @@ window.INNIOASIS_README_PAGES = {
     "page": "firmware-info/y1-community-r1-stock-rom.html",
     "slugs": [
       "original-r1"
+    ]
+  },
+  "y1-community/repriseos-vpod": {
+    "name": "RepriseOS",
+    "page": "firmware-info/y1-community-repriseos-vpod.html",
+    "slugs": [
+      "repriseos-y2"
     ]
   },
   "y1-community/sr1-stock-rom": {
