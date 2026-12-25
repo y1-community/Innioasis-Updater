@@ -57,10 +57,21 @@
 <h1 id="installing-sonora-pocket-on-an-innioasis-y2">Installing Sonora Pocket on an Innioasis Y2</h1>
 <p>Installing Sonora Pocket will erase your device entirely and will dedicate it to the purpose of controlling your Sonos system.  It will cease to be a local music player until you restore its factory firmware (or any of several alternate firmwares).</p>
 <p>You don&#x27;t need an SD card to install or use Sonora Pocket.  Sonora doesn&#x27;t use external storage, so there&#x27;s no benefit to having one in the device.  One less thing to buy!</p>
-<p>Note: The Y2 doesn&#x27;t support 5 GHz or WPA3.</p>
 <p>Installation requires only a USB data cable.  Proceed at your own risk.</p>
+<h2 id="1-download-two-things">1. Download two things</h2>
+<ul><li>Updater CE<ul><li><a href="https://innioasis.app/guide.html">https://innioasis.app/guide.html</a></li><li>This app for Linux, macOS, and Windows will download and install Sonora Pocket to your device.</li></ul></li><li>Innioasis&#x27; factory Y2 firmware: <code>y2_v3.2.0_FM-20260813</code><ul><li><a href="https://www.innioasis.com/pages/support-details?type=y-2" target="_blank" rel="noopener noreferrer">https://www.innioasis.com/pages/support-details?type=y-2</a></li><li>This holds the Wi-Fi and Bluetooth firmware, which Sonora Pocket can&#x27;t include.</li></ul></li></ul>
+<h2 id="2-put-sonora-pocket-on-the-player">2. Put Sonora Pocket on the player</h2>
+<p>Installing erases everything on the player, music included. Copy anything you want to keep to your computer first.</p>
+<ol><li>Launch Updater CE.</li><li>Select &quot;Innioasis&quot;, &quot;Y2&quot;, and &quot;Sonora Pocket&quot; from the dropdowns.  Select the latest available version.</li><li>Click Install.  The app will download Sonora Pocket and walk you through the installation process, step by step.</li><li>Unplug the Y2 from your computer.</li></ol>
+<h2 id="3-enable-wi-fi">3. Enable Wi-Fi</h2>
+<ol><li>With the Y2 powered on, plug the player into the computer again. It&#x27;ll show up as a drive.<ul><li>If you&#x27;re on macOS, you&#x27;ll need to install and run <a href="https://github.com/ganeshrvel/openmtp/releases" target="_blank" rel="noopener noreferrer">OpenMTP</a> to see (and interact with) that drive.</li></ul></li><li>Copy <code>system.img</code> from the <strong>Innioasis firmware folder</strong> into the player&#x27;s <code>Firmware</code> folder.</li><li>Wait a few seconds. Eventually the file will disappear (and the Firmware folder along with it,) and Sonora Pocket on your Y2 will become fully functional.</li></ol>
+<p>You&#x27;re done!</p>
+<h2 id="congratulations">Congratulations!</h2>
+<p>The installation process is now complete and you can begin using Sonora Pocket immediately.</p>
 <details>
-<summary><b>Windows & Linux</b></summary>
+<summary><b>Windows & Linux Manual Installation</b></summary>
+<br>
+<p><strong>NOTE:</strong> You shouldn&#x27;t ever have to do this.  Installation via Updater CE (above) is the preferred installation method.</p>
 <h2 id="1-download-three-things">1. Download three things</h2>
 <ul><li>The latest version of Sonora Pocket: <code>sonora-pocket-y2-VERSION.zip</code>, for example <code>sonora-pocket-y2-0.0.4.zip</code><ul><li><a href="https://innioasis.app/firmware.html?model=Y2&amp;software=sonora-pocket-y2">Bretteroo/SonoraPocket</a></li><li>The release also has a file named <code>sonora-pocket-y2-update-VERSION.zip</code>. Your player downloads that one by itself once Sonora Pocket is installed, so you don&#x27;t need it.</li></ul></li><li>The Innioasis Y2 firmware <code>y2_v3.2.0_FM-20260813</code><ul><li><a href="https://www.innioasis.com/pages/support-details?type=y-2" target="_blank" rel="noopener noreferrer">https://www.innioasis.com/pages/support-details?type=y-2</a></li><li>This holds the Wi-Fi and Bluetooth firmware, which Sonora Pocket can&#x27;t include.</li></ul></li><li>SP Flash Tool version <code>5.2032</code> (Windows or Linux only)<ul><li><a href="https://spflashtools.com/" target="_blank" rel="noopener noreferrer">https://spflashtools.com/</a></li><li>MediaTek does not distribute SP Flash Tool publicly - this is an unofficial third-party site.</li></ul></li></ul>
 <p>Unzip all three to separate folders.</p>
@@ -74,8 +85,10 @@
 <p>The installation process is now complete and you can begin using Sonora Pocket immediately.</p>
 </details>
 <details>
-<summary><b>macOS</b></summary>
-<p>Coming soon...</p>
+<summary><b>macOS Manual Installation</b></summary>
+<br>
+<p><strong>NOTE:</strong> You shouldn&#x27;t ever have to do this.  Installation via Updater CE (above) is the preferred installation method.</p>
+<p>It&#x27;s possible, but you&#x27;ll have to ask your robot how to install manually from macOS.  Sorry, but I don&#x27;t have a Mac to test this on.</p>
 </details>
 <h2 id="updates">Updates</h2>
 <h3 id="updating-ota">Updating OTA</h3>
