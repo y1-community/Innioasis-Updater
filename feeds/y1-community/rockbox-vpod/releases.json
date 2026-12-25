@@ -17,7 +17,7 @@
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/y1-community/rockbox-vpod/releases/download/4.0/rom_y2.zip",
         "size": 107086360,
-        "download_count": 126,
+        "download_count": 212,
         "content_type": "application/zip",
         "created_at": "2026-12-24T17:42:48Z",
         "updated_at": "2026-12-24T17:43:15Z",
@@ -35,8 +35,8 @@
         "url": "https://api.github.com/repos/y1-community/rockbox-vpod/releases/assets/935894889"
       }
     ],
-    "mirror_downloads": 8,
-    "downloads": 134,
+    "mirror_downloads": 10,
+    "downloads": 222,
     "download_breakdown": {
       "tag": "4.0",
       "mirrors": "y1-community/rockbox-vpod-mirror",
@@ -44,7 +44,7 @@
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/y1-community/rockbox-vpod/releases/download/4.0/rom_y2.zip",
-          "downloads": 127,
+          "downloads": 213,
           "mirror_downloads": 1
         }
       ],
@@ -54,7 +54,7 @@
           "name": "rom_y2-windows.zip",
           "url": "https://github.com/y1-community/rockbox-vpod-mirror/releases/download/4.0/rom_y2-windows.zip",
           "size": 296725666,
-          "downloads": 2
+          "downloads": 4
         },
         {
           "platform": "windows-legacy",
