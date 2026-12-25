@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en"><head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Sonora Pocket (Y2) - README.md - Innioasis Updater</title>
+  <meta name="description" content="Community firmware package for the Y2.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/firmware-info/bretteroo-sonorapocket.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="About Sonora Pocket (Y2) - README.md - Innioasis Updater">
+  <meta property="og:description" content="Community firmware package for the Y2.">
+  <meta property="og:url" content="https://innioasis.app/firmware-info/bretteroo-sonorapocket.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261113readme">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page lumen-release-page" data-firmware-info data-repo="Bretteroo/SonoraPocket">
+  <p class="lumen-doc-back"><a href="../firmware.html">← Firmware Downloads</a></p>
+  <header class="lumen-doc-head">
+    <div class="lumen-release-head"><span class="lumen-release-icon" aria-hidden="true"><img src="https://sonoracontroller.com/pocket/img/pocket-icon.png" width="40" height="40" alt="" loading="lazy" style="width:40px;height:40px;object-fit:cover;border-radius:10px;display:block;"></span><div class="lumen-release-titles"><p class="lumen-kicker">Firmware README · Y2</p><h1>About Sonora Pocket</h1></div></div>
+    <p class="lumen-lead">Community firmware package for the Y2.</p>
+    <p class="lumen-meta">Also known as: README.md · Bretteroo/SonoraPocket · SonoraPocket · Sonora Pocket · bretteroo-sonorapocket</p>
+    <div class="lumen-release-tag-row"><span>Y2</span></div>
+    <div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../guide.html?model=Y2&amp;software=sonora-pocket-y2">Open the Sonora Pocket guide</a><a class="lumen-button" href="../firmware.html?model=Y2&amp;software=sonora-pocket-y2">Install with Updater CE</a></div>
+  </header>
+  <section class="lumen-firmware-stats" aria-label="Project statistics"><div class="lumen-stat"><span class="lumen-stat-label">Downloads from Firmware Archive</span><strong class="lumen-stat-value" data-stat="downloads">56</strong></div></section>
+  <p class="lumen-meta" id="fi-stats-note"></p>
+  <article class="lumen-doc-body lumen-firmware-readme" id="fi-body"><p align="center">
+  <img src="https://raw.githubusercontent.com/Bretteroo/SonoraPocket/HEAD/docs/images/sonora-pocket-logo.png" alt="Sonora Pocket" width="620">
+</p>
+<p align="center">
+  <b>A dedicated handheld hardware controller for Sonos devices.</b>
+</p>
+<p align="center">
+<a href="https://github.com/Bretteroo/SonoraPocket/blob/HEAD/LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0--only-1e5aa8?style=flat-square" alt="license: AGPL-3.0-only"></a>
+<img src="https://img.shields.io/badge/Sonos-S1%20%7C%20S2-000000?logo=sonos&logoColor=white&style=flat-square" alt="Sonos: S1 and S2">
+<img src="https://img.shields.io/badge/OS-Y2Linux-444444?logo=linux&logoColor=white&style=flat-square" alt="OS: Y2Linux">
+<img src="https://img.shields.io/badge/Rust-2024-b7410e?logo=rust&logoColor=white&style=flat-square" alt="Rust: 2024 edition">
+<img src="https://img.shields.io/badge/OpenGL%20ES-2.0-5586A4?logo=opengl&logoColor=white&style=flat-square" alt="OpenGL ES 2.0">
+<img src="https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white&style=flat-square" alt="Python 3.13 on the player">
+</p>
+<p align="center">
+<a href="https://ko-fi.com/bretteroo"><img src="https://img.shields.io/badge/-Support%20Sonora%20Pocket-13C3FF?style=flat-square&labelColor=555555&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZmZmZiIgZD0iTTEyIDIxcy03LjQtNC41LTkuNC05LjFDMS4xIDguMyAzLjMgNC42IDcgNC42YzIgMCAzLjYgMS4xIDUgMi45IDEuNC0xLjggMy0yLjkgNS0yLjkgMy43IDAgNS45IDMuNyA0LjQgNy4zQzE5LjQgMTYuNSAxMiAyMSAxMiAyMXoiLz48L3N2Zz4=" alt="Support Sonora Pocket"></a>
+</p>
+<p align="center">
+  <a href="https://sonoracontroller.com/pocket/">Website</a> ·
+  <a href="#-installation">Installing</a> ·
+  <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=sonora-pocket-y2">Releases</a> ·
+  <a href="https://github.com/Bretteroo/Sonora">Sonora for the web</a>
+</p>
+<img src="https://raw.githubusercontent.com/Bretteroo/SonoraPocket/HEAD/docs/images/y2-logo.webp" alt="An Innioasis Y2 starting Sonora Pocket, its logo on the screen" width="250" align="right">
+<b>Sonora Pocket</b> is free software that takes inexpensive handheld audio players from companies you've never heard of and turns them into dedicated hardware controllers for Sonos devices.
+<p>It is the spiritual successor to Sonos&#x27; own CR100 (EOL 2009) and CR200 (EOL 2012) controllers.  Those were both official Sonos products.  This is not.</p>
+<p>Sonora Pocket is a child project of <b><a href="https://github.com/Bretteroo/Sonora" target="_blank" rel="noopener noreferrer">Sonora</a></b>, the free, self-hosted app that brings Sonos S1 and S2 device control to anything with a web browser.  Sonora Pocket is also free; you&#x27;ll just have to buy a device to run it on.  Right now only one is supported, but more are planned.</p>
+<p>Sonora Pocket runs on the player itself, so it needs no Sonora server running on your network.  Turn the player on, join your Wi-Fi, and your Sonos rooms are there!</p>
+<p>It runs on these players:</p>
+<ul><li>Innioasis Y2 ($50-60 on Amazon) <a href="https://www.amazon.com/s?k=Innioasis+Y2&amp;tag=sonora301-20" target="_blank" rel="noopener noreferrer"> [affiliate link</a>\* | <a href="https://www.amazon.com/s?k=Innioasis+Y2" target="_blank" rel="noopener noreferrer">non-affiliate link</a> ]</li><li>Absolutely nothing else.  Yet!</li></ul>
+<p>A human designed Sonora Pocket and Claude Code built it.</p>
+<p>Sonora Pocket is not affiliated with Sonos, Inc.</p>
+<sub>\*As an Amazon Associate I earn from qualifying purchases. The second link goes to the same place - I just get nothin'.</sub>
+<br clear="right">
+<h2 id="what-is-it">🎵 What is it?</h2>
+<p>Sonora Pocket is a self-contained hardware port of <a href="https://sonoracontroller.com/">Sonora</a>.  It uses CR300, the virtual handheld device that ships with Sonora as a theme, adapted for the smaller screen of a non-virtual handheld device:</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Bretteroo/SonoraPocket/HEAD/docs/images/cr300-to-y2-shoreline-animated.webp" alt="Sonora's CR300 and an Innioasis Y2 running Sonora Pocket, with an arrow from one to the other; both show the same song and cover on Now Playing" width="900">
+</p>
+<h3 id="styles">🎨 Styles</h3>
+<p>Sonora Pocket includes 200 visual &#x27;styles&#x27;. Some gently animated, some still.</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Bretteroo/SonoraPocket/HEAD/docs/images/y2-style-poolside.webp" alt="A blue player in Poolside, turning through the rooms on the home screen" width="135">
+  <img src="https://raw.githubusercontent.com/Bretteroo/SonoraPocket/HEAD/docs/images/y2-style-city-lights.webp" alt="A black player in City Lights, on Now Playing" width="135">
+  <img src="https://raw.githubusercontent.com/Bretteroo/SonoraPocket/HEAD/docs/images/y2-style-shoreline.webp" alt="A yellow player in Shoreline, on Now Playing with its menu open" width="135">
+  <img src="https://raw.githubusercontent.com/Bretteroo/SonoraPocket/HEAD/docs/images/y2-style-midnight-silk.webp" alt="A pink player in Midnight Silk, on Now Playing" width="135">
+  <img src="https://raw.githubusercontent.com/Bretteroo/SonoraPocket/HEAD/docs/images/y2-style-lava-lamp.webp" alt="A red player in Lava Lamp, scrolling through Music" width="135">
+  <img src="https://raw.githubusercontent.com/Bretteroo/SonoraPocket/HEAD/docs/images/y2-style-dragon-skin.webp" alt="A pale teal player in Dragon Skin, showing lyrics" width="135">
+</p>
+<h2 id="installation">🚀 Installation</h2>
+<p>Installation methods vary per device.  Get started with <a href="https://innioasis.app/guide.html?model=Y2&amp;software=sonora-pocket-y2">INSTALL.md</a>.</p>
+<h3 id="updates">Updates</h3>
+<p>Once installed, Sonora Pocket can either update itself over Wi-Fi, or via a PC with a little help from you.</p>
+<h2 id="future-devices">🔮 Future Devices</h2>
+<p>Pull requests that add support for additional hardware devices are welcome. <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FBretteroo%2FSonoraPocket%2Fblob%2FHEAD%2Fdocs%2FDEVELOPING.md">docs/DEVELOPING.md</a> explains how you or your robot can build that support.</p>
+<p>Pull requests are only for adding a new device. If you&#x27;ve found a bug, an <a href="https://github.com/Bretteroo/SonoraPocket/issues/new/choose" target="_blank" rel="noopener noreferrer">issue report</a> is preferred. Ideas for how Sonora Pocket works go in <a href="https://github.com/Bretteroo/SonoraPocket/discussions" target="_blank" rel="noopener noreferrer">Discussions</a>; <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FBretteroo%2FSonoraPocket%2Fblob%2FHEAD%2FCONTRIBUTING.md">CONTRIBUTING.md</a> says more.</p>
+<p>For a new device to be accepted into the project, it must:</p>
+<ul><li><strong>Contain Wi-Fi hardware</strong>.</li></ul>
+<p>  Even if the device&#x27;s stock firmware may not use Wi-Fi, there&#x27;s a good chance Sonora Pocket can.</p>
+<ul><li><strong>Have physical controls</strong>.</li></ul>
+<p>  Having a touchscreen doesn&#x27;t disqualify a device outright, but the user should be able to control the app completely from whatever knobs, buttons, or keys the device has without resorting to tapping a screen.  I&#x27;m going for a certain vibe here, you know?</p>
+<p>It&#x27;s hard to find many devices that tick both of those boxes.</p>
+<h2 id="contributions">💙 Contributions</h2>
+<p>Issue reports are welcome!  Please only submit Pull Requests if you&#x27;re submitting support for a new device or if I&#x27;ve asked you to do so.</p>
+<h2 id="credits">👏🏻 Credits</h2>
+<blockquote><p>“I love that people are experimenting enough to build third-party solutions when we haven’t shipped something ourselves yet.”&lt;br/&gt;- Sonos CEO Tom Conrad, <a href="https://www.reddit.com/r/sonos/comments/1qofc3w/comment/o29qixo/">Jan 28, 2026</a></p></blockquote>
+<ul><li>A big thanks goes to the <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Y2linux project</a>.  The work that its developer has done to not only dissect the Innioasis Y2, but also to provide an open platform for others to use has been incredibly helpful.  Sonora Pocket could not exist in its current form without it.</li><li>The <a href="https://rockslop.jayd.ml/" target="_blank" rel="noopener noreferrer">rockslop</a> project brings vibecoded ports of Rockbox to cheap hardware.  I&#x27;ve never even used Rockbox before, but rockslop just seemed like such a cool idea that it gave <em>me</em> the idea to port Sonora to handheld devices.</li></ul>
+<h2 id="license">🔒 License</h2>
+<img src="https://raw.githubusercontent.com/Bretteroo/SonoraPocket/HEAD/docs/images/pocket-icon.webp" alt="" align="left" width="128"> This project is licensed under AGPL-3.0-only: the GNU Affero General Public License, version 3, and no later version. The full text is in [LICENSE](LICENSE).
+<p>Sonora Pocket is not affiliated with, endorsed by, or supported by Sonos Inc., Innioasis, or the Y2Linux project.  &quot;Sonos&quot; is a trademark of Sonos, Inc.</p></article>
+</main>
+<div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../firmware-info.js?v=20261104cite" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20261113blocklist" defer></script>
+</body></html>

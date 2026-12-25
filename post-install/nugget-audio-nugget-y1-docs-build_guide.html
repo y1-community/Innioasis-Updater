@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Innioasis Y1 Modular Build System & Configuration Guide - Innioasis Updater</title>
+  <meta name="description" content="🌐 한국어 kr/BUILD GUIDE.md English Innioasis Y1 Modular Build System & Configuration Guide This guide details the decoupled build architecture, configuration options, intera">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/nugget-audio-nugget-y1-docs-build_guide.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Innioasis Y1 Modular Build System & Configuration Guide - Innioasis Updater">
+  <meta property="og:description" content="🌐 한국어 kr/BUILD GUIDE.md English Innioasis Y1 Modular Build System & Configuration Guide This guide details the decoupled build architecture, configuration options, intera">
+  <meta property="og:url" content="https://innioasis.app/post-install/nugget-audio-nugget-y1-docs-build_guide.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Innioasis Y1 Modular Build System & Configuration Guide - Innioasis Updater">
+  <meta name="twitter:description" content="🌐 한국어 kr/BUILD GUIDE.md English Innioasis Y1 Modular Build System & Configuration Guide This guide details the decoupled build architecture, configuration options, intera">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/nugget-audio-nugget-y1-docs-build_guide.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/nugget-audio-nugget-y1-docs-build_guide.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y1&amp;software=rockbox-240p-recommended-y1">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Rockbox (240p - recommended) · Y1</p><h1>Innioasis Y1 Modular Build System &amp; Configuration Guide</h1><p class="lumen-lead">Community firmware package for the Y1.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y1&amp;software=rockbox-240p-recommended-y1">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y1&amp;software=rockbox-240p-recommended-y1">Install guide</a></div></header><article class="lumen-doc-body"><p>🌐 <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fnugget-audio%2Fnugget-y1%2Fblob%2FHEAD%2Fdocs%2Fkr%2FBUILD_GUIDE.md">한국어</a> | <strong>English</strong></p>
+<h1 id="innioasis-y1-modular-build-system--configuration-guide">Innioasis Y1 Modular Build System &amp; Configuration Guide</h1>
+<p>This guide details the decoupled build architecture, configuration options, interactive Terminal GUI (TUI), command-line flags, and deployment procedures for the <strong>Innioasis Y1 Hosted Linux Port</strong> and <strong><code>liby1</code> Hardware SDK</strong>.</p>
+<hr>
+<h2 id="1-overview-of-the-decoupled-architecture">1. Overview of the Decoupled Architecture</h2>
+<p>The Innioasis Y1 software stack is split into fully independent, modular components:</p>
+<pre><code class="language-mermaid">flowchart TD
+    subgraph CONFIG[&quot;Build Configuration&quot;]
+        CONF[&quot;build.conf&quot;]
+        TUI[&quot;Terminal GUI (build_tui.py / --gui)&quot;]
+        CLI[&quot;CLI Flags (--only-liby1, --no-rockbox, etc.)&quot;]
+    end
+
+    subgraph CORE[&quot;Modular Build Targets&quot;]
+        LIBY1[&quot;1. liby1 Hardware Layer (liby1.a / liby1.so)&quot;]
+        ROOTFS[&quot;2. Initramfs Rootfs &amp; Utilities (init, unmute_eac, splash)&quot;]
+        VIDEO[&quot;3. Video Decoders (liby1video.so)&quot;]
+        APP[&quot;4. Target Application (Rockbox or Custom C App)&quot;]
+        BOOT[&quot;5. Boot Image (boot_nugget.img, max 6 MiB)&quot;]
+        SD[&quot;6. SD Card Packaging (.system/ &amp; .rockbox/)&quot;]
+    end
+
+    CONFIG --&gt; CORE</code></pre>
+<h3 id="key-architectural-advantages">Key Architectural Advantages</h3>
+<ol><li><strong>Rockbox Decoupling:</strong> Rockbox is no longer hard-wired into the build scripts. You can build a minimal standalone Linux SDK without compiling Rockbox, or build and package a custom third-party C binary directly onto the device.</li><li><strong>Dedicated <code>.system</code> Storage:</strong> All system libraries (<code>liby1.so</code>), headers (<code>liby1.h</code>), Bluetooth kernel modules (<code>bt/</code>), splash screens (<code>*.raw</code>), and debug logs (<code>y1_debug.txt</code>) live inside <code>/mnt/sdcard/.system/</code> (symlinked at <code>/.system</code>). Rockbox-specific files live strictly inside <code>/mnt/sdcard/.rockbox/</code>.</li><li><strong>Hardware Abstraction Layer (<code>liby1</code>):</strong> Both Rockbox and custom standalone applications link against the same unified, zero-dependency C library (<code>liby1</code>).</li><li><strong>Interactive Configuration:</strong> A terminal-based graphical menu (<code>./build.sh --gui</code>) lets you visually toggle build components, choose compilation jobs, and set paths without manual script editing.</li></ol>
+<hr>
+<h2 id="2-prerequisites">2. Prerequisites</h2>
+<h3 id="host-operating-system">Host Operating System</h3>
+<ul><li><strong>Supported:</strong> Ubuntu 20.04+, Debian 11+, WSL2 (Windows Subsystem for Linux on Windows 10/11).</li><li><strong>Architecture:</strong> x86_64 or aarch64.</li></ul>
+<h3 id="required-packages">Required Packages</h3>
+<p>Install the ARM cross-compiler toolchain, Python 3, compression utilities, and build tools:</p>
+<pre><code class="language-bash">sudo apt update
+sudo apt install -y \
+    build-essential \
+    gcc-arm-linux-gnueabihf \
+    g++-arm-linux-gnueabihf \
+    python3 \
+    python3-pip \
+    zip \
+    curl \
+    ccache</code></pre>
+<h3 id="required-external-assets">Required External Assets</h3>
+<ol><li><strong>Stock <code>boot.img</code> (Kernel &amp; Android Dual-Boot Ramdisk):</strong><p>Download the Y1 Type A stock ROM (rom.zip), extract <code>boot.img</code>, and save it as <code>stock_rom/boot.img</code> (or set <code>STOCK_BOOT=/path/to/boot.img</code>).</p></li><li><strong>Rockbox Source (<code>BUILD_ROCKBOX=1</code>):</strong><p>Clone <code>https://github.com/nugget-audio/rockbox</code> alongside this repository (<code>../rockbox</code>) or set <code>ROCKBOX_SRC=/path/to/rockbox</code>. Pass <code>--no-rockbox</code> to build only the ROM/SDK.</p></li><li><strong>MediaTek Bluetooth Blobs (<code>bt_blobs/</code>, optional):</strong><p>Proprietary MediaTek Bluetooth binaries are excluded from Git. If <code>bt_blobs/</code> is absent, the ROM still builds and boots, but Bluetooth A2DP will not be bundled unless you supply the blobs from a stock <code>/system</code> dump.</p></li></ol>
+<hr>
+<h2 id="3-configuration--interactive-terminal-gui-tui">3. Configuration &amp; Interactive Terminal GUI (TUI)</h2>
+<p>The build system can be configured either by launching the interactive Terminal GUI or by editing <code>build.conf</code>.</p>
+<h3 id="31-launching-the-terminal-gui">3.1 Launching the Terminal GUI</h3>
+<p>Run any of the following commands from the repository root:</p>
+<pre><code class="language-bash">./build.sh --gui
+# Or:
+./build.sh menuconfig
+# Or directly via Python:
+python3 tools/build_tui.py build.conf</code></pre>
+<h4 id="gui-controls">GUI Controls</h4>
+<ul><li><strong>Up / Down Arrows (or <code>k</code> / <code>j</code>):</strong> Navigate through configuration options and quick actions.</li><li><strong>Spacebar:</strong> Toggle boolean options <code>[X]</code> / <code>[ ]</code> or edit text fields.</li><li><strong>Enter:</strong> Activate highlighted action or edit field.</li><li><strong><code>S</code>:</strong> Save configuration to <code>build.conf</code> and exit.</li><li><strong><code>B</code>:</strong> Save configuration and immediately execute the build.</li><li><strong><code>Q</code> (or <code>ESC</code>):</strong> Quit without saving.</li></ul>
+<h3 id="32-configuration-file-buildconf">3.2 Configuration File (<code>build.conf</code>)</h3>
+<p>Located at <a href="https://github.com/nugget-audio/nugget-y1/blob/HEAD/build.conf" target="_blank" rel="noopener noreferrer"><code>hosted_linux_port/build.conf</code></a>:</p>
+<table><thead><tr><th style="text-align:left">Parameter</th><th style="text-align:left">Default</th><th style="text-align:left">Description</th></tr></thead><tbody><tr><td style="text-align:left"><code>BUILD_LIBY1</code></td><td style="text-align:left"><code>1</code></td><td style="text-align:left">Compiles the standalone C hardware library (<code>liby1.a</code>, <code>liby1.so</code>, <code>hello_y1</code>).</td></tr><tr><td style="text-align:left"><code>BUILD_ROOTFS</code></td><td style="text-align:left"><code>1</code></td><td style="text-align:left">Assembles minimal rootfs, converts splash PNGs to RAW, and compiles <code>init</code> and <code>unmute_eac</code>.</td></tr><tr><td style="text-align:left"><code>BUILD_BOOTIMG</code></td><td style="text-align:left"><code>1</code></td><td style="text-align:left">Packages rootfs into <code>ramdisk_nugget.img</code> and MTK kernel boot image <code>boot_nugget.img</code>.</td></tr><tr><td style="text-align:left"><code>BUILD_VIDEO_LIB</code></td><td style="text-align:left"><code>1</code></td><td style="text-align:left">Builds hardware video helper <code>liby1video.so</code> (NEON H.264/AAC).</td></tr><tr><td style="text-align:left"><code>BUILD_ROCKBOX</code></td><td style="text-align:left"><code>1</code></td><td style="text-align:left">Compiles Rockbox application targeting the Innioasis Y1 (<code>build_y1/</code>).</td></tr><tr><td style="text-align:left"><code>BUILD_MEUI</code></td><td style="text-align:left"><code>1</code></td><td style="text-align:left">Builds MeUI (<code>/.meui/</code>).</td></tr><tr><td style="text-align:left"><code>BUILD_CONFIGAPP</code></td><td style="text-align:left"><code>1</code></td><td style="text-align:left">Builds ConfigApp (<code>/.system/configapp/</code>).</td></tr><tr><td style="text-align:left"><code>BUILD_BROWSER</code></td><td style="text-align:left"><code>1</code></td><td style="text-align:left">Builds Browser applet (<code>/.applet/browser/</code>).</td></tr><tr><td style="text-align:left"><code>BUILD_MODULES</code></td><td style="text-align:left"><code>1</code></td><td style="text-align:left">Builds <code>nugget-modd</code> and built-in Modules (<code>/.modules/</code>).</td></tr><tr><td style="text-align:left"><code>PACKAGE_SDCARD</code></td><td style="text-align:left"><code>1</code></td><td style="text-align:left">Generates the SD card deployment archive (<code>rockbox_sdcard.zip</code> or <code>y1_sdcard.zip</code>).</td></tr><tr><td style="text-align:left"><code>BUNDLE_BT_BLOBS</code></td><td style="text-align:left"><code>1</code></td><td style="text-align:left">Copies MediaTek MT6572/MT6627 Bluetooth <code>.ko</code> modules and firmware into <code>/.system/bt/</code>.</td></tr><tr><td style="text-align:left"><code>BUNDLE_ANDROID_RAMDISK</code></td><td style="text-align:left"><code>1</code></td><td style="text-align:left">Copies stock Android ramdisk to <code>/.system/ramdisk_android.cpio.gz</code> for Bootloader Menu dual-boot.</td></tr><tr><td style="text-align:left"><code>CUSTOM_APP_BIN</code></td><td style="text-align:left"><code>&quot;&quot;</code></td><td style="text-align:left">Optional path to an ARM executable to install at <code>/.system/app</code>. If present, <code>/init</code> launches this instead of Rockbox.</td></tr><tr><td style="text-align:left"><code>CROSS_COMPILE</code></td><td style="text-align:left"><code>&quot;arm-linux-gnueabihf-&quot;</code></td><td style="text-align:left">Prefix for the ARM cross-compiler toolchain.</td></tr><tr><td style="text-align:left"><code>USE_CCACHE</code></td><td style="text-align:left"><code>1</code></td><td style="text-align:left">Accelerates incremental rebuilds using <code>ccache</code> (if installed).</td></tr><tr><td style="text-align:left"><code>JOBS</code></td><td style="text-align:left"><code>0</code></td><td style="text-align:left">Parallel make jobs (<code>0</code> = auto-detect <code>nproc * 2</code>).</td></tr></tbody></table>
+<blockquote><p>[!TIP] <strong>WSL2 Speed Optimization:</strong> When running <code>./build.sh</code> from a Windows mount (<code>/mnt/c/...</code>), the script automatically syncs Rockbox sources via <code>rsync</code> into <code>$HOME/.cache/y1_build/</code> and stages SD archives in <code>/tmp/</code> on native Linux ext4 to avoid 9P/drvfs I/O bottlenecks. Set <code>FORCE_IN_PLACE_BUILD=1</code> to disable this behavior.</p></blockquote>
+<hr>
+<h2 id="4-command-line-usage--quick-builds">4. Command-Line Usage &amp; Quick Builds</h2>
+<p><code>build.sh</code> accepts command-line arguments to override <code>build.conf</code> for scripted or fast incremental builds:</p>
+<h3 id="full-standard-build-rockbox--boot-image--sd-card">Full Standard Build (Rockbox + Boot Image + SD Card)</h3>
+<pre><code class="language-bash">./build.sh</code></pre>
+<h3 id="github-release-distribution-package-dist">GitHub Release Distribution Package (dist/)</h3>
+<p>Configured in <a href="https://github.com/nugget-audio/nugget-y1/blob/HEAD/dist.conf" target="_blank" rel="noopener noreferrer"><code>dist.conf</code></a> or <code>./build.sh --dist-config</code>:</p>
+<pre><code class="language-bash">./build.sh --dist
+# Or:
+./tools/make_dist.sh</code></pre>
+<p>Output in <code>dist/</code>:</p>
+<ul><li><code>boot_nugget.img</code> (Flashable boot image)</li><li><code>rockbox_sdcard.zip</code> (<code>.rockbox/</code>, <code>.system/</code>, <code>.meui/</code>, <code>.applet/</code>, <code>.modules/</code>)</li><li><code>liby1-sdk.zip</code> (Headers, libs, examples)</li><li><code>rom.zip</code> (Innioasis Updater CE, when <code>BUILD_DIST_IUCE=1</code>)</li><li><code>sha256sums.txt</code></li></ul>
+<h3 id="top-level-makefile">Top-Level <code>Makefile</code></h3>
+<pre><code class="language-bash">make all       # Build liby1, configapp, meui, browser, modules, applets
+make stage     # Stage into dist/rockbox_sdcard/
+make modules   # Build only nugget-modd
+make check     # Check scripts, Module manifests, Lua syntax
+make clean     # Clean build directories</code></pre>
+<h3 id="standalone-sdk-build-no-rockbox">Standalone SDK Build (No Rockbox)</h3>
+<p>Builds <code>liby1</code>, the Linux rootfs, the boot image, and SD card <code>.system/</code> SDK package without touching Rockbox:</p>
+<pre><code class="language-bash">./build.sh --no-rockbox</code></pre>
+<h3 id="quick-component-builds">Quick Component Builds</h3>
+<pre><code class="language-bash"># Build ONLY liby1 (liby1.a, liby1.so, and examples/hello_y1)
+./build.sh --only-liby1
+
+# Build ONLY the Linux initramfs rootfs and native utilities (init, unmute_eac)
+./build.sh --only-rootfs
+
+# Build ONLY liby1, rootfs, and flashable boot_nugget.img
+./build.sh --only-bootimg
+
+# Build ONLY the video decoder library (liby1video.so)
+./build.sh --only-video
+
+# Build ONLY Rockbox (rockbox + rockbox.zip)
+./build.sh --only-rockbox
+
+# Build ONLY Nugget Modules (nugget-modd + built-in Lua modules)
+./build.sh --only-modules</code></pre>
+<h3 id="deploying-a-custom-c-binary">Deploying a Custom C Binary</h3>
+<p>If you have written a custom application (e.g., using <code>liby1</code>):</p>
+<pre><code class="language-bash">./build.sh --no-rockbox --custom-app /path/to/my_arm_app</code></pre>
+<p>This stages your executable at <code>/.system/app</code> inside the SD card archive. When the device powers on, <code>/init</code> detects <code>/.system/app</code> and boots directly into it.</p>
+<hr>
+<h2 id="5-build-artifacts--output">5. Build Artifacts &amp; Output</h2>
+<p>After a successful build, the following files are produced in <code>hosted_linux_port/</code>:</p>
+<table><thead><tr><th style="text-align:left">Artifact</th><th style="text-align:left">Size</th><th style="text-align:left">Description</th></tr></thead><tbody><tr><td style="text-align:left"><code>boot_nugget.img</code></td><td style="text-align:left">$le$ 6 MiB</td><td style="text-align:left"><strong>Flashable Boot Image:</strong> Contains the MT6572 vendor Linux kernel and minimal initramfs ramdisk (<code>/init</code>, BusyBox, runtime glibc). Flash this to the device&#x27;s <code>BOOTIMG</code> partition.</td></tr><tr><td style="text-align:left"><code>rockbox_sdcard.zip</code></td><td style="text-align:left">~15–30 MB</td><td style="text-align:left"><strong>Complete SD Distribution:</strong> Contains <code>.rockbox/</code> (Rockbox binary, codecs, themes, fonts) and <code>.system/</code> (hardware libraries, Bluetooth modules, bootloader screens).</td></tr><tr><td style="text-align:left"><code>y1_sdcard.zip</code></td><td style="text-align:left">~5–10 MB</td><td style="text-align:left"><strong>Standalone SDK SD Distribution:</strong> (Generated when <code>BUILD_ROCKBOX=0</code>). Contains strictly <code>.system/</code> and system utilities.</td></tr><tr><td style="text-align:left"><code>liby1/build/liby1.a</code></td><td style="text-align:left">~120 KB</td><td style="text-align:left">Static library archive for <code>liby1</code>.</td></tr><tr><td style="text-align:left"><code>liby1/build/liby1.so</code></td><td style="text-align:left">~90 KB</td><td style="text-align:left">Dynamic shared object library for <code>liby1</code>.</td></tr></tbody></table>
+<hr>
+<h2 id="6-installation--flashing-instructions">6. Installation &amp; Flashing Instructions</h2>
+<h3 id="step-1-flashing-bootnuggetimg">Step 1: Flashing <code>boot_nugget.img</code></h3>
+<blockquote><p>[!IMPORTANT] The internal eMMC <code>BOOTIMG</code> partition size limit on the Innioasis Y1 is <strong>6,291,456 bytes (6 MiB)</strong>. <code>build.sh</code> automatically enforces this limit.</p></blockquote>
+<h4 id="option-a-sp-flash-tool-recommended-for-mediatek-mt6572">Option A: SP Flash Tool (Recommended for MediaTek MT6572)</h4>
+<ol><li>Launch <strong>SP Flash Tool</strong> on your PC.</li><li>Load the MT6572 scatter file from your stock ROM dump (<code>MT6572_Android_scatter.txt</code>).</li><li>In the partition table list:<ul><li>Check <strong>ONLY</strong> the <code>BOOTIMG</code> row.</li><li>Uncheck all other partitions (<code>PRELOADER</code>, <code>RECOVERY</code>, <code>SYSTEM</code>, etc.).</li><li>Double-click the <code>BOOTIMG</code> location path and select <code>boot_nugget.img</code>.</li></ul></li><li>Click <strong>Download</strong>.</li><li>The Innioasis Y1 does <strong>not</strong> have physical <code>POWER</code> or <code>VOLUME</code> buttons. Press the reset pinhole at the bottom of the device once, then plug the device into your PC via USB. SP Flash Tool will flash the partition in under 3 seconds.</li></ol>
+<h4 id="option-b-fastboot-if-bootloader-is-unlocked">Option B: Fastboot (if bootloader is unlocked)</h4>
+<pre><code class="language-bash">fastboot flash boot boot_nugget.img
+fastboot reboot</code></pre>
+<h3 id="step-2-extracting-sd-card-assets">Step 2: Extracting SD Card Assets</h3>
+<ol><li>Format a MicroSD card as <strong>FAT32</strong> (or exFAT).</li><li>Extract the generated <code>rockbox_sdcard.zip</code> directly onto the root of the MicroSD card:<p><code></code>`text / (SD Card Root) |-- .system/ |   |-- lib/ |   |   |-- liby1.so |   |   |-- liby1video.so |   |-- include/ |   |   |-- liby1.h |   |-- bt/ |   |-- ramdisk_android.cpio.gz |   |-- y1_debug.txt |   |-- bootl_*.raw |-- .rockbox/ |   |-- rockbox |   |-- codecs/ |   |-- rocks/ |   |-- wps/ |-- Videos/ <code></code>`</p></li><li>Insert the MicroSD card into the Y1 and turn on the device.</li></ol>
+<hr>
+<h2 id="7-dual-boot-configuration--bootloader-menu">7. Dual-Boot Configuration &amp; Bootloader Menu</h2>
+<p>The initramfs <code>/init</code> includes a multi-option graphical Bootloader Menu displayed before any application launches:</p>
+<ul><li><strong>Pick 1 (Rockbox):</strong> Boots Rockbox on the MicroSD card.</li><li><strong>Pick 2 (MeUI):</strong> Launches MeUI frontend (when <code>.meui/meui</code> exists).</li><li><strong>Pick 3 (User Software):</strong> Launches custom user software (when <code>.custom/launch</code> exists).</li><li><strong>Pick 4 (Android):</strong> Replaces rootfs with stock Android ramdisk (<code>ramdisk_android.cpio.gz</code>) and launches Android OS.</li><li><strong>Pick 5 (Shut down):</strong> Safely powers down the device.</li><li><strong>Pick 6 (USB Mass Storage):</strong> Binds MicroSD to USB Mass Storage LUN0 for PC file transfer.</li><li><strong>Pick 7 (Linux terminal (USB)):</strong> Spawns interactive USB serial root shells on <code>/dev/ttyGS0</code> and <code>/dev/ttyGS1</code>.</li></ul>
+<h3 id="always-on-menu-bypass">Always-On Menu Bypass</h3>
+<p>Holding the <strong>MENU</strong> button while powering on the device will <strong>always</strong> force display of the Bootloader Menu, regardless of any automatic boot timeouts configured in <code>.system/system.cfg</code>.</p></article><p class="lumen-doc-footer-note">These are Rockbox (240p - recommended)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y1&amp;software=rockbox-240p-recommended-y1">nugget-audio's <em>Rockbox (240p - recommended)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=nugget-audio%2Fnugget-y1&amp;software=rockbox-240p-recommended-y1" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

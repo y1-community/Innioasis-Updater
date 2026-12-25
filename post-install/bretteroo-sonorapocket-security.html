@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Security - Innioasis Updater</title>
+  <meta name="description" content="Security Your speakers Sonora Pocket controls your speakers the way Sonora does: directly, over your home network, with no Sonos account and no cloud service in between.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/bretteroo-sonorapocket-security.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Security - Innioasis Updater">
+  <meta property="og:description" content="Security Your speakers Sonora Pocket controls your speakers the way Sonora does: directly, over your home network, with no Sonos account and no cloud service in between.">
+  <meta property="og:url" content="https://innioasis.app/post-install/bretteroo-sonorapocket-security.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Security - Innioasis Updater">
+  <meta name="twitter:description" content="Security Your speakers Sonora Pocket controls your speakers the way Sonora does: directly, over your home network, with no Sonos account and no cloud service in between.">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/bretteroo-sonorapocket-security.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/bretteroo-sonorapocket-security.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=sonora-pocket-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Sonora Pocket · Y2</p><h1>Security</h1><p class="lumen-lead">Community firmware package for the Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=sonora-pocket-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=sonora-pocket-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="security">Security</h1>
+<h2 id="your-speakers">Your speakers</h2>
+<p>Sonora Pocket controls your speakers the way Sonora does: directly, over your home network, with no Sonos account and no cloud service in between. Sonora&#x27;s backend runs on the player, and its controls listen only on the player itself, so nothing else on your network can use them. One other port (50206) is open to your network, because your speakers send word of their changes to it. It takes no commands, but it doesn&#x27;t check who is talking: something on your network could send it false news, and the player&#x27;s screen would show it until the next update from the speakers.</p>
+<p>Like Sonos&#x27; own apps, Sonora Pocket has no login. Anyone holding the player can control your speakers, the same as anyone holding a phone with the Sonos app.</p>
+<h2 id="updates">Updates</h2>
+<p>Sonora Pocket updates itself from this repository&#x27;s releases on GitHub, over HTTPS. Every release is signed, and a player installs an update only when its signature matches the key the player&#x27;s copy of Sonora Pocket was built with, and each file it downloads matches what the signed list says. The version before stays on the player, and if a new one fails to start three times, the player goes back to it.</p>
+<p>Updates bring only Sonora Pocket. The system under it (Y2Linux, on a Y2) changes only when you flash a new package from a computer.</p>
+<h2 id="the-player">The player</h2>
+<p>On a Y2, the system is <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Y2Linux</a>. It allows SSH only with a key built into the player&#x27;s data image, and the package you install from has none, so a player installed from it can&#x27;t be reached over SSH. Y2Linux keeps your Wi-Fi networks and their passwords on the player.</p>
+<h2 id="lyrics">Lyrics</h2>
+<p>Lyrics come from <a href="https://lrclib.net" target="_blank" rel="noopener noreferrer">LRCLIB</a>, a free, community-run library, and only after you agree to it on the player. The player then sends LRCLIB each song&#x27;s title, artist, album, and length, and LRCLIB sees your IP address. Nothing else is sent.</p>
+<h2 id="reporting-a-vulnerability">Reporting a vulnerability</h2>
+<p>Use GitHub&#x27;s private reporting: open the repository&#x27;s <strong>Security</strong> tab and choose <strong>Report a vulnerability</strong>, or go straight to <a href="https://github.com/Bretteroo/SonoraPocket/security/advisories/new" target="_blank" rel="noopener noreferrer">https://github.com/Bretteroo/SonoraPocket/security/advisories/new</a>. Your report will be hidden from public view.</p>
+<p>Please don&#x27;t report a security problem in a public issue. Thanks for reporting!</p></article><p class="lumen-doc-footer-note">These are Sonora Pocket's own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=sonora-pocket-y2">Bretteroo's <em>Sonora Pocket</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=Bretteroo%2FSonoraPocket&amp;software=sonora-pocket-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

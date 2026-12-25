@@ -1,5 +1,67 @@
 [
   {
+    "id": 495532541,
+    "tag_name": "0.9.0",
+    "name": "Preview development build: Iridium Full 0.9.0 (Y2Linux 1.0.0 beta 9.3.71)",
+    "body": "Preview development build. Not a finished release.\n\nIridium Full for the Innioasis Y2: the master build with Iridium, vPod, all firmware choices and the Linux desktop. For power users and people who want to tinker with Linux on a Y2. If you simply want one iPod classic firmware, choose that firmware in Innioasis Updater instead.\n\nInstall:\n1. In Innioasis Updater CE, choose Iridium (dev) for Y2 and click Install. These Updater CE entries are coming soon.\n2. Or download rom_y2.zip from this release and use it with Innioasis Updater, SP Flash Tool (Download Only), or mtkclient.\n3. Back up your card and music first. Flashing erases the player. A new microSD card is set up as FAT32.\n\nWhat changed in this build (24 December 2026):\n- Onboarding, erase and reset default to FAT32. The Developer erase row is now simply Erase. HFS+ stays experimental as Erase as HFS+ under Settings > Developer.\n- Normal setup boots the prepared guest. If starting the guest fails, the ready page reads \"Your iPod is ready\" then \"Click start to begin, then connect to your computer to add music, videos, photos, games (or whatever you like)\", with a Start button.\n- Our own RepriseOS extensions are published in repriseOS-extensions/packages/ in ryan-specter/y2linux-vpod and embedded in every image at /data/podium/own-extensions/. The player merges this catalog over the official RepriseOS catalog, so own ids win and offline use still works.\n- Own extensions can carry Linux files in a linux tar.gz payload. YouTube Music does this. The files stage with the extension, apply with backups, restore after a rootfs update, and restore on removal.\n- Added Update Extensions to RepriseOS Get More..., Iridium Get More and Quick Menu Get More. It updates all installed RepriseOS/Iridium/vPod extensions and our Rockbox add-ons. Rockbox add-ons go into every .rockbox and .rockbox-* profile, so they work on any Rockbox fork.\n- Official RepriseOS extensions, homebrew apps and games come from the same catalogs as the RepriseOS Installer desktop app. Click-wheel game zips come from ryan-specter/y2linux-vpod with the y1-community mirror as fallback.\n- All six first-install flavours carry the same host tools, runner, extensions, own packages/Linux payloads, Rockbox add-ons and HFS+ fixes. Only the curated firmware differs.\n- Extras (extension-manager) is version 0.5.0 and shows Update Extensions as its fifth category row. The bridge job for it is op 40.\n\nChecks: the zip was rebuilt after freeing disk space and its images were checked: own extension catalog and packages, Linux payload, Rockbox add-ons, updated Extras, updated tools and HFS+ helpers are inside. The Y2 was not flashed and on-device behaviour is not verified. SHA-256 is in SHA256SUMS.\n",
+    "draft": false,
+    "prerelease": false,
+    "created_at": "2026-12-23T14:42:22Z",
+    "published_at": "2026-12-24T02:40:45Z",
+    "html_url": "https://github.com/ryan-specter/y2linux-vpod/releases/tag/0.9.0",
+    "icon_url": "https://github.com/ryan-specter/y2linux-vpod/releases/download/0.9.0/updater.png",
+    "icon_dark_url": "",
+    "assets": [
+      {
+        "id": 931890804,
+        "name": "rom_y2.zip",
+        "browser_download_url": "https://github.com/ryan-specter/y2linux-vpod/releases/download/0.9.0/rom_y2.zip",
+        "size": 224963793,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-24T02:40:14Z",
+        "updated_at": "2026-12-24T02:40:44Z",
+        "url": "https://api.github.com/repos/ryan-specter/y2linux-vpod/releases/assets/931890804"
+      },
+      {
+        "id": 931890806,
+        "name": "SHA256SUMS",
+        "browser_download_url": "https://github.com/ryan-specter/y2linux-vpod/releases/download/0.9.0/SHA256SUMS",
+        "size": 77,
+        "download_count": 1,
+        "content_type": "application/octet-stream",
+        "created_at": "2026-12-24T02:40:14Z",
+        "updated_at": "2026-12-24T02:40:14Z",
+        "url": "https://api.github.com/repos/ryan-specter/y2linux-vpod/releases/assets/931890806"
+      },
+      {
+        "id": 931890807,
+        "name": "updater.png",
+        "browser_download_url": "https://github.com/ryan-specter/y2linux-vpod/releases/download/0.9.0/updater.png",
+        "size": 10716,
+        "download_count": 0,
+        "content_type": "image/png",
+        "created_at": "2026-12-24T02:40:14Z",
+        "updated_at": "2026-12-24T02:40:14Z",
+        "url": "https://api.github.com/repos/ryan-specter/y2linux-vpod/releases/assets/931890807"
+      }
+    ],
+    "mirror_downloads": 0,
+    "downloads": 1,
+    "download_breakdown": {
+      "tag": "0.9.0",
+      "mirrors": "",
+      "firmware": [
+        {
+          "name": "rom_y2.zip",
+          "url": "https://github.com/ryan-specter/y2linux-vpod/releases/download/0.9.0/rom_y2.zip",
+          "downloads": 1
+        }
+      ],
+      "portable": []
+    }
+  },
+  {
     "id": 486382617,
     "tag_name": "0.5.5",
     "name": "RepriseOS 0.5.5 in vPod - Development Build",
@@ -17,7 +79,7 @@
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/rom_y2.zip",
         "size": 1556490365,
-        "download_count": 27,
+        "download_count": 28,
         "content_type": "application/zip",
         "created_at": "2026-12-17T13:28:03Z",
         "updated_at": "2026-12-17T13:41:00Z",
@@ -28,15 +90,15 @@
         "name": "updater.png",
         "browser_download_url": "https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/updater.png",
         "size": 10716,
-        "download_count": 98,
+        "download_count": 107,
         "content_type": "image/png",
         "created_at": "2026-12-17T13:44:39Z",
         "updated_at": "2026-12-17T13:44:39Z",
         "url": "https://api.github.com/repos/ryan-specter/y2linux-vpod/releases/assets/896033448"
       }
     ],
-    "mirror_downloads": 7,
-    "downloads": 34,
+    "mirror_downloads": 8,
+    "downloads": 36,
     "download_breakdown": {
       "tag": "0.5.5",
       "mirrors": "y1-community/y2linux-vpod-mirror",
@@ -44,7 +106,7 @@
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/rom_y2.zip",
-          "downloads": 28,
+          "downloads": 29,
           "mirror_downloads": 1
         }
       ],
@@ -68,7 +130,7 @@
           "name": "rom_y2-linux.zip",
           "url": "https://github.com/y1-community/y2linux-vpod-mirror/releases/download/0.5.5/rom_y2-linux.zip",
           "size": 1833707889,
-          "downloads": 1
+          "downloads": 2
         },
         {
           "platform": "linux-arm64",

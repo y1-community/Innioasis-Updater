@@ -2,6 +2,13 @@
    Repositories whose README names Updater CE, mapped to their static page.
    Release-table icons link here; anything missing opens firmware_info.html. */
 window.INNIOASIS_README_PAGES = {
+  "bretteroo/sonorapocket": {
+    "name": "Sonora Pocket",
+    "page": "firmware-info/bretteroo-sonorapocket.html",
+    "slugs": [
+      "sonora-pocket-y2"
+    ]
+  },
   "classyplayer/classy": {
     "name": "Classy",
     "page": "firmware-info/classyplayer-classy.html",
@@ -47,9 +54,9 @@ window.INNIOASIS_README_PAGES = {
       "lithium-android-7-q5"
     ]
   },
-  "norocoral/nugget-y1": {
+  "nugget-audio/nugget-y1": {
     "name": "Rockbox (240p - recommended)",
-    "page": "firmware-info/norocoral-nugget-y1.html",
+    "page": "firmware-info/nugget-audio-nugget-y1.html",
     "slugs": [
       "rockbox-240p-recommended-y1"
     ]
@@ -66,13 +73,6 @@ window.INNIOASIS_README_PAGES = {
     "page": "firmware-info/ryan-specter-koensayr-auto.html",
     "slugs": [
       "koensayr-y1"
-    ]
-  },
-  "ryan-specter/y2linux-vpod": {
-    "name": "RepriseOS (for devs)",
-    "page": "firmware-info/ryan-specter-y2linux-vpod.html",
-    "slugs": [
-      "repriseos-for-devs-y2"
     ]
   },
   "schulzcode/y2linux": {
@@ -151,6 +151,20 @@ window.INNIOASIS_README_PAGES = {
     "page": "firmware-info/y1-community-r1-stock-rom.html",
     "slugs": [
       "original-r1"
+    ]
+  },
+  "y1-community/repriseos-vpod": {
+    "name": "RepriseOS",
+    "page": "firmware-info/y1-community-repriseos-vpod.html",
+    "slugs": [
+      "repriseos-y2"
+    ]
+  },
+  "y1-community/rockbox-vpod": {
+    "name": "Rockbox (240p)",
+    "page": "firmware-info/y1-community-rockbox-vpod.html",
+    "slugs": [
+      "rockbox-240p-y2"
     ]
   },
   "y1-community/sr1-stock-rom": {

@@ -1,0 +1,97 @@
+[
+  {
+    "id": 495582189,
+    "tag_name": "4.0",
+    "name": "Rockbox 4.0 Stable",
+    "body": "Preview development build. Not a finished release.\n\nRockbox 4.0 on the Innioasis Y2 with Iridium and vPod. One firmware in this repository. Rockbox expects a Windows (FAT32) format card.\n\nInstall:\n1. In Innioasis Updater CE, choose Rockbox for Y2 and click Install.\n2. Or download rom_y2.zip from this release and use it with Innioasis Updater, SP Flash Tool (Download Only), or mtkclient.\n3. Back up your card and music first. Flashing writes the player and leaves the microSD card as it is. A new microSD card is set up as FAT32.\n\nVideo playback on this build (24 December 2026):\n- Rockbox's own MPEG player plays MPEG-1 (320x240) video with picture and sound. Hold Previous to rewind and Next to fast-forward, then let go to carry on. The wheel changes volume, and Rockbox's on-screen display shows time and volume.\n- Verified on the Colima test bench with stock Rockbox 4.0 for iPod Classic 6G: decoded frames advanced, audio output continued across seeks, and held Previous/Next seek showed the rewind and fast-forward OSD and resumed at the seek target. No Rockbox code was changed for video.\n- Not yet measured on the Y2 itself, and software MPEG-1 decoding is slow on the bench. Playback on Y2 hardware is still to come.\n- Evidence: https://github.com/ryan-specter/y2linux-vpod/blob/main/docs/evidence/2026-12-24-video-swarm/rockbox-video/README.md\n\nOther changes in this build:\n- The video decoder helper is at /data/podium/bin/podium-video in every first-install image. RepriseOS uses it; Rockbox uses its own MPEG player.\n- Onboarding, erase and reset default to FAT32. The Developer erase row is now simply Erase. HFS+ stays experimental as Erase as HFS+ under Settings > Developer.\n- Normal setup boots the prepared guest. If starting the guest fails, the ready page reads \"Your iPod is ready\" then \"Click start to begin, then connect to your computer to add music, videos, photos, games (or whatever you like)\", with a Start button.\n- Our own RepriseOS extensions are published in repriseOS-extensions/packages/ in ryan-specter/y2linux-vpod and embedded in every image at /data/podium/own-extensions/. The player merges this catalog over the official RepriseOS catalog, so own ids win and offline use still works.\n- Own extensions can carry Linux files in a linux tar.gz payload. YouTube Music does this. The files stage with the extension, apply with backups, restore after a rootfs update, and restore on removal.\n- Added Update Extensions to RepriseOS Get More..., Iridium Get More and Quick Menu Get More. It updates all installed RepriseOS/Iridium/vPod extensions and our Rockbox add-ons. Rockbox add-ons go into every .rockbox and .rockbox-* profile, so they work on any Rockbox fork.\n- Official RepriseOS extensions, homebrew apps and games come from the same catalogs as the RepriseOS Installer desktop app. Click-wheel game zips come from ryan-specter/y2linux-vpod with the y1-community mirror as fallback.\n- All six first-install flavours carry the same host tools, runner, extensions, own packages/Linux payloads, Rockbox add-ons and HFS+ fixes. Only the curated firmware differs.\n- Extras (extension-manager) is version 0.5.0 and shows Update Extensions as its fifth category row. The bridge job for it is op 40.\n\nChecks: the zip was rebuilt after the 24 December video fixes and re-uploaded as rom_y2.zip. Rockbox video playback and held Previous/Next seek were verified on the Colima test bench only. The Y2 was not flashed or measured for Rockbox video on this build. SHA-256 is in SHA256SUMS.\n",
+    "draft": false,
+    "prerelease": false,
+    "created_at": "2026-12-23T14:25:55Z",
+    "published_at": "2026-12-24T03:41:02Z",
+    "html_url": "https://github.com/y1-community/rockbox-vpod/releases/tag/4.0",
+    "icon_url": "https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png",
+    "icon_dark_url": "",
+    "assets": [
+      {
+        "id": 935894888,
+        "name": "rom_y2.zip",
+        "browser_download_url": "https://github.com/y1-community/rockbox-vpod/releases/download/4.0/rom_y2.zip",
+        "size": 107086360,
+        "download_count": 126,
+        "content_type": "application/zip",
+        "created_at": "2026-12-24T17:42:48Z",
+        "updated_at": "2026-12-24T17:43:15Z",
+        "url": "https://api.github.com/repos/y1-community/rockbox-vpod/releases/assets/935894888"
+      },
+      {
+        "id": 935894889,
+        "name": "SHA256SUMS",
+        "browser_download_url": "https://github.com/y1-community/rockbox-vpod/releases/download/4.0/SHA256SUMS",
+        "size": 77,
+        "download_count": 2,
+        "content_type": "application/octet-stream",
+        "created_at": "2026-12-24T17:42:48Z",
+        "updated_at": "2026-12-24T17:42:49Z",
+        "url": "https://api.github.com/repos/y1-community/rockbox-vpod/releases/assets/935894889"
+      }
+    ],
+    "mirror_downloads": 8,
+    "downloads": 134,
+    "download_breakdown": {
+      "tag": "4.0",
+      "mirrors": "y1-community/rockbox-vpod-mirror",
+      "firmware": [
+        {
+          "name": "rom_y2.zip",
+          "url": "https://github.com/y1-community/rockbox-vpod/releases/download/4.0/rom_y2.zip",
+          "downloads": 127,
+          "mirror_downloads": 1
+        }
+      ],
+      "portable": [
+        {
+          "platform": "windows",
+          "name": "rom_y2-windows.zip",
+          "url": "https://github.com/y1-community/rockbox-vpod-mirror/releases/download/4.0/rom_y2-windows.zip",
+          "size": 296725666,
+          "downloads": 2
+        },
+        {
+          "platform": "windows-legacy",
+          "name": "rom_y2-windows-legacy.zip",
+          "url": "https://github.com/y1-community/rockbox-vpod-mirror/releases/download/4.0/rom_y2-windows-legacy.zip",
+          "size": 181818686,
+          "downloads": 1
+        },
+        {
+          "platform": "linux",
+          "name": "rom_y2-linux.zip",
+          "url": "https://github.com/y1-community/rockbox-vpod-mirror/releases/download/4.0/rom_y2-linux.zip",
+          "size": 408662949,
+          "downloads": 1
+        },
+        {
+          "platform": "linux-arm64",
+          "name": "rom_y2-linux-arm64.zip",
+          "url": "https://github.com/y1-community/rockbox-vpod-mirror/releases/download/4.0/rom_y2-linux-arm64.zip",
+          "size": 233566019,
+          "downloads": 1
+        },
+        {
+          "platform": "linux-legacy",
+          "name": "rom_y2-linux-legacy.zip",
+          "url": "https://github.com/y1-community/rockbox-vpod-mirror/releases/download/4.0/rom_y2-linux-legacy.zip",
+          "size": 180233012,
+          "downloads": 1
+        },
+        {
+          "platform": "macos",
+          "name": "rom_y2-macos.zip",
+          "url": "https://github.com/y1-community/rockbox-vpod-mirror/releases/download/4.0/rom_y2-macos.zip",
+          "size": 216235571,
+          "downloads": 1
+        }
+      ]
+    }
+  }
+]

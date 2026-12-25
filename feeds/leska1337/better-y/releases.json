@@ -17,7 +17,7 @@
         "name": "better-Y_3.1.2_v1.2.1.apk",
         "browser_download_url": "https://github.com/Leska1337/better-Y/releases/download/v1.2.1/better-Y_3.1.2_v1.2.1.apk",
         "size": 59897592,
-        "download_count": 14,
+        "download_count": 15,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-12-04T15:28:36Z",
         "updated_at": "2026-12-04T15:28:40Z",
@@ -28,7 +28,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/Leska1337/better-Y/releases/download/v1.2.1/rom.zip",
         "size": 180919261,
-        "download_count": 360,
+        "download_count": 406,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-12-04T15:28:20Z",
         "updated_at": "2026-12-04T15:28:36Z",
@@ -39,15 +39,15 @@
         "name": "rom_type_b.zip",
         "browser_download_url": "https://github.com/Leska1337/better-Y/releases/download/v1.2.1/rom_type_b.zip",
         "size": 180938879,
-        "download_count": 12,
+        "download_count": 13,
         "content_type": "application/x-zip-compressed",
         "created_at": "2026-12-04T15:28:01Z",
         "updated_at": "2026-12-04T15:28:20Z",
         "url": "https://api.github.com/repos/Leska1337/better-Y/releases/assets/832744014"
       }
     ],
-    "mirror_downloads": 95,
-    "downloads": 467,
+    "mirror_downloads": 98,
+    "downloads": 517,
     "download_breakdown": {
       "tag": "v1.2.1",
       "mirrors": "y1-community/better-y-mirror",
@@ -55,13 +55,13 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/Leska1337/better-Y/releases/download/v1.2.1/rom.zip",
-          "downloads": 367,
+          "downloads": 413,
           "mirror_downloads": 7
         },
         {
           "name": "rom_type_b.zip",
           "url": "https://github.com/Leska1337/better-Y/releases/download/v1.2.1/rom_type_b.zip",
-          "downloads": 13,
+          "downloads": 14,
           "mirror_downloads": 1
         }
       ],
@@ -71,7 +71,7 @@
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom-windows.zip",
           "size": 370724576,
-          "downloads": 41
+          "downloads": 44
         },
         {
           "platform": "windows-legacy",

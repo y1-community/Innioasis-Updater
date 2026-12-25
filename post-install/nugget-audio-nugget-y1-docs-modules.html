@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nugget Modules Developer Guide - Innioasis Updater</title>
+  <meta name="description" content="🌐 한국어 kr/MODULES.md English Nugget Modules Developer Guide Modules are self-contained, no-compile background plugins that live on the MicroSD card under /mnt/sdcard/.modu">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/nugget-audio-nugget-y1-docs-modules.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Nugget Modules Developer Guide - Innioasis Updater">
+  <meta property="og:description" content="🌐 한국어 kr/MODULES.md English Nugget Modules Developer Guide Modules are self-contained, no-compile background plugins that live on the MicroSD card under /mnt/sdcard/.modu">
+  <meta property="og:url" content="https://innioasis.app/post-install/nugget-audio-nugget-y1-docs-modules.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nugget Modules Developer Guide - Innioasis Updater">
+  <meta name="twitter:description" content="🌐 한국어 kr/MODULES.md English Nugget Modules Developer Guide Modules are self-contained, no-compile background plugins that live on the MicroSD card under /mnt/sdcard/.modu">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/nugget-audio-nugget-y1-docs-modules.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/nugget-audio-nugget-y1-docs-modules.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y1&amp;software=rockbox-240p-recommended-y1">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Rockbox (240p - recommended) · Y1</p><h1>Nugget Modules Developer Guide</h1><p class="lumen-lead">Community firmware package for the Y1.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y1&amp;software=rockbox-240p-recommended-y1">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y1&amp;software=rockbox-240p-recommended-y1">Install guide</a></div></header><article class="lumen-doc-body"><p>🌐 <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fnugget-audio%2Fnugget-y1%2Fblob%2FHEAD%2Fdocs%2Fkr%2FMODULES.md">한국어</a> | <strong>English</strong></p>
+<h1 id="nugget-modules-developer-guide">Nugget Modules Developer Guide</h1>
+<p><strong>Modules</strong> are self-contained, <strong>no-compile</strong> background plugins that live on the MicroSD card under <code>/mnt/sdcard/.modules/&lt;module_id&gt;/</code>. They run inside the lightweight background daemon <code>nugget-modd</code> (embedded <strong>Lua 5.4</strong> + static OpenSSL 3.2 HTTPS + JSON + crypto + IPC) and can observe and control <strong>Rockbox</strong>, <strong>MeUI</strong>, <strong>YTm</strong>, and <strong>Browser</strong> while you use your device.</p>
+<p>You can enable, disable, configure, trigger actions, and inspect logs for every module directly inside <strong>ConfigApp → Modules</strong>.</p>
+<hr>
+<h2 id="1-directory-layout">1. Directory Layout</h2>
+<p>Every module is a single self-contained folder on the MicroSD card:</p>
+<pre><code class="language-text">/mnt/sdcard/.modules/
+  my_module/
+    MODULE_MANIFEST.NUG   # Required: metadata, target apps, settings &amp; action schema
+    main.lua              # Required: Lua 5.4 entry script
+    config.ini            # Auto-created by ConfigApp when settings are edited
+    status.txt            # Auto-updated via nugget.set_status()
+    module.log            # Auto-updated via nugget.log()</code></pre>
+<p>No compiler, toolchain, or native binary is needed. Drop a folder into <code>/.modules/</code> and press <strong>Rescan Modules</strong> in <strong>ConfigApp → Modules</strong>.</p>
+<hr>
+<h2 id="2-modulemanifestnug-format">2. <code>MODULE_MANIFEST.NUG</code> Format</h2>
+<p><code>MODULE_MANIFEST.NUG</code> uses simple <code>key=value</code> pairs:</p>
+<pre><code class="language-ini">name=ListenBrainz Scrobbler
+name_ko=ListenBrainz 스크로블러
+description=Auto-scrobble Rockbox, MeUI &amp; YTm over Wi-Fi
+description_ko=Rockbox, MeUI, YTm 재생 기록 자동 전송
+version=1.0.0
+author=Nugget
+entry=main.lua
+targets=rockbox,meui,ytm
+tick_sec=60
+enabled=0
+
+# Declarative Settings (auto-rendered by ConfigApp!)
+# Format: setting.&lt;key&gt;=&lt;type&gt;|&lt;label&gt;|&lt;label_ko&gt;|&lt;default&gt;|&lt;extra&gt;
+# Types:  bool, text, password, select (extra=opt1,opt2,...), int (extra=min|max|step)
+setting.user_token=password|User Token|사용자 토큰||
+setting.api_url=text|Server URL|서버 URL|https://api.listenbrainz.org|
+setting.now_playing=bool|Send Now Playing|현재 재생 중 전송|1|
+
+# Declarative Actions (auto-rendered as buttons in ConfigApp!)
+# Format: action.&lt;key&gt;=&lt;label&gt;|&lt;label_ko&gt;
+action.verify_token=Verify Token|토큰 확인
+action.sync_now=Sync Now|지금 동기화</code></pre>
+<h3 id="target-filtering-targets">Target Filtering (<code>targets=</code>)</h3>
+<p>Specify a comma-separated list of software IDs whose events your module wants to receive, or <code>*</code> for all software:</p>
+<ul><li><code>rockbox</code> — Rockbox (both native IPC events and automatic <code>/.scrobbler.log</code> tailing)</li><li><code>meui</code> — MeUI standalone player</li><li><code>ytm</code> — YouTube Music client</li><li><code>browser</code> — WPE WebKit Browser applet</li><li><code>system</code> — System events (<code>wifi.connected</code>, <code>wifi.disconnected</code>, <code>battery.change</code>) — always delivered to active modules</li></ul>
+<hr>
+<h2 id="3-lua-lifecycle-callbacks">3. Lua Lifecycle Callbacks</h2>
+<p>Define any of these global functions in <code>main.lua</code>:</p>
+<pre><code class="language-lua">function on_start()
+    -- Called when the module is loaded/enabled.
+    nugget.set_status(&quot;Ready&quot;)
+end
+
+function on_stop()
+    -- Called when the module is disabled or daemon exits.
+end
+
+function on_event(ev)
+    -- Called whenever a matching software or system event arrives.
+    -- ev is a Lua table: ev.event, ev.app, ev.ts, plus event-specific fields.
+end
+
+function on_tick()
+    -- Called every `tick_sec` seconds (if tick_sec &gt; 0 in manifest).
+end
+
+function on_action(action_key)
+    -- Called when the user triggers an `action.&lt;key&gt;` button in ConfigApp.
+end</code></pre>
+<hr>
+<h2 id="4-events-published-by-software">4. Events Published by Software</h2>
+<table><thead><tr><th>Event</th><th>Apps</th><th>Fields in <code>ev</code></th></tr></thead><tbody><tr><td><code>app.start</code> / <code>app.stop</code></td><td>All</td><td><code>app</code>, <code>ts</code></td></tr><tr><td><code>track.start</code></td><td><code>rockbox</code>, <code>meui</code>, <code>ytm</code></td><td><code>title</code>, <code>artist</code>, <code>album</code>, <code>path</code>, <code>duration_ms</code>, <code>position_ms</code>, <code>playing</code></td></tr><tr><td><code>track.pause</code> / <code>track.resume</code></td><td><code>rockbox</code>, <code>meui</code>, <code>ytm</code></td><td><code>title</code>, <code>artist</code>, <code>album</code>, <code>path</code>, <code>duration_ms</code>, <code>position_ms</code>, <code>playing</code></td></tr><tr><td><code>track.complete</code></td><td><code>rockbox</code>, <code>meui</code>, <code>ytm</code></td><td><code>title</code>, <code>artist</code>, <code>album</code>, <code>path</code>, <code>duration_ms</code>, <code>position_ms</code></td></tr><tr><td><code>volume.change</code></td><td><code>rockbox</code>, <code>meui</code>, <code>ytm</code></td><td><code>value</code></td></tr><tr><td><code>brightness.change</code></td><td><code>meui</code>, <code>ytm</code></td><td><code>value</code> (5–100)</td></tr><tr><td><code>theme.change</code></td><td><code>rockbox</code>, <code>meui</code>, <code>browser</code></td><td><code>theme</code></td></tr><tr><td><code>sleep.enter</code> / <code>sleep.exit</code></td><td><code>meui</code></td><td><code>sleeping</code> (1/0)</td></tr><tr><td><code>page.load</code></td><td><code>browser</code></td><td><code>url</code></td></tr><tr><td><code>wifi.connected</code> / <code>wifi.disconnected</code></td><td><code>system</code></td><td><code>ssid</code></td></tr><tr><td><code>battery.change</code></td><td><code>system</code></td><td><code>battery</code> (0–100)</td></tr><tr><td><code>charging.change</code></td><td><code>system</code></td><td><code>charging</code> (<code>true</code>/<code>false</code>)</td></tr></tbody></table>
+<hr>
+<h2 id="5-nugget-host-api">5. <code>nugget.*</code> Host API</h2>
+<h3 id="logging-status--config">Logging, Status &amp; Config</h3>
+<ul><li><code>nugget.log(msg)</code> — Append timestamped line to <code>module.log</code> (viewable in ConfigApp → View Log).</li><li><code>nugget.set_status(text)</code> — Set the live status subtitle shown in ConfigApp.</li><li><code>nugget.get_config(key [, default])</code> → <code>string</code> — Read a setting from <code>config.ini</code>.</li><li><code>nugget.set_config(key, value)</code> — Persist a setting to <code>config.ini</code>.</li></ul>
+<h3 id="sandboxed-storage-inside-the-modules-own-directory">Sandboxed Storage (inside the module&#x27;s own directory)</h3>
+<ul><li><code>nugget.read_file(rel_path)</code> → <code>string | nil</code></li><li><code>nugget.write_file(rel_path, data)</code> → <code>boolean</code></li><li><code>nugget.append_file(rel_path, data)</code> → <code>boolean</code></li></ul>
+<h3 id="networking-httpshttp-via-openssl-32">Networking (HTTPS/HTTP via OpenSSL 3.2)</h3>
+<ul><li><code>nugget.http_get(url [, headers_table])</code> → <code>status_code, body</code></li><li><code>nugget.http_post(url, body [, content_type [, headers_table]])</code> → <code>status_code, body</code></li></ul>
+<h3 id="json-hashing--url-encoding">JSON, Hashing &amp; URL Encoding</h3>
+<ul><li><code>nugget.json_encode(table_or_val)</code> → <code>string</code></li><li><code>nugget.json_decode(json_str)</code> → <code>table | val | nil</code></li><li><code>nugget.md5(str)</code> / <code>nugget.sha1(str)</code> / <code>nugget.sha256(str)</code> → lowercase hex <code>string</code></li><li><code>nugget.url_encode(str)</code> → percent-encoded <code>string</code></li></ul>
+<h3 id="controlling-software--hardware">Controlling Software &amp; Hardware</h3>
+<ul><li><code>nugget.send_cmd(app, cmd [, arg [, ival]])</code> — Send a command to a specific app (<code>&quot;rockbox&quot;</code>, <code>&quot;meui&quot;</code>, <code>&quot;ytm&quot;</code>, <code>&quot;browser&quot;</code>).</li><li><code>nugget.broadcast_cmd(cmd [, arg [, ival]])</code> — Broadcast a command to all running apps.</li><li><code>nugget.toast(msg)</code> — Show a toast notification in whichever Software app is currently active.</li><li><code>nugget.set_brightness(pct)</code> — Set LCD backlight brightness (1–100%) immediately.</li><li><code>nugget.vibrate(ms)</code> — Trigger haptic motor pulse (10–500 ms).</li><li><code>nugget.list_dir(rel_sd_path)</code> → <code>table</code> — List files/folders inside <code>/mnt/sdcard/&lt;rel_sd_path&gt;</code> (e.g. <code>nugget.list_dir(&quot;/.rockbox/themes&quot;)</code>).</li></ul>
+<h4 id="full-software-command-matrix">Full Software Command Matrix</h4>
+<table><thead><tr><th>Software</th><th>Supported <code>cmd</code> Values</th></tr></thead><tbody><tr><td><strong><code>rockbox</code></strong></td><td><code>play</code>, <code>pause</code>, <code>toggle</code>, <code>next</code>, <code>prev</code>, <code>seek</code> (<code>ival</code> ms), <code>volume</code> (<code>ival</code> 0–100), <strong><code>set_theme</code></strong> (<code>arg</code> = <code>.cfg</code> path or theme name, reloads skins live!), <strong><code>set_setting</code></strong> (<code>arg</code> = any Rockbox <code>config.cfg</code> key:value line, e.g. <code>&quot;eq enabled: on&quot;</code>), <code>set_brightness</code> (<code>ival</code> 0–100), <code>backlight</code> (<code>ival</code> 1/0), <code>set_shuffle</code> (<code>ival</code> 1/0), <code>set_repeat</code> (<code>ival</code> 0–4), <code>set_sleep</code> (<code>ival</code> minutes), <code>toast</code> (<code>arg</code>)</td></tr><tr><td><strong><code>meui</code></strong></td><td><code>play</code>, <code>pause</code>, <code>toggle</code>, <code>next</code>, <code>prev</code>, <code>seek</code> (<code>ival</code> ms), <code>volume</code> (<code>ival</code> 0–100), <strong><code>set_theme</code></strong> (<code>&quot;light&quot;</code>/<code>&quot;dark&quot;</code>), <strong><code>set_wallpaper</code></strong> (image path or <code>&quot;clear&quot;</code>), <strong><code>set_font</code></strong> (<code>.ttf</code> path or <code>&quot;default&quot;</code>), <code>set_brightness</code> (<code>ival</code> 5–100), <code>set_shuffle</code> (<code>ival</code> 1/0), <code>set_repeat</code> (<code>ival</code> 0–2), <code>play_playlist</code> (<code>arg</code> = playlist name), <code>sleep</code>, <code>wake</code>, <code>toast</code> (<code>arg</code>)</td></tr><tr><td><strong><code>ytm</code></strong></td><td><code>play</code>, <code>pause</code>, <code>toggle</code>, <code>next</code>, <code>prev</code>, <code>seek</code> (<code>ival</code> ms), <code>volume</code> (<code>ival</code> 0–100), <code>set_brightness</code> (<code>ival</code> 10–100), <code>set_shuffle</code> (<code>ival</code> 1/0), <code>set_repeat</code> (<code>ival</code> 0–2), <code>set_autoplay</code> (<code>ival</code> 1/0), <code>set_quality</code> (<code>&quot;high&quot;</code>/<code>&quot;normal&quot;</code>), <code>sleep</code>, <code>wake</code>, <code>toast</code> (<code>arg</code>)</td></tr><tr><td><strong><code>browser</code></strong></td><td><code>open_url</code> (<code>arg</code>), <strong><code>set_theme</code></strong> (<code>&quot;light&quot;</code>/<code>&quot;dark&quot;</code>), <code>set_zoom</code> (<code>ival</code> 50–200), <code>set_brightness</code> (<code>ival</code>), <code>volume</code> (<code>ival</code> 0–100), <code>reload</code>, <code>back</code>, <code>forward</code>, <code>home</code>, <code>clear_cache</code>, <code>toast</code> (<code>arg</code>)</td></tr></tbody></table>
+<h3 id="clean-screen--audio-takeover-configapp-meui-design-api">Clean Screen &amp; Audio Takeover (ConfigApp MeUI Design API)</h3>
+<p>Modules can temporarily take full ownership of the Y1 framebuffer (<code>/dev/fb0</code>), buttons, and audio output (<code>/dev/eac</code>) cleanly from whichever Software is running, render native ConfigApp-styled UI with anti-aliased TTF fonts, and hand ownership right back when finished:</p>
+<pre><code class="language-lua">if nugget.acquire_screen() then
+    -- Option A: One-call ConfigApp-styled modal dialog
+    nugget.ui_dialog(&quot;Break Time&quot;, &quot;Take a 5 minute stretch!&quot;, &quot;OK&quot;, 10)
+
+    -- Option B: Full custom ConfigApp-styled screen
+    nugget.ui_begin(&quot;My Module&quot;)
+    nugget.ui_list_item(0, &quot;First Option&quot;, &quot;Subtitle text&quot;, &quot;ON&quot;, true)
+    nugget.ui_list_item(1, &quot;Second Option&quot;, &quot;More info&quot;, &quot;&quot;, false)
+    nugget.ui_button(140, 290, 200, 48, &quot;Close&quot;, true)
+    nugget.ui_present()
+    while not nugget.ui_poll_button(100) do end
+
+    nugget.release_screen() -- Active app immediately resumes &amp; redraws!
+end</code></pre>
+<ul><li><code>nugget.acquire_screen()</code> / <code>nugget.release_screen()</code></li><li><code>nugget.ui_begin(title)</code> — Draws ConfigApp&#x27;s MeUI header pill, battery badge, and clock.</li><li><code>nugget.ui_card(x, y, w, h [, selected])</code>, <code>nugget.ui_list_item(row, title, sub, badge, selected)</code>, <code>nugget.ui_button(x, y, w, h, label, selected)</code>, <code>nugget.ui_dialog(title, body, btn [, timeout_s])</code>.</li><li><code>nugget.ui_text(x, y, str, size_px [, color])</code>, <code>nugget.ui_clear([color])</code>, <code>nugget.ui_rect(...)</code>, <code>nugget.ui_round_rect(...)</code>, <code>nugget.ui_present()</code>, <code>nugget.ui_poll_button(timeout_ms)</code>.</li><li><code>nugget.acquire_audio()</code> / <code>nugget.release_audio()</code> / <code>nugget.play_tone(freq_hz, dur_ms [, vol_pct])</code>.</li></ul>
+<h3 id="native-module-automations">Native Module Automations</h3>
+<p>Every module&#x27;s <code>action.&lt;key&gt;</code> can be automated directly in <strong>ConfigApp → Modules → <code>&lt;Module&gt;</code> → Auto: <code>&lt;Action&gt;</code></strong> (persisted as <code>auto.&lt;action&gt;=&lt;trigger&gt;</code> in <code>config.ini</code>):</p>
+<ul><li><code>event:app.start</code>, <code>event:wifi.connected</code>, <code>event:bt.connected</code>, <code>event:charging.change</code></li><li><code>battery_low</code> (&lt;= 15% and not charging)</li><li><code>time:HH:MM</code> (e.g. <code>time:07:00</code>, <code>time:19:00</code>, <code>time:22:00</code>)</li></ul>
+<h3 id="system-telemetry--live-state">System Telemetry &amp; Live State</h3>
+<ul><li><code>nugget.get_state()</code> → <code>table</code> (<code>app</code>, <code>playing</code>, <code>title</code>, <code>artist</code>, <code>album</code>, <code>path</code>, <code>volume</code>, <code>brightness</code>, <code>sleeping</code>, <code>bt_connected</code>, <code>jack_inserted</code>, <code>url</code>, <code>wifi_connected</code>, <code>wifi_ssid</code>, <code>battery</code>, <code>charging</code>)</li><li><code>nugget.get_time_parts()</code> → <code>table</code> (<code>year</code>, <code>month</code>, <code>day</code>, <code>hour</code>, <code>min</code>, <code>sec</code>, <code>wday</code>)</li><li><code>nugget.wifi_connected()</code> → <code>boolean</code></li><li><code>nugget.wifi_ssid()</code> → <code>string</code></li><li><code>nugget.battery_pct()</code> → <code>integer</code></li><li><code>nugget.is_charging()</code> → <code>boolean</code></li><li><code>nugget.active_app()</code> → <code>string</code></li><li><code>nugget.time()</code> → Unix timestamp (<code>integer</code>)</li><li><code>nugget.sdcard_dir()</code> → MicroSD mount path (<code>string</code>)</li></ul>
+<hr>
+<h2 id="6-built-in-modules">6. Built-in Modules</h2>
+<ol><li><strong><code>day_night_theme</code></strong> — Day/Night Auto Theme: switches Rockbox <code>.cfg</code> themes, MeUI light/dark mode, Browser light/dark mode, and optional brightness (supports native Module Automations!).</li><li><strong><code>listenbrainz</code></strong> — ListenBrainz Scrobbler: submits <code>playing_now</code> and batched offline <code>import</code> listens via ListenBrainz API v1 (also compatible with self-hosted Maloja/Koito servers) across Rockbox, MeUI, and YTm.</li><li><strong><code>stats</code></strong> — Listening Stats: records every completed track across all players to <code>history.csv</code> and <code>stats.json</code>, updates live play count/minutes, and shows your top artist.</li><li><strong><code>webhook</code></strong> — Webhook Now Playing: POSTs formatted Discord or generic JSON payloads to any webhook URL over Wi-Fi.</li></ol></article><p class="lumen-doc-footer-note">These are Rockbox (240p - recommended)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y1&amp;software=rockbox-240p-recommended-y1">nugget-audio's <em>Rockbox (240p - recommended)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=nugget-audio%2Fnugget-y1&amp;software=rockbox-240p-recommended-y1" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

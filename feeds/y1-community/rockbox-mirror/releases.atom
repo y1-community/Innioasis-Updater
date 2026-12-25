@@ -105,7 +105,7 @@ A few notes:
     <link rel="alternate" type="text/html" href="https://github.com/y1-community/rockbox-mirror/releases/tag/stable-v0.6.1"/>
     <innioasis:tag_name>stable-v0.6.1</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>124</innioasis:downloads>
+    <innioasis:downloads>127</innioasis:downloads>
     <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rockbox.apk" title="rockbox.apk" length="16533880" type="application/vnd.android.package-archive" innioasis:download_count="2" innioasis:asset_id="741791209"/>
     <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom-linux-arm64.zip" title="rom-linux-arm64.zip" length="648959476" type="application/zip" innioasis:download_count="3" innioasis:asset_id="789271315"/>
     <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom-linux-legacy.zip" title="rom-linux-legacy.zip" length="595626423" type="application/zip" innioasis:download_count="3" innioasis:asset_id="781523164"/>
@@ -113,7 +113,7 @@ A few notes:
     <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom-macos.zip" title="rom-macos.zip" length="631628994" type="application/zip" innioasis:download_count="11" innioasis:asset_id="781523629"/>
     <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom-windows-legacy.zip" title="rom-windows-legacy.zip" length="597212140" type="application/zip" innioasis:download_count="7" innioasis:asset_id="781523162"/>
     <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom-windows.zip" title="rom-windows.zip" length="712119168" type="application/zip" innioasis:download_count="69" innioasis:asset_id="781523169"/>
-    <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom.zip" title="rom.zip" length="580899192" type="application/zip" innioasis:download_count="10" innioasis:asset_id="741791205"/>
+    <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom.zip" title="rom.zip" length="580899192" type="application/zip" innioasis:download_count="12" innioasis:asset_id="741791205"/>
     <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom_type_b-linux-arm64.zip" title="rom_type_b-linux-arm64.zip" length="562926948" type="application/zip" innioasis:download_count="1" innioasis:asset_id="789271319"/>
     <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom_type_b-linux-legacy.zip" title="rom_type_b-linux-legacy.zip" length="509593913" type="application/zip" innioasis:download_count="1" innioasis:asset_id="781525083"/>
     <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom_type_b-linux.zip" title="rom_type_b-linux.zip" length="738023878" type="application/zip" innioasis:download_count="1" innioasis:asset_id="789271317"/>
@@ -121,8 +121,8 @@ A few notes:
     <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom_type_b-windows-legacy.zip" title="rom_type_b-windows-legacy.zip" length="511179628" type="application/zip" innioasis:download_count="1" innioasis:asset_id="781523794"/>
     <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom_type_b-windows.zip" title="rom_type_b-windows.zip" length="626086640" type="application/zip" innioasis:download_count="1" innioasis:asset_id="781523708"/>
     <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom_type_b.zip" title="rom_type_b.zip" length="494866664" type="application/zip" innioasis:download_count="2" innioasis:asset_id="741791203"/>
-    <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/stats.txt" title="stats.txt" length="6329" type="text/plain; charset=utf-8" innioasis:download_count="2" innioasis:asset_id="880890995"/>
-    <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/update.zip" title="update.zip" length="100114970" type="application/zip" innioasis:download_count="2" innioasis:asset_id="741791279"/>
+    <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/stats.txt" title="stats.txt" length="6329" type="text/plain; charset=utf-8" innioasis:download_count="3" innioasis:asset_id="880890995"/>
+    <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/update.zip" title="update.zip" length="100114970" type="application/zip" innioasis:download_count="3" innioasis:asset_id="741791279"/>
     <content type="text">&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=rockbox-y1%2Frockbox&amp;amp;tag=stable-v0.6.1#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/rockbox-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;
@@ -425,12 +425,12 @@ Used for building ROM releases
     <link rel="alternate" type="text/html" href="https://github.com/y1-community/rockbox-mirror/releases/tag/stable-v0.5"/>
     <innioasis:tag_name>stable-v0.5</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>32</innioasis:downloads>
+    <innioasis:downloads>34</innioasis:downloads>
     <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rockbox.apk" title="rockbox.apk" length="16402741" type="application/vnd.android.package-archive" innioasis:download_count="2" innioasis:asset_id="706394550"/>
     <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom-linux-arm64.zip" title="rom-linux-arm64.zip" length="660397249" type="application/zip" innioasis:download_count="2" innioasis:asset_id="789084177"/>
     <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom-linux-legacy.zip" title="rom-linux-legacy.zip" length="607064188" type="application/zip" innioasis:download_count="2" innioasis:asset_id="781069919"/>
     <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom-linux.zip" title="rom-linux.zip" length="835494179" type="application/zip" innioasis:download_count="2" innioasis:asset_id="789084165"/>
-    <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom-macos.zip" title="rom-macos.zip" length="643066766" type="application/zip" innioasis:download_count="3" innioasis:asset_id="781070449"/>
+    <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom-macos.zip" title="rom-macos.zip" length="643066766" type="application/zip" innioasis:download_count="5" innioasis:asset_id="781070449"/>
     <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom-windows-legacy.zip" title="rom-windows-legacy.zip" length="608649903" type="application/zip" innioasis:download_count="3" innioasis:asset_id="781069923"/>
     <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom-windows.zip" title="rom-windows.zip" length="723556941" type="application/zip" innioasis:download_count="8" innioasis:asset_id="781069918"/>
     <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom.zip" title="rom.zip" length="533713502" type="application/zip" innioasis:download_count="2" innioasis:asset_id="733339313"/>
