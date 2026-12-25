@@ -26,13 +26,13 @@
   <meta name="author" content="Innioasis and Ryan Specter">
   <meta name="creator" content="Innioasis and Ryan Specter">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Developers | Add custom firmware to Innioasis Updater CE - Innioasis Firmware Downloads</title>
-  <meta name="description" content="Developer documentation for adding a custom Innioasis Y1 or Y2 firmware to Updater CE: fork the repository, publish rom.zip assets, edit slidia_manifest.xml, test, and open a pull request.">
+  <title>Developers | Make custom firmware for Innioasis Y1 and Y2 - Innioasis Firmware Downloads</title>
+  <meta name="description" content="Developer documentation for custom Innioasis Y1 and Y2 firmware: start from an Android base ROM, a Linux base such as Y2Linux, or an iPod classic firmware in Iridium + vPod, publish release assets, edit slidia_manifest.xml, test, and open a pull request.">
   <meta name="keywords" content="Innioasis Updater developer guide, slidia_manifest.xml, custom firmware, Y1 ROM, Y2 ROM, rom.zip, rom_type_b.zip, rom_y2.zip, release assets">
   <link rel="canonical" href="https://innioasis.app/developers.html">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Developers | Add custom firmware to Innioasis Updater CE - Innioasis Firmware Downloads">
-  <meta property="og:description" content="Developer documentation for adding a custom Innioasis Y1 or Y2 firmware to Updater CE: fork the repository, publish rom.zip assets, edit slidia_manifest.xml, test, and open a pull request.">
+  <meta property="og:title" content="Developers | Make custom firmware for Innioasis Y1 and Y2 - Innioasis Firmware Downloads">
+  <meta property="og:description" content="Developer documentation for custom Innioasis Y1 and Y2 firmware: start from an Android base ROM, a Linux base such as Y2Linux, or an iPod classic firmware in Iridium + vPod, publish release assets, edit slidia_manifest.xml, test, and open a pull request.">
   <meta property="og:url" content="https://innioasis.app/developers.html">
   <meta property="og:image" content="https://innioasis.app/assets/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -130,16 +130,39 @@
     <header>
       <p class="lumen-kicker">For firmware developers</p>
       <h1>Add your firmware to Updater CE.</h1>
-      <p class="lead">Updater CE is the community catalogue and installer for custom firmware. Develop your project from a base ROM, publish it as a public repository with the correct release assets, add the model entries to <code>slidia_manifest.xml</code>, test the model filters, and open a pull request. One repository can serve every model it supports.</p>
+      <p class="lead">Updater CE is the community catalogue and installer for custom firmware. For the Innioasis Y2 there are three ways to start: use an Android base firmware, use a Linux base (fork Y2Linux), or build for iPod classic and run it in Iridium + vPod. Publish your project as a public repository with the correct release assets, add the model entries to <code>slidia_manifest.xml</code>, test the model filters, and open a pull request. One repository can serve every model it supports.</p>
       <div class="lumen-actions">
         <a class="lumen-button lumen-button--primary" href="https://github.com/ryan-specter/updater-ce-neo" target="_blank" rel="noopener noreferrer">View the Updater CE source</a>
         <a class="lumen-button" href="firmware.html">Browse Software Downloads</a>
       </div>
     </header>
 
+<section class="lumen-guide-section" aria-labelledby="paths-title" id="paths">
+      <h2 id="paths-title">Choose your starting point</h2>
+      <p>There are three ways to make custom firmware for the Innioasis Y2. Pick the one that matches what you are building, then publish it with the release and manifest steps on this page. The release assets and manifest process are the same for all three.</p>
+      <div class="lumen-grid">
+        <article class="lumen-card">
+          <small>1 · Android base</small>
+          <h3>Use an Android base firmware</h3>
+          <p>Start from a clean Android base ROM whose radios are enabled. The Y1 and Y2 base ROM table is below. This is the path for Android launchers, players and system mods.</p>
+        </article>
+        <article class="lumen-card">
+          <small>2 · Linux base</small>
+          <h3>Use a Linux base</h3>
+          <p>Fork <a href="https://github.com/SchulzCode/Y2Linux" target="_blank" rel="noopener noreferrer">Y2Linux</a>, the Linux platform for the Y2, when you want your own Linux distribution. Iridium is a Y2Linux-based distribution with the selector, desktop, onboarding, radio and power services, and the vPod runtime; fork Iridium if you want that base. See the <a href="https://ryan-specter.github.io/y2linux-vpod/developers/">Iridium and vPod developer guide</a>.</p>
+        </article>
+        <article class="lumen-card">
+          <small>3 · iPod classic firmware</small>
+          <h3>Build for iPod classic and run it in Iridium + vPod</h3>
+          <p>Keep your iPod classic firmware (RepriseOS, RevisionOS, Rockbox or a Rockbox fork, or an iPod classic 2.0.5 build) and package it for the Y2 with <a href="https://github.com/ryan-specter/y2linux-vpod" target="_blank" rel="noopener noreferrer">Iridium + vPod</a>. vPod provides the iPod classic hardware and Iridium provides the Linux side, Wi-Fi, Bluetooth, USB and onboarding. The repository includes AI agent skills for building, testing on a Y2 over SSH or building blind, extensions and releases: start at the <a href="https://github.com/ryan-specter/y2linux-vpod/blob/main/docs/DEVELOPERS.md" target="_blank" rel="noopener noreferrer">developer guide</a>.</p>
+        </article>
+      </div>
+      <p class="lumen-meta">Publish a Y2 system package with the release asset name <code>rom_y2.zip</code>. Keep Y1 assets separate, and see <a href="https://innioasis.app/developers.html#packages-title">the asset names below</a> for every model.</p>
+    </section>
+
 <section class="lumen-guide-section" aria-labelledby="base-roms-title">
-      <h2 id="base-roms-title">Start from a base ROM</h2>
-      <p>Base ROMs give custom firmware developers a clean Android foundation with the wireless radio chips enabled. On the Y1 they enable Wi-Fi and GPS alongside the factory Bluetooth and FM; on the Y2 they enable Wi-Fi, GPS, and FM alongside the factory Bluetooth.</p>
+      <h2 id="base-roms-title">Android base firmware</h2>
+      <p>This is path 1. Base ROMs give custom firmware developers a clean Android foundation with the wireless radio chips enabled. On the Y1 they enable Wi-Fi and GPS alongside the factory Bluetooth and FM; on the Y2 they enable Wi-Fi, GPS, and FM alongside the factory Bluetooth.</p>
       <div class="lumen-table-wrap">
         <table class="lumen-doc-table">
           <caption class="lumen-visually-hidden">Base ROM downloads for custom firmware development, with the Android version and wireless features each one enables</caption>
@@ -203,6 +226,7 @@
         <li><strong>Test the catalogue.</strong> Run Updater from the edited checkout. Select Y1 and confirm the project shows the Y1 assets. Select Y2 and confirm it shows the Y2 release. Check Type A and Type B separately when both are published.</li>
         <li><strong>Open a pull request.</strong> Push the manifest change to your fork and open a pull request against the upstream Updater CE repository. Include the project link, supported models, release tag, asset names, and the devices you tested.</li>
       </ol>
+      <p>Building from a Linux base (path 2) or an iPod classic firmware in Iridium + vPod (path 3)? Use the <a href="https://ryan-specter.github.io/y2linux-vpod/developers/">Iridium and vPod developer guide</a> and its AI agent skills to build and test the Y2 package, then publish the same <code>rom_y2.zip</code> and open the manifest pull request here. Iridium + vPod releases keep their release tag equal to the firmware version and publish <code>rom_y2.zip</code> as the full-install asset.</p>
     </section>
 
 <section class="lumen-guide-section" aria-labelledby="manifest-title">
@@ -524,6 +548,8 @@
       <div class="lumen-actions">
         <a class="lumen-button lumen-button--primary" href="https://github.com/ryan-specter/updater-ce-neo/fork" target="_blank" rel="noopener noreferrer">Fork Updater CE</a>
         <a class="lumen-button" href="https://github.com/y1-community/Innioasis-Updater/blob/main/slidia_manifest.xml" target="_blank" rel="noopener noreferrer">See the manifest</a>
+        <a class="lumen-button" href="https://ryan-specter.github.io/y2linux-vpod/developers/" target="_blank" rel="noopener noreferrer">Iridium + vPod developer guide</a>
+        <a class="lumen-button" href="https://github.com/SchulzCode/Y2Linux" target="_blank" rel="noopener noreferrer">Y2Linux source</a>
         <a class="lumen-button" href="support_devs.html">Community contribution notes</a>
         <a class="lumen-button" href="troubleshooting.html">Troubleshooting</a>
       </div>
@@ -531,7 +557,7 @@
 
     <section class="lumen-guide-section" aria-labelledby="skills-title">
       <h2 id="skills-title">Modding skills for AI agents</h2>
-      <p>The repository's <code>skills/</code> directory is a source-grounded knowledge base for agents working on Y1 and Y2 hardware, firmware, themes and apps. Each skill names the project files its claims come from, so an agent can check a fact before changing a device.</p>
+      <p>The repository's <code>skills/</code> directory is a source-grounded knowledge base for agents working on Y1 and Y2 hardware, firmware, themes and apps. Each skill names the project files its claims come from, so an agent can check a fact before changing a device. If you are building for iPod classic in Iridium + vPod, the <a href="https://github.com/ryan-specter/y2linux-vpod/blob/main/docs/DEVELOPERS.md" target="_blank" rel="noopener noreferrer">Iridium and vPod developer guide</a> and its skills cover the three Y2 starting points, testing from Iridium Full over SSH, extensions and Rockbox add-ons, and releasing a single-firmware <code>rom_y2.zip</code>.</p>
       <div class="lumen-grid">
         <article class="lumen-card">
           <small>Start here</small>
@@ -557,6 +583,11 @@
           <small>Themes</small>
           <h3><a href="https://github.com/y1-community/Innioasis-Updater/blob/main/skills/theme-authoring/SKILL.md" target="_blank" rel="noopener noreferrer">Theme and skin authoring</a></h3>
           <p>Y1 config.json themes, Rockbox WPS/SBS, Reborn skins and Y2Player skin format v2.</p>
+        </article>
+        <article class="lumen-card">
+          <small>Iridium + vPod</small>
+          <h3><a href="https://github.com/ryan-specter/y2linux-vpod/tree/main/.agents/skills" target="_blank" rel="noopener noreferrer">Iridium and vPod developer skills</a></h3>
+          <p><code>y2-ipod-firmware</code>, <code>y2-iridium-lab</code>, <code>y2-firmware-extensions</code> and <code>y2-firmware-release</code>: bring an iPod classic firmware to the Y2, test from Iridium Full over SSH, write extensions and Rockbox add-ons, and publish <code>rom_y2.zip</code>.</p>
         </article>
         <article class="lumen-card">
           <small>All skills</small>
