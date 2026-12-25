@@ -40,16 +40,34 @@ to the updater, flashing, or the site runtime.
 - Coverage of `i18n/strings/en.json` (84,359 strings) moved by 32 keys on each
   of those 30 locales. Bands did not change. See `INVENTORY.md`.
 
+## Done in batch 4
+
+- 117 shared site-shell strings that other launch catalogs already had, filled
+  for the thin launch catalogs `bn`, `ms`, and `fil`. They are navigation,
+  footer, language-picker, landing, toolbar, and repeated install-chrome
+  labels. Creator titles, SEO dumps, and comma- or full-stop-leading
+  fragments were left out.
+- Stored in `i18n/reviewed/site-shell-thin-launch.json`. Catalogs were updated
+  only where a key was missing or still identical to English. Existing
+  translations were not overwritten. Polish was not edited.
+- The same missing keys were filled in `pt-BR` (28), `da` (6), `fi` (3), and
+  `no` (5) without replacing a value that already differed from English.
+- Coverage of `i18n/strings/en.json` (84,359 strings): `bn` 1.52% → 1.65%,
+  `ms` 1.40% → 1.53%, `fil` 1.31% → 1.45%. Bands did not change. See
+  `INVENTORY.md`.
+
 ## P1 — live install copy that is still English
 
 Sentences that start with a comma or a full stop are still English on about
 26 install pages (the link splits a paragraph into two text nodes). Fix those
 in the pages. Do not translate the fragment as if it were a heading.
 
-`bn`, `ms`, and `fil` now have this install set, and they are still the thin
-launch catalogs (1.52%, 1.40%, and 1.31% of the source list, against about 7%
-for German, French, Japanese, and the others). They need the shared shell as a
-set, not another handful of strings.
+`bn`, `ms`, and `fil` now have this install set and the batch 4 site-shell
+set. They are still the thin launch catalogs (1.65%, 1.53%, and 1.45% of the
+source list, against about 7% for German, French, Japanese, and the others).
+The next thin-catalog pass should take the remaining shared hub and landing
+sentences that are still English in those three catalogs, including landing
+copy that the other launch catalogs also still lack.
 
 A5, D1, Q3E, and Q8 do not use those four lines in the current extract. Their
 longer one-off hub sentences stay with the long tail.
