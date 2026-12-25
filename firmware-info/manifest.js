@@ -161,10 +161,10 @@ window.INNIOASIS_README_PAGES = {
     ]
   },
   "y1-community/rockbox-vpod": {
-    "name": "Rockbox (240p)",
+    "name": "Rockbox (240p - iPod6g)",
     "page": "firmware-info/y1-community-rockbox-vpod.html",
     "slugs": [
-      "rockbox-240p-y2"
+      "rockbox-240p-ipod6g-y2"
     ]
   },
   "y1-community/sr1-stock-rom": {
