@@ -1,0 +1,618 @@
+{
+  "note": "Shared site-shell, core UI, navigation, footer, landing, and toolbar strings that other launch catalogs already had, filled for the thin launch catalogs bn, ms, and fil. A few missing keys in pt-BR, da, fi, and no are included. Product names, nightly, USB, and OS names stay as written. Existing catalog translations were not overwritten. Polish was not edited.",
+  "source": "en",
+  "strings": {
+    "Software & Guides": {
+      "bn": "সফটওয়্যার ও নির্দেশিকা",
+      "ms": "Perisian & Panduan",
+      "fil": "Software at mga Gabay",
+      "pt-BR": "Software e guias"
+    },
+    "Developers": {
+      "bn": "ডেভেলপার",
+      "ms": "Pembangun",
+      "fil": "Mga Developer",
+      "pt-BR": "Desenvolvedores"
+    },
+    "Rockbox on Innioasis": {
+      "bn": "Innioasis-এ Rockbox",
+      "ms": "Rockbox pada Innioasis",
+      "fil": "Rockbox sa Innioasis",
+      "pt-BR": "Rockbox no Innioasis"
+    },
+    "Rondo for Y1": {
+      "bn": "Y1-এর জন্য Rondo",
+      "ms": "Rondo untuk Y1",
+      "fil": "Rondo para sa Y1",
+      "pt-BR": "Rondo para Y1",
+      "da": "Rondo til Y1",
+      "no": "Rondo for Y1-spilleren"
+    },
+    "Discord Server": {
+      "bn": "Discord সার্ভার",
+      "ms": "Pelayan Discord",
+      "fil": "Server ng Discord",
+      "pt-BR": "Servidor do Discord",
+      "da": "Discord-server",
+      "no": "Discord-server"
+    },
+    "r/innioasis on Reddit": {
+      "bn": "Reddit-এ r/innioasis",
+      "ms": "r/innioasis di Reddit",
+      "fil": "r/innioasis sa Reddit",
+      "pt-BR": "r/innioasis no Reddit"
+    },
+    "Updater CE Source Code": {
+      "bn": "Updater CE সোর্স কোড",
+      "ms": "Kod Sumber Updater CE",
+      "fil": "Source Code ng Updater CE",
+      "pt-BR": "Código-fonte do Updater CE"
+    },
+    "Support Independent Projects": {
+      "bn": "স্বাধীন প্রকল্পগুলোকে সহায়তা করুন",
+      "ms": "Sokong projek bebas",
+      "fil": "Suportahan ang mga independiyenteng proyekto"
+    },
+    "Credits": {
+      "bn": "কৃতজ্ঞতা",
+      "ms": "Penghargaan",
+      "fil": "Mga Credit",
+      "pt-BR": "Créditos",
+      "da": "Anerkendelser"
+    },
+    "Installation Guide": {
+      "bn": "ইনস্টলেশন নির্দেশিকা",
+      "ms": "Panduan pemasangan",
+      "fil": "Gabay sa pag-install",
+      "pt-BR": "Guia de instalação"
+    },
+    "Privacy settings": {
+      "bn": "গোপনীয়তা সেটিংস",
+      "ms": "Tetapan privasi",
+      "fil": "Mga setting ng privacy",
+      "pt-BR": "Configurações de privacidade"
+    },
+    "Copyleft - Innioasis and Ryan Specter": {
+      "bn": "Copyleft - Innioasis ও Ryan Specter",
+      "ms": "Copyleft - Innioasis dan Ryan Specter",
+      "fil": "Copyleft - Innioasis at Ryan Specter",
+      "pt-BR": "Copyleft - Innioasis e Ryan Specter"
+    },
+    "Read more →": {
+      "bn": "আরও পড়ুন →",
+      "ms": "Baca lagi →",
+      "fil": "Magbasa pa →",
+      "pt-BR": "Leia mais →"
+    },
+    "All notices →": {
+      "bn": "সব বিজ্ঞপ্তি →",
+      "ms": "Semua notis →",
+      "fil": "Lahat ng notice →",
+      "pt-BR": "Todos os avisos →"
+    },
+    "About & Editorial": {
+      "bn": "পরিচিতি ও সম্পাদকীয়",
+      "ms": "Perihal & Editorial",
+      "fil": "Tungkol at Editorial",
+      "pt-BR": "Sobre e editorial"
+    },
+    "High contrast": {
+      "bn": "উচ্চ কনট্রাস্ট",
+      "ms": "Kontras tinggi",
+      "fil": "Mataas na contrast",
+      "pt-BR": "Alto contraste"
+    },
+    "Auto": {
+      "ms": "Automatik",
+      "fil": "Awtomatiko",
+      "pt-BR": "Automático",
+      "da": "Automatisk",
+      "fi": "Automaattinen",
+      "no": "Automatisk"
+    },
+    "Themes": {
+      "bn": "থিম",
+      "ms": "Tema",
+      "fil": "Mga Tema"
+    },
+    "Software Updates": {
+      "bn": "সফটওয়্যার আপডেট",
+      "ms": "Kemas kini perisian",
+      "fil": "Mga Update ng Software",
+      "pt-BR": "Atualizações de software"
+    },
+    "Get Updater": {
+      "bn": "Updater নিন",
+      "ms": "Dapatkan Updater",
+      "fil": "Kunin ang Updater"
+    },
+    "Firmware archive": {
+      "bn": "ফার্মওয়্যার সংরক্ষণাগার",
+      "ms": "Arkib perisian tegar",
+      "fil": "Archive ng firmware"
+    },
+    "One-click installer for Windows, macOS & Linux": {
+      "bn": "Windows, macOS ও Linux-এর জন্য এক ক্লিকের ইনস্টলার",
+      "ms": "Pemasang satu klik untuk Windows, macOS & Linux",
+      "fil": "One-click installer para sa Windows, macOS at Linux"
+    },
+    "Themes for Innioasis Y1 & Y2 players": {
+      "bn": "Innioasis Y1 ও Y2 প্লেয়ারের থিম",
+      "ms": "Tema untuk pemain Innioasis Y1 & Y2",
+      "fil": "Mga tema para sa Innioasis Y1 at Y2 player"
+    },
+    "Dismiss": {
+      "bn": "বন্ধ করুন",
+      "ms": "Tutup",
+      "fil": "I-dismiss"
+    },
+    "Notice": {
+      "bn": "বিজ্ঞপ্তি",
+      "ms": "Notis",
+      "fil": "Abiso",
+      "pt-BR": "Aviso"
+    },
+    "Open the linked page": {
+      "bn": "লিঙ্ক করা পাতা খুলুন",
+      "ms": "Buka halaman terpaut",
+      "fil": "Buksan ang naka-link na pahina"
+    },
+    "Choose site colour theme": {
+      "bn": "সাইটের রঙের থিম বেছে নিন",
+      "ms": "Pilih tema warna tapak",
+      "fil": "Pumili ng theme ng kulay ng site"
+    },
+    "Open navigation menu": {
+      "bn": "নেভিগেশন মেনু খুলুন",
+      "ms": "Buka menu navigasi",
+      "fil": "Buksan ang menu ng navigation"
+    },
+    "Close navigation menu": {
+      "bn": "নেভিগেশন মেনু বন্ধ করুন",
+      "ms": "Tutup menu navigasi",
+      "fil": "Isara ang menu ng navigation"
+    },
+    "Innioasis Firmware Archive": {
+      "bn": "Innioasis ফার্মওয়্যার সংরক্ষণাগার",
+      "ms": "Arkib Perisian Tegar Innioasis",
+      "fil": "Arkibo ng Innioasis Firmware"
+    },
+    "Innioasis Firmware Downloads": {
+      "bn": "Innioasis ফার্মওয়্যার ডাউনলোড",
+      "ms": "Muat Turun Perisian Tegar Innioasis",
+      "fil": "Mga Download ng Innioasis Firmware"
+    },
+    "Player manuals": {
+      "bn": "প্লেয়ার ম্যানুয়াল",
+      "ms": "Manual pemain",
+      "fil": "Mga manwal ng player"
+    },
+    "Innioasis Community": {
+      "bn": "Innioasis কমিউনিটি",
+      "ms": "Komuniti Innioasis",
+      "fil": "Komunidad ng Innioasis"
+    },
+    "Developer Guide & Tooling": {
+      "bn": "ডেভেলপার নির্দেশিকা ও টুল",
+      "ms": "Panduan & alatan pembangun",
+      "fil": "Gabay at Tooling ng Developer",
+      "pt-BR": "Guia e ferramentas para desenvolvedores"
+    },
+    "Software Updates and Firmware": {
+      "bn": "সফটওয়্যার আপডেট ও ফার্মওয়্যার",
+      "ms": "Kemas kini perisian dan perisian tegar",
+      "fil": "Mga Update ng Software at Firmware"
+    },
+    "Help me choose": {
+      "ms": "Bantu saya memilih",
+      "fil": "Tulungan akong pumili"
+    },
+    "All languages": {
+      "ms": "Semua bahasa",
+      "fil": "Lahat ng wika"
+    },
+    "Search languages": {
+      "ms": "Cari bahasa",
+      "fil": "Maghanap ng wika"
+    },
+    "Browse firmware": {
+      "ms": "Semak imbas perisian tegar",
+      "fil": "Mag-browse ng firmware"
+    },
+    "No matching languages found": {
+      "bn": "মিলে যাওয়া কোনো ভাষা পাওয়া যায়নি",
+      "ms": "Tiada bahasa yang sepadan ditemui",
+      "fil": "Walang nahanap na tugmang wika",
+      "pt-BR": "Nenhum idioma correspondente encontrado"
+    },
+    "The edition changes what this site offers, not just the language.": {
+      "bn": "এই সংস্করণ শুধু ভাষা নয়, এই সাইট যা দেয় তাও বদলায়।",
+      "ms": "Edisi ini mengubah apa yang ditawarkan tapak ini, bukan hanya bahasanya.",
+      "fil": "Binabago ng edisyong ito kung ano ang inaalok ng site, hindi lang ang wika."
+    },
+    "Previous video": {
+      "bn": "আগের ভিডিও",
+      "ms": "Video sebelumnya",
+      "fil": "Nakaraang video"
+    },
+    "Next video": {
+      "bn": "পরের ভিডিও",
+      "ms": "Video seterusnya",
+      "fil": "Susunod na video"
+    },
+    "Credit:": {
+      "bn": "কৃতজ্ঞতা:",
+      "ms": "Kredit:",
+      "fil": "Kredito:"
+    },
+    "Prefer reading? The": {
+      "bn": "পড়তে চান? এই",
+      "ms": "Lebih suka membaca? ",
+      "fil": "Mas gusto mong magbasa? Ang"
+    },
+    "written installation guide": {
+      "bn": "লিখিত ইনস্টলেশন নির্দেশিকা",
+      "ms": "panduan pemasangan bertulis",
+      "fil": "nakasulat na gabay sa pag-install"
+    },
+    "before the software steps.": {
+      "bn": "সফটওয়্যারের ধাপগুলোর আগে।",
+      "ms": "sebelum langkah perisian.",
+      "fil": "bago ang mga hakbang ng software."
+    },
+    "Software available for every Innioasis and Timmkoo player, with release listings for each model": {
+      "bn": "প্রতিটি Innioasis ও Timmkoo প্লেয়ারের সফটওয়্যার, প্রতিটি মডেলের রিলিজ তালিকা সহ",
+      "ms": "Perisian tersedia untuk setiap pemain Innioasis dan Timmkoo, dengan senarai keluaran bagi setiap model",
+      "fil": "Available ang software para sa bawat Innioasis at Timmkoo player, na may listahan ng release para sa bawat modelo"
+    },
+    "Releases": {
+      "bn": "রিলিজ",
+      "ms": "Keluaran",
+      "fil": "Mga Release"
+    },
+    "All software listed is from the": {
+      "bn": "তালিকাভুক্ত সব সফটওয়্যার এসেছে",
+      "ms": "Semua perisian yang disenaraikan datang daripada",
+      "fil": "Lahat ng nakalistang software ay mula sa"
+    },
+    "Software Archive": {
+      "bn": "সফটওয়্যার সংরক্ষণাগার",
+      "ms": "Arkib Perisian",
+      "fil": "Archive ng Software"
+    },
+    "What is Innioasis Updater CE?": {
+      "bn": "Innioasis Updater CE কী?",
+      "ms": "Apakah Innioasis Updater CE?",
+      "fil": "Ano ang Innioasis Updater CE?"
+    },
+    "Browse all downloads": {
+      "bn": "সব ডাউনলোড ব্রাউজ করুন",
+      "ms": "Semak imbas semua muat turun",
+      "fil": "I-browse ang lahat ng download"
+    },
+    "Using Innioasis Updater": {
+      "bn": "Innioasis Updater ব্যবহার",
+      "ms": "Menggunakan Innioasis Updater",
+      "fil": "Paggamit ng Innioasis Updater"
+    },
+    "Install or restore": {
+      "bn": "ইনস্টল বা পুনরুদ্ধার করুন",
+      "ms": "Pasang atau pulihkan",
+      "fil": "I-install o i-restore"
+    },
+    "Install Rockbox on Y1": {
+      "bn": "Y1-এ Rockbox ইনস্টল করুন",
+      "ms": "Pasang Rockbox pada Y1",
+      "fil": "I-install ang Rockbox sa Y1"
+    },
+    "Install Rockbox on Y2": {
+      "bn": "Y2-এ Rockbox ইনস্টল করুন",
+      "ms": "Pasang Rockbox pada Y2",
+      "fil": "I-install ang Rockbox sa Y2"
+    },
+    "Support Updater and the Themes Gallery": {
+      "bn": "Updater ও থিম গ্যালারিকে সহায়তা করুন",
+      "ms": "Sokong Updater dan Galeri Tema",
+      "fil": "Suportahan ang Updater at ang Gallery ng Mga Tema"
+    },
+    "Illustration of an Innioasis music player": {
+      "bn": "একটি Innioasis মিউজিক প্লেয়ারের চিত্র",
+      "ms": "Ilustrasi pemain muzik Innioasis",
+      "fil": "Ilustrasyon ng isang Innioasis music player"
+    },
+    "Get to Know Innioasis Updater videos": {
+      "bn": "Innioasis Updater পরিচিতির ভিডিও",
+      "ms": "Video mengenali Innioasis Updater",
+      "fil": "Mga video para makilala ang Innioasis Updater"
+    },
+    "Innioasis Updater | Flash Tool for Innioasis & Timmkoo Players": {
+      "bn": "Innioasis Updater | Innioasis ও Timmkoo প্লেয়ারের ফ্ল্যাশ টুল",
+      "ms": "Innioasis Updater | Alat Flash untuk Pemain Innioasis & Timmkoo",
+      "fil": "Innioasis Updater | Flash Tool para sa Innioasis at Timmkoo Players"
+    },
+    "Analytics preferences": {
+      "bn": "অ্যানালিটিক্স পছন্দ",
+      "ms": "Keutamaan analitik",
+      "fil": "Mga preference sa analytics",
+      "pt-BR": "Preferências de analytics"
+    },
+    "Adjust text size and language": {
+      "bn": "লেখার আকার ও ভাষা ঠিক করুন",
+      "ms": "Laraskan saiz teks dan bahasa",
+      "fil": "Ayusin ang laki ng teksto at wika",
+      "pt-BR": "Ajustar o tamanho do texto e o idioma"
+    },
+    "Thank you to our Supporters": {
+      "bn": "আমাদের সমর্থকদের ধন্যবাদ",
+      "ms": "Terima kasih kepada penyokong kami",
+      "fil": "Salamat sa aming mga tagasuporta",
+      "pt-BR": "Obrigado aos nossos apoiadores"
+    },
+    "Analytics cookies are optional. We never sell your personal data.": {
+      "bn": "অ্যানালিটিক্স কুকি ঐচ্ছিক। আমরা আপনার ব্যক্তিগত তথ্য কখনো বিক্রি করি না।",
+      "ms": "Kuki analitik adalah pilihan. Kami tidak pernah menjual data peribadi anda.",
+      "fil": "Opsyonal ang analytics cookies. Hindi namin ibinebenta ang personal mong data."
+    },
+    "Manage your saved preferences:": {
+      "bn": "সংরক্ষিত পছন্দগুলো পরিচালনা করুন:",
+      "ms": "Urus keutamaan tersimpan anda:",
+      "fil": "Pamahalaan ang iyong naka-save na mga preference:"
+    },
+    "Remember guide feedback answers": {
+      "bn": "নির্দেশিকার মতামতের উত্তর মনে রাখুন",
+      "ms": "Ingat jawapan maklum balas panduan",
+      "fil": "Tandaan ang mga sagot sa feedback ng gabay"
+    },
+    "Saves your \"was this useful?\" feedback on guides.": {
+      "bn": "নির্দেশিকায় আপনার \"এটি কি কাজে লেগেছে?\" মতামত সংরক্ষণ করে।",
+      "ms": "Menyimpan maklum balas \"adakah ini berguna?\" anda pada panduan.",
+      "fil": "Sine-save ang iyong feedback na \"nakatulong ba ito?\" sa mga gabay."
+    },
+    "Remember nightly builds selection": {
+      "bn": "nightly বিল্ডের পছন্দ মনে রাখুন",
+      "ms": "Ingat pilihan binaan nightly",
+      "fil": "Tandaan ang pagpili ng nightly builds"
+    },
+    "Shows pre-release and nightly builds in the firmware list.": {
+      "bn": "ফার্মওয়্যার তালিকায় প্রি-রিলিজ ও nightly বিল্ড দেখায়।",
+      "ms": "Menunjukkan binaan pra-keluaran dan nightly dalam senarai perisian tegar.",
+      "fil": "Ipinapakita ang pre-release at nightly builds sa listahan ng firmware."
+    },
+    "Show community support & running costs": {
+      "bn": "কমিউনিটির সহায়তা ও চলমান খরচ দেখান",
+      "ms": "Tunjukkan sokongan komuniti & kos operasi",
+      "fil": "Ipakita ang suporta ng komunidad at gastos sa pagpapatakbo"
+    },
+    "Brings back toolbar goals and donation links.": {
+      "bn": "টুলবারের লক্ষ্য ও অনুদানের লিঙ্ক ফিরিয়ে আনে।",
+      "ms": "Mengembalikan matlamat bar alat dan pautan derma.",
+      "fil": "Ibinabalik ang mga goal ng toolbar at mga link ng donasyon."
+    },
+    "Theme, font size, and language preferences are stored locally in your browser. External links to community platforms operate under their respective policies.": {
+      "bn": "থিম, ফন্টের আকার ও ভাষার পছন্দ আপনার ব্রাউজারে স্থানীয়ভাবে সংরক্ষিত থাকে। কমিউনিটি প্ল্যাটফর্মের বাইরের লিঙ্ক তাদের নিজ নিজ নীতি অনুসরণ করে।",
+      "ms": "Tema, saiz fon dan keutamaan bahasa disimpan secara setempat dalam pelayar anda. Pautan luar ke platform komuniti tertakluk pada dasar masing-masing.",
+      "fil": "Naka-store nang lokal sa browser mo ang theme, laki ng font, at mga preference sa wika. Ang mga external link sa community platforms ay sumusunod sa kani-kanilang mga patakaran."
+    },
+    "Analytics & performance telemetry": {
+      "fil": "Analytics at performance telemetry"
+    },
+    "Essential Only": {
+      "fil": "Essential lang"
+    },
+    "We only collect essentials (optimizing traffic & routes; not self-interested in data) — choose Essential Only or Off.": {
+      "fil": "Mahahalagang datos lang ang kinokolekta namin (pag-optimize ng trapiko at ruta; hindi kami interesado sa data para sa sarili) — piliin ang Essential lang o Off."
+    },
+    "Waiting for supporters to appear.": {
+      "fil": "Hinihintay na lumabas ang mga tagasuporta."
+    },
+    "Corporate Sponsorship": {
+      "fil": "Sponsorship ng kumpanya"
+    },
+    "Innioasis.app uses Cloudflare and Google Analytics (GTM) to optimize performance, protect against attacks, and measure site usage.": {
+      "bn": "Innioasis.app পারফরম্যান্স বাড়াতে, আক্রমণ থেকে রক্ষা করতে এবং সাইটের ব্যবহার মাপতে Cloudflare ও Google Analytics (GTM) ব্যবহার করে।",
+      "ms": "Innioasis.app menggunakan Cloudflare dan Google Analytics (GTM) untuk mengoptimumkan prestasi, melindungi daripada serangan, dan mengukur penggunaan tapak.",
+      "fil": "Gumagamit ang Innioasis.app ng Cloudflare at Google Analytics (GTM) para i-optimize ang performance, protektahan laban sa atake, at sukatin ang paggamit ng site."
+    },
+    "USB data cable": {
+      "bn": "USB ডেটা কেবল",
+      "ms": "Kabel data USB",
+      "fil": "kable ng USB data"
+    },
+    "A USB data cable": {
+      "bn": "একটি USB ডেটা কেবল",
+      "ms": "Kabel data USB",
+      "fil": "Isang USB data cable"
+    },
+    "Open Settings": {
+      "bn": "সেটিংস খুলুন",
+      "ms": "Buka Tetapan",
+      "fil": "Buksan ang Settings"
+    },
+    "Back up your files": {
+      "bn": "আপনার ফাইলের ব্যাকআপ নিন",
+      "ms": "Sandarkan fail anda",
+      "fil": "I-back up ang iyong mga file"
+    },
+    "Confirm and wait": {
+      "bn": "নিশ্চিত করুন এবং অপেক্ষা করুন",
+      "ms": "Sahkan dan tunggu",
+      "fil": "Kumpirmahin at maghintay"
+    },
+    "Confirm the reset and wait for the player to restart without unplugging it.": {
+      "bn": "রিসেট নিশ্চিত করুন এবং প্লেয়ার খুলে না ফেলে পুনরায় চালু হওয়া পর্যন্ত অপেক্ষা করুন।",
+      "ms": "Sahkan tetapan semula dan tunggu pemain dimulakan semula tanpa mencabutnya.",
+      "fil": "Kumpirmahin ang reset at hintaying mag-restart ang player nang hindi ito tinatanggal sa saksakan."
+    },
+    "Choose a release": {
+      "bn": "একটি রিলিজ বেছে নিন",
+      "ms": "Pilih keluaran",
+      "fil": "Pumili ng release"
+    },
+    "Choose Original Software": {
+      "bn": "মূল সফটওয়্যার বেছে নিন",
+      "ms": "Pilih Perisian Asal",
+      "fil": "Piliin ang Orihinal na Software"
+    },
+    "Back up and charge": {
+      "bn": "ব্যাকআপ নিন এবং চার্জ দিন",
+      "ms": "Sandarkan dan cas",
+      "fil": "I-back up at i-charge"
+    },
+    "Choose the model": {
+      "bn": "মডেল বেছে নিন",
+      "ms": "Pilih model",
+      "fil": "Piliin ang modelo"
+    },
+    "Copy files to a computer and charge the player.": {
+      "bn": "ফাইল কম্পিউটারে কপি করুন এবং প্লেয়ার চার্জ দিন।",
+      "ms": "Salin fail ke komputer dan cas pemain.",
+      "fil": "Kopyahin ang mga file sa computer at i-charge ang player."
+    },
+    "Install at the prompt": {
+      "bn": "প্রম্পট এলে ইনস্টল করুন",
+      "ms": "Pasang apabila diminta",
+      "fil": "I-install kapag sinenyasan"
+    },
+    "Set Device Model to Y1.": {
+      "bn": "ডিভাইস মডেল Y1-এ সেট করুন।",
+      "ms": "Tetapkan Model Peranti kepada Y1.",
+      "fil": "Itakda ang Device Model sa Y1."
+    },
+    "Set Device Model to Y2.": {
+      "bn": "ডিভাইস মডেল Y2-এ সেট করুন।",
+      "ms": "Tetapkan Model Peranti kepada Y2.",
+      "fil": "Itakda ang Device Model sa Y2."
+    },
+    "Or help for free with Honeygain (earn $3 by sharing 100MB of bandwidth)": {
+      "bn": "অথবা Honeygain দিয়ে বিনামূল্যে সাহায্য করুন (100MB ব্যান্ডউইথ শেয়ার করে $3 আয় করুন)",
+      "ms": "Atau bantu secara percuma dengan Honeygain (dapat $3 dengan berkongsi 100MB lebar jalur)",
+      "fil": "O tumulong nang libre sa Honeygain (kumita ng $3 sa pagbabahagi ng 100MB bandwidth)",
+      "pt-BR": "Ou ajude de graça com o Honeygain (ganhe $3 compartilhando 100MB de banda)"
+    },
+    "Try again": {
+      "bn": "আবার চেষ্টা করুন",
+      "ms": "Cuba lagi",
+      "fil": "Subukan ulit",
+      "pt-BR": "Tentar novamente"
+    },
+    "Read more": {
+      "bn": "আরও পড়ুন",
+      "ms": "Baca lagi",
+      "fil": "Magbasa pa",
+      "pt-BR": "Leia mais"
+    },
+    "Firmware list": {
+      "bn": "ফার্মওয়্যার তালিকা",
+      "ms": "Senarai perisian tegar",
+      "fil": "Listahan ng firmware"
+    },
+    "View on GitHub": {
+      "bn": "GitHub-এ দেখুন",
+      "ms": "Lihat di GitHub",
+      "fil": "Tingnan sa GitHub"
+    },
+    "Setup on Mac": {
+      "bn": "Mac-এ সেটআপ",
+      "ms": "Persediaan pada Mac",
+      "fil": "Setup sa Mac"
+    },
+    "Download for Linux": {
+      "bn": "Linux-এর জন্য ডাউনলোড",
+      "ms": "Muat turun untuk Linux",
+      "fil": "I-download para sa Linux"
+    },
+    "Download for Windows": {
+      "bn": "Windows-এর জন্য ডাউনলোড",
+      "ms": "Muat turun untuk Windows",
+      "fil": "I-download para sa Windows"
+    },
+    "Download for Windows ARM64": {
+      "bn": "Windows ARM64-এর জন্য ডাউনলোড",
+      "ms": "Muat turun untuk Windows ARM64",
+      "fil": "I-download para sa Windows ARM64"
+    },
+    "Linux on ARM": {
+      "bn": "ARM-এ Linux",
+      "ms": "Linux pada ARM",
+      "fil": "Linux sa ARM"
+    },
+    "Windows on ARM": {
+      "bn": "ARM-এ Windows",
+      "ms": "Windows pada ARM",
+      "fil": "Windows sa ARM",
+      "pt-BR": "Windows no ARM"
+    },
+    "Custom Firmware": {
+      "bn": "কাস্টম ফার্মওয়্যার",
+      "ms": "Perisian tegar tersuai",
+      "fil": "Custom na Firmware"
+    },
+    "Start here": {
+      "bn": "এখান থেকে শুরু করুন",
+      "ms": "Mula di sini",
+      "fil": "Magsimula rito"
+    },
+    "Still stuck?": {
+      "bn": "এখনও আটকে আছেন?",
+      "ms": "Masih tersekat?",
+      "fil": "Stuck pa rin?"
+    },
+    "Install with Updater CE": {
+      "bn": "Updater CE দিয়ে ইনস্টল করুন",
+      "ms": "Pasang dengan Updater CE",
+      "fil": "I-install gamit ang Updater CE"
+    },
+    "Not available right now": {
+      "bn": "এখন উপলব্ধ নয়",
+      "ms": "Tidak tersedia sekarang",
+      "fil": "Hindi available ngayon"
+    },
+    "No public releases": {
+      "bn": "কোনো পাবলিক রিলিজ নেই",
+      "ms": "Tiada keluaran awam",
+      "fil": "Walang pampublikong release"
+    },
+    "No stable release yet": {
+      "bn": "এখনও কোনো স্থিতিশীল রিলিজ নেই",
+      "ms": "Belum ada keluaran stabil",
+      "fil": "Wala pang stable release"
+    },
+    "Checking public releases": {
+      "bn": "পাবলিক রিলিজ যাচাই করা হচ্ছে",
+      "ms": "Menyemak keluaran awam",
+      "fil": "Sinusuri ang mga pampublikong release"
+    },
+    "Downloading…": {
+      "bn": "ডাউনলোড হচ্ছে…",
+      "ms": "Sedang memuat turun…",
+      "fil": "Nagda-download…"
+    },
+    "Preparing your download…": {
+      "bn": "আপনার ডাউনলোড প্রস্তুত করা হচ্ছে…",
+      "ms": "Menyediakan muat turun anda…",
+      "fil": "Inihahanda ang iyong download…"
+    },
+    "Dismiss notification": {
+      "bn": "বিজ্ঞপ্তি বন্ধ করুন",
+      "ms": "Tutup pemberitahuan",
+      "fil": "I-dismiss ang notification"
+    },
+    "Include older and test versions": {
+      "bn": "পুরনো ও পরীক্ষামূলক সংস্করণ অন্তর্ভুক্ত করুন",
+      "ms": "Sertakan versi lama dan ujian",
+      "fil": "Isama ang mas luma at test na bersyon",
+      "da": "Medtag ældre og testversioner",
+      "fi": "Sisällytä vanhemmat ja testiversiot",
+      "no": "Inkluder eldre og testversjoner"
+    },
+    "themes": {
+      "bn": "থিম",
+      "ms": "tema",
+      "fil": "mga tema",
+      "pt-BR": "temas",
+      "da": "temaer",
+      "fi": "teemat",
+      "no": "temaer"
+    }
+  }
+}

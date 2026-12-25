@@ -140,6 +140,7 @@ The sentences are the same four Y1 lines with only the model display name swappe
 | `i18n/reviewed/safety-install.json` | The 38 install and safety sentences added in batch 1, 29 languages. |
 | `i18n/reviewed/install-guide-chrome.json` | The 34 install-guide sentences added in batch 2, 30 launch languages including Polish. |
 | `i18n/reviewed/install-guide-models.json` | The 32 other-model install-guide sentences added in batch 3, 30 launch languages including Polish. |
+| `i18n/reviewed/site-shell-thin-launch.json` | The 117 site-shell strings added in batch 4 for `bn`, `ms`, and `fil`, plus missing keys in `pt-BR`, `da`, `fi`, and `no`. |
 | `i18n/catalogs/*.json` | Runtime lookup. Keys are English source text, plus updater-ce-neo message ids mixed in. |
 | `i18n/locales.json` | Locale registry, including `dir` for RTL. |
 | `docs/i18n-glossary-pl.md` | Polish style guide from the retranslation. Not changed here. |
@@ -147,11 +148,29 @@ The sentences are the same four Y1 lines with only the model display name swappe
 
 Static suffix aliases that duplicate another code: `jp` (121) beside `ja` (124), `kr` (54) beside `ko` (124), `zh-cn` (53) beside `zh-CN` (124), `zh-tw` (53) beside `zh-TW` (124), `pt-br` (53) beside `pt-BR` (76), `pt-pt` (53) beside `pt-PT` (57).
 
-Coverage bands after batch 1, and still after batches 2 and 3: **22** catalogs at 7% or more, **21** between 5% and 7%, **3** between 1% and 5% (`bn` 1.52%, `ms` 1.40%, `fil` 1.31%), **229** under 1%. The 32 new keys are about 0.04 percentage points, so no catalog changes band.
+Coverage bands after batch 1, and still after batches 2, 3, and 4: **22** catalogs at 7% or more, **21** between 5% and 7%, **3** between 1% and 5% (`bn` 1.65%, `ms` 1.53%, `fil` 1.45%), **229** under 1%. The batch 4 keys move the thin catalogs by about 0.13 percentage points, so no catalog changes band.
 
-## All catalogs after batch 3
+## Batch 4, thin launch catalogs
 
-Unchanged locales keep the batch 2 counts. The 30 launch locales each gained 32 translated keys.
+Remeasured on `main` (`6edd70a755`) before this branch, then again after adding 117 site-shell strings. The source list is still **84,359** strings in `i18n/strings/en.json` and **275** catalogs. `Browse firmware` is in the reviewed bundle and in the catalogs, but it is not a key in the current `en.json`, so the translated count rises by one less than the number of catalog keys added. Mismatches stay **0**. The checker and the workflow were not changed.
+
+The strings are shared navigation, footer, language-picker, landing, toolbar, and repeated install-chrome labels that German, Indonesian, Hindi, or Japanese already translated. They are stored in `i18n/reviewed/site-shell-thin-launch.json`. Catalogs were updated only where a key was missing or still identical to English. Polish was not edited. Other launch catalogs were left unchanged except for missing keys in `pt-BR`, `da`, `fi`, and `no`.
+
+| Locale | Translated before | Translated after | same_gap before | same_gap after | Missing before | Missing after | Cover before | Cover after |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| bn | 1257 | 1364 | 2 | 2 | 83075 | 82968 | 1.52% | 1.65% |
+| ms | 1163 | 1274 | 3 | 3 | 83175 | 83064 | 1.40% | 1.53% |
+| fil | 1088 | 1204 | 5 | 4 | 83248 | 83133 | 1.31% | 1.45% |
+| pt-BR | 5321 | 5349 | 2 | 1 | 79023 | 78996 | 6.32% | 6.36% |
+| da | 5631 | 5637 | 6 | 6 | 78699 | 78693 | 6.70% | 6.71% |
+| fi | 6037 | 6040 | 3 | 3 | 78297 | 78294 | 7.18% | 7.19% |
+| no | 5787 | 5792 | 3 | 3 | 78545 | 78540 | 6.89% | 6.89% |
+
+The other 23 launch locales kept the batch 3 counts.
+
+## All catalogs after batch 4
+
+Unchanged locales keep the batch 3 counts.
 
 | Locale | Catalog keys | Translated | same_ok | same_gap | Missing | Cover | Mismatches |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -186,7 +205,7 @@ Unchanged locales keep the batch 2 counts. The 30 launch locales each gained 32 
 | bm-Nkoo | 1702 | 603 | 14 | 0 | 83742 | 0.73% | 0 |
 | bm | 1691 | 591 | 14 | 1 | 83753 | 0.72% | 0 |
 | bn-IN | 1871 | 718 | 22 | 2 | 83617 | 0.88% | 0 |
-| bn | 2464 | 1257 | 25 | 2 | 83075 | 1.52% | 0 |
+| bn | 2571 | 1364 | 25 | 2 | 82968 | 1.65% | 0 |
 | bo | 1693 | 590 | 16 | 2 | 83751 | 0.72% | 0 |
 | br | 1622 | 524 | 15 | 1 | 83819 | 0.64% | 0 |
 | bs | 1590 | 490 | 15 | 3 | 83851 | 0.60% | 0 |
@@ -209,7 +228,7 @@ Unchanged locales keep the batch 2 counts. The 30 launch locales each gained 32 
 | cs | 7255 | 5846 | 20 | 1 | 78492 | 6.95% | 0 |
 | cv | 1676 | 578 | 13 | 0 | 83768 | 0.70% | 0 |
 | cy | 1646 | 546 | 14 | 1 | 83798 | 0.66% | 0 |
-| da | 7049 | 5631 | 23 | 6 | 78699 | 6.70% | 0 |
+| da | 7055 | 5637 | 23 | 6 | 78693 | 6.71% | 0 |
 | de-AT | 6647 | 5070 | 17 | 1 | 79271 | 6.03% | 0 |
 | de-CH | 6647 | 5070 | 17 | 1 | 79271 | 6.03% | 0 |
 | de | 7643 | 5853 | 21 | 3 | 78482 | 6.96% | 0 |
@@ -239,8 +258,8 @@ Unchanged locales keep the batch 2 counts. The 30 launch locales each gained 32 
 | fa-AF | 1665 | 561 | 15 | 1 | 83782 | 0.68% | 0 |
 | fa | 7623 | 6138 | 46 | 3 | 78172 | 7.33% | 0 |
 | ff | 1684 | 581 | 16 | 2 | 83760 | 0.71% | 0 |
-| fi | 7515 | 6037 | 22 | 3 | 78297 | 7.18% | 0 |
-| fil | 1187 | 1088 | 18 | 5 | 83248 | 1.31% | 0 |
+| fi | 7518 | 6040 | 22 | 3 | 78294 | 7.19% | 0 |
+| fil | 1303 | 1204 | 18 | 4 | 83133 | 1.45% | 0 |
 | fj | 1685 | 584 | 15 | 2 | 83758 | 0.71% | 0 |
 | fo | 1683 | 581 | 16 | 2 | 83760 | 0.71% | 0 |
 | fon | 1683 | 580 | 17 | 2 | 83760 | 0.71% | 0 |
@@ -328,7 +347,7 @@ Unchanged locales keep the batch 2 counts. The 30 launch locales each gained 32 
 | mni-Mtei | 676 | 600 | 13 | 0 | 83746 | 0.73% | 0 |
 | mr | 634 | 554 | 15 | 2 | 83788 | 0.67% | 0 |
 | ms-Arab | 665 | 579 | 16 | 1 | 83763 | 0.71% | 0 |
-| ms | 1307 | 1163 | 18 | 3 | 83175 | 1.40% | 0 |
+| ms | 1419 | 1274 | 18 | 3 | 83064 | 1.53% | 0 |
 | mt | 595 | 513 | 17 | 2 | 83827 | 0.63% | 0 |
 | mwr | 657 | 582 | 15 | 0 | 83762 | 0.71% | 0 |
 | my | 593 | 519 | 12 | 2 | 83826 | 0.63% | 0 |
@@ -338,7 +357,7 @@ Unchanged locales keep the batch 2 counts. The 30 launch locales each gained 32 
 | nhe | 572 | 497 | 15 | 0 | 83847 | 0.61% | 0 |
 | nl-BE | 884 | 733 | 33 | 3 | 83590 | 0.91% | 0 |
 | nl | 6759 | 6099 | 42 | 3 | 78215 | 7.28% | 0 |
-| no | 6186 | 5787 | 24 | 3 | 78545 | 6.89% | 0 |
+| no | 6191 | 5792 | 24 | 3 | 78540 | 6.89% | 0 |
 | nr | 610 | 529 | 16 | 2 | 83812 | 0.65% | 0 |
 | nso | 656 | 575 | 16 | 2 | 83766 | 0.70% | 0 |
 | nus | 656 | 575 | 16 | 2 | 83766 | 0.70% | 0 |
@@ -355,7 +374,7 @@ Unchanged locales keep the batch 2 counts. The 30 launch locales each gained 32 
 | pap | 588 | 511 | 15 | 2 | 83831 | 0.62% | 0 |
 | pl | 7930 | 6247 | 469 | 270 | 77373 | 7.96% | 0 |
 | ps | 631 | 553 | 14 | 1 | 83791 | 0.67% | 0 |
-| pt-BR | 6029 | 5321 | 13 | 2 | 79023 | 6.32% | 0 |
+| pt-BR | 6056 | 5349 | 13 | 1 | 78996 | 6.36% | 0 |
 | pt-PT | 6525 | 5842 | 19 | 0 | 78498 | 6.95% | 0 |
 | pt | 6841 | 5971 | 22 | 1 | 78365 | 7.10% | 0 |
 | qu | 649 | 568 | 16 | 2 | 83773 | 0.69% | 0 |
@@ -439,3 +458,4 @@ Unchanged locales keep the batch 2 counts. The 30 launch locales each gained 32 
 - Nine of the new safety sentences are in the Polish catalog and on older or split page text, but not in the current `en.json`. They are in the locale catalogs anyway, because the runtime looks up the exact text node.
 - Coverage of the whole source list stays near 7% for a full launch language because most of the 84,359 strings are generated firmware and release pages. This pass does not pretend to close that gap.
 - Batch 3 fills the G1, G3, G5, Q3, Q5, PR1, R1, and SR1 copies of the Y1 release, recovery, stock-restore, and Select lines. Sentences that start with a comma or a full stop are still not translated. A5, D1, Q3E, and Q8 do not have those four lines in the current `en.json`.
+- Batch 4 fills shared shell strings for `bn`, `ms`, and `fil`. Landing sentences that are still English in German, French, and the other launch catalogs were left for a later pass. `Browse firmware` is in the thin catalogs after this batch and is not in the current `en.json`.
