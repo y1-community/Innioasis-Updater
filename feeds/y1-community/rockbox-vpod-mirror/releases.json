@@ -72,7 +72,7 @@
         "name": "rom_y2-windows.zip",
         "browser_download_url": "https://github.com/y1-community/rockbox-vpod-mirror/releases/download/4.0/rom_y2-windows.zip",
         "size": 296725666,
-        "download_count": 0,
+        "download_count": 1,
         "content_type": "application/zip",
         "created_at": "2026-12-24T21:44:26Z",
         "updated_at": "2026-12-24T21:44:46Z",
@@ -101,19 +101,19 @@
         "url": "https://api.github.com/repos/y1-community/rockbox-vpod-mirror/releases/assets/936914738"
       },
       {
-        "id": 937205313,
+        "id": 938212120,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/rockbox-vpod-mirror/releases/download/4.0/stats.txt",
-        "size": 4049,
+        "size": 4053,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-24T22:59:18Z",
-        "updated_at": "2026-12-24T22:59:18Z",
-        "url": "https://api.github.com/repos/y1-community/rockbox-vpod-mirror/releases/assets/937205313"
+        "created_at": "2026-12-25T03:11:02Z",
+        "updated_at": "2026-12-25T03:11:03Z",
+        "url": "https://api.github.com/repos/y1-community/rockbox-vpod-mirror/releases/assets/938212120"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 0,
+    "downloads": 1,
     "download_breakdown": {
       "tag": "4.0",
       "mirrors": "",
@@ -146,7 +146,7 @@
         {
           "name": "rom_y2-windows.zip",
           "url": "https://github.com/y1-community/rockbox-vpod-mirror/releases/download/4.0/rom_y2-windows.zip",
-          "downloads": 0
+          "downloads": 1
         },
         {
           "name": "rom_y2.zip",

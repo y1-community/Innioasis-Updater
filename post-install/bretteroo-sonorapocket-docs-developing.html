@@ -66,7 +66,7 @@
 <ul><li>Physical controls that reach every action, and Wi-Fi (see Rules).</li><li>A Linux system that can run your own program, with a screen it can draw on through DRM with OpenGL ES 2.0 (Mesa), the controls reported through evdev, ALSA for sound, and Wi-Fi through wpa_supplicant.</li><li>About 60 MB of memory to spare, and a CPU that <a href="https://github.com/astral-sh/python-build-standalone" target="_blank" rel="noopener noreferrer">python-build-standalone</a> publishes a Python for, because Sonora&#x27;s backend runs on the player too.</li></ul>
 <p>A player missing something in the second item can still be supported, with more work than this page describes: a new module in <code>runtime/</code>, behind a method of <code>Device</code>. Tell your user to agree on its shape in the player&#x27;s issue before you write it.</p>
 <h2 id="set-up">Set up</h2>
-<p>The computer needs Linux on x86-64, with <code>git</code>, <code>curl</code>, <code>node</code> 18 or newer, <code>python3</code> with <code>pip</code>, <code>openssl</code> 3, <code>tar</code>, <code>unzip</code>, and <code>xxd</code>.</p>
+<p>The computer needs Linux on x86-64, with <code>git</code>, <code>curl</code>, <code>node</code> 18 or newer, <code>python3</code> with <code>pip</code>, a C compiler (<code>gcc</code> or <code>clang</code>), <code>openssl</code> 3, <code>tar</code>, <code>unzip</code>, and <code>xxd</code>.</p>
 <pre><code>curl --proto &#x27;=https&#x27; --tlsv1.2 -sSf https://sh.rustup.rs | sh
 git clone https://github.com/Bretteroo/SonoraPocket
 cd SonoraPocket
@@ -90,7 +90,7 @@ cargo run -p sonora-sim</code></pre>
 NAME=&quot;Maker X1&quot;
 SCREEN_WIDTH=480
 SCREEN_HEIGHT=360</code></pre>
-<p><code>ui/build.rs</code> reads these from every <code>devices/*/device.env</code> into the list of players (<code>sonora_ui::device::ALL</code>), so the interface and the simulator know the player without being changed. The interface lays itself out for the screen it is given, and the moving pictures are worked out for its size and shape. The still backdrops are not: <code>ui/build_styles.rs</code> draws them at 480x360, and they are stretched to fill another screen. A player whose screen is not 4:3 needs them drawn for its shape first; raise that in the player&#x27;s issue.</p>
+<p><code>ui/build.rs</code> reads these from every <code>devices/*/device.env</code> into the list of players (<code>sonora_ui::device::ALL</code>), so the interface and the simulator know the player without being changed. The interface lays itself out for the screen it is given, and the moving pictures are worked out for its size and shape. The still backdrops are not: <code>ui/build_styles.rs</code> and <code>stills/</code> draw them at 480x360, and they are stretched to fill another screen. A player whose screen is not 4:3 needs them drawn for its shape first; raise that in the player&#x27;s issue.</p>
 <p>Check every page at the new size before anything runs on the player, and look at the snapshots:</p>
 <pre><code>cargo run -p sonora-sim -- --device x1 --snapshot out.png --keys s,d --style city-lights</code></pre>
 <h3 id="2-the-crate">2. The crate</h3>
