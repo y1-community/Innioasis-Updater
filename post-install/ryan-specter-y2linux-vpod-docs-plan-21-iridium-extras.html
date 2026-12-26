@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iridium Extras: modular extras for Iridium and vPod - Innioasis Updater</title>
+  <meta name="description" content="Iridium Extras: modular extras for Iridium and vPod Status: Plan — design only, nothing here is implemented or tried on a player. Date: 2026-12-26. Request: Owner, 26 Dec">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-plan-21-iridium-extras.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Iridium Extras: modular extras for Iridium and vPod - Innioasis Updater">
+  <meta property="og:description" content="Iridium Extras: modular extras for Iridium and vPod Status: Plan — design only, nothing here is implemented or tried on a player. Date: 2026-12-26. Request: Owner, 26 Dec">
+  <meta property="og:url" content="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-plan-21-iridium-extras.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Iridium Extras: modular extras for Iridium and vPod - Innioasis Updater">
+  <meta name="twitter:description" content="Iridium Extras: modular extras for Iridium and vPod Status: Plan — design only, nothing here is implemented or tried on a player. Date: 2026-12-26. Request: Owner, 26 Dec">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-plan-21-iridium-extras.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-plan-21-iridium-extras.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../post-install/index.html">← All documentation</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · y2linux-vpod</p><h1>Iridium Extras: modular extras for Iridium and vPod</h1><p class="lumen-lead">Documentation published by ryan-specter/y2linux-vpod.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../post-install/index.html">All documentation →</a><a class="lumen-button" href="../post-install/index.html">All documentation</a></div></header><article class="lumen-doc-body"><h1 id="iridium-extras-modular-extras-for-iridium-and-vpod">Iridium Extras: modular extras for Iridium and vPod</h1>
+<p><strong>Status:</strong> Plan — design only, nothing here is implemented or tried on a player.<br> <strong>Date:</strong> 2026-12-26.<br> <strong>Request:</strong> Owner, 26 December 2026: define an Iridium Extras system to extend Iridium in a modular way, designed around Alpine Package Keeper (<code>apk</code>) and integrated with it, able to add GUIs, menus, features and menu pages on the fly, applying to Iridium as a whole, with feature flags for firmware flavours and builds. Also document the card-space rules for extension and Rockbox plugin developers.</p>
+<p><strong>Related:</strong> <code>docs/plan/20-iridium-apk-packages.md</code> (the apk package update plan), <code>docs/EXTENSIONS.md</code> (current catalog and Linux payloads), <code>docs/CARD-SPACE.md</code> (reserve rules), <code>docs/IRIDIUM-REPRISE-BRIDGE.md</code> (hypercall 0x100/0x101), <code>docs/ROCKBOX-THEMES.md</code> (a small extra built this way).</p>
+<h2 id="1-goal-and-non-goals">1. Goal and non-goals</h2>
+<p>An <strong>Extra</strong> is one removable piece that adds something to Iridium without a firmware flash:</p>
+<ul><li>a Linux program or service (for example a theme tool, a sync helper, a<p>game);</p></li><li>a menu row or page in the Iridium menu;</li><li>a Rockbox add-on (<code>.rock</code>) or RepriseOS extension (<code>.rvx</code>);</li><li>data or a catalog entry (themes, games, artwork).</li></ul>
+<p>An Extra must be:</p>
+<ol><li><strong>Modular</strong> — its own files, manifest, installed switch and removal.</li><li><strong>APK-backed</strong> — installed, upgraded and removed by <code>apk</code> (the static<p>Alpine package manager from plan 20), so dependencies, versions and the installed database have one owner.</p></li><li><strong>Declarative for UI</strong> — a menu row or a page is described by a file<p>plus a command; adding one needs no Iridium rebuild and no reboot.</p></li><li><strong>Feature-flagged</strong> — the same Extra can be off in a flavour or build<p>(for example single-firmware <code>reprise</code>, <code>rockbox</code>, <code>classic</code>, or <code>iridium-full</code>), and a sub-feature can have its own flag.</p></li><li><strong>Card-safe</strong> — it never takes the Linux/Iridium side below its<p>reserve (<code>docs/CARD-SPACE.md</code>).</p></li></ol>
+<p>Non-goals for the first version: a cloud marketplace, replacing RepriseOS extensions or the Innioasis Updater, running musl/Alpine dynamic binaries against glibc Y2Linux (see plan 20 §2), and hot code loading into the runner or the guest firmware.</p>
+<h2 id="2-what-already-exists">2. What already exists</h2>
+<table><thead><tr><th>Piece</th><th>Where</th><th>What Extras reuses</th></tr></thead><tbody><tr><td><code>iridium-install</code></td><td><code>firmware/poc/iridium-install</code></td><td>Catalog parsing (RepriseOS v2 JSON, own <code>catalog-v1.json</code>, Rockbox <code>catalog-v1.tsv</code>), download, SHA-256 check, staging, apply, restore after a rootfs update, install into <code>.rockbox*</code> profiles.</td></tr><tr><td>Own catalog</td><td><code>repriseOS-extensions/packages/</code> (<code>tools/pack-own-extensions</code>)</td><td>The release metadata shape (<code>schema_version: 2</code>, <code>linux.url</code>, <code>firmware_id</code>).</td></tr><tr><td>Linux payloads</td><td><code>linux/&lt;id&gt;.tar.gz</code></td><td>Rootfs files applied by <code>iridium-install</code> and restored after an OTA.</td></tr><tr><td>Rockbox add-ons</td><td><code>repriseOS-extensions/packages/rockbox/</code></td><td><code>.rock</code> files staged into every profile by <code>iridium-rockbox-addons</code>.</td></tr><tr><td>Flags</td><td><code>podium-flags</code> (<code>firmware/poc/podium-flags</code>)</td><td>The existing flag storage and command used by builds and flavours.</td></tr><tr><td>Alpine plan</td><td><code>docs/plan/20-iridium-apk-packages.md</code></td><td>Static <code>apk</code>, root <code>/data/iridium/pkgroot</code>, own repository only, <code>!tracedeps</code>, <code>y2linux-abi</code> virtual package, atomic sync into <code>/</code>.</td></tr><tr><td>Desktop/menu</td><td><code>iridium-desktop</code>, <code>podium-conduit</code></td><td>The Iridium menu that reads rows and draws pages.</td></tr></tbody></table>
+<p>Extras does <strong>not</strong> replace these. It adds one manifest, one wrapper command, one menu discovery folder and one flag namespace on top.</p>
+<h2 id="3-the-extra-unit">3. The Extra unit</h2>
+<h3 id="31-package-and-manifest">3.1 Package and manifest</h3>
+<p>One Extra is one Alpine package with id <code>&lt;id&gt;</code> (lowercase letters, digits and <code>-</code>, at most 32 characters). Its repository entry carries:</p>
+<ul><li><code>extra.json</code> (installed as <code>/data/iridium/extras/&lt;id&gt;/extra.json</code>):</li></ul>
+<pre><code class="language-json">{
+  &quot;schema&quot;: 1,
+  &quot;id&quot;: &quot;rockbox-themes&quot;,
+  &quot;name&quot;: &quot;Rockbox Themes&quot;,
+  &quot;version&quot;: &quot;1.0.0&quot;,
+  &quot;kind&quot;: [&quot;linux-app&quot;, &quot;menu-page&quot;, &quot;rockbox-addon&quot;],
+  &quot;flavours&quot;: [&quot;iridium-full&quot;, &quot;reprise&quot;, &quot;rockbox&quot;, &quot;classic&quot;],
+  &quot;builds&quot;: [&quot;ipod6g&quot;],
+  &quot;flags&quot;: {
+    &quot;enabled&quot;: true,
+    &quot;features&quot;: { &quot;offline-set&quot;: true }
+  },
+  &quot;linux&quot;: {
+    &quot;size_bytes&quot;: 1200000,
+    &quot;files&quot;: [&quot;/usr/bin/iridium-themes&quot;,
+              &quot;/usr/share/iridium/rockbox-themes/catalog.tsv&quot;]
+  },
+  &quot;menu&quot;: [
+    {
+      &quot;id&quot;: &quot;rockbox-themes.open&quot;,
+      &quot;group&quot;: &quot;extras&quot;,
+      &quot;title&quot;: &quot;Get Themes&quot;,
+      &quot;icon&quot;: &quot;plugin&quot;,
+      &quot;command&quot;: [&quot;/usr/bin/iridium-themes-menu&quot;],
+      &quot;flag&quot;: &quot;enabled&quot;,
+      &quot;requires&quot;: &quot;linux&quot;
+    }
+  ],
+  &quot;rockbox&quot;: { &quot;plugins&quot;: [&quot;themes.rock&quot;] },
+  &quot;depends&quot;: [&quot;y2linux-abi&quot;]
+}</code></pre>
+<p>Rules:</p>
+<ul><li><code>kind</code> is a list from <code>linux-app</code>, <code>menu-page</code>, <code>panel</code>, <code>rockbox</code>,<p><code>reprise-extension</code>, <code>data</code>.</p></li><li><code>linux.files</code> lists every path outside <code>/data/iridium/extras/&lt;id&gt;/</code><p>that the package owns. Paths outside <code>/usr/share/iridium</code>, <code>/usr/bin</code>, <code>/usr/sbin</code>, <code>/usr/lib</code>, <code>/etc/init.d</code> and <code>/data/...</code> are refused. Nothing in <code>/lib</code>, <code>/bin</code>, <code>/sbin</code> or the kernel modules is allowed.</p></li><li>A package&#x27;s private data lives under <code>/data/iridium/extras/&lt;id&gt;/</code>,<p>which an uninstall removes.</p></li><li><code>size_bytes</code> is the unpacked Linux-side payload. A package that adds<p>more than 32 MB must be split or download its optional data on demand into <code>/data/iridium/extras/&lt;id&gt;/cache</code>.</p></li><li>The apk package name may carry the version; the id in <code>extra.json</code><p>must match the catalog id.</p></li></ul>
+<h3 id="32-how-apk-is-used">3.2 How apk is used</h3>
+<p>Per plan 20, <code>apk</code> runs as a static binary against a root on <code>/data</code> (so a rootfs OTA does not erase its database):</p>
+<ul><li>binary: <code>/usr/sbin/iridium-apk-bin</code> (or <code>/data/iridium/apk.static</code>),<p>invoked by <code>/usr/bin/iridium-extras</code> (pure POSIX <code>/bin/sh</code>, no <code>python3</code> needed on single-firmware builds);</p></li><li>root: <code>/data/iridium/pkgroot</code>;</li><li>repositories: only <code>file:///data/iridium/extras/repo</code> and the own<p>HTTPS repository, never Alpine <code>main</code>/<code>community</code>;</p></li><li>every package is built with <code>!tracedeps</code> and no <code>so:</code> deps, and<p>depends on the synthetic <code>y2linux-abi=&lt;series&gt;</code> virtual package;</p></li><li>packages are plain <code>.apk</code> files built by a small build script in the<p>repository (an abuild-compatible APKBUILD or a pure-Python packer with the same tar + signature layout). The signature is checked by apk.</p></li></ul>
+<p><code>iridium-extras</code> is the one entry point:</p>
+<pre><code>iridium-extras list                 installed and available extras
+iridium-extras install ID           download, check space, apk add, apply UI
+iridium-extras remove ID            apk del, remove private data, remove UI
+iridium-extras update-all           refresh catalogs and upgrade
+iridium-extras enable|disable ID    set extras.&lt;id&gt; flag
+iridium-extras enable|disable ID.F set extras.&lt;id&gt;.features.F flag
+iridium-extras refresh              re-read menu.d and flags, redraw menu
+iridium-extras status               free space, reserve, installed state</code></pre>
+<p><code>install</code> is atomic enough to recover from a power cut: download to a temporary folder, verify SHA-256, run apk, write <code>extra.json</code>, run the apply hooks, then move a <code>ready</code> marker. A failed hook rolls back the package; a missing <code>ready</code> marker on the next start cleans up.</p>
+<p>After <code>apk</code> installs or removes files, the same sync step as plan 20 copies allowed rootfs files from the package root into <code>/</code> and records them so <code>iridium-install</code>&#x27;s restore after a rootfs OTA keeps them. Rockbox plugins are then staged by <code>iridium-rockbox-addons</code> into every matching profile; a profile whose plugin ABI differs keeps the existing hypercall-fallback rule (or gets no plugin if no fallback page exists).</p>
+<h2 id="4-menus-and-guis-on-the-fly">4. Menus and GUIs on the fly</h2>
+<h3 id="41-menu-rows">4.1 Menu rows</h3>
+<p>Extras declare menu rows in <code>extra.json</code> and in <code>/data/iridium/extras/menu.d/&lt;id&gt;.entry</code> (tab-separated, written by <code>iridium-extras install</code>, removed on remove). Fields:</p>
+<pre><code>id&lt;TAB&gt;group&lt;TAB&gt;title&lt;TAB&gt;icon&lt;TAB&gt;command&lt;TAB&gt;flag&lt;TAB&gt;order&lt;TAB&gt;requires</code></pre>
+<ul><li><code>group</code> is one of <code>extras</code>, <code>games</code>, <code>media</code>, <code>settings</code>, <code>tools</code> or a<p>group declared by another Extra; the desktop puts the row in the matching menu.</p></li><li><code>flag</code> is a feature-flag name (section 5). A row whose flag is off is<p>not shown and cannot be started.</p></li><li><code>order</code> sorts rows in a group (lower first, ties by title).</li><li><code>command</code> is one executable with arguments, not a shell string. It<p>must be an installed file listed in <code>linux.files</code>, <code>/data/iridium/...</code> or an existing Iridium tool.</p></li><li><code>requires</code> is <code>linux</code>, <code>firmware</code>, <code>network</code> or empty; the desktop<p>greys the row (with a one-line reason) when the requirement is absent.</p></li></ul>
+<p>The desktop reads <code>menu.d/</code> at start and on <code>SIGUSR1</code> (sent by <code>iridium-extras refresh</code>), so a new row appears as soon as the package is installed. No firmware rebuild, no reboot.</p>
+<h3 id="42-gui-pages">4.2 GUI pages</h3>
+<p>Three kinds of page, in growing cost:</p>
+<ol><li><strong>Command row (<code>linux-app</code>)</strong> — the desktop pauses its drawing, gives<p>the screen to the command (320x240, RGB565 or the existing desktop surface), waits for exit, then redraws. Cancel/timeout and a stuck program are handled by the desktop (30 s grace, then SIGTERM). The command uses the same input keys and screen helpers as other Iridium tools. This covers a settings picker, a list page, a game launcher.</p></li><li><strong>Panel row (<code>panel</code>)</strong> — the row opens one of the runner&#x27;s existing<p>hypercall 0x100 pages (1 Bluetooth, 2 Wi-Fi, 5 YouTube Music, 6 Report a Bug). This is how a Rockbox add-on and its Linux menu share one page. New panels are added only by a runner change; an Extra can reference an existing page number, not invent one.</p></li><li><strong>Guest row (firmware / RepriseOS extension)</strong> — the row delegates to<p>the existing guest menu or RepriseOS extension mechanism. Extras only carries the manifest and the files.</p></li></ol>
+<p>A separate process may not write the framebuffer while the desktop is drawing. The <code>pause</code>/<code>resume</code> handshake is part of the desktop API; a command gets a non-zero exit on &quot;screen busy&quot; and shows a plain sentence.</p>
+<h3 id="43-icons">4.3 Icons</h3>
+<p>Menu icons use the existing icon set by name (<code>plugin</code>, <code>submenu</code>, <code>settings</code>, <code>game</code>, <code>folder</code>, <code>music</code>, ...). An Extra may ship one monochrome 24x24 PNG/bitmap in the package; the catalog build converts it to the desktop&#x27;s icon format. No arbitrary image decoding in the desktop process.</p>
+<h2 id="5-feature-flags">5. Feature flags</h2>
+<p>Flags live in the existing <code>podium-flags</code> store (persisted under <code>/data</code>, so they survive a rootfs OTA), in the namespace:</p>
+<pre><code>extras.&lt;id&gt;                    on | off   (whole Extra)
+extras.&lt;id&gt;.features.&lt;name&gt;    on | off   (one feature)</code></pre>
+<p>Resolution order, highest first:</p>
+<ol><li>an explicit owner flag in <code>/data/iridium/flags</code> (set by<p><code>iridium-extras enable/disable</code>);</p></li><li>the build&#x27;s locked flags from the image (for a single-firmware spin,<p>an Extra that does not belong in that flavour is locked off and <code>disable</code> still wins);</p></li><li>the Extra&#x27;s <code>flags</code> defaults in <code>extra.json</code>;</li><li>the flavour default (<code>iridium-full</code> enables missing features except<p>ones marked <code>default: false</code>; <code>reprise</code>, <code>rockbox</code>, <code>classic</code> enable only what their manifest lists).</p></li></ol>
+<p>The default matrix for an Extra is checked at install time: if the current flavour/build has <code>extras.&lt;id&gt;</code> off by default, <code>install</code> says so (&quot;Get Themes is off in this build&quot;) and does not install the menu row unless the owner turns it on.</p>
+<p><code>iridium-extras</code> and the desktop both use one small flag reader (POSIX shell library or the desktop&#x27;s own implementation from the same spec) so the menu and the command agree.</p>
+<h2 id="6-card-space">6. Card space</h2>
+<p>Every install, update and on-demand download checks the Linux side&#x27;s free space before writing:</p>
+<pre><code>free_now &gt;= reserve_for_card + payload_bytes + temporary_bytes</code></pre>
+<p>where <code>reserve_for_card</code> is 2 GB (card ≤ 32 GB), 4 GB (&gt; 32 GB to 128 GB) or 8 GB (128 GB and over) as in <code>docs/CARD-SPACE.md</code>, and <code>temporary_bytes</code> is the download plus unpacked size while staging. The check uses the Linux partition that holds <code>/data</code>; the vPod side&#x27;s 8 MiB check in <code>iridium-install</code> stays as a last guard.</p>
+<p>Refusal text: &quot;Not enough space on the card. Iridium keeps [2|4|8] GB free on the Linux side; this needs [N] MB more.&quot; Nothing is written on refusal. A card that was split with a smaller Linux side uses that side&#x27;s actual size and the &quot;never more than half the card&quot; rule from <code>iridium-split</code>.</p>
+<p><code>iridium-extras status</code> prints the card size, free space on both sides, the current reserve and any Extra whose downloads are using space. Uninstall removes private data under <code>/data/iridium/extras/&lt;id&gt;/</code> unless the owner keeps user files; the packaged files come from apk.</p>
+<h2 id="7-security-rules">7. Security rules</h2>
+<ul><li>All downloads use HTTPS with SHA-256 from the signed catalog; apk also<p>checks its own package signature. A mismatch stops before unpacking.</p></li><li>Package files are packed into a staging root, checked against the<p>manifest allowlist, and only then synced to <code>/</code>. No <code>..</code>, symlink or device node is accepted in a payload.</p></li><li>Extras run as the same user as other Iridium tools today (root for<p>install, the desktop user for GUI). They may not install setuid files, edit <code>/etc/passwd</code>, or write outside their listed files.</p></li><li><code>command</code> values are argv lists, not shell strings; the desktop never<p>runs <code>/bin/sh -c</code> on manifest text.</p></li><li>Pairing keys, credentials and owner data stay out of Extras packages<p>and out of logs.</p></li></ul>
+<h2 id="8-relationship-to-existing-extension-systems">8. Relationship to existing extension systems</h2>
+<table><thead><tr><th>System</th><th>Extras does</th></tr></thead><tbody><tr><td>RepriseOS <code>.rvx</code> extensions</td><td>Leaves them as they are. An Extra of kind <code>reprise-extension</code> can package one and register a menu row; the RepriseOS extension manager still owns it.</td></tr><tr><td>Rockbox <code>.rock</code></td><td>Copies them into profiles through <code>iridium-rockbox-addons</code>, with the existing ABI rule. Get Themes is the first Extra of this shape.</td></tr><tr><td>Click-wheel games and homebrew</td><td>Keeps their catalogs and installer; adds a manifest and menu row when installed through Extras.</td></tr><tr><td>Innioasis Updater</td><td>Unchanged: it installs firmware packages, not Extras.</td></tr></tbody></table>
+<h2 id="9-delivery-phases">9. Delivery phases</h2>
+<p><strong>Phase 1 — Manifest, wrapper, menu rows, flags (small).</strong></p>
+<ul><li><code>iridium-extras</code> shell tool with <code>list/status/install/remove/enable/disable/refresh</code> using a stub <code>apk.static</code> in tests.</li><li><code>extra.json</code> + <code>menu.d/*.entry</code> reader in <code>iridium-desktop</code> (or a small helper the desktop calls); <code>SIGUSR1</code> reload.</li><li>Flag namespace in <code>podium-flags</code>; default matrix for the four flavours.</li><li>Wrap <code>Get Themes</code> (<code>iridium-themes</code> + <code>themes.rock</code> + data) as the first Extra manifest.</li><li>Tests: manifest validation, allowlist refusal, flag precedence, menu reload, install/remove, card-space refusal with a fake DF; no player needed. On-player test: row appears after install, disappears after remove.</li></ul>
+<p><strong>Phase 2 — apk integration and rootfs sync.</strong></p>
+<ul><li>Static apk repo and package builder; apk database under <code>/data/iridium/pkgroot</code>; <code>y2linux-abi</code> package.</li><li>Sync installed package files into <code>/</code> and record them for restore; rollback on power cut.</li><li>Tests: plan 20&#x27;s package tests plus Extras install/remove with a real <code>.apk</code>; free-space check with the reserve values; upgrade while a menu row is open.</li></ul>
+<p><strong>Phase 3 — GUI page handshake and catalog.</strong></p>
+<ul><li>Desktop releases the screen for command rows and resumes; <code>panel</code> rows open existing 0x100 pages; icon conversion.</li><li>One Extra with a full picker page (candidate: Y2 colourways) as the reference GUI Extra.</li><li>Catalog entries in the own repository; <code>Get More &gt; Update Extensions</code> shows Extras if the owner updates from there (optional integration).</li></ul>
+<p><strong>Phase 4 — polish.</strong></p>
+<ul><li><code>iridium-extras status</code> data for the About/Card page; download-on-demand cache cleanup; removal frees space and reports it.</li></ul>
+<h2 id="10-open-questions">10. Open questions</h2>
+<ol><li>Can <code>apk.static</code> from Alpine run directly on Y2Linux&#x27;s glibc kernel interface without a musl loader? Plan 20 assumes yes for the static binary; confirm with a real build on the Y2 (or on the ARM chroot).</li><li>Who sends <code>SIGUSR1</code> to the desktop when a menu changes: <code>iridium-extras refresh</code> or a small file-watch in the desktop? SIGUSR1 is simpler; confirm the desktop is not running as a different user.</li><li>Should a command row be allowed to draw with the existing framebuffer helpers directly, or must it use a small C &quot;page&quot; library? A shared library avoids every Extra copying drawing code.</li><li>Does <code>podium-flags</code> support per-feature keys today, or do we add a namespaced key file under <code>/data/iridium/flags</code>? Check its source before Phase 1.</li><li>Is there a single place that knows the current firmware flavour/build at runtime, or must Extras write one at image build time?</li></ol></article><p class="lumen-doc-footer-note">These are y2linux-vpod's own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?software=ryan-specter-y2linux-vpod">ryan-specter's <em>y2linux-vpod</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=ryan-specter%2Fy2linux-vpod&amp;software=ryan-specter-y2linux-vpod" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

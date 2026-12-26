@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Card space for extensions and Rockbox plugins - Innioasis Updater</title>
+  <meta name="description" content="Card space for extensions and Rockbox plugins The Y2 microSD card is split into two sides. The Linux/Iridium side holds Iridium, its programs and services the Y2LINUX FAT">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-card-space.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Card space for extensions and Rockbox plugins - Innioasis Updater">
+  <meta property="og:description" content="Card space for extensions and Rockbox plugins The Y2 microSD card is split into two sides. The Linux/Iridium side holds Iridium, its programs and services the Y2LINUX FAT">
+  <meta property="og:url" content="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-card-space.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Card space for extensions and Rockbox plugins - Innioasis Updater">
+  <meta name="twitter:description" content="Card space for extensions and Rockbox plugins The Y2 microSD card is split into two sides. The Linux/Iridium side holds Iridium, its programs and services the Y2LINUX FAT">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-card-space.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/ryan-specter-y2linux-vpod-docs-card-space.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../post-install/index.html">← All documentation</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · y2linux-vpod</p><h1>Card space for extensions and Rockbox plugins</h1><p class="lumen-lead">Documentation published by ryan-specter/y2linux-vpod.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../post-install/index.html">All documentation →</a><a class="lumen-button" href="../post-install/index.html">All documentation</a></div></header><article class="lumen-doc-body"><h1 id="card-space-for-extensions-and-rockbox-plugins">Card space for extensions and Rockbox plugins</h1>
+<p>The Y2 microSD card is split into two sides. The <strong>Linux/Iridium side</strong> holds Iridium, its programs and services (the Y2LINUX FAT32 volume). The <strong>vPod side</strong> holds the iPod disk, firmware and media. A card can fill up from either side, so every extension, add-on and plugin that adds Linux software, binaries, games or data must leave the Linux side with room to work.</p>
+<p>These numbers are the owner&#x27;s rule of 26 December 2026. The splitter (<code>firmware/poc/iridium-split</code>, <code>linux_min</code>) and the installer&#x27;s size page (<code>podium-conduit</code>, <code>system_min_mb</code>) use the same values.</p>
+<h2 id="minimum-microsd-card">Minimum microSD card</h2>
+<p><strong>The smallest card Iridium sets up is an 8 GB card</strong> (cards sold as 8 GB hold about 7000 MiB; <code>MIN_CARD_MB=7000</code>). A smaller card is refused with: &quot;this card is too small: use a microSD card with 8 GB or more&quot;.</p>
+<h2 id="linuxiridium-reserved-space">Linux/Iridium reserved space</h2>
+<table><thead><tr><th>Card capacity (as sold)</th><th>Linux/Iridium side keeps at least</th></tr></thead><tbody><tr><td>Up to and including 32 GB</td><td><strong>2 GB</strong></td></tr><tr><td>Over 32 GB and up to 128 GB</td><td><strong>4 GB</strong></td></tr><tr><td>128 GB and over</td><td><strong>8 GB</strong></td></tr></tbody></table>
+<p>In the splitter: cards of 32768 MiB or less keep 2048 MiB; cards over 32768 MiB and up to 100000 MiB keep 4096 MiB; cards over 100000 MiB (about 98 GiB, which includes cards sold as 128 GB) keep 8192 MiB. The reserve is never more than half of the card. A card that was split earlier with a smaller Linux side keeps that smaller limit.</p>
+<p>The reserved room is for Iridium updates, logs, caches, the package store and the services the card must run even when the vPod side is nearly full. It is not free space for extensions to use.</p>
+<h2 id="what-this-means-for-repriseos-extension-authors">What this means for RepriseOS extension authors</h2>
+<ul><li>An extension with a Linux payload (the <code>linux</code> tar.gz in the catalog,<p>installed by <code>iridium-install</code>) must not assume the card has room for large files. Keep binaries and default data small. Put downloaded or optional data under <code>/data/iridium/</code> and let the user remove it.</p></li><li>Check free space before a download or a copy into the Linux side.<p>Leave at least the reserved amount above free: 2 GB, 4 GB or 8 GB depending on the card. Do not count the reserve as available space.</p></li><li>Declare the Linux payload size in the release metadata. A release<p>that would take the Linux side below its reserve must fail with a plain sentence (&quot;Not enough space on the card; the Linux side keeps 4 GB free&quot;), not fill the card silently.</p></li><li><code>usr</code> files restored after a rootfs update also take Linux-side room.<p>Do not ship hundreds of megabytes of binaries in an extension.</p></li><li>Do not write into the vPod partition from an extension unless the user<p>asked for that file (for example a downloaded song or theme). Themes, games, apps and Rockbox add-ons belong on the vPod side through the normal installer.</p></li></ul>
+<h2 id="what-this-means-for-rockbox-plugin-and-theme-authors">What this means for Rockbox plugin and theme authors</h2>
+<ul><li>A Rockbox add-on (<code>.rock</code>) is small (tens of kilobytes) and goes into<p><code>.rockbox*/rocks/apps/</code> on the vPod side. Keep it that way.</p></li><li>Plugins and tools that download data (themes, videos, artwork,<p>libraries) must check free space first and must not use the Linux reserve as their cache. A theme is a few hundred kilobytes; a video or music download belongs on the vPod side under the user&#x27;s normal folders.</p></li><li>A plugin that talks to a Linux helper (over hypercall <code>0x101</code>, see<p><code>docs/IRIDIUM-REPRISE-BRIDGE.md</code>) must not ask that helper to unpack large data into <code>/</code> or <code>/data/iridium</code>. Give the user a clear &quot;Not enough space&quot; sentence when the card is full.</p></li><li>Do not create new partitions, resize the Linux side, or format the<p>card from a plugin. Only <code>iridium-split</code> / <code>iridium-format-vpod</code> do that, at set-up time, with the owner&#x27;s confirmation.</p></li></ul>
+<h2 id="where-the-rules-live-in-this-repository">Where the rules live in this repository</h2>
+<ul><li><code>firmware/poc/iridium-split</code>: <code>MIN_CARD_MB</code>, <code>linux_min()</code> and the<p>&quot;too small&quot; message.</p></li><li><code>firmware/poc/iridium-install</code>: installs extensions, Linux payloads<p>and Rockbox add-ons. Today its own checks are an 8 MiB free check on the vPod mount and &quot;Your Y2 is out of space&quot; on a failed copy; it does not yet compare against the Linux reserve. The Extras plan (<code>docs/plan/21-iridium-extras.md</code>) puts that check in the installer.</p></li><li><code>docs/EXTENSIONS.md</code>: catalog format and the Linux payload tar.</li><li><code>docs/DEVELOPERS.md</code>: developer guides, including the website<p>developer pages that repeat these numbers.</p></li><li><code>docs/ROCKBOX-THEMES.md</code>: a worked example of a small vPod-side<p>download (753-theme catalogue, 12-theme offline set, 1.1 MB).</p></li></ul>
+<h2 id="status">Status</h2>
+<p>The reserve tiers and the 8 GB minimum are in <code>iridium-split</code> (Claude&#x27;s working copy at the time of writing). This page and the pointers in <code>docs/DEVELOPERS.md</code> and <code>docs/EXTENSIONS.md</code> are the repository record; the website developer pages are updated by the website helper.</p></article><p class="lumen-doc-footer-note">These are y2linux-vpod's own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?software=ryan-specter-y2linux-vpod">ryan-specter's <em>y2linux-vpod</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=ryan-specter%2Fy2linux-vpod&amp;software=ryan-specter-y2linux-vpod" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+
