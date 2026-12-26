@@ -54,48 +54,32 @@
     <div class="lumen-release-tag-row"><span>Y2</span></div>
     <div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../guides/rockbox-y2.html">Open the Rockbox guide</a><a class="lumen-button" href="../firmware.html?model=Y2&amp;software=rockbox-y2">Install with Updater CE</a><a class="lumen-button" href="../rockbox-benefits.html">Why Rockbox?</a></div>
   </header>
-  <section class="lumen-firmware-stats" aria-label="Project statistics"><div class="lumen-stat"><span class="lumen-stat-label">Downloads from Firmware Archive</span><strong class="lumen-stat-value" data-stat="downloads">8,461</strong></div></section>
+  <section class="lumen-firmware-stats" aria-label="Project statistics"><div class="lumen-stat"><span class="lumen-stat-label">Downloads from Firmware Archive</span><strong class="lumen-stat-value" data-stat="downloads">8,535</strong></div></section>
   <p class="lumen-meta" id="fi-stats-note"></p>
-  <article class="lumen-doc-body lumen-firmware-readme" id="fi-body"><h1 id="y2-rockbox">Y2 RockBox</h1>
-<p>Rockbox for the Innioasis Y2, hosted inside its original Android 4.4.2 firmware. The project adds a full-screen Rockbox player, selectable cold-boot routes, USB mass-storage return, and normal Rockbox theme support while retaining the Stock Y2 interface and its guarded recovery path.</p>
-<blockquote><p>[!WARNING] Firmware flashing can erase data or leave the player temporarily unbootable. Beta V2 supports only the Innioasis Y2 on the official Stock 3.1.7 lineage. Back up first, verify the exact release checksum, and use only an updater explicitly carrying the guarded Y2 Class A route.</p></blockquote>
-<h2 id="current-release">Current release</h2>
-<p>Beta V2 is available as a GitHub prerelease:</p>
-<p><a href="https://innioasis.app/release_notes.html?author=SPYCEMAGIC&amp;project=Y2-Rockbox&amp;version=v0.2.0-beta&amp;software=rockbox-y2">v0.2.0-beta</a>.</p>
-<p>The files are public for manual download and checksum verification. Direct installation through the public Updater CE catalogue remains pending <a href="https://github.com/y1-community/Innioasis-Updater/pull/45" target="_blank" rel="noopener noreferrer">Updater CE PR #45</a>. Downloading a ZIP manually does not make an old or generic updater safe.</p>
-<p>Choose the exact platform asset:</p>
-<table><thead><tr><th>Platform</th><th>Asset</th></tr></thead><tbody><tr><td>macOS</td><td><code>Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip</code></td></tr><tr><td>Windows</td><td><code>Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip</code></td></tr></tbody></table>
-<p>Both files are byte-identical, 361,774,260 bytes, with SHA-256:</p>
-<p><code>409DDB4D2D18111FB8C3AB619F10F04B916B6B2A3FC04D1D38011324563F326A</code></p>
-<p>Do not rename either file to <code>rom_y2.zip</code>. Do not use a withdrawn Beta V2 archive, <code>InnioasisUpdater_Setup_1.1.2.exe</code>, a Y1 package, or a generic full-format route.</p>
-<p>The accepted archive contains only the Y2 scatter, five permitted payloads (UBOOT, BOOTIMG, RECOVERY, LOGO, and ANDROID), its update contract, and internal checksums. It excludes PRELOADER, partition-table images, SEC_RO, CACHE, USRDATA, and protected/runtime partitions.</p>
-<p>Read the complete <a href="https://innioasis.app/guides/rockbox-y2.html">installation guide</a>, <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fspycemagic%2Fy2-rockbox%2Fblob%2FHEAD%2F00_project_docs%2FY2_ROCKBOX_BETA_V2_RELEASE.md">release record</a>, and <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fspycemagic%2Fy2-rockbox%2Fblob%2FHEAD%2F00_project_docs%2FY2_BETA_V2_UPDATER_FORMATS.md">updater-format contract</a> before installing.</p>
-<h2 id="supported-hardware">Supported hardware</h2>
-<pre><code class="language-text">Device: Innioasis Y2
-Official firmware: Stock 3.1.7
-Android: 4.4.2 / SDK 19
-Platform: MediaTek MT6582
-Board: eastaeon82_wet_kk</code></pre>
-<h2 id="what-is-new-in-beta-v2">What is new in Beta V2</h2>
-<ul><li>Bluetooth Settings, pairing, A2DP playback, media controls, disconnect, and<p>reconnect work from both Rockbox and Stock.</p></li><li>Holding Previous/Next seeks within a track. An optional setting lets held<p>Volume buttons skip tracks while short presses continue to change volume.</p></li><li>Time/date changes persist without freezing the Rockbox UI.</li><li>Rockbox wheel vibration is adjustable through true-off and remains<p>independent from Stock&#x27;s key-vibration setting.</p></li><li>First-connect and repeated USB Storage flows are stable on Rockbox and Stock.</li><li>Clean boot reaches a responsive Rockbox root in approximately 28 seconds.</li><li>Centre wake, long-Centre Now Playing context, improved Back/Database<p>navigation, PictureFlow recovery, and saved Rockbox/Stock routing are proven.</p></li></ul>
-<p>The final power-down animation can look imperfect, although shutdown works. Beta V3 priorities include that polish, lyrics/theme diagnostics, high-resolution FLAC stability, DAC and wired-audio qualification, PictureFlow polish, and database/playlist presentation controls.</p>
-<h2 id="back-up-before-flashing">Back up before flashing</h2>
-<ol><li>Copy internal-storage and microSD content to the computer.</li><li>Back up the complete hidden <code>.rockbox</code> directory, including themes,<p>playlists, settings, and databases.</p></li><li>Keep an extracted, hash-verified official Y2 Stock 3.1.7 recovery package.</li><li>Charge the Y2, use a reliable data cable, and avoid hubs.</li><li>Close other software that may claim MediaTek or Android USB devices.</li></ol>
-<h2 id="mandatory-post-flash-reset">Mandatory post-flash reset</h2>
-<p>After the updater reports completed verification:</p>
-<ol><li>Unplug the Y2 completely.</li><li>Power it off if necessary.</li><li>Press and release the bottom pinhole once while unplugged.</li><li>Start the Y2 normally.</li></ol>
-<p>The updater-attached automatic boot can inherit temporary MediaTek loader or display state, visible as upper-screen artifacts or broken screen sleep. That is not the qualified first boot. The clean post-pinhole boot should reach the responsive Rbox root in about 28 seconds without upper artifacts.</p>
-<h2 id="cold-boot-routes">Cold-boot routes</h2>
+  <article class="lumen-doc-body lumen-firmware-readme" id="fi-body"><h1 id="rockbox-for-the-innioasis-y2">Rockbox for the Innioasis Y2</h1>
+<blockquote><p><strong>V2.5 erases internal data.</strong> Back up music, playlists, settings and the hidden <code>.rockbox</code> folder to a separate computer. Check that the backup opens before you proceed. Stop if you cannot identify your player, package, installer or recovery route.</p></blockquote>
+<p>On the Innioasis Y2, you can choose Rockbox or the original Stock player at boot. Choose the exact version before using a guide. A filename alone cannot identify the firmware.</p>
+<blockquote><p><strong>Avoid the mirrored Beta V2 portable installers.</strong> They are under safety review. A full erase with a five-image update can leave your player unable to boot.</p></blockquote>
+<p>Use a trusted computer for USB connections. The V2.5 boot image requests Android debugging alongside USB storage. Use a charge-only cable or charger when you only need power.</p>
+<p>See <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fspycemagic%2Fy2-rockbox%2Fblob%2FHEAD%2F00_project_docs%2FY2_SUPPORT.md">support answers and known limitations</a> for installation questions, library scanning, playback and the verified source checkout.</p>
+<h2 id="v25-prerelease--v025-beta">V2.5 prerelease · v0.2.5-beta</h2>
+<p>This clean install includes the Stock 3.2FM base. It resets internal user data and cache. The September 2026 tests started from restored Stock 3.2FM. Those tests covered the macOS handoff to the Innioasis Y2 Install Tool and the Windows route with Updater CE 2.0.4. Other starting states, newer installers, portable bundles and Linux need separate verification.</p>
+<p>The project firmware archive is <code>rom_y2.zip</code> (361,644,736 bytes). Its SHA-256 is</p>
+<pre><code>bbdd139a9a52f90570ef04dec4aeb143a361a1d28a90f7be6d37d44c554bee9a</code></pre>
+<p>Read the <a href="https://innioasis.app/release_notes.html?author=SPYCEMAGIC&amp;project=Y2-Rockbox&amp;version=v0.2.5-beta&amp;software=rockbox-y2">V2.5 release notes</a> and <a href="https://innioasis.app/guides/rockbox-y2.html">matching installation guide</a>. If the updater offers a different version, stop. A portable bundle has its own checksum.</p>
+<h2 id="older-releases">Older releases</h2>
+<ul><li><strong>Beta V2 · v0.2.0-beta</strong> requires the Stock 3.1.7 lineage and a guarded five-partition update-only installer. The Windows legacy bundle includes only five firmware images and cannot restore an erased player. Never rename an update-only archive to <code>rom_y2.zip</code>, feed it to a full installer or combine it with Stock files. The proposed catalogue integration in <a href="https://github.com/y1-community/Innioasis-Updater/pull/45" target="_blank" rel="noopener noreferrer">PR #45</a> was closed. <a href="https://github.com/y1-community/Innioasis-Updater/pull/48" target="_blank" rel="noopener noreferrer">PR #48</a> changed catalogue routing.</li><li><strong>V1 · v0.1.0-beta</strong> also has a file named <code>rom_y2.zip</code>. Its firmware and instructions are different. Check the tag even if the updater calls a release stable.</li></ul>
+<h2 id="recovery-and-troubleshooting">Recovery and troubleshooting</h2>
+<p>Before installing, confirm the exact official recovery package and restore procedure for your unit. Use only the official Stock recovery package matched to your unit for recovery. Never mix Y1 and Y2 files, substitute a preloader or use another player&#x27;s device-specific backup.</p>
+<p>If an installation appears stuck, preserve the log. A Windows completion message can be misleading. Avoid interrupting an active write or starting a second one. Ask for help with the release tag, starting firmware, host OS, updater version, package name and last visible status. Remove personal paths, identifiers and private data from any report.</p>
+<h2 id="historical-beta-v2-controls-and-routes">Historical Beta V2 controls and routes</h2>
 <p>Start from a fully powered-off Y2. Hold a route button before pressing Power and keep it held until the normal haptic release cue.</p>
 <table><thead><tr><th>Input</th><th>Destination</th></tr></thead><tbody><tr><td>No Volume button</td><td>Saved normal player; Rockbox by default</td></tr><tr><td>Volume Up</td><td>Opposite player; Stock by default</td></tr><tr><td>Volume Down</td><td>Boot Settings</td></tr></tbody></table>
 <p>Boot Settings changes the no-button route. Volume Up automatically remains the opposite player. Simultaneously holding both Volume buttons is unsupported and is not a Beta V2 feature.</p>
-<h2 id="controls-and-storage">Controls and storage</h2>
+<h3 id="controls-and-storage">Controls and storage</h3>
 <ul><li>Centre confirms selections and wakes the display.</li><li>On Now Playing, short Centre toggles play/pause and long Centre opens the<p>standard context menu.</p></li><li>Previous/Next navigate; holding them seeks within a track.</li><li>Short Back returns from the database to Now Playing; long Back from Now<p>Playing returns to the database context.</p></li><li>Play/Pause controls playback; the wheel navigates lists and adjusts volume.</li></ul>
 <p>For USB Storage, safely eject every mounted Y2 volume on the computer before turning USB storage off or unplugging. Rockbox does not automatically resume a paused track after USB; this is normal.</p>
 <p>Use complete 480x360 Rockbox themes. Merge a theme&#x27;s complete <code>.rockbox</code> subtree into the existing directory; never replace or delete the whole tree.</p>
-<h2 id="recovery">Recovery</h2>
-<p>Stop and restore the official complete Y2 Stock 3.1.7 package after a failed install, persistent boot loop, repeated wrong route, missing storage, or persistent crash dialog. Never substitute a preloader, scatter, or recovery file from another device.</p>
-<p>Development evidence and generated firmware are deliberately excluded from the public Git history. See <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fspycemagic%2Fy2-rockbox%2Fblob%2FHEAD%2F00_project_docs%2FSAFETY.md">SAFETY.md</a> and <a href="https://innioasis.app/guides/rockbox-y2.html">PUBLIC_INSTALL_STRATEGY.md</a> for the engineering and distribution rules.</p>
 <h2 id="licensing">Licensing</h2>
 <p>Original parent-project code and documentation are licensed under GPL-2.0-or-later; see <a href="https://github.com/spycemagic/y2-rockbox/blob/HEAD/LICENSE" target="_blank" rel="noopener noreferrer">LICENSE</a> and <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fspycemagic%2Fy2-rockbox%2Fblob%2FHEAD%2FNOTICE.md">NOTICE.md</a>. The modified Rockbox submodule retains its upstream licenses. Binary releases carry the corresponding source archive and applicable notices.</p></article>
 </main>
