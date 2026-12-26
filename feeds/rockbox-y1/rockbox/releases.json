@@ -17,7 +17,7 @@
         "name": "rockbox.apk",
         "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7/rockbox.apk",
         "size": 15002265,
-        "download_count": 19,
+        "download_count": 20,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-12-15T02:58:26Z",
         "updated_at": "2026-12-15T02:58:27Z",
@@ -28,7 +28,7 @@
         "name": "update.zip",
         "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7/update.zip",
         "size": 33575121,
-        "download_count": 86,
+        "download_count": 88,
         "content_type": "application/zip",
         "created_at": "2026-12-15T02:58:28Z",
         "updated_at": "2026-12-15T02:58:30Z",
@@ -36,7 +36,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 86,
+    "downloads": 88,
     "download_breakdown": {
       "tag": "nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7",
       "mirrors": "",
@@ -44,7 +44,7 @@
         {
           "name": "update.zip",
           "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7/update.zip",
-          "downloads": 86
+          "downloads": 88
         }
       ],
       "portable": []
@@ -68,7 +68,7 @@
         "name": "rockbox.apk",
         "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6.1/rockbox.apk",
         "size": 16533880,
-        "download_count": 38,
+        "download_count": 44,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-11-12T13:10:02Z",
         "updated_at": "2026-11-12T13:10:04Z",
@@ -634,7 +634,7 @@
         "name": "voices.zip",
         "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.4/voices.zip",
         "size": 76500020,
-        "download_count": 100,
+        "download_count": 102,
         "content_type": "application/zip",
         "created_at": "2026-03-26T11:34:45Z",
         "updated_at": "2026-03-26T11:35:02Z",
@@ -642,7 +642,7 @@
       }
     ],
     "mirror_downloads": 239,
-    "downloads": 339,
+    "downloads": 341,
     "download_breakdown": {
       "tag": "stable-v0.4",
       "mirrors": "y1-community/rockbox-mirror",
@@ -650,7 +650,7 @@
         {
           "name": "voices.zip",
           "url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.4/voices.zip",
-          "downloads": 339,
+          "downloads": 341,
           "mirror_downloads": 239,
           "mirror_unallocated": 226
         }
@@ -811,7 +811,7 @@
         "name": "voices.zip",
         "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/voices-22511894870/voices.zip",
         "size": 76500020,
-        "download_count": 157,
+        "download_count": 158,
         "content_type": "application/zip",
         "created_at": "2026-02-28T03:30:40Z",
         "updated_at": "2026-02-28T03:30:43Z",
@@ -819,7 +819,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 157,
+    "downloads": 158,
     "download_breakdown": {
       "tag": "voices-22511894870",
       "mirrors": "",
@@ -827,7 +827,7 @@
         {
           "name": "voices.zip",
           "url": "https://github.com/rockbox-y1/rockbox/releases/download/voices-22511894870/voices.zip",
-          "downloads": 157
+          "downloads": 158
         }
       ],
       "portable": []
@@ -918,7 +918,7 @@
         "name": "libs.zip",
         "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/16761617720/libs.zip",
         "size": 3996666,
-        "download_count": 207,
+        "download_count": 208,
         "content_type": "application/zip",
         "created_at": "2025-08-05T21:26:14Z",
         "updated_at": "2025-08-05T21:26:15Z",
@@ -937,7 +937,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 207,
+    "downloads": 208,
     "download_breakdown": {
       "tag": "16761617720",
       "mirrors": "",
@@ -945,7 +945,7 @@
         {
           "name": "libs.zip",
           "url": "https://github.com/rockbox-y1/rockbox/releases/download/16761617720/libs.zip",
-          "downloads": 207
+          "downloads": 208
         }
       ],
       "portable": []
@@ -969,7 +969,7 @@
         "name": "voices.zip",
         "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/016733367579/voices.zip",
         "size": 76155485,
-        "download_count": 276,
+        "download_count": 277,
         "content_type": "application/zip",
         "created_at": "2025-08-04T20:57:06Z",
         "updated_at": "2025-08-04T20:57:08Z",
@@ -977,7 +977,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 276,
+    "downloads": 277,
     "download_breakdown": {
       "tag": "016733367579",
       "mirrors": "",
@@ -985,7 +985,7 @@
         {
           "name": "voices.zip",
           "url": "https://github.com/rockbox-y1/rockbox/releases/download/016733367579/voices.zip",
-          "downloads": 276
+          "downloads": 277
         }
       ],
       "portable": []
