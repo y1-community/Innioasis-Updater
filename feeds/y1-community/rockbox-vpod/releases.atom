@@ -13,37 +13,70 @@
     <link rel="alternate" type="text/html" href="https://github.com/y1-community/rockbox-vpod/releases/tag/4.0"/>
     <innioasis:tag_name>4.0</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>517</innioasis:downloads>
+    <innioasis:downloads>19</innioasis:downloads>
     <innioasis:icon_url>https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/y1-community/rockbox-vpod/releases/download/4.0/rom_y2.zip" title="rom_y2.zip" length="107086360" type="application/zip" innioasis:download_count="504" innioasis:asset_id="935894888"/>
-    <link rel="enclosure" href="https://github.com/y1-community/rockbox-vpod/releases/download/4.0/SHA256SUMS" title="SHA256SUMS" length="77" type="application/octet-stream" innioasis:download_count="3" innioasis:asset_id="935894889"/>
+    <link rel="enclosure" href="https://github.com/y1-community/rockbox-vpod/releases/download/4.0/rom_y2.zip" title="rom_y2.zip" length="257585592" type="application/zip" innioasis:download_count="5" innioasis:asset_id="952198788"/>
+    <link rel="enclosure" href="https://github.com/y1-community/rockbox-vpod/releases/download/4.0/SHA256SUMS" title="SHA256SUMS" length="77" type="application/octet-stream" innioasis:download_count="3" innioasis:asset_id="952198780"/>
     <content type="text">Preview development build. Not a finished release.
 
 Rockbox 4.0 on the Innioasis Y2 with Iridium and vPod. One firmware in this repository. Rockbox expects a Windows (FAT32) format card.
 
 Install:
-1. In Innioasis Updater CE, choose Rockbox for Y2 and click Install.
-2. Or download rom_y2.zip from this release and use it with Innioasis Updater, SP Flash Tool (Download Only), or mtkclient.
-3. Back up your card and music first. Flashing writes the player and leaves the microSD card as it is. A new microSD card is set up as FAT32.
 
-Video playback on this build (24 December 2026):
+- In Innioasis Updater CE, choose Rockbox for Y2 and click Install.
+
+- Or download rom_y2.zip from this release and use it with Innioasis Updater, SP Flash Tool (Download Only), or mtkclient.
+
+- Back up your card and music first. Flashing writes the player and leaves the microSD card as it is. A new microSD card is set up as FAT32.
+
+What changed in this build (r9, 27 December 2026):
+
+- Better Keyboard 1.0.2 is submitted to the RepriseOS extensions catalog (PR #204, https://github.com/RepriseOS/extensions/pull/204). Its on-screen description now ends with &quot;Menu closes the keyboard&quot;, and its catalog listing explains that Better Keyboard adds the missing numbers and symbols to the keyboard used for Music search on iPod classic, making it faster than ever to find Toots and the Maytals&#x27; &quot;54-46 Was My Number&quot;. The v1.0.2 release carries better-keyboard.rvx.
+
+- Iridium Credits + Help: Credits and Report a Bug are merged into one About-style extension. Page one is Get Help with the Discord QR code, page two is Report Issues with the GitHub issue tracker QR code, and page three is Credits. It sits next to About, can be uninstalled, has no Y2 dependency and runs on iPod Classic. It is in the default guest set used by Iridium, onboarding and the ROM images, and in our own extension catalog; old credits and report-bug files retire on update.
+
+- Get More 0.6.0: RepriseOS Apps and Games show a Get More row that opens the Get More confirmation screen through extension-manager, without editing the third-party extension files. Apps can be uninstalled from Get More, and extensions can be removed except extension-manager and folder-sync, which Get More needs. The static Extras row is kept only as the fallback when the Homebrew Apps list is absent.
+
+- Keyboard input: Iridium YouTube grabs its own input nodes, and the Iridium menus and radio ignore accessory and AVRCP nodes, so Next (space) and Play (change character set) no longer send track-skip or playback commands while typing. Next and Previous also map to Right and Left for the vPod guest keyboard.
+
+- Search screens: our Wi-Fi and YouTube Music extensions and Iridium&#x27;s own search and name fields share the ABC/123/sign character sets, space, delete, Done and Menu behaviour.
+
+- Y2 integration remains in every image: the video decoder helper is staged at /data/podium/bin/podium-video, Voice Memos records through the Y2 microphone accessory, and Iridium Radio uses the Y2 FM hardware.
+
+- The Classic guest set carries 22 RepriseOS extensions, including iridium-credits-help 0.1.0 and extension-manager 0.6.0; our own catalog carries 10 extensions and 7 Rockbox add-ons.
+
+- Known gap: the keyboard letter/sign/number flicker is still present in this build; no rendering fix was made. Code inspection points at the 240p GUIs presenting into the single /dev/fb0 scanout buffer while redrawing the keyboard strip. This needs a device capture to prove and fix.
+
+Earlier changes (24 December 2026 build):
+
 - Rockbox&#x27;s own MPEG player plays MPEG-1 (320x240) video with picture and sound. Hold Previous to rewind and Next to fast-forward, then let go to carry on. The wheel changes volume, and Rockbox&#x27;s on-screen display shows time and volume.
+
 - Verified on the Colima test bench with stock Rockbox 4.0 for iPod Classic 6G: decoded frames advanced, audio output continued across seeks, and held Previous/Next seek showed the rewind and fast-forward OSD and resumed at the seek target. No Rockbox code was changed for video.
+
 - Not yet measured on the Y2 itself, and software MPEG-1 decoding is slow on the bench. Playback on Y2 hardware is still to come.
+
 - Evidence: https://github.com/ryan-specter/y2linux-vpod/blob/main/docs/evidence/2026-12-24-video-swarm/rockbox-video/README.md
 
-Other changes in this build:
-- The video decoder helper is at /data/podium/bin/podium-video in every first-install image. RepriseOS uses it; Rockbox uses its own MPEG player.
-- Onboarding, erase and reset default to FAT32. The Developer erase row is now simply Erase. HFS+ stays experimental as Erase as HFS+ under Settings &gt; Developer.
-- Normal setup boots the prepared guest. If starting the guest fails, the ready page reads &quot;Your iPod is ready&quot; then &quot;Click start to begin, then connect to your computer to add music, videos, photos, games (or whatever you like)&quot;, with a Start button.
-- Our own RepriseOS extensions are published in repriseOS-extensions/packages/ in ryan-specter/y2linux-vpod and embedded in every image at /data/podium/own-extensions/. The player merges this catalog over the official RepriseOS catalog, so own ids win and offline use still works.
-- Own extensions can carry Linux files in a linux tar.gz payload. YouTube Music does this. The files stage with the extension, apply with backups, restore after a rootfs update, and restore on removal.
-- Added Update Extensions to RepriseOS Get More..., Iridium Get More and Quick Menu Get More. It updates all installed RepriseOS/Iridium/vPod extensions and our Rockbox add-ons. Rockbox add-ons go into every .rockbox and .rockbox-* profile, so they work on any Rockbox fork.
-- Official RepriseOS extensions, homebrew apps and games come from the same catalogs as the RepriseOS Installer desktop app. Click-wheel game zips come from ryan-specter/y2linux-vpod with the y1-community mirror as fallback.
-- All six first-install flavours carry the same host tools, runner, extensions, own packages/Linux payloads, Rockbox add-ons and HFS+ fixes. Only the curated firmware differs.
-- Extras (extension-manager) is version 0.5.0 and shows Update Extensions as its fifth category row. The bridge job for it is op 40.
+Other changes (24 December 2026):
 
-Checks: the zip was rebuilt after the 24 December video fixes and re-uploaded as rom_y2.zip. Rockbox video playback and held Previous/Next seek were verified on the Colima test bench only. The Y2 was not flashed or measured for Rockbox video on this build. SHA-256 is in SHA256SUMS.
-</content>
+- The video decoder helper is at /data/podium/bin/podium-video in every first-install image. RepriseOS uses it; Rockbox uses its own MPEG player.
+
+- Onboarding, erase and reset default to FAT32. The Developer erase row is now simply Erase. HFS+ stays experimental as Erase as HFS+ under Settings &gt; Developer.
+
+- Normal setup boots the prepared guest. If starting the guest fails, the ready page reads &quot;Your iPod is ready&quot; then &quot;Click start to begin, then connect to your computer to add music, videos, photos, games (or whatever you like)&quot;, with a Start button.
+
+- Our own RepriseOS extensions are published in repriseOS-extensions/packages/ in ryan-specter/y2linux-vpod and embedded in every image at /data/podium/own-extensions/. The player merges this catalog over the official RepriseOS catalog, so own ids win and offline use still works.
+
+- Own extensions can carry Linux files in a linux tar.gz payload. YouTube Music does this. The files stage with the extension, apply with backups, restore after a rootfs update, and restore on removal.
+
+- Added Update Extensions to RepriseOS Get More..., Iridium Get More and Quick Menu Get More. It updates all installed RepriseOS/Iridium/vPod extensions and our Rockbox add-ons. Rockbox add-ons go into every .rockbox and .rockbox-* profile, so they work on any Rockbox fork.
+
+- Official RepriseOS extensions, homebrew apps and games come from the same catalogs as the RepriseOS Installer desktop app. Click-wheel game zips come from ryan-specter/y2linux-vpod with the y1-community mirror as fallback.
+
+- All six first-install flavours carry the same host tools, runner, extensions, own packages/Linux payloads, Rockbox add-ons and HFS+ fixes. Only the curated firmware differs.
+
+- Extras (extension-manager) is version 0.6.0 and shows Update Extensions as its fifth category row. The bridge job for it is op 40.
+
+Checks: built from the r9 tree with --iridium-revision 9 (update sequence 22909). Every zip passed unzip -tq and the builder&#x27;s byte-level boot-image check (BOOTIMG and RECOVERY verified). Host checks passed: test-get-more-menu.sh, test-own-extensions.sh, test-iridium-install.sh, tools/classic-inputs (34 files), the charset-shift test, tools/build-poc.sh, the RVX builds and extension packaging. No Colima emulator run was made for this build. Built and checked on a computer. Not tested on a Y2: this build has not been flashed or started there. Try first on the Y2: the Get More row in Apps and Games, Iridium Credits + Help next to About, typing a space in Iridium YouTube search without the music skipping, and Better Keyboard 1.0.2. SHA-256: 2204dcdfb8910cdafaf38a74b9784ca9d6dddca661ab0cb83fdb5981b19dfc95. The same value is in SHA256SUMS.</content>
   </entry>
 </feed>
