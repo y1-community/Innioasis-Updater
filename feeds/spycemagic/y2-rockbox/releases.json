@@ -72,7 +72,7 @@
         "name": "rockbox-y2-v2.5-release-square.png",
         "browser_download_url": "https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/rockbox-y2-v2.5-release-square.png",
         "size": 1585171,
-        "download_count": 1846,
+        "download_count": 1847,
         "content_type": "image/png",
         "created_at": "2026-09-29T12:14:46Z",
         "updated_at": "2026-09-29T12:14:47Z",
@@ -83,7 +83,7 @@
         "name": "rom_y2.zip",
         "browser_download_url": "https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/rom_y2.zip",
         "size": 361644736,
-        "download_count": 3669,
+        "download_count": 3670,
         "content_type": "application/zip",
         "created_at": "2026-09-29T12:14:45Z",
         "updated_at": "2026-09-29T12:16:13Z",
@@ -113,15 +113,15 @@
       }
     ],
     "mirror_downloads": 132,
-    "downloads": 3801,
+    "downloads": 3802,
     "download_breakdown": {
       "tag": "v0.2.5-beta",
-      "mirrors": "y1-community/y2-rockbox-mirror",
+      "mirrors": "y1-community/Y2-Rockbox-mirror",
       "firmware": [
         {
           "name": "rom_y2.zip",
           "url": "https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/rom_y2.zip",
-          "downloads": 3709,
+          "downloads": 3710,
           "mirror_downloads": 40
         }
       ],
@@ -332,7 +332,7 @@
     "downloads": 369,
     "download_breakdown": {
       "tag": "v0.2.0-beta",
-      "mirrors": "y1-community/y2-rockbox-mirror",
+      "mirrors": "y1-community/Y2-Rockbox-mirror",
       "firmware": [
         {
           "name": "Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip",
@@ -551,7 +551,7 @@
     "downloads": 1590,
     "download_breakdown": {
       "tag": "v0.1.0-beta",
-      "mirrors": "y1-community/y2-rockbox-mirror",
+      "mirrors": "y1-community/Y2-Rockbox-mirror",
       "firmware": [
         {
           "name": "rom_y2.zip",

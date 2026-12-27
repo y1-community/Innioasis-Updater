@@ -312,7 +312,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg",
       "icon_dark_url": "",
       "body": "## What's in this update?\n\nThe current Y2 firmware, and the one to install. It fixes the two cosmetic bugs reported most often since launch, and keeps every feature from 3.2.0 onward.\n\n- **The player is called Y2 again.** The launcher name had accidentally been left as `\u6536\u97f3\u673a` \u2014 Chinese for \"radio\" \u2014 since the first Y2 build. It now reports **Y2** wherever the system asks for the app name, so launchers, settings screens and connected tools show the right thing.\n- **The Unseen theme no longer draws a stray File Manager icon.** With native icon fallback enabled, Unseen was silently pulling the system File Manager icon into the home screen. The theme now explicitly blanks that slot, so its hidden layout stays hidden.\n- **General performance, bug and stability fixes** across the player.\n- **All five bundled themes are consistent.** HoloBubble, Unseen, Melody Munchkin, HoloFacet and Classic each ship a complete settings set and are identical whether loaded from the firmware or copied out to `/Themes/` on USB storage.\n\n## For theme creators\n\n- The theme format is the same as 3.2.0, so no theme needs rewriting.\n- If a theme relies on native icon fallback for the File Manager slot but wants it empty, declare the slot explicitly as transparent. That is exactly the fix Unseen received in this release, and the pattern to copy.\n- Themes from 3.1.7 and later load unchanged; Y1 themes still will not install, because the two formats differ.\n\n## Good to know\n\n- The **ROM version is 3.2.8** while the launcher reports **3.2.9**; both are correct for this release.\n- This is the newest Y2 stock firmware. Y1 owners should look at Y1 3.1.2 instead \u2014 the two firmwares are not interchangeable.\n\n## Details\n\n| | |\n| --- | --- |\n| Platform | Innioasis Y2 |\n| ROM version | 3.2.8 |\n| Launcher version | 3.2.9 |\n| Published | 27 November 2026 |\n| Android base | 4.4.4 |\n\n## Install\n\nInstall it with Updater CE (https://innioasis.app/guide.html), or flash the release ZIP with SP Flash Tool or MTK Client using the drivers for your system. Downloads, notes and guides: https://innioasis.app/firmware.html?model=Y2&software=original-y1\n",
-      "downloads": 4954,
+      "downloads": 4967,
       "mirror_downloads": 364,
       "download_breakdown": {
         "tag": "3.2.8-fm",
@@ -321,12 +321,54 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_y2.zip",
             "url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.8-fm/rom_y2.zip",
-            "downloads": 4954,
-            "mirror_downloads": 364,
-            "mirror_unallocated": 354
+            "downloads": 4613,
+            "mirror_downloads": 10
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "rom_y2-windows.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-windows.zip",
+            "size": 533097158,
+            "downloads": 205
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "rom_y2-windows-legacy.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-windows-legacy.zip",
+            "size": 418190158,
+            "downloads": 15
+          },
+          {
+            "platform": "linux",
+            "name": "rom_y2-linux.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-linux.zip",
+            "size": 645034396,
+            "downloads": 74
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "rom_y2-linux-arm64.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-linux-arm64.zip",
+            "size": 469937466,
+            "downloads": 2
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "rom_y2-linux-legacy.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-linux-legacy.zip",
+            "size": 416604443,
+            "downloads": 2
+          },
+          {
+            "platform": "macos",
+            "name": "rom_y2-macos.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-macos.zip",
+            "size": 452606972,
+            "downloads": 56
+          }
+        ]
       },
       "assets": [
         {
@@ -334,7 +376,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_y2.zip",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.8-fm/rom_y2.zip",
           "size": 343937239,
-          "download_count": 4590,
+          "download_count": 4603,
           "content_type": "application/zip"
         }
       ]
@@ -358,12 +400,54 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_y2.zip",
             "url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/rom_y2.zip",
-            "downloads": 1270,
-            "mirror_downloads": 107,
-            "mirror_unallocated": 100
+            "downloads": 1170,
+            "mirror_downloads": 7
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "rom_y2-windows.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.4-fm/rom_y2-windows.zip",
+            "size": 533077427,
+            "downloads": 46
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "rom_y2-windows-legacy.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.4-fm/rom_y2-windows-legacy.zip",
+            "size": 418170427,
+            "downloads": 10
+          },
+          {
+            "platform": "linux",
+            "name": "rom_y2-linux.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.4-fm/rom_y2-linux.zip",
+            "size": 645014665,
+            "downloads": 16
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "rom_y2-linux-arm64.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.4-fm/rom_y2-linux-arm64.zip",
+            "size": 469917735,
+            "downloads": 4
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "rom_y2-linux-legacy.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.4-fm/rom_y2-linux-legacy.zip",
+            "size": 416584712,
+            "downloads": 6
+          },
+          {
+            "platform": "macos",
+            "name": "rom_y2-macos.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.4-fm/rom_y2-macos.zip",
+            "size": 452587240,
+            "downloads": 18
+          }
+        ]
       },
       "assets": [
         {
@@ -379,7 +463,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.jpg",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg",
           "size": 30612,
-          "download_count": 16885,
+          "download_count": 16898,
           "content_type": "image/jpeg"
         }
       ]
@@ -403,12 +487,54 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_y2.zip",
             "url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.1/rom_y2.zip",
-            "downloads": 2704,
-            "mirror_downloads": 274,
-            "mirror_unallocated": 259
+            "downloads": 2445,
+            "mirror_downloads": 15
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "rom_y2-windows.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.1/rom_y2-windows.zip",
+            "size": 532778480,
+            "downloads": 141
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "rom_y2-windows-legacy.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.1/rom_y2-windows-legacy.zip",
+            "size": 417871478,
+            "downloads": 9
+          },
+          {
+            "platform": "linux",
+            "name": "rom_y2-linux.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.1/rom_y2-linux.zip",
+            "size": 644715718,
+            "downloads": 44
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "rom_y2-linux-arm64.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.1/rom_y2-linux-arm64.zip",
+            "size": 469618788,
+            "downloads": 5
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "rom_y2-linux-legacy.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.1/rom_y2-linux-legacy.zip",
+            "size": 416285763,
+            "downloads": 5
+          },
+          {
+            "platform": "macos",
+            "name": "rom_y2-macos.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.1/rom_y2-macos.zip",
+            "size": 452288308,
+            "downloads": 55
+          }
+        ]
       },
       "assets": [
         {
@@ -424,7 +550,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.jpg",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.1/updater.jpg",
           "size": 30612,
-          "download_count": 6885,
+          "download_count": 6889,
           "content_type": "image/jpeg"
         }
       ]
@@ -439,7 +565,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/updater.jpg",
       "icon_dark_url": "",
       "body": "## What's in this update?\n\nThe biggest Y2 update yet. FM radio comes to the Y2, Settings is rebuilt into clear categories, and the sound and click wheel finally become adjustable.\n\n- **FM Radio on the Y2.** This release adds FM Radio functionality to supported Y2 players, with the channel list and favourites familiar from the Y1.\n- **Settings, organised.** The long flat list is replaced by six categories \u2014 **Keys & Wheel**, **Audio**, **Display**, **Personalization**, **Files & Storage** and **System** \u2014 with Bluetooth, About and Factory reset kept at the top level. Bluetooth also moves from the home screen into Settings.\n- **Speaker on/off.** Audio \u2192 Speaker enables or disables the built-in speaker, handy when you only listen on headphones.\n- **Headphone gain.** Audio \u2192 Headphone Gain offers four output levels \u2014 Low, Standard, High and Maximum \u2014 so quiet IEMs and harder-to-drive headphones can both be matched.\n- **Click wheel control.** Keys & Wheel adds Click Wheel Sensitivity (Low, Standard, High) and Adjust Volume with Click Wheel (on or off). Screen-off Media Mode now also accepts the centre button.\n- **Album art style.** Music \u2192 Settings \u2192 Album Art Style switches the now-playing cover between **Perspective** (tilted with a glossy reflection) and **Flat** (square with a reflection).\n- **Video scanning you control.** Auto Scan Common Folders, Scan Specified Folders Only, or Scan Entire TF Card, instead of deleting scan paths by hand.\n- **Pick up where you left off.** Music and video both ask whether to continue from where you stopped.\n\n## Which Y2 build do I need?\n\n**Some earlier Y2 revisions may not have the underlying hardware needed for FM Radio.** If yours does not, use the alternative 3.2.0 release published without FM instead of this one.\n\n## For theme creators\n\n- Themes can set `showNativeIcon`, which decides whether the system icon is drawn when a theme does not supply one. All five bundled themes enable it; omit the key and it stays off.\n- Settings theming grows from 50 to 67 slots: six category icons, four headphone gain icons, two speaker icons, three wheel sensitivity icons and two wheel volume icons.\n- **Bluetooth has no separate Settings slot.** The Settings \u2192 Bluetooth icon is drawn from the home screen Bluetooth entry, so a theme that blanks the home icon blanks the settings icon too.\n\n## Details\n\n| | |\n| --- | --- |\n| Platform | Innioasis Y2 (FM-equipped units) |\n| Version | 3.2.0 |\n| Build date | 13 August 2026 |\n| Published | 13 September 2026 |\n| Android base | 4.4.4 |\n\n## Install\n\nInstall it with Updater CE (https://innioasis.app/guide.html), or flash the release ZIP with SP Flash Tool or MTK Client using the drivers for your system. Downloads, notes and guides: https://innioasis.app/firmware.html?model=Y2&software=original-y1\n",
-      "downloads": 1578,
+      "downloads": 1579,
       "mirror_downloads": 316,
       "download_breakdown": {
         "tag": "3.2.0-fm",
@@ -448,12 +574,54 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_y2.zip",
             "url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/rom_y2.zip",
-            "downloads": 1578,
-            "mirror_downloads": 316,
-            "mirror_unallocated": 296
+            "downloads": 1283,
+            "mirror_downloads": 20
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "rom_y2-windows.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.0-fm/rom_y2-windows.zip",
+            "size": 532778543,
+            "downloads": 152
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "rom_y2-windows-legacy.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.0-fm/rom_y2-windows-legacy.zip",
+            "size": 417871541,
+            "downloads": 9
+          },
+          {
+            "platform": "linux",
+            "name": "rom_y2-linux.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.0-fm/rom_y2-linux.zip",
+            "size": 644715781,
+            "downloads": 59
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "rom_y2-linux-arm64.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.0-fm/rom_y2-linux-arm64.zip",
+            "size": 469618851,
+            "downloads": 7
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "rom_y2-linux-legacy.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.0-fm/rom_y2-linux-legacy.zip",
+            "size": 416285826,
+            "downloads": 10
+          },
+          {
+            "platform": "macos",
+            "name": "rom_y2-macos.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.0-fm/rom_y2-macos.zip",
+            "size": 452288357,
+            "downloads": 59
+          }
+        ]
       },
       "assets": [
         {
@@ -461,7 +629,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_y2.zip",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/rom_y2.zip",
           "size": 355558382,
-          "download_count": 1262,
+          "download_count": 1263,
           "content_type": "application/zip"
         },
         {
@@ -469,7 +637,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "system.img",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/system.img",
           "size": 859826928,
-          "download_count": 2884,
+          "download_count": 2886,
           "content_type": "application/x-apple-diskimage"
         },
         {
@@ -477,7 +645,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.jpg",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/updater.jpg",
           "size": 30612,
-          "download_count": 6483,
+          "download_count": 6488,
           "content_type": "image/jpeg"
         }
       ]
@@ -501,12 +669,40 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_y2.zip",
             "url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.1.7/rom_y2.zip",
-            "downloads": 1923,
-            "mirror_downloads": 222,
-            "mirror_unallocated": 211
+            "downloads": 1712,
+            "mirror_downloads": 11
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "linux",
+            "name": "rom_y2-linux.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.7/rom_y2-linux.zip",
+            "size": 702027184,
+            "downloads": 31
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "rom_y2-linux-arm64.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.7/rom_y2-linux-arm64.zip",
+            "size": 526932126,
+            "downloads": 6
+          },
+          {
+            "platform": "macos",
+            "name": "rom_y2-macos.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.7/rom_y2-macos.zip",
+            "size": 461877977,
+            "downloads": 62
+          },
+          {
+            "platform": "windows",
+            "name": "rom_y2-windows.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.7/rom_y2-windows.zip",
+            "size": 578155668,
+            "downloads": 112
+          }
+        ]
       },
       "assets": [
         {
@@ -522,7 +718,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.jpg",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.1.7/updater.jpg",
           "size": 30612,
-          "download_count": 6158,
+          "download_count": 6162,
           "content_type": "image/jpeg"
         }
       ]
@@ -537,7 +733,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/updater.jpg",
       "icon_dark_url": "",
       "body": "## What's in this update?\n\nThe final Y1 stock release, and the one to be on. It features improved support for AirPods Pro 2, AirPods 3 and later, and fixes the Bluetooth problems that made modern earbuds unreliable on the Y1.\n\n- **AirPods and modern headsets connect properly.** Pairing and A2DP connection handling has been reworked for AirPods Pro 2, AirPods 3 and other newer headsets, including the case where two devices compete for the connection and the player gives up. Audio is less likely to fall back to the internal speaker mid-track, and reconnecting after leaving range is more reliable.\n- **Everything from earlier Y1 releases is included:** video playback, the e-book reader, the launcher selector, first-boot language setup, and the bundled HoloPebble, HoloBubble, Unseen, Melody Munchkin and HoloFacet themes.\n- **The most stable Y1 build available.** Later builds exist for Y2 only; 3.1.2 is where the Y1 line ends.\n\n## For theme creators\n\n3.1.2 is the last word on the Y1 theme format, and it is deliberately narrower than the Y2 format:\n\n- Themes use a folder in `/Themes/` with a `config.json`, exactly as in 2.1.9 through 3.0.7.\n- Nine-patch (`.9.png`) selection backgrounds are **not** supported; use plain images for selected states.\n- There is no per-theme font scaling, no native-icon fallback toggle and no File Manager slot, because the Y1 has no File Manager.\n- Every Y1 theme in the InnioasisY1Themes gallery targets this format, so a theme that looks right on 3.0.7 looks right here.\n\n## Before you update\n\n- **Type A Y1 hardware only.** Installing this on a Type B scroll-wheel unit disables the wheel.\n- If you are on 2.8.2 or newer, themes carry over with no changes; only the Bluetooth behaviour changes.\n\n## Details\n\n| | |\n| --- | --- |\n| Platform | Innioasis Y1 (Type A) |\n| Version | 3.1.2 |\n| Published | 16 July 2026 |\n| Android base | 4.2.2 |\n\n## Install\n\nInstall it with Updater CE (https://innioasis.app/guide.html), or flash the release ZIP with SP Flash Tool or MTK Client using the drivers for your system. Downloads, notes and guides: https://innioasis.app/firmware.html?model=Y1&software=original-y1\n",
-      "downloads": 14248,
+      "downloads": 14254,
       "mirror_downloads": 848,
       "download_breakdown": {
         "tag": "3.1.2",
@@ -546,12 +742,54 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom.zip",
             "url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/rom.zip",
-            "downloads": 14248,
-            "mirror_downloads": 848,
-            "mirror_unallocated": 814
+            "downloads": 13440,
+            "mirror_downloads": 34
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "rom-windows.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.2/rom-windows.zip",
+            "size": 368230121,
+            "downloads": 475
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "rom-windows-legacy.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.2/rom-windows-legacy.zip",
+            "size": 253323111,
+            "downloads": 29
+          },
+          {
+            "platform": "linux",
+            "name": "rom-linux.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.2/rom-linux.zip",
+            "size": 489675639,
+            "downloads": 101
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "rom-linux-arm64.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.2/rom-linux-arm64.zip",
+            "size": 314578709,
+            "downloads": 13
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "rom-linux-legacy.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.2/rom-linux-legacy.zip",
+            "size": 251737396,
+            "downloads": 11
+          },
+          {
+            "platform": "macos",
+            "name": "rom-macos.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.2/rom-macos.zip",
+            "size": 289543590,
+            "downloads": 185
+          }
+        ]
       },
       "assets": [
         {
@@ -559,7 +797,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom.zip",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/rom.zip",
           "size": 250125316,
-          "download_count": 13400,
+          "download_count": 13406,
           "content_type": "application/zip"
         },
         {
@@ -567,7 +805,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.jpg",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/updater.jpg",
           "size": 30612,
-          "download_count": 25784,
+          "download_count": 25810,
           "content_type": "image/jpeg"
         }
       ]
@@ -591,12 +829,54 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom.zip",
             "url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.0.7/rom.zip",
-            "downloads": 8860,
-            "mirror_downloads": 470,
-            "mirror_unallocated": 455
+            "downloads": 8405,
+            "mirror_downloads": 15
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "rom-windows.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.0.7/rom-windows.zip",
+            "size": 368100065,
+            "downloads": 271
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "rom-windows-legacy.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.0.7/rom-windows-legacy.zip",
+            "size": 253193061,
+            "downloads": 11
+          },
+          {
+            "platform": "linux",
+            "name": "rom-linux.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.0.7/rom-linux.zip",
+            "size": 489545583,
+            "downloads": 66
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "rom-linux-arm64.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.0.7/rom-linux-arm64.zip",
+            "size": 314448653,
+            "downloads": 8
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "rom-linux-legacy.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.0.7/rom-linux-legacy.zip",
+            "size": 251607344,
+            "downloads": 7
+          },
+          {
+            "platform": "macos",
+            "name": "rom-macos.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.0.7/rom-macos.zip",
+            "size": 289413534,
+            "downloads": 92
+          }
+        ]
       },
       "assets": [
         {
@@ -612,7 +892,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.jpg",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.0.7/updater.jpg",
           "size": 30612,
-          "download_count": 20987,
+          "download_count": 21009,
           "content_type": "image/jpeg"
         }
       ]
@@ -636,12 +916,54 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom.zip",
             "url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.0.2/rom.zip",
-            "downloads": 11235,
-            "mirror_downloads": 76,
-            "mirror_unallocated": 62
+            "downloads": 11173,
+            "mirror_downloads": 14
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "rom-windows.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.0.2/rom-windows.zip",
+            "size": 378060116,
+            "downloads": 21
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "rom-windows-legacy.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.0.2/rom-windows-legacy.zip",
+            "size": 263153108,
+            "downloads": 5
+          },
+          {
+            "platform": "linux",
+            "name": "rom-linux.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.0.2/rom-linux.zip",
+            "size": 499505634,
+            "downloads": 12
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "rom-linux-arm64.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.0.2/rom-linux-arm64.zip",
+            "size": 324408704,
+            "downloads": 5
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "rom-linux-legacy.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.0.2/rom-linux-legacy.zip",
+            "size": 261567391,
+            "downloads": 6
+          },
+          {
+            "platform": "macos",
+            "name": "rom-macos.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.0.2/rom-macos.zip",
+            "size": 299373601,
+            "downloads": 13
+          }
+        ]
       },
       "assets": [
         {
@@ -657,7 +979,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.jpg",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.0.2/updater.jpg",
           "size": 30612,
-          "download_count": 1015,
+          "download_count": 1017,
           "content_type": "image/jpeg"
         }
       ]
@@ -681,12 +1003,54 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom.zip",
             "url": "https://github.com/y1-community/y1-stock-rom/releases/download/2.8.2/rom.zip",
-            "downloads": 5067,
-            "mirror_downloads": 78,
-            "mirror_unallocated": 64
+            "downloads": 5003,
+            "mirror_downloads": 14
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "rom-windows.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/2.8.2/rom-windows.zip",
+            "size": 378023603,
+            "downloads": 18
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "rom-windows-legacy.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/2.8.2/rom-windows-legacy.zip",
+            "size": 263116595,
+            "downloads": 9
+          },
+          {
+            "platform": "linux",
+            "name": "rom-linux.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/2.8.2/rom-linux.zip",
+            "size": 499469121,
+            "downloads": 11
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "rom-linux-arm64.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/2.8.2/rom-linux-arm64.zip",
+            "size": 324372191,
+            "downloads": 7
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "rom-linux-legacy.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/2.8.2/rom-linux-legacy.zip",
+            "size": 261530880,
+            "downloads": 8
+          },
+          {
+            "platform": "macos",
+            "name": "rom-macos.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/2.8.2/rom-macos.zip",
+            "size": 299337083,
+            "downloads": 11
+          }
+        ]
       },
       "assets": [
         {
@@ -702,7 +1066,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.jpg",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/2.8.2/updater.jpg",
           "size": 30612,
-          "download_count": 997,
+          "download_count": 999,
           "content_type": "image/jpeg"
         }
       ]
@@ -726,12 +1090,54 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_type_b.zip",
             "url": "https://github.com/y1-community/y1-stock-rom/releases/download/type-b-1.7.6/rom_type_b.zip",
-            "downloads": 1395,
-            "mirror_downloads": 92,
-            "mirror_unallocated": 78
+            "downloads": 1317,
+            "mirror_downloads": 14
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "rom_type_b-windows.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/type-b-1.7.6/rom_type_b-windows.zip",
+            "size": 356219802,
+            "downloads": 30
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "rom_type_b-windows-legacy.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/type-b-1.7.6/rom_type_b-windows-legacy.zip",
+            "size": 241312812,
+            "downloads": 7
+          },
+          {
+            "platform": "linux",
+            "name": "rom_type_b-linux.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/type-b-1.7.6/rom_type_b-linux.zip",
+            "size": 468157040,
+            "downloads": 10
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "rom_type_b-linux-arm64.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/type-b-1.7.6/rom_type_b-linux-arm64.zip",
+            "size": 293060110,
+            "downloads": 7
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "rom_type_b-linux-legacy.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/type-b-1.7.6/rom_type_b-linux-legacy.zip",
+            "size": 239727097,
+            "downloads": 10
+          },
+          {
+            "platform": "macos",
+            "name": "rom_type_b-macos.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/type-b-1.7.6/rom_type_b-macos.zip",
+            "size": 275729635,
+            "downloads": 14
+          }
+        ]
       },
       "assets": [
         {
@@ -747,7 +1153,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.jpg",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/type-b-1.7.6/updater.jpg",
           "size": 30612,
-          "download_count": 652,
+          "download_count": 653,
           "content_type": "image/jpeg"
         }
       ]
@@ -771,12 +1177,54 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom.zip",
             "url": "https://github.com/y1-community/y1-stock-rom/releases/download/ADB-2.1.9/rom.zip",
-            "downloads": 1617,
-            "mirror_downloads": 80,
-            "mirror_unallocated": 66
+            "downloads": 1551,
+            "mirror_downloads": 14
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "rom-windows.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/ADB-2.1.9/rom-windows.zip",
+            "size": 359357257,
+            "downloads": 21
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "rom-windows-legacy.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/ADB-2.1.9/rom-windows-legacy.zip",
+            "size": 244450249,
+            "downloads": 7
+          },
+          {
+            "platform": "linux",
+            "name": "rom-linux.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/ADB-2.1.9/rom-linux.zip",
+            "size": 480802775,
+            "downloads": 11
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "rom-linux-arm64.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/ADB-2.1.9/rom-linux-arm64.zip",
+            "size": 305705845,
+            "downloads": 9
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "rom-linux-legacy.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/ADB-2.1.9/rom-linux-legacy.zip",
+            "size": 242864532,
+            "downloads": 7
+          },
+          {
+            "platform": "macos",
+            "name": "rom-macos.zip",
+            "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/ADB-2.1.9/rom-macos.zip",
+            "size": 280670734,
+            "downloads": 11
+          }
+        ]
       },
       "assets": [
         {
@@ -800,7 +1248,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.jpg",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/ADB-2.1.9/updater.jpg",
           "size": 30612,
-          "download_count": 969,
+          "download_count": 971,
           "content_type": "image/jpeg"
         }
       ]
@@ -817,7 +1265,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg",
       "icon_dark_url": "",
       "body": "Original Innioasis G1 software **MX3-G1-EN-WM-V5.01-20260805**.\n\n- Model: **G1** (Innioasis)\n- Package: `rom_g1.zip`\n- Build tag: `MX3-G1-EN-WM-V5.01-20260805`\n- Build date: 2026-08-05\n\n## Install\n\n1. Download `rom_g1.zip` (every numbered volume if the release has more than one, then `cat rom_g1.zip.* > rom_g1.zip`).\n2. Unzip it. Keep the scatter file next to the images.\n3. Open SP Flash Tool, choose **Download Only**, load the scatter file from the archive and flash.\n4. Or use Innioasis Updater CE: <https://innioasis.app/guide.html>\n\nThis wipes the player. Back up music and recordings first.\n\n## Files\n\n| File | Size |\n| --- | --- |\n| `rom_g1.zip` | 1569.6 MB |\n| `SHA256SUMS` | 0.0 MB |\n\nFull archive: <https://innioasis.app/firmware.html?model=G1>",
-      "downloads": 679,
+      "downloads": 680,
       "mirror_downloads": 138,
       "download_breakdown": {
         "tag": "MX3-G1-EN-WM-V5.01-20260805",
@@ -826,7 +1274,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_g1.zip",
             "url": "https://github.com/y1-community/g1-stock-rom/releases/download/MX3-G1-EN-WM-V5.01-20260805/rom_g1.zip",
-            "downloads": 561,
+            "downloads": 562,
             "mirror_downloads": 20
           }
         ],
@@ -881,7 +1329,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_g1.zip",
           "browser_download_url": "https://github.com/y1-community/g1-stock-rom/releases/download/MX3-G1-EN-WM-V5.01-20260805/rom_g1.zip",
           "size": 1645800503,
-          "download_count": 541,
+          "download_count": 542,
           "content_type": "application/octet-stream"
         },
         {
@@ -1349,12 +1797,54 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_g3.zip",
             "url": "https://github.com/y1-community/g3-stock-rom/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3.zip",
-            "downloads": 363,
-            "mirror_downloads": 75,
-            "mirror_unallocated": 66
+            "downloads": 297,
+            "mirror_downloads": 9
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "rom_g3-windows.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3-windows.zip",
+            "size": 1835891799,
+            "downloads": 35
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "rom_g3-windows-legacy.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3-windows-legacy.zip",
+            "size": 1720984795,
+            "downloads": 4
+          },
+          {
+            "platform": "linux",
+            "name": "rom_g3-linux.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3-linux.zip",
+            "size": 1947829037,
+            "downloads": 10
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "rom_g3-linux-arm64.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3-linux-arm64.zip",
+            "size": 1772732107,
+            "downloads": 4
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "rom_g3-linux-legacy.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3-linux-legacy.zip",
+            "size": 1719399080,
+            "downloads": 3
+          },
+          {
+            "platform": "macos",
+            "name": "rom_g3-macos.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3-macos.zip",
+            "size": 1755401615,
+            "downloads": 10
+          }
+        ]
       },
       "assets": [
         {
@@ -1394,12 +1884,53 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_g3.zip",
             "url": "https://github.com/y1-community/g3-stock-rom/releases/download/MX3-G3-EN-WM-V6.00-20260722/rom_g3.zip",
-            "downloads": 88,
-            "mirror_downloads": 39,
-            "mirror_unallocated": 39
+            "downloads": 49
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "rom_g3-windows.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.00-20260722/rom_g3-windows.zip",
+            "size": 1835890604,
+            "downloads": 11
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "rom_g3-windows-legacy.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.00-20260722/rom_g3-windows-legacy.zip",
+            "size": 1720983602,
+            "downloads": 5
+          },
+          {
+            "platform": "linux",
+            "name": "rom_g3-linux.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.00-20260722/rom_g3-linux.zip",
+            "size": 1947827842,
+            "downloads": 6
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "rom_g3-linux-arm64.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.00-20260722/rom_g3-linux-arm64.zip",
+            "size": 1772730912,
+            "downloads": 5
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "rom_g3-linux-legacy.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.00-20260722/rom_g3-linux-legacy.zip",
+            "size": 1719397885,
+            "downloads": 5
+          },
+          {
+            "platform": "macos",
+            "name": "rom_g3-macos.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.00-20260722/rom_g3-macos.zip",
+            "size": 1755400421,
+            "downloads": 7
+          }
+        ]
       },
       "assets": [
         {
@@ -1439,12 +1970,54 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_g3.zip",
             "url": "https://github.com/y1-community/g3-stock-rom/releases/download/MX3-9_G3_MULTI-V4.03-20260826/rom_g3.zip",
-            "downloads": 136,
-            "mirror_downloads": 78,
-            "mirror_unallocated": 66
+            "downloads": 70,
+            "mirror_downloads": 12
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "rom_g3-windows.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.03-20260826/rom_g3-windows.zip",
+            "size": 1763277956,
+            "downloads": 30
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "rom_g3-windows-legacy.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.03-20260826/rom_g3-windows-legacy.zip",
+            "size": 1648370952,
+            "downloads": 7
+          },
+          {
+            "platform": "linux",
+            "name": "rom_g3-linux.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.03-20260826/rom_g3-linux.zip",
+            "size": 1875215194,
+            "downloads": 9
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "rom_g3-linux-arm64.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.03-20260826/rom_g3-linux-arm64.zip",
+            "size": 1700118264,
+            "downloads": 5
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "rom_g3-linux-legacy.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.03-20260826/rom_g3-linux-legacy.zip",
+            "size": 1646785235,
+            "downloads": 5
+          },
+          {
+            "platform": "macos",
+            "name": "rom_g3-macos.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.03-20260826/rom_g3-macos.zip",
+            "size": 1682787770,
+            "downloads": 10
+          }
+        ]
       },
       "assets": [
         {
@@ -1484,12 +2057,53 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_g3.zip",
             "url": "https://github.com/y1-community/g3-stock-rom/releases/download/MX3-9_G3_MULTI-V4.02-20260720/rom_g3.zip",
-            "downloads": 84,
-            "mirror_downloads": 38,
-            "mirror_unallocated": 38
+            "downloads": 46
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "rom_g3-windows.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.02-20260720/rom_g3-windows.zip",
+            "size": 1763273317,
+            "downloads": 9
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "rom_g3-windows-legacy.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.02-20260720/rom_g3-windows-legacy.zip",
+            "size": 1648366313,
+            "downloads": 7
+          },
+          {
+            "platform": "linux",
+            "name": "rom_g3-linux.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.02-20260720/rom_g3-linux.zip",
+            "size": 1875210555,
+            "downloads": 4
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "rom_g3-linux-arm64.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.02-20260720/rom_g3-linux-arm64.zip",
+            "size": 1700113625,
+            "downloads": 5
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "rom_g3-linux-legacy.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.02-20260720/rom_g3-linux-legacy.zip",
+            "size": 1646780598,
+            "downloads": 6
+          },
+          {
+            "platform": "macos",
+            "name": "rom_g3-macos.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.02-20260720/rom_g3-macos.zip",
+            "size": 1682783131,
+            "downloads": 7
+          }
+        ]
       },
       "assets": [
         {
@@ -1529,12 +2143,54 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_g3.zip",
             "url": "https://github.com/y1-community/g3-stock-rom/releases/download/MX3-9_EN_G3-V2.04-20260805/rom_g3.zip",
-            "downloads": 123,
-            "mirror_downloads": 54,
-            "mirror_unallocated": 42
+            "downloads": 81,
+            "mirror_downloads": 12
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "rom_g3-windows.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_EN_G3-V2.04-20260805/rom_g3-windows.zip",
+            "size": 1835397186,
+            "downloads": 12
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "rom_g3-windows-legacy.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_EN_G3-V2.04-20260805/rom_g3-windows-legacy.zip",
+            "size": 1720490182,
+            "downloads": 5
+          },
+          {
+            "platform": "linux",
+            "name": "rom_g3-linux.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_EN_G3-V2.04-20260805/rom_g3-linux.zip",
+            "size": 1947334424,
+            "downloads": 6
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "rom_g3-linux-arm64.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_EN_G3-V2.04-20260805/rom_g3-linux-arm64.zip",
+            "size": 1772237494,
+            "downloads": 5
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "rom_g3-linux-legacy.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_EN_G3-V2.04-20260805/rom_g3-linux-legacy.zip",
+            "size": 1718904467,
+            "downloads": 5
+          },
+          {
+            "platform": "macos",
+            "name": "rom_g3-macos.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_EN_G3-V2.04-20260805/rom_g3-macos.zip",
+            "size": 1754907002,
+            "downloads": 9
+          }
+        ]
       },
       "assets": [
         {
@@ -1574,12 +2230,54 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_g3.zip",
             "url": "https://github.com/y1-community/g3-stock-rom/releases/download/MX3-9_EN_G3-V2.03-20260709/rom_g3.zip",
-            "downloads": 107,
-            "mirror_downloads": 50,
-            "mirror_unallocated": 38
+            "downloads": 69,
+            "mirror_downloads": 12
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "rom_g3-windows.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_EN_G3-V2.03-20260709/rom_g3-windows.zip",
+            "size": 1835412366,
+            "downloads": 9
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "rom_g3-windows-legacy.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_EN_G3-V2.03-20260709/rom_g3-windows-legacy.zip",
+            "size": 1720505362,
+            "downloads": 5
+          },
+          {
+            "platform": "linux",
+            "name": "rom_g3-linux.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_EN_G3-V2.03-20260709/rom_g3-linux.zip",
+            "size": 1947349604,
+            "downloads": 5
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "rom_g3-linux-arm64.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_EN_G3-V2.03-20260709/rom_g3-linux-arm64.zip",
+            "size": 1772252674,
+            "downloads": 5
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "rom_g3-linux-legacy.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_EN_G3-V2.03-20260709/rom_g3-linux-legacy.zip",
+            "size": 1718919645,
+            "downloads": 7
+          },
+          {
+            "platform": "macos",
+            "name": "rom_g3-macos.zip",
+            "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_EN_G3-V2.03-20260709/rom_g3-macos.zip",
+            "size": 1754922183,
+            "downloads": 7
+          }
+        ]
       },
       "assets": [
         {
@@ -1612,7 +2310,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg",
       "icon_dark_url": "",
       "body": "Original Innioasis G5 software **MX4_EN-V1.11-20260727**.\n\n- Model: **G5** (Innioasis)\n- Package: `rom_g5.zip`\n- Build tag: `MX4_EN-V1.11-20260727`\n- Build date: 2026-07-27\n\n## Install\n\n1. Download `rom_g5.zip` (every numbered volume if the release has more than one, then `cat rom_g5.zip.* > rom_g5.zip`).\n2. Unzip it. Keep the scatter file next to the images.\n3. Open SP Flash Tool, choose **Download Only**, load the scatter file from the archive and flash.\n4. Or use Innioasis Updater CE: <https://innioasis.app/guide.html>\n\nThis wipes the player. Back up music and recordings first.\n\n## Files\n\n| File | Size |\n| --- | --- |\n| `rom_g5.zip` | 1953.7 MB |\n| `SHA256SUMS` | 0.0 MB |\n\nFull archive: <https://innioasis.app/firmware.html?model=G5>",
-      "downloads": 383,
+      "downloads": 384,
       "mirror_downloads": 43,
       "download_breakdown": {
         "tag": "MX4_EN-V1.11-20260727",
@@ -1621,7 +2319,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_g5.zip",
             "url": "https://github.com/y1-community/g5-stock-rom/releases/download/MX4_EN-V1.11-20260727/rom_g5.zip",
-            "downloads": 374,
+            "downloads": 375,
             "mirror_downloads": 34,
             "mirror_unallocated": 29
           }
@@ -1649,7 +2347,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_g5.zip",
           "browser_download_url": "https://github.com/y1-community/g5-stock-rom/releases/download/MX4_EN-V1.11-20260727/rom_g5.zip",
           "size": 2048654340,
-          "download_count": 340,
+          "download_count": 341,
           "content_type": "application/octet-stream"
         },
         {
@@ -2104,12 +2802,54 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_q5.zip",
             "url": "https://github.com/y1-community/q5-stock-rom/releases/download/MX2D_Q5D-WV3.28-20250619/rom_q5.zip",
-            "downloads": 217,
-            "mirror_downloads": 59,
-            "mirror_unallocated": 58
+            "downloads": 159,
+            "mirror_downloads": 1
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "rom_q5-windows.zip",
+            "url": "https://github.com/y1-community/q5-stock-rom-mirror/releases/download/MX2D_Q5D-WV3.28-20250619/rom_q5-windows.zip",
+            "size": 531275930,
+            "downloads": 26
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "rom_q5-windows-legacy.zip",
+            "url": "https://github.com/y1-community/q5-stock-rom-mirror/releases/download/MX2D_Q5D-WV3.28-20250619/rom_q5-windows-legacy.zip",
+            "size": 416368932,
+            "downloads": 6
+          },
+          {
+            "platform": "linux",
+            "name": "rom_q5-linux.zip",
+            "url": "https://github.com/y1-community/q5-stock-rom-mirror/releases/download/MX2D_Q5D-WV3.28-20250619/rom_q5-linux.zip",
+            "size": 643213168,
+            "downloads": 9
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "rom_q5-linux-arm64.zip",
+            "url": "https://github.com/y1-community/q5-stock-rom-mirror/releases/download/MX2D_Q5D-WV3.28-20250619/rom_q5-linux-arm64.zip",
+            "size": 468116238,
+            "downloads": 5
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "rom_q5-linux-legacy.zip",
+            "url": "https://github.com/y1-community/q5-stock-rom-mirror/releases/download/MX2D_Q5D-WV3.28-20250619/rom_q5-linux-legacy.zip",
+            "size": 414783217,
+            "downloads": 3
+          },
+          {
+            "platform": "macos",
+            "name": "rom_q5-macos.zip",
+            "url": "https://github.com/y1-community/q5-stock-rom-mirror/releases/download/MX2D_Q5D-WV3.28-20250619/rom_q5-macos.zip",
+            "size": 450785787,
+            "downloads": 9
+          }
+        ]
       },
       "assets": [
         {
@@ -2149,12 +2889,54 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_q5.zip",
             "url": "https://github.com/y1-community/q5-stock-rom/releases/download/MX2-WVGA_TM-WV3.27-20250528/rom_q5.zip",
-            "downloads": 142,
-            "mirror_downloads": 63,
-            "mirror_unallocated": 59
+            "downloads": 83,
+            "mirror_downloads": 4
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "rom_q5-windows.zip",
+            "url": "https://github.com/y1-community/q5-stock-rom-mirror/releases/download/MX2-WVGA_TM-WV3.27-20250528/rom_q5-windows.zip",
+            "size": 537577002,
+            "downloads": 29
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "rom_q5-windows-legacy.zip",
+            "url": "https://github.com/y1-community/q5-stock-rom-mirror/releases/download/MX2-WVGA_TM-WV3.27-20250528/rom_q5-windows-legacy.zip",
+            "size": 422670004,
+            "downloads": 4
+          },
+          {
+            "platform": "linux",
+            "name": "rom_q5-linux.zip",
+            "url": "https://github.com/y1-community/q5-stock-rom-mirror/releases/download/MX2-WVGA_TM-WV3.27-20250528/rom_q5-linux.zip",
+            "size": 649514240,
+            "downloads": 5
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "rom_q5-linux-arm64.zip",
+            "url": "https://github.com/y1-community/q5-stock-rom-mirror/releases/download/MX2-WVGA_TM-WV3.27-20250528/rom_q5-linux-arm64.zip",
+            "size": 474417310,
+            "downloads": 6
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "rom_q5-linux-legacy.zip",
+            "url": "https://github.com/y1-community/q5-stock-rom-mirror/releases/download/MX2-WVGA_TM-WV3.27-20250528/rom_q5-linux-legacy.zip",
+            "size": 421084289,
+            "downloads": 5
+          },
+          {
+            "platform": "macos",
+            "name": "rom_q5-macos.zip",
+            "url": "https://github.com/y1-community/q5-stock-rom-mirror/releases/download/MX2-WVGA_TM-WV3.27-20250528/rom_q5-macos.zip",
+            "size": 457086859,
+            "downloads": 10
+          }
+        ]
       },
       "assets": [
         {
@@ -2194,12 +2976,54 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_q5.zip",
             "url": "https://github.com/y1-community/q5-stock-rom/releases/download/MX2-ES_Q5-WV5.02-20250619/rom_q5.zip",
-            "downloads": 172,
-            "mirror_downloads": 57,
-            "mirror_unallocated": 49
+            "downloads": 123,
+            "mirror_downloads": 8
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "rom_q5-windows.zip",
+            "url": "https://github.com/y1-community/q5-stock-rom-mirror/releases/download/MX2-ES_Q5-WV5.02-20250619/rom_q5-windows.zip",
+            "size": 537547623,
+            "downloads": 21
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "rom_q5-windows-legacy.zip",
+            "url": "https://github.com/y1-community/q5-stock-rom-mirror/releases/download/MX2-ES_Q5-WV5.02-20250619/rom_q5-windows-legacy.zip",
+            "size": 422640623,
+            "downloads": 5
+          },
+          {
+            "platform": "linux",
+            "name": "rom_q5-linux.zip",
+            "url": "https://github.com/y1-community/q5-stock-rom-mirror/releases/download/MX2-ES_Q5-WV5.02-20250619/rom_q5-linux.zip",
+            "size": 649484861,
+            "downloads": 4
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "rom_q5-linux-arm64.zip",
+            "url": "https://github.com/y1-community/q5-stock-rom-mirror/releases/download/MX2-ES_Q5-WV5.02-20250619/rom_q5-linux-arm64.zip",
+            "size": 474387931,
+            "downloads": 6
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "rom_q5-linux-legacy.zip",
+            "url": "https://github.com/y1-community/q5-stock-rom-mirror/releases/download/MX2-ES_Q5-WV5.02-20250619/rom_q5-linux-legacy.zip",
+            "size": 421054908,
+            "downloads": 5
+          },
+          {
+            "platform": "macos",
+            "name": "rom_q5-macos.zip",
+            "url": "https://github.com/y1-community/q5-stock-rom-mirror/releases/download/MX2-ES_Q5-WV5.02-20250619/rom_q5-macos.zip",
+            "size": 457057480,
+            "downloads": 8
+          }
+        ]
       },
       "assets": [
         {
@@ -2232,7 +3056,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://innioasis.app/assets/reborn_icon.jpg",
       "icon_dark_url": "",
       "body": "**Y2Linux 1.0 Beta 9.3.73**: SD cards that lost their music, long audiobooks, queueing songs.\n\n## Fixed\n- **A card named on a Mac works again.** The player took the way macOS writes the card's name for damage. (Y2Linux #201)\n- **A card with real errors plays its music.** Settings said \"Playing only\", but the library stayed empty. (Y2Linux #201)\n- **A slow SD card is no longer lost.** The player waits longer for it and tries again. (Y2Linux #191)\n- **Audiobooks with a thousand files or more scroll smoothly.** (Y2Linux #192)\n- **Queue several songs without losing your place.** On Up Next, **Play Next** and **Add to Queue** go on to the next song instead of jumping up to the queue. (Y2Linux #193)\n- **A FLAC no longer stops with an error** when you resume or seek close to its end. (Y2Reborn #318, thanks to jonasevcik)\n- **Bluetooth reads On right after the screen wakes**, not Off for a moment. (Y2Reborn #327, thanks to jonasevcik)\n- **Audiobook chapters that couldn't be read once are read again** when you open the book. (Y2Reborn #276)\n\n## Known issues\n- This version was tested on a computer only, not yet on a real player. If an SD card behaves worse than before, please send an error report.\n- Some players still use much more battery than others while asleep (Y2Linux #198); the cause is not known yet.\n- Without the radio firmware, sleep probably uses somewhat more battery than with it.\n- After another firmware the player can start without Internal Storage (the SD card works). To get it, install the stock firmware, start it once, then install Y2Linux.\n- A player whose Power button reads as pressed stays dark after Power Off but keeps using battery until the button is released or a charger is connected.\n- Why a station's stream pauses a couple of minutes after the screen goes off is not known yet; the player now plays on through those pauses.\n- A speaker that refused the player's volume keeps the player's own volume until it is forgotten and paired again.\n- On a genre's albums the **All Songs** tile in Cover Flow stays a plain colour (it opens the songs, it doesn't play them).\n- A skin that uses the new parts from 9.3.65 is greyed out on older players; update first.\n- A player without Wi-Fi yet can't update over the air: install this release with the Innioasis Updater CE, then copy `system.img` again.\n- On a player from the recent batch with factory data, Wi-Fi and Bluetooth use standard settings rather than the player's own factory calibration for now.\n- If music was paused long enough for Wi-Fi to switch off and you then start it again from the headphones with the screen off, turning the screen on can still cause one short Bluetooth dropout.\n- A car radio that shows its own fixed PIN and can't take one can't pair yet.\n- In some films the sound runs slightly ahead of the picture over time, depending on the file (Y2Linux #145). If you see it, please share one such file on the issue.\n- Something wrong? Send an error report (Settings \u2192 System \u2192 Error Reports). **Restore Previous System** (Settings \u2192 System \u2192 About, tap Version seven times, then Diagnostics) takes you back to the version you had, with your data kept.\n\nMore details in plain words: **[Beta 9.3.73 report](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-9.3.73.md)**.\n\n<!-- github-only -->\n\n## More known issues\n- In Big Type, Gilded Grove and Zune the large list font has no room left for Cyrillic; those rows use Reborn's font for it.\n- In skins that put facts above the rows (Classic and its relatives), the Battery page leaves a gap between the charge and Battery Saver.\n\n## Already running Y2Linux\nSettings \u2192 System \u2192 Software Update \u2192 **Update Now**. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. (On Beta 9.2.8 and older: Settings \u2192 About & Updates \u2192 Check for Updates \u2192 **Update Now**.)\n\n## Install with the Innioasis Updater (easiest)\nThe community **Innioasis Updater CE** installs Y2Linux for you, on **Windows, macOS and Linux**. No SP Flash Tool needed.\n\n1. Download Innioasis Updater CE for your computer from [innioasis.app](https://innioasis.app/guide.html#download-updater) and open it.\n2. Choose **Y2**, then **Reborn (Y2Linux)** and the latest release.\n3. Click **Install / Restore**, switch the Y2 off and connect it when the updater asks. Wait until it confirms, then unplug.\n4. Connect the Y2 to the computer and **copy** `system.img` from the Innioasis Y2 firmware package v3.2.0 (or 3.2.8) into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nStep-by-step guides for each computer: [Reborn (Y2Linux) install guide](https://innioasis.app/guides/reborn-y2linux-y2.html). The way back to stock is in the updater too: choose **Y2** and **Original Software**.\n\n## Install with SP Flash Tool\nYou need SP Flash Tool v5.2032, a USB cable, **`Y2Linux-1.0.0-beta.9.3.73-first-install.zip`** below and the **Innioasis Y2 firmware package v3.2.0 or 3.2.8** (it is also your way back to stock).\n\n1. Unpack both.\n2. SP Flash Tool \u2192 **Download Only** \u2192 load `MT6582_Android_scatter.txt` **from the Y2Linux zip**. Exactly BOOTIMG, RECOVERY, ANDROID and USRDATA are ticked.\n3. Click Download and connect the switched-off Y2; wait for the green tick.\n4. Unplug and press Power: the player sets up its Internal Storage (a few seconds), then Y2Linux and Reborn start, music works.\n5. Connect the Y2 to the computer and **copy** (don't move) `system.img` from the Innioasis package into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nFull guide: [INSTALL](https://github.com/SchulzCode/Y2Linux/blob/main/docs/INSTALL.md) \u00b7 How updates work: [Recovery and updates](https://github.com/SchulzCode/Y2Linux/blob/main/docs/RECOVERY-AND-UPDATES.md) \u00b7 Storage: [Storage](https://github.com/SchulzCode/Y2Linux/blob/main/docs/STORAGE.md) \u00b7 [Videos](https://github.com/SchulzCode/Y2Linux/blob/main/docs/VIDEO.md) \u00b7 [FM radio](https://github.com/SchulzCode/Y2Linux/blob/main/docs/FM-RADIO.md) \u00b7 [Wi-Fi Share](https://github.com/SchulzCode/Y2Linux/blob/main/docs/WIFI-SHARE.md) \u00b7 [Buttons](https://github.com/SchulzCode/Y2Linux/blob/main/docs/BUTTONS.md) \u00b7 [Audiobooks](https://github.com/SchulzCode/Y2Linux/blob/main/docs/AUDIOBOOKS.md) \u00b7 Headphone settings: [Headphone output](https://github.com/SchulzCode/Y2Linux/blob/main/docs/HEADPHONE-OUTPUT.md) \u00b7 [Last.fm](https://github.com/SchulzCode/Y2Linux/blob/main/docs/LASTFM.md) \u00b7 [Error reports](https://github.com/SchulzCode/Y2Linux/blob/main/docs/ERROR-REPORTS.md) \u00b7 Skins: [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md)\n\n## How it was tested\nThe platform gate, the Reborn tests and the release image tests passed. The card messages come from the real file system checker and from players' reports; slow, swapped and failing cards were tested in the test programs. Chapter lists were timed with up to 1,600 files, and the FLAC error was reproduced with test files, both on a computer. This version has not run on a real player yet: the developer's was not available.\n\n## Files\n- `Y2Linux-1.0.0-beta.9.3.73-first-install.zip`: images, scatter files and checksums for SP Flash Tool. The data image has no SSH key (developers: `tools/production/first_owner.py`).\n- `manifest.json`, `manifest.sig`, `rootfs.ext4.gz`, `bootimg.img.gz`, `recovery.img.gz`: the signed over-the-air update (Ed25519 key `platform-v1-release-20261015`, sequence 23100).\n- `releases.json`, `releases.sig`: the signed list of releases players read (which release to install, from which tag, and any release that was withdrawn).\n- `Y2Linux-1.0.0-beta.9.3.73-sources-buildroot-legal-info.tar` (licences, manifests, this project's packages) and the third-party, toolchain and Linux sources linked below: corresponding sources. Our own code: Y2Linux and Y2Reborn at tag `baseline-326`. The video chip is driven by this project's own driver; no MediaTek video code is on the player. The speaker amplifier driver is Chris Hendrickson's GPL-2.0 AW87559 driver. The headphone profiles are AutoEq results (MIT, Jaakko Pasanen); their licence ships with them. The emoji and symbol fonts are Noto fonts under the SIL Open Font License 1.1.\n- `Y2Linux-build-packages-\u2026.tar`: the locked Alpine Linux build tools, for people who build Y2Linux themselves (`tools/build/prepare.py` fetches it when needed). Nothing in it is on the player.\n- `SHA256SUMS` for the attached files.\n\n<!-- /github-only -->\n",
-      "downloads": 28,
+      "downloads": 36,
       "mirror_downloads": 0,
       "download_breakdown": {
         "tag": "baseline-326",
@@ -2241,7 +3065,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "Y2Linux-1.0.0-beta.9.3.73-first-install.zip",
             "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/Y2Linux-1.0.0-beta.9.3.73-first-install.zip",
-            "downloads": 28
+            "downloads": 36
           }
         ],
         "portable": []
@@ -2252,7 +3076,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "bootimg.img.gz",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/bootimg.img.gz",
           "size": 7612103,
-          "download_count": 22,
+          "download_count": 25,
           "content_type": "application/gzip"
         },
         {
@@ -2268,7 +3092,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "manifest.json",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/manifest.json",
           "size": 4280,
-          "download_count": 61,
+          "download_count": 78,
           "content_type": "application/json"
         },
         {
@@ -2276,7 +3100,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "manifest.sig",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/manifest.sig",
           "size": 64,
-          "download_count": 59,
+          "download_count": 76,
           "content_type": "application/pgp-signature"
         },
         {
@@ -2284,7 +3108,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "recovery.img.gz",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/recovery.img.gz",
           "size": 7612125,
-          "download_count": 21,
+          "download_count": 24,
           "content_type": "application/gzip"
         },
         {
@@ -2292,7 +3116,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "releases.json",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/releases.json",
           "size": 303,
-          "download_count": 58,
+          "download_count": 74,
           "content_type": "application/json"
         },
         {
@@ -2300,7 +3124,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "releases.sig",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/releases.sig",
           "size": 64,
-          "download_count": 57,
+          "download_count": 73,
           "content_type": "application/pgp-signature"
         },
         {
@@ -2308,7 +3132,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rootfs.ext4.gz",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/rootfs.ext4.gz",
           "size": 57678059,
-          "download_count": 21,
+          "download_count": 24,
           "content_type": "application/gzip"
         },
         {
@@ -2324,7 +3148,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "Y2Linux-1.0.0-beta.9.3.73-first-install.zip",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/Y2Linux-1.0.0-beta.9.3.73-first-install.zip",
           "size": 73910295,
-          "download_count": 28,
+          "download_count": 36,
           "content_type": "application/zip"
         },
         {
@@ -2511,12 +3335,54 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "Y2Linux-1.0.0-beta.9.3.71-first-install.zip",
             "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/Y2Linux-1.0.0-beta.9.3.71-first-install.zip",
-            "downloads": 1768,
-            "mirror_downloads": 68,
-            "mirror_unallocated": 62
+            "downloads": 1706,
+            "mirror_downloads": 6
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "Y2Linux-1.0.0-beta.9.3.71-first-install-windows.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-324/Y2Linux-1.0.0-beta.9.3.71-first-install-windows.zip",
+            "size": 263396078,
+            "downloads": 25
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "Y2Linux-1.0.0-beta.9.3.71-first-install-windows-legacy.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-324/Y2Linux-1.0.0-beta.9.3.71-first-install-windows-legacy.zip",
+            "size": 148489138,
+            "downloads": 2
+          },
+          {
+            "platform": "linux",
+            "name": "Y2Linux-1.0.0-beta.9.3.71-first-install-linux.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-324/Y2Linux-1.0.0-beta.9.3.71-first-install-linux.zip",
+            "size": 375333363,
+            "downloads": 18
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "Y2Linux-1.0.0-beta.9.3.71-first-install-linux-arm64.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-324/Y2Linux-1.0.0-beta.9.3.71-first-install-linux-arm64.zip",
+            "size": 200236433,
+            "downloads": 2
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "Y2Linux-1.0.0-beta.9.3.71-first-install-linux-legacy.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-324/Y2Linux-1.0.0-beta.9.3.71-first-install-linux-legacy.zip",
+            "size": 146903464,
+            "downloads": 2
+          },
+          {
+            "platform": "macos",
+            "name": "Y2Linux-1.0.0-beta.9.3.71-first-install-macos.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-324/Y2Linux-1.0.0-beta.9.3.71-first-install-macos.zip",
+            "size": 182906074,
+            "downloads": 13
+          }
+        ]
       },
       "assets": [
         {
@@ -2644,12 +3510,54 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "Y2Linux-1.0.0-beta.9.3.70-first-install.zip",
             "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-323/Y2Linux-1.0.0-beta.9.3.70-first-install.zip",
-            "downloads": 812,
-            "mirror_downloads": 22,
-            "mirror_unallocated": 20
+            "downloads": 792,
+            "mirror_downloads": 2
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "Y2Linux-1.0.0-beta.9.3.70-first-install-windows.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-323/Y2Linux-1.0.0-beta.9.3.70-first-install-windows.zip",
+            "size": 263396103,
+            "downloads": 7
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "Y2Linux-1.0.0-beta.9.3.70-first-install-windows-legacy.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-323/Y2Linux-1.0.0-beta.9.3.70-first-install-windows-legacy.zip",
+            "size": 148489163,
+            "downloads": 2
+          },
+          {
+            "platform": "linux",
+            "name": "Y2Linux-1.0.0-beta.9.3.70-first-install-linux.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-323/Y2Linux-1.0.0-beta.9.3.70-first-install-linux.zip",
+            "size": 375333388,
+            "downloads": 5
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "Y2Linux-1.0.0-beta.9.3.70-first-install-linux-arm64.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-323/Y2Linux-1.0.0-beta.9.3.70-first-install-linux-arm64.zip",
+            "size": 200236458,
+            "downloads": 1
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "Y2Linux-1.0.0-beta.9.3.70-first-install-linux-legacy.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-323/Y2Linux-1.0.0-beta.9.3.70-first-install-linux-legacy.zip",
+            "size": 146903489,
+            "downloads": 1
+          },
+          {
+            "platform": "macos",
+            "name": "Y2Linux-1.0.0-beta.9.3.70-first-install-macos.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-323/Y2Linux-1.0.0-beta.9.3.70-first-install-macos.zip",
+            "size": 182906099,
+            "downloads": 4
+          }
+        ]
       },
       "assets": [
         {
@@ -2777,12 +3685,54 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "Y2Linux-1.0.0-beta.9.3.69-first-install.zip",
             "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-322/Y2Linux-1.0.0-beta.9.3.69-first-install.zip",
-            "downloads": 524,
-            "mirror_downloads": 30,
-            "mirror_unallocated": 27
+            "downloads": 497,
+            "mirror_downloads": 3
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "Y2Linux-1.0.0-beta.9.3.69-first-install-windows.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-322/Y2Linux-1.0.0-beta.9.3.69-first-install-windows.zip",
+            "size": 263395956,
+            "downloads": 12
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "Y2Linux-1.0.0-beta.9.3.69-first-install-windows-legacy.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-322/Y2Linux-1.0.0-beta.9.3.69-first-install-windows-legacy.zip",
+            "size": 148489016,
+            "downloads": 1
+          },
+          {
+            "platform": "linux",
+            "name": "Y2Linux-1.0.0-beta.9.3.69-first-install-linux.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-322/Y2Linux-1.0.0-beta.9.3.69-first-install-linux.zip",
+            "size": 375333241,
+            "downloads": 8
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "Y2Linux-1.0.0-beta.9.3.69-first-install-linux-arm64.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-322/Y2Linux-1.0.0-beta.9.3.69-first-install-linux-arm64.zip",
+            "size": 200236311,
+            "downloads": 1
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "Y2Linux-1.0.0-beta.9.3.69-first-install-linux-legacy.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-322/Y2Linux-1.0.0-beta.9.3.69-first-install-linux-legacy.zip",
+            "size": 146903342,
+            "downloads": 1
+          },
+          {
+            "platform": "macos",
+            "name": "Y2Linux-1.0.0-beta.9.3.69-first-install-macos.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-322/Y2Linux-1.0.0-beta.9.3.69-first-install-macos.zip",
+            "size": 182905951,
+            "downloads": 4
+          }
+        ]
       },
       "assets": [
         {
@@ -2910,12 +3860,54 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "Y2Linux-1.0.0-beta.9.3.67-first-install.zip",
             "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-320/Y2Linux-1.0.0-beta.9.3.67-first-install.zip",
-            "downloads": 175,
-            "mirror_downloads": 10,
-            "mirror_unallocated": 9
+            "downloads": 166,
+            "mirror_downloads": 1
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "Y2Linux-1.0.0-beta.9.3.67-first-install-windows.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-320/Y2Linux-1.0.0-beta.9.3.67-first-install-windows.zip",
+            "size": 263385360,
+            "downloads": 3
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "Y2Linux-1.0.0-beta.9.3.67-first-install-windows-legacy.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-320/Y2Linux-1.0.0-beta.9.3.67-first-install-windows-legacy.zip",
+            "size": 148478420,
+            "downloads": 1
+          },
+          {
+            "platform": "linux",
+            "name": "Y2Linux-1.0.0-beta.9.3.67-first-install-linux.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-320/Y2Linux-1.0.0-beta.9.3.67-first-install-linux.zip",
+            "size": 375322645,
+            "downloads": 2
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "Y2Linux-1.0.0-beta.9.3.67-first-install-linux-arm64.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-320/Y2Linux-1.0.0-beta.9.3.67-first-install-linux-arm64.zip",
+            "size": 200225715,
+            "downloads": 1
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "Y2Linux-1.0.0-beta.9.3.67-first-install-linux-legacy.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-320/Y2Linux-1.0.0-beta.9.3.67-first-install-linux-legacy.zip",
+            "size": 146892746,
+            "downloads": 1
+          },
+          {
+            "platform": "macos",
+            "name": "Y2Linux-1.0.0-beta.9.3.67-first-install-macos.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-320/Y2Linux-1.0.0-beta.9.3.67-first-install-macos.zip",
+            "size": 182895355,
+            "downloads": 1
+          }
+        ]
       },
       "assets": [
         {
@@ -3043,12 +4035,54 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "Y2Linux-1.0.0-beta.9.3.66-first-install.zip",
             "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-319/Y2Linux-1.0.0-beta.9.3.66-first-install.zip",
-            "downloads": 28,
-            "mirror_downloads": 7,
-            "mirror_unallocated": 6
+            "downloads": 22,
+            "mirror_downloads": 1
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "Y2Linux-1.0.0-beta.9.3.66-first-install-windows.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-319/Y2Linux-1.0.0-beta.9.3.66-first-install-windows.zip",
+            "size": 263383709,
+            "downloads": 1
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "Y2Linux-1.0.0-beta.9.3.66-first-install-windows-legacy.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-319/Y2Linux-1.0.0-beta.9.3.66-first-install-windows-legacy.zip",
+            "size": 148476769,
+            "downloads": 1
+          },
+          {
+            "platform": "linux",
+            "name": "Y2Linux-1.0.0-beta.9.3.66-first-install-linux.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-319/Y2Linux-1.0.0-beta.9.3.66-first-install-linux.zip",
+            "size": 375320994,
+            "downloads": 1
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "Y2Linux-1.0.0-beta.9.3.66-first-install-linux-arm64.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-319/Y2Linux-1.0.0-beta.9.3.66-first-install-linux-arm64.zip",
+            "size": 200224064,
+            "downloads": 1
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "Y2Linux-1.0.0-beta.9.3.66-first-install-linux-legacy.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-319/Y2Linux-1.0.0-beta.9.3.66-first-install-linux-legacy.zip",
+            "size": 146891095,
+            "downloads": 1
+          },
+          {
+            "platform": "macos",
+            "name": "Y2Linux-1.0.0-beta.9.3.66-first-install-macos.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-319/Y2Linux-1.0.0-beta.9.3.66-first-install-macos.zip",
+            "size": 182893705,
+            "downloads": 1
+          }
+        ]
       },
       "assets": [
         {
@@ -3176,12 +4210,54 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "Y2Linux-1.0.0-beta.9.3.65-first-install.zip",
             "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-318/Y2Linux-1.0.0-beta.9.3.65-first-install.zip",
-            "downloads": 157,
-            "mirror_downloads": 19,
-            "mirror_unallocated": 18
+            "downloads": 139,
+            "mirror_downloads": 1
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "Y2Linux-1.0.0-beta.9.3.65-first-install-windows.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/Y2Linux-1.0.0-beta.9.3.65-first-install-windows.zip",
+            "size": 263382968,
+            "downloads": 7
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "Y2Linux-1.0.0-beta.9.3.65-first-install-windows-legacy.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/Y2Linux-1.0.0-beta.9.3.65-first-install-windows-legacy.zip",
+            "size": 148476028,
+            "downloads": 1
+          },
+          {
+            "platform": "linux",
+            "name": "Y2Linux-1.0.0-beta.9.3.65-first-install-linux.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/Y2Linux-1.0.0-beta.9.3.65-first-install-linux.zip",
+            "size": 375320253,
+            "downloads": 4
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "Y2Linux-1.0.0-beta.9.3.65-first-install-linux-arm64.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/Y2Linux-1.0.0-beta.9.3.65-first-install-linux-arm64.zip",
+            "size": 200223323,
+            "downloads": 1
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "Y2Linux-1.0.0-beta.9.3.65-first-install-linux-legacy.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/Y2Linux-1.0.0-beta.9.3.65-first-install-linux-legacy.zip",
+            "size": 146890354,
+            "downloads": 2
+          },
+          {
+            "platform": "macos",
+            "name": "Y2Linux-1.0.0-beta.9.3.65-first-install-macos.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/Y2Linux-1.0.0-beta.9.3.65-first-install-macos.zip",
+            "size": 182892963,
+            "downloads": 3
+          }
+        ]
       },
       "assets": [
         {
@@ -3309,12 +4385,54 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "Y2Linux-1.0.0-beta.9.3.64-first-install.zip",
             "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-317/Y2Linux-1.0.0-beta.9.3.64-first-install.zip",
-            "downloads": 239,
-            "mirror_downloads": 11,
-            "mirror_unallocated": 9
+            "downloads": 230,
+            "mirror_downloads": 2
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "Y2Linux-1.0.0-beta.9.3.64-first-install-windows.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-317/Y2Linux-1.0.0-beta.9.3.64-first-install-windows.zip",
+            "size": 263042344,
+            "downloads": 3
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "Y2Linux-1.0.0-beta.9.3.64-first-install-windows-legacy.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-317/Y2Linux-1.0.0-beta.9.3.64-first-install-windows-legacy.zip",
+            "size": 148135406,
+            "downloads": 1
+          },
+          {
+            "platform": "linux",
+            "name": "Y2Linux-1.0.0-beta.9.3.64-first-install-linux.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-317/Y2Linux-1.0.0-beta.9.3.64-first-install-linux.zip",
+            "size": 374979629,
+            "downloads": 2
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "Y2Linux-1.0.0-beta.9.3.64-first-install-linux-arm64.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-317/Y2Linux-1.0.0-beta.9.3.64-first-install-linux-arm64.zip",
+            "size": 199882699,
+            "downloads": 1
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "Y2Linux-1.0.0-beta.9.3.64-first-install-linux-legacy.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-317/Y2Linux-1.0.0-beta.9.3.64-first-install-linux-legacy.zip",
+            "size": 146549732,
+            "downloads": 1
+          },
+          {
+            "platform": "macos",
+            "name": "Y2Linux-1.0.0-beta.9.3.64-first-install-macos.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-317/Y2Linux-1.0.0-beta.9.3.64-first-install-macos.zip",
+            "size": 182552338,
+            "downloads": 1
+          }
+        ]
       },
       "assets": [
         {
@@ -3442,12 +4560,54 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "Y2Linux-1.0.0-beta.9.3.63-first-install.zip",
             "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-316/Y2Linux-1.0.0-beta.9.3.63-first-install.zip",
-            "downloads": 40,
-            "mirror_downloads": 7,
-            "mirror_unallocated": 6
+            "downloads": 34,
+            "mirror_downloads": 1
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "Y2Linux-1.0.0-beta.9.3.63-first-install-windows.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-316/Y2Linux-1.0.0-beta.9.3.63-first-install-windows.zip",
+            "size": 263036721,
+            "downloads": 1
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "Y2Linux-1.0.0-beta.9.3.63-first-install-windows-legacy.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-316/Y2Linux-1.0.0-beta.9.3.63-first-install-windows-legacy.zip",
+            "size": 148129781,
+            "downloads": 1
+          },
+          {
+            "platform": "linux",
+            "name": "Y2Linux-1.0.0-beta.9.3.63-first-install-linux.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-316/Y2Linux-1.0.0-beta.9.3.63-first-install-linux.zip",
+            "size": 374974006,
+            "downloads": 1
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "Y2Linux-1.0.0-beta.9.3.63-first-install-linux-arm64.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-316/Y2Linux-1.0.0-beta.9.3.63-first-install-linux-arm64.zip",
+            "size": 199877076,
+            "downloads": 1
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "Y2Linux-1.0.0-beta.9.3.63-first-install-linux-legacy.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-316/Y2Linux-1.0.0-beta.9.3.63-first-install-linux-legacy.zip",
+            "size": 146544107,
+            "downloads": 1
+          },
+          {
+            "platform": "macos",
+            "name": "Y2Linux-1.0.0-beta.9.3.63-first-install-macos.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-316/Y2Linux-1.0.0-beta.9.3.63-first-install-macos.zip",
+            "size": 182546716,
+            "downloads": 1
+          }
+        ]
       },
       "assets": [
         {
@@ -3568,7 +4728,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://github.com/jarvissax/rondo/releases/download/v4.4.1/updater.png",
       "icon_dark_url": "",
       "body": "Whole Spotify playlists and your Spotify account, and podcasts that play again at once after a pause.\nAn update for the 4.0 firmware: Settings \u203a System \u203a Software update, the dashboard or the\n[update page](https://jarvissax.github.io/rondo/). It works with Rondo server 3.1.0 or newer; through\na server, whole playlists and the Spotify account need Rondo server 3.11.0.\n\n### New\n\n- **Whole Spotify playlists:** the dashboard's Spotify page reads every song of a playlist from its\n  link, up to 5000 (a YouTube Music playlist's most), Spotify's own playlists too, instead of the\n  first 100. Rondo reads Spotify the way its web player does, through your Rondo server or by itself\n  in direct mode, so it works without a server too. With an older server it still gets the first 100,\n  and says so.\n- **Your Spotify account** (optional): sign in for your Liked Songs, your private playlists and\n  **Your playlists**, every playlist in your library to pick from. In direct mode, upload a cookies.txt\n  from open.spotify.com on the dashboard (it stays on your Rondo); through a server, sign in on its\n  admin page. Rondo only reads; it never changes anything in the account. Spotify's terms don't allow\n  apps like this one, so use it at your own risk.\n\n### Changed\n\n- **No more files from Spotify:** opening an Exportify `.csv` or Spotify's data download is gone; a\n  playlist's link and the account cover all of it.\n- **Songs are looked for as a playlist's pages come in,** under the playlist's own cover.\n\n### Fixed\n\n- **Play after a pause in a podcast or an audiobook took seconds**\n  ([#11](https://github.com/jarvissax/rondo/issues/11)). Play after a pause goes back a little, and an\n  MP3 opened at a place far into it (that, a saved place, a seek) was read from its start up to there:\n  1.6 s at 40 minutes into an hour, more from the card. It now jumps there at once (0.2 s from Play to\n  sound), streamed episodes too; a variable-bitrate MP3 lands within its own table of contents'\n  precision.\n- **The dashboard's Spotify page showed no progress** while it looked for songs: it only refreshed on\n  the YouTube page.\n- **A dashboard page opened from a link before pairing** stayed empty after pairing.\n",
-      "downloads": 299,
+      "downloads": 300,
       "mirror_downloads": 36,
       "download_breakdown": {
         "tag": "v4.4.1",
@@ -3577,7 +4737,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom.zip",
             "url": "https://github.com/jarvissax/rondo/releases/download/v4.4.1/rom.zip",
-            "downloads": 266,
+            "downloads": 267,
             "mirror_downloads": 3
           }
         ],
@@ -3632,7 +4792,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom.zip",
           "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v4.4.1/rom.zip",
           "size": 528888419,
-          "download_count": 263,
+          "download_count": 264,
           "content_type": "application/zip"
         },
         {
@@ -3648,7 +4808,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.png",
           "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v4.4.1/updater.png",
           "size": 12952,
-          "download_count": 608,
+          "download_count": 609,
           "content_type": "image/png"
         }
       ]
@@ -6680,16 +7840,16 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png",
       "icon_dark_url": "",
       "body": "# Rockbox Y2 V2.5\n\nV2.5 updates the Y2 dual-boot firmware to the official Innioasis **Stock 3.2FM**\nbaseline while retaining Rockbox and Stock boot routes.\n\n## What changed from V2\n\n- Stock mode is updated to version `3.2` from the 3.2FM firmware release.\n- Clean installs default to MacClassic-Dark with a black Rockbox title screen.\n- Boot presentation and route handoff were requalified to prevent persistent\n  upper-screen artifacts.\n- The Community Updater asset is now a complete 3.2FM-based full-ROM package,\n  compatible with the public updater's clean-install route.\n\n## Qualified V2.5 behavior\n\nThe five V2.5 firmware images have passed the full hands-on matrix on macOS and\nWindows:\n\n- Clean, responsive Rockbox root in about 28 seconds on normal cold boots.\n- Clean dark Rockbox title with no persistent upper artifacts.\n- Automatic screen timeout, centre wake, and power-button sleep/wake.\n- USB-storage mount, safe eject, clean return, and foreground retention.\n- Boot Settings switching between Rockbox and Stock.\n- Responsive Stock root reporting version `3.2` from Stock 3.2FM.\n- No microSD card required for installation or normal boot testing.\n\nThe exact public full-ROM archive passed clean Stock 3.2FM installation and the\ncomplete functional matrix on both macOS and Windows.\n\n## Exact public candidate\n\n| Asset | Bytes | SHA-256 |\n|---|---:|---|\n| `rom_y2.zip` | 361,644,736 | `bbdd139a9a52f90570ef04dec4aeb143a361a1d28a90f7be6d37d44c554bee9a` |\n\nThis archive contains the complete official Stock 3.2FM support set. UBOOT,\nBOOTIMG, RECOVERY, LOGO, and ANDROID are the exact V2.5 images already qualified\non both platforms. MBR, EBR1, EBR2, preloader, SEC_RO, cache, userdata, and the\nscatter remain byte-identical to the official 3.2FM baseline.\n\n## Important installation behavior\n\nV2.5 performs a clean full installation and erases internal user data. Back up\nfirst. On macOS, public Updater CE hands the install to the Innioasis Y2 Install\nTool. On Windows, Updater CE uses its full Y2 installation route. Follow every\nconnection prompt and wait for an explicit completion message.\n",
-      "downloads": 3801,
+      "downloads": 3802,
       "mirror_downloads": 132,
       "download_breakdown": {
         "tag": "v0.2.5-beta",
-        "mirrors": "y1-community/y2-rockbox-mirror",
+        "mirrors": "y1-community/Y2-Rockbox-mirror",
         "firmware": [
           {
             "name": "rom_y2.zip",
             "url": "https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/rom_y2.zip",
-            "downloads": 3709,
+            "downloads": 3710,
             "mirror_downloads": 40
           }
         ],
@@ -6784,7 +7944,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rockbox-y2-v2.5-release-square.png",
           "browser_download_url": "https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/rockbox-y2-v2.5-release-square.png",
           "size": 1585171,
-          "download_count": 1846,
+          "download_count": 1847,
           "content_type": "image/png"
         },
         {
@@ -6792,7 +7952,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_y2.zip",
           "browser_download_url": "https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/rom_y2.zip",
           "size": 361644736,
-          "download_count": 3669,
+          "download_count": 3670,
           "content_type": "application/zip"
         },
         {
@@ -6827,7 +7987,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "mirror_downloads": 82,
       "download_breakdown": {
         "tag": "v0.2.0-beta",
-        "mirrors": "y1-community/y2-rockbox-mirror",
+        "mirrors": "y1-community/Y2-Rockbox-mirror",
         "firmware": [
           {
             "name": "Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip",
@@ -7049,7 +8209,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "mirror_downloads": 286,
       "download_breakdown": {
         "tag": "v0.1.0-beta",
-        "mirrors": "y1-community/y2-rockbox-mirror",
+        "mirrors": "y1-community/Y2-Rockbox-mirror",
         "firmware": [
           {
             "name": "rom_y2.zip",
@@ -20536,8 +21696,8 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "",
       "icon_dark_url": "",
       "body": "",
-      "downloads": 440,
-      "mirror_downloads": 143,
+      "downloads": 441,
+      "mirror_downloads": 144,
       "download_breakdown": {
         "tag": "launcher-v0.11.6hotfix4",
         "mirrors": "y1-community/y1_launcher-mirror",
@@ -20567,7 +21727,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
             "name": "rom-windows.zip",
             "url": "https://github.com/y1-community/y1_launcher-mirror/releases/download/launcher-v0.11.6hotfix4/rom-windows.zip",
             "size": 645374660,
-            "downloads": 30
+            "downloads": 31
           },
           {
             "platform": "windows-legacy",
@@ -23114,8 +24274,8 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "",
       "icon_dark_url": "",
       "body": "**Fixed**\n- Battery Percentage is now a readable text to the left of the battery icon instead of tiny digits inside it (#23)\n\n**New (community PRs)**\n- FM radio keeps playing when the display times out (#13, thanks lskr-dev)\n- Optional RDS station name and radio text (#12, thanks lskr-dev)\n\nIncludes everything from 1.5.1. rom.zip is for the Innioasis Updater (keep the filename); the APK updates an existing install.",
-      "downloads": 390,
-      "mirror_downloads": 37,
+      "downloads": 391,
+      "mirror_downloads": 38,
       "download_breakdown": {
         "tag": "v1.5.2",
         "mirrors": "y1-community/inniclassic-mirror",
@@ -23168,7 +24328,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
             "name": "rom-macos.zip",
             "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.2/rom-macos.zip",
             "size": 572312853,
-            "downloads": 7
+            "downloads": 8
           }
         ]
       },
@@ -24521,7 +25681,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "update.json",
           "browser_download_url": "https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/update.json",
           "size": 348,
-          "download_count": 33,
+          "download_count": 34,
           "content_type": "application/json"
         }
       ]
@@ -31627,9 +32787,8 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom.zip",
             "url": "https://github.com/Leska1337/better-Y/releases/download/v1.2.1/rom.zip",
-            "downloads": 604,
-            "mirror_downloads": 102,
-            "mirror_unallocated": 94
+            "downloads": 510,
+            "mirror_downloads": 8
           },
           {
             "name": "rom_type_b.zip",
@@ -31638,7 +32797,92 @@ window.INNIOASIS_HARDCODED_RELEASES = {
             "mirror_downloads": 1
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "rom-windows.zip",
+            "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom-windows.zip",
+            "size": 370724576,
+            "downloads": 45
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "rom-windows-legacy.zip",
+            "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom-windows-legacy.zip",
+            "size": 255817548,
+            "downloads": 4
+          },
+          {
+            "platform": "linux",
+            "name": "rom-linux.zip",
+            "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom-linux.zip",
+            "size": 482661814,
+            "downloads": 16
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "rom-linux-arm64.zip",
+            "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom-linux-arm64.zip",
+            "size": 307564884,
+            "downloads": 7
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "rom-linux-legacy.zip",
+            "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom-linux-legacy.zip",
+            "size": 254231831,
+            "downloads": 5
+          },
+          {
+            "platform": "macos",
+            "name": "rom-macos.zip",
+            "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom-macos.zip",
+            "size": 290234435,
+            "downloads": 5
+          },
+          {
+            "platform": "windows",
+            "name": "rom_type_b-windows.zip",
+            "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom_type_b-windows.zip",
+            "size": 370744194,
+            "downloads": 6
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "rom_type_b-windows-legacy.zip",
+            "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom_type_b-windows-legacy.zip",
+            "size": 255837184,
+            "downloads": 1
+          },
+          {
+            "platform": "linux",
+            "name": "rom_type_b-linux.zip",
+            "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom_type_b-linux.zip",
+            "size": 482681432,
+            "downloads": 1
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "rom_type_b-linux-arm64.zip",
+            "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom_type_b-linux-arm64.zip",
+            "size": 307584502,
+            "downloads": 1
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "rom_type_b-linux-legacy.zip",
+            "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom_type_b-linux-legacy.zip",
+            "size": 254251467,
+            "downloads": 1
+          },
+          {
+            "platform": "macos",
+            "name": "rom_type_b-macos.zip",
+            "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.2.1/rom_type_b-macos.zip",
+            "size": 290254061,
+            "downloads": 2
+          }
+        ]
       },
       "assets": [
         {
@@ -31686,12 +32930,54 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom.zip",
             "url": "https://github.com/Leska1337/better-Y/releases/download/v1.1.0/rom.zip",
-            "downloads": 802,
-            "mirror_downloads": 93,
-            "mirror_unallocated": 76
+            "downloads": 726,
+            "mirror_downloads": 17
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "rom-windows.zip",
+            "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.1.0/rom-windows.zip",
+            "size": 371049278,
+            "downloads": 23
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "rom-windows-legacy.zip",
+            "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.1.0/rom-windows-legacy.zip",
+            "size": 256142250,
+            "downloads": 7
+          },
+          {
+            "platform": "linux",
+            "name": "rom-linux.zip",
+            "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.1.0/rom-linux.zip",
+            "size": 482986516,
+            "downloads": 20
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "rom-linux-arm64.zip",
+            "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.1.0/rom-linux-arm64.zip",
+            "size": 307889586,
+            "downloads": 6
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "rom-linux-legacy.zip",
+            "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.1.0/rom-linux-legacy.zip",
+            "size": 254556531,
+            "downloads": 6
+          },
+          {
+            "platform": "macos",
+            "name": "rom-macos.zip",
+            "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.1.0/rom-macos.zip",
+            "size": 290559137,
+            "downloads": 14
+          }
+        ]
       },
       "assets": [
         {
@@ -31731,12 +33017,54 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom.zip",
             "url": "https://github.com/Leska1337/better-Y/releases/download/v1.0.0/rom.zip",
-            "downloads": 283,
-            "mirror_downloads": 70,
-            "mirror_unallocated": 69
+            "downloads": 214,
+            "mirror_downloads": 1
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "rom-windows.zip",
+            "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.0.0/rom-windows.zip",
+            "size": 370630181,
+            "downloads": 17
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "rom-windows-legacy.zip",
+            "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.0.0/rom-windows-legacy.zip",
+            "size": 255723153,
+            "downloads": 6
+          },
+          {
+            "platform": "linux",
+            "name": "rom-linux.zip",
+            "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.0.0/rom-linux.zip",
+            "size": 482567419,
+            "downloads": 20
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "rom-linux-arm64.zip",
+            "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.0.0/rom-linux-arm64.zip",
+            "size": 307470489,
+            "downloads": 6
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "rom-linux-legacy.zip",
+            "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.0.0/rom-linux-legacy.zip",
+            "size": 254137434,
+            "downloads": 6
+          },
+          {
+            "platform": "macos",
+            "name": "rom-macos.zip",
+            "url": "https://github.com/y1-community/better-y-mirror/releases/download/v1.0.0/rom-macos.zip",
+            "size": 290140023,
+            "downloads": 14
+          }
+        ]
       },
       "assets": [
         {
@@ -31770,9 +33098,8 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom.zip",
             "url": "https://github.com/y1-community/y1-ata-rom/releases/download/0.1/rom.zip",
-            "downloads": 848,
-            "mirror_downloads": 111,
-            "mirror_unallocated": 101
+            "downloads": 747,
+            "mirror_downloads": 10
           },
           {
             "name": "rom_type_b.zip",
@@ -31781,7 +33108,92 @@ window.INNIOASIS_HARDCODED_RELEASES = {
             "mirror_downloads": 10
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "rom-windows.zip",
+            "url": "https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom-windows.zip",
+            "size": 643905911,
+            "downloads": 31
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "rom-windows-legacy.zip",
+            "url": "https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom-windows-legacy.zip",
+            "size": 528998933,
+            "downloads": 7
+          },
+          {
+            "platform": "linux",
+            "name": "rom-linux.zip",
+            "url": "https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom-linux.zip",
+            "size": 765351429,
+            "downloads": 9
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "rom-linux-arm64.zip",
+            "url": "https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom-linux-arm64.zip",
+            "size": 590254499,
+            "downloads": 9
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "rom-linux-legacy.zip",
+            "url": "https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom-linux-legacy.zip",
+            "size": 527413214,
+            "downloads": 8
+          },
+          {
+            "platform": "macos",
+            "name": "rom-macos.zip",
+            "url": "https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom-macos.zip",
+            "size": 565219455,
+            "downloads": 13
+          },
+          {
+            "platform": "windows",
+            "name": "rom_type_b-windows.zip",
+            "url": "https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom_type_b-windows.zip",
+            "size": 586902907,
+            "downloads": 5
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "rom_type_b-windows-legacy.zip",
+            "url": "https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom_type_b-windows-legacy.zip",
+            "size": 471995943,
+            "downloads": 3
+          },
+          {
+            "platform": "linux",
+            "name": "rom_type_b-linux.zip",
+            "url": "https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom_type_b-linux.zip",
+            "size": 708348425,
+            "downloads": 5
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "rom_type_b-linux-arm64.zip",
+            "url": "https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom_type_b-linux-arm64.zip",
+            "size": 533251495,
+            "downloads": 3
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "rom_type_b-linux-legacy.zip",
+            "url": "https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom_type_b-linux-legacy.zip",
+            "size": 470410226,
+            "downloads": 3
+          },
+          {
+            "platform": "macos",
+            "name": "rom_type_b-macos.zip",
+            "url": "https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom_type_b-macos.zip",
+            "size": 508216457,
+            "downloads": 5
+          }
+        ]
       },
       "assets": [
         {
@@ -31814,8 +33226,8 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "",
       "icon_dark_url": "",
       "body": "# This is a bare android firmware for modifications to the Innioasis Y2 - it includes flash_tool.exe to install it from Windows systems\r\n# This is not suitable for everyday use - the original firmware is [available here](https://github.com/y1-community/y1-stock-rom/releases/tag/3.1.7)\r\nDisconnect your Y2 from USB, fully power it off using a paper clip or pin between the headphone jack and charging port\r\n\r\nRun flash_tool.exe\r\n\r\nSelect Format All + Download from the dropdown that reads \"Download\"\r\n\r\nClick Download (green arrow)\r\n\r\nConnect your Y2 and wait for install to finish.",
-      "downloads": 519,
-      "mirror_downloads": 52,
+      "downloads": 521,
+      "mirror_downloads": 54,
       "download_breakdown": {
         "tag": "y2-ata",
         "mirrors": "y1-community/y2-ata-rom-mirror",
@@ -31823,8 +33235,8 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_y2.zip",
             "url": "https://github.com/y1-community/y2-ata-rom/releases/download/y2-ata/rom_y2.zip",
-            "downloads": 477,
-            "mirror_downloads": 10
+            "downloads": 478,
+            "mirror_downloads": 11
           }
         ],
         "portable": [
@@ -31854,7 +33266,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
             "name": "rom_y2-windows.zip",
             "url": "https://github.com/y1-community/y2-ata-rom-mirror/releases/download/y2-ata/rom_y2-windows.zip",
             "size": 528191830,
-            "downloads": 18
+            "downloads": 19
           }
         ]
       },
@@ -31881,7 +33293,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "",
       "icon_dark_url": "",
       "body": "This is a release of Linux for the Innioasis Y1 intended for developers to create novel experiences on the Innioasis Y1 audio player.\r\n\r\nCredit to @palutenfan123 for building this.",
-      "downloads": 265,
+      "downloads": 266,
       "mirror_downloads": 70,
       "download_breakdown": {
         "tag": "0.0.1",
@@ -31890,7 +33302,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom.zip",
             "url": "https://github.com/y1-community/y1-linux-rom/releases/download/0.0.1/rom.zip",
-            "downloads": 206,
+            "downloads": 207,
             "mirror_downloads": 11
           }
         ],
@@ -31945,7 +33357,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom.zip",
           "browser_download_url": "https://github.com/y1-community/y1-linux-rom/releases/download/0.0.1/rom.zip",
           "size": 270175226,
-          "download_count": 195,
+          "download_count": 196,
           "content_type": "application/zip"
         }
       ]
@@ -31962,7 +33374,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://nugget-audio.github.io/y1/inupdater/icn.png",
       "icon_dark_url": "",
       "body": "_\ud83c\uddfa\ud83c\uddf8 EN_\r\n# [Welcome to Nugget/Rockbox (240p)!](https://nugget-audio.github.io/y1/) \r\nVer 2.2.2\r\n\r\n> \u26a0\ufe0f **Report issues at https://github.com/nugget-audio/nugget-y1/issues**\r\n\r\n**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.2.1...2.2.2\r\n\r\n1. Optimize UI lists \r\n\r\n## \u2b07\ufe0f Download software\r\n- [Rockbox](https://github.com/Nugget-Audio/rockbox/releases/tag/2.2)\r\n- [MyLunch](https://github.com/Nugget-Audio/mylunch/releases/tag/1.0)\r\n- [Pear](https://github.com/Nugget-Audio/pear/releases/tag/1.0)\r\n- MeUI: It is in this release.\r\n\r\n---\r\n\r\n_\ud83c\uddf0\ud83c\uddf7 KR_\r\n# [Nugget/Rockbox(240p)\uc5d0 \uc624\uc2e0 \uac83\uc744 \ud658\uc601\ud569\ub2c8\ub2e4!](https://nugget-audio.github.io/y1/)\r\nVer 2.2.2\r\n\r\n> \u26a0\ufe0f **\ubb38\uc81c \ubc0f \uc624\ub958 \uc2e0\uace0: https://github.com/nugget-audio/nugget-y1/issues**\r\n\r\n**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.2.1...2.2.2\r\n\r\n1. UI \ubaa9\ub85d \ucd5c\uc801\ud654\r\n\r\n## \u2b07\ufe0f \uc18c\ud504\ud2b8\uc6e8\uc5b4 \ub2e4\uc6b4\ub85c\ub4dc\r\n- [Rockbox](https://github.com/Nugget-Audio/rockbox/releases/tag/2.2)\r\n- [MyLunch](https://github.com/Nugget-Audio/mylunch/releases/tag/1.0)\r\n- [Pear](https://github.com/Nugget-Audio/pear/releases/tag/1.0)\r\n- MeUI: \ud574\ub2f9 \ub9b4\ub9ac\uc2a4\uc5d0 \ud3ec\ud568\ub418\uc5b4 \uc788\uc2b5\ub2c8\ub2e4.",
-      "downloads": 1731,
+      "downloads": 1736,
       "mirror_downloads": 19,
       "download_breakdown": {
         "tag": "2.2.2",
@@ -31995,7 +33407,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom.zip",
             "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/rom.zip",
-            "downloads": 1546,
+            "downloads": 1551,
             "mirror_downloads": 1
           }
         ],
@@ -32098,7 +33510,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom.zip",
           "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/rom.zip",
           "size": 6172639,
-          "download_count": 1545,
+          "download_count": 1550,
           "content_type": "application/x-zip-compressed"
         }
       ]
@@ -35497,7 +36909,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/updater.png",
       "icon_dark_url": "",
       "body": "Preview development build. Not a finished release.\n\nRepriseOS 0.5.5 on the Innioasis Y2 with Iridium and vPod. One firmware in this repository.\n\nInstall:\n\n- In Innioasis Updater CE, choose RepriseOS for Y2 and click Install.\n\n- Or download rom_y2.zip from this release and use it with Innioasis Updater, SP Flash Tool (Download Only), or mtkclient.\n\n- Back up your card and music first. Flashing writes the player and leaves the microSD card as it is. A new microSD card is set up as FAT32.\n\nWhat changed in this build (r11, 27 December 2026):\n\n- Boot branding: single-firmware packages (RepriseOS, Rockbox 6G, PodBox, RockPod and iPod Classic) now show the clean 1:1 Classic Apple logo at pre-boot, with no \"Starting Iridium\" caption. Iridium Full keeps the Iridium wordmark with \"Powered by Y2Linux\". After boot the caption reads \"Starting Iridium + vPod\"; maintenance captions stay, and a failed start shows only \"Can't Start Up\".\n\n- Power button at pre-boot: you no longer have to let go of Power before boot starts. Releasing a press of at least 20 ms starts normal boot, and holding Power for 2 seconds starts boot while still held, after fresh charger, battery-present and voltage checks.\n\n- Low-battery clock screen: at host battery 1% or less Iridium stops the guest, audio, FM tuner, Wi-Fi, Bluetooth and radios and shows the Classic Connect to Power screen with only the current clock in the active light or dark theme. It recovers when charging with at least 3% and 3600 mV, restores the services it turned off, and restarts Iridium.\n\n- FM Radio modes: Quick Menu > FM Radio now offers Off, On and Alt when headphones are plugged in (the cable is the FM antenna). Off withdraws the emulated Radio Remote and is the default for the iPod/RepriseOS software. On attaches the emulated Radio Remote and the iPod's own Radio row. Alt opens Iridium's Classic Radio screen, drawn 1:1 from the extracted OSOS 2.0.5 Radio art (status bar, frequency digits and MHz, tuning scale and markers, RDS text) with a tuning layout while changing station, and is the default for Rockbox and its forks. Selecting Alt asks Continue/Back before opening the radio.\n\n- RepriseOS Radio extension 0.1.0: adds a Radio row in the Main Menu position and a radio indicator in Now Playing while Alt mode is active with headphones plugged in; choosing Radio opens the Classic Radio screen. In On mode the native Apple Radio row stays in charge. On a real iPod Classic the extension makes no host calls and shows neither item. It is seeded in the Classic guest and packed in the extension catalog.\n\n- Rockbox FM Radio plugin: fm_radio.rock (native Rockbox 4.0 ipod6g add-on, with no Rockbox core changes) adds Plugins > Applications > FM Radio. It explains when headphones, the tuner or Alt mode is missing, and otherwise opens Iridium's Classic Radio screen. It is installed as a native add-on for matching builds and listed in the Rockbox add-on catalog. RockPod (different plugin API) and PodBox (no plugin loader) do not get the plugin; their owners reach FM Alt from Quick Menu > FM Radio. Other plugin forks get a small page-7 add-on routed through the same fm-open checks.\n\n- Native Radio Remote emulation: the virtual Apple Radio Remote retries identification when a booting guest drops it, falls back to a legacy Identify, and stops retrying after the guest's first command. The dock answers the guest's authentication and accessory queries; tuning on a Y2 is still to be verified.\n\n- FM broker and runner wiring: podium-radio-ctl and both runner op tables (classic.c and s5l8702.c) answer fm-state (op 46), fm-mode (op 47) and fm-open (op 48). The canonical modes are off, on and alt; old state values native and iridium are read as on and alt. fm-open succeeds only in Alt with headphones and a tuner.\n\n- Single Rockbox folder on the vPod drive: every Rockbox build now runs from the one visible /.rockbox folder, whatever the fork. Complete templates for the other builds stay in internal storage at /data/podium/rb/<id>/.rockbox (stock Video build: /data/podium/rb/.rockbox), and iridium-rbensure installs or switches the visible folder when the selected build changes. A same-build repair fills missing files without replacing the owner's settings; a build switch replaces the whole folder. Legacy .rockbox-<id> folders on the card are migrated where selected and removed, so only .rockbox remains; a legacy fork folder the package does not already carry is kept as an internal template before the card folder is removed. Each flavour package puts its default build (Rockbox 6G, PodBox, RockPod or the stock build) in /.rockbox and keeps the others off the card. A first-install flash writes the complete templates and the visible /.rockbox from the data image; a preserve-data flash keeps /data and S90conduit keeps a legacy .rockbox-<id> card folder as an internal template before removing it from the card (owner fork templates the package does not carry stay). On a package whose system seed carries Rockbox, S90conduit replaces each build template and the visible folder whole. A Mac-formatted HFS+ drive shows the selected build's template in its generated view. iridium-rbupdate --from-disk refuses to restore the stock .rockbox for another fork when that fork's template is missing, and iridium-rbensure repairs missing files at any folder depth. iridium-rbupdate updates the build's template and visible folder together, and --from-disk restores or switches from the template. A USB Rockbox fork chooser row is no longer needed and was removed.\n\n- Iridium Wi-Fi and Bluetooth menus: the pages now match the RepriseOS extensions' full-width list layout, flow, dialogs and OSOS art. Wi-Fi shows the switch, Scan Networks and network rows with Connected, Saved, Password or Open notes; saved networks offer Connect, Forget and Cancel (Connect reuses the saved profile and key); open networks offer Join and Cancel; password entry uses the shared keyboard with the SSID heading, the Enter password prompt and Connect, Change Password and Back to List; working pages, result dialogs and overcast/error labels follow the RepriseOS wording. Bluetooth shows the switch, Scan for Devices and device rows, with Connect or Disconnect, Forget and Cancel, and matching scanning, connecting, disconnecting and result pages. A long press of Select on either list opens the RepriseOS context menu: Scan Networks or Scan for Devices, Toggle Wi-Fi or Toggle Bluetooth, and Cancel. Power off is immediate; the scan row stays visible with the adapter off.\n\n- Known gaps in this build: the keyboard flicker gap from r9 remains. The new pre-boot Power timing, low-battery clock screen, FM modes, Radio extension, Rockbox plugin, single-.rockbox layout and Iridium Wi-Fi/Bluetooth menu flows have host and render/emulator-layer checks only; the Y2 was not reachable over Wi-Fi SSH on 27 December 2026, so they are not yet tested on hardware. The native emulated Radio Remote's tuning on the Y2 and internal-speaker output while the antenna plug is in remain unconfirmed. PodBox has no plugin loader and RockPod uses a different plugin API, so the Rockbox plugin is for stock Rockbox 4.0 6G. PodBox and RockPod keep only one Rockbox folder on the card at a time; switching builds replaces it.\nEarlier changes (24 December 2026 build):\n\n- Playback, pause and resume, replay, and seeking with the scrubber now work on the Y2. Press Select/OK while a film plays to open the scrubber, turn the wheel to move the playhead, and press Select/OK to jump. The runner log shows the helper restarting at 5,068 ms and decoding the remaining 749 frames of the test film.\n\n- Three audio-clock sync bugs were fixed in firmware/runner/video.c: AAC sample hashing now covers every sample, first-sync tracking uses the last started or displayed picture time, and the guest audio clock resets at end of film and when the movie changes. The video decoder helper podium-video is at /data/podium/bin/podium-video.\n\n- Known gap: holding Next/Previous while a film plays still leaves a green picture after release. Scrubber-OSD seeking is the working gesture for now.\n\n- Evidence: https://github.com/ryan-specter/y2linux-vpod/blob/main/docs/evidence/2026-12-24-video-swarm/repriseos-y2/README.md\n\nOther changes (24 December 2026):\n\n- Onboarding, erase and reset default to FAT32. The Developer erase row is now simply Erase. HFS+ stays experimental as Erase as HFS+ under Settings > Developer.\n\n- Normal setup boots the prepared guest. If starting the guest fails, the ready page reads \"Your iPod is ready\" then \"Click start to begin, then connect to your computer to add music, videos, photos, games (or whatever you like)\", with a Start button.\n\n- Our own RepriseOS extensions are published in repriseOS-extensions/packages/ in ryan-specter/y2linux-vpod and embedded in every image at /data/podium/own-extensions/. The player merges this catalog over the official RepriseOS catalog, so own ids win and offline use still works.\n\n- Own extensions can carry Linux files in a linux tar.gz payload. YouTube Music does this. The files stage with the extension, apply with backups, restore after a rootfs update, and restore on removal.\n\n- Added Update Extensions to RepriseOS Get More..., Iridium Get More and Quick Menu Get More. It updates all installed RepriseOS/Iridium/vPod extensions and our Rockbox add-ons. Rockbox add-ons go into every .rockbox and .rockbox-* profile, so they work on any Rockbox fork.\n\n- Official RepriseOS extensions, homebrew apps and games come from the same catalogs as the RepriseOS Installer desktop app. Click-wheel game zips come from ryan-specter/y2linux-vpod with the y1-community mirror as fallback.\n\n- All six first-install flavours carry the same host tools, runner, extensions, own packages/Linux payloads, Rockbox add-ons and HFS+ fixes. Only the curated firmware differs.\n\n- Extras (extension-manager) is version 0.6.0 and shows Update Extensions as its fifth category row. The bridge job for it is op 40.\n\nChecks: built from the r11 tree with --iridium-revision 11 (update sequence 22911). Every zip passed unzip -tq and the builder's byte-level boot-image check (BOOTIMG and RECOVERY verified). Host checks passed: test-lowpower.py, test-charge-boot.py, test-splash-boot.sh, test-dock.sh (94 checks), test-stage-forks.py, test-wrapped-install.py, test-experience-presets.py (Debian container, root), test-rbensure.sh, test-rbupdate-ipod6g.sh (including a missing-fork-template check), test-iridium-240p.sh (Debian container; 53 frames, Wi-Fi/Bluetooth full-width lists and long-press context actions, saved-network dialog cancel, onboarding), test-wifi-setup.sh (Debian container), test-onboarding-offline.sh, test-seed-rockbox.sh (template and visible-folder updates, legacy folder migration), test-own-extensions.sh, test-rbview.sh, test-bt-route.sh, test-y2-host.sh, tools/classic-inputs (34 files), the Rockbox fm_radio host test (46 checks), the fm-radio extension state test, test-present.sh in a Debian container (FM mode/attach/fm-open and the Classic Radio screen), and the ARM cross build of the runner and Iridium/FM tools with tools/build-poc.sh. No Colima emulator run was made for this build. Built and checked on a computer. Not tested on a Y2: the Y2 was not reachable over Wi-Fi SSH on 27 December 2026 (USB showed only mass storage), so this build has not been flashed or started there. Try first on the Y2: pre-boot logo and Power release/2 s hold, the low-battery clock screen and recovery, FM Off/On/Alt with 3.5 mm headphones including the Radio row, Now Playing indicator and Rockbox FM Radio plugin, the unified /.rockbox folder when switching Rockbox builds, and the Iridium Wi-Fi and Bluetooth pages against RepriseOS (full-width lists, long press Select context menu, scan, join, password entry, saved network Connect/Forget, Bluetooth pair/connect/disconnect) on screen. SHA-256: cfcb95e9aa5241022fed06d9164af1cdef346aae3fc5fdd25fc1bcbd7e1c4f3c. The same value is in SHA256SUMS.",
-      "downloads": 8,
+      "downloads": 9,
       "mirror_downloads": 7,
       "download_breakdown": {
         "tag": "0.5.5",
@@ -35506,12 +36918,54 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_y2.zip",
             "url": "https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/rom_y2.zip",
-            "downloads": 8,
-            "mirror_downloads": 7,
-            "mirror_unallocated": 6
+            "downloads": 3,
+            "mirror_downloads": 1
           }
         ],
-        "portable": []
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "rom_y2-windows.zip",
+            "url": "https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-windows.zip",
+            "size": 455713494,
+            "downloads": 1
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "rom_y2-windows-legacy.zip",
+            "url": "https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-windows-legacy.zip",
+            "size": 340806478,
+            "downloads": 1
+          },
+          {
+            "platform": "linux",
+            "name": "rom_y2-linux.zip",
+            "url": "https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-linux.zip",
+            "size": 567650780,
+            "downloads": 1
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "rom_y2-linux-arm64.zip",
+            "url": "https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-linux-arm64.zip",
+            "size": 392553850,
+            "downloads": 1
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "rom_y2-linux-legacy.zip",
+            "url": "https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-linux-legacy.zip",
+            "size": 339220809,
+            "downloads": 1
+          },
+          {
+            "platform": "macos",
+            "name": "rom_y2-macos.zip",
+            "url": "https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-macos.zip",
+            "size": 375223426,
+            "downloads": 1
+          }
+        ]
       },
       "assets": [
         {
@@ -35519,7 +36973,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_y2.zip",
           "browser_download_url": "https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/rom_y2.zip",
           "size": 266818495,
-          "download_count": 1,
+          "download_count": 2,
           "content_type": "application/zip"
         },
         {
@@ -35544,7 +36998,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://sonoracontroller.com/pocket/img/pocket-icon.png",
       "icon_dark_url": "",
       "body": "Sonora Pocket 0.0.4 improves the onboarding process for fresh flashes, adds two new branded styles, and can save battery with a lower frame rate option.\n\n## What's new\n\n* After installing, the player says what's left to do: copy one file to it so that Wi-Fi works. It follows the file as it's copied and installed, and then offers your networks.\n* Two new dark styles: Afterglow, which stands still, and Running Neon, which moves. Running Neon is the new default style for fresh installs.\n* Power Settings now has a Frame Rate cap selector.  (It wasn't capped before)  60fps is buttery smooth everywhere. 30 fps saves battery, but you'll lose out on the smoothness.\n* The wheel now clicks only when it moves something, so it's silent at the end of a list.\n* The first click after a rest is no longer missing or too loud. (The internal amp took too long to start up.)\n* The light on a list's edge now stays in place as pages slide.  Missed this earlier.\n* \"Connecting...\" and the other startup messages are larger, and \"No known Wi-Fi network was found\" is gone.  The first boot and \"I don't see wifi that I recognize\" experience is now much less scary.\n* The \"Old Player Files\" folder is removed from the player's storage. Y2Linux moves the original player's files there when it's first installed. Docs already tell users we're wiping everything, so now we actually do.\n\n## Files\n\n### Innioasis Y2\n\n- `sonora-pocket-y2-0.0.4.zip` is for installing on a player for the first time, or for upgrading one from a computer. It puts Y2Linux 1.0 Beta 9.3.71 on the player with Sonora Pocket. To install, follow [devices/y2/INSTALL.md](https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md). To upgrade, follow its [Updating from a computer](https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md#updating-from-a-computer) section, which keeps your settings.\n- `sonora-pocket-y2-update-0.0.4.zip` is the update players install by themselves. You don't need to download it.\n\nA player that updates by itself keeps the Y2Linux it was first installed with.\n\nSonora Pocket is free software under AGPL-3.0-only. It is not affiliated with Sonos, Inc. or Innioasis.\n",
-      "downloads": 54,
+      "downloads": 56,
       "mirror_downloads": 8,
       "download_breakdown": {
         "tag": "v0.0.4",
@@ -35553,7 +37007,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "sonora-pocket-y2-0.0.4.zip",
             "url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.4/sonora-pocket-y2-0.0.4.zip",
-            "downloads": 17,
+            "downloads": 19,
             "mirror_downloads": 1
           },
           {
@@ -35614,7 +37068,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "sonora-pocket-y2-0.0.4.zip",
           "browser_download_url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.4/sonora-pocket-y2-0.0.4.zip",
           "size": 138407879,
-          "download_count": 16,
+          "download_count": 18,
           "content_type": "application/zip"
         },
         {
@@ -35921,14 +37375,14 @@ window.INNIOASIS_RELEASE_ICONS = {
 
 window.INNIOASIS_REPO_STATS = {
   "bretteroo/sonorapocket": {
-    "downloads": 79,
+    "downloads": 81,
     "forks": 0,
     "release_count": 4,
     "stars": 0,
     "updated_at": "2026-12-24T01:04:09Z"
   },
   "classyplayer/classy": {
-    "downloads": 5588,
+    "downloads": 5589,
     "forks": 10,
     "release_count": 43,
     "stars": 33,
@@ -35949,7 +37403,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-12-09T22:12:38Z"
   },
   "jarvissax/rondo": {
-    "downloads": 10727,
+    "downloads": 10729,
     "forks": 3,
     "release_count": 40,
     "stars": 9,
@@ -35970,7 +37424,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-15T07:13:47Z"
   },
   "nugget-audio/nugget-y1": {
-    "downloads": 5173,
+    "downloads": 5178,
     "forks": 1,
     "release_count": 32,
     "stars": 13,
@@ -35998,7 +37452,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-12-27T18:28:25Z"
   },
   "schulzcode/y2linux": {
-    "downloads": 38134,
+    "downloads": 38217,
     "forks": 19,
     "release_count": 10,
     "stars": 89,
@@ -36012,7 +37466,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-12-23T18:05:14Z"
   },
   "spycemagic/y2-rockbox": {
-    "downloads": 8805,
+    "downloads": 8807,
     "forks": 2,
     "release_count": 3,
     "stars": 16,
@@ -36040,7 +37494,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-12T14:38:28Z"
   },
   "y1-community/g1-stock-rom": {
-    "downloads": 1123,
+    "downloads": 1124,
     "forks": 0,
     "release_count": 6,
     "stars": 0,
@@ -36068,7 +37522,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-12T16:20:12Z"
   },
   "y1-community/g5-stock-rom": {
-    "downloads": 381,
+    "downloads": 382,
     "forks": 0,
     "release_count": 1,
     "stars": 0,
@@ -36082,14 +37536,14 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-11T22:56:53Z"
   },
   "y1-community/inniclassic-mirror": {
-    "downloads": 373,
+    "downloads": 374,
     "forks": 0,
     "release_count": 13,
     "stars": 0,
     "updated_at": "2026-11-12T15:54:16Z"
   },
   "y1-community/innioasis-updater": {
-    "downloads": 81709,
+    "downloads": 81720,
     "forks": 17,
     "release_count": 75,
     "stars": 56,
@@ -36159,7 +37613,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-05T04:10:35Z"
   },
   "y1-community/repriseos-vpod": {
-    "downloads": 3,
+    "downloads": 4,
     "forks": 0,
     "release_count": 1,
     "stars": 0,
@@ -36229,7 +37683,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-12T13:50:47Z"
   },
   "y1-community/y1-linux-rom": {
-    "downloads": 195,
+    "downloads": 196,
     "forks": 0,
     "release_count": 1,
     "stars": 0,
@@ -36243,7 +37697,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-12T13:41:34Z"
   },
   "y1-community/y1-stock-rom": {
-    "downloads": 141679,
+    "downloads": 141782,
     "forks": 0,
     "release_count": 11,
     "stars": 9,
@@ -36257,7 +37711,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-12T14:11:22Z"
   },
   "y1-community/y1_launcher-mirror": {
-    "downloads": 370,
+    "downloads": 371,
     "forks": 0,
     "release_count": 14,
     "stars": 0,
@@ -36271,7 +37725,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-06-22T11:24:04Z"
   },
   "y1-community/y2-ata-rom-mirror": {
-    "downloads": 49,
+    "downloads": 51,
     "forks": 0,
     "release_count": 1,
     "stars": 0,
@@ -36285,7 +37739,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-12T15:05:05Z"
   },
   "y1-community/y2linux-mirror": {
-    "downloads": 3447,
+    "downloads": 3448,
     "forks": 0,
     "release_count": 136,
     "stars": 0,
