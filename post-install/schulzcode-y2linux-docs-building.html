@@ -59,7 +59,7 @@
 <ul><li><code>e2fsprogs</code> (<code>debugfs</code>, <code>e2fsck</code>), <code>util-linux</code> (<code>blkid</code>) and <code>simg2img</code><p>(Arch: <code>android-tools</code>; Debian/Ubuntu: <code>android-sdk-libsparse-utils</code>) for the firmware and packaging steps.</p></li><li>An <strong>ed25519 SSH key</strong> for root access over USB. The packaging step writes its<p>public half into the data partition.</p></li></ul>
 <pre><code class="language-sh">  ssh-keygen -t ed25519 -f ~/.ssh/y2linux_ed25519</code></pre>
 <h2 id="2-get-the-sources">2. Get the sources</h2>
-<p>Y2Linux and Y2Reborn must sit <strong>next to each other</strong> in the same parent folder. Buildroot builds Reborn from <code>../Y2Reborn</code>.</p>
+<p>Y2Linux and Y2Reborn must sit <strong>next to each other</strong> in the same parent folder. Buildroot builds Reborn from <code>../Y2Reborn</code>. (The platform also builds alone: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fdeveloper%2FPROGRAMS.md%23an-image-without-reborn&amp;anchor=an-image-without-reborn">an image without Reborn</a>.)</p>
 <pre><code class="language-sh">mkdir y2 &amp;&amp; cd y2
 git clone https://github.com/SchulzCode/Y2Linux.git
 git clone https://github.com/SchulzCode/Y2Reborn.git

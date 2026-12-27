@@ -28,7 +28,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/FabianZettl/inniclassic/releases/download/v1.5.2/rom.zip",
         "size": 463695576,
-        "download_count": 355,
+        "download_count": 356,
         "content_type": "application/zip",
         "created_at": "2026-11-24T14:57:03Z",
         "updated_at": "2026-11-24T14:58:31Z",
@@ -36,7 +36,7 @@
       }
     ],
     "mirror_downloads": 38,
-    "downloads": 393,
+    "downloads": 394,
     "download_breakdown": {
       "tag": "v1.5.2",
       "mirrors": "y1-community/inniclassic-mirror",
@@ -44,54 +44,12 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/FabianZettl/inniclassic/releases/download/v1.5.2/rom.zip",
-          "downloads": 359,
-          "mirror_downloads": 4
+          "downloads": 394,
+          "mirror_downloads": 38,
+          "mirror_unallocated": 34
         }
       ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.2/rom-windows.zip",
-          "size": 652802933,
-          "downloads": 7
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.2/rom-windows-legacy.zip",
-          "size": 537895905,
-          "downloads": 3
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.2/rom-linux.zip",
-          "size": 764740171,
-          "downloads": 10
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.2/rom-linux-arm64.zip",
-          "size": 589643241,
-          "downloads": 3
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.2/rom-linux-legacy.zip",
-          "size": 536310190,
-          "downloads": 3
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.2/rom-macos.zip",
-          "size": 572312853,
-          "downloads": 8
-        }
-      ]
+      "portable": []
     }
   },
   {
@@ -139,54 +97,12 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/FabianZettl/inniclassic/releases/download/v1.5.1/rom.zip",
-          "downloads": 42,
-          "mirror_downloads": 1
+          "downloads": 68,
+          "mirror_downloads": 27,
+          "mirror_unallocated": 26
         }
       ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.1/rom-windows.zip",
-          "size": 652801010,
-          "downloads": 4
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.1/rom-windows-legacy.zip",
-          "size": 537893982,
-          "downloads": 4
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.1/rom-linux.zip",
-          "size": 764738248,
-          "downloads": 6
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.1/rom-linux-arm64.zip",
-          "size": 589641318,
-          "downloads": 5
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.1/rom-linux-legacy.zip",
-          "size": 536308265,
-          "downloads": 4
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.5.1/rom-macos.zip",
-          "size": 572310930,
-          "downloads": 3
-        }
-      ]
+      "portable": []
     }
   },
   {
@@ -234,54 +150,12 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/FabianZettl/inniclassic/releases/download/v1.4.5/rom.zip",
-          "downloads": 736,
-          "mirror_downloads": 14
+          "downloads": 831,
+          "mirror_downloads": 109,
+          "mirror_unallocated": 95
         }
       ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.5/rom-windows.zip",
-          "size": 652644612,
-          "downloads": 30
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.5/rom-windows-legacy.zip",
-          "size": 537737584,
-          "downloads": 9
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.5/rom-linux.zip",
-          "size": 764581850,
-          "downloads": 20
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.5/rom-linux-arm64.zip",
-          "size": 589484920,
-          "downloads": 9
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.5/rom-linux-legacy.zip",
-          "size": 536151869,
-          "downloads": 10
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.5/rom-macos.zip",
-          "size": 572154532,
-          "downloads": 17
-        }
-      ]
+      "portable": []
     }
   },
   {
@@ -329,54 +203,12 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/FabianZettl/inniclassic/releases/download/v1.4.4/rom.zip",
-          "downloads": 68,
-          "mirror_downloads": 11
+          "downloads": 135,
+          "mirror_downloads": 78,
+          "mirror_unallocated": 67
         }
       ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.4/rom-windows.zip",
-          "size": 652635745,
-          "downloads": 15
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.4/rom-windows-legacy.zip",
-          "size": 537728715,
-          "downloads": 7
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.4/rom-linux.zip",
-          "size": 764572983,
-          "downloads": 17
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.4/rom-linux-arm64.zip",
-          "size": 589476053,
-          "downloads": 9
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.4/rom-linux-legacy.zip",
-          "size": 536143000,
-          "downloads": 6
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.4/rom-macos.zip",
-          "size": 572145664,
-          "downloads": 13
-        }
-      ]
+      "portable": []
     }
   },
   {
@@ -424,54 +256,12 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/FabianZettl/inniclassic/releases/download/v1.4.3/rom.zip",
-          "downloads": 187,
-          "mirror_downloads": 11
+          "downloads": 252,
+          "mirror_downloads": 76,
+          "mirror_unallocated": 65
         }
       ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.3/rom-windows.zip",
-          "size": 652641878,
-          "downloads": 18
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.3/rom-windows-legacy.zip",
-          "size": 537734848,
-          "downloads": 7
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.3/rom-linux.zip",
-          "size": 764579116,
-          "downloads": 14
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.3/rom-linux-arm64.zip",
-          "size": 589482186,
-          "downloads": 7
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.3/rom-linux-legacy.zip",
-          "size": 536149133,
-          "downloads": 7
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.3/rom-macos.zip",
-          "size": 572151798,
-          "downloads": 12
-        }
-      ]
+      "portable": []
     }
   },
   {
@@ -519,54 +309,12 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/FabianZettl/inniclassic/releases/download/v1.4.2/rom.zip",
-          "downloads": 309,
-          "mirror_downloads": 11
+          "downloads": 384,
+          "mirror_downloads": 86,
+          "mirror_unallocated": 75
         }
       ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.2/rom-windows.zip",
-          "size": 652780542,
-          "downloads": 17
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.2/rom-windows-legacy.zip",
-          "size": 537873512,
-          "downloads": 9
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.2/rom-linux.zip",
-          "size": 764717780,
-          "downloads": 17
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.2/rom-linux-arm64.zip",
-          "size": 589620850,
-          "downloads": 9
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.2/rom-linux-legacy.zip",
-          "size": 536287797,
-          "downloads": 9
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.2/rom-macos.zip",
-          "size": 572290462,
-          "downloads": 14
-        }
-      ]
+      "portable": []
     }
   },
   {
@@ -614,54 +362,12 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/FabianZettl/inniclassic/releases/download/v1.4.1/rom.zip",
-          "downloads": 211,
-          "mirror_downloads": 34
+          "downloads": 308,
+          "mirror_downloads": 131,
+          "mirror_unallocated": 97
         }
       ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.1/rom-windows.zip",
-          "size": 652780068,
-          "downloads": 31
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.1/rom-windows-legacy.zip",
-          "size": 537873040,
-          "downloads": 9
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.1/rom-linux.zip",
-          "size": 764717306,
-          "downloads": 23
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.1/rom-linux-arm64.zip",
-          "size": 589620376,
-          "downloads": 7
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.1/rom-linux-legacy.zip",
-          "size": 536287323,
-          "downloads": 7
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.4.1/rom-macos.zip",
-          "size": 572289988,
-          "downloads": 20
-        }
-      ]
+      "portable": []
     }
   },
   {
@@ -709,54 +415,12 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/FabianZettl/inniclassic/releases/download/v1.3.2/rom.zip",
-          "downloads": 210,
-          "mirror_downloads": 11
+          "downloads": 283,
+          "mirror_downloads": 84,
+          "mirror_unallocated": 73
         }
       ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.2/rom-windows.zip",
-          "size": 652874455,
-          "downloads": 23
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.2/rom-windows-legacy.zip",
-          "size": 537967425,
-          "downloads": 9
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.2/rom-linux.zip",
-          "size": 764811693,
-          "downloads": 14
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.2/rom-linux-arm64.zip",
-          "size": 589714763,
-          "downloads": 7
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.2/rom-linux-legacy.zip",
-          "size": 536381710,
-          "downloads": 6
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.2/rom-macos.zip",
-          "size": 572384375,
-          "downloads": 14
-        }
-      ]
+      "portable": []
     }
   },
   {
@@ -804,54 +468,12 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/FabianZettl/inniclassic/releases/download/v1.3.1/rom.zip",
-          "downloads": 294,
-          "mirror_downloads": 11
+          "downloads": 360,
+          "mirror_downloads": 77,
+          "mirror_unallocated": 66
         }
       ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.1/rom-windows.zip",
-          "size": 652874390,
-          "downloads": 16
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.1/rom-windows-legacy.zip",
-          "size": 537967362,
-          "downloads": 7
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.1/rom-linux.zip",
-          "size": 764811628,
-          "downloads": 14
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.1/rom-linux-arm64.zip",
-          "size": 589714698,
-          "downloads": 9
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.1/rom-linux-legacy.zip",
-          "size": 536381645,
-          "downloads": 8
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.1/rom-macos.zip",
-          "size": 572384310,
-          "downloads": 12
-        }
-      ]
+      "portable": []
     }
   },
   {
@@ -899,54 +521,12 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/FabianZettl/inniclassic/releases/download/v1.3.0/rom.zip",
-          "downloads": 234,
-          "mirror_downloads": 11
+          "downloads": 304,
+          "mirror_downloads": 81,
+          "mirror_unallocated": 70
         }
       ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.0/rom-windows.zip",
-          "size": 652879710,
-          "downloads": 16
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.0/rom-windows-legacy.zip",
-          "size": 537972682,
-          "downloads": 7
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.0/rom-linux.zip",
-          "size": 764816948,
-          "downloads": 18
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.0/rom-linux-arm64.zip",
-          "size": 589720018,
-          "downloads": 8
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.0/rom-linux-legacy.zip",
-          "size": 536386965,
-          "downloads": 9
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.3.0/rom-macos.zip",
-          "size": 572389630,
-          "downloads": 12
-        }
-      ]
+      "portable": []
     }
   },
   {
@@ -994,54 +574,12 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/FabianZettl/inniclassic/releases/download/v1.2.0/rom.zip",
-          "downloads": 151,
-          "mirror_downloads": 11
+          "downloads": 230,
+          "mirror_downloads": 90,
+          "mirror_unallocated": 79
         }
       ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.2.0/rom-windows.zip",
-          "size": 652619953,
-          "downloads": 19
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.2.0/rom-windows-legacy.zip",
-          "size": 537712923,
-          "downloads": 10
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.2.0/rom-linux.zip",
-          "size": 764557191,
-          "downloads": 17
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.2.0/rom-linux-arm64.zip",
-          "size": 589460261,
-          "downloads": 10
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.2.0/rom-linux-legacy.zip",
-          "size": 536127208,
-          "downloads": 8
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.2.0/rom-macos.zip",
-          "size": 572129873,
-          "downloads": 15
-        }
-      ]
+      "portable": []
     }
   },
   {
@@ -1089,54 +627,12 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/FabianZettl/inniclassic/releases/download/v1.1.2/rom.zip",
-          "downloads": 76,
-          "mirror_downloads": 11
+          "downloads": 141,
+          "mirror_downloads": 76,
+          "mirror_unallocated": 65
         }
       ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.1.2/rom-windows.zip",
-          "size": 646888385,
-          "downloads": 16
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.1.2/rom-windows-legacy.zip",
-          "size": 531981353,
-          "downloads": 6
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.1.2/rom-linux.zip",
-          "size": 758825623,
-          "downloads": 16
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.1.2/rom-linux-arm64.zip",
-          "size": 583728693,
-          "downloads": 8
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.1.2/rom-linux-legacy.zip",
-          "size": 530395638,
-          "downloads": 5
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.1.2/rom-macos.zip",
-          "size": 566398305,
-          "downloads": 14
-        }
-      ]
+      "portable": []
     }
   },
   {
@@ -1184,54 +680,12 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/FabianZettl/inniclassic/releases/download/v1.1.1/rom.zip",
-          "downloads": 83,
-          "mirror_downloads": 11
+          "downloads": 152,
+          "mirror_downloads": 80,
+          "mirror_unallocated": 69
         }
       ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom-windows.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.1.1/rom-windows.zip",
-          "size": 646782879,
-          "downloads": 18
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom-windows-legacy.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.1.1/rom-windows-legacy.zip",
-          "size": 531875845,
-          "downloads": 7
-        },
-        {
-          "platform": "linux",
-          "name": "rom-linux.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.1.1/rom-linux.zip",
-          "size": 758720117,
-          "downloads": 16
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom-linux-arm64.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.1.1/rom-linux-arm64.zip",
-          "size": 583623187,
-          "downloads": 8
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom-linux-legacy.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.1.1/rom-linux-legacy.zip",
-          "size": 530290128,
-          "downloads": 7
-        },
-        {
-          "platform": "macos",
-          "name": "rom-macos.zip",
-          "url": "https://github.com/y1-community/inniclassic-mirror/releases/download/v1.1.1/rom-macos.zip",
-          "size": 566292774,
-          "downloads": 13
-        }
-      ]
+      "portable": []
     }
   },
   {

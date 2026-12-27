@@ -4,5 +4,316 @@
   <title>Release notes from y1-community/spycemagic-y2-rockbox-mirror</title>
   <link rel="alternate" type="text/html" href="https://innioasis.app/firmware.html"/>
   <link rel="self" type="application/atom+xml" href="https://innioasis.app/feeds/y1-community/spycemagic-y2-rockbox-mirror/releases.atom"/>
-  <updated>2026-12-27T19:42:52Z</updated>
+  <updated>2026-12-27T20:13:08Z</updated>
+  <entry>
+    <id>tag:innioasis.app,2026:y1-community/spycemagic-y2-rockbox-mirror/v0.2.5-beta</id>
+    <updated>2026-12-27T20:13:08Z</updated>
+    <published>2026-12-27T20:13:08Z</published>
+    <title>Portable Flashing Package: V2.5</title>
+    <link rel="alternate" type="text/html" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/tag/v0.2.5-beta"/>
+    <innioasis:tag_name>v0.2.5-beta</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>7</innioasis:downloads>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/INSTALL-GUIDE.md" title="INSTALL-GUIDE.md" length="4237" type="text/markdown; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="954214874"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/LICENSE.txt" title="LICENSE.txt" length="15127" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="954214926"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/NOTICE.txt" title="NOTICE.txt" length="1010" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="954214988"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/README-FIRST.md" title="README-FIRST.md" length="1061" type="text/markdown; charset=utf-8" innioasis:download_count="2" innioasis:asset_id="954215027"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/RELEASE-NOTES.md" title="RELEASE-NOTES.md" length="2108" type="text/markdown; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="954216178"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/rockbox-y2-v2.5-release-square.png" title="rockbox-y2-v2.5-release-square.png" length="1585171" type="image/png" innioasis:download_count="1" innioasis:asset_id="954216177"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2-linux-arm64.zip" title="rom_y2-linux-arm64.zip" length="488437391" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954212834"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2-linux-legacy.zip" title="rom_y2-linux-legacy.zip" length="435104438" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954212835"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2-linux.zip" title="rom_y2-linux.zip" length="663534321" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954212836"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2-macos.zip" title="rom_y2-macos.zip" length="471106905" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954214273"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2-windows-legacy.zip" title="rom_y2-windows-legacy.zip" length="436690157" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954212859"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2-windows.zip" title="rom_y2-windows.zip" length="551597083" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954212833"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2.zip" title="rom_y2.zip" length="361644736" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954216181"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/SHA256SUMS.txt" title="SHA256SUMS.txt" length="674" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="954216180"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/stats.txt" title="stats.txt" length="2870" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="954216227"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/Y2-Rockbox-V2.5-Source.zip" title="Y2-Rockbox-V2.5-Source.zip" length="72256082" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954216179"/>
+    <content type="text">&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/guide.html?repo=spycemagic%2Fy2-rockbox&amp;amp;tag=v0.2.5-beta#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/spycemagic-y2-rockbox-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+### Downloads
+
+**Y2 · Stock**
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=spycemagic%2Fy2-rockbox&amp;amp;tag=v0.2.5-beta&amp;amp;asset=rom_y2.zip&amp;amp;platform=windows&amp;amp;mirror=y1-community%2Fspycemagic-y2-rockbox-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/spycemagic-y2-rockbox-mirror/main/.mirror-assets/release-button-windows.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Windows for Y2 · Stock - x86-64 · portable package&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=spycemagic%2Fy2-rockbox&amp;amp;tag=v0.2.5-beta&amp;amp;asset=rom_y2.zip&amp;amp;platform=windows-legacy&amp;amp;mirror=y1-community%2Fspycemagic-y2-rockbox-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/spycemagic-y2-rockbox-mirror/main/.mirror-assets/release-button-windows-legacy.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Windows 7 for Y2 · Stock - XP/7/8.1 · SP Flash Tool guide&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=spycemagic%2Fy2-rockbox&amp;amp;tag=v0.2.5-beta&amp;amp;asset=rom_y2.zip&amp;amp;platform=linux&amp;amp;mirror=y1-community%2Fspycemagic-y2-rockbox-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/spycemagic-y2-rockbox-mirror/main/.mirror-assets/release-button-linux.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Linux for Y2 · Stock - x86-64 · portable package&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=spycemagic%2Fy2-rockbox&amp;amp;tag=v0.2.5-beta&amp;amp;asset=rom_y2.zip&amp;amp;platform=linux-arm64&amp;amp;mirror=y1-community%2Fspycemagic-y2-rockbox-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/spycemagic-y2-rockbox-mirror/main/.mirror-assets/release-button-linux-arm64.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Linux arm64 for Y2 · Stock - portable package&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=spycemagic%2Fy2-rockbox&amp;amp;tag=v0.2.5-beta&amp;amp;asset=rom_y2.zip&amp;amp;platform=linux-legacy&amp;amp;mirror=y1-community%2Fspycemagic-y2-rockbox-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/spycemagic-y2-rockbox-mirror/main/.mirror-assets/release-button-linux-legacy.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for 32-bit Linux for Y2 · Stock - pre-AppImage · SP Flash Tool&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=spycemagic%2Fy2-rockbox&amp;amp;tag=v0.2.5-beta&amp;amp;asset=rom_y2.zip&amp;amp;platform=macos&amp;amp;mirror=y1-community%2Fspycemagic-y2-rockbox-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/spycemagic-y2-rockbox-mirror/main/.mirror-assets/release-button-macos.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for macOS 12+ for Y2 · Stock - Intel + Apple silicon&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+---
+
+# Rockbox Y2 V2.5
+
+V2.5 updates the Y2 dual-boot firmware to the official Innioasis **Stock 3.2FM**
+baseline while retaining Rockbox and Stock boot routes.
+
+## What changed from V2
+
+- Stock mode is updated to version `3.2` from the 3.2FM firmware release.
+- Clean installs default to MacClassic-Dark with a black Rockbox title screen.
+- Boot presentation and route handoff were requalified to prevent persistent
+  upper-screen artifacts.
+- The Community Updater asset is now a complete 3.2FM-based full-ROM package,
+  compatible with the public updater&#x27;s clean-install route.
+
+## Qualified V2.5 behavior
+
+The five V2.5 firmware images have passed the full hands-on matrix on macOS and
+Windows:
+
+- Clean, responsive Rockbox root in about 28 seconds on normal cold boots.
+- Clean dark Rockbox title with no persistent upper artifacts.
+- Automatic screen timeout, centre wake, and power-button sleep/wake.
+- USB-storage mount, safe eject, clean return, and foreground retention.
+- Boot Settings switching between Rockbox and Stock.
+- Responsive Stock root reporting version `3.2` from Stock 3.2FM.
+- No microSD card required for installation or normal boot testing.
+
+The exact public full-ROM archive passed clean Stock 3.2FM installation and the
+complete functional matrix on both macOS and Windows.
+
+## Exact public candidate
+
+| Asset | Bytes | SHA-256 |
+|---|---:|---|
+| `rom_y2.zip` | 361,644,736 | `bbdd139a9a52f90570ef04dec4aeb143a361a1d28a90f7be6d37d44c554bee9a` |
+
+This archive contains the complete official Stock 3.2FM support set. UBOOT,
+BOOTIMG, RECOVERY, LOGO, and ANDROID are the exact V2.5 images already qualified
+on both platforms. MBR, EBR1, EBR2, preloader, SEC_RO, cache, userdata, and the
+scatter remain byte-identical to the official 3.2FM baseline.
+
+## Important installation behavior
+
+V2.5 performs a clean full installation and erases internal user data. Back up
+first. On macOS, public Updater CE hands the install to the Innioasis Y2 Install
+Tool. On Windows, Updater CE uses its full Y2 installation route. Follow every
+connection prompt and wait for an explicit completion message.
+
+&lt;!-- portable-mirror:{&quot;assets&quot;:[{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-windows.zip&quot;,&quot;platform&quot;:&quot;windows&quot;,&quot;sha256&quot;:&quot;772ef7002b11df6a8fdc5996a5efd21f9d507efa36249723b4e3f5e6e4981082&quot;,&quot;size&quot;:551597083,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-windows-legacy.zip&quot;,&quot;platform&quot;:&quot;windows-legacy&quot;,&quot;sha256&quot;:&quot;f3d3fa7363ae47d4c71358a0d32c109339052cf20782834d62b5761293761368&quot;,&quot;size&quot;:436690157,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-linux.zip&quot;,&quot;platform&quot;:&quot;linux&quot;,&quot;sha256&quot;:&quot;34bdb55b7b65c4530b456a8035e2eefbeaa7d56e85bb8b5a64c2671df0059634&quot;,&quot;size&quot;:663534321,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-linux-arm64.zip&quot;,&quot;platform&quot;:&quot;linux-arm64&quot;,&quot;sha256&quot;:&quot;cb021a3dffe506aaa8e633fb53ef72a0db758b106285abd5d36a45d9c34ab685&quot;,&quot;size&quot;:488437391,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-linux-legacy.zip&quot;,&quot;platform&quot;:&quot;linux-legacy&quot;,&quot;sha256&quot;:&quot;ebb8b4a646e5c03a3387792433dc0f06aa5b326123594ff9aebd8f0dd200e61f&quot;,&quot;size&quot;:435104438,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-macos.zip&quot;,&quot;platform&quot;:&quot;macos&quot;,&quot;sha256&quot;:&quot;6eda0bc176c420995e850492138ab3762672559eff456f473537d820511be5ca&quot;,&quot;size&quot;:471106905,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;}],&quot;built_at&quot;:&quot;2026-12-27T20:13:07Z&quot;,&quot;button_assets&quot;:[{&quot;name&quot;:&quot;release-button-updater.svg&quot;,&quot;size&quot;:1540},{&quot;name&quot;:&quot;release-button-windows.svg&quot;,&quot;size&quot;:1522},{&quot;name&quot;:&quot;release-button-windows-legacy.svg&quot;,&quot;size&quot;:1536},{&quot;name&quot;:&quot;release-button-linux.svg&quot;,&quot;size&quot;:1518},{&quot;name&quot;:&quot;release-button-linux-arm64.svg&quot;,&quot;size&quot;:1510},{&quot;name&quot;:&quot;release-button-linux-legacy.svg&quot;,&quot;size&quot;:1538},{&quot;name&quot;:&quot;release-button-macos.svg&quot;,&quot;size&quot;:1516}],&quot;failures&quot;:[],&quot;fingerprint&quot;:&quot;7a5c5ea98615773a1da79e3ae6cbe755614f53cfa9c11ceb1da6b8aa73c422b5&quot;,&quot;original_asset_sizes&quot;:{&quot;INSTALL-GUIDE.md&quot;:4237,&quot;LICENSE.txt&quot;:15127,&quot;NOTICE.txt&quot;:1010,&quot;README-FIRST.md&quot;:1061,&quot;RELEASE-NOTES.md&quot;:2108,&quot;SHA256SUMS.txt&quot;:674,&quot;Y2-Rockbox-V2.5-Source.zip&quot;:72256082,&quot;rockbox-y2-v2.5-release-square.png&quot;:1585171,&quot;rom_y2.zip&quot;:361644736},&quot;original_assets&quot;:[&quot;INSTALL-GUIDE.md&quot;,&quot;LICENSE.txt&quot;,&quot;NOTICE.txt&quot;,&quot;README-FIRST.md&quot;,&quot;RELEASE-NOTES.md&quot;,&quot;rockbox-y2-v2.5-release-square.png&quot;,&quot;rom_y2.zip&quot;,&quot;SHA256SUMS.txt&quot;,&quot;Y2-Rockbox-V2.5-Source.zip&quot;],&quot;platforms&quot;:{&quot;linux&quot;:&quot;d2dbbbe95258f1572c34236817842af0c544d4a85a653b6c2c2e86a728b4d007&quot;,&quot;linux-arm64&quot;:&quot;661e9703ad71782379f8688efddb73d5daa8c570c13f025ca4245b4e11689cb1&quot;,&quot;linux-legacy&quot;:&quot;62317a35a13cde6e50ada58e7c15e2ea139fd7a37bd49d9183edcc599f1e4265&quot;,&quot;macos&quot;:&quot;f62cfa78c308a706b3d87ae9a1f5042540b8ad8d64d137cad322b4b0a48c9732&quot;,&quot;windows&quot;:&quot;84de439d3bb63c22f2bcfce4719c73a1c33d376d7536b3f4bdca203800b4bfdf&quot;,&quot;windows-legacy&quot;:&quot;7b7e886da041e8b5b9742ec601fd7e2eb8eb8aac28a73ac390cee2fc3bffac11&quot;},&quot;skipped&quot;:[],&quot;source_fingerprint&quot;:&quot;ac83b0dcbc887c2e613a2f8297c43b1884ed650342151d84691f5c77dac284cb&quot;,&quot;stats&quot;:{&quot;baseline&quot;:{},&quot;generated_at&quot;:&quot;2026-12-27T20:13:07Z&quot;,&quot;retired&quot;:{}},&quot;updater&quot;:{&quot;linux&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable.zip&quot;,&quot;size&quot;:304397377,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-arm64&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable-arm64.zip&quot;,&quot;size&quot;:128413832,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-legacy&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;flash_tool_linux.zip&quot;,&quot;size&quot;:73234593,&quot;tag&quot;:&quot;flash_tool&quot;},&quot;macos&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;Innioasis.Updater.for.Mac.dmg&quot;,&quot;size&quot;:109258325,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Windows-Portable.zip&quot;,&quot;size&quot;:189956744,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows-legacy&quot;:{&quot;driver&quot;:{&quot;digest&quot;:&quot;sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98&quot;,&quot;id&quot;:735816514,&quot;name&quot;:&quot;1.Install.Driver.First.and.Reboot.PC.exe&quot;,&quot;repo&quot;:&quot;y1-community/innioasis-updater&quot;,&quot;size&quot;:9534578,&quot;tag&quot;:&quot;flash_tool&quot;,&quot;updated_at&quot;:&quot;2026-11-11T14:32:21Z&quot;,&quot;url&quot;:&quot;https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe&quot;},&quot;name&quot;:&quot;flash_tool_windows.zip&quot;,&quot;size&quot;:65386356,&quot;tag&quot;:&quot;flash_tool&quot;}},&quot;v&quot;:17} --&gt;
+</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:y1-community/spycemagic-y2-rockbox-mirror/v0.2.0-beta</id>
+    <updated>2026-12-27T20:05:33Z</updated>
+    <published>2026-12-27T20:05:33Z</published>
+    <title>Portable Flashing Package: Rockbox Y2 Beta V2</title>
+    <link rel="alternate" type="text/html" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/tag/v0.2.0-beta"/>
+    <innioasis:tag_name>v0.2.0-beta</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>13</innioasis:downloads>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/INSTALL-GUIDE.md" title="INSTALL-GUIDE.md" length="2008" type="text/markdown; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="954188359"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/LICENSE.txt" title="LICENSE.txt" length="15127" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="954188347"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/NOTICE.txt" title="NOTICE.txt" length="1010" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="954188355"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/README-FIRST.txt" title="README-FIRST.txt" length="925" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="954188401"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/RELEASE-NOTES.md" title="RELEASE-NOTES.md" length="1345" type="text/markdown; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="954188404"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/rockbox-y2-beta-v2-release-portrait.png" title="rockbox-y2-beta-v2-release-portrait.png" length="2135412" type="image/png" innioasis:download_count="1" innioasis:asset_id="954188405"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/rockbox-y2-beta-v2-release-square.png" title="rockbox-y2-beta-v2-release-square.png" length="1758566" type="image/png" innioasis:download_count="1" innioasis:asset_id="954188444"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/SHA256SUMS.txt" title="SHA256SUMS.txt" length="1109" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="954188441"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/stats.txt" title="stats.txt" length="3472" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="954190867"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/UPDATE-ONLY-MANIFEST.json" title="UPDATE-ONLY-MANIFEST.json" length="1304" type="application/json" innioasis:download_count="1" innioasis:asset_id="954190824"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/UPDATER-FORMATS.md" title="UPDATER-FORMATS.md" length="1095" type="text/markdown; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="954190809"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Source.zip" title="Y2-Rockbox-Beta-v0.2.0-Source.zip" length="71659189" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954190813"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux-arm64.zip" title="Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux-arm64.zip" length="488564783" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954182771"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux-legacy.zip" title="Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux-legacy.zip" length="435231920" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954182773"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux.zip" title="Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux.zip" length="663661713" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954182780"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-macos.zip" title="Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-macos.zip" length="471234382" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954185000"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-windows-legacy.zip" title="Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-windows-legacy.zip" length="436817641" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954182772"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-windows.zip" title="Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-windows.zip" length="551724475" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954182775"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip" title="Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip" length="361774260" type="application/zip" innioasis:download_count="0" innioasis:asset_id="954190815"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux-arm64.zip" title="Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux-arm64.zip" length="488564783" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954186090"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux-legacy.zip" title="Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux-legacy.zip" length="435231938" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954188352"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux.zip" title="Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux.zip" length="663661713" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954185386"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-macos.zip" title="Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-macos.zip" length="471234387" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954188353"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-windows-legacy.zip" title="Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-windows-legacy.zip" length="436817657" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954185359"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-windows.zip" title="Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-windows.zip" length="551724475" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954185114"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip" title="Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip" length="361774260" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954190814"/>
+    <content type="text">&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/guide.html?repo=spycemagic%2Fy2-rockbox&amp;amp;tag=v0.2.0-beta#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/spycemagic-y2-rockbox-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+### Downloads
+
+**Y2 · Stock**
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=spycemagic%2Fy2-rockbox&amp;amp;tag=v0.2.0-beta&amp;amp;asset=Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&amp;amp;platform=windows&amp;amp;mirror=y1-community%2Fspycemagic-y2-rockbox-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/spycemagic-y2-rockbox-mirror/main/.mirror-assets/release-button-windows.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Windows for Y2 · Stock - x86-64 · portable package&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=spycemagic%2Fy2-rockbox&amp;amp;tag=v0.2.0-beta&amp;amp;asset=Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&amp;amp;platform=windows-legacy&amp;amp;mirror=y1-community%2Fspycemagic-y2-rockbox-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/spycemagic-y2-rockbox-mirror/main/.mirror-assets/release-button-windows-legacy.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Windows 7 for Y2 · Stock - XP/7/8.1 · SP Flash Tool guide&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=spycemagic%2Fy2-rockbox&amp;amp;tag=v0.2.0-beta&amp;amp;asset=Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&amp;amp;platform=linux&amp;amp;mirror=y1-community%2Fspycemagic-y2-rockbox-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/spycemagic-y2-rockbox-mirror/main/.mirror-assets/release-button-linux.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Linux for Y2 · Stock - x86-64 · portable package&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=spycemagic%2Fy2-rockbox&amp;amp;tag=v0.2.0-beta&amp;amp;asset=Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&amp;amp;platform=linux-arm64&amp;amp;mirror=y1-community%2Fspycemagic-y2-rockbox-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/spycemagic-y2-rockbox-mirror/main/.mirror-assets/release-button-linux-arm64.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Linux arm64 for Y2 · Stock - portable package&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=spycemagic%2Fy2-rockbox&amp;amp;tag=v0.2.0-beta&amp;amp;asset=Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&amp;amp;platform=linux-legacy&amp;amp;mirror=y1-community%2Fspycemagic-y2-rockbox-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/spycemagic-y2-rockbox-mirror/main/.mirror-assets/release-button-linux-legacy.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for 32-bit Linux for Y2 · Stock - pre-AppImage · SP Flash Tool&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=spycemagic%2Fy2-rockbox&amp;amp;tag=v0.2.0-beta&amp;amp;asset=Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&amp;amp;platform=macos&amp;amp;mirror=y1-community%2Fspycemagic-y2-rockbox-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/spycemagic-y2-rockbox-mirror/main/.mirror-assets/release-button-macos.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for macOS 12+ for Y2 · Stock - Intel + Apple silicon&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+---
+
+# Y2 Rockbox Beta V2
+
+Beta V2 is a state-preserving update for Innioasis Y2 players on the official
+Stock 3.1.7 lineage. This corrected release has passed separate end-to-end
+macOS and Windows updater qualifications, complete readback verification, and
+the full physical functional matrix.
+
+&gt; **Manual-download release:** the files below are public for users who want to
+&gt; download and verify them manually. Direct installation through the public
+&gt; Updater CE catalogue is still pending
+&gt; [Updater CE PR #45](https://github.com/y1-community/Innioasis-Updater/pull/45).
+&gt; Downloading a ZIP manually does not make an old or generic updater safe; use
+&gt; only an updater explicitly carrying the guarded Y2 Class A route.
+
+## Download the exact platform asset
+
+| Platform | Asset | Size | SHA-256 |
+|---|---|---:|---|
+| macOS | `Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip` | 361,774,260 | `409DDB4D2D18111FB8C3AB619F10F04B916B6B2A3FC04D1D38011324563F326A` |
+| Windows | `Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip` | 361,774,260 | `409DDB4D2D18111FB8C3AB619F10F04B916B6B2A3FC04D1D38011324563F326A` |
+
+Do not rename either archive to `rom_y2.zip`. Do not use the withdrawn Beta V2
+archives, the old `InnioasisUpdater_Setup_1.1.2.exe`, or a generic full-format
+route. Follow `INSTALL-GUIDE.md` and use only an updater explicitly carrying the
+guarded Y2 Class A update path.
+
+## Highlights since Beta V1
+
+- Bluetooth access, pairing and A2DP playback from Rockbox and Stock.
+- Hold Previous/Next to seek; optional held-Volume track skipping.
+- Persistent time/date and independently adjustable Rockbox wheel vibration.
+- Stable Rockbox and Stock USB-storage lifecycle.
+- Cleaner boot presentation and reliable saved Rockbox/Stock routing.
+- Centre wake, long-Centre Now Playing context menu, and improved Back/Database navigation.
+- PictureFlow recovery and functional album carousel.
+
+## Physical acceptance
+
+Both platform routes began from freshly restored official Stock 3.1.7, wrote
+only UBOOT, BOOTIMG, RECOVERY, LOGO, and ANDROID, and completed mandatory
+readback verification. After the required complete unplug and one unplugged
+pinhole reset, Rockbox reached a clean responsive root in 28 seconds with no
+upper artifacts. Playback, controls, sleep/wake, USB, Stock, Boot Settings,
+saved routes, and shutdown passed.
+
+## Known limitation and Beta V3
+
+The final power-down animation can look imperfect; shutdown itself works. Beta
+V3 is expected to cover that presentation polish plus lyrics/theme diagnostics,
+high-resolution FLAC stability, DAC/wired-audio qualification, PictureFlow
+polish, and database/playlist presentation controls.
+
+&lt;!-- portable-mirror:{&quot;assets&quot;:[{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-windows.zip&quot;,&quot;platform&quot;:&quot;windows&quot;,&quot;sha256&quot;:&quot;6f179b613faea0c83c0b36c0dc53e70c8791d567956d1853ba454c99555d2f25&quot;,&quot;size&quot;:551724475,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-windows-legacy.zip&quot;,&quot;platform&quot;:&quot;windows-legacy&quot;,&quot;sha256&quot;:&quot;a7d6c0bf390c3f3aa94304ba15b21d06c34bde40a4e3a7ee2d40f8141cf9a0af&quot;,&quot;size&quot;:436817641,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux.zip&quot;,&quot;platform&quot;:&quot;linux&quot;,&quot;sha256&quot;:&quot;ce889ef55e3077b4dfd8ccaf75a72673abb9065c1aed9c983ad8564215cc4a80&quot;,&quot;size&quot;:663661713,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux-arm64.zip&quot;,&quot;platform&quot;:&quot;linux-arm64&quot;,&quot;sha256&quot;:&quot;9d76d347f97a7568ca84e72d0e14b1c7b0ebf044a5d88b77ba79fa0dad2a7b44&quot;,&quot;size&quot;:488564783,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux-legacy.zip&quot;,&quot;platform&quot;:&quot;linux-legacy&quot;,&quot;sha256&quot;:&quot;6bec236dafeca005d92d53cff75298e92bc5bba4f6bfc60f96de05a20389917c&quot;,&quot;size&quot;:435231920,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-macos.zip&quot;,&quot;platform&quot;:&quot;macos&quot;,&quot;sha256&quot;:&quot;33ac5955441b4e7714c58eba9e26ccf7da4cc0bf89115372fc9890cffdec9e55&quot;,&quot;size&quot;:471234382,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-windows.zip&quot;,&quot;platform&quot;:&quot;windows&quot;,&quot;sha256&quot;:&quot;502e357d9225b9e55ac01aa2c23e0b39f273a76944ab3c0f96fd9e4bfe71c6cb&quot;,&quot;size&quot;:551724475,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-windows-legacy.zip&quot;,&quot;platform&quot;:&quot;windows-legacy&quot;,&quot;sha256&quot;:&quot;f6404c59ab8546e423fe4bc06e1290e097b4f2d8e2acbb3d782bfa89323dcca5&quot;,&quot;size&quot;:436817657,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux.zip&quot;,&quot;platform&quot;:&quot;linux&quot;,&quot;sha256&quot;:&quot;e42fa44353cbb0d80f2ce72087c6592e29a77fc9791bdaac389a778c22de64e7&quot;,&quot;size&quot;:663661713,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux-arm64.zip&quot;,&quot;platform&quot;:&quot;linux-arm64&quot;,&quot;sha256&quot;:&quot;f48b446f82456eb8188f2493b393c205d299f6869171234b680b4aeadfab0d93&quot;,&quot;size&quot;:488564783,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux-legacy.zip&quot;,&quot;platform&quot;:&quot;linux-legacy&quot;,&quot;sha256&quot;:&quot;49cd5212c4fd113ce9564161c9d65377f79f57037d136adb7bb94a900e994133&quot;,&quot;size&quot;:435231938,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-macos.zip&quot;,&quot;platform&quot;:&quot;macos&quot;,&quot;sha256&quot;:&quot;612ece1a29360a1ea156226e8dafc1f4eaac3dcbabe7a75a105860361e8a5fbd&quot;,&quot;size&quot;:471234387,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;}],&quot;built_at&quot;:&quot;2026-12-27T20:05:31Z&quot;,&quot;button_assets&quot;:[{&quot;name&quot;:&quot;release-button-updater.svg&quot;,&quot;size&quot;:1540},{&quot;name&quot;:&quot;release-button-windows.svg&quot;,&quot;size&quot;:1522},{&quot;name&quot;:&quot;release-button-windows-legacy.svg&quot;,&quot;size&quot;:1536},{&quot;name&quot;:&quot;release-button-linux.svg&quot;,&quot;size&quot;:1518},{&quot;name&quot;:&quot;release-button-linux-arm64.svg&quot;,&quot;size&quot;:1510},{&quot;name&quot;:&quot;release-button-linux-legacy.svg&quot;,&quot;size&quot;:1538},{&quot;name&quot;:&quot;release-button-macos.svg&quot;,&quot;size&quot;:1516}],&quot;failures&quot;:[],&quot;fingerprint&quot;:&quot;a829a4b09f3a9db2ec28f1ba7f189f5d3a43110875a12ef151d3ff4ffb924aa4&quot;,&quot;original_asset_sizes&quot;:{&quot;INSTALL-GUIDE.md&quot;:2008,&quot;LICENSE.txt&quot;:15127,&quot;NOTICE.txt&quot;:1010,&quot;README-FIRST.txt&quot;:925,&quot;RELEASE-NOTES.md&quot;:1345,&quot;SHA256SUMS.txt&quot;:1109,&quot;UPDATE-ONLY-MANIFEST.json&quot;:1304,&quot;UPDATER-FORMATS.md&quot;:1095,&quot;Y2-Rockbox-Beta-v0.2.0-Source.zip&quot;:71659189,&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;:361774260,&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;:361774260,&quot;rockbox-y2-beta-v2-release-portrait.png&quot;:2135412,&quot;rockbox-y2-beta-v2-release-square.png&quot;:1758566},&quot;original_assets&quot;:[&quot;INSTALL-GUIDE.md&quot;,&quot;LICENSE.txt&quot;,&quot;NOTICE.txt&quot;,&quot;README-FIRST.txt&quot;,&quot;RELEASE-NOTES.md&quot;,&quot;rockbox-y2-beta-v2-release-portrait.png&quot;,&quot;rockbox-y2-beta-v2-release-square.png&quot;,&quot;SHA256SUMS.txt&quot;,&quot;UPDATE-ONLY-MANIFEST.json&quot;,&quot;UPDATER-FORMATS.md&quot;,&quot;Y2-Rockbox-Beta-v0.2.0-Source.zip&quot;,&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;],&quot;platforms&quot;:{&quot;linux&quot;:&quot;97b27571cc7a6469efc4d8f488f7e772032b4691b30d4ba86ebb8e8f845489c2&quot;,&quot;linux-arm64&quot;:&quot;6a9aae77494e77ac027b0fffb5a1dd57ed71450945b5957935422ba046d9fdf5&quot;,&quot;linux-legacy&quot;:&quot;28ce37032dd8b3b3f520cd7a6f28b5830b3c36b73f1160d4e513fdfb36a5b5ea&quot;,&quot;macos&quot;:&quot;15a370df71a67930a79ee241a29921b42436e1836f2f27ce3416c06d0612d366&quot;,&quot;windows&quot;:&quot;999b2c597d94c93881214790bec15d2a1df44561ca862c69132b08381b7acd47&quot;,&quot;windows-legacy&quot;:&quot;02f9dd1455e09af071291817c52c022f1461b61c541d62b54eee20c7943ceb3e&quot;},&quot;skipped&quot;:[],&quot;source_fingerprint&quot;:&quot;42fe5aec3d12674b5cc60d04aa342555fab15671e0305dd643d710c6f3c1030a&quot;,&quot;stats&quot;:{&quot;baseline&quot;:{},&quot;generated_at&quot;:&quot;2026-12-27T20:05:31Z&quot;,&quot;retired&quot;:{}},&quot;updater&quot;:{&quot;linux&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable.zip&quot;,&quot;size&quot;:304397377,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-arm64&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable-arm64.zip&quot;,&quot;size&quot;:128413832,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-legacy&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;flash_tool_linux.zip&quot;,&quot;size&quot;:73234593,&quot;tag&quot;:&quot;flash_tool&quot;},&quot;macos&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;Innioasis.Updater.for.Mac.dmg&quot;,&quot;size&quot;:109258325,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Windows-Portable.zip&quot;,&quot;size&quot;:189956744,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows-legacy&quot;:{&quot;driver&quot;:{&quot;digest&quot;:&quot;sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98&quot;,&quot;id&quot;:735816514,&quot;name&quot;:&quot;1.Install.Driver.First.and.Reboot.PC.exe&quot;,&quot;repo&quot;:&quot;y1-community/innioasis-updater&quot;,&quot;size&quot;:9534578,&quot;tag&quot;:&quot;flash_tool&quot;,&quot;updated_at&quot;:&quot;2026-11-11T14:32:21Z&quot;,&quot;url&quot;:&quot;https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe&quot;},&quot;name&quot;:&quot;flash_tool_windows.zip&quot;,&quot;size&quot;:65386356,&quot;tag&quot;:&quot;flash_tool&quot;}},&quot;v&quot;:17} --&gt;
+</content>
+  </entry>
+  <entry>
+    <id>tag:innioasis.app,2026:y1-community/spycemagic-y2-rockbox-mirror/v0.1.0-beta</id>
+    <updated>2026-12-27T19:52:58Z</updated>
+    <published>2026-12-27T19:52:58Z</published>
+    <title>Portable Flashing Package: Y2 Rockbox Beta v0.1.0</title>
+    <link rel="alternate" type="text/html" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/tag/v0.1.0-beta"/>
+    <innioasis:tag_name>v0.1.0-beta</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>13</innioasis:downloads>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.1.0-beta/InnioasisUpdater_Setup_1.1.2.exe" title="InnioasisUpdater_Setup_1.1.2.exe" length="76812094" type="application/octet-stream" innioasis:download_count="1" innioasis:asset_id="954136361"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.1.0-beta/LICENSE.txt" title="LICENSE.txt" length="15407" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="954136362"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.1.0-beta/NOTICE.txt" title="NOTICE.txt" length="1010" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="954136368"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.1.0-beta/README-FIRST.txt" title="README-FIRST.txt" length="3453" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="954136414"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.1.0-beta/rom_y2-linux-arm64.zip" title="rom_y2-linux-arm64.zip" length="488633859" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954133575"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.1.0-beta/rom_y2-linux-legacy.zip" title="rom_y2-linux-legacy.zip" length="435300912" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954136346"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.1.0-beta/rom_y2-linux.zip" title="rom_y2-linux.zip" length="663730789" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954133491"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.1.0-beta/rom_y2-macos.zip" title="rom_y2-macos.zip" length="471303366" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954136364"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.1.0-beta/rom_y2-windows-legacy.zip" title="rom_y2-windows-legacy.zip" length="436886633" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954133396"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.1.0-beta/rom_y2-windows.zip" title="rom_y2-windows.zip" length="551793551" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954133049"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.1.0-beta/rom_y2.zip" title="rom_y2.zip" length="361843605" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954136417"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.1.0-beta/SHA256SUMS.txt" title="SHA256SUMS.txt" length="650" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="954136462"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.1.0-beta/stats.txt" title="stats.txt" length="3178" type="text/plain; charset=utf-8" innioasis:download_count="1" innioasis:asset_id="954140178"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.1.0-beta/Y2-Rockbox-Beta-v0.1.0-Guide.pdf" title="Y2-Rockbox-Beta-v0.1.0-Guide.pdf" length="1061516" type="application/pdf" innioasis:download_count="1" innioasis:asset_id="954136505"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.1.0-beta/Y2-Rockbox-Beta-v0.1.0-Source.zip" title="Y2-Rockbox-Beta-v0.1.0-Source.zip" length="66739112" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954136555"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.1.0-beta/Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-linux-arm64.zip" title="Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-linux-arm64.zip" length="488633859" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954131048"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.1.0-beta/Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-linux-legacy.zip" title="Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-linux-legacy.zip" length="435300986" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954131052"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.1.0-beta/Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-linux.zip" title="Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-linux.zip" length="663730789" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954131053"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.1.0-beta/Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-macos.zip" title="Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-macos.zip" length="471303388" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954132668"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.1.0-beta/Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-windows-legacy.zip" title="Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-windows-legacy.zip" length="436886711" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954131050"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.1.0-beta/Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-windows.zip" title="Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-windows.zip" length="551793551" type="application/zip" innioasis:download_count="1" innioasis:asset_id="954131051"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.1.0-beta/Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater.zip" title="Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater.zip" length="361843605" type="application/zip" innioasis:download_count="0" innioasis:asset_id="954140175"/>
+    <content type="text">&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/guide.html?repo=spycemagic%2Fy2-rockbox&amp;amp;tag=v0.1.0-beta#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/spycemagic-y2-rockbox-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+### Downloads
+
+**Y2 · Stock**
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=spycemagic%2Fy2-rockbox&amp;amp;tag=v0.1.0-beta&amp;amp;asset=Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater.zip&amp;amp;platform=windows&amp;amp;mirror=y1-community%2Fspycemagic-y2-rockbox-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/spycemagic-y2-rockbox-mirror/main/.mirror-assets/release-button-windows.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Windows for Y2 · Stock - x86-64 · portable package&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=spycemagic%2Fy2-rockbox&amp;amp;tag=v0.1.0-beta&amp;amp;asset=Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater.zip&amp;amp;platform=windows-legacy&amp;amp;mirror=y1-community%2Fspycemagic-y2-rockbox-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/spycemagic-y2-rockbox-mirror/main/.mirror-assets/release-button-windows-legacy.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Windows 7 for Y2 · Stock - XP/7/8.1 · SP Flash Tool guide&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=spycemagic%2Fy2-rockbox&amp;amp;tag=v0.1.0-beta&amp;amp;asset=Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater.zip&amp;amp;platform=linux&amp;amp;mirror=y1-community%2Fspycemagic-y2-rockbox-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/spycemagic-y2-rockbox-mirror/main/.mirror-assets/release-button-linux.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Linux for Y2 · Stock - x86-64 · portable package&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=spycemagic%2Fy2-rockbox&amp;amp;tag=v0.1.0-beta&amp;amp;asset=Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater.zip&amp;amp;platform=linux-arm64&amp;amp;mirror=y1-community%2Fspycemagic-y2-rockbox-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/spycemagic-y2-rockbox-mirror/main/.mirror-assets/release-button-linux-arm64.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Linux arm64 for Y2 · Stock - portable package&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=spycemagic%2Fy2-rockbox&amp;amp;tag=v0.1.0-beta&amp;amp;asset=Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater.zip&amp;amp;platform=linux-legacy&amp;amp;mirror=y1-community%2Fspycemagic-y2-rockbox-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/spycemagic-y2-rockbox-mirror/main/.mirror-assets/release-button-linux-legacy.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for 32-bit Linux for Y2 · Stock - pre-AppImage · SP Flash Tool&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=spycemagic%2Fy2-rockbox&amp;amp;tag=v0.1.0-beta&amp;amp;asset=Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater.zip&amp;amp;platform=macos&amp;amp;mirror=y1-community%2Fspycemagic-y2-rockbox-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/spycemagic-y2-rockbox-mirror/main/.mirror-assets/release-button-macos.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for macOS 12+ for Y2 · Stock - Intel + Apple silicon&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+---
+
+Y2 Rockbox Beta v0.1.0 for the Innioasis Y2.
+
+This beta uses the physically tested V88 firmware base. The release filename is new, but the firmware ZIP is byte-for-byte identical to the tested V88 package.
+
+## Important
+
+Flashing uses InnioasisUpdater 1.1.2 in full format-download mode and erases the complete player. Back up internal storage, microSD content, settings, playlists, and the complete `.rockbox` folder before flashing. Keep the official Y2 stock-recovery package available.
+
+Read `README-FIRST.txt` and the illustrated PDF guide before starting. Verify every download against `SHA256SUMS.txt`.
+
+## Physically tested
+
+- Rockbox and Stock cold-boot routes
+- Boot Settings save, verification, restart, and repeated cold boots
+- 15-minute audio playback and hardware controls
+- Sleep and wake
+- Theme selection and persistence
+- Internal-storage and microSD playback
+- USB storage transfer, safe eject, and automatic Rockbox return
+- Normal power off
+- Official-stock rollback
+
+## Beta limitations
+
+- Bluetooth playback is untested.
+- The both-volume fastboot chord did not open fastboot; do not rely on it.
+- Date/time changes did not persist during testing; the relationship to stock firmware is unresolved.
+- SNAZZ3 deliberately uses visible 30-pixel margins. This is theme layout, not display scaling.
+- The Windows updater executable is unsigned; verify its SHA-256 before running it.
+
+## Firmware SHA-256
+
+`40636D86943F6F0A1461B6D8C9285A1A50252253447B3DC7D11743533A88E4DE`
+
+The release includes the complete corresponding source, GPL license, and project notice. Innioasis updater and firmware components remain third-party materials.
+
+&lt;!-- portable-mirror:{&quot;assets&quot;:[{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-windows.zip&quot;,&quot;platform&quot;:&quot;windows&quot;,&quot;sha256&quot;:&quot;5460f7dcbde1e5328ad229f1b6a5b488ffa85e44c96c2cd497c365ddaf1df851&quot;,&quot;size&quot;:551793551,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-windows-legacy.zip&quot;,&quot;platform&quot;:&quot;windows-legacy&quot;,&quot;sha256&quot;:&quot;26c6863bbcc6bb4c6967f966f095a6b28fe2a082e1cb31cb554e1130694c41d5&quot;,&quot;size&quot;:436886711,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-linux.zip&quot;,&quot;platform&quot;:&quot;linux&quot;,&quot;sha256&quot;:&quot;fe06a4883d2764d93b2aafd105ac3ad725acefe03a3e374616c3c331ae59a1e8&quot;,&quot;size&quot;:663730789,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-linux-arm64.zip&quot;,&quot;platform&quot;:&quot;linux-arm64&quot;,&quot;sha256&quot;:&quot;a2e90977a01c687630c82885d389e0522b13f46d4a76dea0925abf6611827fb1&quot;,&quot;size&quot;:488633859,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-linux-legacy.zip&quot;,&quot;platform&quot;:&quot;linux-legacy&quot;,&quot;sha256&quot;:&quot;ad6bc719fb448aeda6100b5974974f91d50ddfb2b4d323c59d207674d95c8889&quot;,&quot;size&quot;:435300986,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-macos.zip&quot;,&quot;platform&quot;:&quot;macos&quot;,&quot;sha256&quot;:&quot;e3b66ac44010c3de0b09aa7f9c7e5e8a11bc87c51bfa528f642d390e8f387138&quot;,&quot;size&quot;:471303388,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-windows.zip&quot;,&quot;platform&quot;:&quot;windows&quot;,&quot;sha256&quot;:&quot;590f77d5d7af0dd03978a727cc61171c7720d54b609e984569254fe5d1ec469a&quot;,&quot;size&quot;:551793551,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-windows-legacy.zip&quot;,&quot;platform&quot;:&quot;windows-legacy&quot;,&quot;sha256&quot;:&quot;a9afcef3a3acb97efb13e62255a7acbc5b9ac03d971f09ee91a2457b700afe7f&quot;,&quot;size&quot;:436886633,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-linux.zip&quot;,&quot;platform&quot;:&quot;linux&quot;,&quot;sha256&quot;:&quot;689f7556f19c7039a4419a2504762642cd41ba64ee325c3e20d16a13af4258c1&quot;,&quot;size&quot;:663730789,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-linux-arm64.zip&quot;,&quot;platform&quot;:&quot;linux-arm64&quot;,&quot;sha256&quot;:&quot;2f0e7b437e838935532b5271d0d9896db151642d2b4f47c2dbae299f09f2d451&quot;,&quot;size&quot;:488633859,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-linux-legacy.zip&quot;,&quot;platform&quot;:&quot;linux-legacy&quot;,&quot;sha256&quot;:&quot;7fb1d0c510b5e938455566d3447144f879f6f761e059a15102da294b5a74cc8c&quot;,&quot;size&quot;:435300912,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-macos.zip&quot;,&quot;platform&quot;:&quot;macos&quot;,&quot;sha256&quot;:&quot;7aef2fe203ca9fc3eabcc00ab7e378e8723a639657051eb7a90f8952ed31256b&quot;,&quot;size&quot;:471303366,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;}],&quot;built_at&quot;:&quot;2026-12-27T19:52:56Z&quot;,&quot;button_assets&quot;:[{&quot;name&quot;:&quot;release-button-updater.svg&quot;,&quot;size&quot;:1540},{&quot;name&quot;:&quot;release-button-windows.svg&quot;,&quot;size&quot;:1522},{&quot;name&quot;:&quot;release-button-windows-legacy.svg&quot;,&quot;size&quot;:1536},{&quot;name&quot;:&quot;release-button-linux.svg&quot;,&quot;size&quot;:1518},{&quot;name&quot;:&quot;release-button-linux-arm64.svg&quot;,&quot;size&quot;:1510},{&quot;name&quot;:&quot;release-button-linux-legacy.svg&quot;,&quot;size&quot;:1538},{&quot;name&quot;:&quot;release-button-macos.svg&quot;,&quot;size&quot;:1516}],&quot;failures&quot;:[],&quot;fingerprint&quot;:&quot;65395bf7b69f152dbbb6732633b3306c9338ea402ba148c26f14a3cbe726af7e&quot;,&quot;original_asset_sizes&quot;:{&quot;InnioasisUpdater_Setup_1.1.2.exe&quot;:76812094,&quot;LICENSE.txt&quot;:15407,&quot;NOTICE.txt&quot;:1010,&quot;README-FIRST.txt&quot;:3453,&quot;SHA256SUMS.txt&quot;:650,&quot;Y2-Rockbox-Beta-v0.1.0-Guide.pdf&quot;:1061516,&quot;Y2-Rockbox-Beta-v0.1.0-Source.zip&quot;:66739112,&quot;Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater.zip&quot;:361843605,&quot;rom_y2.zip&quot;:361843605},&quot;original_assets&quot;:[&quot;InnioasisUpdater_Setup_1.1.2.exe&quot;,&quot;LICENSE.txt&quot;,&quot;NOTICE.txt&quot;,&quot;README-FIRST.txt&quot;,&quot;rom_y2.zip&quot;,&quot;SHA256SUMS.txt&quot;,&quot;Y2-Rockbox-Beta-v0.1.0-Guide.pdf&quot;,&quot;Y2-Rockbox-Beta-v0.1.0-Source.zip&quot;,&quot;Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater.zip&quot;],&quot;platforms&quot;:{&quot;linux&quot;:&quot;0b79c9f3084376e1e067513a96b42824fa7801ed670e3e4cf37ba3d475147a6c&quot;,&quot;linux-arm64&quot;:&quot;ced4c81e03096e8f2314ace12fc0483c1c3014e6be1c8ad1461feff1f51aaf05&quot;,&quot;linux-legacy&quot;:&quot;c400f92b93f1c3fc0e3792c2f9c23395a3e2cffb9b0e98207e74728ab0caf9d9&quot;,&quot;macos&quot;:&quot;4cea38b13d589019ab402cd8dec48fbfe7436aeaa6118a9cc3fbf34714e70baf&quot;,&quot;windows&quot;:&quot;6ccc1f6592969a6d1cad8da0bd1ea131e426e4e4baa74b9bbdccbd29e5a020b9&quot;,&quot;windows-legacy&quot;:&quot;a868022291eff1c9c1d53cc977eddffd35e10fe934950cf8468e7620ac499814&quot;},&quot;skipped&quot;:[],&quot;source_fingerprint&quot;:&quot;c1d636c2a43ff9d01b261965509745705ebdb6897af988bee16dce7c261af1a7&quot;,&quot;stats&quot;:{&quot;baseline&quot;:{},&quot;generated_at&quot;:&quot;2026-12-27T19:52:56Z&quot;,&quot;retired&quot;:{}},&quot;updater&quot;:{&quot;linux&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable.zip&quot;,&quot;size&quot;:304397377,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-arm64&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable-arm64.zip&quot;,&quot;size&quot;:128413832,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-legacy&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;flash_tool_linux.zip&quot;,&quot;size&quot;:73234593,&quot;tag&quot;:&quot;flash_tool&quot;},&quot;macos&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;Innioasis.Updater.for.Mac.dmg&quot;,&quot;size&quot;:109258325,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Windows-Portable.zip&quot;,&quot;size&quot;:189956744,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows-legacy&quot;:{&quot;driver&quot;:{&quot;digest&quot;:&quot;sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98&quot;,&quot;id&quot;:735816514,&quot;name&quot;:&quot;1.Install.Driver.First.and.Reboot.PC.exe&quot;,&quot;repo&quot;:&quot;y1-community/innioasis-updater&quot;,&quot;size&quot;:9534578,&quot;tag&quot;:&quot;flash_tool&quot;,&quot;updated_at&quot;:&quot;2026-11-11T14:32:21Z&quot;,&quot;url&quot;:&quot;https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe&quot;},&quot;name&quot;:&quot;flash_tool_windows.zip&quot;,&quot;size&quot;:65386356,&quot;tag&quot;:&quot;flash_tool&quot;}},&quot;v&quot;:17} --&gt;
+</content>
+  </entry>
 </feed>

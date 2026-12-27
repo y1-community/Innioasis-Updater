@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Writing a program for Y2Linux - Innioasis Updater</title>
+  <meta name="description" content="Writing a program for Y2Linux <!-- knowledge-base-scope: source-contract -- Source-contract scope. How a program is packed, installed, started and ended program interface">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-developer-programs.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Writing a program for Y2Linux - Innioasis Updater">
+  <meta property="og:description" content="Writing a program for Y2Linux <!-- knowledge-base-scope: source-contract -- Source-contract scope. How a program is packed, installed, started and ended program interface">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-developer-programs.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Writing a program for Y2Linux - Innioasis Updater">
+  <meta name="twitter:description" content="Writing a program for Y2Linux <!-- knowledge-base-scope: source-contract -- Source-contract scope. How a program is packed, installed, started and ended program interface">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-developer-programs.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-developer-programs.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Writing a program for Y2Linux</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="writing-a-program-for-y2linux">Writing a program for Y2Linux</h1>
+<!-- knowledge-base-scope: source-contract -->
+> **Source-contract scope.** How a program is packed, installed, started and ended (program interface 1). The design
+> and its reasons: [PROGRAMS-PLAN.md](../planning/PROGRAMS-PLAN.md). Code: `platform/crates/y2p-contract/src/programs.rs`,
+> `platform/crates/y2-platform/src/commands/session/`.
+<p>Reborn is one program on Y2Linux, and yours is another. An <strong>app</strong> is opened from the home and ends again; a <strong>home</strong> starts with the player and can replace Reborn. One program is in front at a time and has the screen, the buttons and the sound to itself.</p>
+<p>The owner&#x27;s side, adding and using apps: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2FAPPS.md">Apps</a>. Programs need a Y2Linux newer than Beta 9.3.73.</p>
+<blockquote><p><strong>Programs run as root and can use everything on the player.</strong> Install only what you trust.</p></blockquote>
+<h2 id="the-shortest-way-c-and-the-sdk">The shortest way: C and the SDK</h2>
+<p><a href="https://github.com/schulzcode/y2linux/blob/HEAD/sdk" target="_blank" rel="noopener noreferrer"><code>sdk/</code></a> holds a small library (<code>c/y2program.h</code>: screen, buttons, text, sleep), a starter (<a href="https://github.com/schulzcode/y2linux/blob/HEAD/sdk/hello/hello.c" target="_blank" rel="noopener noreferrer"><code>hello</code></a>, one page) and a complete home (<a href="https://github.com/schulzcode/y2linux/blob/HEAD/sdk/launcher/launcher.c" target="_blank" rel="noopener noreferrer"><code>launcher</code></a>). Build with the toolchain of a <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2FBUILDING.md">Y2Linux build</a>, or any ARMv7 hard-float glibc one with libdrm:</p>
+<pre><code class="language-sh">make -C sdk hello CC=out/build/buildroot/host/bin/arm-linux-gcc \
+  CFLAGS=&quot;-Os -mcpu=cortex-a7 -mfpu=neon-vfpv4 -mfloat-abi=hard&quot; DRM_INCLUDE=&lt;libdrm headers&gt;</code></pre>
+<p>Any language works that makes an ARMv7 hard-float Linux program; without the library, use DRM/KMS, evdev and the session socket below.</p>
+<h2 id="install-it">Install it</h2>
+<ol><li>Make a folder with the program and its <code>manifest.json</code>, and copy it into <strong>Apps</strong> on Internal Storage or the SD<p>card: <code>Apps/hello/hello</code>, <code>Apps/hello/manifest.json</code>.</p></li><li>On the player: <strong>Home &gt; Apps</strong>, choose it, <strong>Install</strong> (in the launcher: <strong>Install Hello</strong>).</li></ol>
+<p>The player copies the folder to its own storage (at most 128 MB and 2 000 files). A new version installs over the old one and keeps what the program saved; Remove deletes both. From a shell:</p>
+<pre><code class="language-sh">y2-platform app list
+y2-platform app install --from /media/sd/Apps/hello
+y2-platform app open --id hello
+y2-platform app close
+y2-platform app remove --id hello
+y2-platform app home --id launcher     # starts with the player from now on; --id reborn goes back</code></pre>
+<h2 id="manifestjson">manifest.json</h2>
+<pre><code class="language-json">{ &quot;schema&quot;: 1, &quot;id&quot;: &quot;hello&quot;, &quot;name&quot;: &quot;Hello&quot;, &quot;version&quot;: &quot;1&quot;, &quot;api&quot;: 1, &quot;role&quot;: &quot;app&quot;, &quot;exec&quot;: &quot;hello&quot; }</code></pre>
+<table><thead><tr><th>Field</th><th>Meaning</th></tr></thead><tbody><tr><td><code>schema</code>, <code>api</code></td><td>1 and 1. A manifest asking for a newer <code>api</code> than the player has is refused.</td></tr><tr><td><code>id</code></td><td>Lowercase letters, digits, <code>-</code> and <code>.</code>. Its folder and its data keep this name.</td></tr><tr><td><code>name</code>, <code>version</code>, <code>description</code></td><td>What the player shows; <code>description</code> may be left out.</td></tr><tr><td><code>role</code></td><td><code>app</code> or <code>home</code>.</td></tr><tr><td><code>exec</code>, <code>args</code></td><td>The program inside its folder, and its arguments (may be left out).</td></tr></tbody></table>
+<p>An unknown field is refused, so a typing mistake shows at once. <code>default</code>, <code>power</code>, <code>control</code>, <code>splash_handoff</code>, <code>directories</code> and <code>logs</code> are for programs of the image.</p>
+<h2 id="what-a-program-is-given">What a program is given</h2>
+<p>Its folder is the working directory. <code>Y2_PROGRAM_DATA</code> (also <code>HOME</code>) is the folder for its own files, <code>Y2_PROGRAM_ID</code> its id and <code>Y2_SESSION_SOCKET</code> the session socket. What it writes to stderr is kept in <code>/data/logs/session/&lt;id&gt;/startup-last.jsonl</code>.</p>
+<h2 id="the-session-socket">The session socket</h2>
+<p>JSON lines over a Unix stream socket. The SDK does all of this.</p>
+<table><thead><tr><th>Direction</th><th>Line</th><th>Meaning</th></tr></thead><tbody><tr><td>program</td><td><code>{&quot;op&quot;:&quot;ready&quot;}</code></td><td>The first picture is on the screen. A home must say it within 30 seconds.</td></tr><tr><td>player</td><td><code>{&quot;event&quot;:&quot;screen_off&quot;}</code></td><td>Release the display (<code>drmModeSetCrtc</code> with no buffer) and stop drawing.</td></tr><tr><td>program</td><td><code>{&quot;op&quot;:&quot;screen_is_off&quot;}</code></td><td>It has.</td></tr><tr><td>player</td><td><code>{&quot;event&quot;:&quot;screen_on&quot;}</code></td><td>Show the picture again.</td></tr><tr><td>program</td><td><code>{&quot;op&quot;:&quot;keep_awake&quot;,&quot;on&quot;:true}</code></td><td>Dark, but do not sleep: it plays or copies something.</td></tr></tbody></table>
+<p><strong>SIGTERM means: end now.</strong> Save, close the display and exit; after five seconds the player ends the program.</p>
+<p>The player owns Power, the idle screen, sleep, low battery and shutdown, and holding Back leaves an app. Do not act on Power. Everything else about the player comes from <code>y2-platform</code> as JSON (<a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fplatform%2FCONTRACT.md">inventory</a>).</p>
+<h2 id="the-players-own-devices">The player&#x27;s own devices</h2>
+<p><code>/run/y2/hardware/</code> holds links with the same names on every player, so a program names no chip. A device the player does not have has no link.</p>
+<table><thead><tr><th>Link</th><th>What it is</th></tr></thead><tbody><tr><td><code>headphone-switch</code>, <code>headphone-state</code></td><td>The jack&#x27;s input device (<code>SW_HEADPHONE_INSERT</code>); <code>state=-1</code> until it was read once</td></tr><tr><td><code>dac-hold</code></td><td>Write 1 to keep the headphone DAC powered, 0 to let it rest</td></tr><tr><td><code>vibration</code></td><td>The motor&#x27;s force-feedback input device</td></tr><tr><td><code>fm</code>, <code>fm-firmware-*</code></td><td>The tuner (<code>power</code>, <code>frequency</code>, <code>signal</code>, <code>scan</code>, <code>state</code>); each firmware link points at a file the owner must bring</td></tr></tbody></table>
+<p>The display, the buttons and the sound card are found the usual Linux way (DRM, evdev, ALSA).</p>
+<h2 id="when-a-program-fails">When a program fails</h2>
+<p>An app that ends returns to the home. A home that ends three times within a minute each, or shows nothing for 30 seconds, is replaced by Reborn until the next start. Holding Back while the player starts also starts Reborn, and an update always confirms itself with Reborn first. No program can lock its owner out of the player.</p>
+<h2 id="an-image-without-reborn">An image without Reborn</h2>
+<pre><code class="language-sh">python3 tools/production/build.py --without-reborn --public --output out/platform-build</code></pre>
+<p>builds the platform alone, without a Y2Reborn checkout beside it: the launcher (<code>BR2_PACKAGE_Y2_HOME</code>) takes Reborn&#x27;s place as the only home. <code>release.py</code> and its signed packages are the Reborn edition; another edition signs its own. To ship your own home, install it with a file in <code>/usr/share/y2linux/programs/</code> that says <code>&quot;default&quot;: true</code>.</p></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

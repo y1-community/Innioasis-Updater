@@ -1,5 +1,61 @@
 [
   {
+    "id": 500003232,
+    "tag_name": "v0.1.0",
+    "name": "Sonora Pocket 0.1.0",
+    "body": "Sonora Pocket 0.1.0 now has 200 visual styles to choose from, gets more out of a charge, and fixes a long list of small things.\n\n## What's new\n\n* 200 styles, up from 50: 50 each of dark, light, dark animated, and light animated. Style is now the first row of Controller Settings. (Soap Bubbles and Falling Leaves are gone. A player set to one of them starts in Basic Black.)\n* Animated styles are now drawn at the screen's full sharpness. 0.0.4 drew them at a half or a third of that and stretched them.\n* One of the new styles, Low Orbit, shows where it's day and night on Earth right now.\n* Lock Controller has moved to the menu you get by holding the power button. Hold the power button again to unlock. It used to be the Home button.\n* Turn the wheel while the volume bar is on the screen to change the volume.\n* An album or playlist opened from Sonos Favorites can be played as a whole. It used to show only its songs.\n* A group's Volume page says what Play/Pause does there: mute or unmute the room you're on, or the whole group.\n* Power Settings can show the battery's charge as a number at the top of the screen.\n* \"Frame Rate\" is now \"Maximum Frame Rate\", and the user has three options: 60, 30, or 15 fps for maximizing battery life at the expense of smoothness.\n* When there are no Sonos devices on your network, the player now says so and lets you pick another network. It used to keep searching.\n* Online Updates shows what it's checking, and What's new? comes before Update.\n* About My Sonos System, Third-party licenses, and other pages of text have larger type.\n* Debug has moved to Advanced Settings, under Controller Settings.\n\n## Battery\n\n* A lot of battery optimization work was done in this release, mainly focused around how Sonora Pocket draws on the screen.  Each individual style had its performance analyzed and optimized to reduce its drain on the battery. \n* Running Neon, the default style, needs about a quarter of the processor time it took in 0.0.4. Most other animated styles need much less, too.\n* A Y2 that stays plugged in could stop charging after about three hours and go on showing 100% while its battery ran down. That's a bug in Y2Linux. Until it's fixed there, Sonora Pocket shows the real charge and starts charging again by itself.\n* The charge in the battery icon is now green while the player is plugged in, and a glint crosses it while it's charging.\n* New installations start at brightness 6 instead of 8, for about half an hour more with the screen on. A player that's already set up keeps its brightness.\n\n## Usage statistics\n\nI'd like to know how many people use Sonora Pocket, so the player now asks once whether it may be counted. If you choose Share, it sends a short anonymous report right away (and then once a week) with things like the player's model, the version, and the style. Nothing in it says who you are or what you play, and nothing is sent unless you say yes. The server notes the country it came from, adds everything to its totals, and doesn't keep the report. \"What Gets Sent?\" shows every line.  Note: This feature is **disabled by default** unless you opt-in.  You can change your answer at any time under Controller Settings, Advanced Settings, Usage Statistics.\n\n## Fixes\n\n* The volume sliders of rooms in a group no longer jump back while you turn the wheel, and each room ends up at the volume you chose.\n* A song picked from the queue stays on the screen. The old one could flash back for a moment.\n* The update notice no longer takes a stray press for an answer. If you don't answer it, it comes back after a restart, and Not Now asks again a week later.\n* An animated style's background no longer slides when a page opens or when you choose a style.\n* Things that slide or turn, like the stars in Warp and the record in Long Play, move smoothly.\n* Styles drawn around the album cover, like Long Play, now line up with it on Home.\n* In still styles like Denim and Carbon, the seam now runs along the edge of the list.\n* The screen no longer goes blank for a moment when you try on another style.\n* Small text is easier to read over a busy style.\n* Long titles fit on their rows instead of being cut off.\n* A capital Y in the selected row no longer has a gray box behind it.\n* The clock at the top changes right on the minute. Previously it was up to 20 seconds late.\n* A music service that needs no account can be removed from an S2 system.\n* Updating from a computer now updates Sonora Pocket along with Y2Linux. It was supposed to do this all along.\n\n## Files\n\n### Innioasis Y2\n\n- `sonora-pocket-y2-0.1.0.zip` is for installing from a computer. It puts Sonora Pocket and Y2Linux 1.0 Beta 9.3.73 on the player. Updater CE downloads it for you: follow [devices/y2/INSTALL.md](https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md).\n- `sonora-pocket-y2-update-0.1.0.zip` is the update players install by themselves. You don't need to download it.\n\nSonora Pocket is free software under AGPL-3.0-only. It is not affiliated with Sonos, Inc. or Innioasis.\n",
+    "draft": false,
+    "prerelease": false,
+    "created_at": "2026-12-27T21:01:31Z",
+    "published_at": "2026-12-27T21:03:51Z",
+    "html_url": "https://github.com/Bretteroo/SonoraPocket/releases/tag/v0.1.0",
+    "icon_url": "https://sonoracontroller.com/pocket/img/pocket-icon.png",
+    "icon_dark_url": "",
+    "assets": [
+      {
+        "id": 954420591,
+        "name": "sonora-pocket-y2-0.1.0.zip",
+        "browser_download_url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.1.0/sonora-pocket-y2-0.1.0.zip",
+        "size": 221362556,
+        "download_count": 2,
+        "content_type": "application/zip",
+        "created_at": "2026-12-27T21:01:45Z",
+        "updated_at": "2026-12-27T21:03:50Z",
+        "url": "https://api.github.com/repos/Bretteroo/SonoraPocket/releases/assets/954420591"
+      },
+      {
+        "id": 954420588,
+        "name": "sonora-pocket-y2-update-0.1.0.zip",
+        "browser_download_url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.1.0/sonora-pocket-y2-update-0.1.0.zip",
+        "size": 73911617,
+        "download_count": 3,
+        "content_type": "application/zip",
+        "created_at": "2026-12-27T21:01:45Z",
+        "updated_at": "2026-12-27T21:02:48Z",
+        "url": "https://api.github.com/repos/Bretteroo/SonoraPocket/releases/assets/954420588"
+      }
+    ],
+    "mirror_downloads": 0,
+    "downloads": 5,
+    "download_breakdown": {
+      "tag": "v0.1.0",
+      "mirrors": "",
+      "firmware": [
+        {
+          "name": "sonora-pocket-y2-0.1.0.zip",
+          "url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.1.0/sonora-pocket-y2-0.1.0.zip",
+          "downloads": 2
+        },
+        {
+          "name": "sonora-pocket-y2-update-0.1.0.zip",
+          "url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.1.0/sonora-pocket-y2-update-0.1.0.zip",
+          "downloads": 3
+        }
+      ],
+      "portable": []
+    }
+  },
+  {
     "id": 495214870,
     "tag_name": "v0.0.4",
     "name": "Sonora Pocket 0.0.4",
@@ -17,7 +73,7 @@
         "name": "sonora-pocket-y2-0.0.4.zip",
         "browser_download_url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.4/sonora-pocket-y2-0.0.4.zip",
         "size": 138407879,
-        "download_count": 18,
+        "download_count": 19,
         "content_type": "application/zip",
         "created_at": "2026-12-23T20:50:43Z",
         "updated_at": "2026-12-23T20:51:59Z",
@@ -36,7 +92,7 @@
       }
     ],
     "mirror_downloads": 8,
-    "downloads": 57,
+    "downloads": 58,
     "download_breakdown": {
       "tag": "v0.0.4",
       "mirrors": "y1-community/sonorapocket-mirror",
@@ -44,7 +100,7 @@
         {
           "name": "sonora-pocket-y2-0.0.4.zip",
           "url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.0.4/sonora-pocket-y2-0.0.4.zip",
-          "downloads": 19,
+          "downloads": 20,
           "mirror_downloads": 1
         },
         {

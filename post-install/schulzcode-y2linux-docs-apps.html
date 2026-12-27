@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apps: other programs on your player - Innioasis Updater</title>
+  <meta name="description" content="Apps: other programs on your player Status: new after Beta 9.3.73. Beta 9.3.73 and older don't have it. Tried on one player so far. Reborn, the music player, is one progr">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-apps.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Apps: other programs on your player - Innioasis Updater">
+  <meta property="og:description" content="Apps: other programs on your player Status: new after Beta 9.3.73. Beta 9.3.73 and older don't have it. Tried on one player so far. Reborn, the music player, is one progr">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-apps.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Apps: other programs on your player - Innioasis Updater">
+  <meta name="twitter:description" content="Apps: other programs on your player Status: new after Beta 9.3.73. Beta 9.3.73 and older don't have it. Tried on one player so far. Reborn, the music player, is one progr">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-apps.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-apps.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Apps: other programs on your player</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="apps-other-programs-on-your-player">Apps: other programs on your player</h1>
+<p>Status: <strong>new after Beta 9.3.73.</strong> Beta 9.3.73 and older don&#x27;t have it. Tried on one player so far.</p>
+<p>Reborn, the music player, is one program on Y2Linux. You can put others beside it: a game, a reader, a tool, or a different start screen in place of Reborn. Updates keep what you installed.</p>
+<blockquote><p><strong>Install only what you trust.</strong> An app can use everything on the player, your music and settings included. Nobody checks apps, and there is no store: you get them from the people who make them.</p></blockquote>
+<h2 id="add-an-app">Add an app</h2>
+<p>An app is one folder with a file named <code>manifest.json</code> in it.</p>
+<ol><li>Connect the player to your computer, or put its SD card into the computer.</li><li>Make a folder named <strong>Apps</strong> on Internal Storage or on the SD card, if there is none.</li><li>Copy the app&#x27;s folder into it, so that you have, for example, <code>Apps/hello/manifest.json</code>.</li><li>On the player, open <strong>Home &gt; Apps</strong>. Apps is on Home as soon as there is one.</li><li>Choose the app, then <strong>Install</strong>. The player copies it to its own storage; you can delete the folder in <strong>Apps</strong><p>afterwards.</p></li></ol>
+<h2 id="use-it">Use it</h2>
+<ul><li><strong>Open:</strong> Home &gt; Apps, choose it, <strong>Open</strong>. <strong>Music stops while an app is open</strong>, because one program runs at a time.</li><li><strong>Leave:</strong> hold <strong>Back</strong> for a second and a half. Reborn comes back with your queue and your place in the song.</li><li><strong>Update:</strong> copy the new folder over the old one in <strong>Apps</strong>, then choose <strong>Update</strong>. What the app saved stays.</li><li><strong>Remove:</strong> Home &gt; Apps, choose it, <strong>Remove</strong>. What it saved is removed too.</li></ul>
+<h2 id="start-with-something-other-than-reborn">Start with something other than Reborn</h2>
+<p>Some programs are made to be the start screen. They have <strong>Start with the Player</strong> instead of Open, and the player starts them in place of Reborn from then on, also after an update.</p>
+<p>To get Reborn back:</p>
+<ul><li>choose Reborn in that program, if it offers it, or</li><li>hold <strong>Back</strong> while the player starts; then <strong>Home &gt; Apps &gt; Always Start Reborn</strong> makes it stay.</li></ul>
+<p>If such a program crashes three times in a row or shows nothing for 30 seconds, Reborn starts by itself.</p>
+<h2 id="if-something-doesnt-work">If something doesn&#x27;t work</h2>
+<table><thead><tr><th>What you see</th><th>What it means</th></tr></thead><tbody><tr><td>No Apps on Home</td><td>The player found no app. Check that the folder is <code>Apps/&lt;name&gt;/manifest.json</code>, not one folder deeper, and that Apps isn&#x27;t hidden in the Home settings.</td></tr><tr><td>A grey name with a few words beside it</td><td>That folder can&#x27;t be used; the words say why. Ask the person who made the app.</td></tr><tr><td>&quot;… stopped by itself the last time&quot;</td><td>The app crashed. Your music and settings are not affected by that alone.</td></tr></tbody></table>
+<p>A fault in an app belongs with the person who made it. A fault in installing, opening or leaving apps belongs in <a href="https://github.com/SchulzCode/Y2Linux/issues" target="_blank" rel="noopener noreferrer">our issues</a>.</p>
+<h2 id="make-your-own">Make your own</h2>
+<p><a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fdeveloper%2FPROGRAMS.md">Writing a program for Y2Linux</a>: a small C library, an example of one page to copy, and everything a program is given. You need no change to Reborn or Y2Linux, and no pull request.</p></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+
