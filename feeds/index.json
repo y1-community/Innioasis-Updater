@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T18:58:30Z",
+  "generated_at": "2026-12-27T19:42:52Z",
   "manifest_url": "https://innioasis.app/slidia_manifest.xml",
   "firmware_list_url": "https://innioasis.app/firmware-list.html",
   "feeds": {
@@ -224,11 +224,17 @@
       "releases_atom": "https://innioasis.app/feeds/ryan-specter/y2-rockbox/releases.atom",
       "repo_json": "https://innioasis.app/feeds/ryan-specter/y2-rockbox/repo.json"
     },
-    "y1-community/Y2-Rockbox-mirror": {
-      "repo": "y1-community/Y2-Rockbox-mirror",
+    "y1-community/y2-rockbox-mirror": {
+      "repo": "y1-community/y2-rockbox-mirror",
       "releases_json": "https://innioasis.app/feeds/y1-community/y2-rockbox-mirror/releases.json",
       "releases_atom": "https://innioasis.app/feeds/y1-community/y2-rockbox-mirror/releases.atom",
       "repo_json": "https://innioasis.app/feeds/y1-community/y2-rockbox-mirror/repo.json"
+    },
+    "y1-community/spycemagic-y2-rockbox-mirror": {
+      "repo": "y1-community/spycemagic-y2-rockbox-mirror",
+      "releases_json": "https://innioasis.app/feeds/y1-community/spycemagic-y2-rockbox-mirror/releases.json",
+      "releases_atom": "https://innioasis.app/feeds/y1-community/spycemagic-y2-rockbox-mirror/releases.atom",
+      "repo_json": "https://innioasis.app/feeds/y1-community/spycemagic-y2-rockbox-mirror/repo.json"
     },
     "y1-community/repriseos-vpod": {
       "repo": "y1-community/repriseos-vpod",
@@ -358,7 +364,7 @@
     },
     "y1-community/g5-stock-rom-mirror": {
       "source_repo": "y1-community/g5-stock-rom",
-      "updated_at": "2026-12-27T13:53:23Z"
+      "updated_at": "2026-12-27T19:18:40Z"
     },
     "y1-community/inniclassic-mirror": {
       "source_repo": "FabianZettl/inniclassic",
@@ -404,6 +410,10 @@
       "source_repo": "Bretteroo/SonoraPocket",
       "updated_at": "2026-12-24T02:58:16Z"
     },
+    "y1-community/spycemagic-y2-rockbox-mirror": {
+      "source_repo": "spycemagic/y2-rockbox",
+      "updated_at": "2026-12-27T19:42:52Z"
+    },
     "y1-community/y1-ata-rom-mirror": {
       "source_repo": "y1-community/y1-ata-rom",
       "updated_at": "2026-11-24T17:47:19Z"
@@ -424,7 +434,7 @@
       "source_repo": "y1-community/y2-ata-rom",
       "updated_at": "2026-11-11T21:38:32Z"
     },
-    "y1-community/Y2-Rockbox-mirror": {
+    "y1-community/y2-rockbox-mirror": {
       "source_repo": "spycemagic/y2-rockbox",
       "updated_at": "2026-11-24T21:42:23Z"
     },

@@ -105,22 +105,22 @@
         "name": "SHA256SUMS",
         "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-324/SHA256SUMS",
         "size": 945,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/octet-stream",
         "created_at": "2026-12-19T18:29:03Z",
         "updated_at": "2026-12-19T18:29:03Z",
         "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/907187322"
       },
       {
-        "id": 952703649,
+        "id": 954088020,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-324/stats.txt",
         "size": 5742,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-27T14:33:46Z",
-        "updated_at": "2026-12-27T14:33:46Z",
-        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/952703649"
+        "created_at": "2026-12-27T19:42:56Z",
+        "updated_at": "2026-12-27T19:42:57Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/954088020"
       },
       {
         "id": 907185665,
@@ -149,7 +149,7 @@
         "name": "Y2Linux-1.0.0-beta.9.3.71-first-install-linux.zip",
         "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-324/Y2Linux-1.0.0-beta.9.3.71-first-install-linux.zip",
         "size": 375333363,
-        "download_count": 18,
+        "download_count": 19,
         "content_type": "application/zip",
         "created_at": "2026-12-19T18:28:34Z",
         "updated_at": "2026-12-19T18:28:51Z",
@@ -182,7 +182,7 @@
         "name": "Y2Linux-1.0.0-beta.9.3.71-first-install-windows.zip",
         "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-324/Y2Linux-1.0.0-beta.9.3.71-first-install-windows.zip",
         "size": 263396078,
-        "download_count": 25,
+        "download_count": 26,
         "content_type": "application/zip",
         "created_at": "2026-12-19T18:28:34Z",
         "updated_at": "2026-12-19T18:29:02Z",
@@ -193,7 +193,7 @@
         "name": "Y2Linux-1.0.0-beta.9.3.71-first-install.zip",
         "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-324/Y2Linux-1.0.0-beta.9.3.71-first-install.zip",
         "size": 73700235,
-        "download_count": 6,
+        "download_count": 7,
         "content_type": "application/zip",
         "created_at": "2026-12-19T18:29:04Z",
         "updated_at": "2026-12-19T18:29:07Z",
@@ -234,7 +234,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 68,
+    "downloads": 71,
     "download_breakdown": {
       "tag": "baseline-324",
       "mirrors": "",
@@ -252,7 +252,7 @@
         {
           "name": "Y2Linux-1.0.0-beta.9.3.71-first-install-linux.zip",
           "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-324/Y2Linux-1.0.0-beta.9.3.71-first-install-linux.zip",
-          "downloads": 18
+          "downloads": 19
         },
         {
           "name": "Y2Linux-1.0.0-beta.9.3.71-first-install-macos.zip",
@@ -267,12 +267,12 @@
         {
           "name": "Y2Linux-1.0.0-beta.9.3.71-first-install-windows.zip",
           "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-324/Y2Linux-1.0.0-beta.9.3.71-first-install-windows.zip",
-          "downloads": 25
+          "downloads": 26
         },
         {
           "name": "Y2Linux-1.0.0-beta.9.3.71-first-install.zip",
           "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-324/Y2Linux-1.0.0-beta.9.3.71-first-install.zip",
-          "downloads": 6
+          "downloads": 7
         }
       ],
       "portable": []
@@ -391,15 +391,15 @@
         "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/888009919"
       },
       {
-        "id": 952703490,
+        "id": 954087869,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-323/stats.txt",
         "size": 5729,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-27T14:33:44Z",
-        "updated_at": "2026-12-27T14:33:44Z",
-        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/952703490"
+        "created_at": "2026-12-27T19:42:54Z",
+        "updated_at": "2026-12-27T19:42:54Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/954087869"
       },
       {
         "id": 888009200,
@@ -670,15 +670,15 @@
         "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/872233789"
       },
       {
-        "id": 952703316,
+        "id": 954087718,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-322/stats.txt",
         "size": 5730,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-27T14:33:42Z",
-        "updated_at": "2026-12-27T14:33:42Z",
-        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/952703316"
+        "created_at": "2026-12-27T19:42:52Z",
+        "updated_at": "2026-12-27T19:42:52Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/954087718"
       },
       {
         "id": 872232967,
@@ -949,15 +949,15 @@
         "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/867230693"
       },
       {
-        "id": 952703116,
+        "id": 954087564,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-320/stats.txt",
         "size": 5727,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-27T14:33:40Z",
-        "updated_at": "2026-12-27T14:33:40Z",
-        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/952703116"
+        "created_at": "2026-12-27T19:42:50Z",
+        "updated_at": "2026-12-27T19:42:50Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/954087564"
       },
       {
         "id": 867229084,
@@ -1228,15 +1228,15 @@
         "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/867217578"
       },
       {
-        "id": 952702938,
+        "id": 954087437,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-319/stats.txt",
         "size": 5721,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-27T14:33:38Z",
-        "updated_at": "2026-12-27T14:33:38Z",
-        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/952702938"
+        "created_at": "2026-12-27T19:42:48Z",
+        "updated_at": "2026-12-27T19:42:48Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/954087437"
       },
       {
         "id": 867215317,
@@ -1507,15 +1507,15 @@
         "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/863040600"
       },
       {
-        "id": 952702775,
+        "id": 954087271,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-318/stats.txt",
         "size": 5728,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-27T14:33:35Z",
-        "updated_at": "2026-12-27T14:33:36Z",
-        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/952702775"
+        "created_at": "2026-12-27T19:42:45Z",
+        "updated_at": "2026-12-27T19:42:46Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/954087271"
       },
       {
         "id": 863040021,
@@ -1786,15 +1786,15 @@
         "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/859248943"
       },
       {
-        "id": 952702622,
+        "id": 954087119,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-317/stats.txt",
         "size": 5727,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-27T14:33:33Z",
-        "updated_at": "2026-12-27T14:33:33Z",
-        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/952702622"
+        "created_at": "2026-12-27T19:42:43Z",
+        "updated_at": "2026-12-27T19:42:44Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/954087119"
       },
       {
         "id": 859248186,
@@ -2065,15 +2065,15 @@
         "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/859236475"
       },
       {
-        "id": 952702425,
+        "id": 954086991,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-316/stats.txt",
         "size": 5721,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-27T14:33:31Z",
-        "updated_at": "2026-12-27T14:33:31Z",
-        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/952702425"
+        "created_at": "2026-12-27T19:42:41Z",
+        "updated_at": "2026-12-27T19:42:41Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/954086991"
       },
       {
         "id": 859235861,
