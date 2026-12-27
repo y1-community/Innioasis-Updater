@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Y2Linux 1.0 Beta 9.3.72: players that never slept, installs over other firmwares, Power Off loops - Innioasis Updater</title>
+  <meta name="description" content="Y2Linux 1.0 Beta 9.3.72: players that never slept, installs over other firmwares, Power Off loops Release 1.0.0-beta.9.3.72 , Y2Reborn 1.0.0-beta.9.3.72 , kernel 6.18.56-">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.72.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Y2Linux 1.0 Beta 9.3.72: players that never slept, installs over other firmwares, Power Off loops - Innioasis Updater">
+  <meta property="og:description" content="Y2Linux 1.0 Beta 9.3.72: players that never slept, installs over other firmwares, Power Off loops Release 1.0.0-beta.9.3.72 , Y2Reborn 1.0.0-beta.9.3.72 , kernel 6.18.56-">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.72.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Y2Linux 1.0 Beta 9.3.72: players that never slept, installs over other firmwares, Power Off loops - Innioasis Updater">
+  <meta name="twitter:description" content="Y2Linux 1.0 Beta 9.3.72: players that never slept, installs over other firmwares, Power Off loops Release 1.0.0-beta.9.3.72 , Y2Reborn 1.0.0-beta.9.3.72 , kernel 6.18.56-">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.72.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.72.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Y2Linux 1.0 Beta 9.3.72: players that never slept, installs over other firmwares, Power Off loops</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="y2linux-10-beta-9372-players-that-never-slept-installs-over-other-firmwares-power-off-loops">Y2Linux 1.0 Beta 9.3.72: players that never slept, installs over other firmwares, Power Off loops</h1>
+<p>Release <code>1.0.0-beta.9.3.72</code>, Y2Reborn <code>1.0.0-beta.9.3.72</code>, kernel <code>6.18.56-y2linux-1.0.0-beta.9.3.72</code>, update sequence 23000, root <code>2026.08-platform-v1.348</code>. GitHub release <code>baseline-325</code> (build 325). Previous release: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSchulzCode%2FY2Linux%2Fblob%2Fmain%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.71.md">Beta 9.3.71</a>.</p>
+<p>This report is written for people who use the player. A short technical appendix is at the end.</p>
+<h2 id="in-short">In short</h2>
+<ul><li><strong>Players that stopped sleeping sleep again.</strong> When the first sleep came before the Wi-Fi/Bluetooth chip had ever been<p>started (for example without the radio firmware), that sleep failed and the player then refused every later one, so the battery ran down within a day. That sleep now works, and one harmless failure no longer blocks the rest. A player that is already stuck is freed by this update. (Y2Linux #197, Y2Reborn #326)</p></li><li><strong>Installing over another firmware no longer ends at &quot;Preparing storage&quot;.</strong> Some other firmwares leave their own table<p>of storage areas behind, and Y2Linux then looked in the wrong place. It now brings its own table. (Y2Linux #187)</p></li><li><strong>Power Off no longer turns into restarts.</strong> On a player whose Power button reads as pressed all the time, Power Off<p>started it again and again until the battery was empty. (Y2Linux #199)</p></li><li><strong>&quot;Couldn&#x27;t Start&quot; says why</strong>, with a short code such as STORAGE NOT FOUND (S1). The<p><a href="https://innioasis.app/guides/reborn-y2linux-y2.html">install guide</a> explains each code.</p></li><li><strong>Innioasis firmware 3.2.8 works for the radio firmware too.</strong> Its files are the same as those in 3.2.0.</li></ul>
+<h2 id="how-it-was-tested">How it was tested</h2>
+<ul><li>The platform gate, the Reborn tests and the release image tests passed.</li><li>On the developer&#x27;s player, the sleep failure was reproduced on Beta 9.3.70 by taking the radio firmware away: the first<p>sleep failed and every later one was blocked. After the update to this version the same player slept and woke normally in the same situation, Wi-Fi and Bluetooth then started, and further sleeps were normal, also after a restart.</p></li><li>The new storage table was checked on that player: every area is where it was, with music and settings intact. It has not<p>been tried on a player that had another firmware.</p></li><li>Power Off with the cable connected was tried. A Power button that stays pressed was only tested in the test programs.</li></ul>
+<h2 id="updating">Updating</h2>
+<p>Settings → System → Software Update → <strong>Update Now</strong>. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. <strong>Restore Previous System</strong> (Settings → System → About, tap Version seven times, then Diagnostics) goes back to the version you had. A player that shows &quot;Couldn&#x27;t Start&quot; can&#x27;t update itself: install this release again with all four rows.</p>
+<h2 id="known-issues">Known issues</h2>
+<ul><li>Everything listed for <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSchulzCode%2FY2Linux%2Fblob%2Fmain%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.71.md%23known-issues&amp;anchor=known-issues">Beta 9.3.71</a> still applies.</li><li>Some players still use much more battery than others while asleep (Y2Linux #198). The cause is not known yet.</li><li>Without the radio firmware, sleep probably uses somewhat more battery than with it.</li><li>After another firmware the player can start without Internal Storage, because it never formats storage it doesn&#x27;t know.<p>The SD card works. To get Internal Storage, install the stock firmware, start it once, then install Y2Linux.</p></li><li>A player whose Power button reads as pressed stays dark after Power Off but keeps using battery until the button is<p>released or a charger is connected.</p></li></ul>
+<h2 id="technical-appendix">Technical appendix</h2>
+<ul><li>F87: LK leaves MD1 powered; only the first calibration turned it off. <code>SPM_CLK_SETTLE</code> then reads 128 (99 after a<p>calibration), above the 99-tick budget, and <code>y2_spm_suspend_arm</code> returned <code>-ERANGE</code>; <code>product-sleep-guard.json</code> then quarantined the image. Now <code>y2_md_park</code> turns a never-started MD1 off before system sleep, a read above 99 keeps the full AP settle time, and an entry the kernel provably refused (<code>kernel_entry_refused</code>) is retried after 120 s. The raw read is logged as <code>md_settle</code>.</p></li><li>Device evidence (one player, RTC wake after 45 s): 9.3.70 without radio firmware <code>suspend result=-34</code>, guard<p><code>pending=true</code>; 9.3.72 in the same state <code>result=0 md_settle=128</code>, guard clear, 43.7 s asleep; after the first calibration and after a restart <code>result=0 md_settle=99 r13=0xe8060000</code>.</p></li><li>Open: with an MD1 that never ran, R13 bit 4 (<code>MD_SRCCLKENI</code>) stays set during that sleep (<code>r13=0xe8060090</code>), so the 26 MHz<p>clock request is not dropped. It is clear after a calibration. The current it costs was not measured.</p></li><li>F91: <code>fixed-partitions</code> under the eMMC card node with <code>CONFIG_OF_PARTITION</code>, parsed before MBR/EBR: the same eight<p>partitions and numbers as the stock table. Nothing is written to the tables on the disk.</p></li><li>F92: <code>y2_poweroff_reset_now</code> has no 15 s bound while PWRKEY_DEB reads pressed, and the PMIC&#x27;s 11 s long-press reset<p>(<code>TOP_RST_MISC</code> bit 6, turned on by the preloader at each start) is off during the wait. Why the key reads pressed on those players is not known.</p></li><li>Failure milestones <code>rescue_s1</code> … <code>rescue_b1</code>, <code>timeout</code>, <code>reborn</code> (initramfs <code>init</code>, <code>reborn-splash.c</code>, Reborn <code>boot.rs</code>).</li><li>Images built from Linux <code>8bad8d8e</code>, Reborn <code>e6680101</code>.</li></ul></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

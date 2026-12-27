@@ -17,7 +17,7 @@
         "name": "rom_g3.zip",
         "browser_download_url": "https://github.com/y1-community/g3-stock-rom/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3.zip",
         "size": 1646117102,
-        "download_count": 284,
+        "download_count": 288,
         "content_type": "application/octet-stream",
         "created_at": "2026-11-05T05:45:59Z",
         "updated_at": "2026-11-05T05:48:36Z",
@@ -36,7 +36,7 @@
       }
     ],
     "mirror_downloads": 75,
-    "downloads": 359,
+    "downloads": 363,
     "download_breakdown": {
       "tag": "MX3-G3-EN-WM-V6.01-20260805",
       "mirrors": "y1-community/g3-stock-rom-mirror",
@@ -44,54 +44,12 @@
         {
           "name": "rom_g3.zip",
           "url": "https://github.com/y1-community/g3-stock-rom/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3.zip",
-          "downloads": 293,
-          "mirror_downloads": 9
+          "downloads": 363,
+          "mirror_downloads": 75,
+          "mirror_unallocated": 66
         }
       ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom_g3-windows.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3-windows.zip",
-          "size": 1835891799,
-          "downloads": 35
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_g3-windows-legacy.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3-windows-legacy.zip",
-          "size": 1720984795,
-          "downloads": 4
-        },
-        {
-          "platform": "linux",
-          "name": "rom_g3-linux.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3-linux.zip",
-          "size": 1947829037,
-          "downloads": 10
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_g3-linux-arm64.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3-linux-arm64.zip",
-          "size": 1772732107,
-          "downloads": 4
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_g3-linux-legacy.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3-linux-legacy.zip",
-          "size": 1719399080,
-          "downloads": 3
-        },
-        {
-          "platform": "macos",
-          "name": "rom_g3-macos.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3-macos.zip",
-          "size": 1755401615,
-          "downloads": 10
-        }
-      ]
+      "portable": []
     }
   },
   {
@@ -139,53 +97,12 @@
         {
           "name": "rom_g3.zip",
           "url": "https://github.com/y1-community/g3-stock-rom/releases/download/MX3-G3-EN-WM-V6.00-20260722/rom_g3.zip",
-          "downloads": 49
+          "downloads": 88,
+          "mirror_downloads": 39,
+          "mirror_unallocated": 39
         }
       ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom_g3-windows.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.00-20260722/rom_g3-windows.zip",
-          "size": 1835890604,
-          "downloads": 11
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_g3-windows-legacy.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.00-20260722/rom_g3-windows-legacy.zip",
-          "size": 1720983602,
-          "downloads": 5
-        },
-        {
-          "platform": "linux",
-          "name": "rom_g3-linux.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.00-20260722/rom_g3-linux.zip",
-          "size": 1947827842,
-          "downloads": 6
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_g3-linux-arm64.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.00-20260722/rom_g3-linux-arm64.zip",
-          "size": 1772730912,
-          "downloads": 5
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_g3-linux-legacy.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.00-20260722/rom_g3-linux-legacy.zip",
-          "size": 1719397885,
-          "downloads": 5
-        },
-        {
-          "platform": "macos",
-          "name": "rom_g3-macos.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-G3-EN-WM-V6.00-20260722/rom_g3-macos.zip",
-          "size": 1755400421,
-          "downloads": 7
-        }
-      ]
+      "portable": []
     }
   },
   {
@@ -206,7 +123,7 @@
         "name": "rom_g3.zip",
         "browser_download_url": "https://github.com/y1-community/g3-stock-rom/releases/download/MX3-9_G3_MULTI-V4.03-20260826/rom_g3.zip",
         "size": 1573503257,
-        "download_count": 57,
+        "download_count": 58,
         "content_type": "application/octet-stream",
         "created_at": "2026-11-05T05:32:32Z",
         "updated_at": "2026-11-05T05:35:12Z",
@@ -225,7 +142,7 @@
       }
     ],
     "mirror_downloads": 78,
-    "downloads": 135,
+    "downloads": 136,
     "download_breakdown": {
       "tag": "MX3-9_G3_MULTI-V4.03-20260826",
       "mirrors": "y1-community/g3-stock-rom-mirror",
@@ -233,54 +150,12 @@
         {
           "name": "rom_g3.zip",
           "url": "https://github.com/y1-community/g3-stock-rom/releases/download/MX3-9_G3_MULTI-V4.03-20260826/rom_g3.zip",
-          "downloads": 69,
-          "mirror_downloads": 12
+          "downloads": 136,
+          "mirror_downloads": 78,
+          "mirror_unallocated": 66
         }
       ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom_g3-windows.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.03-20260826/rom_g3-windows.zip",
-          "size": 1763277956,
-          "downloads": 30
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_g3-windows-legacy.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.03-20260826/rom_g3-windows-legacy.zip",
-          "size": 1648370952,
-          "downloads": 7
-        },
-        {
-          "platform": "linux",
-          "name": "rom_g3-linux.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.03-20260826/rom_g3-linux.zip",
-          "size": 1875215194,
-          "downloads": 9
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_g3-linux-arm64.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.03-20260826/rom_g3-linux-arm64.zip",
-          "size": 1700118264,
-          "downloads": 5
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_g3-linux-legacy.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.03-20260826/rom_g3-linux-legacy.zip",
-          "size": 1646785235,
-          "downloads": 5
-        },
-        {
-          "platform": "macos",
-          "name": "rom_g3-macos.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.03-20260826/rom_g3-macos.zip",
-          "size": 1682787770,
-          "downloads": 10
-        }
-      ]
+      "portable": []
     }
   },
   {
@@ -328,53 +203,12 @@
         {
           "name": "rom_g3.zip",
           "url": "https://github.com/y1-community/g3-stock-rom/releases/download/MX3-9_G3_MULTI-V4.02-20260720/rom_g3.zip",
-          "downloads": 46
+          "downloads": 84,
+          "mirror_downloads": 38,
+          "mirror_unallocated": 38
         }
       ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom_g3-windows.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.02-20260720/rom_g3-windows.zip",
-          "size": 1763273317,
-          "downloads": 9
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_g3-windows-legacy.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.02-20260720/rom_g3-windows-legacy.zip",
-          "size": 1648366313,
-          "downloads": 7
-        },
-        {
-          "platform": "linux",
-          "name": "rom_g3-linux.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.02-20260720/rom_g3-linux.zip",
-          "size": 1875210555,
-          "downloads": 4
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_g3-linux-arm64.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.02-20260720/rom_g3-linux-arm64.zip",
-          "size": 1700113625,
-          "downloads": 5
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_g3-linux-legacy.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.02-20260720/rom_g3-linux-legacy.zip",
-          "size": 1646780598,
-          "downloads": 6
-        },
-        {
-          "platform": "macos",
-          "name": "rom_g3-macos.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_G3_MULTI-V4.02-20260720/rom_g3-macos.zip",
-          "size": 1682783131,
-          "downloads": 7
-        }
-      ]
+      "portable": []
     }
   },
   {
@@ -422,54 +256,12 @@
         {
           "name": "rom_g3.zip",
           "url": "https://github.com/y1-community/g3-stock-rom/releases/download/MX3-9_EN_G3-V2.04-20260805/rom_g3.zip",
-          "downloads": 81,
-          "mirror_downloads": 12
+          "downloads": 123,
+          "mirror_downloads": 54,
+          "mirror_unallocated": 42
         }
       ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom_g3-windows.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_EN_G3-V2.04-20260805/rom_g3-windows.zip",
-          "size": 1835397186,
-          "downloads": 12
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_g3-windows-legacy.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_EN_G3-V2.04-20260805/rom_g3-windows-legacy.zip",
-          "size": 1720490182,
-          "downloads": 5
-        },
-        {
-          "platform": "linux",
-          "name": "rom_g3-linux.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_EN_G3-V2.04-20260805/rom_g3-linux.zip",
-          "size": 1947334424,
-          "downloads": 6
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_g3-linux-arm64.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_EN_G3-V2.04-20260805/rom_g3-linux-arm64.zip",
-          "size": 1772237494,
-          "downloads": 5
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_g3-linux-legacy.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_EN_G3-V2.04-20260805/rom_g3-linux-legacy.zip",
-          "size": 1718904467,
-          "downloads": 5
-        },
-        {
-          "platform": "macos",
-          "name": "rom_g3-macos.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_EN_G3-V2.04-20260805/rom_g3-macos.zip",
-          "size": 1754907002,
-          "downloads": 9
-        }
-      ]
+      "portable": []
     }
   },
   {
@@ -517,54 +309,12 @@
         {
           "name": "rom_g3.zip",
           "url": "https://github.com/y1-community/g3-stock-rom/releases/download/MX3-9_EN_G3-V2.03-20260709/rom_g3.zip",
-          "downloads": 69,
-          "mirror_downloads": 12
+          "downloads": 107,
+          "mirror_downloads": 50,
+          "mirror_unallocated": 38
         }
       ],
-      "portable": [
-        {
-          "platform": "windows",
-          "name": "rom_g3-windows.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_EN_G3-V2.03-20260709/rom_g3-windows.zip",
-          "size": 1835412366,
-          "downloads": 9
-        },
-        {
-          "platform": "windows-legacy",
-          "name": "rom_g3-windows-legacy.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_EN_G3-V2.03-20260709/rom_g3-windows-legacy.zip",
-          "size": 1720505362,
-          "downloads": 5
-        },
-        {
-          "platform": "linux",
-          "name": "rom_g3-linux.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_EN_G3-V2.03-20260709/rom_g3-linux.zip",
-          "size": 1947349604,
-          "downloads": 5
-        },
-        {
-          "platform": "linux-arm64",
-          "name": "rom_g3-linux-arm64.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_EN_G3-V2.03-20260709/rom_g3-linux-arm64.zip",
-          "size": 1772252674,
-          "downloads": 5
-        },
-        {
-          "platform": "linux-legacy",
-          "name": "rom_g3-linux-legacy.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_EN_G3-V2.03-20260709/rom_g3-linux-legacy.zip",
-          "size": 1718919645,
-          "downloads": 7
-        },
-        {
-          "platform": "macos",
-          "name": "rom_g3-macos.zip",
-          "url": "https://github.com/y1-community/g3-stock-rom-mirror/releases/download/MX3-9_EN_G3-V2.03-20260709/rom_g3-macos.zip",
-          "size": 1754922183,
-          "downloads": 7
-        }
-      ]
+      "portable": []
     }
   }
 ]
