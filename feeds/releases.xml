@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<releases_backup generated_at="2026-12-28T22:46:05Z">
-  <repository name="y1-community/y1-stock-rom" downloads="146106" release_count="11" stars="9" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark="">
+<releases_backup generated_at="2026-12-28T23:17:38Z">
+  <repository name="y1-community/y1-stock-rom" downloads="146181" release_count="11" stars="9" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark="">
     <release id="460526281" tag_name="3.2.8-fm" name="System Software 3.2.8 for Innioasis Y2" published_at="2026-11-27T11:39:40Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.2.8-fm" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark_url="">
       <body>## What&#x27;s in this update?
 
@@ -37,7 +37,7 @@ The current Y2 firmware, and the one to install. It fixes the two cosmetic bugs 
 Install it with Updater CE (https://innioasis.app/guide.html), or flash the release ZIP with SP Flash Tool or MTK Client using the drivers for your system. Downloads, notes and guides: https://innioasis.app/firmware.html?model=Y2&amp;software=original-y1
 </body>
       <assets>
-        <asset id="800253406" name="rom_y2.zip" size="343937239" download_count="4924" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.8-fm/rom_y2.zip"/>
+        <asset id="800253406" name="rom_y2.zip" size="343937239" download_count="4936" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.8-fm/rom_y2.zip"/>
       </assets>
     </release>
     <release id="444843295" tag_name="3.2.4-fm" name="Original System Software 3.2.4 for Innioasis Y2" published_at="2026-11-13T23:34:58Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.2.4-fm" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark_url="">
@@ -80,7 +80,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
 </body>
       <assets>
         <asset id="748854114" name="rom_y2.zip" size="343742697" download_count="1176" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/rom_y2.zip"/>
-        <asset id="746061830" name="updater.jpg" size="30612" download_count="17761" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg"/>
+        <asset id="746061830" name="updater.jpg" size="30612" download_count="17775" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg"/>
       </assets>
     </release>
     <release id="387902888" tag_name="3.2.1" name="System Software 3.2.1 for Innioasis Y2" published_at="2026-09-13T13:11:31Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.2.1" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.1/updater.jpg" icon_dark_url="">
@@ -113,7 +113,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
 </body>
       <assets>
         <asset id="561232474" name="rom_y2.zip" size="355560849" download_count="2453" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.1/rom_y2.zip"/>
-        <asset id="627525120" name="updater.jpg" size="30612" download_count="7137" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.1/updater.jpg"/>
+        <asset id="627525120" name="updater.jpg" size="30612" download_count="7142" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.1/updater.jpg"/>
       </assets>
     </release>
     <release id="387891487" tag_name="3.2.0-fm" name="System Software 3.2.0 for Innioasis Y2 with FM Radio" published_at="2026-09-13T12:42:26Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.2.0-fm" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/updater.jpg" icon_dark_url="">
@@ -155,9 +155,9 @@ The biggest Y2 update yet. FM radio comes to the Y2, Settings is rebuilt into cl
 Install it with Updater CE (https://innioasis.app/guide.html), or flash the release ZIP with SP Flash Tool or MTK Client using the drivers for your system. Downloads, notes and guides: https://innioasis.app/firmware.html?model=Y2&amp;software=original-y1
 </body>
       <assets>
-        <asset id="561172655" name="rom_y2.zip" size="355558382" download_count="1293" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/rom_y2.zip"/>
-        <asset id="703033870" name="system.img" size="859826928" download_count="3015" content_type="application/x-apple-diskimage" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/system.img"/>
-        <asset id="627525519" name="updater.jpg" size="30612" download_count="6737" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/updater.jpg"/>
+        <asset id="561172655" name="rom_y2.zip" size="355558382" download_count="1294" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/rom_y2.zip"/>
+        <asset id="703033870" name="system.img" size="859826928" download_count="3019" content_type="application/x-apple-diskimage" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/system.img"/>
+        <asset id="627525519" name="updater.jpg" size="30612" download_count="6742" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/updater.jpg"/>
       </assets>
     </release>
     <release id="343049934" tag_name="3.1.7" name="Original System Software 3.1.7 for Innioasis Y2" published_at="2026-06-22T17:03:20Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.1.7" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.7/updater.jpg" icon_dark_url="">
@@ -202,7 +202,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
 </body>
       <assets>
         <asset id="454784243" name="rom_y2.zip" size="354780496" download_count="1719" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.7/rom_y2.zip"/>
-        <asset id="627526019" name="updater.jpg" size="30612" download_count="6423" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.7/updater.jpg"/>
+        <asset id="627526019" name="updater.jpg" size="30612" download_count="6429" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.7/updater.jpg"/>
       </assets>
     </release>
     <release id="354826587" tag_name="3.1.2" name="Original System Software 3.1.2 for Innioasis Y1" published_at="2026-07-16T02:03:48Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.1.2" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/updater.jpg" icon_dark_url="">
@@ -242,8 +242,8 @@ The final Y1 stock release, and the one to be on. It features improved support f
 Install it with Updater CE (https://innioasis.app/guide.html), or flash the release ZIP with SP Flash Tool or MTK Client using the drivers for your system. Downloads, notes and guides: https://innioasis.app/firmware.html?model=Y1&amp;software=original-y1
 </body>
       <assets>
-        <asset id="478638297" name="rom.zip" size="250125316" download_count="13668" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/rom.zip"/>
-        <asset id="627528645" name="updater.jpg" size="30612" download_count="26795" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/updater.jpg"/>
+        <asset id="478638297" name="rom.zip" size="250125316" download_count="13671" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/rom.zip"/>
+        <asset id="627528645" name="updater.jpg" size="30612" download_count="26811" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/updater.jpg"/>
       </assets>
     </release>
     <release id="312645750" tag_name="3.0.7" name="System Software 3.0.7 for Innioasis Y1" published_at="2026-04-23T09:52:31Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.0.7" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.0.7/updater.jpg" icon_dark_url="">
@@ -280,7 +280,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
 </body>
       <assets>
         <asset id="404575917" name="rom.zip" size="249544334" download_count="8403" content_type="application/x-zip-compressed" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.0.7/rom.zip"/>
-        <asset id="627526526" name="updater.jpg" size="30612" download_count="21796" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.0.7/updater.jpg"/>
+        <asset id="627526526" name="updater.jpg" size="30612" download_count="21805" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.0.7/updater.jpg"/>
       </assets>
     </release>
     <release id="269918612" tag_name="3.0.2" name="System Software 3.0.2" published_at="2025-12-12T15:15:38Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.0.2" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.0.2/updater.jpg" icon_dark_url="">
@@ -459,7 +459,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
       </assets>
     </release>
   </repository>
-  <repository name="y1-community/g1-stock-rom" downloads="1178" release_count="6" stars="0" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark="">
+  <repository name="y1-community/g1-stock-rom" downloads="1182" release_count="6" stars="0" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark="">
     <release id="434802941" tag_name="MX3-G1-EN-WM-V5.01-20260805" name="MX3-G1-EN-WM-V5.01-20260805" published_at="2026-11-05T05:05:03Z" prerelease="false" html_url="https://github.com/y1-community/g1-stock-rom/releases/tag/MX3-G1-EN-WM-V5.01-20260805" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark_url="">
       <body>Original Innioasis G1 software **MX3-G1-EN-WM-V5.01-20260805**.
 
@@ -576,7 +576,7 @@ This wipes the player. Back up music and recordings first.
 
 Full archive: &lt;https://innioasis.app/firmware.html?model=G1&gt;</body>
       <assets>
-        <asset id="712092482" name="rom_g1.zip" size="1573232640" download_count="67" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/g1-stock-rom/releases/download/MX3-9_G1_MULTI-V3.01-20260720/rom_g1.zip"/>
+        <asset id="712092482" name="rom_g1.zip" size="1573232640" download_count="71" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/g1-stock-rom/releases/download/MX3-9_G1_MULTI-V3.01-20260720/rom_g1.zip"/>
         <asset id="712098603" name="SHA256SUMS.MX3-9_G1_MULTI-V3.01-20260720" size="78" download_count="17" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/g1-stock-rom/releases/download/MX3-9_G1_MULTI-V3.01-20260720/SHA256SUMS.MX3-9_G1_MULTI-V3.01-20260720"/>
       </assets>
     </release>
@@ -641,7 +641,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=G1&gt;</body>
       </assets>
     </release>
   </repository>
-  <repository name="y1-community/g3-stock-rom" downloads="696" release_count="6" stars="0" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark="">
+  <repository name="y1-community/g3-stock-rom" downloads="697" release_count="6" stars="0" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark="">
     <release id="434826010" tag_name="MX3-G3-EN-WM-V6.01-20260805" name="MX3-G3-EN-WM-V6.01-20260805" published_at="2026-11-05T05:45:56Z" prerelease="false" html_url="https://github.com/y1-community/g3-stock-rom/releases/tag/MX3-G3-EN-WM-V6.01-20260805" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark_url="">
       <body>Original Innioasis G3 software **MX3-G3-EN-WM-V6.01-20260805**.
 
@@ -668,7 +668,7 @@ This wipes the player. Back up music and recordings first.
 
 Full archive: &lt;https://innioasis.app/firmware.html?model=G3&gt;</body>
       <assets>
-        <asset id="712235749" name="rom_g3.zip" size="1646117102" download_count="309" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/g3-stock-rom/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3.zip"/>
+        <asset id="712235749" name="rom_g3.zip" size="1646117102" download_count="310" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/g3-stock-rom/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3.zip"/>
         <asset id="712241354" name="SHA256SUMS.MX3-G3-EN-WM-V6.01-20260805" size="78" download_count="16" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/g3-stock-rom/releases/download/MX3-G3-EN-WM-V6.01-20260805/SHA256SUMS.MX3-G3-EN-WM-V6.01-20260805"/>
       </assets>
     </release>
@@ -823,7 +823,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=G3&gt;</body>
       </assets>
     </release>
   </repository>
-  <repository name="y1-community/g5-stock-rom" downloads="408" release_count="1" stars="0" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark="">
+  <repository name="y1-community/g5-stock-rom" downloads="409" release_count="1" stars="0" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark="">
     <release id="434778791" tag_name="MX4_EN-V1.11-20260727" name="MX4_EN-V1.11-20260727" published_at="2026-11-05T04:21:06Z" prerelease="false" html_url="https://github.com/y1-community/g5-stock-rom/releases/tag/MX4_EN-V1.11-20260727" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark_url="">
       <body>Original Innioasis G5 software **MX4_EN-V1.11-20260727**.
 
@@ -850,7 +850,7 @@ This wipes the player. Back up music and recordings first.
 
 Full archive: &lt;https://innioasis.app/firmware.html?model=G5&gt;</body>
       <assets>
-        <asset id="712038771" name="rom_g5.zip" size="2048654340" download_count="367" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/g5-stock-rom/releases/download/MX4_EN-V1.11-20260727/rom_g5.zip"/>
+        <asset id="712038771" name="rom_g5.zip" size="2048654340" download_count="368" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/g5-stock-rom/releases/download/MX4_EN-V1.11-20260727/rom_g5.zip"/>
         <asset id="712047709" name="SHA256SUMS.MX4_EN-V1.11-20260727" size="78" download_count="41" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/g5-stock-rom/releases/download/MX4_EN-V1.11-20260727/SHA256SUMS.MX4_EN-V1.11-20260727"/>
       </assets>
     </release>
@@ -1140,7 +1140,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=Q5&gt;</body>
       </assets>
     </release>
   </repository>
-  <repository name="schulzcode/y2linux" downloads="37582" release_count="10" stars="90" icon="https://innioasis.app/assets/reborn_icon.jpg" icon_dark="">
+  <repository name="schulzcode/y2linux" downloads="37729" release_count="10" stars="90" icon="https://innioasis.app/assets/reborn_icon.jpg" icon_dark="">
     <release id="501543161" tag_name="baseline-337" name="Y2Linux 1.0 Beta 9.3.79" published_at="2026-12-28T22:16:36Z" prerelease="false" html_url="https://github.com/SchulzCode/Y2Linux/releases/tag/baseline-337" icon_url="https://innioasis.app/assets/reborn_icon.jpg" icon_dark_url="">
       <body>**Y2Linux 1.0 Beta 9.3.79**: the right cover for songs in mixed folders, and Get Skins says when it needs Wi-Fi.
 
@@ -1216,16 +1216,16 @@ The platform gate, the Reborn tests and the release image tests passed. On the d
 &lt;!-- /github-only --&gt;
 </body>
       <assets>
-        <asset id="961174313" name="bootimg.img.gz" size="7611802" download_count="7" content_type="application/gzip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/bootimg.img.gz"/>
+        <asset id="961174313" name="bootimg.img.gz" size="7611802" download_count="16" content_type="application/gzip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/bootimg.img.gz"/>
         <asset id="961174900" name="linux-6.18.56.tar.xz" size="154807564" download_count="1" content_type="application/x-xz" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/linux-6.18.56.tar.xz"/>
-        <asset id="961177239" name="manifest.json" size="4269" download_count="22" content_type="application/json" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/manifest.json"/>
-        <asset id="961177369" name="manifest.sig" size="64" download_count="19" content_type="application/pgp-signature" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/manifest.sig"/>
-        <asset id="961177477" name="recovery.img.gz" size="7611828" download_count="7" content_type="application/gzip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/recovery.img.gz"/>
-        <asset id="961178049" name="releases.json" size="303" download_count="21" content_type="application/json" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/releases.json"/>
-        <asset id="961178156" name="releases.sig" size="64" download_count="22" content_type="application/pgp-signature" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/releases.sig"/>
-        <asset id="961178249" name="rootfs.ext4.gz" size="58122476" download_count="7" content_type="application/gzip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/rootfs.ext4.gz"/>
+        <asset id="961177239" name="manifest.json" size="4269" download_count="44" content_type="application/json" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/manifest.json"/>
+        <asset id="961177369" name="manifest.sig" size="64" download_count="41" content_type="application/pgp-signature" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/manifest.sig"/>
+        <asset id="961177477" name="recovery.img.gz" size="7611828" download_count="15" content_type="application/gzip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/recovery.img.gz"/>
+        <asset id="961178049" name="releases.json" size="303" download_count="45" content_type="application/json" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/releases.json"/>
+        <asset id="961178156" name="releases.sig" size="64" download_count="46" content_type="application/pgp-signature" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/releases.sig"/>
+        <asset id="961178249" name="rootfs.ext4.gz" size="58122476" download_count="15" content_type="application/gzip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/rootfs.ext4.gz"/>
         <asset id="961171780" name="SHA256SUMS" size="1051" download_count="2" content_type="application/octet-stream" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/SHA256SUMS"/>
-        <asset id="961171782" name="Y2Linux-1.0.0-beta.9.3.79-first-install.zip" size="74351725" download_count="19" content_type="application/zip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/Y2Linux-1.0.0-beta.9.3.79-first-install.zip"/>
+        <asset id="961171782" name="Y2Linux-1.0.0-beta.9.3.79-first-install.zip" size="74351725" download_count="31" content_type="application/zip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/Y2Linux-1.0.0-beta.9.3.79-first-install.zip"/>
         <asset id="961171775" name="Y2Linux-1.0.0-beta.9.3.79-sources-buildroot-legal-info.tar" size="22958080" download_count="2" content_type="application/x-tar" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/Y2Linux-1.0.0-beta.9.3.79-sources-buildroot-legal-info.tar"/>
         <asset id="961171784" name="Y2Linux-build-packages-659dd9956e4e.tar" size="285399040" download_count="1" content_type="application/x-tar" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/Y2Linux-build-packages-659dd9956e4e.tar"/>
         <asset id="961171777" name="Y2Linux-sources-third-party-8b306cd5181e.tar" size="381706240" download_count="1" content_type="application/x-tar" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/Y2Linux-sources-third-party-8b306cd5181e.tar"/>
@@ -1308,14 +1308,14 @@ The platform gate, the Reborn tests and the release image tests passed. On the d
 &lt;!-- /github-only --&gt;
 </body>
       <assets>
-        <asset id="961007645" name="bootimg.img.gz" size="7611667" download_count="18" content_type="application/gzip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-335/bootimg.img.gz"/>
+        <asset id="961007645" name="bootimg.img.gz" size="7611667" download_count="21" content_type="application/gzip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-335/bootimg.img.gz"/>
         <asset id="961008546" name="linux-6.18.56.tar.xz" size="154807564" download_count="1" content_type="application/x-xz" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-335/linux-6.18.56.tar.xz"/>
-        <asset id="961012917" name="manifest.json" size="4270" download_count="35" content_type="application/json" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-335/manifest.json"/>
-        <asset id="961013061" name="manifest.sig" size="64" download_count="33" content_type="application/pgp-signature" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-335/manifest.sig"/>
-        <asset id="961013181" name="recovery.img.gz" size="7611689" download_count="16" content_type="application/gzip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-335/recovery.img.gz"/>
+        <asset id="961012917" name="manifest.json" size="4270" download_count="38" content_type="application/json" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-335/manifest.json"/>
+        <asset id="961013061" name="manifest.sig" size="64" download_count="36" content_type="application/pgp-signature" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-335/manifest.sig"/>
+        <asset id="961013181" name="recovery.img.gz" size="7611689" download_count="18" content_type="application/gzip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-335/recovery.img.gz"/>
         <asset id="961014196" name="releases.json" size="303" download_count="36" content_type="application/json" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-335/releases.json"/>
         <asset id="961014342" name="releases.sig" size="64" download_count="34" content_type="application/pgp-signature" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-335/releases.sig"/>
-        <asset id="961014463" name="rootfs.ext4.gz" size="58117821" download_count="16" content_type="application/gzip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-335/rootfs.ext4.gz"/>
+        <asset id="961014463" name="rootfs.ext4.gz" size="58117821" download_count="18" content_type="application/gzip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-335/rootfs.ext4.gz"/>
         <asset id="961005613" name="SHA256SUMS" size="1051" download_count="2" content_type="application/octet-stream" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-335/SHA256SUMS"/>
         <asset id="961005620" name="Y2Linux-1.0.0-beta.9.3.78-first-install.zip" size="74344790" download_count="7" content_type="application/zip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-335/Y2Linux-1.0.0-beta.9.3.78-first-install.zip"/>
         <asset id="961005619" name="Y2Linux-1.0.0-beta.9.3.78-sources-buildroot-legal-info.tar" size="22958080" download_count="2" content_type="application/x-tar" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-335/Y2Linux-1.0.0-beta.9.3.78-sources-buildroot-legal-info.tar"/>
@@ -1579,14 +1579,14 @@ The platform gate, the Reborn tests and the release image tests passed. The card
 &lt;!-- /github-only --&gt;
 </body>
       <assets>
-        <asset id="953171505" name="bootimg.img.gz" size="7612103" download_count="176" content_type="application/gzip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/bootimg.img.gz"/>
+        <asset id="953171505" name="bootimg.img.gz" size="7612103" download_count="177" content_type="application/gzip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/bootimg.img.gz"/>
         <asset id="953172044" name="linux-6.18.56.tar.xz" size="154807564" download_count="2" content_type="application/x-xz" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/linux-6.18.56.tar.xz"/>
-        <asset id="953175114" name="manifest.json" size="4280" download_count="671" content_type="application/json" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/manifest.json"/>
-        <asset id="953175231" name="manifest.sig" size="64" download_count="663" content_type="application/pgp-signature" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/manifest.sig"/>
-        <asset id="953175365" name="recovery.img.gz" size="7612125" download_count="173" content_type="application/gzip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/recovery.img.gz"/>
+        <asset id="953175114" name="manifest.json" size="4280" download_count="672" content_type="application/json" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/manifest.json"/>
+        <asset id="953175231" name="manifest.sig" size="64" download_count="664" content_type="application/pgp-signature" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/manifest.sig"/>
+        <asset id="953175365" name="recovery.img.gz" size="7612125" download_count="174" content_type="application/gzip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/recovery.img.gz"/>
         <asset id="953176310" name="releases.json" size="303" download_count="652" content_type="application/json" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/releases.json"/>
         <asset id="953176440" name="releases.sig" size="64" download_count="650" content_type="application/pgp-signature" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/releases.sig"/>
-        <asset id="953176564" name="rootfs.ext4.gz" size="57678059" download_count="173" content_type="application/gzip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/rootfs.ext4.gz"/>
+        <asset id="953176564" name="rootfs.ext4.gz" size="57678059" download_count="174" content_type="application/gzip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/rootfs.ext4.gz"/>
         <asset id="953168677" name="SHA256SUMS" size="1051" download_count="12" content_type="application/octet-stream" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/SHA256SUMS"/>
         <asset id="953168680" name="Y2Linux-1.0.0-beta.9.3.73-first-install.zip" size="73910295" download_count="283" content_type="application/zip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/Y2Linux-1.0.0-beta.9.3.73-first-install.zip"/>
         <asset id="953168679" name="Y2Linux-1.0.0-beta.9.3.73-sources-buildroot-legal-info.tar" size="22958080" download_count="3" content_type="application/x-tar" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/Y2Linux-1.0.0-beta.9.3.73-sources-buildroot-legal-info.tar"/>
@@ -2006,7 +2006,7 @@ The platform gate, the Reborn tests and the release image tests passed. New test
       </assets>
     </release>
   </repository>
-  <repository name="jarvissax/rondo" downloads="11005" release_count="40" stars="9" icon="https://innioasis.app/assets/rondo_icon.jpg" icon_dark="">
+  <repository name="jarvissax/rondo" downloads="11006" release_count="40" stars="9" icon="https://innioasis.app/assets/rondo_icon.jpg" icon_dark="">
     <release id="464755768" tag_name="v4.4.1" name="Rondo 4.4.1" published_at="2026-12-01T12:41:36Z" prerelease="false" html_url="https://github.com/jarvissax/rondo/releases/tag/v4.4.1" icon_url="https://github.com/jarvissax/rondo/releases/download/v4.4.1/updater.png" icon_dark_url="">
       <body>Whole Spotify playlists and your Spotify account, and podcasts that play again at once after a pause.
 An update for the 4.0 firmware: Settings › System › Software update, the dashboard or the
@@ -2121,7 +2121,7 @@ YouTube Music one need Rondo server 3.9.0.
       <assets>
         <asset id="812615703" name="rom.zip" size="528918647" download_count="9" content_type="application/zip" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.4.0/rom.zip"/>
         <asset id="812608037" name="rondo-4.4.0.rondo" size="18357709" download_count="6" content_type="application/octet-stream" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.4.0/rondo-4.4.0.rondo"/>
-        <asset id="812615701" name="updater.png" size="12952" download_count="378" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.4.0/updater.png"/>
+        <asset id="812615701" name="updater.png" size="12952" download_count="379" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.4.0/updater.png"/>
       </assets>
     </release>
     <release id="463138493" tag_name="server-v3.9.0" name="Rondo server 3.9.0" published_at="2026-11-30T09:21:27Z" prerelease="false" html_url="https://github.com/jarvissax/rondo/releases/tag/server-v3.9.0" icon_url="https://innioasis.app/assets/rondo_icon.jpg" icon_dark_url="">
@@ -3429,7 +3429,7 @@ Includes these languages:
       </assets>
     </release>
   </repository>
-  <repository name="spycemagic/y2-rockbox" downloads="8831" release_count="3" stars="16" icon="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark="">
+  <repository name="spycemagic/y2-rockbox" downloads="8835" release_count="3" stars="16" icon="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark="">
     <release id="399114725" tag_name="v0.2.5-beta" name="V2.5" published_at="2026-09-29T12:16:14Z" prerelease="true" html_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/tag/v0.2.5-beta" icon_url="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark_url="">
       <body>&gt; **Historical prerelease. No stable Y2 firmware is currently approved.** Historical V2.5 beta. A clean installation erases internal data. Verify backups and recovery before any installation. For source review use [source revision 07](https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/Y2-Rockbox-V2.5-Source-r07.zip) and SHA256SUMS.txt. Automatic GitHub archives omit the populated player submodule.
 &gt;
@@ -3491,7 +3491,7 @@ connection prompt and wait for an explicit completion message.
         <asset id="598138142" name="NOTICE.txt" size="1010" download_count="31" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/NOTICE.txt"/>
         <asset id="598138114" name="README-FIRST.md" size="1061" download_count="69" content_type="application/octet-stream" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/README-FIRST.md"/>
         <asset id="598159552" name="RELEASE-NOTES.md" size="2108" download_count="49" content_type="application/octet-stream" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/RELEASE-NOTES.md"/>
-        <asset id="598138148" name="rockbox-y2-v2.5-release-square.png" size="1585171" download_count="1908" content_type="image/png" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/rockbox-y2-v2.5-release-square.png"/>
+        <asset id="598138148" name="rockbox-y2-v2.5-release-square.png" size="1585171" download_count="1912" content_type="image/png" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/rockbox-y2-v2.5-release-square.png"/>
         <asset id="598138117" name="rom_y2.zip" size="361644736" download_count="3763" content_type="application/zip" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/rom_y2.zip"/>
         <asset id="956913493" name="SHA256SUMS.txt" size="678" download_count="6" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/SHA256SUMS.txt"/>
         <asset id="956913488" name="Y2-Rockbox-V2.5-Source-r07.zip" size="70153291" download_count="4" content_type="application/zip" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/Y2-Rockbox-V2.5-Source-r07.zip"/>
@@ -3629,7 +3629,7 @@ The release includes the complete corresponding source, GPL license, and project
       </assets>
     </release>
   </repository>
-  <repository name="thesolarproject/solar" downloads="6345" release_count="73" stars="30" icon="https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png" icon_dark="">
+  <repository name="thesolarproject/solar" downloads="6346" release_count="73" stars="30" icon="https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png" icon_dark="">
     <release id="464238900" tag_name="20261201-0314" name="20261201-0314" published_at="2026-12-01T03:26:28Z" prerelease="false" html_url="https://github.com/y1-community/solar/releases/tag/20261201-0314" icon_url="https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png" icon_dark_url="">
       <body>&gt; **Solar** is a custom firmware and launcher for the Innioasis Y1 — a full interface replacement with podcast downloads, a global quick menu, **Reach** (Deezer + Soulseek), **Stem Player** (stem separation powered by [Lalal.ai](https://www.lalal.ai)), Y1 theme support, and **Rockbox-Y1** on the same ROM (switch without reboot).
 
@@ -3665,7 +3665,7 @@ The release includes the complete corresponding source, GPL license, and project
 </body>
       <assets>
         <asset id="815587429" name="app-release.apk" size="41582150" download_count="66" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/y1-community/solar/releases/download/20261201-0314/app-release.apk"/>
-        <asset id="815587435" name="rom.zip" size="976693063" download_count="240" content_type="application/zip" browser_download_url="https://github.com/y1-community/solar/releases/download/20261201-0314/rom.zip"/>
+        <asset id="815587435" name="rom.zip" size="976693063" download_count="241" content_type="application/zip" browser_download_url="https://github.com/y1-community/solar/releases/download/20261201-0314/rom.zip"/>
         <asset id="815587432" name="rom_a5.zip" size="319490344" download_count="3" content_type="application/zip" browser_download_url="https://github.com/y1-community/solar/releases/download/20261201-0314/rom_a5.zip"/>
         <asset id="815587430" name="rom_type_b.zip" size="507930005" download_count="17" content_type="application/zip" browser_download_url="https://github.com/y1-community/solar/releases/download/20261201-0314/rom_type_b.zip"/>
         <asset id="815587427" name="rom_y2.zip" size="637409139" download_count="308" content_type="application/zip" browser_download_url="https://github.com/y1-community/solar/releases/download/20261201-0314/rom_y2.zip"/>
@@ -7424,7 +7424,7 @@ See [CHANGELOG.md](https://github.com/FabianZettl/jj-launcher-classic/blob/maste
       </assets>
     </release>
   </repository>
-  <repository name="ClassyPlayer/Classy" downloads="5690" release_count="43" stars="33" icon="https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png" icon_dark="">
+  <repository name="ClassyPlayer/Classy" downloads="5693" release_count="43" stars="33" icon="https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png" icon_dark="">
     <release id="491951646" tag_name="20261221-beta" name="Classy 20261221 (beta)" published_at="2026-12-21T22:29:35Z" prerelease="true" html_url="https://github.com/ClassyPlayer/Classy/releases/tag/20261221-beta" icon_url="https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png" icon_dark_url="">
       <body>&gt; [!WARNING]
 &gt; **This is a beta.** It may have bugs that are not in the stable release. Players get it in **Settings → About → Update Channel → Beta** (older releases: **Settings → General → System Update → Update Channel → Beta**).
@@ -7622,7 +7622,7 @@ Full changelog: https://github.com/ClassyPlayer/Classy/compare/20261201-beta...2
       <assets>
         <asset id="821520617" name="Classy-20261202-beta-y1.apk" size="25762896" download_count="25" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261202-beta/Classy-20261202-beta-y1.apk"/>
         <asset id="821520614" name="Classy-20261202-beta.apk" size="25742723" download_count="23" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261202-beta/Classy-20261202-beta.apk"/>
-        <asset id="821520605" name="rom_y1_type_a.zip" size="444469313" download_count="190" content_type="application/zip" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261202-beta/rom_y1_type_a.zip"/>
+        <asset id="821520605" name="rom_y1_type_a.zip" size="444469313" download_count="193" content_type="application/zip" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261202-beta/rom_y1_type_a.zip"/>
         <asset id="821520609" name="rom_y1_type_b.zip" size="441174579" download_count="10" content_type="application/zip" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261202-beta/rom_y1_type_b.zip"/>
         <asset id="821520611" name="rom_y2.zip" size="483358500" download_count="178" content_type="application/zip" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261202-beta/rom_y2.zip"/>
         <asset id="821520602" name="SHA256SUMS.txt" size="430" download_count="6" content_type="text/plain" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261202-beta/SHA256SUMS.txt"/>
@@ -8860,7 +8860,7 @@ Full changelog: https://github.com/JonaszPotoniec/inniclassic-y2/compare/v1.5.0.
       </assets>
     </release>
   </repository>
-  <repository name="schulzcode/Y2Player" downloads="3654" release_count="10" stars="32" icon="" icon_dark="">
+  <repository name="schulzcode/Y2Player" downloads="3656" release_count="10" stars="32" icon="" icon_dark="">
     <release id="382972860" tag_name="Release2.5" name="Y2Player V2.5" published_at="2026-09-04T19:40:36Z" prerelease="false" html_url="https://github.com/SchulzCode/Y2Player/releases/tag/Release2.5" icon_url="" icon_dark_url="">
       <body># Y2Player v2.5 - Search, FM Radio, Faster Navigation, and Playback Reliability
 
@@ -9176,7 +9176,7 @@ For FM problems, also mention whether wired headphones were connected and whethe
 Thank you to everyone who submitted issues, tested builds, provided diagnostics, and helped investigate the Y2’s different hardware revisions. Your reports directly shaped the Search interface, navigation improvements, timer redesign, playback fixes, and hardware compatibility behavior in this release.
 </body>
       <assets>
-        <asset id="544807385" name="rom_y2.zip" size="296365314" download_count="1677" content_type="application/zip" browser_download_url="https://github.com/SchulzCode/Y2Player/releases/download/Release2.5/rom_y2.zip"/>
+        <asset id="544807385" name="rom_y2.zip" size="296365314" download_count="1679" content_type="application/zip" browser_download_url="https://github.com/SchulzCode/Y2Player/releases/download/Release2.5/rom_y2.zip"/>
         <asset id="544805127" name="system.img" size="369235868" download_count="85" content_type="application/octet-stream" browser_download_url="https://github.com/SchulzCode/Y2Player/releases/download/Release2.5/system.img"/>
       </assets>
     </release>
@@ -10232,7 +10232,7 @@ adb shell rm -rf /data/data/com.innioasis.y1/code_cache/secondary-dexes/
       </assets>
     </release>
   </repository>
-  <repository name="Leska1337/better-Y" downloads="1546" release_count="3" stars="14" icon="https://github.com/Leska1337/better-Y/raw/main/screenshots/plus_logo.png" icon_dark="">
+  <repository name="Leska1337/better-Y" downloads="1547" release_count="3" stars="14" icon="https://github.com/Leska1337/better-Y/raw/main/screenshots/plus_logo.png" icon_dark="">
     <release id="469347632" tag_name="v1.2.1" name="Version v1.2.1" published_at="2026-12-04T15:37:41Z" prerelease="false" html_url="https://github.com/Leska1337/better-Y/releases/tag/v1.2.1" icon_url="https://github.com/Leska1337/better-Y/raw/main/screenshots/plus_logo.png" icon_dark_url="">
       <body>![Image](https://github.com/Leska1337/better-Y/blob/main/screenshots/1.2.0/1.2.0-header.png &quot;Header&quot;)
 
@@ -10719,7 +10719,7 @@ Type B is a Y1 that shipped from the factory with an OS older than 2.0.0. On suc
 &gt; **After installation, caching the library is recommended** (Settings &gt; better-Y &gt; Tools &gt; Cache library). If you&#x27;ve used better-Y before, clear the existing cache first (Settings &gt; Clear cache).
 </body>
       <assets>
-        <asset id="832746253" name="better-Y_3.1.2_v1.2.1.apk" size="59897592" download_count="19" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/Leska1337/better-Y/releases/download/v1.2.1/better-Y_3.1.2_v1.2.1.apk"/>
+        <asset id="832746253" name="better-Y_3.1.2_v1.2.1.apk" size="59897592" download_count="20" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/Leska1337/better-Y/releases/download/v1.2.1/better-Y_3.1.2_v1.2.1.apk"/>
         <asset id="832745198" name="rom.zip" size="180919261" download_count="543" content_type="application/x-zip-compressed" browser_download_url="https://github.com/Leska1337/better-Y/releases/download/v1.2.1/rom.zip"/>
         <asset id="832744014" name="rom_type_b.zip" size="180938879" download_count="14" content_type="application/x-zip-compressed" browser_download_url="https://github.com/Leska1337/better-Y/releases/download/v1.2.1/rom_type_b.zip"/>
       </assets>
@@ -10950,13 +10950,13 @@ Connect your Y2 and wait for install to finish.</body>
       </assets>
     </release>
   </repository>
-  <repository name="y1-community/y1-linux-rom" downloads="201" release_count="1" stars="0" icon="" icon_dark="">
+  <repository name="y1-community/y1-linux-rom" downloads="202" release_count="1" stars="0" icon="" icon_dark="">
     <release id="402571391" tag_name="0.0.1" name="Linux ROM for Y1 Developers / Modders" published_at="2026-10-03T15:29:58Z" prerelease="false" html_url="https://github.com/y1-community/y1-linux-rom/releases/tag/0.0.1" icon_url="" icon_dark_url="">
       <body>This is a release of Linux for the Innioasis Y1 intended for developers to create novel experiences on the Innioasis Y1 audio player.
 
 Credit to @palutenfan123 for building this.</body>
       <assets>
-        <asset id="608039598" name="rom.zip" size="270175226" download_count="201" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-linux-rom/releases/download/0.0.1/rom.zip"/>
+        <asset id="608039598" name="rom.zip" size="270175226" download_count="202" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-linux-rom/releases/download/0.0.1/rom.zip"/>
       </assets>
     </release>
   </repository>
@@ -11751,7 +11751,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
       </assets>
     </release>
   </repository>
-  <repository name="nugget-audio/nugget-y1" downloads="5542" release_count="32" stars="13" icon="https://nugget-audio.github.io/y1/inupdater/icn.png" icon_dark="">
+  <repository name="nugget-audio/nugget-y1" downloads="5545" release_count="32" stars="13" icon="https://nugget-audio.github.io/y1/inupdater/icn.png" icon_dark="">
     <release id="491618025" tag_name="2.2.2" name="2.2.2" published_at="2026-12-21T17:57:27Z" prerelease="false" html_url="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.2.2" icon_url="https://nugget-audio.github.io/y1/inupdater/icn.png" icon_dark_url="">
       <body>_🇺🇸 EN_
 # [Welcome to Nugget/Rockbox (240p)!](https://nugget-audio.github.io/y1/) 
@@ -11793,7 +11793,7 @@ Ver 2.2.2
         <asset id="917154638" name="logo.bin" size="98733" download_count="2" content_type="application/octet-stream" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/logo.bin"/>
         <asset id="917154671" name="meui_pkg.zip" size="27451025" download_count="51" content_type="application/x-zip-compressed" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/meui_pkg.zip"/>
         <asset id="917154810" name="nugget_system.zip" size="198369439" download_count="75" content_type="application/x-zip-compressed" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/nugget_system.zip"/>
-        <asset id="917153996" name="rom.zip" size="6172639" download_count="1851" content_type="application/x-zip-compressed" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/rom.zip"/>
+        <asset id="917153996" name="rom.zip" size="6172639" download_count="1854" content_type="application/x-zip-compressed" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/rom.zip"/>
       </assets>
     </release>
     <release id="491454315" tag_name="2.2.1" name="2.2.1" published_at="2026-12-21T15:50:47Z" prerelease="false" html_url="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.2.1" icon_url="https://nugget-audio.github.io/y1/inupdater/icn.png" icon_dark_url="">
@@ -16828,17 +16828,17 @@ This wipes the player. Back up music and recordings first.
 
 Full archive: &lt;https://innioasis.app/firmware.html?model=G5&gt;
 
-&lt;!-- portable-mirror:{&quot;assets&quot;:[{&quot;model&quot;:&quot;G5&quot;,&quot;name&quot;:&quot;rom_g5-windows-legacy.zip&quot;,&quot;platform&quot;:&quot;windows-legacy&quot;,&quot;sha256&quot;:&quot;52143e055d73eebe7b8f1f474ac0930ac3a35a15ef9f280aaa1666577598277e&quot;,&quot;size&quot;:2123522079,&quot;source_asset&quot;:&quot;rom_g5.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;G5&quot;,&quot;name&quot;:&quot;rom_g5-linux-legacy.zip&quot;,&quot;platform&quot;:&quot;linux-legacy&quot;,&quot;sha256&quot;:&quot;bff2367b5852a1d5a6974558903e70f4dec8397b55635543b0c01d81e17ad0ba&quot;,&quot;size&quot;:2121936364,&quot;source_asset&quot;:&quot;rom_g5.zip&quot;,&quot;type&quot;:&quot;Stock&quot;}],&quot;built_at&quot;:&quot;2026-12-28T12:06:30Z&quot;,&quot;button_assets&quot;:[{&quot;name&quot;:&quot;release-button-updater.svg&quot;,&quot;size&quot;:1540},{&quot;name&quot;:&quot;release-button-windows-legacy.svg&quot;,&quot;size&quot;:1536},{&quot;name&quot;:&quot;release-button-linux-legacy.svg&quot;,&quot;size&quot;:1538}],&quot;failures&quot;:[&quot;rom_g5-windows.zip is 2238429281 bytes, over the 2147483648 byte GitHub asset limit&quot;,&quot;rom_g5-linux.zip is 2350366519 bytes, over the 2147483648 byte GitHub asset limit&quot;,&quot;rom_g5-linux-arm64.zip is 2175269577 bytes, over the 2147483648 byte GitHub asset limit&quot;,&quot;rom_g5-macos.zip is 2157939026 bytes, over the 2147483648 byte GitHub asset limit&quot;],&quot;fingerprint&quot;:&quot;7e6562938340e55e933009f473f6c0f780271ce14231c6e2da92eaf2d2fb3e74&quot;,&quot;original_asset_sizes&quot;:{&quot;SHA256SUMS.MX4_EN-V1.11-20260727&quot;:78,&quot;rom_g5.zip&quot;:2048654340},&quot;original_assets&quot;:[&quot;rom_g5.zip&quot;,&quot;SHA256SUMS.MX4_EN-V1.11-20260727&quot;],&quot;platforms&quot;:{&quot;linux&quot;:&quot;652374f52d39633e1ee65a857c259399a23c1c8b72a6c0ae1abd8c6a5d1f580e&quot;,&quot;linux-arm64&quot;:&quot;afdfb2a33b75b7e8986a685d20da5cc995584a9241df796f8a855edba2a5c99a&quot;,&quot;linux-legacy&quot;:&quot;ab4aba51d03d9037dcf8957f7ddb93969fb2372d7ac7da359d788d7a10946e03&quot;,&quot;macos&quot;:&quot;3722d1a73d601c9e5c8a7261153546ad8235d15e82d31117c41b8149d61e91e9&quot;,&quot;windows&quot;:&quot;736db53f566f286e4843feaaa7a9a35e8b3ee72eaaff0ac6e8f75750c36a6342&quot;,&quot;windows-legacy&quot;:&quot;5e74870d6ce4708e17bfb09241573b7e34d076c0b4c172946d90da69186fe0dd&quot;},&quot;skipped&quot;:[],&quot;source_fingerprint&quot;:&quot;a76e4ac59ce08f4940af21440c08140a5853ade478cf23734f744c6cc1be05e3&quot;,&quot;stats&quot;:{&quot;baseline&quot;:{&quot;SHA256SUMS.MX4_EN-V1.11-20260727&quot;:3,&quot;rom_g5-linux-legacy.zip&quot;:4,&quot;rom_g5-linux.zip&quot;:4,&quot;rom_g5-macos.zip&quot;:4,&quot;rom_g5-windows-legacy.zip&quot;:5,&quot;rom_g5-windows.zip&quot;:2,&quot;rom_g5.zip&quot;:3},&quot;generated_at&quot;:&quot;2026-12-28T12:06:30Z&quot;,&quot;retired&quot;:{}},&quot;updater&quot;:{&quot;linux&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable.zip&quot;,&quot;size&quot;:304397377,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-arm64&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable-arm64.zip&quot;,&quot;size&quot;:128413832,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-legacy&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;flash_tool_linux.zip&quot;,&quot;size&quot;:73234593,&quot;tag&quot;:&quot;flash_tool&quot;},&quot;macos&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;Innioasis.Updater.for.Mac.dmg&quot;,&quot;size&quot;:109258325,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Windows-Portable.zip&quot;,&quot;size&quot;:189956744,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows-legacy&quot;:{&quot;driver&quot;:{&quot;digest&quot;:&quot;sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98&quot;,&quot;id&quot;:735816514,&quot;name&quot;:&quot;1.Install.Driver.First.and.Reboot.PC.exe&quot;,&quot;repo&quot;:&quot;y1-community/innioasis-updater&quot;,&quot;size&quot;:9534578,&quot;tag&quot;:&quot;flash_tool&quot;,&quot;updated_at&quot;:&quot;2026-11-11T14:32:21Z&quot;,&quot;url&quot;:&quot;https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe&quot;},&quot;name&quot;:&quot;flash_tool_windows.zip&quot;,&quot;size&quot;:65386356,&quot;tag&quot;:&quot;flash_tool&quot;}},&quot;v&quot;:17} --&gt;
+&lt;!-- portable-mirror:{&quot;assets&quot;:[{&quot;model&quot;:&quot;G5&quot;,&quot;name&quot;:&quot;rom_g5-windows-legacy.zip&quot;,&quot;platform&quot;:&quot;windows-legacy&quot;,&quot;sha256&quot;:&quot;a63f1e44c23c73cae9212a1fe046857a6e837f9c6334484401fb6e24db330835&quot;,&quot;size&quot;:2123522079,&quot;source_asset&quot;:&quot;rom_g5.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;G5&quot;,&quot;name&quot;:&quot;rom_g5-linux-legacy.zip&quot;,&quot;platform&quot;:&quot;linux-legacy&quot;,&quot;sha256&quot;:&quot;14a639494f08ace0e9629d6624e1ba4cb8eda89f212ec9f0d632e5d5bfb0bd84&quot;,&quot;size&quot;:2121936364,&quot;source_asset&quot;:&quot;rom_g5.zip&quot;,&quot;type&quot;:&quot;Stock&quot;}],&quot;built_at&quot;:&quot;2026-12-28T22:58:57Z&quot;,&quot;button_assets&quot;:[{&quot;name&quot;:&quot;release-button-updater.svg&quot;,&quot;size&quot;:1540},{&quot;name&quot;:&quot;release-button-windows-legacy.svg&quot;,&quot;size&quot;:1536},{&quot;name&quot;:&quot;release-button-linux-legacy.svg&quot;,&quot;size&quot;:1538}],&quot;failures&quot;:[&quot;rom_g5-windows.zip is 2238429281 bytes, over the 2147483648 byte GitHub asset limit&quot;,&quot;rom_g5-linux.zip is 2350366519 bytes, over the 2147483648 byte GitHub asset limit&quot;,&quot;rom_g5-linux-arm64.zip is 2175269577 bytes, over the 2147483648 byte GitHub asset limit&quot;,&quot;rom_g5-macos.zip is 2157939026 bytes, over the 2147483648 byte GitHub asset limit&quot;],&quot;fingerprint&quot;:&quot;7e6562938340e55e933009f473f6c0f780271ce14231c6e2da92eaf2d2fb3e74&quot;,&quot;original_asset_sizes&quot;:{&quot;SHA256SUMS.MX4_EN-V1.11-20260727&quot;:78,&quot;rom_g5.zip&quot;:2048654340},&quot;original_assets&quot;:[&quot;rom_g5.zip&quot;,&quot;SHA256SUMS.MX4_EN-V1.11-20260727&quot;],&quot;platforms&quot;:{&quot;linux&quot;:&quot;652374f52d39633e1ee65a857c259399a23c1c8b72a6c0ae1abd8c6a5d1f580e&quot;,&quot;linux-arm64&quot;:&quot;afdfb2a33b75b7e8986a685d20da5cc995584a9241df796f8a855edba2a5c99a&quot;,&quot;linux-legacy&quot;:&quot;ab4aba51d03d9037dcf8957f7ddb93969fb2372d7ac7da359d788d7a10946e03&quot;,&quot;macos&quot;:&quot;3722d1a73d601c9e5c8a7261153546ad8235d15e82d31117c41b8149d61e91e9&quot;,&quot;windows&quot;:&quot;736db53f566f286e4843feaaa7a9a35e8b3ee72eaaff0ac6e8f75750c36a6342&quot;,&quot;windows-legacy&quot;:&quot;5e74870d6ce4708e17bfb09241573b7e34d076c0b4c172946d90da69186fe0dd&quot;},&quot;skipped&quot;:[],&quot;source_fingerprint&quot;:&quot;a76e4ac59ce08f4940af21440c08140a5853ade478cf23734f744c6cc1be05e3&quot;,&quot;stats&quot;:{&quot;baseline&quot;:{&quot;SHA256SUMS.MX4_EN-V1.11-20260727&quot;:3,&quot;rom_g5-linux-legacy.zip&quot;:4,&quot;rom_g5-linux.zip&quot;:4,&quot;rom_g5-macos.zip&quot;:4,&quot;rom_g5-windows-legacy.zip&quot;:5,&quot;rom_g5-windows.zip&quot;:2,&quot;rom_g5.zip&quot;:3},&quot;generated_at&quot;:&quot;2026-12-28T22:58:57Z&quot;,&quot;retired&quot;:{}},&quot;updater&quot;:{&quot;linux&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable.zip&quot;,&quot;size&quot;:304397377,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-arm64&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable-arm64.zip&quot;,&quot;size&quot;:128413832,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-legacy&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;flash_tool_linux.zip&quot;,&quot;size&quot;:73234593,&quot;tag&quot;:&quot;flash_tool&quot;},&quot;macos&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;Innioasis.Updater.for.Mac.dmg&quot;,&quot;size&quot;:109258325,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Windows-Portable.zip&quot;,&quot;size&quot;:189956744,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows-legacy&quot;:{&quot;driver&quot;:{&quot;digest&quot;:&quot;sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98&quot;,&quot;id&quot;:735816514,&quot;name&quot;:&quot;1.Install.Driver.First.and.Reboot.PC.exe&quot;,&quot;repo&quot;:&quot;y1-community/innioasis-updater&quot;,&quot;size&quot;:9534578,&quot;tag&quot;:&quot;flash_tool&quot;,&quot;updated_at&quot;:&quot;2026-11-11T14:32:21Z&quot;,&quot;url&quot;:&quot;https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe&quot;},&quot;name&quot;:&quot;flash_tool_windows.zip&quot;,&quot;size&quot;:65386356,&quot;tag&quot;:&quot;flash_tool&quot;}},&quot;v&quot;:17} --&gt;
 </body>
       <assets>
-        <asset id="958240959" name="rom_g5-linux-legacy.zip" size="2121936364" download_count="0" content_type="application/zip" browser_download_url="https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-linux-legacy.zip"/>
+        <asset id="961374922" name="rom_g5-linux-legacy.zip" size="2121936364" download_count="0" content_type="application/zip" browser_download_url="https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-linux-legacy.zip"/>
         <asset id="780627846" name="rom_g5-linux.zip" size="2096106471" download_count="1" content_type="application/zip" browser_download_url="https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-linux.zip"/>
         <asset id="780627838" name="rom_g5-macos.zip" size="2132109805" download_count="4" content_type="application/zip" browser_download_url="https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-macos.zip"/>
-        <asset id="958240950" name="rom_g5-windows-legacy.zip" size="2123522079" download_count="0" content_type="application/zip" browser_download_url="https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-windows-legacy.zip"/>
+        <asset id="961374918" name="rom_g5-windows-legacy.zip" size="2123522079" download_count="0" content_type="application/zip" browser_download_url="https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-windows-legacy.zip"/>
         <asset id="780627836" name="rom_g5-windows.zip" size="2088232626" download_count="16" content_type="application/zip" browser_download_url="https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-windows.zip"/>
         <asset id="746404365" name="rom_g5.zip" size="2048654340" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5.zip"/>
         <asset id="746405052" name="SHA256SUMS.MX4_EN-V1.11-20260727" size="78" download_count="2" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/SHA256SUMS.MX4_EN-V1.11-20260727"/>
-        <asset id="958240956" name="stats.txt" size="3335" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/stats.txt"/>
+        <asset id="961374915" name="stats.txt" size="3335" download_count="0" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/stats.txt"/>
       </assets>
     </release>
   </repository>
@@ -17357,7 +17357,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=Q5&gt;
       </assets>
     </release>
   </repository>
-  <repository name="ryan-specter/Y2-Rockbox" downloads="19" release_count="1" stars="0" icon="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark="">
+  <repository name="ryan-specter/Y2-Rockbox" downloads="24" release_count="1" stars="0" icon="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark="">
     <release id="495582189" tag_name="4.0" name="Rockbox 4.0 Stable" published_at="2026-12-24T03:41:02Z" prerelease="false" html_url="https://github.com/ryan-specter/Y2-Rockbox/releases/tag/4.0" icon_url="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark_url="">
       <body>Preview development build. Not a finished release.
 
@@ -17487,7 +17487,7 @@ Classic were available.
 SHA-256: 2f2e57e656c9c0c5a454f327af87a9edc20b7a1fd5720db5b8d244014198bc0b. The same value is in SHA256SUMS.
 </body>
       <assets>
-        <asset id="959966673" name="rom_y2.zip" size="267112396" download_count="17" content_type="application/zip" browser_download_url="https://github.com/ryan-specter/Y2-Rockbox/releases/download/4.0/rom_y2.zip"/>
+        <asset id="959966673" name="rom_y2.zip" size="267112396" download_count="22" content_type="application/zip" browser_download_url="https://github.com/ryan-specter/Y2-Rockbox/releases/download/4.0/rom_y2.zip"/>
         <asset id="959966674" name="SHA256SUMS" size="77" download_count="2" content_type="application/octet-stream" browser_download_url="https://github.com/ryan-specter/Y2-Rockbox/releases/download/4.0/SHA256SUMS"/>
       </assets>
     </release>
@@ -50772,7 +50772,7 @@ Sonora Pocket is free software under AGPL-3.0-only. It is not affiliated with So
       </assets>
     </release>
   </repository>
-  <repository name="y1-community/updater-ce-neo" downloads="4293" release_count="6" stars="2" icon="" icon_dark="">
+  <repository name="y1-community/updater-ce-neo" downloads="4296" release_count="6" stars="2" icon="" icon_dark="">
     <release id="452611826" tag_name="2.5.6.5" name="Updater CE 2.5.6.5" published_at="2026-11-20T11:36:59Z" prerelease="false" html_url="https://github.com/y1-community/updater-ce-neo/releases/tag/2.5.6.5" icon_url="" icon_dark_url="">
       <body>In this release changes include:
 
@@ -50791,7 +50791,7 @@ Support for the full Innioasis and Timmkoo product line in Updater CE and Firmwa
       <assets>
         <asset id="780433246" name="installer.exe" size="98323238" download_count="448" content_type="application/x-msdownload" browser_download_url="https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/installer.exe"/>
         <asset id="780433487" name="Innioasis.Updater.for.Mac.dmg" size="109258325" download_count="93" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/Innioasis.Updater.for.Mac.dmg"/>
-        <asset id="780438148" name="UpdaterCE-Windows-Portable.zip" size="189956744" download_count="568" content_type="application/x-zip-compressed" browser_download_url="https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Windows-Portable.zip"/>
+        <asset id="780438148" name="UpdaterCE-Windows-Portable.zip" size="189956744" download_count="569" content_type="application/x-zip-compressed" browser_download_url="https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Windows-Portable.zip"/>
         <asset id="788015312" name="UpdaterCE.appimage" size="247806456" download_count="40" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE.appimage"/>
         <asset id="788015313" name="UpdaterCE.appimage.sha256" size="85" download_count="11" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE.appimage.sha256"/>
         <asset id="788015315" name="run_linux.sh" size="53935" download_count="1" content_type="application/x-sh" browser_download_url="https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/run_linux.sh"/>
@@ -50800,11 +50800,11 @@ Support for the full Innioasis and Timmkoo product line in Updater CE and Firmwa
         <asset id="788015359" name="UpdaterCE-arm64.appimage.sha256" size="91" download_count="0" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-arm64.appimage.sha256"/>
         <asset id="788015374" name="UpdaterCE-Linux-Portable.tar.gz" size="302453464" download_count="8" content_type="application/x-gtar" browser_download_url="https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Linux-Portable.tar.gz"/>
         <asset id="788015378" name="UpdaterCE-Linux-Portable.tar.gz.sha256" size="98" download_count="1" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Linux-Portable.tar.gz.sha256"/>
-        <asset id="788015413" name="UpdaterCE-Linux-Portable.zip" size="304397377" download_count="521" content_type="application/zip" browser_download_url="https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Linux-Portable.zip"/>
+        <asset id="788015413" name="UpdaterCE-Linux-Portable.zip" size="304397377" download_count="522" content_type="application/zip" browser_download_url="https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Linux-Portable.zip"/>
         <asset id="788015432" name="UpdaterCE-Linux-Portable.zip.sha256" size="95" download_count="0" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Linux-Portable.zip.sha256"/>
         <asset id="788015503" name="UpdaterCE-Linux-Portable-arm64.tar.gz" size="126476439" download_count="1" content_type="application/x-gtar" browser_download_url="https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Linux-Portable-arm64.tar.gz"/>
         <asset id="788018332" name="UpdaterCE-Linux-Portable-arm64.tar.gz.sha256" size="104" download_count="0" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Linux-Portable-arm64.tar.gz.sha256"/>
-        <asset id="788018402" name="UpdaterCE-Linux-Portable-arm64.zip" size="128413832" download_count="519" content_type="application/zip" browser_download_url="https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Linux-Portable-arm64.zip"/>
+        <asset id="788018402" name="UpdaterCE-Linux-Portable-arm64.zip" size="128413832" download_count="520" content_type="application/zip" browser_download_url="https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Linux-Portable-arm64.zip"/>
         <asset id="788020877" name="UpdaterCE-Linux-Portable-arm64.zip.sha256" size="101" download_count="0" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Linux-Portable-arm64.zip.sha256"/>
         <asset id="788020934" name="UpdaterCE-Lite.tar.gz" size="228617765" download_count="11" content_type="application/x-gtar" browser_download_url="https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Lite.tar.gz"/>
         <asset id="788021188" name="UpdaterCE-Lite.tar.gz.sha256" size="88" download_count="6" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/UpdaterCE-Lite.tar.gz.sha256"/>
@@ -50894,7 +50894,7 @@ Support for the full Innioasis and Timmkoo product line in Updater CE and Firmwa
       </assets>
     </release>
   </repository>
-  <repository name="y1-community/Innioasis-Updater" downloads="82457" release_count="75" stars="56" icon="" icon_dark="">
+  <repository name="y1-community/Innioasis-Updater" downloads="82475" release_count="75" stars="56" icon="" icon_dark="">
     <release id="436409733" tag_name="2.5.6.5" name="Innioasis Updater, 2.5.6.5 for Windows, Mac and Linux" published_at="2026-11-06T11:18:33Z" prerelease="false" html_url="https://github.com/y1-community/Innioasis-Updater/releases/tag/2.5.6.5" icon_url="" icon_dark_url="">
       <body>In this release changes include:
 
@@ -50911,8 +50911,8 @@ Support for the full Innioasis and Timmkoo product line in Updater CE and Firmwa
 
 *Where two firmwares are compatible with eachother, for example if coming from the original software to a newer version of the original software, or a mod of it like Better-Y or Koensayr</body>
       <assets>
-        <asset id="780387263" name="Innioasis.Updater.for.Mac.dmg" size="109258325" download_count="2816" content_type="application/x-diskcopy" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/Innioasis.Updater.for.Mac.dmg"/>
-        <asset id="780426157" name="installer.exe" size="98323238" download_count="6994" content_type="application/x-msdownload" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/installer.exe"/>
+        <asset id="780387263" name="Innioasis.Updater.for.Mac.dmg" size="109258325" download_count="2820" content_type="application/x-diskcopy" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/Innioasis.Updater.for.Mac.dmg"/>
+        <asset id="780426157" name="installer.exe" size="98323238" download_count="7004" content_type="application/x-msdownload" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/installer.exe"/>
         <asset id="788023953" name="run_linux.sh" size="53935" download_count="38" content_type="application/x-sh" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/run_linux.sh"/>
         <asset id="788023952" name="run_linux.sh.sha256" size="79" download_count="4" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/run_linux.sh.sha256"/>
         <asset id="788023949" name="UpdaterCE-arm64.appimage" size="114379272" download_count="47" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE-arm64.appimage"/>
@@ -50927,7 +50927,7 @@ Support for the full Innioasis and Timmkoo product line in Updater CE and Firmwa
         <asset id="788024101" name="UpdaterCE-Linux-Portable.zip.sha256" size="95" download_count="1" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE-Linux-Portable.zip.sha256"/>
         <asset id="788030637" name="UpdaterCE-Lite.tar.gz" size="228617765" download_count="9" content_type="application/x-gtar" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE-Lite.tar.gz"/>
         <asset id="788030828" name="UpdaterCE-Lite.tar.gz.sha256" size="88" download_count="9" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE-Lite.tar.gz.sha256"/>
-        <asset id="780449836" name="UpdaterCE-Windows-Portable.zip" size="189956744" download_count="59" content_type="application/x-zip-compressed" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE-Windows-Portable.zip"/>
+        <asset id="780449836" name="UpdaterCE-Windows-Portable.zip" size="189956744" download_count="60" content_type="application/x-zip-compressed" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE-Windows-Portable.zip"/>
         <asset id="788023950" name="UpdaterCE.appimage" size="247806456" download_count="1322" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE.appimage"/>
         <asset id="788023956" name="UpdaterCE.appimage.sha256" size="85" download_count="51" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE.appimage.sha256"/>
       </assets>
@@ -51153,9 +51153,9 @@ curl -fsSL https://innioasis.app/run_linux.sh | bash
     <release id="359990167" tag_name="flash_tool" name="flash_tool" published_at="2026-07-26T11:06:20Z" prerelease="false" html_url="https://github.com/y1-community/Innioasis-Updater/releases/tag/flash_tool" icon_url="" icon_dark_url="">
       <body></body>
       <assets>
-        <asset id="735816514" name="1.Install.Driver.First.and.Reboot.PC.exe" size="9534578" download_count="855" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe"/>
-        <asset id="681078297" name="flash_tool_linux.zip" size="73234593" download_count="1089" content_type="application/zip" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/flash_tool_linux.zip"/>
-        <asset id="721659465" name="flash_tool_windows.zip" size="65386356" download_count="859" content_type="application/x-zip-compressed" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/flash_tool_windows.zip"/>
+        <asset id="735816514" name="1.Install.Driver.First.and.Reboot.PC.exe" size="9534578" download_count="856" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe"/>
+        <asset id="681078297" name="flash_tool_linux.zip" size="73234593" download_count="1090" content_type="application/zip" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/flash_tool_linux.zip"/>
+        <asset id="721659465" name="flash_tool_windows.zip" size="65386356" download_count="860" content_type="application/x-zip-compressed" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/flash_tool_windows.zip"/>
       </assets>
     </release>
     <release id="354869184" tag_name="1.9.10" name="Innioasis Updater 1.9.10 for Windows, Linux and Mac" published_at="2026-07-16T04:54:16Z" prerelease="false" html_url="https://github.com/y1-community/Innioasis-Updater/releases/tag/1.9.10" icon_url="" icon_dark_url="">
