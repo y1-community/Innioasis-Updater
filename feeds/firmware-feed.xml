@@ -4,7 +4,7 @@
   <title>Innioasis and Timmkoo firmware releases</title>
   <link rel="alternate" type="text/html" href="https://innioasis.app/firmware-list.html"/>
   <link rel="self" type="application/atom+xml" href="https://innioasis.app/feeds/firmware-feed.xml"/>
-  <updated>2026-12-28T11:57:13Z</updated>
+  <updated>2026-12-28T12:25:55Z</updated>
   <inni:schema_version>2</inni:schema_version>
   <inni:manifest_url>https://innioasis.app/slidia_manifest.xml</inni:manifest_url>
   <inni:firmware_list_url>https://innioasis.app/firmware-list.html</inni:firmware_list_url>
@@ -2095,7 +2095,7 @@
         </inni:mirror_asset>
       </inni:release>
     </inni:mirror>
-    <inni:mirror repo="y1-community/g5-stock-rom-mirror" source_repo="y1-community/g5-stock-rom" updated_at="2026-12-28T03:14:44Z">
+    <inni:mirror repo="y1-community/g5-stock-rom-mirror" source_repo="y1-community/g5-stock-rom" updated_at="2026-12-28T12:08:33Z">
       <inni:release tag="MX4_EN-V1.11-20260727" original_tag="MX4_EN-V1.11-20260727" mirror_tag="MX4_EN-V1.11-20260727" release_name="Portable Flashing Package: MX4_EN-V1.11-20260727" published_at="2026-11-05T04:21:06Z">
         <inni:mirror_asset name="rom_g5.zip" tag="MX4_EN-V1.11-20260727" original_url="" original_size="2048654340" mirror_original_url="https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5.zip">
           <inni:package platform="windows-legacy" name="rom_g5-windows-legacy.zip" url="https://github.com/y1-community/g5-stock-rom-mirror/releases/download/MX4_EN-V1.11-20260727/rom_g5-windows-legacy.zip" size="2123522079" downloads="5"/>
@@ -9008,7 +9008,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
     <inni:repo>y1-community/y1-stock-rom</inni:repo>
     <inni:tag_name>3.1.2</inni:tag_name>
     <inni:name>Original System Software 3.1.2 for Innioasis Y1</inni:name>
-    <inni:downloads>14421</inni:downloads>
+    <inni:downloads>14422</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/rom.zip" title="rom.zip" length="250125316" type="application/zip"/>
@@ -9549,7 +9549,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=G1&gt;</content>
     <inni:repo>y1-community/g3-stock-rom</inni:repo>
     <inni:tag_name>MX3-G3-EN-WM-V6.01-20260805</inni:tag_name>
     <inni:name>MX3-G3-EN-WM-V6.01-20260805</inni:name>
-    <inni:downloads>381</inni:downloads>
+    <inni:downloads>382</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/g3-stock-rom/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3.zip" title="rom_g3.zip" length="1646117102" type="application/octet-stream"/>
@@ -10175,7 +10175,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=Q5&gt;</content>
     <inni:repo>schulzcode/y2linux</inni:repo>
     <inni:tag_name>baseline-326</inni:tag_name>
     <inni:name>Y2Linux 1.0 Beta 9.3.73</inni:name>
-    <inni:downloads>198</inni:downloads>
+    <inni:downloads>200</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://innioasis.app/assets/reborn_icon.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/bootimg.img.gz" title="bootimg.img.gz" length="7612103" type="application/gzip"/>
@@ -13107,7 +13107,7 @@ Includes these languages:
     <inni:repo>spycemagic/y2-rockbox</inni:repo>
     <inni:tag_name>v0.2.5-beta</inni:tag_name>
     <inni:name>V2.5</inni:name>
-    <inni:downloads>3887</inni:downloads>
+    <inni:downloads>3888</inni:downloads>
     <inni:prerelease>true</inni:prerelease>
     <inni:icon_url>https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/INSTALL-GUIDE.md" title="INSTALL-GUIDE.md" length="4237" type="application/octet-stream"/>
@@ -13332,7 +13332,7 @@ The release includes the complete corresponding source, GPL license, and project
     <inni:repo>thesolarproject/solar</inni:repo>
     <inni:tag_name>20261201-0314</inni:tag_name>
     <inni:name>20261201-0314</inni:name>
-    <inni:downloads>608</inni:downloads>
+    <inni:downloads>609</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/solar/releases/download/20261201-0314/app-release.apk" title="app-release.apk" length="41582150" type="application/vnd.android.package-archive"/>
@@ -18198,7 +18198,7 @@ Automated build with full support for **Innioasis Y1** (Type A &amp; Type B) and
     <inni:repo>ClassyPlayer/Classy</inni:repo>
     <inni:tag_name>20261215-beta.2</inni:tag_name>
     <inni:name>Classy 20261215 (beta 2)</inni:name>
-    <inni:downloads>221</inni:downloads>
+    <inni:downloads>222</inni:downloads>
     <inni:prerelease>true</inni:prerelease>
     <inni:icon_url>https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261215-beta.2/Classy-20261215-beta.2-y1.apk" title="Classy-20261215-beta.2-y1.apk" length="33812801" type="application/vnd.android.package-archive"/>
@@ -19240,7 +19240,7 @@ Full changelog: https://github.com/ClassyPlayer/Classy/compare/20261111...202611
     <inni:repo>ClassyPlayer/Classy</inni:repo>
     <inni:tag_name>20261111</inni:tag_name>
     <inni:name>Classy 20261111</inni:name>
-    <inni:downloads>131</inni:downloads>
+    <inni:downloads>132</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261111/Classy-20261111.apk" title="Classy-20261111.apk" length="24677789" type="application/vnd.android.package-archive"/>
@@ -23083,7 +23083,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
     <inni:repo>nugget-audio/nugget-y1</inni:repo>
     <inni:tag_name>2.2.2</inni:tag_name>
     <inni:name>2.2.2</inni:name>
-    <inni:downloads>1967</inni:downloads>
+    <inni:downloads>1968</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/allsdcard.zip" title="allsdcard.zip" length="231175732" type="application/x-zip-compressed"/>
@@ -28982,7 +28982,7 @@ This wipes the player. Back up music and recordings first.
 
 Full archive: &lt;https://innioasis.app/firmware.html?model=G5&gt;
 
-&lt;!-- portable-mirror:{&quot;assets&quot;:[{&quot;model&quot;:&quot;G5&quot;,&quot;name&quot;:&quot;rom_g5-windows-legacy.zip&quot;,&quot;platform&quot;:&quot;windows-legacy&quot;,&quot;sha256&quot;:&quot;d29a21ca624055185942d0c3037e4bf5fe5cf003ced2d5a65502c9af0d49475d&quot;,&quot;size&quot;:2123522079,&quot;source_asset&quot;:&quot;rom_g5.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;G5&quot;,&quot;name&quot;:&quot;rom_g5-linux-legacy.zip&quot;,&quot;platform&quot;:&quot;linux-legacy&quot;,&quot;sha256&quot;:&quot;7662ebfd4db556d780f0306f06421bd4b9d4c1e8ca87d0212e43f3657fe3eae9&quot;,&quot;size&quot;:2121936364,&quot;source_asset&quot;:&quot;rom_g5.zip&quot;,&quot;type&quot;:&quot;Stock&quot;}],&quot;built_at&quot;:&quot;2026-12-28T03:13:02Z&quot;,&quot;button_assets&quot;:[{&quot;name&quot;:&quot;release-button-updater.svg&quot;,&quot;size&quot;:1540},{&quot;name&quot;:&quot;release-button-windows-legacy.svg&quot;,&quot;size&quot;:1536},{&quot;name&quot;:&quot;release-button-linux-legacy.svg&quot;,&quot;size&quot;:1538}],&quot;failures&quot;:[&quot;rom_g5-windows.zip is 2238429281 bytes, over the 2147483648 byte GitHub asset limit&quot;,&quot;rom_g5-linux.zip is 2350366519 bytes, over the 2147483648 byte GitHub asset limit&quot;,&quot;rom_g5-linux-arm64.zip is 2175269577 bytes, over the 2147483648 byte GitHub asset limit&quot;,&quot;rom_g5-macos.zip is 2157939026 bytes, over the 2147483648 byte GitHub asset limit&quot;],&quot;fingerprint&quot;:&quot;7e6562938340e55e933009f473f6c0f780271ce14231c6e2da92eaf2d2fb3e74&quot;,&quot;original_asset_sizes&quot;:{&quot;SHA256SUMS.MX4_EN-V1.11-20260727&quot;:78,&quot;rom_g5.zip&quot;:2048654340},&quot;original_assets&quot;:[&quot;rom_g5.zip&quot;,&quot;SHA256SUMS.MX4_EN-V1.11-20260727&quot;],&quot;platforms&quot;:{&quot;linux&quot;:&quot;652374f52d39633e1ee65a857c259399a23c1c8b72a6c0ae1abd8c6a5d1f580e&quot;,&quot;linux-arm64&quot;:&quot;afdfb2a33b75b7e8986a685d20da5cc995584a9241df796f8a855edba2a5c99a&quot;,&quot;linux-legacy&quot;:&quot;ab4aba51d03d9037dcf8957f7ddb93969fb2372d7ac7da359d788d7a10946e03&quot;,&quot;macos&quot;:&quot;3722d1a73d601c9e5c8a7261153546ad8235d15e82d31117c41b8149d61e91e9&quot;,&quot;windows&quot;:&quot;736db53f566f286e4843feaaa7a9a35e8b3ee72eaaff0ac6e8f75750c36a6342&quot;,&quot;windows-legacy&quot;:&quot;5e74870d6ce4708e17bfb09241573b7e34d076c0b4c172946d90da69186fe0dd&quot;},&quot;skipped&quot;:[],&quot;source_fingerprint&quot;:&quot;a76e4ac59ce08f4940af21440c08140a5853ade478cf23734f744c6cc1be05e3&quot;,&quot;stats&quot;:{&quot;baseline&quot;:{&quot;SHA256SUMS.MX4_EN-V1.11-20260727&quot;:3,&quot;rom_g5-linux-legacy.zip&quot;:4,&quot;rom_g5-linux.zip&quot;:4,&quot;rom_g5-macos.zip&quot;:4,&quot;rom_g5-windows-legacy.zip&quot;:5,&quot;rom_g5-windows.zip&quot;:2,&quot;rom_g5.zip&quot;:3},&quot;generated_at&quot;:&quot;2026-12-28T03:13:02Z&quot;,&quot;retired&quot;:{}},&quot;updater&quot;:{&quot;linux&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable.zip&quot;,&quot;size&quot;:304397377,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-arm64&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable-arm64.zip&quot;,&quot;size&quot;:128413832,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-legacy&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;flash_tool_linux.zip&quot;,&quot;size&quot;:73234593,&quot;tag&quot;:&quot;flash_tool&quot;},&quot;macos&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;Innioasis.Updater.for.Mac.dmg&quot;,&quot;size&quot;:109258325,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Windows-Portable.zip&quot;,&quot;size&quot;:189956744,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows-legacy&quot;:{&quot;driver&quot;:{&quot;digest&quot;:&quot;sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98&quot;,&quot;id&quot;:735816514,&quot;name&quot;:&quot;1.Install.Driver.First.and.Reboot.PC.exe&quot;,&quot;repo&quot;:&quot;y1-community/innioasis-updater&quot;,&quot;size&quot;:9534578,&quot;tag&quot;:&quot;flash_tool&quot;,&quot;updated_at&quot;:&quot;2026-11-11T14:32:21Z&quot;,&quot;url&quot;:&quot;https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe&quot;},&quot;name&quot;:&quot;flash_tool_windows.zip&quot;,&quot;size&quot;:65386356,&quot;tag&quot;:&quot;flash_tool&quot;}},&quot;v&quot;:17} --&gt;
+&lt;!-- portable-mirror:{&quot;assets&quot;:[{&quot;model&quot;:&quot;G5&quot;,&quot;name&quot;:&quot;rom_g5-windows-legacy.zip&quot;,&quot;platform&quot;:&quot;windows-legacy&quot;,&quot;sha256&quot;:&quot;52143e055d73eebe7b8f1f474ac0930ac3a35a15ef9f280aaa1666577598277e&quot;,&quot;size&quot;:2123522079,&quot;source_asset&quot;:&quot;rom_g5.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;G5&quot;,&quot;name&quot;:&quot;rom_g5-linux-legacy.zip&quot;,&quot;platform&quot;:&quot;linux-legacy&quot;,&quot;sha256&quot;:&quot;bff2367b5852a1d5a6974558903e70f4dec8397b55635543b0c01d81e17ad0ba&quot;,&quot;size&quot;:2121936364,&quot;source_asset&quot;:&quot;rom_g5.zip&quot;,&quot;type&quot;:&quot;Stock&quot;}],&quot;built_at&quot;:&quot;2026-12-28T12:06:30Z&quot;,&quot;button_assets&quot;:[{&quot;name&quot;:&quot;release-button-updater.svg&quot;,&quot;size&quot;:1540},{&quot;name&quot;:&quot;release-button-windows-legacy.svg&quot;,&quot;size&quot;:1536},{&quot;name&quot;:&quot;release-button-linux-legacy.svg&quot;,&quot;size&quot;:1538}],&quot;failures&quot;:[&quot;rom_g5-windows.zip is 2238429281 bytes, over the 2147483648 byte GitHub asset limit&quot;,&quot;rom_g5-linux.zip is 2350366519 bytes, over the 2147483648 byte GitHub asset limit&quot;,&quot;rom_g5-linux-arm64.zip is 2175269577 bytes, over the 2147483648 byte GitHub asset limit&quot;,&quot;rom_g5-macos.zip is 2157939026 bytes, over the 2147483648 byte GitHub asset limit&quot;],&quot;fingerprint&quot;:&quot;7e6562938340e55e933009f473f6c0f780271ce14231c6e2da92eaf2d2fb3e74&quot;,&quot;original_asset_sizes&quot;:{&quot;SHA256SUMS.MX4_EN-V1.11-20260727&quot;:78,&quot;rom_g5.zip&quot;:2048654340},&quot;original_assets&quot;:[&quot;rom_g5.zip&quot;,&quot;SHA256SUMS.MX4_EN-V1.11-20260727&quot;],&quot;platforms&quot;:{&quot;linux&quot;:&quot;652374f52d39633e1ee65a857c259399a23c1c8b72a6c0ae1abd8c6a5d1f580e&quot;,&quot;linux-arm64&quot;:&quot;afdfb2a33b75b7e8986a685d20da5cc995584a9241df796f8a855edba2a5c99a&quot;,&quot;linux-legacy&quot;:&quot;ab4aba51d03d9037dcf8957f7ddb93969fb2372d7ac7da359d788d7a10946e03&quot;,&quot;macos&quot;:&quot;3722d1a73d601c9e5c8a7261153546ad8235d15e82d31117c41b8149d61e91e9&quot;,&quot;windows&quot;:&quot;736db53f566f286e4843feaaa7a9a35e8b3ee72eaaff0ac6e8f75750c36a6342&quot;,&quot;windows-legacy&quot;:&quot;5e74870d6ce4708e17bfb09241573b7e34d076c0b4c172946d90da69186fe0dd&quot;},&quot;skipped&quot;:[],&quot;source_fingerprint&quot;:&quot;a76e4ac59ce08f4940af21440c08140a5853ade478cf23734f744c6cc1be05e3&quot;,&quot;stats&quot;:{&quot;baseline&quot;:{&quot;SHA256SUMS.MX4_EN-V1.11-20260727&quot;:3,&quot;rom_g5-linux-legacy.zip&quot;:4,&quot;rom_g5-linux.zip&quot;:4,&quot;rom_g5-macos.zip&quot;:4,&quot;rom_g5-windows-legacy.zip&quot;:5,&quot;rom_g5-windows.zip&quot;:2,&quot;rom_g5.zip&quot;:3},&quot;generated_at&quot;:&quot;2026-12-28T12:06:30Z&quot;,&quot;retired&quot;:{}},&quot;updater&quot;:{&quot;linux&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable.zip&quot;,&quot;size&quot;:304397377,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-arm64&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable-arm64.zip&quot;,&quot;size&quot;:128413832,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-legacy&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;flash_tool_linux.zip&quot;,&quot;size&quot;:73234593,&quot;tag&quot;:&quot;flash_tool&quot;},&quot;macos&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;Innioasis.Updater.for.Mac.dmg&quot;,&quot;size&quot;:109258325,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Windows-Portable.zip&quot;,&quot;size&quot;:189956744,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows-legacy&quot;:{&quot;driver&quot;:{&quot;digest&quot;:&quot;sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98&quot;,&quot;id&quot;:735816514,&quot;name&quot;:&quot;1.Install.Driver.First.and.Reboot.PC.exe&quot;,&quot;repo&quot;:&quot;y1-community/innioasis-updater&quot;,&quot;size&quot;:9534578,&quot;tag&quot;:&quot;flash_tool&quot;,&quot;updated_at&quot;:&quot;2026-11-11T14:32:21Z&quot;,&quot;url&quot;:&quot;https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe&quot;},&quot;name&quot;:&quot;flash_tool_windows.zip&quot;,&quot;size&quot;:65386356,&quot;tag&quot;:&quot;flash_tool&quot;}},&quot;v&quot;:17} --&gt;
 </content>
   </entry>
   <entry>
@@ -29594,7 +29594,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=Q5&gt;
     <inni:repo>ryan-specter/Y2-Rockbox</inni:repo>
     <inni:tag_name>4.0</inni:tag_name>
     <inni:name>Rockbox 4.0 Stable</inni:name>
-    <inni:downloads>3</inni:downloads>
+    <inni:downloads>5</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/ryan-specter/Y2-Rockbox/releases/download/4.0/rom_y2.zip" title="rom_y2.zip" length="267077209" type="application/zip"/>
@@ -30354,7 +30354,7 @@ The release includes the complete corresponding source, GPL license, and project
     <inni:repo>y1-community/repriseos-vpod</inni:repo>
     <inni:tag_name>0.5.5</inni:tag_name>
     <inni:name>RepriseOS 0.5.5 for Innioasis Y2</inni:name>
-    <inni:downloads>10</inni:downloads>
+    <inni:downloads>11</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/updater.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/rom_y2.zip" title="rom_y2.zip" length="267077367" type="application/zip"/>
@@ -65277,7 +65277,7 @@ Sonora Pocket is free software under AGPL-3.0-only. It is not affiliated with So
     <inni:repo>y1-community/updater-ce-neo</inni:repo>
     <inni:tag_name>2.5.6.5</inni:tag_name>
     <inni:name>Updater CE 2.5.6.5</inni:name>
-    <inni:downloads>1577</inni:downloads>
+    <inni:downloads>1579</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/installer.exe" title="installer.exe" length="98323238" type="application/x-msdownload"/>
     <link rel="enclosure" href="https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/Innioasis.Updater.for.Mac.dmg" title="Innioasis.Updater.for.Mac.dmg" length="109258325" type="application/octet-stream"/>
@@ -65451,7 +65451,7 @@ Support for the full Innioasis and Timmkoo product line in Updater CE and Firmwa
     <inni:repo>y1-community/Innioasis-Updater</inni:repo>
     <inni:tag_name>2.5.6.5</inni:tag_name>
     <inni:name>Innioasis Updater, 2.5.6.5 for Windows, Mac and Linux</inni:name>
-    <inni:downloads>65</inni:downloads>
+    <inni:downloads>66</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/Innioasis.Updater.for.Mac.dmg" title="Innioasis.Updater.for.Mac.dmg" length="109258325" type="application/x-diskcopy"/>
     <link rel="enclosure" href="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/installer.exe" title="installer.exe" length="98323238" type="application/x-msdownload"/>
@@ -65805,7 +65805,7 @@ curl -fsSL https://innioasis.app/run_linux.sh | bash
     <inni:repo>y1-community/Innioasis-Updater</inni:repo>
     <inni:tag_name>flash_tool</inni:tag_name>
     <inni:name>flash_tool</inni:name>
-    <inni:downloads>1929</inni:downloads>
+    <inni:downloads>1930</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe" title="1.Install.Driver.First.and.Reboot.PC.exe" length="9534578" type="application/octet-stream"/>
     <link rel="enclosure" href="https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/flash_tool_linux.zip" title="flash_tool_linux.zip" length="73234593" type="application/zip"/>
