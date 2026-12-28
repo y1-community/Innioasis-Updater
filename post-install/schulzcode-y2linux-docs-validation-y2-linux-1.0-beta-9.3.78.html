@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Y2Linux 1.0 Beta 9.3.78: get skins on the player - Innioasis Updater</title>
+  <meta name="description" content="Y2Linux 1.0 Beta 9.3.78: get skins on the player Release 1.0.0-beta.9.3.78 , Y2Reborn 1.0.0-beta.9.3.78 , kernel 6.18.56-y2linux-1.0.0-beta.9.3.78 , update sequence 24000">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.78.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Y2Linux 1.0 Beta 9.3.78: get skins on the player - Innioasis Updater">
+  <meta property="og:description" content="Y2Linux 1.0 Beta 9.3.78: get skins on the player Release 1.0.0-beta.9.3.78 , Y2Reborn 1.0.0-beta.9.3.78 , kernel 6.18.56-y2linux-1.0.0-beta.9.3.78 , update sequence 24000">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.78.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Y2Linux 1.0 Beta 9.3.78: get skins on the player - Innioasis Updater">
+  <meta name="twitter:description" content="Y2Linux 1.0 Beta 9.3.78: get skins on the player Release 1.0.0-beta.9.3.78 , Y2Reborn 1.0.0-beta.9.3.78 , kernel 6.18.56-y2linux-1.0.0-beta.9.3.78 , update sequence 24000">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.78.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-9.3.78.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Y2Linux 1.0 Beta 9.3.78: get skins on the player</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="y2linux-10-beta-9378-get-skins-on-the-player">Y2Linux 1.0 Beta 9.3.78: get skins on the player</h1>
+<p>Release <code>1.0.0-beta.9.3.78</code>, Y2Reborn <code>1.0.0-beta.9.3.78</code>, kernel <code>6.18.56-y2linux-1.0.0-beta.9.3.78</code>, update sequence 24000, root <code>2026.08-platform-v1.358</code>. GitHub release <code>baseline-335</code> (build 335). Previous release: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.77.md">Beta 9.3.77</a>.</p>
+<p>This report is written for people who use the player. A short technical appendix is at the end.</p>
+<h2 id="in-short">In short</h2>
+<ul><li><strong>Get Skins</strong> (Settings → Display &amp; Skin → Skin): browse skins with pictures, download them over Wi-Fi, update and<p>remove them. They go into the <code>Skins</code> folder, as before. The same skins are <a href="https://schulzcode.github.io/Y2Reborn/skins/" target="_blank" rel="noopener noreferrer">on the website</a>.</p></li><li>A skin holds only pictures, fonts and layout, never programs. The player refuses files that were tampered with.</li><li>A skin that keeps Reborn from starting twice in a row is set aside: Reborn starts in its own look, and the skin list says<p>which skin it was. Select it to try it again.</p></li><li>Three skins have new names: Winamp is now Green Display, Walkman is Tangerine, Zune is Lowercase. The skins that came<p>with Reborn are all still there.</p></li><li>On the &quot;Couldn&#x27;t Start&quot; screen, an SD card changed just as the screen appears is noticed now.</li></ul>
+<h2 id="how-it-was-tested">How it was tested</h2>
+<ul><li>The platform gate, the Reborn tests and the release image tests passed.</li><li>On the developer&#x27;s player, with test build 334 of the same store: a download with the screen off, an update of a skin on<p>the SD card, a connection lost during an update (the old version stayed), removing the skin in use, two forced crashes in a row, and a download from the real website over Wi-Fi.</p></li><li>With the release build itself (335), on the same player: installed over the air, healthy after the restart, and one skin<p>downloaded from the website, used and removed.</p></li><li>Not tried yet: a weak or dropping Wi-Fi on a real player, and a power-off right after the start.</li></ul>
+<h2 id="updating">Updating</h2>
+<p>Settings → System → Software Update → <strong>Update Now</strong>. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. <strong>Restore Previous System</strong> (Settings → System → About, tap Version seven times, then Diagnostics) goes back to the version you had.</p>
+<h2 id="known-issues">Known issues</h2>
+<ul><li>Everything listed for <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-9.3.77.md%23known-issues&amp;anchor=known-issues">Beta 9.3.77</a> still applies.</li></ul>
+<h2 id="technical-appendix">Technical appendix</h2>
+<ul><li>The store is a signed catalogue (Ed25519) and packages checked by size and SHA-256, served as plain files by the website:<p><code>crates/reborn-store</code>, <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSchulzCode%2FY2Reborn%2Fblob%2Fmain%2Fdocs%2FSKIN-STORE.md">SKIN-STORE.md</a>.</p></li><li>&quot;Couldn&#x27;t Start&quot; read the SD card&#x27;s presence after showing its screen, so a card changed in between was missed; found by a<p>test that failed once. It reads it first now.</p></li><li>Images built from Linux <code>f59b8f0b</code>, Reborn <code>dbfbc4b8</code>.</li></ul></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

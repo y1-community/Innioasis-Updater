@@ -39,7 +39,7 @@
         "name": "rom_y2-linux.zip",
         "browser_download_url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-linux.zip",
         "size": 645034396,
-        "download_count": 77,
+        "download_count": 78,
         "content_type": "application/zip",
         "created_at": "2026-11-27T16:19:57Z",
         "updated_at": "2026-11-27T16:20:47Z",
@@ -50,7 +50,7 @@
         "name": "rom_y2-macos.zip",
         "browser_download_url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-macos.zip",
         "size": 452606972,
-        "download_count": 58,
+        "download_count": 60,
         "content_type": "application/zip",
         "created_at": "2026-11-27T16:20:34Z",
         "updated_at": "2026-11-27T16:20:52Z",
@@ -72,7 +72,7 @@
         "name": "rom_y2-windows.zip",
         "browser_download_url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-windows.zip",
         "size": 533097158,
-        "download_count": 220,
+        "download_count": 232,
         "content_type": "application/zip",
         "created_at": "2026-11-27T16:19:57Z",
         "updated_at": "2026-11-27T16:20:42Z",
@@ -90,19 +90,19 @@
         "url": "https://api.github.com/repos/y1-community/y1-stock-rom-mirror/releases/assets/801180476"
       },
       {
-        "id": 956664748,
+        "id": 959955722,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/stats.txt",
         "size": 3899,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-28T06:26:52Z",
-        "updated_at": "2026-12-28T06:26:52Z",
-        "url": "https://api.github.com/repos/y1-community/y1-stock-rom-mirror/releases/assets/956664748"
+        "created_at": "2026-12-28T17:47:39Z",
+        "updated_at": "2026-12-28T17:47:39Z",
+        "url": "https://api.github.com/repos/y1-community/y1-stock-rom-mirror/releases/assets/959955722"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 385,
+    "downloads": 400,
     "download_breakdown": {
       "tag": "3.2.8-fm",
       "mirrors": "",
@@ -120,12 +120,12 @@
         {
           "name": "rom_y2-linux.zip",
           "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-linux.zip",
-          "downloads": 77
+          "downloads": 78
         },
         {
           "name": "rom_y2-macos.zip",
           "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-macos.zip",
-          "downloads": 58
+          "downloads": 60
         },
         {
           "name": "rom_y2-windows-legacy.zip",
@@ -135,7 +135,7 @@
         {
           "name": "rom_y2-windows.zip",
           "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-windows.zip",
-          "downloads": 220
+          "downloads": 232
         },
         {
           "name": "rom_y2.zip",
@@ -237,15 +237,15 @@
         "url": "https://api.github.com/repos/y1-community/y1-stock-rom-mirror/releases/assets/748901986"
       },
       {
-        "id": 956664574,
+        "id": 959955507,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.4-fm/stats.txt",
         "size": 4018,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-28T06:26:49Z",
-        "updated_at": "2026-12-28T06:26:49Z",
-        "url": "https://api.github.com/repos/y1-community/y1-stock-rom-mirror/releases/assets/956664574"
+        "created_at": "2026-12-28T17:47:36Z",
+        "updated_at": "2026-12-28T17:47:36Z",
+        "url": "https://api.github.com/repos/y1-community/y1-stock-rom-mirror/releases/assets/959955507"
       },
       {
         "id": 746136286,
@@ -395,15 +395,15 @@
         "url": "https://api.github.com/repos/y1-community/y1-stock-rom-mirror/releases/assets/733117227"
       },
       {
-        "id": 956664370,
+        "id": 959955244,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.1/stats.txt",
         "size": 4078,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-28T06:26:47Z",
-        "updated_at": "2026-12-28T06:26:47Z",
-        "url": "https://api.github.com/repos/y1-community/y1-stock-rom-mirror/releases/assets/956664370"
+        "created_at": "2026-12-28T17:47:33Z",
+        "updated_at": "2026-12-28T17:47:33Z",
+        "url": "https://api.github.com/repos/y1-community/y1-stock-rom-mirror/releases/assets/959955244"
       },
       {
         "id": 705968796,
@@ -535,7 +535,7 @@
         "name": "rom_y2-windows.zip",
         "browser_download_url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.0-fm/rom_y2-windows.zip",
         "size": 532778543,
-        "download_count": 55,
+        "download_count": 57,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:29:22Z",
         "updated_at": "2026-11-22T22:29:47Z",
@@ -553,15 +553,15 @@
         "url": "https://api.github.com/repos/y1-community/y1-stock-rom-mirror/releases/assets/733100021"
       },
       {
-        "id": 956664178,
+        "id": 959955037,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.0-fm/stats.txt",
         "size": 4206,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-28T06:26:44Z",
-        "updated_at": "2026-12-28T06:26:45Z",
-        "url": "https://api.github.com/repos/y1-community/y1-stock-rom-mirror/releases/assets/956664178"
+        "created_at": "2026-12-28T17:47:30Z",
+        "updated_at": "2026-12-28T17:47:30Z",
+        "url": "https://api.github.com/repos/y1-community/y1-stock-rom-mirror/releases/assets/959955037"
       },
       {
         "id": 706246494,
@@ -587,7 +587,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 123,
+    "downloads": 125,
     "download_breakdown": {
       "tag": "3.2.0-fm",
       "mirrors": "",
@@ -620,7 +620,7 @@
         {
           "name": "rom_y2-windows.zip",
           "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.0-fm/rom_y2-windows.zip",
-          "downloads": 55
+          "downloads": 57
         },
         {
           "name": "rom_y2.zip",
@@ -808,7 +808,7 @@
         "name": "rom-macos.zip",
         "browser_download_url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.2/rom-macos.zip",
         "size": 289543590,
-        "download_count": 49,
+        "download_count": 52,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:22:57Z",
         "updated_at": "2026-11-22T22:23:05Z",
@@ -819,7 +819,7 @@
         "name": "rom-windows-legacy.zip",
         "browser_download_url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.2/rom-windows-legacy.zip",
         "size": 253323111,
-        "download_count": 24,
+        "download_count": 26,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:22:47Z",
         "updated_at": "2026-11-22T22:22:56Z",
@@ -830,7 +830,7 @@
         "name": "rom-windows.zip",
         "browser_download_url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.2/rom-windows.zip",
         "size": 368230121,
-        "download_count": 150,
+        "download_count": 157,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:22:47Z",
         "updated_at": "2026-11-22T22:23:00Z",
@@ -848,15 +848,15 @@
         "url": "https://api.github.com/repos/y1-community/y1-stock-rom-mirror/releases/assets/733067856"
       },
       {
-        "id": 956659733,
+        "id": 959950731,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.2/stats.txt",
         "size": 4008,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-28T06:25:45Z",
-        "updated_at": "2026-12-28T06:25:45Z",
-        "url": "https://api.github.com/repos/y1-community/y1-stock-rom-mirror/releases/assets/956659733"
+        "created_at": "2026-12-28T17:46:38Z",
+        "updated_at": "2026-12-28T17:46:38Z",
+        "url": "https://api.github.com/repos/y1-community/y1-stock-rom-mirror/releases/assets/959950731"
       },
       {
         "id": 705987295,
@@ -871,7 +871,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 288,
+    "downloads": 300,
     "download_breakdown": {
       "tag": "3.1.2",
       "mirrors": "",
@@ -894,17 +894,17 @@
         {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.2/rom-macos.zip",
-          "downloads": 49
+          "downloads": 52
         },
         {
           "name": "rom-windows-legacy.zip",
           "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.2/rom-windows-legacy.zip",
-          "downloads": 24
+          "downloads": 26
         },
         {
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.2/rom-windows.zip",
-          "downloads": 150
+          "downloads": 157
         },
         {
           "name": "rom.zip",
@@ -966,7 +966,7 @@
         "name": "rom-macos.zip",
         "browser_download_url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.0.7/rom-macos.zip",
         "size": 289413534,
-        "download_count": 10,
+        "download_count": 11,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:18:45Z",
         "updated_at": "2026-11-22T22:18:55Z",
@@ -988,7 +988,7 @@
         "name": "rom-windows.zip",
         "browser_download_url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.0.7/rom-windows.zip",
         "size": 368100065,
-        "download_count": 9,
+        "download_count": 10,
         "content_type": "application/zip",
         "created_at": "2026-11-22T22:18:33Z",
         "updated_at": "2026-11-22T22:18:49Z",
@@ -1006,15 +1006,15 @@
         "url": "https://api.github.com/repos/y1-community/y1-stock-rom-mirror/releases/assets/733055812"
       },
       {
-        "id": 956659589,
+        "id": 959950441,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.0.7/stats.txt",
         "size": 3995,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-28T06:25:42Z",
-        "updated_at": "2026-12-28T06:25:42Z",
-        "url": "https://api.github.com/repos/y1-community/y1-stock-rom-mirror/releases/assets/956659589"
+        "created_at": "2026-12-28T17:46:35Z",
+        "updated_at": "2026-12-28T17:46:35Z",
+        "url": "https://api.github.com/repos/y1-community/y1-stock-rom-mirror/releases/assets/959950441"
       },
       {
         "id": 706229285,
@@ -1029,7 +1029,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 45,
+    "downloads": 47,
     "download_breakdown": {
       "tag": "3.0.7",
       "mirrors": "",
@@ -1052,7 +1052,7 @@
         {
           "name": "rom-macos.zip",
           "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.0.7/rom-macos.zip",
-          "downloads": 10
+          "downloads": 11
         },
         {
           "name": "rom-windows-legacy.zip",
@@ -1062,7 +1062,7 @@
         {
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.0.7/rom-windows.zip",
-          "downloads": 9
+          "downloads": 10
         },
         {
           "name": "rom.zip",
@@ -1164,15 +1164,15 @@
         "url": "https://api.github.com/repos/y1-community/y1-stock-rom-mirror/releases/assets/733045698"
       },
       {
-        "id": 956659442,
+        "id": 959950135,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.0.2/stats.txt",
         "size": 3994,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-28T06:25:40Z",
-        "updated_at": "2026-12-28T06:25:40Z",
-        "url": "https://api.github.com/repos/y1-community/y1-stock-rom-mirror/releases/assets/956659442"
+        "created_at": "2026-12-28T17:46:32Z",
+        "updated_at": "2026-12-28T17:46:32Z",
+        "url": "https://api.github.com/repos/y1-community/y1-stock-rom-mirror/releases/assets/959950135"
       },
       {
         "id": 706224595,
@@ -1322,15 +1322,15 @@
         "url": "https://api.github.com/repos/y1-community/y1-stock-rom-mirror/releases/assets/733034161"
       },
       {
-        "id": 956659241,
+        "id": 959949852,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/2.8.2/stats.txt",
         "size": 3988,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-28T06:25:37Z",
-        "updated_at": "2026-12-28T06:25:38Z",
-        "url": "https://api.github.com/repos/y1-community/y1-stock-rom-mirror/releases/assets/956659241"
+        "created_at": "2026-12-28T17:46:29Z",
+        "updated_at": "2026-12-28T17:46:29Z",
+        "url": "https://api.github.com/repos/y1-community/y1-stock-rom-mirror/releases/assets/959949852"
       },
       {
         "id": 706217904,
@@ -1480,15 +1480,15 @@
         "url": "https://api.github.com/repos/y1-community/y1-stock-rom-mirror/releases/assets/733023028"
       },
       {
-        "id": 956659083,
+        "id": 959949451,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/type-b-1.7.6/stats.txt",
         "size": 4053,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-28T06:25:35Z",
-        "updated_at": "2026-12-28T06:25:35Z",
-        "url": "https://api.github.com/repos/y1-community/y1-stock-rom-mirror/releases/assets/956659083"
+        "created_at": "2026-12-28T17:46:26Z",
+        "updated_at": "2026-12-28T17:46:26Z",
+        "url": "https://api.github.com/repos/y1-community/y1-stock-rom-mirror/releases/assets/959949451"
       },
       {
         "id": 706212939,
@@ -1649,15 +1649,15 @@
         "url": "https://api.github.com/repos/y1-community/y1-stock-rom-mirror/releases/assets/733012535"
       },
       {
-        "id": 956658910,
+        "id": 959949156,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/ADB-2.1.9/stats.txt",
         "size": 4176,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-28T06:25:32Z",
-        "updated_at": "2026-12-28T06:25:32Z",
-        "url": "https://api.github.com/repos/y1-community/y1-stock-rom-mirror/releases/assets/956658910"
+        "created_at": "2026-12-28T17:46:23Z",
+        "updated_at": "2026-12-28T17:46:23Z",
+        "url": "https://api.github.com/repos/y1-community/y1-stock-rom-mirror/releases/assets/959949156"
       },
       {
         "id": 706208356,

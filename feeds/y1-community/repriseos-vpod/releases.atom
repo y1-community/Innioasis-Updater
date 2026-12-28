@@ -13,16 +13,16 @@
     <link rel="alternate" type="text/html" href="https://github.com/y1-community/repriseos-vpod/releases/tag/0.5.5"/>
     <innioasis:tag_name>0.5.5</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>10</innioasis:downloads>
+    <innioasis:downloads>16</innioasis:downloads>
     <innioasis:icon_url>https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/updater.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/rom_y2.zip" title="rom_y2.zip" length="267077367" type="application/zip" innioasis:download_count="2" innioasis:asset_id="957833319"/>
-    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/SHA256SUMS" title="SHA256SUMS" length="77" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="957833328"/>
+    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/rom_y2.zip" title="rom_y2.zip" length="267112190" type="application/zip" innioasis:download_count="7" innioasis:asset_id="959961630"/>
+    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/SHA256SUMS" title="SHA256SUMS" length="77" type="application/octet-stream" innioasis:download_count="3" innioasis:asset_id="959961618"/>
     <content type="text">Preview development build. Not a finished release.
 
 **You are testing a brand new emulator.** vPod is a new iPod classic emulator. Iridium is the Linux distribution that runs it on the Innioasis Y2. The software is still in development and can have bugs. Install this build as a tester, and keep a backup of your music and microSD card.
 
 **Report an issue or get help:**
-- GitHub: open a new issue at https://github.com/ryan-specter/y2linux-vpod/issues/new. Include the firmware name, the build (r14), what you did and what happened.
+- GitHub: open a new issue at https://github.com/ryan-specter/y2linux-vpod/issues/new. Include the firmware name, the build (r16), what you did and what happened.
 - Discord: join https://discord.gg/zHrT2zrcek and send a message.
 
 RepriseOS 0.5.5 on the Innioasis Y2 with Iridium and vPod. One firmware in this repository.
@@ -35,7 +35,7 @@ Install:
 
 - Back up your card and music first. Flashing erases the player. A new microSD card is set up as FAT32.
 
-What changed in this build (r15, 28 December 2026):
+What changed in this build (r16, 28 December 2026):
 
 - Playback speed and freezes: music and game audio no longer stutter and the
   interface no longer freezes at the same regular pace. The r14 shadow-frame
@@ -58,27 +58,91 @@ What changed in this build (r15, 28 December 2026):
   Guests read the corrected host clock, so a manual set is kept briefly and
   then corrected back to network time.
 
+- Audio output: unplugging headphones returns sound to the speaker, and
+  connecting or disconnecting a Bluetooth audio device switches the route to
+  it or back. A refused output pin now retries the saved route or restores the
+  headphone pin instead of leaving both switches off; the BlueZ query no
+  longer drops a just-connected device. Host and Colima tests pass; not tested
+  with a physical unplug or a paired Bluetooth headset on the Y2 in this
+  build.
+
+- Battery status: the battery reaches the charger&#x27;s finish mark and full
+  latch, Iridium, the guest frame and the OK to Disconnect page now show
+  Charged at 100 %. Host and Colima tests pass; not verified live on the Y2
+  in this build.
+
+- USB sync speed and eject: default guest USB measures about 7.65 MB/s write
+  (was 1.54 MB/s), 7.57 MB/s sustained write and 5.90 MB/s cold read (was
+  4.23 MB/s) on a Y2 with a Mac, about +1.2 to +2.0 degrees C warmer.
+  Alternative mode measured 28.84 MB/s over 32 MiB. A host eject (macOS
+  LoEj=0, Linux LoEj=1, Windows Start=0) is handled by podium-msc and leaves
+  the player in disk mode until the cable is unplugged, so the guest is not
+  cold-booted while the computer is still attached. Verified on a Y2 with a
+  Mac and in Colima tests; no real Windows host was available. The final
+  podium-msc also expands the short iPod Classic Checkpoint to the full 2.0.5
+  record (VolumeFormat HFS+ or FAT32) so macOS can offer the Classic for sync
+  in Alternative mode; that part is unit-tested only.
+
+- New MTP Sync USB mode (Quick Menu &gt; USB &gt; Mode, third choice beside Default
+  and Alternative). A computer on the cable asks Charge or Connect even while
+  the iPod is running. Charge keeps the iPod running on a charge-only port;
+  Connect stops it and exposes the vPod volume over MTP as the player&#x27;s own
+  drive and folders, with a Library folder of real Albums, Album Artists,
+  Artists and Genres playlists. Ejecting or unplugging ingests new songs into
+  Music and the iPod database (or Music only for Rockbox-only cards) before
+  the iPod restarts. Iridium Settings and the RepriseOS YouTube Music settings
+  have an Update iPod Library row that rebuilds the library while the iPod
+  keeps playing. MTP sync also skips the .iridium-originals vault during
+  ingest, rebuilds the library tag views fresh, runs umtprd under a keeper
+  shell and binds with noflush and a fresh Library tree. Host and Colima
+  tests pass; not tested on a Y2 or with a Windows host in this build.
+
+- FM Radio: the new Y2 Radio RepriseOS extension adds the Radio row to the
+  Main Menu when FM is in Alt mode with a plug in the jack, tries Apple&#x27;s own
+  Radio screen, and falls back to the Classic Radio player. The RVX is seeded
+  (3f135523; its hooks bind at open so RepriseOS 0.5.5&#x27;s shared raw-site pool
+  no longer stops it loading). On the running Y2 system with this RVX the
+  Radio row appeared and opening it reached the Classic Radio fallback; the
+  native Apple Radio screen could not bind its tuner hooks there (only 2 raw
+  sites free with Better Keyboard and YouTube Music) and is not verified.
+  Rockbox has a matching themed FM Radio add-on, and the Quick Menu FM row
+  switches Off, On and Alt with the duplicate Alt prompt skipped when FM is
+  already ready. Host and Colima tests pass; the native Radio screen, a live
+  tune and the Rockbox FM screen were not verified on the Y2 in this build,
+  and no real iPod Classic was attached.
+
+- Boot screen: the boot throbber is the OS X Tiger 12-capsule spinner with a
+  clean three-dot ellipsis. Host and Colima checks pass; not viewed on the Y2
+  panel in this build.
+
 This build also carries the r14 changes: USB disk pages (Connected,
 Synchronizing, OK to Disconnect) in the guest, the on-screen keyboard space
 and toolbar fixes with the keyboard strip redraw fix, USB Charge or Connect
 modes, flavour switching that keeps vPod Drive and music, the Insert MicroSD
 and Please Wait pages, backlight defaults, and the loading throbbers.
 
-Checks: built from master commit 7e908531 with --iridium-revision 15 (update
-sequence 22915). All six zips passed unzip -tq and the builder&#x27;s byte-level
-BOOTIMG and RECOVERY check; shasum -c SHA256SUMS passes. Host checks passed:
-test-emulator-hal (including dead input removal), test-emulator-ui,
-test-s5l8702, test-host-clock, test-time-sync, test-iridium-240p (55 frames),
-test-publish-flavour-roms, tools/site/gen.py, site-check (31 pages),
-glyphs.py --test, progress.py --test and mini-sites.py --check.
+Checks: built from master commit 49a1711d with --iridium-revision 16 (update
+sequence 23116, on Y2Linux 1.0.0-beta.9.3.73). All six zips passed unzip -tq
+and the builder&#x27;s byte-level BOOTIMG and RECOVERY check; shasum -c SHA256SUMS
+passes. Host and Colima checks passed: test-usb-mtp-sync, test-usb,
+test-usb-cable-ask, test-present, test-usbd-guest, test-usbd-guest-ask,
+test-usbd-usb-host, test-usbd-eject-stay, test-usb-eject-local,
+test-usb-alternative-wake, test-msc, test-library, test-library-merge, test-s5l8702,
+test-own-extensions, test-extension-catalog, test-y2-host, test-emulator-hal, test-emulator-ui, test-host-clock,
+test-time-sync, test-bt-route, test-iridium-240p, tools/classic-inputs and
+tools/site-check.
 
 Built and checked on a computer. Not tested on a Y2: this build has not been
-flashed or started on a Y2. Try first on the Y2: music and game audio with no
-regular stutter, the interface staying responsive, Rockbox date and time
-surviving a restart and an NTP correction, RepriseOS and iPod classic clock
-set, and the r14 features.
+flashed or started on a Y2. Live Y2 checks for USB speed/eject and Alternative
+mode were done earlier on the running r15-time tree and are listed above;
+the Radio row and Classic Radio fallback were checked on the running Y2
+system with the seeded 3f135523 RVX (not this build); MTP Sync (with the
+vault-ingest fix), the Classic Checkpoint expansion, the battery Charged
+state, audio route switching, the native Y2 Radio screen, Rockbox FM, and
+the boot throbber are host/Colima verified only. No real Windows host and no real iPod
+Classic were available.
 
-SHA-256: a007ba61aa7befa58b1cfd6b82f5b736ec8578e433f357db00b66d06a8d26744. The same value is in SHA256SUMS.
+SHA-256: 1e01cdc29446b74769baddeb3eb5f4b2d3186259aa3ceab19cb03aee71936785. The same value is in SHA256SUMS.
 </content>
   </entry>
 </feed>
