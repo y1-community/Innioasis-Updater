@@ -1,5 +1,25 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<notices updated="2026-11-26">
+<notices updated="2026-12-28">
+
+  <notice id="2026-12-28-windows-com-port-blockers" persistent="false" severity="warning" platform="windows" from="2026-12-28" until="2027-03-31">
+    <title>Windows install stuck? NZXT CAM and similar apps can block the player</title>
+    <content>If Updater CE keeps asking you to connect your player, an RGB, fan or hardware-monitoring app may be using its USB port. Quit NZXT CAM from the system tray, end its leftover service.exe, and try again.</content>
+    <full_content>If Updater CE keeps saying **"Please connect your Y2"** on Windows, another program may already be using the player's USB port.
+
+A Y2 owner traced this on their PC: **NZXT CAM** was running in the background and grabbed the player's COM port the moment it entered update mode. SP Flash Tool, which Updater CE uses, could not talk to the player. The Y2 only stays in update mode for about 2.5 seconds, so the port has to be free when it appears. With NZXT CAM closed, the Y2 connected every time and Reborn installed.
+
+What to do:
+
+1. Quit NZXT CAM from the system tray. Closing its window is not enough.
+2. Open Task Manager and end any leftover `service.exe` from the NZXT CAM folder if it is still running.
+3. Open Updater CE, start the install, and connect the powered-off player at the prompt.
+
+Other programs that watch USB or COM ports can do the same thing. If NZXT CAM is not installed, quit the ones you use before connecting the player. Common examples are Corsair iCUE, MSI Center, ASUS Armoury Crate, Gigabyte Control Center, Razer Synapse, Logitech G HUB, OpenRGB, Fan Control, HWiNFO, HWMonitor, AIDA64 and CPU-Z. Another copy of SP Flash Tool, MTKClient, PuTTY, Tera Term, ADB or a phone manager app can also hold the port.
+
+[Read the original report and fix on Reddit](https://www.reddit.com/r/innioasis/comments/1yuq4u2/comment/19urxuuzdtjpd/)
+
+For more help, see the [Windows setup notes](https://innioasis.app/drivers.html#windows) and the [troubleshooting guide](https://innioasis.app/troubleshooting.html).</full_content>
+  </notice>
 
   <notice id="2026-11-26-thanksgiving" persistent="false" severity="info" from="2026-11-26" until="2026-11-27">
     <title>Happy Thanksgiving from the Innioasis Community!</title>

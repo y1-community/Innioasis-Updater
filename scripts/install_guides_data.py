@@ -37,10 +37,12 @@ OS_PROFILES = {
         "setup": [
             "Install the MediaTek USB driver with <code>DriverInstall.exe</code>, then restart the PC. The driver is what lets Windows see a powered-off player when Updater CE asks for it.",
             "Use a USB port on the PC itself and a cable that carries data. A charge-only cable or an unpowered hub is the usual reason the player never appears.",
+            "Close RGB, fan and hardware-monitoring apps before you connect. NZXT CAM and similar tools can grab the player's COM port before Updater CE does.",
         ],
         "connection": "When Updater CE asks, power the player fully off and plug it into the Windows PC. Device Manager should briefly show a <strong>MediaTek PreLoader USB VCOM</strong> or <strong>MTK USB Port</strong> entry while the player is connected.",
         "troubleshoot": [
-            "Updater CE cannot see the player: reinstall <code>DriverInstall.exe</code>, restart Windows, and try another USB port. If Core isolation / Memory integrity is enabled, Windows Security can block the MediaTek driver. Turn it off, reinstall the driver, then turn it back on when you are finished.",
+            "Updater CE cannot see the player: quit RGB, fan and hardware-monitoring apps that can take the player's COM port before it connects. NZXT CAM is a known cause: quit it from the system tray and end its leftover <code>service.exe</code> in Task Manager. Corsair iCUE, MSI Center, ASUS Armoury Crate, Razer Synapse, Logitech G HUB, OpenRGB, Fan Control, HWiNFO, HWMonitor, AIDA64 and CPU-Z can do the same. The Y2 stays in update mode for about 2.5 seconds, so close them before you connect.",
+            "Still not detected: reinstall <code>DriverInstall.exe</code>, restart Windows, and try another USB port on the PC itself. <a href=\"https://www.reddit.com/r/innioasis/comments/1yuq4u2/comment/19urxuuzdtjpd/\" target=\"_blank\" rel=\"noopener noreferrer\">Read the community report and fix</a>.",
             "The install waits for the device: unplug the cable, power the player off again, click <strong>Install / Restore</strong>, and reconnect only at the fresh prompt.",
             "SmartScreen or antivirus blocks the app: check that the file came from the official <code>y1-community/Innioasis-Updater</code> release, then allow it. Do not run an installer from an untrusted mirror.",
         ],

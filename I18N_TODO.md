@@ -12,6 +12,10 @@ Read `I18N.md` first; this file is only the work list and its state.
 
 - [Buffy] Runtime enabled site-wide: `install_runtime.py` `ENABLED = True`, tag on
   all 1,345 Updater pages and all gallery pages.
+- [Buffy] Windows COM-port advisory: added the NZXT CAM / background-app notice
+  (platform-targeted, warning), removed the Core isolation / Memory integrity
+  advice from the guides and install generators, kept the Smart App Control
+  workaround, and added platform matching to the site notice tray and page.
 - [Buffy] Theme browser page retired in favour of
   https://themes.innioasis.app/; its generated copies and runtime were removed.
 - [Buffy] Language control added to the bottom support dock on both sites

@@ -167,6 +167,7 @@
             deviceType: n.getAttribute("device_type") || "",
             firmwareRepo: n.getAttribute("firmware_repo") || "",
             firmwareVersion: n.getAttribute("firmware_version") || "",
+            platform: n.getAttribute("platform") || n.getAttribute("os") || "",
             title: textOf(n, "title"),
             summary: textOf(n, "content") || textOf(n, "body") || textOf(n, "summary"),
             full: textOf(n, "full_content") || textOf(n, "content") || textOf(n, "body"),
@@ -274,6 +275,11 @@
         if (repo) bits.push(repo);
         var version = (notice.firmwareVersion || "").trim();
         if (version) bits.push(version === "*" ? "all releases" : version);
+        var platform = (notice.platform || "").trim();
+        if (platform) {
+          var names = { windows: "Windows", win: "Windows", win32: "Windows", mac: "macOS", macos: "macOS", osx: "macOS", darwin: "macOS", linux: "Linux" };
+          bits.push(platform.split(",").map(function (part) { return names[part.trim().toLowerCase()] || part.trim(); }).join(", "));
+        }
         return bits.join(" · ");
       }
       function renderList(notices, message) {

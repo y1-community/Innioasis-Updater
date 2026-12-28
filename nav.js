@@ -1023,6 +1023,7 @@
           deviceType: n.getAttribute("device_type") || "",
           firmwareRepo: n.getAttribute("firmware_repo") || "",
           firmwareVersion: n.getAttribute("firmware_version") || "",
+          platform: n.getAttribute("platform") || n.getAttribute("os") || "",
           title: textOf("title"),
           summary: textOf("summary") || textOf("content") || textOf("body"),
           link: textOf("url") || textOf("link"),
@@ -1091,6 +1092,28 @@
     return String(a).toUpperCase() === String(b).toUpperCase();
   }
 
+  /* A notice can name the computer OS it was written for (platform="windows").
+     Hide it on other systems; a browser that cannot be detected never hides one. */
+  function noticeUserPlatform() {
+    var ua = (typeof navigator !== "undefined" && (navigator.userAgentData && navigator.userAgentData.platform) || navigator.userAgent || "").toLowerCase();
+    if (/win/i.test(ua)) return "windows";
+    if (/mac|iphone|ipad|ipod/i.test(ua)) return "mac";
+    if (/linux|x11|cros|chrome os|chromeos/i.test(ua)) return "linux";
+    return "";
+  }
+  function noticePlatformMatches(raw) {
+    if (!raw || /^\s*(\*|all)\s*$/i.test(raw)) return true;
+    var here = noticeUserPlatform();
+    if (!here) return true;
+    var wanted = String(raw).split(",").map(function (part) {
+      var p = part.trim().toLowerCase();
+      if (p === "win" || p === "win32" || p === "windows") return "windows";
+      if (p === "mac" || p === "macos" || p === "osx" || p === "darwin") return "mac";
+      return p;
+    });
+    return wanted.indexOf(here) !== -1;
+  }
+
   /* Fail closed: a dimension the context does not know cannot satisfy a
      notice that declares it. */
   function noticeMatches(notice, context) {
@@ -1098,12 +1121,14 @@
     return noticeListMatches(notice.models, ctx.model, noticeModelEquals) &&
       noticeListMatches(notice.deviceType, ctx.deviceType, noticeModelEquals) &&
       noticeListMatches(notice.firmwareRepo, ctx.repo, function (a, b) { return noticeRepoKey(a) === noticeRepoKey(b); }) &&
-      noticeListMatches(notice.firmwareVersion, ctx.version, noticeVersionMatches);
+      noticeListMatches(notice.firmwareVersion, ctx.version, noticeVersionMatches) &&
+      noticePlatformMatches(notice.platform);
   }
 
   function noticeHasTargeting(notice) {
     return !noticeIsAny(notice.models) || !noticeIsAny(notice.deviceType) ||
-      !noticeIsAny(notice.firmwareRepo) || !noticeIsAny(notice.firmwareVersion);
+      !noticeIsAny(notice.firmwareRepo) || !noticeIsAny(notice.firmwareVersion) ||
+      !noticeIsAny(notice.platform);
   }
 
   function noticeTargetLabel(notice) {
@@ -1115,6 +1140,10 @@
       return parts[parts.length - 1];
     }).join(", "));
     if (!noticeIsAny(notice.firmwareVersion)) bits.push(noticeSplit(notice.firmwareVersion).join(", "));
+    if (!noticeIsAny(notice.platform)) {
+      var platformNames = { windows: "Windows", win: "Windows", win32: "Windows", mac: "macOS", macos: "macOS", osx: "macOS", darwin: "macOS", linux: "Linux" };
+      bits.push(noticeSplit(notice.platform).map(function (part) { return platformNames[part.toLowerCase()] || part; }).join(", "));
+    }
     return bits.join(" · ");
   }
 
@@ -1127,6 +1156,7 @@
     var day = today || noticeToday();
     if (notice.from && String(notice.from).slice(0, 10) > day) return false;
     if (notice.until && String(notice.until).slice(0, 10) < day) return false;
+    if (!noticePlatformMatches(notice.platform)) return false;
     return true;
   }
   function noticeRank(a, b) {
