@@ -4,7 +4,7 @@
   <title>Innioasis and Timmkoo firmware releases</title>
   <link rel="alternate" type="text/html" href="https://innioasis.app/firmware-list.html"/>
   <link rel="self" type="application/atom+xml" href="https://innioasis.app/feeds/firmware-feed.xml"/>
-  <updated>2026-12-28T10:15:08Z</updated>
+  <updated>2026-12-28T11:57:13Z</updated>
   <inni:schema_version>2</inni:schema_version>
   <inni:manifest_url>https://innioasis.app/slidia_manifest.xml</inni:manifest_url>
   <inni:firmware_list_url>https://innioasis.app/firmware-list.html</inni:firmware_list_url>
@@ -2843,15 +2843,15 @@
         </inni:mirror_asset>
       </inni:release>
     </inni:mirror>
-    <inni:mirror repo="y1-community/repriseos-vpod-mirror" source_repo="y1-community/repriseos-vpod" updated_at="2026-12-28T05:50:42Z">
+    <inni:mirror repo="y1-community/repriseos-vpod-mirror" source_repo="y1-community/repriseos-vpod" updated_at="2026-12-28T10:52:02Z">
       <inni:release tag="0.5.5" original_tag="0.5.5" mirror_tag="0.5.5" release_name="Portable Flashing Package: RepriseOS 0.5.5 for Innioasis Y2" published_at="2026-12-24T03:40:45Z">
-        <inni:mirror_asset name="rom_y2.zip" tag="0.5.5" original_url="" original_size="266283007" mirror_original_url="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2.zip">
-          <inni:package platform="windows" name="rom_y2-windows.zip" url="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-windows.zip" size="455966375" downloads="2"/>
-          <inni:package platform="windows-legacy" name="rom_y2-windows-legacy.zip" url="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-windows-legacy.zip" size="341059359" downloads="1"/>
-          <inni:package platform="linux" name="rom_y2-linux.zip" url="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-linux.zip" size="567903661" downloads="1"/>
-          <inni:package platform="linux-arm64" name="rom_y2-linux-arm64.zip" url="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-linux-arm64.zip" size="392806731" downloads="1"/>
-          <inni:package platform="linux-legacy" name="rom_y2-linux-legacy.zip" url="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-linux-legacy.zip" size="339473690" downloads="1"/>
-          <inni:package platform="macos" name="rom_y2-macos.zip" url="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-macos.zip" size="375476307" downloads="1"/>
+        <inni:mirror_asset name="rom_y2.zip" tag="0.5.5" original_url="" original_size="266281852" mirror_original_url="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2.zip">
+          <inni:package platform="windows" name="rom_y2-windows.zip" url="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-windows.zip" size="455965218" downloads="2"/>
+          <inni:package platform="windows-legacy" name="rom_y2-windows-legacy.zip" url="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-windows-legacy.zip" size="341058202" downloads="1"/>
+          <inni:package platform="linux" name="rom_y2-linux.zip" url="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-linux.zip" size="567902504" downloads="1"/>
+          <inni:package platform="linux-arm64" name="rom_y2-linux-arm64.zip" url="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-linux-arm64.zip" size="392805574" downloads="1"/>
+          <inni:package platform="linux-legacy" name="rom_y2-linux-legacy.zip" url="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-linux-legacy.zip" size="339472533" downloads="1"/>
+          <inni:package platform="macos" name="rom_y2-macos.zip" url="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-macos.zip" size="375475150" downloads="1"/>
         </inni:mirror_asset>
       </inni:release>
     </inni:mirror>
@@ -2860,7 +2860,7 @@
         <inni:mirror_asset name="rom.zip" tag="nightly-6b7d301" original_url="" original_size="514773046" mirror_original_url="https://github.com/y1-community/rockbox-mirror/releases/download/nightly-6b7d301/rom.zip">
           <inni:package platform="windows" name="rom-windows.zip" url="https://github.com/y1-community/rockbox-mirror/releases/download/nightly-6b7d301/rom-windows.zip" size="704725375" downloads="10"/>
           <inni:package platform="windows-legacy" name="rom-windows-legacy.zip" url="https://github.com/y1-community/rockbox-mirror/releases/download/nightly-6b7d301/rom-windows-legacy.zip" size="589818379" downloads="2"/>
-          <inni:package platform="linux" name="rom-linux.zip" url="https://github.com/y1-community/rockbox-mirror/releases/download/nightly-6b7d301/rom-linux.zip" size="816662613" downloads="6"/>
+          <inni:package platform="linux" name="rom-linux.zip" url="https://github.com/y1-community/rockbox-mirror/releases/download/nightly-6b7d301/rom-linux.zip" size="816662613" downloads="7"/>
           <inni:package platform="linux-arm64" name="rom-linux-arm64.zip" url="https://github.com/y1-community/rockbox-mirror/releases/download/nightly-6b7d301/rom-linux-arm64.zip" size="641565683" downloads="2"/>
           <inni:package platform="linux-legacy" name="rom-linux-legacy.zip" url="https://github.com/y1-community/rockbox-mirror/releases/download/nightly-6b7d301/rom-linux-legacy.zip" size="588232664" downloads="2"/>
           <inni:package platform="macos" name="rom-macos.zip" url="https://github.com/y1-community/rockbox-mirror/releases/download/nightly-6b7d301/rom-macos.zip" size="624235193" downloads="2"/>
@@ -5509,7 +5509,7 @@
         </inni:mirror_asset>
       </inni:release>
     </inni:mirror>
-    <inni:mirror repo="y1-community/spycemagic-y2-rockbox-mirror" source_repo="spycemagic/y2-rockbox" updated_at="2026-12-27T20:14:23Z">
+    <inni:mirror repo="y1-community/spycemagic-y2-rockbox-mirror" source_repo="spycemagic/y2-rockbox" updated_at="2026-12-28T11:02:17Z">
       <inni:release tag="v0.2.5-beta" original_tag="v0.2.5-beta" mirror_tag="v0.2.5-beta" release_name="Portable Flashing Package: V2.5" published_at="2026-09-29T12:16:14Z">
         <inni:mirror_asset name="rom_y2.zip" tag="v0.2.5-beta" original_url="" original_size="361644736" mirror_original_url="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2.zip">
           <inni:package platform="windows" name="rom_y2-windows.zip" url="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2-windows.zip" size="551597083" downloads="2"/>
@@ -5518,6 +5518,8 @@
           <inni:package platform="linux-arm64" name="rom_y2-linux-arm64.zip" url="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2-linux-arm64.zip" size="488437391" downloads="1"/>
           <inni:package platform="linux-legacy" name="rom_y2-linux-legacy.zip" url="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2-linux-legacy.zip" size="435104438" downloads="1"/>
           <inni:package platform="macos" name="rom_y2-macos.zip" url="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2-macos.zip" size="471106905" downloads="1"/>
+        </inni:mirror_asset>
+        <inni:mirror_asset name="Y2-Rockbox-V2.5-Source-r07.zip" tag="v0.2.5-beta" original_url="" original_size="69343505" mirror_original_url="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/Y2-Rockbox-V2.5-Source-r07.zip">
         </inni:mirror_asset>
         <inni:mirror_asset name="Y2-Rockbox-V2.5-Source.zip" tag="v0.2.5-beta" original_url="" original_size="72256082" mirror_original_url="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/Y2-Rockbox-V2.5-Source.zip">
         </inni:mirror_asset>
@@ -5538,6 +5540,8 @@
           <inni:package platform="linux-arm64" name="Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux-arm64.zip" url="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux-arm64.zip" size="488564783" downloads="1"/>
           <inni:package platform="linux-legacy" name="Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux-legacy.zip" url="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux-legacy.zip" size="435231938" downloads="1"/>
           <inni:package platform="macos" name="Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-macos.zip" url="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-macos.zip" size="471234387" downloads="1"/>
+        </inni:mirror_asset>
+        <inni:mirror_asset name="Y2-Rockbox-Beta-v0.2.0-Source-r04.zip" tag="v0.2.0-beta" original_url="" original_size="68435579" mirror_original_url="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Source-r04.zip">
         </inni:mirror_asset>
         <inni:mirror_asset name="Y2-Rockbox-Beta-v0.2.0-Source.zip" tag="v0.2.0-beta" original_url="" original_size="71659189" mirror_original_url="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Source.zip">
         </inni:mirror_asset>
@@ -5563,35 +5567,23 @@
         </inni:mirror_asset>
       </inni:release>
     </inni:mirror>
-    <inni:mirror repo="y1-community/y1-ata-rom-mirror" source_repo="y1-community/y1-ata-rom" updated_at="2026-12-28T10:15:08Z">
-      <inni:release tag="0.1" original_tag="0.1" mirror_tag="0.1" release_name="Portable Flashing Package: Y1 ATA ROM for Type A and Type B" published_at="2026-11-03T15:38:16Z">
-        <inni:mirror_asset name="rom-linux-arm64.zip" tag="0.1" original_url="" original_size="590254499" mirror_original_url="https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom-linux-arm64.zip">
-        </inni:mirror_asset>
-        <inni:mirror_asset name="rom-linux-legacy.zip" tag="0.1" original_url="" original_size="527413214" mirror_original_url="https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom-linux-legacy.zip">
-        </inni:mirror_asset>
-        <inni:mirror_asset name="rom-linux.zip" tag="0.1" original_url="" original_size="765351429" mirror_original_url="https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom-linux.zip">
-        </inni:mirror_asset>
-        <inni:mirror_asset name="rom-macos.zip" tag="0.1" original_url="" original_size="565219455" mirror_original_url="https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom-macos.zip">
-        </inni:mirror_asset>
-        <inni:mirror_asset name="rom-windows-legacy.zip" tag="0.1" original_url="" original_size="528998933" mirror_original_url="https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom-windows-legacy.zip">
-        </inni:mirror_asset>
-        <inni:mirror_asset name="rom-windows.zip" tag="0.1" original_url="" original_size="643905911" mirror_original_url="https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom-windows.zip">
-        </inni:mirror_asset>
+    <inni:mirror repo="y1-community/y1-ata-rom-mirror" source_repo="y1-community/y1-ata-rom" updated_at="2026-11-24T17:47:19Z">
+      <inni:release tag="0.1" original_tag="0.1" mirror_tag="0.1" release_name="Portable Flashing Package: Y1 ATA ROM for Type A and Type B" published_at="2026-07-15T13:32:25Z">
         <inni:mirror_asset name="rom.zip" tag="0.1" original_url="" original_size="525365830" mirror_original_url="https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom.zip">
-        </inni:mirror_asset>
-        <inni:mirror_asset name="rom_type_b-linux-arm64.zip" tag="0.1" original_url="" original_size="533251495" mirror_original_url="https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom_type_b-linux-arm64.zip">
-        </inni:mirror_asset>
-        <inni:mirror_asset name="rom_type_b-linux-legacy.zip" tag="0.1" original_url="" original_size="470410226" mirror_original_url="https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom_type_b-linux-legacy.zip">
-        </inni:mirror_asset>
-        <inni:mirror_asset name="rom_type_b-linux.zip" tag="0.1" original_url="" original_size="708348425" mirror_original_url="https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom_type_b-linux.zip">
-        </inni:mirror_asset>
-        <inni:mirror_asset name="rom_type_b-macos.zip" tag="0.1" original_url="" original_size="508216457" mirror_original_url="https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom_type_b-macos.zip">
-        </inni:mirror_asset>
-        <inni:mirror_asset name="rom_type_b-windows-legacy.zip" tag="0.1" original_url="" original_size="471995943" mirror_original_url="https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom_type_b-windows-legacy.zip">
-        </inni:mirror_asset>
-        <inni:mirror_asset name="rom_type_b-windows.zip" tag="0.1" original_url="" original_size="586902907" mirror_original_url="https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom_type_b-windows.zip">
+          <inni:package platform="windows" name="rom-windows.zip" url="https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom-windows.zip" size="643905911" downloads="31"/>
+          <inni:package platform="windows-legacy" name="rom-windows-legacy.zip" url="https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom-windows-legacy.zip" size="528998933" downloads="7"/>
+          <inni:package platform="linux" name="rom-linux.zip" url="https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom-linux.zip" size="765351429" downloads="9"/>
+          <inni:package platform="linux-arm64" name="rom-linux-arm64.zip" url="https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom-linux-arm64.zip" size="590254499" downloads="9"/>
+          <inni:package platform="linux-legacy" name="rom-linux-legacy.zip" url="https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom-linux-legacy.zip" size="527413214" downloads="8"/>
+          <inni:package platform="macos" name="rom-macos.zip" url="https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom-macos.zip" size="565219455" downloads="13"/>
         </inni:mirror_asset>
         <inni:mirror_asset name="rom_type_b.zip" tag="0.1" original_url="" original_size="468362826" mirror_original_url="https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom_type_b.zip">
+          <inni:package platform="windows" name="rom_type_b-windows.zip" url="https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom_type_b-windows.zip" size="586902907" downloads="5"/>
+          <inni:package platform="windows-legacy" name="rom_type_b-windows-legacy.zip" url="https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom_type_b-windows-legacy.zip" size="471995943" downloads="3"/>
+          <inni:package platform="linux" name="rom_type_b-linux.zip" url="https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom_type_b-linux.zip" size="708348425" downloads="5"/>
+          <inni:package platform="linux-arm64" name="rom_type_b-linux-arm64.zip" url="https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom_type_b-linux-arm64.zip" size="533251495" downloads="3"/>
+          <inni:package platform="linux-legacy" name="rom_type_b-linux-legacy.zip" url="https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom_type_b-linux-legacy.zip" size="470410226" downloads="3"/>
+          <inni:package platform="macos" name="rom_type_b-macos.zip" url="https://github.com/y1-community/y1-ata-rom-mirror/releases/download/0.1/rom_type_b-macos.zip" size="508216457" downloads="5"/>
         </inni:mirror_asset>
       </inni:release>
     </inni:mirror>
@@ -5610,7 +5602,7 @@
     <inni:mirror repo="y1-community/y1-stock-rom-mirror" source_repo="y1-community/y1-stock-rom" updated_at="2026-11-28T01:59:31Z">
       <inni:release tag="3.2.8-fm" original_tag="3.2.8-fm" mirror_tag="3.2.8-fm" release_name="Portable Flashing Package: System Software 3.2.8 for Innioasis Y2" published_at="2026-11-27T11:39:40Z">
         <inni:mirror_asset name="rom_y2.zip" tag="3.2.8-fm" original_url="" original_size="343322575" mirror_original_url="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2.zip">
-          <inni:package platform="windows" name="rom_y2-windows.zip" url="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-windows.zip" size="533097158" downloads="219"/>
+          <inni:package platform="windows" name="rom_y2-windows.zip" url="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-windows.zip" size="533097158" downloads="220"/>
           <inni:package platform="windows-legacy" name="rom_y2-windows-legacy.zip" url="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-windows-legacy.zip" size="418190158" downloads="15"/>
           <inni:package platform="linux" name="rom_y2-linux.zip" url="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-linux.zip" size="645034396" downloads="77"/>
           <inni:package platform="linux-arm64" name="rom_y2-linux-arm64.zip" url="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-linux-arm64.zip" size="469937466" downloads="2"/>
@@ -5660,7 +5652,7 @@
       </inni:release>
       <inni:release tag="3.1.2" original_tag="3.1.2" mirror_tag="3.1.2" release_name="Portable Flashing Package: Original System Software 3.1.2 for Innioasis Y1" published_at="2026-07-16T02:03:48Z">
         <inni:mirror_asset name="rom.zip" tag="3.1.2" original_url="" original_size="249665668" mirror_original_url="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.2/rom.zip">
-          <inni:package platform="windows" name="rom-windows.zip" url="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.2/rom-windows.zip" size="368230121" downloads="480"/>
+          <inni:package platform="windows" name="rom-windows.zip" url="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.2/rom-windows.zip" size="368230121" downloads="481"/>
           <inni:package platform="windows-legacy" name="rom-windows-legacy.zip" url="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.2/rom-windows-legacy.zip" size="253323111" downloads="29"/>
           <inni:package platform="linux" name="rom-linux.zip" url="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.2/rom-linux.zip" size="489675639" downloads="103"/>
           <inni:package platform="linux-arm64" name="rom-linux-arm64.zip" url="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.2/rom-linux-arm64.zip" size="314578709" downloads="13"/>
@@ -6015,7 +6007,7 @@
         </inni:mirror_asset>
       </inni:release>
     </inni:mirror>
-    <inni:mirror repo="y1-community/y2-rockbox-mirror" source_repo="spycemagic/y2-rockbox" updated_at="2026-12-28T10:03:06Z">
+    <inni:mirror repo="y1-community/y2-rockbox-mirror" source_repo="spycemagic/y2-rockbox" updated_at="2026-12-28T10:54:49Z">
       <inni:release tag="v0.2.5-beta" original_tag="v0.2.5-beta" mirror_tag="v0.2.5-beta" release_name="Portable Flashing Package: V2.5" published_at="2026-09-29T12:16:14Z">
         <inni:mirror_asset name="rom_y2.zip" tag="v0.2.5-beta" original_url="" original_size="361644736" mirror_original_url="https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2.zip">
           <inni:package platform="windows" name="rom_y2-windows.zip" url="https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2-windows.zip" size="551597047" downloads="45"/>
@@ -6052,6 +6044,8 @@
           <inni:package platform="macos" name="Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-macos.zip" url="https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-macos.zip" size="471234352" downloads="7"/>
         </inni:mirror_asset>
         <inni:mirror_asset name="Y2-Rockbox-Beta-v0.2.0-Source-linux.zip" tag="v0.2.0-beta" original_url="" original_size="388622934" mirror_original_url="https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Source-linux.zip">
+        </inni:mirror_asset>
+        <inni:mirror_asset name="Y2-Rockbox-Beta-v0.2.0-Source-r04.zip" tag="v0.2.0-beta" original_url="" original_size="68435579" mirror_original_url="https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Source-r04.zip">
         </inni:mirror_asset>
         <inni:mirror_asset name="Y2-Rockbox-Beta-v0.2.0-Source-windows.zip" tag="v0.2.0-beta" original_url="" original_size="237312215" mirror_original_url="https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Source-windows.zip">
         </inni:mirror_asset>
@@ -8765,7 +8759,7 @@
     <inni:repo>y1-community/y1-stock-rom</inni:repo>
     <inni:tag_name>3.2.8-fm</inni:tag_name>
     <inni:name>System Software 3.2.8 for Innioasis Y2</inni:name>
-    <inni:downloads>5179</inni:downloads>
+    <inni:downloads>5194</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.8-fm/rom_y2.zip" title="rom_y2.zip" length="343937239" type="application/zip"/>
@@ -8813,7 +8807,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
     <inni:repo>y1-community/y1-stock-rom</inni:repo>
     <inni:tag_name>3.2.4-fm</inni:tag_name>
     <inni:name>Original System Software 3.2.4 for Innioasis Y2</inni:name>
-    <inni:downloads>1277</inni:downloads>
+    <inni:downloads>1282</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/rom_y2.zip" title="rom_y2.zip" length="343742697" type="application/zip"/>
@@ -8865,7 +8859,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
     <inni:repo>y1-community/y1-stock-rom</inni:repo>
     <inni:tag_name>3.2.1</inni:tag_name>
     <inni:name>System Software 3.2.1 for Innioasis Y2</inni:name>
-    <inni:downloads>2713</inni:downloads>
+    <inni:downloads>2725</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.2.1/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.1/rom_y2.zip" title="rom_y2.zip" length="355560849" type="application/zip"/>
@@ -8907,7 +8901,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
     <inni:repo>y1-community/y1-stock-rom</inni:repo>
     <inni:tag_name>3.2.0-fm</inni:tag_name>
     <inni:name>System Software 3.2.0 for Innioasis Y2 with FM Radio</inni:name>
-    <inni:downloads>1594</inni:downloads>
+    <inni:downloads>1601</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/rom_y2.zip" title="rom_y2.zip" length="355558382" type="application/zip"/>
@@ -8960,7 +8954,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
     <inni:repo>y1-community/y1-stock-rom</inni:repo>
     <inni:tag_name>3.1.7</inni:tag_name>
     <inni:name>Original System Software 3.1.7 for Innioasis Y2</inni:name>
-    <inni:downloads>1933</inni:downloads>
+    <inni:downloads>1939</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.1.7/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.7/rom_y2.zip" title="rom_y2.zip" length="354780496" type="application/zip"/>
@@ -9014,7 +9008,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
     <inni:repo>y1-community/y1-stock-rom</inni:repo>
     <inni:tag_name>3.1.2</inni:tag_name>
     <inni:name>Original System Software 3.1.2 for Innioasis Y1</inni:name>
-    <inni:downloads>14410</inni:downloads>
+    <inni:downloads>14421</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/rom.zip" title="rom.zip" length="250125316" type="application/zip"/>
@@ -9110,7 +9104,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
     <inni:repo>y1-community/y1-stock-rom</inni:repo>
     <inni:tag_name>3.0.2</inni:tag_name>
     <inni:name>System Software 3.0.2</inni:name>
-    <inni:downloads>11235</inni:downloads>
+    <inni:downloads>11236</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.0.2/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/y1-stock-rom/releases/download/3.0.2/rom.zip" title="rom.zip" length="259502414" type="application/x-zip-compressed"/>
@@ -9555,7 +9549,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=G1&gt;</content>
     <inni:repo>y1-community/g3-stock-rom</inni:repo>
     <inni:tag_name>MX3-G3-EN-WM-V6.01-20260805</inni:tag_name>
     <inni:name>MX3-G3-EN-WM-V6.01-20260805</inni:name>
-    <inni:downloads>379</inni:downloads>
+    <inni:downloads>381</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/g3-stock-rom/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3.zip" title="rom_g3.zip" length="1646117102" type="application/octet-stream"/>
@@ -9789,7 +9783,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=G3&gt;</content>
     <inni:repo>y1-community/g5-stock-rom</inni:repo>
     <inni:tag_name>MX4_EN-V1.11-20260727</inni:tag_name>
     <inni:name>MX4_EN-V1.11-20260727</inni:name>
-    <inni:downloads>398</inni:downloads>
+    <inni:downloads>402</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/g5-stock-rom/releases/download/MX4_EN-V1.11-20260727/rom_g5.zip" title="rom_g5.zip" length="2048654340" type="application/octet-stream"/>
@@ -10103,7 +10097,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=Q5&gt;</content>
     <inni:repo>y1-community/q5-stock-rom</inni:repo>
     <inni:tag_name>MX2-WVGA_TM-WV3.27-20250528</inni:tag_name>
     <inni:name>MX2-WVGA_TM-WV3.27-20250528</inni:name>
-    <inni:downloads>145</inni:downloads>
+    <inni:downloads>146</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://innioasis.app/assets/timmkoo_icon.jpeg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/q5-stock-rom/releases/download/MX2-WVGA_TM-WV3.27-20250528/rom_q5.zip" title="rom_q5.zip" length="344107791" type="application/octet-stream"/>
@@ -10142,7 +10136,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=Q5&gt;</content>
     <inni:repo>y1-community/q5-stock-rom</inni:repo>
     <inni:tag_name>MX2-ES_Q5-WV5.02-20250619</inni:tag_name>
     <inni:name>MX2-ES_Q5-WV5.02-20250619</inni:name>
-    <inni:downloads>178</inni:downloads>
+    <inni:downloads>179</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://innioasis.app/assets/timmkoo_icon.jpeg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/q5-stock-rom/releases/download/MX2-ES_Q5-WV5.02-20250619/rom_q5.zip" title="rom_q5.zip" length="344010052" type="application/octet-stream"/>
@@ -10181,7 +10175,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=Q5&gt;</content>
     <inni:repo>schulzcode/y2linux</inni:repo>
     <inni:tag_name>baseline-326</inni:tag_name>
     <inni:name>Y2Linux 1.0 Beta 9.3.73</inni:name>
-    <inni:downloads>194</inni:downloads>
+    <inni:downloads>198</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://innioasis.app/assets/reborn_icon.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/bootimg.img.gz" title="bootimg.img.gz" length="7612103" type="application/gzip"/>
@@ -10379,7 +10373,7 @@ The platform gate, the Reborn tests and the release image tests passed. The slee
     <inni:repo>schulzcode/y2linux</inni:repo>
     <inni:tag_name>baseline-324</inni:tag_name>
     <inni:name>Y2Linux 1.0 Beta 9.3.71</inni:name>
-    <inni:downloads>1776</inni:downloads>
+    <inni:downloads>1777</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://innioasis.app/assets/reborn_icon.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-324/bootimg.img.gz" title="bootimg.img.gz" length="7608415" type="application/gzip"/>
@@ -12501,7 +12495,7 @@ The firmware is built with [`firmware/build.sh`](https://github.com/jarvissax/ro
     <inni:repo>rockbox-y1/rockbox</inni:repo>
     <inni:tag_name>nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7</inni:tag_name>
     <inni:name>Rockbox-Y1 Nightly-15-12-2026</inni:name>
-    <inni:downloads>98</inni:downloads>
+    <inni:downloads>100</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/rockbox-y1/rockbox/releases/download/nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7/rockbox.apk" title="rockbox.apk" length="15002265" type="application/vnd.android.package-archive"/>
@@ -12813,7 +12807,7 @@ Other changes:
     <inni:repo>rockbox-y1/rockbox</inni:repo>
     <inni:tag_name>stable-v0.4</inni:tag_name>
     <inni:name>Rockbox-Y1 v0.4</inni:name>
-    <inni:downloads>349</inni:downloads>
+    <inni:downloads>351</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.4/rockbox_240p.apk" title="rockbox_240p.apk" length="8124725" type="application/vnd.android.package-archive"/>
@@ -12915,7 +12909,7 @@ Also:
     <inni:repo>rockbox-y1/rockbox</inni:repo>
     <inni:tag_name>voices-22511894870</inni:tag_name>
     <inni:name>Voice Files (latest) - 453d02bb2a2759079cb06e2b724330c0a6fa2aa3</inni:name>
-    <inni:downloads>165</inni:downloads>
+    <inni:downloads>166</inni:downloads>
     <inni:prerelease>true</inni:prerelease>
     <inni:icon_url>https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/rockbox-y1/rockbox/releases/download/voices-22511894870/voices.zip" title="voices.zip" length="76500020" type="application/zip"/>
@@ -12983,7 +12977,7 @@ And many bug fixes and general UI/UX improvements. A big thanks to all the contr
     <inni:repo>rockbox-y1/rockbox</inni:repo>
     <inni:tag_name>16761617720</inni:tag_name>
     <inni:name>Rockbox-Y1 v0.2</inni:name>
-    <inni:downloads>215</inni:downloads>
+    <inni:downloads>216</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/rockbox-y1/rockbox/releases/download/16761617720/libs.zip" title="libs.zip" length="3996666" type="application/zip"/>
@@ -13029,7 +13023,7 @@ And many bug fixes and general UI/UX improvements. A big thanks to all the contr
     <inni:repo>rockbox-y1/rockbox</inni:repo>
     <inni:tag_name>016733367579</inni:tag_name>
     <inni:name>Voice Files v0.2</inni:name>
-    <inni:downloads>284</inni:downloads>
+    <inni:downloads>285</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/rockbox-y1/rockbox/releases/download/016733367579/voices.zip" title="voices.zip" length="76155485" type="application/zip"/>
@@ -13113,7 +13107,7 @@ Includes these languages:
     <inni:repo>spycemagic/y2-rockbox</inni:repo>
     <inni:tag_name>v0.2.5-beta</inni:tag_name>
     <inni:name>V2.5</inni:name>
-    <inni:downloads>3884</inni:downloads>
+    <inni:downloads>3887</inni:downloads>
     <inni:prerelease>true</inni:prerelease>
     <inni:icon_url>https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/INSTALL-GUIDE.md" title="INSTALL-GUIDE.md" length="4237" type="application/octet-stream"/>
@@ -13189,7 +13183,7 @@ connection prompt and wait for an explicit completion message.
     <inni:repo>spycemagic/y2-rockbox</inni:repo>
     <inni:tag_name>v0.2.0-beta</inni:tag_name>
     <inni:name>Rockbox Y2 Beta V2</inni:name>
-    <inni:downloads>385</inni:downloads>
+    <inni:downloads>391</inni:downloads>
     <inni:prerelease>true</inni:prerelease>
     <inni:icon_url>https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.0-beta/INSTALL-GUIDE.md" title="INSTALL-GUIDE.md" length="2008" type="application/octet-stream"/>
@@ -17639,7 +17633,7 @@ adb shell pm grant com.themoon.y1 android.permission.WRITE_SECURE_SETTINGS</cont
     <inni:repo>FabianZettl/inniclassic</inni:repo>
     <inni:tag_name>v1.5.2</inni:tag_name>
     <inni:name>InniClassic 1.5.2</inni:name>
-    <inni:downloads>401</inni:downloads>
+    <inni:downloads>402</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/FabianZettl/inniclassic/releases/download/v1.5.2/InniClassic-1.5.2.apk" title="InniClassic-1.5.2.apk" length="27376621" type="application/vnd.android.package-archive"/>
     <link rel="enclosure" href="https://github.com/FabianZettl/inniclassic/releases/download/v1.5.2/rom.zip" title="rom.zip" length="463695576" type="application/zip"/>
@@ -18144,7 +18138,7 @@ See [CHANGELOG.md](https://github.com/FabianZettl/jj-launcher-classic/blob/maste
     <inni:repo>ClassyPlayer/Classy</inni:repo>
     <inni:tag_name>20261221-beta</inni:tag_name>
     <inni:name>Classy 20261221 (beta)</inni:name>
-    <inni:downloads>306</inni:downloads>
+    <inni:downloads>309</inni:downloads>
     <inni:prerelease>true</inni:prerelease>
     <inni:icon_url>https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/Classy-20261221-beta-y1.apk" title="Classy-20261221-beta-y1.apk" length="33839233" type="application/vnd.android.package-archive"/>
@@ -21431,7 +21425,7 @@ adb shell rm -rf /data/data/com.innioasis.y1/code_cache/secondary-dexes/
     <inni:repo>Leska1337/better-Y</inni:repo>
     <inni:tag_name>v1.2.1</inni:tag_name>
     <inni:name>Version v1.2.1</inni:name>
-    <inni:downloads>642</inni:downloads>
+    <inni:downloads>643</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/Leska1337/better-Y/raw/main/screenshots/plus_logo.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/Leska1337/better-Y/releases/download/v1.2.1/better-Y_3.1.2_v1.2.1.apk" title="better-Y_3.1.2_v1.2.1.apk" length="59897592" type="application/vnd.android.package-archive"/>
@@ -22202,7 +22196,7 @@ Credit to @palutenfan123 for building this.</content>
     <inni:repo>y1-community/y1-stock-rom-mirror</inni:repo>
     <inni:tag_name>3.2.8-fm</inni:tag_name>
     <inni:name>Portable Flashing Package: System Software 3.2.8 for Innioasis Y2</inni:name>
-    <inni:downloads>384</inni:downloads>
+    <inni:downloads>385</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-linux-arm64.zip" title="rom_y2-linux-arm64.zip" length="469937466" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-linux-legacy.zip" title="rom_y2-linux-legacy.zip" length="416604443" type="application/zip"/>
@@ -22578,7 +22572,7 @@ This can be used to restore your Y2 back to its factory conditions and get thing
     <inni:repo>y1-community/y1-stock-rom-mirror</inni:repo>
     <inni:tag_name>3.1.2</inni:tag_name>
     <inni:name>Portable Flashing Package: Original System Software 3.1.2 for Innioasis Y1</inni:name>
-    <inni:downloads>287</inni:downloads>
+    <inni:downloads>288</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.2/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.2/rom-linux-arm64.zip" title="rom-linux-arm64.zip" length="314578709" type="application/zip"/>
@@ -23089,7 +23083,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
     <inni:repo>nugget-audio/nugget-y1</inni:repo>
     <inni:tag_name>2.2.2</inni:tag_name>
     <inni:name>2.2.2</inni:name>
-    <inni:downloads>1961</inni:downloads>
+    <inni:downloads>1967</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/allsdcard.zip" title="allsdcard.zip" length="231175732" type="application/x-zip-compressed"/>
@@ -25985,7 +25979,7 @@ Fix some issues relating to the idle wake up audio silence.
     <inni:repo>y1-community/rockbox-mirror</inni:repo>
     <inni:tag_name>nightly-6b7d301</inni:tag_name>
     <inni:name>Portable Flashing Package: Rockbox-Y1 Nightly-12-06-2026</inni:name>
-    <inni:downloads>38</inni:downloads>
+    <inni:downloads>39</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/nightly-6b7d301/rom-linux-arm64.zip" title="rom-linux-arm64.zip" length="641565683" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/nightly-6b7d301/rom-linux-legacy.zip" title="rom-linux-legacy.zip" length="588232664" type="application/zip"/>
@@ -29600,10 +29594,10 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=Q5&gt;
     <inni:repo>ryan-specter/Y2-Rockbox</inni:repo>
     <inni:tag_name>4.0</inni:tag_name>
     <inni:name>Rockbox 4.0 Stable</inni:name>
-    <inni:downloads>9</inni:downloads>
+    <inni:downloads>3</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png</inni:icon_url>
-    <link rel="enclosure" href="https://github.com/ryan-specter/Y2-Rockbox/releases/download/4.0/rom_y2.zip" title="rom_y2.zip" length="267075836" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/ryan-specter/Y2-Rockbox/releases/download/4.0/rom_y2.zip" title="rom_y2.zip" length="267077209" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/ryan-specter/Y2-Rockbox/releases/download/4.0/SHA256SUMS" title="SHA256SUMS" length="77" type="application/octet-stream"/>
     <content type="text">Preview development build. Not a finished release.
 
@@ -29623,88 +29617,50 @@ Install:
 
 - Back up your card and music first. Flashing erases the player. A new microSD card is set up as FAT32.
 
-What changed in this build (r14, 28 December 2026):
+What changed in this build (r15, 28 December 2026):
 
-- USB disk pages in the iPod: when a computer connects in Alternative USB
-  mode and Sync/Connect is chosen, a RepriseOS guest stays on screen and now
-  draws the iPod classic&#x27;s own disk pages from the stock OSOS 2.0.5 artwork:
-  the orange disc with the plug (Connected, Eject before disconnecting.), the
-  turning sync arrows (Synchronizing, Do not disconnect.) and the disconnect
-  plug with the bottom bar filled to the host battery level (OK to Disconnect),
-  in Light and Dark looks. This is usb-sync-charge 0.2.0; the battery line
-  comes from the host power gauge.
+- Playback speed and freezes: music and game audio no longer stutter and the
+  interface no longer freezes at the same regular pace. The r14 shadow-frame
+  path waited for vertical blanking and copied the whole 480x360 frame on
+  every present; that is removed and the panel presents directly again. The
+  500 ms panel diagnostics pass also samples 16 times fewer pixels. Screen
+  tearing on fast redraws can show again; a double-buffered panel path is
+  still to do.
 
-- On-screen keyboards: Next types a space on every field now (RepriseOS
-  shared keyboard, Iridium text fields and the Linux desktop keyboard).
-  Menu/Back on a Wi-Fi password field slides the keyboard tray away and opens
-  the sliding Connect / Change Password / Back to List toolbar; search fields
-  keep their old behaviour. The RepriseOS Wi-Fi and YouTube Music extensions
-  were rebuilt with the new shared keyboard.
+- Removed input devices: if a /dev/input/event* node disappears (for example
+  a test key device that was removed), podium-emulator now closes and forgets
+  it instead of spinning the main loop on POLLHUP. This was the source of the
+  periodic 185-226 ms audio gaps and the frozen interface measured on the Y2.
 
-- Keyboard strip: the shared on-screen keyboard now draws its key strip in
-  one pass with whole labels only, so the 1 ms edge-key redraw flicker is
-  gone. The RepriseOS Wi-Fi and YouTube Music extensions were rebuilt with
-  this fix as well.
+- Date and time: setting the date and time in Rockbox, PodBox and RockPod now
+  sets the Y2 system clock, saves it to the hardware RTC and asks NTP to
+  resync. RepriseOS and iPod classic use the same PCF50635 clock path. The
+  runner also asks for an NTP resync 1 minute after a guest starts and every
+  15 minutes, replacing a stale or stopped ntpd while the network is Online.
+  Guests read the corrected host clock, so a manual set is kept briefly and
+  then corrected back to network time.
 
-- USB modes: Alternative mode asks Charge or Connect over a running guest,
-  also when the cable was already attached before the guest started. On
-  Connect a RepriseOS guest stays on screen while the card is exported and
-  restarts on cable-out to read the synced library. Rockbox keeps the
-  stop-the-guest path and host notice. Default mode with no guest uses the
-  same iPod identity and full-speed disk path as Alternative.
+This build also carries the r14 changes: USB disk pages (Connected,
+Synchronizing, OK to Disconnect) in the guest, the on-screen keyboard space
+and toolbar fixes with the keyboard strip redraw fix, USB Charge or Connect
+modes, flavour switching that keeps vPod Drive and music, the Insert MicroSD
+and Please Wait pages, backlight defaults, and the loading throbbers.
 
-- Flavour switch: flashing a different vPod flavour now updates the boot
-  preference and start mode to the flashed package and keeps vPod Drive,
-  card, music and profile. A same-flavour update keeps the owner&#x27;s edits and
-  start choice. Every package still carries the complete firmware base.
-
-- No microSD card: the Iridium menu now shows an Insert MicroSD page and
-  stays there until a card is inserted; Please Wait shows while the card is
-  read. With no card there is no way into the Iridium menu.
-
-- Backlight: Iridium keeps each firmware&#x27;s own backlight time (10 seconds
-  at first for RepriseOS and iPod classic, 5 seconds for Rockbox) and never
-  chooses Always On by itself; the Alternative USB notice wakes on a key.
-
-- Screen flicker: podium-emulator now composes each 480x360 frame into a RAM
-  shadow buffer and copies it to the panel after vertical blanking
-  (FBIO_WAITFORVSYNC), so the panel no longer scans a half-drawn keyboard,
-  list or splash. The old direct path stays as the fallback if the shadow or
-  the vsync call is unavailable.
-
-- Start screens: loading screens that can animate show the white segmented
-  loading throbber; one-shot pages show the centred &quot;...&quot;. One-shot boot
-  pictures keep the clean Apple logo or Iridium wordmark.
-
-- Rockbox preview repository moved to ryan-specter/Y2-Rockbox; all site and
-  package links point there.
-
-This build also carries the r11 changes: clean pre-boot Apple logo on the
-single-firmware packages, Power release or 2-second hold at pre-boot,
-low-battery clock screen, FM Radio modes (Off/On/Alt), the single visible
-/.rockbox folder, and the RepriseOS-style Iridium Wi-Fi and Bluetooth pages.
-
-Checks: built from master commit 2a821d35 with --iridium-revision 14 (update
-sequence 22914). All six zips passed unzip -tq and the builder&#x27;s byte-level
+Checks: built from master commit 7e908531 with --iridium-revision 15 (update
+sequence 22915). All six zips passed unzip -tq and the builder&#x27;s byte-level
 BOOTIMG and RECOVERY check; shasum -c SHA256SUMS passes. Host checks passed:
-test-usb-cable-ask.sh (including the battery line), test-usbd-guest-ask.sh,
-test-usbd-guest.sh, test-usbd-vbus.sh, test-usbd-adopt.sh, test-usb.sh,
-test-y2-host.sh, test-usbd-usb-host.sh, test-flavour-boot.sh,
-test-backlight-defaults.sh, test-usb-alternative-wake.sh, test-wifi-setup.sh,
-test-charge-boot.py, test-panel-shadow.sh, test-emulator-hal.sh,
-test-emulator-ui.sh, test-microsd-onboarding.sh, test-iridium-240p.sh
-(55 frames), tools/classic-inputs (35 files ok), tools/site/progress.py
---test, tools/site/glyphs.py --test, tools/site-check (31 pages) and
-tools/site/mini-sites.py --check.
+test-emulator-hal (including dead input removal), test-emulator-ui,
+test-s5l8702, test-host-clock, test-time-sync, test-iridium-240p (55 frames),
+test-publish-flavour-roms, tools/site/gen.py, site-check (31 pages),
+glyphs.py --test, progress.py --test and mini-sites.py --check.
 
 Built and checked on a computer. Not tested on a Y2: this build has not been
-flashed or started on a Y2. Try first on the Y2: the guest Connected,
-Synchronizing and OK to Disconnect pages (and the bottom bar battery level),
-the Wi-Fi keyboard space and toolbar, the Alternative USB prompt, keyboard
-flicker, the no-card Insert MicroSD and Please Wait pages, switching flavour
-without losing vPod Drive, and the backlight timeouts.
+flashed or started on a Y2. Try first on the Y2: music and game audio with no
+regular stutter, the interface staying responsive, Rockbox date and time
+surviving a restart and an NTP correction, RepriseOS and iPod classic clock
+set, and the r14 features.
 
-SHA-256: f0013b0579c6aa9d821cbc9274791ba21c2b02f6bb5fef7ca9161984bf1cec39. The same value is in SHA256SUMS.
+SHA-256: 8be93d192d53c8702f25460401e9307112d70cd94469401df39c212e43796760. The same value is in SHA256SUMS.
 </content>
   </entry>
   <entry>
@@ -29732,7 +29688,7 @@ SHA-256: f0013b0579c6aa9d821cbc9274791ba21c2b02f6bb5fef7ca9161984bf1cec39. The s
     <link rel="enclosure" href="https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2-windows.zip" title="rom_y2-windows.zip" length="551597047" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2.zip" title="rom_y2.zip" length="361644736" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.5-beta/SHA256SUMS.txt" title="SHA256SUMS.txt" length="678" type="text/plain; charset=utf-8"/>
-    <link rel="enclosure" href="https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.5-beta/stats.txt" title="stats.txt" length="5056" type="text/plain; charset=utf-8"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.5-beta/stats.txt" title="stats.txt" length="5117" type="text/plain; charset=utf-8"/>
     <link rel="enclosure" href="https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.5-beta/Y2-Rockbox-V2.5-Source-linux.zip" title="Y2-Rockbox-V2.5-Source-linux.zip" length="388622922" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.5-beta/Y2-Rockbox-V2.5-Source-r07.zip" title="Y2-Rockbox-V2.5-Source-r07.zip" length="69343505" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.5-beta/Y2-Rockbox-V2.5-Source-windows.zip" title="Y2-Rockbox-V2.5-Source-windows.zip" length="237312203" type="application/zip"/>
@@ -29828,7 +29784,7 @@ connection prompt and wait for an explicit completion message.
     <inni:repo>y1-community/y2-rockbox-mirror</inni:repo>
     <inni:tag_name>v0.2.0-beta</inni:tag_name>
     <inni:name>Portable Flashing Package: Rockbox Y2 Beta V2</inni:name>
-    <inni:downloads>22</inni:downloads>
+    <inni:downloads>1</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/INSTALL-GUIDE.md" title="INSTALL-GUIDE.md" length="2008" type="text/markdown; charset=utf-8"/>
     <link rel="enclosure" href="https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/LICENSE.txt" title="LICENSE.txt" length="15127" type="text/plain; charset=utf-8"/>
@@ -29837,11 +29793,12 @@ connection prompt and wait for an explicit completion message.
     <link rel="enclosure" href="https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/RELEASE-NOTES.md" title="RELEASE-NOTES.md" length="1345" type="text/markdown; charset=utf-8"/>
     <link rel="enclosure" href="https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/rockbox-y2-beta-v2-release-portrait.png" title="rockbox-y2-beta-v2-release-portrait.png" length="2135412" type="image/png"/>
     <link rel="enclosure" href="https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/rockbox-y2-beta-v2-release-square.png" title="rockbox-y2-beta-v2-release-square.png" length="1758566" type="image/png"/>
-    <link rel="enclosure" href="https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/SHA256SUMS.txt" title="SHA256SUMS.txt" length="1109" type="text/plain; charset=utf-8"/>
-    <link rel="enclosure" href="https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/stats.txt" title="stats.txt" length="7771" type="text/plain; charset=utf-8"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/SHA256SUMS.txt" title="SHA256SUMS.txt" length="1113" type="text/plain; charset=utf-8"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/stats.txt" title="stats.txt" length="7770" type="text/plain; charset=utf-8"/>
     <link rel="enclosure" href="https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/UPDATE-ONLY-MANIFEST.json" title="UPDATE-ONLY-MANIFEST.json" length="1304" type="application/json"/>
     <link rel="enclosure" href="https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/UPDATER-FORMATS.md" title="UPDATER-FORMATS.md" length="1095" type="text/markdown; charset=utf-8"/>
     <link rel="enclosure" href="https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Source-linux.zip" title="Y2-Rockbox-Beta-v0.2.0-Source-linux.zip" length="388622934" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Source-r04.zip" title="Y2-Rockbox-Beta-v0.2.0-Source-r04.zip" length="68435579" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Source-windows.zip" title="Y2-Rockbox-Beta-v0.2.0-Source-windows.zip" length="237312215" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Source.zip" title="Y2-Rockbox-Beta-v0.2.0-Source.zip" length="71659189" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux-arm64.zip" title="Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux-arm64.zip" length="488564745" type="application/zip"/>
@@ -29883,6 +29840,8 @@ connection prompt and wait for an explicit completion message.
 
 ---
 
+&gt; **Historical source correction** — Use `Y2-Rockbox-Beta-v0.2.0-Source-r04.zip` and the updated `SHA256SUMS.txt`. The archive documents rebuild comparisons and resource differences. Historical firmware and installer bytes are unchanged.
+&gt;
 &gt; **Historical prerelease. No stable Y2 firmware is currently approved.** Update only for the matching Stock 3.1.7 baseline. This five-image package cannot restore an erased player. Avoid mirrored portable installers. Never use a full erase with this update.
 &gt;
 &gt; See the [firmware reference](https://github.com/SPYCEMAGIC/Y2-Rockbox/blob/main/docs/releases.md) before using any historical package.
@@ -29941,7 +29900,7 @@ V3 is expected to cover that presentation polish plus lyrics/theme diagnostics,
 high-resolution FLAC stability, DAC/wired-audio qualification, PictureFlow
 polish, and database/playlist presentation controls.
 
-&lt;!-- portable-mirror:{&quot;assets&quot;:[{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-windows.zip&quot;,&quot;platform&quot;:&quot;windows&quot;,&quot;sha256&quot;:&quot;1ba4f995071dedc54ecd61639c3989b87a02f91701d6f241afc68be27a68495b&quot;,&quot;size&quot;:551724437,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-windows-legacy.zip&quot;,&quot;platform&quot;:&quot;windows-legacy&quot;,&quot;sha256&quot;:&quot;95d789de098d080368d73816245c3da4e983631e622e9fb71a504a3619820fd6&quot;,&quot;size&quot;:436817493,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux.zip&quot;,&quot;platform&quot;:&quot;linux&quot;,&quot;sha256&quot;:&quot;92eb4855d634a6601ceb4d788245c2bb5d5acfd1eb11d316d55e9c5601a6c85f&quot;,&quot;size&quot;:663661675,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux-arm64.zip&quot;,&quot;platform&quot;:&quot;linux-arm64&quot;,&quot;sha256&quot;:&quot;8a81d495a5924c1d9044702a521301d451466894a99a986e08d5302827c43668&quot;,&quot;size&quot;:488564745,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux-legacy.zip&quot;,&quot;platform&quot;:&quot;linux-legacy&quot;,&quot;sha256&quot;:&quot;51dccae1a0d744a697a2fc9753939a6afbd53543bbed2d71f04b5ef711f055fa&quot;,&quot;size&quot;:435231776,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-macos.zip&quot;,&quot;platform&quot;:&quot;macos&quot;,&quot;sha256&quot;:&quot;70a96cfa52e2ca104b2968589c8c1ad0e181205591939180fdc8d30f9d907578&quot;,&quot;size&quot;:471234346,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-windows.zip&quot;,&quot;platform&quot;:&quot;windows&quot;,&quot;sha256&quot;:&quot;5bcc0924d28829d1200091298dd1566bdadaac5909d768bec46c2a4091947d25&quot;,&quot;size&quot;:551724437,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-windows-legacy.zip&quot;,&quot;platform&quot;:&quot;windows-legacy&quot;,&quot;sha256&quot;:&quot;d29fac025b80c14c48c1f7984c9f008b044eca9f64d8d856f92677278107c9a3&quot;,&quot;size&quot;:436817511,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux.zip&quot;,&quot;platform&quot;:&quot;linux&quot;,&quot;sha256&quot;:&quot;cefe90885d9365f8e3ab4a2e1f6b7ce2196135998a17a1e31576ac1da0c4a0fe&quot;,&quot;size&quot;:663661675,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux-arm64.zip&quot;,&quot;platform&quot;:&quot;linux-arm64&quot;,&quot;sha256&quot;:&quot;264c9f6005f0af0fff8b668388aa4f32b59942fa6c61bbc1790970fe87de3cb8&quot;,&quot;size&quot;:488564745,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux-legacy.zip&quot;,&quot;platform&quot;:&quot;linux-legacy&quot;,&quot;sha256&quot;:&quot;f9c3a4e1e8776e11de49e9ecb1b2f63176094cc9a1efbb075e90fd5c05b42783&quot;,&quot;size&quot;:435231794,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-macos.zip&quot;,&quot;platform&quot;:&quot;macos&quot;,&quot;sha256&quot;:&quot;3253662e2fc4c33474f2f140ba3dc6ef842b8199c21ebe621d28155833735953&quot;,&quot;size&quot;:471234352,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;}],&quot;built_at&quot;:&quot;2026-11-24T21:38:58Z&quot;,&quot;button_assets&quot;:[{&quot;name&quot;:&quot;release-button-updater.svg&quot;,&quot;size&quot;:1540},{&quot;name&quot;:&quot;release-button-windows.svg&quot;,&quot;size&quot;:1522},{&quot;name&quot;:&quot;release-button-windows-legacy.svg&quot;,&quot;size&quot;:1536},{&quot;name&quot;:&quot;release-button-linux.svg&quot;,&quot;size&quot;:1518},{&quot;name&quot;:&quot;release-button-linux-arm64.svg&quot;,&quot;size&quot;:1510},{&quot;name&quot;:&quot;release-button-linux-legacy.svg&quot;,&quot;size&quot;:1538},{&quot;name&quot;:&quot;release-button-macos.svg&quot;,&quot;size&quot;:1516}],&quot;failures&quot;:[],&quot;fingerprint&quot;:&quot;8e20c833f29ab623314ea62e3699159b8b64a4a351607b56d3f1ed05f7c4e273&quot;,&quot;original_asset_sizes&quot;:{&quot;INSTALL-GUIDE.md&quot;:2008,&quot;LICENSE.txt&quot;:15127,&quot;NOTICE.txt&quot;:1010,&quot;README-FIRST.txt&quot;:925,&quot;RELEASE-NOTES.md&quot;:1345,&quot;SHA256SUMS.txt&quot;:1109,&quot;UPDATE-ONLY-MANIFEST.json&quot;:1304,&quot;UPDATER-FORMATS.md&quot;:1095,&quot;Y2-Rockbox-Beta-v0.2.0-Source.zip&quot;:71659189,&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;:361774260,&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;:361774260,&quot;rockbox-y2-beta-v2-release-portrait.png&quot;:2135412,&quot;rockbox-y2-beta-v2-release-square.png&quot;:1758566},&quot;original_assets&quot;:[&quot;INSTALL-GUIDE.md&quot;,&quot;LICENSE.txt&quot;,&quot;NOTICE.txt&quot;,&quot;README-FIRST.txt&quot;,&quot;RELEASE-NOTES.md&quot;,&quot;rockbox-y2-beta-v2-release-portrait.png&quot;,&quot;rockbox-y2-beta-v2-release-square.png&quot;,&quot;SHA256SUMS.txt&quot;,&quot;UPDATE-ONLY-MANIFEST.json&quot;,&quot;UPDATER-FORMATS.md&quot;,&quot;Y2-Rockbox-Beta-v0.2.0-Source.zip&quot;,&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;],&quot;platforms&quot;:{&quot;linux&quot;:&quot;c2d386c9c7698f99552d4e9655e9b576c4728a33bcb33f581d5c534ea04a0bee&quot;,&quot;linux-arm64&quot;:&quot;e86ed40d03a0a54e6d8630769575bfaf404859f046d00e1172fa7ce32271128f&quot;,&quot;linux-legacy&quot;:&quot;4ffa78cd30c9ed98404cfd5c85e91e7d145bd62e93e3119b101feee78e085659&quot;,&quot;macos&quot;:&quot;917d66bdcc53bb3b130ce6a97077120376fff7774e648035db42d64d1790b959&quot;,&quot;windows&quot;:&quot;3dbebe4bf3f055d3d5892806dcce97706474337ce5f4a6e1efeccc69e664268e&quot;,&quot;windows-legacy&quot;:&quot;474fd2f5e90d102e3f5604f25642052bd5d098ecf0540173080cd102a01d9114&quot;},&quot;skipped&quot;:[],&quot;source_fingerprint&quot;:&quot;42fe5aec3d12674b5cc60d04aa342555fab15671e0305dd643d710c6f3c1030a&quot;,&quot;stats&quot;:{&quot;baseline&quot;:{&quot;INSTALL-GUIDE.md&quot;:20,&quot;LICENSE.txt&quot;:3,&quot;NOTICE.txt&quot;:3,&quot;README-FIRST.txt&quot;:20,&quot;RELEASE-NOTES.md&quot;:20,&quot;SHA256SUMS.txt&quot;:20,&quot;UPDATE-ONLY-MANIFEST.json&quot;:17,&quot;UPDATER-FORMATS.md&quot;:17,&quot;Y2-Rockbox-Beta-v0.2.0-Source-linux.zip&quot;:0,&quot;Y2-Rockbox-Beta-v0.2.0-Source-windows.zip&quot;:0,&quot;Y2-Rockbox-Beta-v0.2.0-Source.zip&quot;:11,&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux-arm64.zip&quot;:0,&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux-legacy.zip&quot;:1,&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux.zip&quot;:2,&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-macos.zip&quot;:4,&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-windows-legacy.zip&quot;:1,&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-windows.zip&quot;:12,&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;:17,&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux-arm64.zip&quot;:0,&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux-legacy.zip&quot;:1,&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux.zip&quot;:3,&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-macos.zip&quot;:6,&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-windows-legacy.zip&quot;:1,&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-windows.zip&quot;:12,&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;:0,&quot;rockbox-y2-beta-v2-release-portrait.png&quot;:17,&quot;rockbox-y2-beta-v2-release-square.png&quot;:17},&quot;generated_at&quot;:&quot;2026-11-24T21:38:58Z&quot;,&quot;retired&quot;:{}},&quot;updater&quot;:{&quot;linux&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable.zip&quot;,&quot;size&quot;:304397377,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-arm64&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable-arm64.zip&quot;,&quot;size&quot;:128413832,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-legacy&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;flash_tool_linux.zip&quot;,&quot;size&quot;:73234593,&quot;tag&quot;:&quot;flash_tool&quot;},&quot;macos&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;Innioasis.Updater.for.Mac.dmg&quot;,&quot;size&quot;:109258325,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Windows-Portable.zip&quot;,&quot;size&quot;:189956744,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows-legacy&quot;:{&quot;driver&quot;:{&quot;digest&quot;:&quot;sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98&quot;,&quot;id&quot;:735816514,&quot;name&quot;:&quot;1.Install.Driver.First.and.Reboot.PC.exe&quot;,&quot;repo&quot;:&quot;y1-community/innioasis-updater&quot;,&quot;size&quot;:9534578,&quot;tag&quot;:&quot;flash_tool&quot;,&quot;updated_at&quot;:&quot;2026-11-11T14:32:21Z&quot;,&quot;url&quot;:&quot;https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe&quot;},&quot;name&quot;:&quot;flash_tool_windows.zip&quot;,&quot;size&quot;:65386356,&quot;tag&quot;:&quot;flash_tool&quot;}},&quot;v&quot;:17} --&gt;
+&lt;!-- portable-mirror:{&quot;assets&quot;:[{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-windows.zip&quot;,&quot;platform&quot;:&quot;windows&quot;,&quot;sha256&quot;:&quot;a22c6b87a1abdae9234f6b380d5f280ee2ba9843b697ecdd0aba5356e675fcd3&quot;,&quot;size&quot;:551724437,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-windows-legacy.zip&quot;,&quot;platform&quot;:&quot;windows-legacy&quot;,&quot;sha256&quot;:&quot;9f21e7ff5c082796447d85b7ba81a0d267750382494fddb45b2fcac0288ae50a&quot;,&quot;size&quot;:436817493,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux.zip&quot;,&quot;platform&quot;:&quot;linux&quot;,&quot;sha256&quot;:&quot;fb46c6d1773c4e2648f8d0690c7d336bdd10c5e79f0222168179b1f4a830f596&quot;,&quot;size&quot;:663661675,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux-arm64.zip&quot;,&quot;platform&quot;:&quot;linux-arm64&quot;,&quot;sha256&quot;:&quot;f77d2e2408a821d0cf82abd8cf8c83faeb363c4ae6aa99294daf5e1394a9ae03&quot;,&quot;size&quot;:488564745,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux-legacy.zip&quot;,&quot;platform&quot;:&quot;linux-legacy&quot;,&quot;sha256&quot;:&quot;cb68f97a818dcd9058f8fb59d16b6a9873f20e627f60486310202397517ad679&quot;,&quot;size&quot;:435231776,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-macos.zip&quot;,&quot;platform&quot;:&quot;macos&quot;,&quot;sha256&quot;:&quot;668ed391f608cf9ed4be89127499ae2baaf9fb7c69434e483cbc458af9bcc51d&quot;,&quot;size&quot;:471234346,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-windows.zip&quot;,&quot;platform&quot;:&quot;windows&quot;,&quot;sha256&quot;:&quot;792dcff7f834fc516efaf6dbb968557c51d5f11d256e81d794be57712ee99a1b&quot;,&quot;size&quot;:551724437,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-windows-legacy.zip&quot;,&quot;platform&quot;:&quot;windows-legacy&quot;,&quot;sha256&quot;:&quot;4d0db0f044850b749d489d0601458c07350b623309c9acd0e17f0f6a887452d9&quot;,&quot;size&quot;:436817511,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux.zip&quot;,&quot;platform&quot;:&quot;linux&quot;,&quot;sha256&quot;:&quot;27958ee79566a37b096c55398b0454efede3b76ff8f2a227e3554946ffa4274f&quot;,&quot;size&quot;:663661675,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux-arm64.zip&quot;,&quot;platform&quot;:&quot;linux-arm64&quot;,&quot;sha256&quot;:&quot;be42823bc2c5cdbc84557094460373d985e49918d5b6e68a70115af37a54fbae&quot;,&quot;size&quot;:488564745,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux-legacy.zip&quot;,&quot;platform&quot;:&quot;linux-legacy&quot;,&quot;sha256&quot;:&quot;77d8aaedc2ce108f83b8324efc90d72a11a7848edd3fe6e19114040f61c38381&quot;,&quot;size&quot;:435231794,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-macos.zip&quot;,&quot;platform&quot;:&quot;macos&quot;,&quot;sha256&quot;:&quot;b03e1e16b63741d8f41cdddeb0873d6e68ed521f2b749f37b3369ac309ffae45&quot;,&quot;size&quot;:471234352,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;}],&quot;built_at&quot;:&quot;2026-12-28T10:51:15Z&quot;,&quot;button_assets&quot;:[{&quot;name&quot;:&quot;release-button-updater.svg&quot;,&quot;size&quot;:1540},{&quot;name&quot;:&quot;release-button-windows.svg&quot;,&quot;size&quot;:1522},{&quot;name&quot;:&quot;release-button-windows-legacy.svg&quot;,&quot;size&quot;:1536},{&quot;name&quot;:&quot;release-button-linux.svg&quot;,&quot;size&quot;:1518},{&quot;name&quot;:&quot;release-button-linux-arm64.svg&quot;,&quot;size&quot;:1510},{&quot;name&quot;:&quot;release-button-linux-legacy.svg&quot;,&quot;size&quot;:1538},{&quot;name&quot;:&quot;release-button-macos.svg&quot;,&quot;size&quot;:1516}],&quot;failures&quot;:[],&quot;fingerprint&quot;:&quot;7c241056417256ecb94d115adf383d827d7eb930d8208944c3fbc35598213489&quot;,&quot;original_asset_sizes&quot;:{&quot;INSTALL-GUIDE.md&quot;:2008,&quot;LICENSE.txt&quot;:15127,&quot;NOTICE.txt&quot;:1010,&quot;README-FIRST.txt&quot;:925,&quot;RELEASE-NOTES.md&quot;:1345,&quot;SHA256SUMS.txt&quot;:1113,&quot;UPDATE-ONLY-MANIFEST.json&quot;:1304,&quot;UPDATER-FORMATS.md&quot;:1095,&quot;Y2-Rockbox-Beta-v0.2.0-Source-r04.zip&quot;:68435579,&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;:361774260,&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;:361774260,&quot;rockbox-y2-beta-v2-release-portrait.png&quot;:2135412,&quot;rockbox-y2-beta-v2-release-square.png&quot;:1758566},&quot;original_assets&quot;:[&quot;INSTALL-GUIDE.md&quot;,&quot;LICENSE.txt&quot;,&quot;NOTICE.txt&quot;,&quot;README-FIRST.txt&quot;,&quot;RELEASE-NOTES.md&quot;,&quot;rockbox-y2-beta-v2-release-portrait.png&quot;,&quot;rockbox-y2-beta-v2-release-square.png&quot;,&quot;SHA256SUMS.txt&quot;,&quot;UPDATE-ONLY-MANIFEST.json&quot;,&quot;UPDATER-FORMATS.md&quot;,&quot;Y2-Rockbox-Beta-v0.2.0-Source-r04.zip&quot;,&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;],&quot;platforms&quot;:{&quot;linux&quot;:&quot;60ebc9ae3acae9425d6ceceac4faaa5c275522f8694d687c7a78c2990fc491eb&quot;,&quot;linux-arm64&quot;:&quot;e1040f98456d3e355d6769a4e9cf052fb8cba0509b0519997b7269d06f634b4d&quot;,&quot;linux-legacy&quot;:&quot;235318af78c3d21317ca717488952b7a06b167c4777acb0d8643fbde31b26628&quot;,&quot;macos&quot;:&quot;c408824ce495e3d5952c37094714a8ccfe1fdd832245098abbf221b91d116d0b&quot;,&quot;windows&quot;:&quot;fce76e0d9a1f387793f657cddf43b7eca93c1047519197a07e65cd17b71f5867&quot;,&quot;windows-legacy&quot;:&quot;6223246acf14c7b4c45a8b154541486b7a2f992543ec07593f1bb0a010960942&quot;},&quot;skipped&quot;:[],&quot;source_fingerprint&quot;:&quot;9df82130babefc9597bda9b3a5256ed37ddcc03e63e2b3cecc60686579944347&quot;,&quot;stats&quot;:{&quot;baseline&quot;:{&quot;INSTALL-GUIDE.md&quot;:22,&quot;LICENSE.txt&quot;:4,&quot;NOTICE.txt&quot;:4,&quot;README-FIRST.txt&quot;:22,&quot;RELEASE-NOTES.md&quot;:22,&quot;SHA256SUMS.txt&quot;:22,&quot;UPDATE-ONLY-MANIFEST.json&quot;:19,&quot;UPDATER-FORMATS.md&quot;:18,&quot;Y2-Rockbox-Beta-v0.2.0-Source-linux.zip&quot;:0,&quot;Y2-Rockbox-Beta-v0.2.0-Source-windows.zip&quot;:0,&quot;Y2-Rockbox-Beta-v0.2.0-Source.zip&quot;:11,&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux-arm64.zip&quot;:1,&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux-legacy.zip&quot;:2,&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux.zip&quot;:3,&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-macos.zip&quot;:6,&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-windows-legacy.zip&quot;:2,&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-windows.zip&quot;:16,&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;:18,&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux-arm64.zip&quot;:1,&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux-legacy.zip&quot;:2,&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux.zip&quot;:4,&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-macos.zip&quot;:7,&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-windows-legacy.zip&quot;:3,&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-windows.zip&quot;:17,&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;:0,&quot;rockbox-y2-beta-v2-release-portrait.png&quot;:18,&quot;rockbox-y2-beta-v2-release-square.png&quot;:18},&quot;generated_at&quot;:&quot;2026-12-28T10:51:15Z&quot;,&quot;retired&quot;:{}},&quot;updater&quot;:{&quot;linux&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable.zip&quot;,&quot;size&quot;:304397377,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-arm64&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable-arm64.zip&quot;,&quot;size&quot;:128413832,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-legacy&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;flash_tool_linux.zip&quot;,&quot;size&quot;:73234593,&quot;tag&quot;:&quot;flash_tool&quot;},&quot;macos&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;Innioasis.Updater.for.Mac.dmg&quot;,&quot;size&quot;:109258325,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Windows-Portable.zip&quot;,&quot;size&quot;:189956744,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows-legacy&quot;:{&quot;driver&quot;:{&quot;digest&quot;:&quot;sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98&quot;,&quot;id&quot;:735816514,&quot;name&quot;:&quot;1.Install.Driver.First.and.Reboot.PC.exe&quot;,&quot;repo&quot;:&quot;y1-community/innioasis-updater&quot;,&quot;size&quot;:9534578,&quot;tag&quot;:&quot;flash_tool&quot;,&quot;updated_at&quot;:&quot;2026-11-11T14:32:21Z&quot;,&quot;url&quot;:&quot;https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe&quot;},&quot;name&quot;:&quot;flash_tool_windows.zip&quot;,&quot;size&quot;:65386356,&quot;tag&quot;:&quot;flash_tool&quot;}},&quot;v&quot;:17} --&gt;
 </content>
   </entry>
   <entry>
@@ -30056,7 +30015,7 @@ The release includes the complete corresponding source, GPL license, and project
     <inni:repo>y1-community/spycemagic-y2-rockbox-mirror</inni:repo>
     <inni:tag_name>v0.2.5-beta</inni:tag_name>
     <inni:name>Portable Flashing Package: V2.5</inni:name>
-    <inni:downloads>9</inni:downloads>
+    <inni:downloads>2</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/INSTALL-GUIDE.md" title="INSTALL-GUIDE.md" length="4237" type="text/markdown; charset=utf-8"/>
     <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/LICENSE.txt" title="LICENSE.txt" length="15127" type="text/plain; charset=utf-8"/>
@@ -30071,8 +30030,9 @@ The release includes the complete corresponding source, GPL license, and project
     <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2-windows-legacy.zip" title="rom_y2-windows-legacy.zip" length="436690157" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2-windows.zip" title="rom_y2-windows.zip" length="551597083" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2.zip" title="rom_y2.zip" length="361644736" type="application/zip"/>
-    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/SHA256SUMS.txt" title="SHA256SUMS.txt" length="674" type="text/plain; charset=utf-8"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/SHA256SUMS.txt" title="SHA256SUMS.txt" length="678" type="text/plain; charset=utf-8"/>
     <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/stats.txt" title="stats.txt" length="4931" type="text/plain; charset=utf-8"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/Y2-Rockbox-V2.5-Source-r07.zip" title="Y2-Rockbox-V2.5-Source-r07.zip" length="69343505" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.5-beta/Y2-Rockbox-V2.5-Source.zip" title="Y2-Rockbox-V2.5-Source.zip" length="72256082" type="application/zip"/>
     <content type="text">&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=spycemagic%2Fy2-rockbox&amp;amp;tag=v0.2.5-beta#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/spycemagic-y2-rockbox-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
@@ -30096,6 +30056,12 @@ The release includes the complete corresponding source, GPL license, and project
   &lt;a href=&quot;https://innioasis.app/firmware.html?repo=spycemagic%2Fy2-rockbox&amp;amp;tag=v0.2.5-beta&amp;amp;asset=rom_y2.zip&amp;amp;platform=linux-legacy&amp;amp;mirror=y1-community%2Fspycemagic-y2-rockbox-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/spycemagic-y2-rockbox-mirror/main/.mirror-assets/release-button-linux-legacy.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for 32-bit Linux for Y2 · Stock - pre-AppImage · SP Flash Tool&quot;&gt;&lt;/a&gt;
   &lt;a href=&quot;https://innioasis.app/firmware.html?repo=spycemagic%2Fy2-rockbox&amp;amp;tag=v0.2.5-beta&amp;amp;asset=rom_y2.zip&amp;amp;platform=macos&amp;amp;mirror=y1-community%2Fspycemagic-y2-rockbox-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/spycemagic-y2-rockbox-mirror/main/.mirror-assets/release-button-macos.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for macOS 12+ for Y2 · Stock - Intel + Apple silicon&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;
+
+---
+
+&gt; **Historical prerelease. No stable Y2 firmware is currently approved.** Historical V2.5 beta. A clean installation erases internal data. Verify backups and recovery before any installation. For source review use [source revision 07](https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/Y2-Rockbox-V2.5-Source-r07.zip) and SHA256SUMS.txt. Automatic GitHub archives omit the populated player submodule.
+&gt;
+&gt; See the [firmware reference](https://github.com/SPYCEMAGIC/Y2-Rockbox/blob/main/docs/releases.md) before using any historical package.
 
 ---
 
@@ -30147,7 +30113,7 @@ first. On macOS, public Updater CE hands the install to the Innioasis Y2 Install
 Tool. On Windows, Updater CE uses its full Y2 installation route. Follow every
 connection prompt and wait for an explicit completion message.
 
-&lt;!-- portable-mirror:{&quot;assets&quot;:[{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-windows.zip&quot;,&quot;platform&quot;:&quot;windows&quot;,&quot;sha256&quot;:&quot;772ef7002b11df6a8fdc5996a5efd21f9d507efa36249723b4e3f5e6e4981082&quot;,&quot;size&quot;:551597083,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-windows-legacy.zip&quot;,&quot;platform&quot;:&quot;windows-legacy&quot;,&quot;sha256&quot;:&quot;f3d3fa7363ae47d4c71358a0d32c109339052cf20782834d62b5761293761368&quot;,&quot;size&quot;:436690157,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-linux.zip&quot;,&quot;platform&quot;:&quot;linux&quot;,&quot;sha256&quot;:&quot;34bdb55b7b65c4530b456a8035e2eefbeaa7d56e85bb8b5a64c2671df0059634&quot;,&quot;size&quot;:663534321,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-linux-arm64.zip&quot;,&quot;platform&quot;:&quot;linux-arm64&quot;,&quot;sha256&quot;:&quot;cb021a3dffe506aaa8e633fb53ef72a0db758b106285abd5d36a45d9c34ab685&quot;,&quot;size&quot;:488437391,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-linux-legacy.zip&quot;,&quot;platform&quot;:&quot;linux-legacy&quot;,&quot;sha256&quot;:&quot;ebb8b4a646e5c03a3387792433dc0f06aa5b326123594ff9aebd8f0dd200e61f&quot;,&quot;size&quot;:435104438,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-macos.zip&quot;,&quot;platform&quot;:&quot;macos&quot;,&quot;sha256&quot;:&quot;6eda0bc176c420995e850492138ab3762672559eff456f473537d820511be5ca&quot;,&quot;size&quot;:471106905,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;}],&quot;built_at&quot;:&quot;2026-12-27T20:13:07Z&quot;,&quot;button_assets&quot;:[{&quot;name&quot;:&quot;release-button-updater.svg&quot;,&quot;size&quot;:1540},{&quot;name&quot;:&quot;release-button-windows.svg&quot;,&quot;size&quot;:1522},{&quot;name&quot;:&quot;release-button-windows-legacy.svg&quot;,&quot;size&quot;:1536},{&quot;name&quot;:&quot;release-button-linux.svg&quot;,&quot;size&quot;:1518},{&quot;name&quot;:&quot;release-button-linux-arm64.svg&quot;,&quot;size&quot;:1510},{&quot;name&quot;:&quot;release-button-linux-legacy.svg&quot;,&quot;size&quot;:1538},{&quot;name&quot;:&quot;release-button-macos.svg&quot;,&quot;size&quot;:1516}],&quot;failures&quot;:[],&quot;fingerprint&quot;:&quot;7a5c5ea98615773a1da79e3ae6cbe755614f53cfa9c11ceb1da6b8aa73c422b5&quot;,&quot;original_asset_sizes&quot;:{&quot;INSTALL-GUIDE.md&quot;:4237,&quot;LICENSE.txt&quot;:15127,&quot;NOTICE.txt&quot;:1010,&quot;README-FIRST.md&quot;:1061,&quot;RELEASE-NOTES.md&quot;:2108,&quot;SHA256SUMS.txt&quot;:674,&quot;Y2-Rockbox-V2.5-Source.zip&quot;:72256082,&quot;rockbox-y2-v2.5-release-square.png&quot;:1585171,&quot;rom_y2.zip&quot;:361644736},&quot;original_assets&quot;:[&quot;INSTALL-GUIDE.md&quot;,&quot;LICENSE.txt&quot;,&quot;NOTICE.txt&quot;,&quot;README-FIRST.md&quot;,&quot;RELEASE-NOTES.md&quot;,&quot;rockbox-y2-v2.5-release-square.png&quot;,&quot;rom_y2.zip&quot;,&quot;SHA256SUMS.txt&quot;,&quot;Y2-Rockbox-V2.5-Source.zip&quot;],&quot;platforms&quot;:{&quot;linux&quot;:&quot;d2dbbbe95258f1572c34236817842af0c544d4a85a653b6c2c2e86a728b4d007&quot;,&quot;linux-arm64&quot;:&quot;661e9703ad71782379f8688efddb73d5daa8c570c13f025ca4245b4e11689cb1&quot;,&quot;linux-legacy&quot;:&quot;62317a35a13cde6e50ada58e7c15e2ea139fd7a37bd49d9183edcc599f1e4265&quot;,&quot;macos&quot;:&quot;f62cfa78c308a706b3d87ae9a1f5042540b8ad8d64d137cad322b4b0a48c9732&quot;,&quot;windows&quot;:&quot;84de439d3bb63c22f2bcfce4719c73a1c33d376d7536b3f4bdca203800b4bfdf&quot;,&quot;windows-legacy&quot;:&quot;7b7e886da041e8b5b9742ec601fd7e2eb8eb8aac28a73ac390cee2fc3bffac11&quot;},&quot;skipped&quot;:[],&quot;source_fingerprint&quot;:&quot;ac83b0dcbc887c2e613a2f8297c43b1884ed650342151d84691f5c77dac284cb&quot;,&quot;stats&quot;:{&quot;baseline&quot;:{},&quot;generated_at&quot;:&quot;2026-12-27T20:13:07Z&quot;,&quot;retired&quot;:{}},&quot;updater&quot;:{&quot;linux&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable.zip&quot;,&quot;size&quot;:304397377,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-arm64&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable-arm64.zip&quot;,&quot;size&quot;:128413832,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-legacy&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;flash_tool_linux.zip&quot;,&quot;size&quot;:73234593,&quot;tag&quot;:&quot;flash_tool&quot;},&quot;macos&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;Innioasis.Updater.for.Mac.dmg&quot;,&quot;size&quot;:109258325,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Windows-Portable.zip&quot;,&quot;size&quot;:189956744,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows-legacy&quot;:{&quot;driver&quot;:{&quot;digest&quot;:&quot;sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98&quot;,&quot;id&quot;:735816514,&quot;name&quot;:&quot;1.Install.Driver.First.and.Reboot.PC.exe&quot;,&quot;repo&quot;:&quot;y1-community/innioasis-updater&quot;,&quot;size&quot;:9534578,&quot;tag&quot;:&quot;flash_tool&quot;,&quot;updated_at&quot;:&quot;2026-11-11T14:32:21Z&quot;,&quot;url&quot;:&quot;https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe&quot;},&quot;name&quot;:&quot;flash_tool_windows.zip&quot;,&quot;size&quot;:65386356,&quot;tag&quot;:&quot;flash_tool&quot;}},&quot;v&quot;:17} --&gt;
+&lt;!-- portable-mirror:{&quot;assets&quot;:[{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-windows.zip&quot;,&quot;platform&quot;:&quot;windows&quot;,&quot;sha256&quot;:&quot;2e6f9f6f31901939977a6710d31bd0f5758518ba9972c806794e9ec9a4c62d03&quot;,&quot;size&quot;:551597083,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-windows-legacy.zip&quot;,&quot;platform&quot;:&quot;windows-legacy&quot;,&quot;sha256&quot;:&quot;588cbf229b5bfd4fee3b57f545e27c890d0dabaa2b8dd61b6d99e4568005329c&quot;,&quot;size&quot;:436690157,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-linux.zip&quot;,&quot;platform&quot;:&quot;linux&quot;,&quot;sha256&quot;:&quot;48e12c616793c5df8bf969c80e1c001be9ae171252741d3183d69fba5ccb95eb&quot;,&quot;size&quot;:663534321,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-linux-arm64.zip&quot;,&quot;platform&quot;:&quot;linux-arm64&quot;,&quot;sha256&quot;:&quot;1efa06171ee5f0c5a87748c706e8ccfa7da5f0699f37967f30fbbf2fb01d69a7&quot;,&quot;size&quot;:488437391,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-linux-legacy.zip&quot;,&quot;platform&quot;:&quot;linux-legacy&quot;,&quot;sha256&quot;:&quot;154a148db2f00431659fc591001999e659193a30e90bf73f238a0b45f9149433&quot;,&quot;size&quot;:435104438,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-macos.zip&quot;,&quot;platform&quot;:&quot;macos&quot;,&quot;sha256&quot;:&quot;0201e2fa923af8cfcb5fe6b285ed5297b96b86f989c628661297f1c9967b6986&quot;,&quot;size&quot;:471106905,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;}],&quot;built_at&quot;:&quot;2026-12-28T11:01:17Z&quot;,&quot;button_assets&quot;:[{&quot;name&quot;:&quot;release-button-updater.svg&quot;,&quot;size&quot;:1540},{&quot;name&quot;:&quot;release-button-windows.svg&quot;,&quot;size&quot;:1522},{&quot;name&quot;:&quot;release-button-windows-legacy.svg&quot;,&quot;size&quot;:1536},{&quot;name&quot;:&quot;release-button-linux.svg&quot;,&quot;size&quot;:1518},{&quot;name&quot;:&quot;release-button-linux-arm64.svg&quot;,&quot;size&quot;:1510},{&quot;name&quot;:&quot;release-button-linux-legacy.svg&quot;,&quot;size&quot;:1538},{&quot;name&quot;:&quot;release-button-macos.svg&quot;,&quot;size&quot;:1516}],&quot;failures&quot;:[],&quot;fingerprint&quot;:&quot;e81bd7bf523391fa7b42a2d0e4b1089659ee2ab4716fb555c8590916133f5b78&quot;,&quot;original_asset_sizes&quot;:{&quot;INSTALL-GUIDE.md&quot;:4237,&quot;LICENSE.txt&quot;:15127,&quot;NOTICE.txt&quot;:1010,&quot;README-FIRST.md&quot;:1061,&quot;RELEASE-NOTES.md&quot;:2108,&quot;SHA256SUMS.txt&quot;:678,&quot;Y2-Rockbox-V2.5-Source-r07.zip&quot;:69343505,&quot;rockbox-y2-v2.5-release-square.png&quot;:1585171,&quot;rom_y2.zip&quot;:361644736},&quot;original_assets&quot;:[&quot;INSTALL-GUIDE.md&quot;,&quot;LICENSE.txt&quot;,&quot;NOTICE.txt&quot;,&quot;README-FIRST.md&quot;,&quot;RELEASE-NOTES.md&quot;,&quot;rockbox-y2-v2.5-release-square.png&quot;,&quot;rom_y2.zip&quot;,&quot;SHA256SUMS.txt&quot;,&quot;Y2-Rockbox-V2.5-Source-r07.zip&quot;],&quot;platforms&quot;:{&quot;linux&quot;:&quot;ddd7d37e253a999f40c39ee53f63c0ac39a138355d2e94b32d1a733add50c102&quot;,&quot;linux-arm64&quot;:&quot;2dd11d469944f1d97bfd330e158c927808305d2c9ebb4b43de96a2c388cf7239&quot;,&quot;linux-legacy&quot;:&quot;a064780ea34346d8842f818717e005c36ee1ec4b7a4e813e46dc5a4b330ebce8&quot;,&quot;macos&quot;:&quot;55e9ec89bb87c250740e1775252d739e5469f9190efc54ad9ed2bb20748b76fa&quot;,&quot;windows&quot;:&quot;cd3d88f2391883b9af60a4ce62d837906c8111827597fb3fc623465b5797bfed&quot;,&quot;windows-legacy&quot;:&quot;de5a99b4e1c8eb86afcb634fce68f7dfb5d13d0af65de430fbf1835201b9c4cb&quot;},&quot;skipped&quot;:[],&quot;source_fingerprint&quot;:&quot;12368750ed599c758a65efa0a14ad126298b77ecb7afc69e6b74571d86c656e1&quot;,&quot;stats&quot;:{&quot;baseline&quot;:{&quot;INSTALL-GUIDE.md&quot;:1,&quot;LICENSE.txt&quot;:1,&quot;NOTICE.txt&quot;:1,&quot;README-FIRST.md&quot;:2,&quot;RELEASE-NOTES.md&quot;:2,&quot;SHA256SUMS.txt&quot;:1,&quot;Y2-Rockbox-V2.5-Source.zip&quot;:0,&quot;rockbox-y2-v2.5-release-square.png&quot;:1,&quot;rom_y2-linux-arm64.zip&quot;:1,&quot;rom_y2-linux-legacy.zip&quot;:1,&quot;rom_y2-linux.zip&quot;:1,&quot;rom_y2-macos.zip&quot;:1,&quot;rom_y2-windows-legacy.zip&quot;:1,&quot;rom_y2-windows.zip&quot;:2,&quot;rom_y2.zip&quot;:2},&quot;generated_at&quot;:&quot;2026-12-28T11:01:17Z&quot;,&quot;retired&quot;:{}},&quot;updater&quot;:{&quot;linux&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable.zip&quot;,&quot;size&quot;:304397377,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-arm64&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable-arm64.zip&quot;,&quot;size&quot;:128413832,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-legacy&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;flash_tool_linux.zip&quot;,&quot;size&quot;:73234593,&quot;tag&quot;:&quot;flash_tool&quot;},&quot;macos&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;Innioasis.Updater.for.Mac.dmg&quot;,&quot;size&quot;:109258325,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Windows-Portable.zip&quot;,&quot;size&quot;:189956744,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows-legacy&quot;:{&quot;driver&quot;:{&quot;digest&quot;:&quot;sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98&quot;,&quot;id&quot;:735816514,&quot;name&quot;:&quot;1.Install.Driver.First.and.Reboot.PC.exe&quot;,&quot;repo&quot;:&quot;y1-community/innioasis-updater&quot;,&quot;size&quot;:9534578,&quot;tag&quot;:&quot;flash_tool&quot;,&quot;updated_at&quot;:&quot;2026-11-11T14:32:21Z&quot;,&quot;url&quot;:&quot;https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe&quot;},&quot;name&quot;:&quot;flash_tool_windows.zip&quot;,&quot;size&quot;:65386356,&quot;tag&quot;:&quot;flash_tool&quot;}},&quot;v&quot;:17} --&gt;
 </content>
   </entry>
   <entry>
@@ -30159,7 +30125,7 @@ connection prompt and wait for an explicit completion message.
     <inni:repo>y1-community/spycemagic-y2-rockbox-mirror</inni:repo>
     <inni:tag_name>v0.2.0-beta</inni:tag_name>
     <inni:name>Portable Flashing Package: Rockbox Y2 Beta V2</inni:name>
-    <inni:downloads>13</inni:downloads>
+    <inni:downloads>1</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/INSTALL-GUIDE.md" title="INSTALL-GUIDE.md" length="2008" type="text/markdown; charset=utf-8"/>
     <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/LICENSE.txt" title="LICENSE.txt" length="15127" type="text/plain; charset=utf-8"/>
@@ -30168,10 +30134,11 @@ connection prompt and wait for an explicit completion message.
     <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/RELEASE-NOTES.md" title="RELEASE-NOTES.md" length="1345" type="text/markdown; charset=utf-8"/>
     <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/rockbox-y2-beta-v2-release-portrait.png" title="rockbox-y2-beta-v2-release-portrait.png" length="2135412" type="image/png"/>
     <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/rockbox-y2-beta-v2-release-square.png" title="rockbox-y2-beta-v2-release-square.png" length="1758566" type="image/png"/>
-    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/SHA256SUMS.txt" title="SHA256SUMS.txt" length="1109" type="text/plain; charset=utf-8"/>
-    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/stats.txt" title="stats.txt" length="7651" type="text/plain; charset=utf-8"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/SHA256SUMS.txt" title="SHA256SUMS.txt" length="1113" type="text/plain; charset=utf-8"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/stats.txt" title="stats.txt" length="7650" type="text/plain; charset=utf-8"/>
     <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/UPDATE-ONLY-MANIFEST.json" title="UPDATE-ONLY-MANIFEST.json" length="1304" type="application/json"/>
     <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/UPDATER-FORMATS.md" title="UPDATER-FORMATS.md" length="1095" type="text/markdown; charset=utf-8"/>
+    <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Source-r04.zip" title="Y2-Rockbox-Beta-v0.2.0-Source-r04.zip" length="68435579" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Source.zip" title="Y2-Rockbox-Beta-v0.2.0-Source.zip" length="71659189" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux-arm64.zip" title="Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux-arm64.zip" length="488564783" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/y1-community/spycemagic-y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux-legacy.zip" title="Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux-legacy.zip" length="435231920" type="application/zip"/>
@@ -30209,6 +30176,14 @@ connection prompt and wait for an explicit completion message.
   &lt;a href=&quot;https://innioasis.app/firmware.html?repo=spycemagic%2Fy2-rockbox&amp;amp;tag=v0.2.0-beta&amp;amp;asset=Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&amp;amp;platform=linux-legacy&amp;amp;mirror=y1-community%2Fspycemagic-y2-rockbox-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/spycemagic-y2-rockbox-mirror/main/.mirror-assets/release-button-linux-legacy.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for 32-bit Linux for Y2 · Stock - pre-AppImage · SP Flash Tool&quot;&gt;&lt;/a&gt;
   &lt;a href=&quot;https://innioasis.app/firmware.html?repo=spycemagic%2Fy2-rockbox&amp;amp;tag=v0.2.0-beta&amp;amp;asset=Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&amp;amp;platform=macos&amp;amp;mirror=y1-community%2Fspycemagic-y2-rockbox-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/spycemagic-y2-rockbox-mirror/main/.mirror-assets/release-button-macos.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for macOS 12+ for Y2 · Stock - Intel + Apple silicon&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;
+
+---
+
+&gt; **Historical source correction** — Use `Y2-Rockbox-Beta-v0.2.0-Source-r04.zip` and the updated `SHA256SUMS.txt`. The archive documents rebuild comparisons and resource differences. Historical firmware and installer bytes are unchanged.
+&gt;
+&gt; **Historical prerelease. No stable Y2 firmware is currently approved.** Update only for the matching Stock 3.1.7 baseline. This five-image package cannot restore an erased player. Avoid mirrored portable installers. Never use a full erase with this update.
+&gt;
+&gt; See the [firmware reference](https://github.com/SPYCEMAGIC/Y2-Rockbox/blob/main/docs/releases.md) before using any historical package.
 
 ---
 
@@ -30264,7 +30239,7 @@ V3 is expected to cover that presentation polish plus lyrics/theme diagnostics,
 high-resolution FLAC stability, DAC/wired-audio qualification, PictureFlow
 polish, and database/playlist presentation controls.
 
-&lt;!-- portable-mirror:{&quot;assets&quot;:[{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-windows.zip&quot;,&quot;platform&quot;:&quot;windows&quot;,&quot;sha256&quot;:&quot;6f179b613faea0c83c0b36c0dc53e70c8791d567956d1853ba454c99555d2f25&quot;,&quot;size&quot;:551724475,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-windows-legacy.zip&quot;,&quot;platform&quot;:&quot;windows-legacy&quot;,&quot;sha256&quot;:&quot;a7d6c0bf390c3f3aa94304ba15b21d06c34bde40a4e3a7ee2d40f8141cf9a0af&quot;,&quot;size&quot;:436817641,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux.zip&quot;,&quot;platform&quot;:&quot;linux&quot;,&quot;sha256&quot;:&quot;ce889ef55e3077b4dfd8ccaf75a72673abb9065c1aed9c983ad8564215cc4a80&quot;,&quot;size&quot;:663661713,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux-arm64.zip&quot;,&quot;platform&quot;:&quot;linux-arm64&quot;,&quot;sha256&quot;:&quot;9d76d347f97a7568ca84e72d0e14b1c7b0ebf044a5d88b77ba79fa0dad2a7b44&quot;,&quot;size&quot;:488564783,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux-legacy.zip&quot;,&quot;platform&quot;:&quot;linux-legacy&quot;,&quot;sha256&quot;:&quot;6bec236dafeca005d92d53cff75298e92bc5bba4f6bfc60f96de05a20389917c&quot;,&quot;size&quot;:435231920,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-macos.zip&quot;,&quot;platform&quot;:&quot;macos&quot;,&quot;sha256&quot;:&quot;33ac5955441b4e7714c58eba9e26ccf7da4cc0bf89115372fc9890cffdec9e55&quot;,&quot;size&quot;:471234382,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-windows.zip&quot;,&quot;platform&quot;:&quot;windows&quot;,&quot;sha256&quot;:&quot;502e357d9225b9e55ac01aa2c23e0b39f273a76944ab3c0f96fd9e4bfe71c6cb&quot;,&quot;size&quot;:551724475,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-windows-legacy.zip&quot;,&quot;platform&quot;:&quot;windows-legacy&quot;,&quot;sha256&quot;:&quot;f6404c59ab8546e423fe4bc06e1290e097b4f2d8e2acbb3d782bfa89323dcca5&quot;,&quot;size&quot;:436817657,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux.zip&quot;,&quot;platform&quot;:&quot;linux&quot;,&quot;sha256&quot;:&quot;e42fa44353cbb0d80f2ce72087c6592e29a77fc9791bdaac389a778c22de64e7&quot;,&quot;size&quot;:663661713,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux-arm64.zip&quot;,&quot;platform&quot;:&quot;linux-arm64&quot;,&quot;sha256&quot;:&quot;f48b446f82456eb8188f2493b393c205d299f6869171234b680b4aeadfab0d93&quot;,&quot;size&quot;:488564783,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux-legacy.zip&quot;,&quot;platform&quot;:&quot;linux-legacy&quot;,&quot;sha256&quot;:&quot;49cd5212c4fd113ce9564161c9d65377f79f57037d136adb7bb94a900e994133&quot;,&quot;size&quot;:435231938,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-macos.zip&quot;,&quot;platform&quot;:&quot;macos&quot;,&quot;sha256&quot;:&quot;612ece1a29360a1ea156226e8dafc1f4eaac3dcbabe7a75a105860361e8a5fbd&quot;,&quot;size&quot;:471234387,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;}],&quot;built_at&quot;:&quot;2026-12-27T20:05:31Z&quot;,&quot;button_assets&quot;:[{&quot;name&quot;:&quot;release-button-updater.svg&quot;,&quot;size&quot;:1540},{&quot;name&quot;:&quot;release-button-windows.svg&quot;,&quot;size&quot;:1522},{&quot;name&quot;:&quot;release-button-windows-legacy.svg&quot;,&quot;size&quot;:1536},{&quot;name&quot;:&quot;release-button-linux.svg&quot;,&quot;size&quot;:1518},{&quot;name&quot;:&quot;release-button-linux-arm64.svg&quot;,&quot;size&quot;:1510},{&quot;name&quot;:&quot;release-button-linux-legacy.svg&quot;,&quot;size&quot;:1538},{&quot;name&quot;:&quot;release-button-macos.svg&quot;,&quot;size&quot;:1516}],&quot;failures&quot;:[],&quot;fingerprint&quot;:&quot;a829a4b09f3a9db2ec28f1ba7f189f5d3a43110875a12ef151d3ff4ffb924aa4&quot;,&quot;original_asset_sizes&quot;:{&quot;INSTALL-GUIDE.md&quot;:2008,&quot;LICENSE.txt&quot;:15127,&quot;NOTICE.txt&quot;:1010,&quot;README-FIRST.txt&quot;:925,&quot;RELEASE-NOTES.md&quot;:1345,&quot;SHA256SUMS.txt&quot;:1109,&quot;UPDATE-ONLY-MANIFEST.json&quot;:1304,&quot;UPDATER-FORMATS.md&quot;:1095,&quot;Y2-Rockbox-Beta-v0.2.0-Source.zip&quot;:71659189,&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;:361774260,&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;:361774260,&quot;rockbox-y2-beta-v2-release-portrait.png&quot;:2135412,&quot;rockbox-y2-beta-v2-release-square.png&quot;:1758566},&quot;original_assets&quot;:[&quot;INSTALL-GUIDE.md&quot;,&quot;LICENSE.txt&quot;,&quot;NOTICE.txt&quot;,&quot;README-FIRST.txt&quot;,&quot;RELEASE-NOTES.md&quot;,&quot;rockbox-y2-beta-v2-release-portrait.png&quot;,&quot;rockbox-y2-beta-v2-release-square.png&quot;,&quot;SHA256SUMS.txt&quot;,&quot;UPDATE-ONLY-MANIFEST.json&quot;,&quot;UPDATER-FORMATS.md&quot;,&quot;Y2-Rockbox-Beta-v0.2.0-Source.zip&quot;,&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;],&quot;platforms&quot;:{&quot;linux&quot;:&quot;97b27571cc7a6469efc4d8f488f7e772032b4691b30d4ba86ebb8e8f845489c2&quot;,&quot;linux-arm64&quot;:&quot;6a9aae77494e77ac027b0fffb5a1dd57ed71450945b5957935422ba046d9fdf5&quot;,&quot;linux-legacy&quot;:&quot;28ce37032dd8b3b3f520cd7a6f28b5830b3c36b73f1160d4e513fdfb36a5b5ea&quot;,&quot;macos&quot;:&quot;15a370df71a67930a79ee241a29921b42436e1836f2f27ce3416c06d0612d366&quot;,&quot;windows&quot;:&quot;999b2c597d94c93881214790bec15d2a1df44561ca862c69132b08381b7acd47&quot;,&quot;windows-legacy&quot;:&quot;02f9dd1455e09af071291817c52c022f1461b61c541d62b54eee20c7943ceb3e&quot;},&quot;skipped&quot;:[],&quot;source_fingerprint&quot;:&quot;42fe5aec3d12674b5cc60d04aa342555fab15671e0305dd643d710c6f3c1030a&quot;,&quot;stats&quot;:{&quot;baseline&quot;:{},&quot;generated_at&quot;:&quot;2026-12-27T20:05:31Z&quot;,&quot;retired&quot;:{}},&quot;updater&quot;:{&quot;linux&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable.zip&quot;,&quot;size&quot;:304397377,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-arm64&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable-arm64.zip&quot;,&quot;size&quot;:128413832,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-legacy&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;flash_tool_linux.zip&quot;,&quot;size&quot;:73234593,&quot;tag&quot;:&quot;flash_tool&quot;},&quot;macos&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;Innioasis.Updater.for.Mac.dmg&quot;,&quot;size&quot;:109258325,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Windows-Portable.zip&quot;,&quot;size&quot;:189956744,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows-legacy&quot;:{&quot;driver&quot;:{&quot;digest&quot;:&quot;sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98&quot;,&quot;id&quot;:735816514,&quot;name&quot;:&quot;1.Install.Driver.First.and.Reboot.PC.exe&quot;,&quot;repo&quot;:&quot;y1-community/innioasis-updater&quot;,&quot;size&quot;:9534578,&quot;tag&quot;:&quot;flash_tool&quot;,&quot;updated_at&quot;:&quot;2026-11-11T14:32:21Z&quot;,&quot;url&quot;:&quot;https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe&quot;},&quot;name&quot;:&quot;flash_tool_windows.zip&quot;,&quot;size&quot;:65386356,&quot;tag&quot;:&quot;flash_tool&quot;}},&quot;v&quot;:17} --&gt;
+&lt;!-- portable-mirror:{&quot;assets&quot;:[{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-windows.zip&quot;,&quot;platform&quot;:&quot;windows&quot;,&quot;sha256&quot;:&quot;64fe7bdd8fcc407f51b67404988f361373a5ac9dd94d06035a6373fe21001b50&quot;,&quot;size&quot;:551724475,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-windows-legacy.zip&quot;,&quot;platform&quot;:&quot;windows-legacy&quot;,&quot;sha256&quot;:&quot;f71f185bdcb40dcccb3fa117c00f5ebecf6e3d6201f86a581c0b57c29c60d545&quot;,&quot;size&quot;:436817641,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux.zip&quot;,&quot;platform&quot;:&quot;linux&quot;,&quot;sha256&quot;:&quot;01a068f9f6c80c9515ab7be23b297d0f659e8376a6025140725ffddd99461963&quot;,&quot;size&quot;:663661713,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux-arm64.zip&quot;,&quot;platform&quot;:&quot;linux-arm64&quot;,&quot;sha256&quot;:&quot;56e5f5cfe7de9407f9e34d9fd523ef1fca8badaa024e65bfd2d351a0bb0f387c&quot;,&quot;size&quot;:488564783,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux-legacy.zip&quot;,&quot;platform&quot;:&quot;linux-legacy&quot;,&quot;sha256&quot;:&quot;2b51057a0746a21662129151a532654238ad53e856ab41c20f1a2942a3640db2&quot;,&quot;size&quot;:435231920,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-macos.zip&quot;,&quot;platform&quot;:&quot;macos&quot;,&quot;sha256&quot;:&quot;394d17f774f18687dd082836140dbf86b252f480615006e0d41e56615dc6e969&quot;,&quot;size&quot;:471234382,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-windows.zip&quot;,&quot;platform&quot;:&quot;windows&quot;,&quot;sha256&quot;:&quot;d153710853f3b8517bdcbc75de57ddcf92da1006dc173f981acacfeeb8348dd3&quot;,&quot;size&quot;:551724475,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-windows-legacy.zip&quot;,&quot;platform&quot;:&quot;windows-legacy&quot;,&quot;sha256&quot;:&quot;0592037fb754fd5c8f926622975f0dc0d81d2c1440c4d20cb6e3ae029c396bf4&quot;,&quot;size&quot;:436817657,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux.zip&quot;,&quot;platform&quot;:&quot;linux&quot;,&quot;sha256&quot;:&quot;d72cd7cfc3dca0b88e7c1512d9d69fadc6d3eb55b575a49c8ccfbd289d9dc501&quot;,&quot;size&quot;:663661713,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux-arm64.zip&quot;,&quot;platform&quot;:&quot;linux-arm64&quot;,&quot;sha256&quot;:&quot;1c2a131bd82e8c7644e42e24f564fcac2ba059ec597acd1eb75317e7c5165824&quot;,&quot;size&quot;:488564783,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux-legacy.zip&quot;,&quot;platform&quot;:&quot;linux-legacy&quot;,&quot;sha256&quot;:&quot;ae1bf4e0eee3806adeb36ddbb214da1fcb4114368b8a9cd44596ab8380901dec&quot;,&quot;size&quot;:435231938,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-macos.zip&quot;,&quot;platform&quot;:&quot;macos&quot;,&quot;sha256&quot;:&quot;9ac51c4133fbdf08ea8450241bcc88156de24478d661de07594f4e7bf18557b6&quot;,&quot;size&quot;:471234387,&quot;source_asset&quot;:&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;,&quot;type&quot;:&quot;Stock&quot;}],&quot;built_at&quot;:&quot;2026-12-28T10:53:17Z&quot;,&quot;button_assets&quot;:[{&quot;name&quot;:&quot;release-button-updater.svg&quot;,&quot;size&quot;:1540},{&quot;name&quot;:&quot;release-button-windows.svg&quot;,&quot;size&quot;:1522},{&quot;name&quot;:&quot;release-button-windows-legacy.svg&quot;,&quot;size&quot;:1536},{&quot;name&quot;:&quot;release-button-linux.svg&quot;,&quot;size&quot;:1518},{&quot;name&quot;:&quot;release-button-linux-arm64.svg&quot;,&quot;size&quot;:1510},{&quot;name&quot;:&quot;release-button-linux-legacy.svg&quot;,&quot;size&quot;:1538},{&quot;name&quot;:&quot;release-button-macos.svg&quot;,&quot;size&quot;:1516}],&quot;failures&quot;:[],&quot;fingerprint&quot;:&quot;df33e28bd9cceb5c219a3abaa0d821baf86deca35f60c9d691c62137de505df4&quot;,&quot;original_asset_sizes&quot;:{&quot;INSTALL-GUIDE.md&quot;:2008,&quot;LICENSE.txt&quot;:15127,&quot;NOTICE.txt&quot;:1010,&quot;README-FIRST.txt&quot;:925,&quot;RELEASE-NOTES.md&quot;:1345,&quot;SHA256SUMS.txt&quot;:1113,&quot;UPDATE-ONLY-MANIFEST.json&quot;:1304,&quot;UPDATER-FORMATS.md&quot;:1095,&quot;Y2-Rockbox-Beta-v0.2.0-Source-r04.zip&quot;:68435579,&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;:361774260,&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;:361774260,&quot;rockbox-y2-beta-v2-release-portrait.png&quot;:2135412,&quot;rockbox-y2-beta-v2-release-square.png&quot;:1758566},&quot;original_assets&quot;:[&quot;INSTALL-GUIDE.md&quot;,&quot;LICENSE.txt&quot;,&quot;NOTICE.txt&quot;,&quot;README-FIRST.txt&quot;,&quot;RELEASE-NOTES.md&quot;,&quot;rockbox-y2-beta-v2-release-portrait.png&quot;,&quot;rockbox-y2-beta-v2-release-square.png&quot;,&quot;SHA256SUMS.txt&quot;,&quot;UPDATE-ONLY-MANIFEST.json&quot;,&quot;UPDATER-FORMATS.md&quot;,&quot;Y2-Rockbox-Beta-v0.2.0-Source-r04.zip&quot;,&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;,&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;],&quot;platforms&quot;:{&quot;linux&quot;:&quot;45b72cbea4f7159d20a8e25edae805af17e1c5bac49055068d5c4169cb0d4d14&quot;,&quot;linux-arm64&quot;:&quot;633433cd08fff2a4bfd5d44e6ed98595d031d9cf734d0a70750ea7e7482b9214&quot;,&quot;linux-legacy&quot;:&quot;a01e5191c3571c00ab5cd4c870b98a74279926d9fb49389536a23c99d214a6a1&quot;,&quot;macos&quot;:&quot;f438be6ef1314c057802dc21cfae4c2b3ed361283dbfa3febc9627bb7ea6b734&quot;,&quot;windows&quot;:&quot;79f30a40ce061ac5fc15b7b7f270d57b017a469ea5a5489992a0950895a315e8&quot;,&quot;windows-legacy&quot;:&quot;01743650eacbc4c05ca5494f5ba5620c38ac61cc24c6173daac21b0dbe4d9534&quot;},&quot;skipped&quot;:[],&quot;source_fingerprint&quot;:&quot;9df82130babefc9597bda9b3a5256ed37ddcc03e63e2b3cecc60686579944347&quot;,&quot;stats&quot;:{&quot;baseline&quot;:{&quot;INSTALL-GUIDE.md&quot;:1,&quot;LICENSE.txt&quot;:0,&quot;NOTICE.txt&quot;:0,&quot;README-FIRST.txt&quot;:1,&quot;RELEASE-NOTES.md&quot;:1,&quot;SHA256SUMS.txt&quot;:1,&quot;UPDATE-ONLY-MANIFEST.json&quot;:1,&quot;UPDATER-FORMATS.md&quot;:1,&quot;Y2-Rockbox-Beta-v0.2.0-Source.zip&quot;:0,&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux-arm64.zip&quot;:1,&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux-legacy.zip&quot;:1,&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux.zip&quot;:1,&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-macos.zip&quot;:1,&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-windows-legacy.zip&quot;:1,&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-windows.zip&quot;:1,&quot;Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip&quot;:0,&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux-arm64.zip&quot;:1,&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux-legacy.zip&quot;:1,&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux.zip&quot;:1,&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-macos.zip&quot;:1,&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-windows-legacy.zip&quot;:1,&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-windows.zip&quot;:1,&quot;Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip&quot;:1,&quot;rockbox-y2-beta-v2-release-portrait.png&quot;:1,&quot;rockbox-y2-beta-v2-release-square.png&quot;:1},&quot;generated_at&quot;:&quot;2026-12-28T10:53:17Z&quot;,&quot;retired&quot;:{}},&quot;updater&quot;:{&quot;linux&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable.zip&quot;,&quot;size&quot;:304397377,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-arm64&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable-arm64.zip&quot;,&quot;size&quot;:128413832,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-legacy&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;flash_tool_linux.zip&quot;,&quot;size&quot;:73234593,&quot;tag&quot;:&quot;flash_tool&quot;},&quot;macos&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;Innioasis.Updater.for.Mac.dmg&quot;,&quot;size&quot;:109258325,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Windows-Portable.zip&quot;,&quot;size&quot;:189956744,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows-legacy&quot;:{&quot;driver&quot;:{&quot;digest&quot;:&quot;sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98&quot;,&quot;id&quot;:735816514,&quot;name&quot;:&quot;1.Install.Driver.First.and.Reboot.PC.exe&quot;,&quot;repo&quot;:&quot;y1-community/innioasis-updater&quot;,&quot;size&quot;:9534578,&quot;tag&quot;:&quot;flash_tool&quot;,&quot;updated_at&quot;:&quot;2026-11-11T14:32:21Z&quot;,&quot;url&quot;:&quot;https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe&quot;},&quot;name&quot;:&quot;flash_tool_windows.zip&quot;,&quot;size&quot;:65386356,&quot;tag&quot;:&quot;flash_tool&quot;}},&quot;v&quot;:17} --&gt;
 </content>
   </entry>
   <entry>
@@ -30325,6 +30300,12 @@ polish, and database/playlist presentation controls.
 
 ---
 
+&gt; **Historical prerelease. No stable Y2 firmware is currently approved.** Historical V1 beta. This is an older full installation package. The generic filename rom_y2.zip is reused in later versions. The original release notes give the ROM checksum separately.
+&gt;
+&gt; See the [firmware reference](https://github.com/SPYCEMAGIC/Y2-Rockbox/blob/main/docs/releases.md) before using any historical package.
+
+---
+
 Y2 Rockbox Beta v0.1.0 for the Innioasis Y2.
 
 This beta uses the physically tested V88 firmware base. The release filename is new, but the firmware ZIP is byte-for-byte identical to the tested V88 package.
@@ -30373,10 +30354,10 @@ The release includes the complete corresponding source, GPL license, and project
     <inni:repo>y1-community/repriseos-vpod</inni:repo>
     <inni:tag_name>0.5.5</inni:tag_name>
     <inni:name>RepriseOS 0.5.5 for Innioasis Y2</inni:name>
-    <inni:downloads>13</inni:downloads>
+    <inni:downloads>10</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/updater.png</inni:icon_url>
-    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/rom_y2.zip" title="rom_y2.zip" length="267075777" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/rom_y2.zip" title="rom_y2.zip" length="267077367" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/SHA256SUMS" title="SHA256SUMS" length="77" type="application/octet-stream"/>
     <content type="text">Preview development build. Not a finished release.
 
@@ -30396,88 +30377,50 @@ Install:
 
 - Back up your card and music first. Flashing erases the player. A new microSD card is set up as FAT32.
 
-What changed in this build (r14, 28 December 2026):
+What changed in this build (r15, 28 December 2026):
 
-- USB disk pages in the iPod: when a computer connects in Alternative USB
-  mode and Sync/Connect is chosen, a RepriseOS guest stays on screen and now
-  draws the iPod classic&#x27;s own disk pages from the stock OSOS 2.0.5 artwork:
-  the orange disc with the plug (Connected, Eject before disconnecting.), the
-  turning sync arrows (Synchronizing, Do not disconnect.) and the disconnect
-  plug with the bottom bar filled to the host battery level (OK to Disconnect),
-  in Light and Dark looks. This is usb-sync-charge 0.2.0; the battery line
-  comes from the host power gauge.
+- Playback speed and freezes: music and game audio no longer stutter and the
+  interface no longer freezes at the same regular pace. The r14 shadow-frame
+  path waited for vertical blanking and copied the whole 480x360 frame on
+  every present; that is removed and the panel presents directly again. The
+  500 ms panel diagnostics pass also samples 16 times fewer pixels. Screen
+  tearing on fast redraws can show again; a double-buffered panel path is
+  still to do.
 
-- On-screen keyboards: Next types a space on every field now (RepriseOS
-  shared keyboard, Iridium text fields and the Linux desktop keyboard).
-  Menu/Back on a Wi-Fi password field slides the keyboard tray away and opens
-  the sliding Connect / Change Password / Back to List toolbar; search fields
-  keep their old behaviour. The RepriseOS Wi-Fi and YouTube Music extensions
-  were rebuilt with the new shared keyboard.
+- Removed input devices: if a /dev/input/event* node disappears (for example
+  a test key device that was removed), podium-emulator now closes and forgets
+  it instead of spinning the main loop on POLLHUP. This was the source of the
+  periodic 185-226 ms audio gaps and the frozen interface measured on the Y2.
 
-- Keyboard strip: the shared on-screen keyboard now draws its key strip in
-  one pass with whole labels only, so the 1 ms edge-key redraw flicker is
-  gone. The RepriseOS Wi-Fi and YouTube Music extensions were rebuilt with
-  this fix as well.
+- Date and time: setting the date and time in Rockbox, PodBox and RockPod now
+  sets the Y2 system clock, saves it to the hardware RTC and asks NTP to
+  resync. RepriseOS and iPod classic use the same PCF50635 clock path. The
+  runner also asks for an NTP resync 1 minute after a guest starts and every
+  15 minutes, replacing a stale or stopped ntpd while the network is Online.
+  Guests read the corrected host clock, so a manual set is kept briefly and
+  then corrected back to network time.
 
-- USB modes: Alternative mode asks Charge or Connect over a running guest,
-  also when the cable was already attached before the guest started. On
-  Connect a RepriseOS guest stays on screen while the card is exported and
-  restarts on cable-out to read the synced library. Rockbox keeps the
-  stop-the-guest path and host notice. Default mode with no guest uses the
-  same iPod identity and full-speed disk path as Alternative.
+This build also carries the r14 changes: USB disk pages (Connected,
+Synchronizing, OK to Disconnect) in the guest, the on-screen keyboard space
+and toolbar fixes with the keyboard strip redraw fix, USB Charge or Connect
+modes, flavour switching that keeps vPod Drive and music, the Insert MicroSD
+and Please Wait pages, backlight defaults, and the loading throbbers.
 
-- Flavour switch: flashing a different vPod flavour now updates the boot
-  preference and start mode to the flashed package and keeps vPod Drive,
-  card, music and profile. A same-flavour update keeps the owner&#x27;s edits and
-  start choice. Every package still carries the complete firmware base.
-
-- No microSD card: the Iridium menu now shows an Insert MicroSD page and
-  stays there until a card is inserted; Please Wait shows while the card is
-  read. With no card there is no way into the Iridium menu.
-
-- Backlight: Iridium keeps each firmware&#x27;s own backlight time (10 seconds
-  at first for RepriseOS and iPod classic, 5 seconds for Rockbox) and never
-  chooses Always On by itself; the Alternative USB notice wakes on a key.
-
-- Screen flicker: podium-emulator now composes each 480x360 frame into a RAM
-  shadow buffer and copies it to the panel after vertical blanking
-  (FBIO_WAITFORVSYNC), so the panel no longer scans a half-drawn keyboard,
-  list or splash. The old direct path stays as the fallback if the shadow or
-  the vsync call is unavailable.
-
-- Start screens: loading screens that can animate show the white segmented
-  loading throbber; one-shot pages show the centred &quot;...&quot;. One-shot boot
-  pictures keep the clean Apple logo or Iridium wordmark.
-
-- Rockbox preview repository moved to ryan-specter/Y2-Rockbox; all site and
-  package links point there.
-
-This build also carries the r11 changes: clean pre-boot Apple logo on the
-single-firmware packages, Power release or 2-second hold at pre-boot,
-low-battery clock screen, FM Radio modes (Off/On/Alt), the single visible
-/.rockbox folder, and the RepriseOS-style Iridium Wi-Fi and Bluetooth pages.
-
-Checks: built from master commit 2a821d35 with --iridium-revision 14 (update
-sequence 22914). All six zips passed unzip -tq and the builder&#x27;s byte-level
+Checks: built from master commit 7e908531 with --iridium-revision 15 (update
+sequence 22915). All six zips passed unzip -tq and the builder&#x27;s byte-level
 BOOTIMG and RECOVERY check; shasum -c SHA256SUMS passes. Host checks passed:
-test-usb-cable-ask.sh (including the battery line), test-usbd-guest-ask.sh,
-test-usbd-guest.sh, test-usbd-vbus.sh, test-usbd-adopt.sh, test-usb.sh,
-test-y2-host.sh, test-usbd-usb-host.sh, test-flavour-boot.sh,
-test-backlight-defaults.sh, test-usb-alternative-wake.sh, test-wifi-setup.sh,
-test-charge-boot.py, test-panel-shadow.sh, test-emulator-hal.sh,
-test-emulator-ui.sh, test-microsd-onboarding.sh, test-iridium-240p.sh
-(55 frames), tools/classic-inputs (35 files ok), tools/site/progress.py
---test, tools/site/glyphs.py --test, tools/site-check (31 pages) and
-tools/site/mini-sites.py --check.
+test-emulator-hal (including dead input removal), test-emulator-ui,
+test-s5l8702, test-host-clock, test-time-sync, test-iridium-240p (55 frames),
+test-publish-flavour-roms, tools/site/gen.py, site-check (31 pages),
+glyphs.py --test, progress.py --test and mini-sites.py --check.
 
 Built and checked on a computer. Not tested on a Y2: this build has not been
-flashed or started on a Y2. Try first on the Y2: the guest Connected,
-Synchronizing and OK to Disconnect pages (and the bottom bar battery level),
-the Wi-Fi keyboard space and toolbar, the Alternative USB prompt, keyboard
-flicker, the no-card Insert MicroSD and Please Wait pages, switching flavour
-without losing vPod Drive, and the backlight timeouts.
+flashed or started on a Y2. Try first on the Y2: music and game audio with no
+regular stutter, the interface staying responsive, Rockbox date and time
+surviving a restart and an NTP correction, RepriseOS and iPod classic clock
+set, and the r14 features.
 
-SHA-256: 8c949b4560788d5f3c8642d7df291c7135c08c8c5965df1a294df48b3fa6e1f6. The same value is in SHA256SUMS.
+SHA-256: a007ba61aa7befa58b1cfd6b82f5b736ec8578e433f357db00b66d06a8d26744. The same value is in SHA256SUMS.
 </content>
   </entry>
   <entry>
@@ -30491,15 +30434,15 @@ SHA-256: 8c949b4560788d5f3c8642d7df291c7135c08c8c5965df1a294df48b3fa6e1f6. The s
     <inni:name>Portable Flashing Package: RepriseOS 0.5.5 for Innioasis Y2</inni:name>
     <inni:downloads>0</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
-    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-linux-arm64.zip" title="rom_y2-linux-arm64.zip" length="392806731" type="application/zip"/>
-    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-linux-legacy.zip" title="rom_y2-linux-legacy.zip" length="339473690" type="application/zip"/>
-    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-linux.zip" title="rom_y2-linux.zip" length="567903661" type="application/zip"/>
-    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-macos.zip" title="rom_y2-macos.zip" length="375476307" type="application/zip"/>
-    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-windows-legacy.zip" title="rom_y2-windows-legacy.zip" length="341059359" type="application/zip"/>
-    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-windows.zip" title="rom_y2-windows.zip" length="455966375" type="application/zip"/>
-    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2.zip" title="rom_y2.zip" length="266283007" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-linux-arm64.zip" title="rom_y2-linux-arm64.zip" length="392805574" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-linux-legacy.zip" title="rom_y2-linux-legacy.zip" length="339472533" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-linux.zip" title="rom_y2-linux.zip" length="567902504" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-macos.zip" title="rom_y2-macos.zip" length="375475150" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-windows-legacy.zip" title="rom_y2-windows-legacy.zip" length="341058202" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2-windows.zip" title="rom_y2-windows.zip" length="455965218" type="application/zip"/>
+    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/rom_y2.zip" title="rom_y2.zip" length="266281852" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/SHA256SUMS" title="SHA256SUMS" length="77" type="application/octet-stream"/>
-    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/stats.txt" title="stats.txt" length="4053" type="text/plain; charset=utf-8"/>
+    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod-mirror/releases/download/0.5.5/stats.txt" title="stats.txt" length="3993" type="text/plain; charset=utf-8"/>
     <content type="text">&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=y1-community%2Frepriseos-vpod&amp;amp;tag=0.5.5#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/repriseos-vpod-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;
@@ -30527,6 +30470,12 @@ SHA-256: 8c949b4560788d5f3c8642d7df291c7135c08c8c5965df1a294df48b3fa6e1f6. The s
 
 Preview development build. Not a finished release.
 
+**You are testing a brand new emulator.** vPod is a new iPod classic emulator. Iridium is the Linux distribution that runs it on the Innioasis Y2. The software is still in development and can have bugs. Install this build as a tester, and keep a backup of your music and microSD card.
+
+**Report an issue or get help:**
+- GitHub: open a new issue at https://github.com/ryan-specter/y2linux-vpod/issues/new. Include the firmware name, the build (r14), what you did and what happened.
+- Discord: join https://discord.gg/zHrT2zrcek and send a message.
+
 RepriseOS 0.5.5 on the Innioasis Y2 with Iridium and vPod. One firmware in this repository.
 
 Install:
@@ -30537,90 +30486,52 @@ Install:
 
 - Back up your card and music first. Flashing erases the player. A new microSD card is set up as FAT32.
 
-What changed in this build (r14, 28 December 2026):
+What changed in this build (r15, 28 December 2026):
 
-- USB disk pages in the iPod: when a computer connects in Alternative USB
-  mode and Sync/Connect is chosen, a RepriseOS guest stays on screen and now
-  draws the iPod classic&#x27;s own disk pages from the stock OSOS 2.0.5 artwork:
-  the orange disc with the plug (Connected, Eject before disconnecting.), the
-  turning sync arrows (Synchronizing, Do not disconnect.) and the disconnect
-  plug with the bottom bar filled to the host battery level (OK to Disconnect),
-  in Light and Dark looks. This is usb-sync-charge 0.2.0; the battery line
-  comes from the host power gauge.
+- Playback speed and freezes: music and game audio no longer stutter and the
+  interface no longer freezes at the same regular pace. The r14 shadow-frame
+  path waited for vertical blanking and copied the whole 480x360 frame on
+  every present; that is removed and the panel presents directly again. The
+  500 ms panel diagnostics pass also samples 16 times fewer pixels. Screen
+  tearing on fast redraws can show again; a double-buffered panel path is
+  still to do.
 
-- On-screen keyboards: Next types a space on every field now (RepriseOS
-  shared keyboard, Iridium text fields and the Linux desktop keyboard).
-  Menu/Back on a Wi-Fi password field slides the keyboard tray away and opens
-  the sliding Connect / Change Password / Back to List toolbar; search fields
-  keep their old behaviour. The RepriseOS Wi-Fi and YouTube Music extensions
-  were rebuilt with the new shared keyboard.
+- Removed input devices: if a /dev/input/event* node disappears (for example
+  a test key device that was removed), podium-emulator now closes and forgets
+  it instead of spinning the main loop on POLLHUP. This was the source of the
+  periodic 185-226 ms audio gaps and the frozen interface measured on the Y2.
 
-- Keyboard strip: the shared on-screen keyboard now draws its key strip in
-  one pass with whole labels only, so the 1 ms edge-key redraw flicker is
-  gone. The RepriseOS Wi-Fi and YouTube Music extensions were rebuilt with
-  this fix as well.
+- Date and time: setting the date and time in Rockbox, PodBox and RockPod now
+  sets the Y2 system clock, saves it to the hardware RTC and asks NTP to
+  resync. RepriseOS and iPod classic use the same PCF50635 clock path. The
+  runner also asks for an NTP resync 1 minute after a guest starts and every
+  15 minutes, replacing a stale or stopped ntpd while the network is Online.
+  Guests read the corrected host clock, so a manual set is kept briefly and
+  then corrected back to network time.
 
-- USB modes: Alternative mode asks Charge or Connect over a running guest,
-  also when the cable was already attached before the guest started. On
-  Connect a RepriseOS guest stays on screen while the card is exported and
-  restarts on cable-out to read the synced library. Rockbox keeps the
-  stop-the-guest path and host notice. Default mode with no guest uses the
-  same iPod identity and full-speed disk path as Alternative.
+This build also carries the r14 changes: USB disk pages (Connected,
+Synchronizing, OK to Disconnect) in the guest, the on-screen keyboard space
+and toolbar fixes with the keyboard strip redraw fix, USB Charge or Connect
+modes, flavour switching that keeps vPod Drive and music, the Insert MicroSD
+and Please Wait pages, backlight defaults, and the loading throbbers.
 
-- Flavour switch: flashing a different vPod flavour now updates the boot
-  preference and start mode to the flashed package and keeps vPod Drive,
-  card, music and profile. A same-flavour update keeps the owner&#x27;s edits and
-  start choice. Every package still carries the complete firmware base.
-
-- No microSD card: the Iridium menu now shows an Insert MicroSD page and
-  stays there until a card is inserted; Please Wait shows while the card is
-  read. With no card there is no way into the Iridium menu.
-
-- Backlight: Iridium keeps each firmware&#x27;s own backlight time (10 seconds
-  at first for RepriseOS and iPod classic, 5 seconds for Rockbox) and never
-  chooses Always On by itself; the Alternative USB notice wakes on a key.
-
-- Screen flicker: podium-emulator now composes each 480x360 frame into a RAM
-  shadow buffer and copies it to the panel after vertical blanking
-  (FBIO_WAITFORVSYNC), so the panel no longer scans a half-drawn keyboard,
-  list or splash. The old direct path stays as the fallback if the shadow or
-  the vsync call is unavailable.
-
-- Start screens: loading screens that can animate show the white segmented
-  loading throbber; one-shot pages show the centred &quot;...&quot;. One-shot boot
-  pictures keep the clean Apple logo or Iridium wordmark.
-
-- Rockbox preview repository moved to ryan-specter/Y2-Rockbox; all site and
-  package links point there.
-
-This build also carries the r11 changes: clean pre-boot Apple logo on the
-single-firmware packages, Power release or 2-second hold at pre-boot,
-low-battery clock screen, FM Radio modes (Off/On/Alt), the single visible
-/.rockbox folder, and the RepriseOS-style Iridium Wi-Fi and Bluetooth pages.
-
-Checks: built from master commit 2a821d35 with --iridium-revision 14 (update
-sequence 22914). All six zips passed unzip -tq and the builder&#x27;s byte-level
+Checks: built from master commit 7e908531 with --iridium-revision 15 (update
+sequence 22915). All six zips passed unzip -tq and the builder&#x27;s byte-level
 BOOTIMG and RECOVERY check; shasum -c SHA256SUMS passes. Host checks passed:
-test-usb-cable-ask.sh (including the battery line), test-usbd-guest-ask.sh,
-test-usbd-guest.sh, test-usbd-vbus.sh, test-usbd-adopt.sh, test-usb.sh,
-test-y2-host.sh, test-usbd-usb-host.sh, test-flavour-boot.sh,
-test-backlight-defaults.sh, test-usb-alternative-wake.sh, test-wifi-setup.sh,
-test-charge-boot.py, test-panel-shadow.sh, test-emulator-hal.sh,
-test-emulator-ui.sh, test-microsd-onboarding.sh, test-iridium-240p.sh
-(55 frames), tools/classic-inputs (35 files ok), tools/site/progress.py
---test, tools/site/glyphs.py --test, tools/site-check (31 pages) and
-tools/site/mini-sites.py --check.
+test-emulator-hal (including dead input removal), test-emulator-ui,
+test-s5l8702, test-host-clock, test-time-sync, test-iridium-240p (55 frames),
+test-publish-flavour-roms, tools/site/gen.py, site-check (31 pages),
+glyphs.py --test, progress.py --test and mini-sites.py --check.
 
 Built and checked on a computer. Not tested on a Y2: this build has not been
-flashed or started on a Y2. Try first on the Y2: the guest Connected,
-Synchronizing and OK to Disconnect pages (and the bottom bar battery level),
-the Wi-Fi keyboard space and toolbar, the Alternative USB prompt, keyboard
-flicker, the no-card Insert MicroSD and Please Wait pages, switching flavour
-without losing vPod Drive, and the backlight timeouts.
+flashed or started on a Y2. Try first on the Y2: music and game audio with no
+regular stutter, the interface staying responsive, Rockbox date and time
+surviving a restart and an NTP correction, RepriseOS and iPod classic clock
+set, and the r14 features.
 
-SHA-256: 8c949b4560788d5f3c8642d7df291c7135c08c8c5965df1a294df48b3fa6e1f6. The same value is in SHA256SUMS.
+SHA-256: a007ba61aa7befa58b1cfd6b82f5b736ec8578e433f357db00b66d06a8d26744. The same value is in SHA256SUMS.
 
-&lt;!-- portable-mirror:{&quot;assets&quot;:[{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-windows.zip&quot;,&quot;platform&quot;:&quot;windows&quot;,&quot;sha256&quot;:&quot;567f456037342aabdbb51121425144e475e6415ed563e00749cc2ced3200e14a&quot;,&quot;size&quot;:455966375,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-windows-legacy.zip&quot;,&quot;platform&quot;:&quot;windows-legacy&quot;,&quot;sha256&quot;:&quot;fbaa3a2b060094e1d2b6eb74d0841571b5687f209d1734903515e2ba60b30d34&quot;,&quot;size&quot;:341059359,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-linux.zip&quot;,&quot;platform&quot;:&quot;linux&quot;,&quot;sha256&quot;:&quot;827eb14b69be4852940a729344fb8a89ed1b4ce544ca9d3336ad86b1a3227e67&quot;,&quot;size&quot;:567903661,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-linux-arm64.zip&quot;,&quot;platform&quot;:&quot;linux-arm64&quot;,&quot;sha256&quot;:&quot;a2740649a60eb6daac9746fc4238a11738d99abc77d96416d34b72e34c8be71c&quot;,&quot;size&quot;:392806731,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-linux-legacy.zip&quot;,&quot;platform&quot;:&quot;linux-legacy&quot;,&quot;sha256&quot;:&quot;ba2359a4c5b403bd72815e2cc4f50bbb442ee620b64f0748ae1658faa268b404&quot;,&quot;size&quot;:339473690,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-macos.zip&quot;,&quot;platform&quot;:&quot;macos&quot;,&quot;sha256&quot;:&quot;8718c7b399251044e2c5d3080382938a3dde52670468df47bf33b0841e1ea86d&quot;,&quot;size&quot;:375476307,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;}],&quot;built_at&quot;:&quot;2026-12-28T05:49:46Z&quot;,&quot;button_assets&quot;:[{&quot;name&quot;:&quot;release-button-updater.svg&quot;,&quot;size&quot;:1540},{&quot;name&quot;:&quot;release-button-windows.svg&quot;,&quot;size&quot;:1522},{&quot;name&quot;:&quot;release-button-windows-legacy.svg&quot;,&quot;size&quot;:1536},{&quot;name&quot;:&quot;release-button-linux.svg&quot;,&quot;size&quot;:1518},{&quot;name&quot;:&quot;release-button-linux-arm64.svg&quot;,&quot;size&quot;:1510},{&quot;name&quot;:&quot;release-button-linux-legacy.svg&quot;,&quot;size&quot;:1538},{&quot;name&quot;:&quot;release-button-macos.svg&quot;,&quot;size&quot;:1516}],&quot;failures&quot;:[],&quot;fingerprint&quot;:&quot;6b13388652fbe2f07e6f0a0e603a97fd32f0bb4fdeb462b0b596b835472f2825&quot;,&quot;original_asset_sizes&quot;:{&quot;SHA256SUMS&quot;:77,&quot;rom_y2.zip&quot;:266283007},&quot;original_assets&quot;:[&quot;rom_y2.zip&quot;,&quot;SHA256SUMS&quot;],&quot;platforms&quot;:{&quot;linux&quot;:&quot;cf502d7bce8a70060a5ccdaf35b3e17bddcb88e4d27976f2b4651e0b276a83d2&quot;,&quot;linux-arm64&quot;:&quot;319958111b88bf23e7f0552fea25e961f09b7466bb5c83e82551970224925ea4&quot;,&quot;linux-legacy&quot;:&quot;ea7e657225cbdd196e68d3e35e4fc6e23b38f01aceb4a27cfc96e0be9ea424ec&quot;,&quot;macos&quot;:&quot;70ea243f6b94bfe4825db80218383814ed164326eef4da00bab95a579017a87c&quot;,&quot;windows&quot;:&quot;682bbd5bc228d360b521526978c018211f1672e2b4c13a45125fd8aebb145291&quot;,&quot;windows-legacy&quot;:&quot;d3fc0c1bb0ea0ad2eeb856721117f528035664070545c389c8a1268c09ce26ad&quot;},&quot;skipped&quot;:[],&quot;source_fingerprint&quot;:&quot;2ebfa9e620b2a47c859db823dc8e7c6389f079197370cb37e0f70c6cd35069f6&quot;,&quot;stats&quot;:{&quot;baseline&quot;:{&quot;SHA256SUMS&quot;:2,&quot;rom_y2-linux-arm64.zip&quot;:1,&quot;rom_y2-linux-legacy.zip&quot;:1,&quot;rom_y2-linux.zip&quot;:1,&quot;rom_y2-macos.zip&quot;:1,&quot;rom_y2-windows-legacy.zip&quot;:1,&quot;rom_y2-windows.zip&quot;:2,&quot;rom_y2.zip&quot;:1},&quot;generated_at&quot;:&quot;2026-12-28T05:49:46Z&quot;,&quot;retired&quot;:{}},&quot;updater&quot;:{&quot;linux&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable.zip&quot;,&quot;size&quot;:304397377,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-arm64&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable-arm64.zip&quot;,&quot;size&quot;:128413832,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-legacy&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;flash_tool_linux.zip&quot;,&quot;size&quot;:73234593,&quot;tag&quot;:&quot;flash_tool&quot;},&quot;macos&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;Innioasis.Updater.for.Mac.dmg&quot;,&quot;size&quot;:109258325,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Windows-Portable.zip&quot;,&quot;size&quot;:189956744,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows-legacy&quot;:{&quot;driver&quot;:{&quot;digest&quot;:&quot;sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98&quot;,&quot;id&quot;:735816514,&quot;name&quot;:&quot;1.Install.Driver.First.and.Reboot.PC.exe&quot;,&quot;repo&quot;:&quot;y1-community/innioasis-updater&quot;,&quot;size&quot;:9534578,&quot;tag&quot;:&quot;flash_tool&quot;,&quot;updated_at&quot;:&quot;2026-11-11T14:32:21Z&quot;,&quot;url&quot;:&quot;https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe&quot;},&quot;name&quot;:&quot;flash_tool_windows.zip&quot;,&quot;size&quot;:65386356,&quot;tag&quot;:&quot;flash_tool&quot;}},&quot;v&quot;:17} --&gt;
+&lt;!-- portable-mirror:{&quot;assets&quot;:[{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-windows.zip&quot;,&quot;platform&quot;:&quot;windows&quot;,&quot;sha256&quot;:&quot;c0386b2acac9ba36505b4f78324bc5f156fdf56fa953bd229ee30b29d1339c21&quot;,&quot;size&quot;:455965218,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-windows-legacy.zip&quot;,&quot;platform&quot;:&quot;windows-legacy&quot;,&quot;sha256&quot;:&quot;7a0c8cf504742b1d8e95dfc5cde3c2fa76c6473325f9848bb1e159516ebe68e1&quot;,&quot;size&quot;:341058202,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-linux.zip&quot;,&quot;platform&quot;:&quot;linux&quot;,&quot;sha256&quot;:&quot;c9d73fb85b937c041b39bcbe84335110117c36a81df9b3b3d5f023dc55f30f9b&quot;,&quot;size&quot;:567902504,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-linux-arm64.zip&quot;,&quot;platform&quot;:&quot;linux-arm64&quot;,&quot;sha256&quot;:&quot;071fae0c524d21933e5f0631b5cab09e622653e3a916bc22119bb3248be27aee&quot;,&quot;size&quot;:392805574,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-linux-legacy.zip&quot;,&quot;platform&quot;:&quot;linux-legacy&quot;,&quot;sha256&quot;:&quot;08305951ee9cf82536867d9e51514fa04718a19a5bc7fc8d345a986df3c3be13&quot;,&quot;size&quot;:339472533,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;rom_y2-macos.zip&quot;,&quot;platform&quot;:&quot;macos&quot;,&quot;sha256&quot;:&quot;a18b4d7059ac2e895e0f020c7f09694d3dc0b47a9eba4eca2b919c7daef35f57&quot;,&quot;size&quot;:375475150,&quot;source_asset&quot;:&quot;rom_y2.zip&quot;,&quot;type&quot;:&quot;Stock&quot;}],&quot;built_at&quot;:&quot;2026-12-28T10:49:59Z&quot;,&quot;button_assets&quot;:[{&quot;name&quot;:&quot;release-button-updater.svg&quot;,&quot;size&quot;:1540},{&quot;name&quot;:&quot;release-button-windows.svg&quot;,&quot;size&quot;:1522},{&quot;name&quot;:&quot;release-button-windows-legacy.svg&quot;,&quot;size&quot;:1536},{&quot;name&quot;:&quot;release-button-linux.svg&quot;,&quot;size&quot;:1518},{&quot;name&quot;:&quot;release-button-linux-arm64.svg&quot;,&quot;size&quot;:1510},{&quot;name&quot;:&quot;release-button-linux-legacy.svg&quot;,&quot;size&quot;:1538},{&quot;name&quot;:&quot;release-button-macos.svg&quot;,&quot;size&quot;:1516}],&quot;failures&quot;:[],&quot;fingerprint&quot;:&quot;62b376b3fb7e890868930cde3c4d2dd5558b5f74a7bd6c1efbb76b4fa762b443&quot;,&quot;original_asset_sizes&quot;:{&quot;SHA256SUMS&quot;:77,&quot;rom_y2.zip&quot;:266281852},&quot;original_assets&quot;:[&quot;rom_y2.zip&quot;,&quot;SHA256SUMS&quot;],&quot;platforms&quot;:{&quot;linux&quot;:&quot;adab4a665adc5faec28f25070cb53c6e50342751f17051d55bcb7bb790efd495&quot;,&quot;linux-arm64&quot;:&quot;d160acd02c61de7a79aeffed448917d4c8eae64a5a731dd256b2dfef87629b6e&quot;,&quot;linux-legacy&quot;:&quot;4e5fd13028bebabd3982ecf76d66a8a949ef039b5ffe058d4ac2f3c57f2e5347&quot;,&quot;macos&quot;:&quot;4ccd7ff47067afb6393dab9b0291dedbdb7ea2014fda66be5a11d2206d8525c9&quot;,&quot;windows&quot;:&quot;793b404409e5c9f8db28de8c927c497dca0fc18c8ffcb54de9825e519e23627c&quot;,&quot;windows-legacy&quot;:&quot;0c6347f92fee5bf848a24d1fc25f63bd6f55ed1168b194f1022635a33c5ff275&quot;},&quot;skipped&quot;:[],&quot;source_fingerprint&quot;:&quot;86174fa0c940abf08f57214644d8974029cd0a9a7be13cd0c9ddd7aba1ce3199&quot;,&quot;stats&quot;:{&quot;baseline&quot;:{&quot;SHA256SUMS&quot;:2,&quot;rom_y2-linux-arm64.zip&quot;:1,&quot;rom_y2-linux-legacy.zip&quot;:1,&quot;rom_y2-linux.zip&quot;:1,&quot;rom_y2-macos.zip&quot;:1,&quot;rom_y2-windows-legacy.zip&quot;:1,&quot;rom_y2-windows.zip&quot;:2,&quot;rom_y2.zip&quot;:1},&quot;generated_at&quot;:&quot;2026-12-28T10:49:59Z&quot;,&quot;retired&quot;:{}},&quot;updater&quot;:{&quot;linux&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable.zip&quot;,&quot;size&quot;:304397377,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-arm64&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable-arm64.zip&quot;,&quot;size&quot;:128413832,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-legacy&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;flash_tool_linux.zip&quot;,&quot;size&quot;:73234593,&quot;tag&quot;:&quot;flash_tool&quot;},&quot;macos&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;Innioasis.Updater.for.Mac.dmg&quot;,&quot;size&quot;:109258325,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Windows-Portable.zip&quot;,&quot;size&quot;:189956744,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows-legacy&quot;:{&quot;driver&quot;:{&quot;digest&quot;:&quot;sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98&quot;,&quot;id&quot;:735816514,&quot;name&quot;:&quot;1.Install.Driver.First.and.Reboot.PC.exe&quot;,&quot;repo&quot;:&quot;y1-community/innioasis-updater&quot;,&quot;size&quot;:9534578,&quot;tag&quot;:&quot;flash_tool&quot;,&quot;updated_at&quot;:&quot;2026-11-11T14:32:21Z&quot;,&quot;url&quot;:&quot;https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe&quot;},&quot;name&quot;:&quot;flash_tool_windows.zip&quot;,&quot;size&quot;:65386356,&quot;tag&quot;:&quot;flash_tool&quot;}},&quot;v&quot;:17} --&gt;
 </content>
   </entry>
   <entry>
@@ -65366,7 +65277,7 @@ Sonora Pocket is free software under AGPL-3.0-only. It is not affiliated with So
     <inni:repo>y1-community/updater-ce-neo</inni:repo>
     <inni:tag_name>2.5.6.5</inni:tag_name>
     <inni:name>Updater CE 2.5.6.5</inni:name>
-    <inni:downloads>1562</inni:downloads>
+    <inni:downloads>1577</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/installer.exe" title="installer.exe" length="98323238" type="application/x-msdownload"/>
     <link rel="enclosure" href="https://github.com/y1-community/updater-ce-neo/releases/download/2.5.6.5/Innioasis.Updater.for.Mac.dmg" title="Innioasis.Updater.for.Mac.dmg" length="109258325" type="application/octet-stream"/>
@@ -65540,7 +65451,7 @@ Support for the full Innioasis and Timmkoo product line in Updater CE and Firmwa
     <inni:repo>y1-community/Innioasis-Updater</inni:repo>
     <inni:tag_name>2.5.6.5</inni:tag_name>
     <inni:name>Innioasis Updater, 2.5.6.5 for Windows, Mac and Linux</inni:name>
-    <inni:downloads>64</inni:downloads>
+    <inni:downloads>65</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/Innioasis.Updater.for.Mac.dmg" title="Innioasis.Updater.for.Mac.dmg" length="109258325" type="application/x-diskcopy"/>
     <link rel="enclosure" href="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/installer.exe" title="installer.exe" length="98323238" type="application/x-msdownload"/>
@@ -65894,7 +65805,7 @@ curl -fsSL https://innioasis.app/run_linux.sh | bash
     <inni:repo>y1-community/Innioasis-Updater</inni:repo>
     <inni:tag_name>flash_tool</inni:tag_name>
     <inni:name>flash_tool</inni:name>
-    <inni:downloads>1919</inni:downloads>
+    <inni:downloads>1929</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe" title="1.Install.Driver.First.and.Reboot.PC.exe" length="9534578" type="application/octet-stream"/>
     <link rel="enclosure" href="https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/flash_tool_linux.zip" title="flash_tool_linux.zip" length="73234593" type="application/zip"/>

@@ -13,10 +13,10 @@
     <link rel="alternate" type="text/html" href="https://github.com/y1-community/repriseos-vpod/releases/tag/0.5.5"/>
     <innioasis:tag_name>0.5.5</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>13</innioasis:downloads>
+    <innioasis:downloads>10</innioasis:downloads>
     <innioasis:icon_url>https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/updater.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/rom_y2.zip" title="rom_y2.zip" length="267075777" type="application/zip" innioasis:download_count="5" innioasis:asset_id="956483114"/>
-    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/SHA256SUMS" title="SHA256SUMS" length="77" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="956483113"/>
+    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/rom_y2.zip" title="rom_y2.zip" length="267077367" type="application/zip" innioasis:download_count="2" innioasis:asset_id="957833319"/>
+    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/SHA256SUMS" title="SHA256SUMS" length="77" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="957833328"/>
     <content type="text">Preview development build. Not a finished release.
 
 **You are testing a brand new emulator.** vPod is a new iPod classic emulator. Iridium is the Linux distribution that runs it on the Innioasis Y2. The software is still in development and can have bugs. Install this build as a tester, and keep a backup of your music and microSD card.
@@ -35,88 +35,50 @@ Install:
 
 - Back up your card and music first. Flashing erases the player. A new microSD card is set up as FAT32.
 
-What changed in this build (r14, 28 December 2026):
+What changed in this build (r15, 28 December 2026):
 
-- USB disk pages in the iPod: when a computer connects in Alternative USB
-  mode and Sync/Connect is chosen, a RepriseOS guest stays on screen and now
-  draws the iPod classic&#x27;s own disk pages from the stock OSOS 2.0.5 artwork:
-  the orange disc with the plug (Connected, Eject before disconnecting.), the
-  turning sync arrows (Synchronizing, Do not disconnect.) and the disconnect
-  plug with the bottom bar filled to the host battery level (OK to Disconnect),
-  in Light and Dark looks. This is usb-sync-charge 0.2.0; the battery line
-  comes from the host power gauge.
+- Playback speed and freezes: music and game audio no longer stutter and the
+  interface no longer freezes at the same regular pace. The r14 shadow-frame
+  path waited for vertical blanking and copied the whole 480x360 frame on
+  every present; that is removed and the panel presents directly again. The
+  500 ms panel diagnostics pass also samples 16 times fewer pixels. Screen
+  tearing on fast redraws can show again; a double-buffered panel path is
+  still to do.
 
-- On-screen keyboards: Next types a space on every field now (RepriseOS
-  shared keyboard, Iridium text fields and the Linux desktop keyboard).
-  Menu/Back on a Wi-Fi password field slides the keyboard tray away and opens
-  the sliding Connect / Change Password / Back to List toolbar; search fields
-  keep their old behaviour. The RepriseOS Wi-Fi and YouTube Music extensions
-  were rebuilt with the new shared keyboard.
+- Removed input devices: if a /dev/input/event* node disappears (for example
+  a test key device that was removed), podium-emulator now closes and forgets
+  it instead of spinning the main loop on POLLHUP. This was the source of the
+  periodic 185-226 ms audio gaps and the frozen interface measured on the Y2.
 
-- Keyboard strip: the shared on-screen keyboard now draws its key strip in
-  one pass with whole labels only, so the 1 ms edge-key redraw flicker is
-  gone. The RepriseOS Wi-Fi and YouTube Music extensions were rebuilt with
-  this fix as well.
+- Date and time: setting the date and time in Rockbox, PodBox and RockPod now
+  sets the Y2 system clock, saves it to the hardware RTC and asks NTP to
+  resync. RepriseOS and iPod classic use the same PCF50635 clock path. The
+  runner also asks for an NTP resync 1 minute after a guest starts and every
+  15 minutes, replacing a stale or stopped ntpd while the network is Online.
+  Guests read the corrected host clock, so a manual set is kept briefly and
+  then corrected back to network time.
 
-- USB modes: Alternative mode asks Charge or Connect over a running guest,
-  also when the cable was already attached before the guest started. On
-  Connect a RepriseOS guest stays on screen while the card is exported and
-  restarts on cable-out to read the synced library. Rockbox keeps the
-  stop-the-guest path and host notice. Default mode with no guest uses the
-  same iPod identity and full-speed disk path as Alternative.
+This build also carries the r14 changes: USB disk pages (Connected,
+Synchronizing, OK to Disconnect) in the guest, the on-screen keyboard space
+and toolbar fixes with the keyboard strip redraw fix, USB Charge or Connect
+modes, flavour switching that keeps vPod Drive and music, the Insert MicroSD
+and Please Wait pages, backlight defaults, and the loading throbbers.
 
-- Flavour switch: flashing a different vPod flavour now updates the boot
-  preference and start mode to the flashed package and keeps vPod Drive,
-  card, music and profile. A same-flavour update keeps the owner&#x27;s edits and
-  start choice. Every package still carries the complete firmware base.
-
-- No microSD card: the Iridium menu now shows an Insert MicroSD page and
-  stays there until a card is inserted; Please Wait shows while the card is
-  read. With no card there is no way into the Iridium menu.
-
-- Backlight: Iridium keeps each firmware&#x27;s own backlight time (10 seconds
-  at first for RepriseOS and iPod classic, 5 seconds for Rockbox) and never
-  chooses Always On by itself; the Alternative USB notice wakes on a key.
-
-- Screen flicker: podium-emulator now composes each 480x360 frame into a RAM
-  shadow buffer and copies it to the panel after vertical blanking
-  (FBIO_WAITFORVSYNC), so the panel no longer scans a half-drawn keyboard,
-  list or splash. The old direct path stays as the fallback if the shadow or
-  the vsync call is unavailable.
-
-- Start screens: loading screens that can animate show the white segmented
-  loading throbber; one-shot pages show the centred &quot;...&quot;. One-shot boot
-  pictures keep the clean Apple logo or Iridium wordmark.
-
-- Rockbox preview repository moved to ryan-specter/Y2-Rockbox; all site and
-  package links point there.
-
-This build also carries the r11 changes: clean pre-boot Apple logo on the
-single-firmware packages, Power release or 2-second hold at pre-boot,
-low-battery clock screen, FM Radio modes (Off/On/Alt), the single visible
-/.rockbox folder, and the RepriseOS-style Iridium Wi-Fi and Bluetooth pages.
-
-Checks: built from master commit 2a821d35 with --iridium-revision 14 (update
-sequence 22914). All six zips passed unzip -tq and the builder&#x27;s byte-level
+Checks: built from master commit 7e908531 with --iridium-revision 15 (update
+sequence 22915). All six zips passed unzip -tq and the builder&#x27;s byte-level
 BOOTIMG and RECOVERY check; shasum -c SHA256SUMS passes. Host checks passed:
-test-usb-cable-ask.sh (including the battery line), test-usbd-guest-ask.sh,
-test-usbd-guest.sh, test-usbd-vbus.sh, test-usbd-adopt.sh, test-usb.sh,
-test-y2-host.sh, test-usbd-usb-host.sh, test-flavour-boot.sh,
-test-backlight-defaults.sh, test-usb-alternative-wake.sh, test-wifi-setup.sh,
-test-charge-boot.py, test-panel-shadow.sh, test-emulator-hal.sh,
-test-emulator-ui.sh, test-microsd-onboarding.sh, test-iridium-240p.sh
-(55 frames), tools/classic-inputs (35 files ok), tools/site/progress.py
---test, tools/site/glyphs.py --test, tools/site-check (31 pages) and
-tools/site/mini-sites.py --check.
+test-emulator-hal (including dead input removal), test-emulator-ui,
+test-s5l8702, test-host-clock, test-time-sync, test-iridium-240p (55 frames),
+test-publish-flavour-roms, tools/site/gen.py, site-check (31 pages),
+glyphs.py --test, progress.py --test and mini-sites.py --check.
 
 Built and checked on a computer. Not tested on a Y2: this build has not been
-flashed or started on a Y2. Try first on the Y2: the guest Connected,
-Synchronizing and OK to Disconnect pages (and the bottom bar battery level),
-the Wi-Fi keyboard space and toolbar, the Alternative USB prompt, keyboard
-flicker, the no-card Insert MicroSD and Please Wait pages, switching flavour
-without losing vPod Drive, and the backlight timeouts.
+flashed or started on a Y2. Try first on the Y2: music and game audio with no
+regular stutter, the interface staying responsive, Rockbox date and time
+surviving a restart and an NTP correction, RepriseOS and iPod classic clock
+set, and the r14 features.
 
-SHA-256: 8c949b4560788d5f3c8642d7df291c7135c08c8c5965df1a294df48b3fa6e1f6. The same value is in SHA256SUMS.
+SHA-256: a007ba61aa7befa58b1cfd6b82f5b736ec8578e433f357db00b66d06a8d26744. The same value is in SHA256SUMS.
 </content>
   </entry>
 </feed>
