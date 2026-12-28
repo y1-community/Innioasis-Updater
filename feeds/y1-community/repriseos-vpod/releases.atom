@@ -15,9 +15,15 @@
     <innioasis:prerelease>false</innioasis:prerelease>
     <innioasis:downloads>13</innioasis:downloads>
     <innioasis:icon_url>https://github.com/ryan-specter/y2linux-vpod/releases/download/0.5.5/updater.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/rom_y2.zip" title="rom_y2.zip" length="266818495" type="application/zip" innioasis:download_count="6" innioasis:asset_id="953561877"/>
-    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/SHA256SUMS" title="SHA256SUMS" length="77" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="953561851"/>
+    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/rom_y2.zip" title="rom_y2.zip" length="267075777" type="application/zip" innioasis:download_count="5" innioasis:asset_id="956483114"/>
+    <link rel="enclosure" href="https://github.com/y1-community/repriseos-vpod/releases/download/0.5.5/SHA256SUMS" title="SHA256SUMS" length="77" type="application/octet-stream" innioasis:download_count="2" innioasis:asset_id="956483113"/>
     <content type="text">Preview development build. Not a finished release.
+
+**You are testing a brand new emulator.** vPod is a new iPod classic emulator. Iridium is the Linux distribution that runs it on the Innioasis Y2. The software is still in development and can have bugs. Install this build as a tester, and keep a backup of your music and microSD card.
+
+**Report an issue or get help:**
+- GitHub: open a new issue at https://github.com/ryan-specter/y2linux-vpod/issues/new. Include the firmware name, the build (r14), what you did and what happened.
+- Discord: join https://discord.gg/zHrT2zrcek and send a message.
 
 RepriseOS 0.5.5 on the Innioasis Y2 with Iridium and vPod. One firmware in this repository.
 
@@ -27,59 +33,90 @@ Install:
 
 - Or download rom_y2.zip from this release and use it with Innioasis Updater, SP Flash Tool (Download Only), or mtkclient.
 
-- Back up your card and music first. Flashing writes the player and leaves the microSD card as it is. A new microSD card is set up as FAT32.
+- Back up your card and music first. Flashing erases the player. A new microSD card is set up as FAT32.
 
-What changed in this build (r11, 27 December 2026):
+What changed in this build (r14, 28 December 2026):
 
-- Boot branding: single-firmware packages (RepriseOS, Rockbox 6G, PodBox, RockPod and iPod Classic) now show the clean 1:1 Classic Apple logo at pre-boot, with no &quot;Starting Iridium&quot; caption. Iridium Full keeps the Iridium wordmark with &quot;Powered by Y2Linux&quot;. After boot the caption reads &quot;Starting Iridium + vPod&quot;; maintenance captions stay, and a failed start shows only &quot;Can&#x27;t Start Up&quot;.
+- USB disk pages in the iPod: when a computer connects in Alternative USB
+  mode and Sync/Connect is chosen, a RepriseOS guest stays on screen and now
+  draws the iPod classic&#x27;s own disk pages from the stock OSOS 2.0.5 artwork:
+  the orange disc with the plug (Connected, Eject before disconnecting.), the
+  turning sync arrows (Synchronizing, Do not disconnect.) and the disconnect
+  plug with the bottom bar filled to the host battery level (OK to Disconnect),
+  in Light and Dark looks. This is usb-sync-charge 0.2.0; the battery line
+  comes from the host power gauge.
 
-- Power button at pre-boot: you no longer have to let go of Power before boot starts. Releasing a press of at least 20 ms starts normal boot, and holding Power for 2 seconds starts boot while still held, after fresh charger, battery-present and voltage checks.
+- On-screen keyboards: Next types a space on every field now (RepriseOS
+  shared keyboard, Iridium text fields and the Linux desktop keyboard).
+  Menu/Back on a Wi-Fi password field slides the keyboard tray away and opens
+  the sliding Connect / Change Password / Back to List toolbar; search fields
+  keep their old behaviour. The RepriseOS Wi-Fi and YouTube Music extensions
+  were rebuilt with the new shared keyboard.
 
-- Low-battery clock screen: at host battery 1% or less Iridium stops the guest, audio, FM tuner, Wi-Fi, Bluetooth and radios and shows the Classic Connect to Power screen with only the current clock in the active light or dark theme. It recovers when charging with at least 3% and 3600 mV, restores the services it turned off, and restarts Iridium.
+- Keyboard strip: the shared on-screen keyboard now draws its key strip in
+  one pass with whole labels only, so the 1 ms edge-key redraw flicker is
+  gone. The RepriseOS Wi-Fi and YouTube Music extensions were rebuilt with
+  this fix as well.
 
-- FM Radio modes: Quick Menu &gt; FM Radio now offers Off, On and Alt when headphones are plugged in (the cable is the FM antenna). Off withdraws the emulated Radio Remote and is the default for the iPod/RepriseOS software. On attaches the emulated Radio Remote and the iPod&#x27;s own Radio row. Alt opens Iridium&#x27;s Classic Radio screen, drawn 1:1 from the extracted OSOS 2.0.5 Radio art (status bar, frequency digits and MHz, tuning scale and markers, RDS text) with a tuning layout while changing station, and is the default for Rockbox and its forks. Selecting Alt asks Continue/Back before opening the radio.
+- USB modes: Alternative mode asks Charge or Connect over a running guest,
+  also when the cable was already attached before the guest started. On
+  Connect a RepriseOS guest stays on screen while the card is exported and
+  restarts on cable-out to read the synced library. Rockbox keeps the
+  stop-the-guest path and host notice. Default mode with no guest uses the
+  same iPod identity and full-speed disk path as Alternative.
 
-- RepriseOS Radio extension 0.1.0: adds a Radio row in the Main Menu position and a radio indicator in Now Playing while Alt mode is active with headphones plugged in; choosing Radio opens the Classic Radio screen. In On mode the native Apple Radio row stays in charge. On a real iPod Classic the extension makes no host calls and shows neither item. It is seeded in the Classic guest and packed in the extension catalog.
+- Flavour switch: flashing a different vPod flavour now updates the boot
+  preference and start mode to the flashed package and keeps vPod Drive,
+  card, music and profile. A same-flavour update keeps the owner&#x27;s edits and
+  start choice. Every package still carries the complete firmware base.
 
-- Rockbox FM Radio plugin: fm_radio.rock (native Rockbox 4.0 ipod6g add-on, with no Rockbox core changes) adds Plugins &gt; Applications &gt; FM Radio. It explains when headphones, the tuner or Alt mode is missing, and otherwise opens Iridium&#x27;s Classic Radio screen. It is installed as a native add-on for matching builds and listed in the Rockbox add-on catalog. RockPod (different plugin API) and PodBox (no plugin loader) do not get the plugin; their owners reach FM Alt from Quick Menu &gt; FM Radio. Other plugin forks get a small page-7 add-on routed through the same fm-open checks.
+- No microSD card: the Iridium menu now shows an Insert MicroSD page and
+  stays there until a card is inserted; Please Wait shows while the card is
+  read. With no card there is no way into the Iridium menu.
 
-- Native Radio Remote emulation: the virtual Apple Radio Remote retries identification when a booting guest drops it, falls back to a legacy Identify, and stops retrying after the guest&#x27;s first command. The dock answers the guest&#x27;s authentication and accessory queries; tuning on a Y2 is still to be verified.
+- Backlight: Iridium keeps each firmware&#x27;s own backlight time (10 seconds
+  at first for RepriseOS and iPod classic, 5 seconds for Rockbox) and never
+  chooses Always On by itself; the Alternative USB notice wakes on a key.
 
-- FM broker and runner wiring: podium-radio-ctl and both runner op tables (classic.c and s5l8702.c) answer fm-state (op 46), fm-mode (op 47) and fm-open (op 48). The canonical modes are off, on and alt; old state values native and iridium are read as on and alt. fm-open succeeds only in Alt with headphones and a tuner.
+- Screen flicker: podium-emulator now composes each 480x360 frame into a RAM
+  shadow buffer and copies it to the panel after vertical blanking
+  (FBIO_WAITFORVSYNC), so the panel no longer scans a half-drawn keyboard,
+  list or splash. The old direct path stays as the fallback if the shadow or
+  the vsync call is unavailable.
 
-- Single Rockbox folder on the vPod drive: every Rockbox build now runs from the one visible /.rockbox folder, whatever the fork. Complete templates for the other builds stay in internal storage at /data/podium/rb/&lt;id&gt;/.rockbox (stock Video build: /data/podium/rb/.rockbox), and iridium-rbensure installs or switches the visible folder when the selected build changes. A same-build repair fills missing files without replacing the owner&#x27;s settings; a build switch replaces the whole folder. Legacy .rockbox-&lt;id&gt; folders on the card are migrated where selected and removed, so only .rockbox remains; a legacy fork folder the package does not already carry is kept as an internal template before the card folder is removed. Each flavour package puts its default build (Rockbox 6G, PodBox, RockPod or the stock build) in /.rockbox and keeps the others off the card. A first-install flash writes the complete templates and the visible /.rockbox from the data image; a preserve-data flash keeps /data and S90conduit keeps a legacy .rockbox-&lt;id&gt; card folder as an internal template before removing it from the card (owner fork templates the package does not carry stay). On a package whose system seed carries Rockbox, S90conduit replaces each build template and the visible folder whole. A Mac-formatted HFS+ drive shows the selected build&#x27;s template in its generated view. iridium-rbupdate --from-disk refuses to restore the stock .rockbox for another fork when that fork&#x27;s template is missing, and iridium-rbensure repairs missing files at any folder depth. iridium-rbupdate updates the build&#x27;s template and visible folder together, and --from-disk restores or switches from the template. A USB Rockbox fork chooser row is no longer needed and was removed.
+- Start screens: loading screens that can animate show the white segmented
+  loading throbber; one-shot pages show the centred &quot;...&quot;. One-shot boot
+  pictures keep the clean Apple logo or Iridium wordmark.
 
-- Iridium Wi-Fi and Bluetooth menus: the pages now match the RepriseOS extensions&#x27; full-width list layout, flow, dialogs and OSOS art. Wi-Fi shows the switch, Scan Networks and network rows with Connected, Saved, Password or Open notes; saved networks offer Connect, Forget and Cancel (Connect reuses the saved profile and key); open networks offer Join and Cancel; password entry uses the shared keyboard with the SSID heading, the Enter password prompt and Connect, Change Password and Back to List; working pages, result dialogs and overcast/error labels follow the RepriseOS wording. Bluetooth shows the switch, Scan for Devices and device rows, with Connect or Disconnect, Forget and Cancel, and matching scanning, connecting, disconnecting and result pages. A long press of Select on either list opens the RepriseOS context menu: Scan Networks or Scan for Devices, Toggle Wi-Fi or Toggle Bluetooth, and Cancel. Power off is immediate; the scan row stays visible with the adapter off.
+- Rockbox preview repository moved to ryan-specter/Y2-Rockbox; all site and
+  package links point there.
 
-- Known gaps in this build: the keyboard flicker gap from r9 remains. The new pre-boot Power timing, low-battery clock screen, FM modes, Radio extension, Rockbox plugin, single-.rockbox layout and Iridium Wi-Fi/Bluetooth menu flows have host and render/emulator-layer checks only; the Y2 was not reachable over Wi-Fi SSH on 27 December 2026, so they are not yet tested on hardware. The native emulated Radio Remote&#x27;s tuning on the Y2 and internal-speaker output while the antenna plug is in remain unconfirmed. PodBox has no plugin loader and RockPod uses a different plugin API, so the Rockbox plugin is for stock Rockbox 4.0 6G. PodBox and RockPod keep only one Rockbox folder on the card at a time; switching builds replaces it.
-Earlier changes (24 December 2026 build):
+This build also carries the r11 changes: clean pre-boot Apple logo on the
+single-firmware packages, Power release or 2-second hold at pre-boot,
+low-battery clock screen, FM Radio modes (Off/On/Alt), the single visible
+/.rockbox folder, and the RepriseOS-style Iridium Wi-Fi and Bluetooth pages.
 
-- Playback, pause and resume, replay, and seeking with the scrubber now work on the Y2. Press Select/OK while a film plays to open the scrubber, turn the wheel to move the playhead, and press Select/OK to jump. The runner log shows the helper restarting at 5,068 ms and decoding the remaining 749 frames of the test film.
+Checks: built from master commit 2a821d35 with --iridium-revision 14 (update
+sequence 22914). All six zips passed unzip -tq and the builder&#x27;s byte-level
+BOOTIMG and RECOVERY check; shasum -c SHA256SUMS passes. Host checks passed:
+test-usb-cable-ask.sh (including the battery line), test-usbd-guest-ask.sh,
+test-usbd-guest.sh, test-usbd-vbus.sh, test-usbd-adopt.sh, test-usb.sh,
+test-y2-host.sh, test-usbd-usb-host.sh, test-flavour-boot.sh,
+test-backlight-defaults.sh, test-usb-alternative-wake.sh, test-wifi-setup.sh,
+test-charge-boot.py, test-panel-shadow.sh, test-emulator-hal.sh,
+test-emulator-ui.sh, test-microsd-onboarding.sh, test-iridium-240p.sh
+(55 frames), tools/classic-inputs (35 files ok), tools/site/progress.py
+--test, tools/site/glyphs.py --test, tools/site-check (31 pages) and
+tools/site/mini-sites.py --check.
 
-- Three audio-clock sync bugs were fixed in firmware/runner/video.c: AAC sample hashing now covers every sample, first-sync tracking uses the last started or displayed picture time, and the guest audio clock resets at end of film and when the movie changes. The video decoder helper podium-video is at /data/podium/bin/podium-video.
+Built and checked on a computer. Not tested on a Y2: this build has not been
+flashed or started on a Y2. Try first on the Y2: the guest Connected,
+Synchronizing and OK to Disconnect pages (and the bottom bar battery level),
+the Wi-Fi keyboard space and toolbar, the Alternative USB prompt, keyboard
+flicker, the no-card Insert MicroSD and Please Wait pages, switching flavour
+without losing vPod Drive, and the backlight timeouts.
 
-- Known gap: holding Next/Previous while a film plays still leaves a green picture after release. Scrubber-OSD seeking is the working gesture for now.
-
-- Evidence: https://github.com/ryan-specter/y2linux-vpod/blob/main/docs/evidence/2026-12-24-video-swarm/repriseos-y2/README.md
-
-Other changes (24 December 2026):
-
-- Onboarding, erase and reset default to FAT32. The Developer erase row is now simply Erase. HFS+ stays experimental as Erase as HFS+ under Settings &gt; Developer.
-
-- Normal setup boots the prepared guest. If starting the guest fails, the ready page reads &quot;Your iPod is ready&quot; then &quot;Click start to begin, then connect to your computer to add music, videos, photos, games (or whatever you like)&quot;, with a Start button.
-
-- Our own RepriseOS extensions are published in repriseOS-extensions/packages/ in ryan-specter/y2linux-vpod and embedded in every image at /data/podium/own-extensions/. The player merges this catalog over the official RepriseOS catalog, so own ids win and offline use still works.
-
-- Own extensions can carry Linux files in a linux tar.gz payload. YouTube Music does this. The files stage with the extension, apply with backups, restore after a rootfs update, and restore on removal.
-
-- Added Update Extensions to RepriseOS Get More..., Iridium Get More and Quick Menu Get More. It updates all installed RepriseOS/Iridium/vPod extensions and our Rockbox add-ons. Rockbox add-ons go into every .rockbox and .rockbox-* profile, so they work on any Rockbox fork.
-
-- Official RepriseOS extensions, homebrew apps and games come from the same catalogs as the RepriseOS Installer desktop app. Click-wheel game zips come from ryan-specter/y2linux-vpod with the y1-community mirror as fallback.
-
-- All six first-install flavours carry the same host tools, runner, extensions, own packages/Linux payloads, Rockbox add-ons and HFS+ fixes. Only the curated firmware differs.
-
-- Extras (extension-manager) is version 0.6.0 and shows Update Extensions as its fifth category row. The bridge job for it is op 40.
-
-Checks: built from the r11 tree with --iridium-revision 11 (update sequence 22911). Every zip passed unzip -tq and the builder&#x27;s byte-level boot-image check (BOOTIMG and RECOVERY verified). Host checks passed: test-lowpower.py, test-charge-boot.py, test-splash-boot.sh, test-dock.sh (94 checks), test-stage-forks.py, test-wrapped-install.py, test-experience-presets.py (Debian container, root), test-rbensure.sh, test-rbupdate-ipod6g.sh (including a missing-fork-template check), test-iridium-240p.sh (Debian container; 53 frames, Wi-Fi/Bluetooth full-width lists and long-press context actions, saved-network dialog cancel, onboarding), test-wifi-setup.sh (Debian container), test-onboarding-offline.sh, test-seed-rockbox.sh (template and visible-folder updates, legacy folder migration), test-own-extensions.sh, test-rbview.sh, test-bt-route.sh, test-y2-host.sh, tools/classic-inputs (34 files), the Rockbox fm_radio host test (46 checks), the fm-radio extension state test, test-present.sh in a Debian container (FM mode/attach/fm-open and the Classic Radio screen), and the ARM cross build of the runner and Iridium/FM tools with tools/build-poc.sh. No Colima emulator run was made for this build. Built and checked on a computer. Not tested on a Y2: the Y2 was not reachable over Wi-Fi SSH on 27 December 2026 (USB showed only mass storage), so this build has not been flashed or started there. Try first on the Y2: pre-boot logo and Power release/2 s hold, the low-battery clock screen and recovery, FM Off/On/Alt with 3.5 mm headphones including the Radio row, Now Playing indicator and Rockbox FM Radio plugin, the unified /.rockbox folder when switching Rockbox builds, and the Iridium Wi-Fi and Bluetooth pages against RepriseOS (full-width lists, long press Select context menu, scan, join, password entry, saved network Connect/Forget, Bluetooth pair/connect/disconnect) on screen. SHA-256: cfcb95e9aa5241022fed06d9164af1cdef346aae3fc5fdd25fc1bcbd7e1c4f3c. The same value is in SHA256SUMS.</content>
+SHA-256: 8c949b4560788d5f3c8642d7df291c7135c08c8c5965df1a294df48b3fa6e1f6. The same value is in SHA256SUMS.
+</content>
   </entry>
 </feed>

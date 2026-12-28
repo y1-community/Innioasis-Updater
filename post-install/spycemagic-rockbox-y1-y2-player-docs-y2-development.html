@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Y2 developer map - Innioasis Updater</title>
+  <meta name="description" content="Y2 developer map Start with the current branch ../README.md and contribution instructions ../CONTRIBUTING.md. Target Android 4.4.2, API 19, ARM, a 480 × 360 landscape dis">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/spycemagic-rockbox-y1-y2-player-docs-y2-development.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Y2 developer map - Innioasis Updater">
+  <meta property="og:description" content="Y2 developer map Start with the current branch ../README.md and contribution instructions ../CONTRIBUTING.md. Target Android 4.4.2, API 19, ARM, a 480 × 360 landscape dis">
+  <meta property="og:url" content="https://innioasis.app/post-install/spycemagic-rockbox-y1-y2-player-docs-y2-development.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Y2 developer map - Innioasis Updater">
+  <meta name="twitter:description" content="Y2 developer map Start with the current branch ../README.md and contribution instructions ../CONTRIBUTING.md. Target Android 4.4.2, API 19, ARM, a 480 × 360 landscape dis">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/spycemagic-rockbox-y1-y2-player-docs-y2-development.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/spycemagic-rockbox-y1-y2-player-docs-y2-development.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../post-install/index.html">← All documentation</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · rockbox-y1</p><h1>Y2 developer map</h1><p class="lumen-lead">Documentation published by SPYCEMAGIC/rockbox-y1.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../post-install/index.html">All documentation →</a><a class="lumen-button" href="../post-install/index.html">All documentation</a></div></header><article class="lumen-doc-body"><h1 id="y2-developer-map">Y2 developer map</h1>
+<p>Start with <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSPYCEMAGIC%2Frockbox-y1%2Fblob%2Fdevelopment%2Fy2-player%2FREADME.md">the current branch</a> and <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSPYCEMAGIC%2Frockbox-y1%2Fblob%2Fdevelopment%2Fy2-player%2FCONTRIBUTING.md">contribution instructions</a>. Target Android 4.4.2, API 19, ARM, a 480 × 360 landscape display and physical controls. Test the desktop parts independently before proposing a hardware change.</p>
+<table><thead><tr><th>User action</th><th>Start here</th><th>Check</th></tr></thead><tbody><tr><td>Launch or upgrade</td><td><a href="https://github.com/SPYCEMAGIC/rockbox-y1/blob/development/y2-player/android/src/org/rockbox/RockboxActivity.java" target="_blank" rel="noopener noreferrer">Activity</a>, <a href="https://github.com/SPYCEMAGIC/rockbox-y1/blob/development/y2-player/android/src/org/rockbox/RockboxService.java" target="_blank" rel="noopener noreferrer">service</a>, <a href="https://github.com/SPYCEMAGIC/rockbox-y1/blob/development/y2-player/android/src/org/rockbox/Y2ViewerInstaller.java" target="_blank" rel="noopener noreferrer">viewer installer</a></td><td>Missing and corrupt viewers, existing settings, clean and upgraded profiles</td></tr><tr><td>Scan a library</td><td><a href="https://github.com/SPYCEMAGIC/rockbox-y1/blob/development/y2-player/apps/tagcache.c" target="_blank" rel="noopener noreferrer">tagcache</a>, <a href="https://github.com/SPYCEMAGIC/rockbox-y1/blob/development/y2-player/apps/y2_generation.h" target="_blank" rel="noopener noreferrer">generation management</a>, <a href="https://github.com/SPYCEMAGIC/rockbox-y1/blob/development/y2-player/apps/tagtree.c" target="_blank" rel="noopener noreferrer">browser</a></td><td>Select roots, stage an inactive index, reopen after interruption, check row identity</td></tr><tr><td>Navigate books</td><td><a href="https://github.com/SPYCEMAGIC/rockbox-y1/blob/development/y2-player/apps/onplay.c" target="_blank" rel="noopener noreferrer">context menu</a>, <a href="https://github.com/SPYCEMAGIC/rockbox-y1/blob/development/y2-player/apps/cuesheet.c" target="_blank" rel="noopener noreferrer">CUE</a>, <a href="https://github.com/SPYCEMAGIC/rockbox-y1/blob/development/y2-player/apps/qt_chapters.c" target="_blank" rel="noopener noreferrer">QuickTime</a>, <a href="https://github.com/SPYCEMAGIC/rockbox-y1/blob/development/y2-player/lib/rbcodec/metadata/mp4.c" target="_blank" rel="noopener noreferrer">MP4</a></td><td>First and last chapter, disabled CUE, sidecar priority, missing chapter tracks, file fallback and cancellation</td></tr><tr><td>Change speed or use the wheel</td><td><a href="https://github.com/SPYCEMAGIC/rockbox-y1/blob/development/y2-player/apps/keymaps/keymap-android.c" target="_blank" rel="noopener noreferrer">keymap</a>, <a href="https://github.com/SPYCEMAGIC/rockbox-y1/blob/development/y2-player/lib/rbcodec/dsp/tdspeed.c" target="_blank" rel="noopener noreferrer">stretch engine</a></td><td>Press, repeat and release separately. Check pitch and speed independently</td></tr><tr><td>Package a viewer</td><td><a href="https://github.com/SPYCEMAGIC/rockbox-y1/blob/development/y2-player/apps/plugins/SOURCES.app_build" target="_blank" rel="noopener noreferrer">plugin selection</a>, <a href="https://github.com/SPYCEMAGIC/rockbox-y1/blob/development/y2-player/android/android.make" target="_blank" rel="noopener noreferrer">Android build</a></td><td>Compile and verify the APK, then verify private viewer extraction with the Java fixture</td></tr><tr><td>Test skins</td><td><a href="https://github.com/SPYCEMAGIC/rockbox-y1/blob/development/y2-player/wps" target="_blank" rel="noopener noreferrer">skin sources</a>, <a href="https://github.com/SPYCEMAGIC/rockbox-y1/blob/development/y2-player/wps/wpsbuild.pl" target="_blank" rel="noopener noreferrer">skin generator</a></td><td>Complete paths, long titles, no artwork, battery display, paused state and a chaptered book</td></tr></tbody></table>
+<p>Run the quick checks first. Full mode adds synthetic WAV libraries, 60-level directories, process restarts, short writes and injected I/O failures. For a first contribution, add one failing synthetic case in <a href="https://github.com/SPYCEMAGIC/rockbox-y1/blob/development/y2-player/tools/y2-check/chapters.py" target="_blank" rel="noopener noreferrer">chapters.py</a> or <a href="https://github.com/SPYCEMAGIC/rockbox-y1/blob/development/y2-player/tools/y2-check/roots.py" target="_blank" rel="noopener noreferrer">roots.py</a>, document the expected behaviour and then make it pass. Never use a mounted player as a fixture. The host tests exercise portions of the production code with stubs. Passing does not establish real storage durability, Bluetooth behaviour, FM reception, power consumption, cold startup, optical continuity or Android permission handling.</p>
+<h2 id="themes-and-translations">Themes and translations</h2>
+<p>Rockbox themes use .cfg, .wps, .sbs and optional .fms files with matching fonts, images and backdrops. Stock JSON themes belong to another engine. Preserve user-installed themes. Provide source, licence, attribution, target dimensions, font dependencies and synthetic screenshots. Avoid personal metadata and commercial artwork. New UI strings belong in <a href="https://github.com/SPYCEMAGIC/rockbox-y1/blob/development/y2-player/apps/lang/english.lang" target="_blank" rel="noopener noreferrer">the language source</a>. Preserve string IDs and test long translations before submitting.</p>
+<h2 id="boundaries">Boundaries</h2>
+<p>The Android app uses the firmware&#x27;s routing contract. This source build does not supply the proprietary Stock base, diagnostic FM service, boot images, protected calibration data or release signing keys. Developer build 151 is distinct from the V2.5 prerelease. The app&#x27;s debug flag does not configure USB debugging in firmware. No physical testing is requested by these instructions.</p></article><p class="lumen-doc-footer-note">These are rockbox-y1's own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?software=spycemagic-rockbox-y1">SPYCEMAGIC's <em>rockbox-y1</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=SPYCEMAGIC%2Frockbox-y1&amp;software=spycemagic-rockbox-y1" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

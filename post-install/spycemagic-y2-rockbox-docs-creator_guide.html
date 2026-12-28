@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Creator guide - Innioasis Updater</title>
+  <meta name="description" content="Creator guide Start here for the Innioasis Y2. The Y2 runs an Android-hosted Rockbox player with physical controls and a 480 × 360 display. Each part of the project has a">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/spycemagic-y2-rockbox-docs-creator_guide.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Creator guide - Innioasis Updater">
+  <meta property="og:description" content="Creator guide Start here for the Innioasis Y2. The Y2 runs an Android-hosted Rockbox player with physical controls and a 480 × 360 display. Each part of the project has a">
+  <meta property="og:url" content="https://innioasis.app/post-install/spycemagic-y2-rockbox-docs-creator_guide.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Creator guide - Innioasis Updater">
+  <meta name="twitter:description" content="Creator guide Start here for the Innioasis Y2. The Y2 runs an Android-hosted Rockbox player with physical controls and a 480 × 360 display. Each part of the project has a">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/spycemagic-y2-rockbox-docs-creator_guide.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/spycemagic-y2-rockbox-docs-creator_guide.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=rockbox-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Rockbox-Y2 · Y2</p><h1>Creator guide</h1><p class="lumen-lead">The Y2 Rockbox build. Select Y2 before choosing this Software.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=rockbox-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=rockbox-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="creator-guide">Creator guide</h1>
+<p>Start here for the Innioasis Y2. The Y2 runs an Android-hosted Rockbox player with physical controls and a 480 × 360 display. Each part of the project has a different build and test boundary. Choose the smallest part that reproduces your problem.</p>
+<table><thead><tr><th>I want to…</th><th>Where to start</th><th>Useful first contribution</th></tr></thead><tbody><tr><td>Help with the three release blockers</td><td><a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fspycemagic%2Fy2-rockbox%2Fblob%2FHEAD%2Fdocs%2FPOST_V25.md">FM, first-light animation and brightness</a></td><td>Extend one synthetic case and explain the remaining measurement gap</td></tr><tr><td>Fix a library scan</td><td><a href="https://github.com/SPYCEMAGIC/rockbox-y1/blob/development/y2-player/apps/tagcache.c" target="_blank" rel="noopener noreferrer">Database worker</a></td><td>A synthetic layout with a missing root, deep path or changed media</td></tr><tr><td>Improve audiobook controls</td><td><a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSPYCEMAGIC%2Frockbox-y1%2Fblob%2Fdevelopment%2Fy2-player%2Fdocs%2FY2-DEVELOPMENT.md">Player map</a></td><td>A generated chapter fixture with expected seek positions and cancel behaviour</td></tr><tr><td>Design a theme</td><td><a href="#themes">Theme guide</a></td><td>A clean-room 480 × 360 example with original assets and licences</td></tr><tr><td>Improve accessibility or translation</td><td><a href="https://github.com/SPYCEMAGIC/rockbox-y1/blob/development/y2-player/apps/lang/english.lang" target="_blank" rel="noopener noreferrer">Language definitions</a></td><td>Long labels, focus order or contrast examples using synthetic content</td></tr><tr><td>Help with an updater issue</td><td><a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fspycemagic%2Fy2-rockbox%2Fblob%2FHEAD%2Fdocs%2FY2_SUPPORT.md">Support</a></td><td>Identify the package format, exact installer version and step before a failure. Avoid repeating a write.</td></tr><tr><td>Improve documentation</td><td><a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fspycemagic%2Fy2-rockbox%2Fblob%2FHEAD%2FCONTRIBUTING.md">Contribution guide</a></td><td>Follow one example in a fresh directory and report the first missing dependency</td></tr></tbody></table>
+<h2 id="reproduce-the-reviewed-source">Reproduce the reviewed source</h2>
+<p>The parent repository contains project guidance, issue templates, historical tooling and a <strong>pinned player submodule</strong>. Its main branch tracks a reviewed development snapshot. A release tag identifies a different snapshot. The player fork now opens on development/y2-player. Use the pinned submodule for reproducible builds.</p>
+<pre><code class="language-sh">git clone --depth 1 --branch main https://github.com/SPYCEMAGIC/Y2-Rockbox.git
+cd Y2-Rockbox
+git submodule update --init --depth 1 -- rockbox
+git submodule status
+cd rockbox
+git rev-parse HEAD
+python3 -B tools/y2-check/run.py</code></pre>
+<p>Use macOS with Apple Clang and Python 3.11 or later. The submodule checkout is normally detached. A leading space in submodule status means its revision matches. A plus means it differs and a minus means it has not been initialised. For changes, use a fork of the player and a branch based on development/y2-player as described in <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fspycemagic%2Fy2-rockbox%2Fblob%2FHEAD%2FCONTRIBUTING.md">CONTRIBUTING</a>.</p>
+<table><thead><tr><th>Check</th><th>Command from player root</th><th>What it covers</th></tr></thead><tbody><tr><td>Smoke</td><td><code>python3 -B tools/y2-check/run.py</code></td><td>Profile, roots, short scans, CUE, QuickTime chapter cases and playback callbacks</td></tr><tr><td>Extended</td><td><code>python3 -B tools/y2-check/run.py --full</code></td><td>Two 11,000-track layouts, reopens and injected storage failures</td></tr><tr><td>Java</td><td><code>bash tools/y2-check/viewers.sh</code> with JDK 17 on PATH</td><td>First install, corrupt files, upgrades and missing viewers</td></tr><tr><td>Android</td><td><a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSPYCEMAGIC%2Frockbox-y1%2Fblob%2Fdevelopment%2Fy2-player%2Ftools%2Fy2-build%2FREADME.md">Unsigned build guide</a></td><td>Local toolchain, network isolation during compilation and APK contents</td></tr></tbody></table>
+<p>The host harness uses temporary fixtures. Real power loss, Android permissions, USB ownership, hardware volume, Bluetooth reconnect, optical brightness, display continuity and FM intelligibility require separate device evidence. Do not flash a device to contribute.</p>
+<h2 id="themes">Themes</h2>
+<p>Rockbox and Stock use different formats. Rockbox reads a theme configuration (.cfg) with a playback skin (.wps), optional status and FM skins (.sbs and .fms), bitmaps and fonts. Stock theme JSON cannot substitute for a Rockbox skin. Start from the <a href="https://github.com/SPYCEMAGIC/rockbox-y1/tree/development/y2-player/wps" target="_blank" rel="noopener noreferrer">skin directory</a>. Preserve the original theme and work under a new name.</p>
+<ol><li>List all files relative to the .rockbox directory, preserving case. Include font sources or documented lawful dependencies.</li><li>Show library focus, playing, paused, long titles, missing cover art, time over one hour and a low battery indicator. Check clipping and legibility on the target display.</li><li>Include the original asset source, creator credit, modifications and redistribution terms. Use synthetic names and original sample artwork. Do not package your personal .rockbox folder, configuration, tracks or database.</li><li>Explain how to revert to a standard theme. Adding a skin must preserve unrelated files.</li></ol>
+<h2 id="what-stays-outside-the-repository">What stays outside the repository</h2>
+<p>Private keys, device captures, internal logs and handoffs, test-unit identifiers, proprietary stock applications, recovery images and personal correspondence are not development dependencies. The public build produces an unsigned player only. The complete production ROM additionally requires authorised vendor inputs, integration, recovery evidence and release approval. The initial Docker bootstrap uses legacy SDK packages whose continued availability is not guaranteed.</p>
+<h2 id="choosing-the-right-guide">Choosing the right guide</h2>
+<p><a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fspycemagic%2Fy2-rockbox%2Fblob%2FHEAD%2Fdocs%2FY2_SUPPORT.md">Support</a> covers existing firmware. <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fspycemagic%2Fy2-rockbox%2Fblob%2FHEAD%2Fdocs%2FY2_ROADMAP.md">Roadmap</a> tracks future work. <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fspycemagic%2Fy2-rockbox%2Fblob%2FHEAD%2Fdocs%2FRELEASE_POLICY.md">Release policy</a> explains what must pass before publication. Files with historical build numbers, the <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fspycemagic%2Fy2-rockbox%2Fblob%2FHEAD%2Ftools%2Flegacy%2FREADME.md">archived scripts</a> and vendor conversion utilities describe earlier environments. Some can write devices or expect old proprietary inputs. Do not run them for current development. Run <code>python3 -B tools/test_y2_priorities.py</code> and, after staging intended files, <code>python3 -B tools/check_public.py</code> from the project root.</p></article><p class="lumen-doc-footer-note">These are Rockbox-Y2's own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=rockbox-y2">spycemagic's <em>Rockbox (360p by SpyceMagic)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=spycemagic%2Fy2-rockbox&amp;software=rockbox-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

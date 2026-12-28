@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>After V2.5 · three open engineering problems - Innioasis Updater</title>
+  <meta name="description" content="After V2.5 · three open engineering problems 28 December 2026 · Firmware on hold · Proposed target V2.6 . No candidate has been approved for installation. Use this page t">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/spycemagic-y2-rockbox-docs-post_v25.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="After V2.5 · three open engineering problems - Innioasis Updater">
+  <meta property="og:description" content="After V2.5 · three open engineering problems 28 December 2026 · Firmware on hold · Proposed target V2.6 . No candidate has been approved for installation. Use this page t">
+  <meta property="og:url" content="https://innioasis.app/post-install/spycemagic-y2-rockbox-docs-post_v25.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="After V2.5 · three open engineering problems - Innioasis Updater">
+  <meta name="twitter:description" content="After V2.5 · three open engineering problems 28 December 2026 · Firmware on hold · Proposed target V2.6 . No candidate has been approved for installation. Use this page t">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/spycemagic-y2-rockbox-docs-post_v25.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/spycemagic-y2-rockbox-docs-post_v25.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=rockbox-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Rockbox-Y2 · Y2</p><h1>After V2.5 · three open engineering problems</h1><p class="lumen-lead">The Y2 Rockbox build. Select Y2 before choosing this Software.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=rockbox-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=rockbox-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="after-v25--three-open-engineering-problems">After V2.5 · three open engineering problems</h1>
+<p>28 December 2026 · <strong>Firmware on hold</strong> · Proposed target <strong>V2.6</strong>. No candidate has been approved for installation. Use this page to contribute without running a device writer.</p>
+<h2 id="which-version-am-i-looking-at">Which version am I looking at?</h2>
+<table><thead><tr><th>Reference</th><th>What it establishes</th></tr></thead><tbody><tr><td>V2.5 beta, tag <code>v0.2.5-beta</code></td><td>Historical Stock 3.2FM baseline. The <a href="https://github.com/SPYCEMAGIC/rockbox-y1/tree/573485e9903ee01d0039558c355bb259cb509e1e" target="_blank" rel="noopener noreferrer">player source</a> is the starting point for comparisons. Use the V2.5 source revision 07 for offline compilation. Avoid redistributing earlier project archives containing machine-specific records.</td></tr><tr><td>Private player builds through 150</td><td>Experimental boot, receiver and UX observations across multiple revisions on one unit. No single image passed all three priorities.</td></tr><tr><td><a href="https://github.com/SPYCEMAGIC/rockbox-y1/tree/10443aa30c1c86208e2a3def7911718223705166" target="_blank" rel="noopener noreferrer">Public development player 152</a></td><td>Android application version code. The checkout provides buildable player source and host checks. It excludes the private receiver, modified boot image and early display experiments.</td></tr><tr><td>Private player 153 and receiver 12</td><td>Unsigned integration experiment. Simulated audio faults now require mute, power-down and release of the audio route. A frequency change invalidates the previous safety check. Reception and hardware shutdown remain unverified on this pair.</td></tr><tr><td>Proposed V2.6</td><td>Next integration target in the V2 series. The maintenance goal is reliable behaviour on the existing base. Reserve <code>v0.2.6</code> for a qualified stable release. Keep intermediate builds private and out of updater feeds.</td></tr></tbody></table>
+<h2 id="1-fm-reception-and-shutdown--20httpsgithubcomspycemagicy2-rockboxissues20">1. <a href="https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/20" target="_blank" rel="noopener noreferrer">FM reception and shutdown · #20</a></h2>
+<p>The <a href="https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/17" target="_blank" rel="noopener noreferrer">Stock launch permission report</a> concerns one entry path. A working launch still leaves tuning, reception, audio rendering and shutdown to verify.</p>
+<p>On one receiver with wired headphones, automatic routing gave faint programme under static at 107.1 MHz. The indirect route was clearer in a short comparison. A subsequent one-minute trial on that route had intermittent static. On-device routing worked in a supervised test. Forced mono gave no clear improvement. A separate battery-only attempt failed to acquire a station. A 103.5 MHz trial produced static despite an active mixer. Frequencies are observations from one reception area, never universal presets.</p>
+<p><strong>Next contribution.</strong> Model the sequence from wired antenna detection through muted tune, stable reception, route acquisition, playback, mute, power-down and restoration. Compare repeated centre measurements with neighbours on both sides, reversing sweep order. Keep relative signal, programme intelligibility and route cleanup as separate results. Simulate a single marginal reading, repeated weak readings, disconnection and loss of the service. A route or headphone fault must stop audio safely. Qualify multiple local broadcasts on battery and USB before shipping.</p>
+<h2 id="2-spyce-motion-from-first-light--21httpsgithubcomspycemagicy2-rockboxissues21">2. <a href="https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/21" target="_blank" rel="noopener noreferrer">SPYCE motion from first light · #21</a></h2>
+<p>The original logo can remain still before Android starts animating. A private change waited for the destination window and removed a reported black interval on one Stock start. A separate Rockbox start showed the brief title and menu. Neither result verifies the initial frames. All three destinations have opened in earlier tests on different revisions.</p>
+<p><strong>Next contribution.</strong> Model loader display, kernel takeover, Android animation and destination reveal on a single monotonic timeline. Track which buffer actually reached the panel. A callback alone can represent an earlier frame. Inject missing or stale completion, a delayed decompression step and a handoff during rotation. Compare first visible motion and worst frame interval with the original animation cadence. Preserve the original artwork, phase and short Rockbox title. Check for stale icons, blank transitions and unnecessary time to the usable menu on every route.</p>
+<h2 id="3-brightness-continuity--22httpsgithubcomspycemagicy2-rockboxissues22">3. <a href="https://github.com/SPYCEMAGIC/Y2-Rockbox/issues/22" target="_blank" rel="noopener noreferrer">Brightness continuity · #22</a></h2>
+<p>Dimming was visible before rotation. A software brightness request of 128 preceded the first observed running animation in one trace. A later Android restart held a logical 128 through reveal. Neither observation measures light output. Emulation suggests the loader and kernel configure the backlight differently. Actual panel wiring and the first enabling component remain unconfirmed.</p>
+<p><strong>Next contribution.</strong> Track owner, requested level and measured light separately. Replay duplicate writes, delayed ownership changes and steady logical values with changing optical output. For physical qualification use fixed exposure and an invariant illuminated area, or a calibrated sensor. Account for moving artwork and sensor noise. Observe first light to usable menu on cold Rockbox, Stock and Boot Settings starts, at multiple saved levels. Keep sleep and normal user brightness controls working after handoff.</p>
+<h2 id="start-without-hardware">Start without hardware</h2>
+<p>From the <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fspycemagic%2Fy2-rockbox%2Fblob%2FHEAD%2Fdocs%2FCREATOR_GUIDE.md%23reproduce-the-reviewed-source&amp;anchor=reproduce-the-reviewed-source">project checkout</a>, run these commands before entering the player directory.</p>
+<pre><code class="language-sh">python3 -B tools/test_y2_priorities.py
+python3 -B tools/check_public.py</code></pre>
+<p>The <a href="https://github.com/spycemagic/y2-rockbox/blob/HEAD/tools/test_y2_priorities.py" target="_blank" rel="noopener noreferrer">synthetic examples</a> cover signal versus programme, failed cleanup, held or skipped frames, wraparound, dimming and incomplete input. All timing and noise limits in the examples are invented for the fixtures. The code assumes uniform cadence and an already normalised light sample. It cannot measure hardware, authorise unmute or certify a build. A useful first extension would handle variable source-frame durations, or model a route failure at each transition.</p>
+<p>Use the issue number in a pull request. Include source revision, synthetic input, expected result, actual result and remaining uncertainty. Leave device identities, personal recordings, raw traces and vendor files offline. Do not flash experimental code.</p>
+<h2 id="other-work-available-now">Other work available now</h2>
+<p>The <a href="https://innioasis.app/release_notes.html?author=SPYCEMAGIC&amp;project=rockbox-y1&amp;version=10443aa30c1c86208e2a3def7911718223705166">player changes since V2.5</a> include staged library generations, folder and pitch viewer installation, chapter navigation, reduced diagnostic exposure and deterministic skin ordering. Host tests covered two 11,000-track layouts, interrupted storage operations and damaged viewer resources. Player 151 produced matching payloads with differing archive bytes. Player 152 normalises the archives before alignment. Two clean builds with the same pinned toolchain produced an identical unsigned APK. See the <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSPYCEMAGIC%2Frockbox-y1%2Fblob%2F10443aa30c1c86208e2a3def7911718223705166%2Fdocs%2FY2-DEVELOPMENT.md">developer map</a> for code locations.</p>
+<p>The <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fspycemagic%2Fy2-rockbox%2Fblob%2FHEAD%2Fdocs%2FY2_ROADMAP.md">roadmap</a> and <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fspycemagic%2Fy2-rockbox%2Fblob%2FHEAD%2Fdocs%2FRELEASE_POLICY.md">release policy</a> still require an independently repeatable build, device regression coverage, recovery and platform-specific installer evidence on the same candidate. No release date is set.</p></article><p class="lumen-doc-footer-note">These are Rockbox-Y2's own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=rockbox-y2">spycemagic's <em>Rockbox (360p by SpyceMagic)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=spycemagic%2Fy2-rockbox&amp;software=rockbox-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

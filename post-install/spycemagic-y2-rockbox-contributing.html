@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contributing to Rockbox for the Innioasis Y2 - Innioasis Updater</title>
+  <meta name="description" content="Contributing to Rockbox for the Innioasis Y2 SPYCEMAGIC maintains the official Y2 project, controls its GitHub repositories and decides what ships. Contributions are welc">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/spycemagic-y2-rockbox-contributing.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Contributing to Rockbox for the Innioasis Y2 - Innioasis Updater">
+  <meta property="og:description" content="Contributing to Rockbox for the Innioasis Y2 SPYCEMAGIC maintains the official Y2 project, controls its GitHub repositories and decides what ships. Contributions are welc">
+  <meta property="og:url" content="https://innioasis.app/post-install/spycemagic-y2-rockbox-contributing.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Contributing to Rockbox for the Innioasis Y2 - Innioasis Updater">
+  <meta name="twitter:description" content="Contributing to Rockbox for the Innioasis Y2 SPYCEMAGIC maintains the official Y2 project, controls its GitHub repositories and decides what ships. Contributions are welc">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/spycemagic-y2-rockbox-contributing.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/spycemagic-y2-rockbox-contributing.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=rockbox-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Rockbox-Y2 · Y2</p><h1>Contributing to Rockbox for the Innioasis Y2</h1><p class="lumen-lead">The Y2 Rockbox build. Select Y2 before choosing this Software.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=rockbox-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=rockbox-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="contributing-to-rockbox-for-the-innioasis-y2">Contributing to Rockbox for the Innioasis Y2</h1>
+<p>SPYCEMAGIC maintains the official Y2 project, controls its GitHub repositories and decides what ships. Contributions are welcome through forks and pull requests. Contributors retain their copyright and submit changes under the applicable project or component licence. Keep notices and credit intact. See <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fspycemagic%2Fy2-rockbox%2Fblob%2FHEAD%2FNOTICE.md">NOTICE.md</a> and <a href="https://github.com/spycemagic/y2-rockbox/blob/HEAD/LICENSE" target="_blank" rel="noopener noreferrer">LICENSE</a>. Use a distinct identity for unofficial distributions so users can identify the maintainer.</p>
+<h2 id="pick-a-starting-point">Pick a starting point</h2>
+<ul><li>For library, playback and audiobook work, target <a href="https://github.com/SPYCEMAGIC/rockbox-y1/tree/development/y2-player" target="_blank" rel="noopener noreferrer">development/y2-player</a> on the player fork. This is the default branch. The historical y1 branch is preserved for Y1.</li><li>For documentation and support, target this repository&#x27;s main branch. Main pins reviewed development source. Use <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fspycemagic%2Fy2-rockbox%2Fblob%2FHEAD%2Fdocs%2FY2_SUPPORT.md">support</a> for the historical V2.5 player.</li><li>For bug reports, include the build, starting firmware, host OS, installer version, exact step, expected behaviour and observed result. A redacted report is enough. Avoid repeating a failed write.</li></ul>
+<h2 id="before-your-first-commit">Before your first commit</h2>
+<ol><li>Read the <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fspycemagic%2Fy2-rockbox%2Fblob%2FHEAD%2FCODE_OF_CONDUCT.md">conduct policy</a> and <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fspycemagic%2Fy2-rockbox%2Fblob%2FHEAD%2Fdocs%2FCREATOR_GUIDE.md">creator guide</a>. Search existing issues. You may start a small documentation or test improvement without waiting for permission.</li><li>Fork the relevant repository, clone your own fork and make a topic branch. Select the player base explicitly when needed. The parent submodule is a pinned reference. Send player changes to the player repository first.</li><li>Review your Git identity locally with <code>git var GIT_AUTHOR_IDENT</code>. Use the <a href="https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address" target="_blank" rel="noopener noreferrer">GitHub email privacy instructions</a> if you want your personal email kept out of commit history. Never paste the output into an issue.</li><li>Stage only intended paths. Review <code>git diff --cached --stat</code>, <code>git diff --cached</code> and <code>git diff --cached --check</code>. In the parent, also run <code>python3 -B tools/check_public.py</code>. It inspects tracked and staged blobs and checks relative document links. It cannot prove the absence of secrets. Check new files, metadata and screenshots by hand.</li><li>Push your topic branch to your fork. Open a pull request against SPYCEMAGIC/Y2-Rockbox main or SPYCEMAGIC/rockbox-y1 development/y2-player. Include a test case, results, limitations and any migration or rollback needs. <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fspycemagic%2Fy2-rockbox%2Fblob%2FHEAD%2Fdocs%2FRELEASE_POLICY.md">Review policy</a> explains who decides.</li></ol>
+<h2 id="test-locally">Test locally</h2>
+<p>On a Mac with Apple Clang and Python 3.11 or newer, use a fresh directory.</p>
+<pre><code class="language-sh">git clone --single-branch --branch development/y2-player https://github.com/SPYCEMAGIC/rockbox-y1.git y2-player
+cd y2-player
+python3 -B tools/y2-check/run.py
+python3 -B tools/y2-check/run.py --full</code></pre>
+<p>The full suite uses synthetic media and temporary databases. No player or vendor files are needed. Include the commit ID, steps, outcome and remaining gaps in a pull request. A successful host check is only one part of release qualification.</p>
+<h2 id="keep-submissions-safe">Keep submissions safe</h2>
+<p>Submit one change per review. Exclude binaries, stock images, personal media, logs, signing keys, device identifiers, backups and extracted vendor components. Use synthetic examples. For themes, include original source, attribution, redistribution terms and screenshots made with sample metadata. For a security concern, avoid posting private material or exploit details publicly. Use <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fspycemagic%2Fy2-rockbox%2Fblob%2FHEAD%2FSECURITY.md">private vulnerability reporting</a>.</p>
+<p>Only SPYCEMAGIC approves official builds, signing and publication. Community updater and mirror maintainers independently control their own services. A source commit, successful test or listing does not approve a download.</p></article><p class="lumen-doc-footer-note">These are Rockbox-Y2's own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=rockbox-y2">spycemagic's <em>Rockbox (360p by SpyceMagic)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=spycemagic%2Fy2-rockbox&amp;software=rockbox-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

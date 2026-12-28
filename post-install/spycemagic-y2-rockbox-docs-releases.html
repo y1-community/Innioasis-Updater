@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Firmware reference - Innioasis Updater</title>
+  <meta name="description" content="Firmware reference Historical firmware only. V2.5 erases internal data. Avoid the mirrored Beta V2 portable installers. Check current support guidance Y2 SUPPORT.md befor">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/spycemagic-y2-rockbox-docs-releases.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Firmware reference - Innioasis Updater">
+  <meta property="og:description" content="Firmware reference Historical firmware only. V2.5 erases internal data. Avoid the mirrored Beta V2 portable installers. Check current support guidance Y2 SUPPORT.md befor">
+  <meta property="og:url" content="https://innioasis.app/post-install/spycemagic-y2-rockbox-docs-releases.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Firmware reference - Innioasis Updater">
+  <meta name="twitter:description" content="Firmware reference Historical firmware only. V2.5 erases internal data. Avoid the mirrored Beta V2 portable installers. Check current support guidance Y2 SUPPORT.md befor">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/spycemagic-y2-rockbox-docs-releases.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/spycemagic-y2-rockbox-docs-releases.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=rockbox-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Rockbox-Y2 · Y2</p><h1>Firmware reference</h1><p class="lumen-lead">The Y2 Rockbox build. Select Y2 before choosing this Software.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=rockbox-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=rockbox-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="firmware-reference">Firmware reference</h1>
+<blockquote><p><strong>Historical firmware only.</strong> V2.5 erases internal data. Avoid the mirrored Beta V2 portable installers. Check <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fspycemagic%2Fy2-rockbox%2Fblob%2FHEAD%2Fdocs%2FY2_SUPPORT.md">current support guidance</a> before deciding what to do.</p></blockquote>
+<h2 id="choosing-a-version">Choosing a version</h2>
+<p>All three official historical releases are prereleases. There is currently no stable release. A request for GitHub’s latest stable release can therefore return no result. Never fall back to the oldest beta or select by filename. Third-party catalogues may still show older release information. Use the exact project tag and corresponding checksums.</p>
+<p>Source downloads from mirrors can differ from the official archive. Use the V2.5 revision below for historical review. Earlier source archives are under review. Please avoid redistributing old copies or sharing raw diagnostic records.</p>
+<h2 id="v25-prerelease--v025-beta">V2.5 prerelease · v0.2.5-beta</h2>
+<p><strong>For source review</strong>, use the V2.5 source revision 07 and release checksums. This replacement removes machine-specific records and includes the populated player, clean unsigned build and component checks. GitHub’s automatic tag snapshots omit the player submodule and may retain historical metadata. Avoid redistributing them or the retired ZIP.</p>
+<p>The source ZIP SHA-256 is <code>8f188575c5f0813d9a4c9439367db3a21752b1164266b15ef7bcb50552e6abee</code>. See the included README for prerequisites and differences in bundled fonts, themes and plugin layouts. Do not install development outputs. The firmware bytes and prerelease status are unchanged.</p>
+<p>This clean install includes the Stock 3.2FM base. It resets internal user data and cache. The September 2026 tests started from restored Stock 3.2FM. Those tests covered the macOS handoff to the Innioasis Y2 Install Tool and the Windows route with Updater CE 2.0.4. Other starting states, newer installers, portable bundles and Linux need separate verification.</p>
+<p>The project firmware archive is <code>rom_y2.zip</code> (361,644,736 bytes). Its SHA-256 is</p>
+<pre><code>bbdd139a9a52f90570ef04dec4aeb143a361a1d28a90f7be6d37d44c554bee9a</code></pre>
+<p>Read the <a href="https://innioasis.app/release_notes.html?author=SPYCEMAGIC&amp;project=Y2-Rockbox&amp;version=v0.2.5-beta&amp;software=rockbox-y2">V2.5 release notes</a> and <a href="https://innioasis.app/guides/rockbox-y2.html">matching installation guide</a>. If the updater offers a different version, stop. A portable bundle has its own checksum.</p>
+<h2 id="older-releases">Older releases</h2>
+<ul><li><strong>Beta V2 · v0.2.0-beta</strong> requires the Stock 3.1.7 lineage and a guarded five-partition update-only installer. The Windows legacy bundle includes only five firmware images and cannot restore an erased player. Never rename an update-only archive to <code>rom_y2.zip</code>, feed it to a full installer or combine it with Stock files. The proposed catalogue integration in <a href="https://github.com/y1-community/Innioasis-Updater/pull/45" target="_blank" rel="noopener noreferrer">PR #45</a> was closed. <a href="https://github.com/y1-community/Innioasis-Updater/pull/48" target="_blank" rel="noopener noreferrer">PR #48</a> changed catalogue routing.</li><li><strong>V1 · v0.1.0-beta</strong> also has a file named <code>rom_y2.zip</code>. Its firmware and instructions are different. Check the tag even if the updater calls a release stable.</li></ul>
+<p>For the original V1 beta only, the ROM checksum appeared in the release notes separately from the checksum file. Its SHA-256 is <code>40636d86943f6f0a1461b6d8c9285a1a50252253447b3dc7d11743533a88e4de</code>. This identifies the old archive and conveys no installation recommendation.</p>
+<h2 id="recovery-and-troubleshooting">Recovery and troubleshooting</h2>
+<p>Before installing, confirm the exact official recovery package and restore procedure for your unit. Use only the official Stock recovery package matched to your unit for recovery. Never mix Y1 and Y2 files, substitute a preloader or use another player&#x27;s device-specific backup.</p>
+<p>If an installation appears stuck, preserve the log. A Windows completion message can be misleading. Avoid interrupting an active write or starting a second one. Ask for help with the release tag, starting firmware, host OS, updater version, package name and last visible status. Remove personal paths, identifiers and private data from any report.</p>
+<h2 id="historical-beta-v2-controls-and-routes">Historical Beta V2 controls and routes</h2>
+<p>Start from a fully powered-off Y2. Hold a route button before pressing Power and keep it held until the normal haptic release cue.</p>
+<table><thead><tr><th>Input</th><th>Destination</th></tr></thead><tbody><tr><td>No Volume button</td><td>Saved normal player; Rockbox by default</td></tr><tr><td>Volume Up</td><td>Opposite player; Stock by default</td></tr><tr><td>Volume Down</td><td>Boot Settings</td></tr></tbody></table>
+<p>Boot Settings changes the no-button route. Volume Up automatically remains the opposite player. Simultaneously holding both Volume buttons is unsupported and is not a Beta V2 feature.</p>
+<h3 id="controls-and-storage">Controls and storage</h3>
+<ul><li>Centre confirms selections and wakes the display.</li><li>On Now Playing, short Centre toggles play/pause and long Centre opens the<p>standard context menu.</p></li><li>Previous/Next navigate; holding them seeks within a track.</li><li>Short Back returns from the database to Now Playing; long Back from Now<p>Playing returns to the database context.</p></li><li>Play/Pause controls playback; the wheel navigates lists and adjusts volume.</li></ul>
+<p>For USB Storage, safely eject every mounted Y2 volume on the computer before turning USB storage off or unplugging. Rockbox does not automatically resume a paused track after USB; this is normal.</p>
+<p>Use complete 480x360 Rockbox themes. Merge a theme&#x27;s complete <code>.rockbox</code> subtree into the existing directory; never replace or delete the whole tree.</p></article><p class="lumen-doc-footer-note">These are Rockbox-Y2's own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=rockbox-y2">spycemagic's <em>Rockbox (360p by SpyceMagic)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=spycemagic%2Fy2-rockbox&amp;software=rockbox-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+
