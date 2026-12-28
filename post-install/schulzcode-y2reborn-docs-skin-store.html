@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The skin store - Innioasis Updater</title>
+  <meta name="description" content="The skin store People find skins under Settings → Display & Skin → Skin → Get Skins on the player and in the gallery https://schulzcode.github.io/Y2Reborn/skins/ on the w">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2reborn-docs-skin-store.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="The skin store - Innioasis Updater">
+  <meta property="og:description" content="The skin store People find skins under Settings → Display & Skin → Skin → Get Skins on the player and in the gallery https://schulzcode.github.io/Y2Reborn/skins/ on the w">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2reborn-docs-skin-store.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The skin store - Innioasis Updater">
+  <meta name="twitter:description" content="The skin store People find skins under Settings → Display & Skin → Skin → Get Skins on the player and in the gallery https://schulzcode.github.io/Y2Reborn/skins/ on the w">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2reborn-docs-skin-store.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2reborn-docs-skin-store.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../post-install/index.html">← All documentation</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Y2Reborn</p><h1>The skin store</h1><p class="lumen-lead">Documentation published by SchulzCode/Y2Reborn.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../post-install/index.html">All documentation →</a><a class="lumen-button" href="../post-install/index.html">All documentation</a></div></header><article class="lumen-doc-body"><h1 id="the-skin-store">The skin store</h1>
+<p>People find skins under <strong>Settings → Display &amp; Skin → Skin → Get Skins</strong> on the player and in the <a href="https://schulzcode.github.io/Y2Reborn/skins/" target="_blank" rel="noopener noreferrer">gallery</a> on the website, and share their own with <a href="https://schulzcode.github.io/Y2Reborn/skins/submit.html" target="_blank" rel="noopener noreferrer">Submit a skin</a>. Everything lies in this repository and on its GitHub Pages: there is no server, no account but GitHub&#x27;s, and no secret on GitHub.</p>
+<h2 id="from-a-maker-to-a-player">From a maker to a player</h2>
+<ol><li><strong>The website</strong> checks the folder or zip in the browser, packs it and opens GitHub&#x27;s<p><a href="https://github.com/SchulzCode/Y2Reborn/blob/main/.github/ISSUE_TEMPLATE/10-skin.yml" target="_blank" rel="noopener noreferrer">form</a> filled in. The maker drags the zip in. Nothing leaves their computer before that.</p></li><li><strong><a href="https://github.com/SchulzCode/Y2Reborn/blob/main/.github/workflows/skin.yml" target="_blank" rel="noopener noreferrer"><code>skin.yml</code></a></strong> checks the zip and opens a pull request with the skin in<p><code>community-skins/&lt;id&gt;/</code>, or answers in the issue what to fix. A new zip in a comment by the same person is a new version of the same pull request.</p></li><li><strong>The maintainer</strong> looks at the screenshots and the origin of the pictures and fonts. Merging accepts the<p>skin; closing declines it. Merging alone puts nothing in the store.</p></li><li><strong><code>python3 tools/skins/skins.py publish</code></strong>, on the maintainer&#x27;s computer, cleans, packs, pictures and signs every<p>new or changed skin into <code>site/skins/store/</code>. With the push of <code>main</code> it is in the gallery and on the players.</p></li></ol>
+<h2 id="what-protects-the-player">What protects the player</h2>
+<p>A skin is data: a text file, pictures and fonts. Nothing in it is ever run, and the storage it lies on can&#x27;t run programs. On top of that:</p>
+<table><thead><tr><th>Where</th><th>What</th></tr></thead><tbody><tr><td>Submission</td><td>Only <code>skin.json</code>, PNG, JPEG, WebP, TTF, OTF and TXT with plain names; no links, no paths out of the folder, limits on number and size (<code>files.py</code>). Every picture is decoded and written anew, every font rebuilt from its tables, so nothing hidden travels along (<code>clean.py</code>). Reborn&#x27;s own skin engine must take it (<code>render.py</code>).</td></tr><tr><td>GitHub</td><td>The job that opens a stranger&#x27;s files can only read this public repository. The job that may write opens none of them and takes only plain files with allowed names. Neither runs code from a submission, and text of an issue never reaches a shell line.</td></tr><tr><td>Publishing</td><td><code>catalog.signed</code> names each file with its size and SHA-256 and is signed with an Ed25519 key that is only on the maintainer&#x27;s computer. Whoever takes over the GitHub account or the website still can&#x27;t put a skin on a player.</td></tr><tr><td>Player</td><td><code>reborn-store</code> reads the list only when the signature holds and refuses one older than the newest it has seen; checks size and SHA-256; unpacks plain files of the allowed kinds only; lets the skin engine load the skin; and renames it into place in one step, so a power cut leaves the old skin or the new one.</td></tr><tr><td>Use</td><td>A skin that ends Reborn within 20 seconds of two starts in a row is not used again until it is chosen by hand (<code>skin_guard.rs</code>).</td></tr></tbody></table>
+<p>The checks can&#x27;t see whether a picture is someone else&#x27;s work or offensive. That is what the look before the merge is for.</p>
+<h2 id="on-the-player">On the player</h2>
+<ul><li>Skins are ordinary folders in <code>Skins</code> on Internal Storage (an update goes to where the skin lies, also on the SD<p>card). Copying them from a computer works as before. <code>store.json</code> in a folder holds its revision and the hashes of its files: an update asks before it replaces files that were changed.</p></li><li>Hold Select on a skin in the picker for its page, with Update and Remove.</li><li>A skin of the store stands for the shipped one of the same id unless the shipped one is newer. The shipped skin in<p>use is copied to <code>Skins</code> once, so that it stays when Reborn stops shipping it.</p></li><li>The list is asked for when Get Skins opens, at most every ten minutes. Nothing is fetched in the background. The list<p>and up to 80 pictures are kept in the cache (Clear Cache removes them).</p></li></ul>
+<h2 id="the-maintainers-commands">The maintainer&#x27;s commands</h2>
+<pre><code>tools/skins/skins.py check FOLDER|ZIP [--shots DIR]    would it be accepted? its warnings and pictures
+tools/skins/skins.py publish                           new and changed skins into the store, signed
+tools/skins/skins.py withdraw ID &quot;reason&quot;              take a skin back; players that have it show the reason
+tools/skins/skins.py verify                            the store as a player checks it</code></pre>
+<p><code>publish</code> needs <code>cargo build --bin reborn-preview</code>, bubblewrap, Pillow, fontTools and <code>cryptography</code>. A withdrawn skin returns once its files change. <code>listing.json</code> beside a <code>skin.json</code> holds what is not the skin&#x27;s own: licence, tags, <code>needs</code> (the oldest Reborn it runs on, such as <code>1.0.0-beta.9.3.80</code>; raise it when a skin uses something new) and the revision, which <code>publish</code> counts.</p>
+<h2 id="keys">Keys</h2>
+<p><code>~/.local/share/y2reborn/signing/</code> holds <code>skins-2026-a.json</code> (in use) and <code>skins-2026-b.json</code> (spare). Reborn knows both public keys (<code>catalog.rs</code>). They belong in no repository. Keep a copy of the first and move the second to a place that is not this computer. If the first is lost or stolen, sign with the spare and replace the first with a new one in the next Reborn. Without either, players can&#x27;t be given new skins until they have a Reborn with a new key.</p>
+<h2 id="once-on-github">Once on GitHub</h2>
+<p>Settings → Actions → General → <strong>Allow GitHub Actions to create and approve pull requests</strong>, and a label <code>skin</code>.</p>
+<h2 id="tests">Tests</h2>
+<p><code>cargo test</code>, <code>python3 -m unittest tools/skins/tests/test_skins.py</code>, <code>node --test tools/skins/tests/*.mjs</code>, and <code>python3 tools/skins/tests/e2e.py</code>: the real program against a local copy of the store.</p></article><p class="lumen-doc-footer-note">These are Y2Reborn's own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?software=schulzcode-y2reborn">SchulzCode's <em>Y2Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=SchulzCode%2FY2Reborn&amp;software=schulzcode-y2reborn" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+
