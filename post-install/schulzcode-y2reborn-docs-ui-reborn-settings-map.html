@@ -26,17 +26,17 @@
   <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Reborn settings map - Innioasis Updater</title>
-  <meta name="description" content="Reborn settings map <!-- knowledge-base-scope: source-contract -- Source-contract scope. Where every setting lives since 1.0 Beta 10; the plan is REBORN-APPS-SKINS-SETTIN">
+  <meta name="description" content="Reborn settings map Where every setting lives since 1.0 Beta 10; the plan is REBORN-APPS-SKINS-SETTINGS-PLAN.md (REBORN-APPS-SKINS-SETTINGS-PLAN.md, Settings v2 before it">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2reborn-docs-ui-reborn-settings-map.html">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Innioasis Updater">
   <meta property="og:title" content="Reborn settings map - Innioasis Updater">
-  <meta property="og:description" content="Reborn settings map <!-- knowledge-base-scope: source-contract -- Source-contract scope. Where every setting lives since 1.0 Beta 10; the plan is REBORN-APPS-SKINS-SETTIN">
+  <meta property="og:description" content="Reborn settings map Where every setting lives since 1.0 Beta 10; the plan is REBORN-APPS-SKINS-SETTINGS-PLAN.md (REBORN-APPS-SKINS-SETTINGS-PLAN.md, Settings v2 before it">
   <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2reborn-docs-ui-reborn-settings-map.html">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Reborn settings map - Innioasis Updater">
-  <meta name="twitter:description" content="Reborn settings map <!-- knowledge-base-scope: source-contract -- Source-contract scope. Where every setting lives since 1.0 Beta 10; the plan is REBORN-APPS-SKINS-SETTIN">
+  <meta name="twitter:description" content="Reborn settings map Where every setting lives since 1.0 Beta 10; the plan is REBORN-APPS-SKINS-SETTINGS-PLAN.md (REBORN-APPS-SKINS-SETTINGS-PLAN.md, Settings v2 before it">
   <link rel="icon" href="../y1_illustration.png">
   <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
   <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
@@ -51,14 +51,7 @@
 <a class="lumen-skip-link" href="#main">Skip to content</a>
 <div id="nav-root"></div>
 <main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../post-install/index.html">← All documentation</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Y2Reborn</p><h1>Reborn settings map</h1><p class="lumen-lead">Documentation published by SchulzCode/Y2Reborn.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../post-install/index.html">All documentation →</a><a class="lumen-button" href="../post-install/index.html">All documentation</a></div></header><article class="lumen-doc-body"><h1 id="reborn-settings-map">Reborn settings map</h1>
-<!-- knowledge-base-scope: source-contract -->
-> **Source-contract scope.** Where every setting lives (since 1.0 Beta 10; the plan is
-> [REBORN-APPS-SKINS-SETTINGS-PLAN.md](REBORN-APPS-SKINS-SETTINGS-PLAN.md), Settings v2 before it
-> [REBORN-SETTINGS-V2-PLAN.md](REBORN-SETTINGS-V2-PLAN.md)) and the rules for adding one. Code:
-> `crates/reborn-ui/src/pages.rs` (`PLACES`, `settings`, `place`, `system_menu`, `library`, Sound, Display & Battery,
-> Bluetooth's Sound Quality), `crates/reborn-ui/src/customize.rs` (Buttons & Wheel, Home & Lists, pickers),
-> `crates/reborn-ui/src/views_places.rs` (the first page and its panel),
-> `crates/reborn-ui/src/settings_help.rs` (what every setting does: the line, the longer text, the default).
+<blockquote><p>Where every setting lives (since 1.0 Beta 10; the plan is <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSchulzCode%2FY2Reborn%2Fblob%2Fmain%2Fdocs%2Fui%2FREBORN-APPS-SKINS-SETTINGS-PLAN.md">REBORN-APPS-SKINS-SETTINGS-PLAN.md</a>, Settings v2 before it <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSchulzCode%2FY2Reborn%2Fblob%2Fmain%2Fdocs%2Fui%2FREBORN-SETTINGS-V2-PLAN.md">REBORN-SETTINGS-V2-PLAN.md</a>) and the rules for adding one. Code: <code>crates/reborn-ui/src/pages.rs</code> (<code>PLACES</code>, <code>settings</code>, <code>place</code>, <code>system_menu</code>, <code>library</code>, Sound, Display &amp; Battery, Bluetooth&#x27;s Sound Quality), <code>crates/reborn-ui/src/customize.rs</code> (Buttons &amp; Wheel, Home &amp; Lists, pickers), <code>crates/reborn-ui/src/views_places.rs</code> (the first page and its panel), <code>crates/reborn-ui/src/settings_help.rs</code> (what every setting does: the line, the longer text, the default).</p></blockquote>
 <h2 id="before-you-add-a-setting">Before you add a setting</h2>
 <p><strong>First find the right place, then add the setting.</strong> A new setting never goes &quot;somewhere for now&quot;. Ask:</p>
 <ol><li><strong>Is it needed at all?</strong> Prefer a good default to a setting (the project keeps Reborn free of feature<p>creep; requests that only some people want belong to plugins later).</p></li><li><strong>Which question does it answer?</strong> Pick the place below whose question it answers. If two seem to fit,<p>take the one a listener would open first when looking for it.</p></li><li><strong>Does the page still fit one screen?</strong> At most five rows on a page (Bluetooth&#x27;s Sound Quality, which<p>depends on the headphones, up to six; the root holds nine and scrolls by two). If a page would get a sixth, group related rows into a sub-page of their own with a name that says what is inside, rather than letting the page scroll.</p></li><li><strong>Name it by what it does, show its value.</strong> The row&#x27;s label says what changes (&quot;Hold Time&quot;, not<p>&quot;Timing&quot;); its value on the right says what it is now (&quot;Normal&quot;, &quot;2 buttons changed&quot;, not &quot;On&quot;).</p></li><li><strong>Use the matching control.</strong> On/off: a switch. Two named choices: Select steps them, the value shows<p>which. Three or more: a picker page with a check mark on the current choice. A level or a time: a picker or a slider in the panel.</p></li><li><strong>Explain it.</strong> Every settings row has an entry in <code>settings_help::HELP</code>: the line under its page<p>(two lines at most, one on the root) and, where there is more to say, the longer text that holding Select on the row shows, with &quot;Out of the box&quot; and Restore Default for a setting with a default (<code>settings_help::default_label</code>, <code>restore</code>). Pickers say what each choice means. The test <code>every_settings_row_is_explained</code> walks every page with every row in focus.</p></li><li><strong>Update this map</strong> and the previews (<code>app/reborn/src/bin/reborn-preview.rs</code>) in the same change.</li></ol>

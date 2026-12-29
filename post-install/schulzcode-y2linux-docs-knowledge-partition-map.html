@@ -26,17 +26,17 @@
   <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Partition map and acquisition boundary - Innioasis Updater</title>
-  <meta name="description" content="Partition map and acquisition boundary <!-- knowledge-base-scope: retained-research-/-scoped-evidence -- Historical record. The dates, candidate identity, "current" claim">
+  <meta name="description" content="Partition map and acquisition boundary Written while the hardware was being brought up and kept because the code still refers to it. What holds today is in the current st">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-knowledge-partition-map.html">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Innioasis Updater">
   <meta property="og:title" content="Partition map and acquisition boundary - Innioasis Updater">
-  <meta property="og:description" content="Partition map and acquisition boundary <!-- knowledge-base-scope: retained-research-/-scoped-evidence -- Historical record. The dates, candidate identity, "current" claim">
+  <meta property="og:description" content="Partition map and acquisition boundary Written while the hardware was being brought up and kept because the code still refers to it. What holds today is in the current st">
   <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-knowledge-partition-map.html">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Partition map and acquisition boundary - Innioasis Updater">
-  <meta name="twitter:description" content="Partition map and acquisition boundary <!-- knowledge-base-scope: retained-research-/-scoped-evidence -- Historical record. The dates, candidate identity, "current" claim">
+  <meta name="twitter:description" content="Partition map and acquisition boundary Written while the hardware was being brought up and kept because the code still refers to it. What holds today is in the current st">
   <link rel="icon" href="../y1_illustration.png">
   <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
   <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
@@ -51,10 +51,7 @@
 <a class="lumen-skip-link" href="#main">Skip to content</a>
 <div id="nav-root"></div>
 <main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Partition map and acquisition boundary</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="partition-map-and-acquisition-boundary">Partition map and acquisition boundary</h1>
-<!-- knowledge-base-scope: retained-research-/-scoped-evidence -->
-> **Historical record.** The dates, candidate identity, "current" claims,
-> next steps and permissions below belong to this recorded boundary. See
-> [current state](../CURRENT_PLATFORM_STATE.md) for the latest physically observed result.
+<blockquote><p>Written while the hardware was being brought up and kept because the code still refers to it. What holds today is in the <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2FCURRENT_PLATFORM_STATE.md">current state</a> and in <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fknowledge%2Fhardware.md">hardware</a>.</p></blockquote>
 <p><strong>2026-09-13 clarification:</strong> the actual FM kernel implements a23552-sector translation from this stock logical disk to native EMMC_USER. Corrected owner readback confirms all tables and flashed ext4 identity prefixes. <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fknowledge%2Fstorage06-addressing-correction.md">Evidence and three address spaces</a>. The original metadata and historical acquisition boundary below remain history.</p>
 <p>Date: 2026-09-08. Task: <a href="https://github.com/SchulzCode/Y2Linux/issues/3" target="_blank" rel="noopener noreferrer">Y2E-110</a>. Capture: <code>20260908-partitions</code>. Status: metadata reconciliation complete, raw acquisition NOT AUTHORIZED.</p>
 <p>The <a href="https://github.com/schulzcode/y2linux/blob/HEAD/docs/knowledge/partition-map.tsv" target="_blank" rel="noopener noreferrer">full 21-entry table</a> retains scatter linear and physical byte addresses, runtime vendor values, Linux node mapping, 512-byte sector counts and unresolved cases. Source scatter SHA-256: <code>e5fe03e9f3219cc9b5ead27892f2ddb722acc16adce3306d27feb87893cd977e</code>. <code>/proc/dumchar_info</code>, <code>/proc/emmc</code>, <code>/proc/partitions</code>, mount records, aliases and explicit sysfs block metadata were read without opening any block device. Sixty bounded read-only commands captured 13 eMMC/SD nodes. Missing <code>start</code> files on whole disks/hardware boot regions are expected observations, not zero-valued partition offsets.</p>

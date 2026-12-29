@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Programs: Reborn separated from the platform - Innioasis Updater</title>
+  <meta name="description" content="Programs: Reborn separated from the platform Released in Beta 9.3.76. The contract today: Programs on Y2Linux ../developer/PROGRAMS.md. Owner decision 2026-12-27 Y2Linux">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-design-programs.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Programs: Reborn separated from the platform - Innioasis Updater">
+  <meta property="og:description" content="Programs: Reborn separated from the platform Released in Beta 9.3.76. The contract today: Programs on Y2Linux ../developer/PROGRAMS.md. Owner decision 2026-12-27 Y2Linux">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-design-programs.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Programs: Reborn separated from the platform - Innioasis Updater">
+  <meta name="twitter:description" content="Programs: Reborn separated from the platform Released in Beta 9.3.76. The contract today: Programs on Y2Linux ../developer/PROGRAMS.md. Owner decision 2026-12-27 Y2Linux">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-design-programs.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-design-programs.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Programs: Reborn separated from the platform</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="programs-reborn-separated-from-the-platform">Programs: Reborn separated from the platform</h1>
+<p>Released in Beta 9.3.76. The contract today: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fdeveloper%2FPROGRAMS.md">Programs on Y2Linux</a>.</p>
+<p>Owner decision 2026-12-27 (Y2Linux #189, #183, Y2Reborn #260): Reborn is a program that runs on Y2Linux, not a part of it. Other people can write a program, install it on a player, and replace Reborn with it.</p>
+<h2 id="model">Model</h2>
+<p>One program is <strong>in front</strong>: it has the screen, the buttons and the sound. <code>y2-platform session-daemon</code> starts it, watches it and says who it is in <code>/run/y2/front.json</code>; sleep, shutdown and the update health check read that record and know no program by name.</p>
+<table><thead><tr><th>Role</th><th>What it is</th></tr></thead><tbody><tr><td><code>home</code></td><td>What starts at boot and what an app returns to. Reborn is the image&#x27;s default home.</td></tr><tr><td><code>app</code></td><td>Opened from the home, ends on its own or by holding Back; then the home starts again.</td></tr></tbody></table>
+<p>Programs never share the screen. Opening an app stops the home cleanly and starts it again afterwards. This was chosen over lending the display (<code>drmSetMaster</code>, revoked input descriptors): nothing new is asked of the kernel, a hung app can always be ended, and the app has the memory and the sound card to itself. The cost: music stops while an app is open.</p>
+<h2 id="files">Files</h2>
+<ul><li>Image programs: <code>/usr/share/y2linux/programs/&lt;id&gt;.json</code>; one home says <code>&quot;default&quot;: true</code>.</li><li>Installed programs: <code>/data/apps/&lt;id&gt;/app/</code> (files and <code>manifest.json</code>) and <code>/data/apps/&lt;id&gt;/data/</code> (its own files,<p>kept over an update of the program).</p></li><li>On offer: <code>Apps/&lt;folder&gt;/manifest.json</code> on Internal Storage or the SD card. <code>app install</code> copies the folder, since<p>both storages are mounted noexec.</p></li><li>The chosen home: <code>/data/system/platform/home.json</code>. An older release ignores it and starts Reborn.</li></ul>
+<h2 id="who-owns-what">Who owns what</h2>
+<p>The platform owns Power, idle screen-off, sleep, shutdown and Back-to-leave for every program except a home from the image that says <code>&quot;power&quot;: &quot;program&quot;</code> (Reborn, whose own rules stay as they are).</p>
+<h2 id="the-player-always-comes-back">The player always comes back</h2>
+<ol><li>While an update waits for its health check the default home runs, whatever is chosen.</li><li>Back held while the player starts: the default home runs, for this start only.</li><li>A chosen home that ends three times within a minute each, or draws nothing for 30 s: the default home runs until<p>the next start.</p></li><li>The default home keeps the old budget (five), the Couldn&#x27;t Start screen, its report and its power-off.</li></ol>
+<h2 id="isolation">Isolation</h2>
+<p>The first version ran every program as root. Since Beta 9.3.80 apps are isolated: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fdesign%2Fapp-isolation.md">how</a>.</p>
+<h2 id="done-when">Done when</h2>
+<p>An image without Reborn starts, draws, sleeps, shuts down and confirms an update; the gate&#x27;s coupling count (<code>tools/development/reborn-couplings.py</code>) only falls.</p>
+<h2 id="player-results-2026-12-27-test-builds-327-and-328-sequences-23200-and-23300">Player results, 2026-12-27 (test builds 327 and 328, sequences 23200 and 23300)</h2>
+<table><thead><tr><th>Checked on the owner&#x27;s player</th><th>Result</th></tr></thead><tbody><tr><td>Update from 9.3.72 to 327 to 328</td><td>Both Acknowledged; with the launcher as the chosen home the check still ran with Reborn</td></tr><tr><td>Reborn under the session</td><td>First frame 8.9 s after the kernel started; music plays; queue and position survive an app</td></tr><tr><td>App: offer, install, open, wheel, screen off and on, close, remove</td><td>Works; drawn 1.6 s after Open, Reborn back 1.8 s after Close</td></tr><tr><td>Launcher as the home</td><td>Starts with the player (first frame 7.5 s), opens apps, installs from Apps, gives the player back to Reborn</td></tr><tr><td>Sleep and wake (RTC, 20-23 s)</td><td><code>restored</code> with the launcher and with Reborn. 327 reported a failed wake for the launcher; fixed in 328</td></tr><tr><td>Holding Back (by the owner, by hand)</td><td>Leaves an app; held while the player starts, it starts Reborn</td></tr><tr><td>A home that crashes</td><td>Three tries, then Reborn, with the reason in <code>app list</code></td></tr><tr><td>The platform alone (<code>build.py --without-reborn</code>)</td><td>Builds without a Y2Reborn checkout; its files are 328&#x27;s less Reborn&#x27;s. Its launcher ran on 328 with Reborn&#x27;s files and data hidden</td></tr></tbody></table>
+<p>Not checked on the player: power-off from the launcher; installing the image without Reborn and its own update check; a home that never draws (host test only).</p></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

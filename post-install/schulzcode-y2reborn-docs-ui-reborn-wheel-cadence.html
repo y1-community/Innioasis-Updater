@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wheel cadence: how fast a spin is (Y2Linux #64, Y2Reborn #256) - Innioasis Updater</title>
+  <meta name="description" content="Wheel cadence: how fast a spin is Y2Linux 64, Y2Reborn 256 Recorded 2026-12-05 on the developer's player Beta 9.3.56: cat /dev/input/event3 over SSH while spinning in Son">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2reborn-docs-ui-reborn-wheel-cadence.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Wheel cadence: how fast a spin is (Y2Linux #64, Y2Reborn #256) - Innioasis Updater">
+  <meta property="og:description" content="Wheel cadence: how fast a spin is Y2Linux 64, Y2Reborn 256 Recorded 2026-12-05 on the developer's player Beta 9.3.56: cat /dev/input/event3 over SSH while spinning in Son">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2reborn-docs-ui-reborn-wheel-cadence.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Wheel cadence: how fast a spin is (Y2Linux #64, Y2Reborn #256) - Innioasis Updater">
+  <meta name="twitter:description" content="Wheel cadence: how fast a spin is Y2Linux 64, Y2Reborn 256 Recorded 2026-12-05 on the developer's player Beta 9.3.56: cat /dev/input/event3 over SSH while spinning in Son">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2reborn-docs-ui-reborn-wheel-cadence.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2reborn-docs-ui-reborn-wheel-cadence.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../post-install/index.html">← All documentation</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Y2Reborn</p><h1>Wheel cadence: how fast a spin is (Y2Linux #64, Y2Reborn #256)</h1><p class="lumen-lead">Documentation published by SchulzCode/Y2Reborn.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../post-install/index.html">All documentation →</a><a class="lumen-button" href="../post-install/index.html">All documentation</a></div></header><article class="lumen-doc-body"><h1 id="wheel-cadence-how-fast-a-spin-is-y2linux-64-y2reborn-256">Wheel cadence: how fast a spin is (Y2Linux #64, Y2Reborn #256)</h1>
+<p>Recorded 2026-12-05 on the developer&#x27;s player (Beta 9.3.56): <code>cat /dev/input/event3</code> over SSH while spinning in Songs, 465 detents in 22 spins of four or more, replayed offline through <code>WheelCadence</code>.</p>
+<h2 id="what-the-click-wheel-sends">What the click wheel sends</h2>
+<ul><li>The APT32F scans every <strong>10.2 ms</strong>. Detent gaps are whole multiples of it: 30.7, 40.9, 51.1, 61.3,<p>71.5, 81.8 ms and so on.</p></li><li>The shortest gap is <strong>3 scans, 30.7 ms</strong>, and it is also the most common one. Above about 33 detents<p>a second a faster hand gives no faster detents.</p></li><li>A fast spin has a <strong>100–200 ms hitch every 3 to 5 detents</strong>, in every recorded fast spin. Example<p>(ms): <code>51 51 61 102 71 153 51 51 71 51 51 71 51 122 30 30 71 30 30 71 30 153 30 61 30 40</code>.</p></li><li>Only the KEY_UP/KEY_DOWN codes came (the driver&#x27;s PAGEUP/PAGEDOWN codes never).</li></ul>
+<h2 id="why-the-hard-letters-start-levels-failed">Why the hard Letters Start levels failed</h2>
+<p>9.3.54 to 9.3.56 smoothed the gaps (<code>interval = (interval * 3 + gap) / 4</code>). The hitches kept that average at 55–65 ms on a flat-out spin, so a gate near or under it (Firm 60 ms, Harder 52, Hardest 45) came late or never: of the 11 long fast spins, Firm came at detent 7 to 17, Harder never in 5, Hardest never in 6. Spinning harder cannot help (the wheel&#x27;s 30.7 ms floor). This is the #64 report on Firm: &quot;never activates no matter how insanely fast I scroll&quot;; a restart that is fast from its first detent seeds a low average, so it worked.</p>
+<h2 id="what-else-was-too-fast">What else was too fast</h2>
+<ul><li><strong>Letters:</strong> in letter mode every detent was a letter. At Normal one fast 1–1.5 s spin jumped 20<p>to 37 letters, the whole alphabet.</p></li><li><strong>Rows:</strong> two rows per detent at any average under 110 ms, so a quick spin meant for rows moved 45<p>rows for 32 detents.</p></li></ul>
+<h2 id="the-rule-in-9357">The rule in 9.3.57</h2>
+<p>Speed was the median of the rotation&#x27;s last five gaps, which drops the hitches. Letters Start had 13 levels from Easiest (97 ms, 4 detents) to Hardest (36 ms, 12). A letter follows the last one the same way after 150 ms at the earliest (<code>LETTER_PACE</code>), and two rows per detent come only under 66 ms (<code>WHEEL_DOUBLE_STEP_US</code>). The seven levels of 9.3.54 to 9.3.56 are saved as <code>letters_start</code> 0 to 6 and read as level <code>2 * letters_start</code>; a level is saved as half of it there too (odd levels also in <code>letters_start_odd</code>), so an older version after Restore Previous System reads a nearby level.</p>
+<h2 id="replayed-on-a-player-2026-12-06">Replayed on a player (2026-12-06)</h2>
+<p>The spins of 2026-12-05 were gone, so spins were made on the wheel&#x27;s grid: gaps of whole scans (10.2 ms) with a 100–200 ms hitch every 3 to 5 detents on a quick spin. Six kinds: careful (8–14 scans a gap), quick row turns (5–7), brisk turns (4–6), fast spins (3–7, 18–32 detents), flat-out (3–4, 30–55 detents), and spins followed by a turn back or a slow step after 0.25–0.7 s. They were written into <code>/dev/input/event3</code> of a player in Songs at their timing, and the focus read back.</p>
+<ul><li>A host model of <code>WheelCadence</code> and the wheel&#x27;s letter rule gave the same end row for all 468<p>replays (13 levels × 36 spins, Letters Stay 0.7 s). Its numbers below are from 150 to 300 spins of each kind.</p></li><li><strong>The 13 levels acted as about four.</strong> The median always falls on the grid (30.7, 40.9, 51.1 …<p>ms), so a gate can only differ at 36, 46, 56 or 66 ms; levels sharing one differ only in detents, which a spin hardly notices. Easiest to -1 took every quick row turn as letters, Normal to +2 took 25–36 % of them, and +3 to +5 took none and 59–67 % of the fast spins.</p></li><li><strong>Easiest turned 26 % of careful row-by-row turns into letters</strong> (97 ms is slower than a careful<p>turn&#x27;s quicker gaps).</p></li><li><strong>Letter pace:</strong> a flat-out spin of 2–3 s crosses 8 to 14 letters, a fast one 4 to 8. Pace 150<p>and 200 ms differ by one letter at most; the hitches set the pace more than the limit does.</p></li><li><strong>Letters Stay</strong> works as made: a turn back or a slow step after a spin stays by letter when the<p>pause is shorter than Letters Stay (at 0.5 s, pauses of 0.55–0.7 s became rows again).</p></li></ul>
+<h2 id="the-rule-since-then">The rule since then</h2>
+<ul><li><strong>Speed</strong> is the mean of the middle three of the rotation&#x27;s last five gaps: the hitch and the<p>quickest gap drop out, and the speed lies between grid steps (gaps of 51 and 61 ms in turn are 54.3 ms), so a level can sit anywhere.</p></li><li><strong>Letters Start</strong>, 13 levels spaced to rise evenly, Normal chosen so a quick row turn stays rows<p>and a fast spin still gets letters. Per level the share of spins that reach letters, and the detent of the first letter on a fast / flat-out spin (model, 300 spins of each kind):</p></li></ul>
+<table><thead><tr><th>Level</th><th>Gate</th><th>Careful</th><th>Quick rows</th><th>Brisk</th><th>Fast</th><th>Flat-out</th><th>First letter</th></tr></thead><tbody><tr><td>Easiest</td><td>80 ms, 4</td><td>0 %</td><td>100 %</td><td>100 %</td><td>100 %</td><td>100 %</td><td>5 / 5</td></tr><tr><td>-5</td><td>64 ms, 4</td><td>0 %</td><td>91 %</td><td>100 %</td><td>100 %</td><td>100 %</td><td>5 / 5</td></tr><tr><td>-4</td><td>60 ms, 4</td><td>0 %</td><td>65 %</td><td>99 %</td><td>99 %</td><td>100 %</td><td>5 / 5</td></tr><tr><td>-3</td><td>56 ms, 4</td><td>0 %</td><td>42 %</td><td>97 %</td><td>97 %</td><td>100 %</td><td>5 / 5</td></tr><tr><td>-2</td><td>54 ms, 4</td><td>0 %</td><td>30 %</td><td>92 %</td><td>94 %</td><td>100 %</td><td>5 / 5</td></tr><tr><td>-1</td><td>54 ms, 5</td><td>0 %</td><td>14 %</td><td>87 %</td><td>92 %</td><td>100 %</td><td>7 / 6</td></tr><tr><td>Normal</td><td>54 ms, 6</td><td>0 %</td><td>7 %</td><td>81 %</td><td>91 %</td><td>100 %</td><td>9 / 7</td></tr><tr><td>+1</td><td>50 ms, 6</td><td>0 %</td><td>0 %</td><td>58 %</td><td>81 %</td><td>100 %</td><td>11 / 7</td></tr><tr><td>+2</td><td>50 ms, 7</td><td>0 %</td><td>0 %</td><td>52 %</td><td>79 %</td><td>100 %</td><td>12 / 8</td></tr><tr><td>+3</td><td>46 ms, 7</td><td>0 %</td><td>0 %</td><td>25 %</td><td>62 %</td><td>100 %</td><td>13 / 8</td></tr><tr><td>+4</td><td>46 ms, 10</td><td>0 %</td><td>0 %</td><td>14 %</td><td>52 %</td><td>100 %</td><td>16 / 11</td></tr><tr><td>+5</td><td>44 ms, 10</td><td>0 %</td><td>0 %</td><td>3 %</td><td>34 %</td><td>100 %</td><td>16 / 11</td></tr><tr><td>Hardest</td><td>36 ms, 10</td><td>0 %</td><td>0 %</td><td>0 %</td><td>8 %</td><td>96 %</td><td>18 / 14</td></tr></tbody></table>
+<p>  The 9.3.57 Normal (median, 56 ms, 6) took 36 % of quick row turns as letters and 97 % of fast   spins; this one takes 7 % and 91 %.</p>
+<ul><li>Letter pace (150 ms), two rows per detent under 66 ms and Letters Stay (0.7 s) stay as they were.<p>The saved level keeps its number.</p></li></ul>
+<p>Device test: <code>rebornctl fast-scroll [LEVEL] [STAY_MS] [FOCUS]</code> sets the level (and puts the focus on a row) and answers with the focus; the recorded spins are replayed into <code>/dev/input/event3</code> at their timing.</p>
+<p>To record again: <code>ssh … root@&lt;player&gt; &#x27;timeout 120 cat /dev/input/event3&#x27; &gt; spins.bin</code>; the records are <code>&lt;IIHHi</code> (seconds, microseconds, type, code, value), a detent is EV_KEY value 1 of codes 103/104/108/109.</p></article><p class="lumen-doc-footer-note">These are Y2Reborn's own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?software=schulzcode-y2reborn">SchulzCode's <em>Y2Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=SchulzCode%2FY2Reborn&amp;software=schulzcode-y2reborn" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

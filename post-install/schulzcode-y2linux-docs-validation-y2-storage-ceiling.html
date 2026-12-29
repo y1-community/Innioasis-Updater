@@ -26,17 +26,17 @@
   <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Y2 storage hardware ceiling — eMMC and SD bus modes - Innioasis Updater</title>
-  <meta name="description" content="Y2 storage hardware ceiling — eMMC and SD bus modes <!-- knowledge-base-scope: scoped-validation-record -- Superseding physical evidence, 2026-10-04: the installed Baseli">
+  <meta name="description" content="Y2 storage hardware ceiling — eMMC and SD bus modes Superseding physical evidence, 2026-10-04: the installed Baseline02 now passes bounded HS200 and SDR104 read/write/has">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-storage-ceiling.html">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Innioasis Updater">
   <meta property="og:title" content="Y2 storage hardware ceiling — eMMC and SD bus modes - Innioasis Updater">
-  <meta property="og:description" content="Y2 storage hardware ceiling — eMMC and SD bus modes <!-- knowledge-base-scope: scoped-validation-record -- Superseding physical evidence, 2026-10-04: the installed Baseli">
+  <meta property="og:description" content="Y2 storage hardware ceiling — eMMC and SD bus modes Superseding physical evidence, 2026-10-04: the installed Baseline02 now passes bounded HS200 and SDR104 read/write/has">
   <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-storage-ceiling.html">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Y2 storage hardware ceiling — eMMC and SD bus modes - Innioasis Updater">
-  <meta name="twitter:description" content="Y2 storage hardware ceiling — eMMC and SD bus modes <!-- knowledge-base-scope: scoped-validation-record -- Superseding physical evidence, 2026-10-04: the installed Baseli">
+  <meta name="twitter:description" content="Y2 storage hardware ceiling — eMMC and SD bus modes Superseding physical evidence, 2026-10-04: the installed Baseline02 now passes bounded HS200 and SDR104 read/write/has">
   <link rel="icon" href="../y1_illustration.png">
   <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
   <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
@@ -51,12 +51,7 @@
 <a class="lumen-skip-link" href="#main">Skip to content</a>
 <div id="nav-root"></div>
 <main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Y2 storage hardware ceiling — eMMC and SD bus modes</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="y2-storage-hardware-ceiling--emmc-and-sd-bus-modes">Y2 storage hardware ceiling — eMMC and SD bus modes</h1>
-<!-- knowledge-base-scope: scoped-validation-record -->
-> **Superseding physical evidence, 2026-10-04:** the installed Baseline02 now
-> passes bounded HS200 and SDR104 read/write/hash, fsync and runtime-PM checks.
-> See [the Platform 1.0 storage pass](Y2-PLATFORM-V1-STORAGE.md) for exact modes,
-> measurements and remaining qualification gaps. The record below preserves
-> the source-only state at its original date.
+<blockquote><p><strong>Superseding physical evidence, 2026-10-04:</strong> the installed Baseline02 now passes bounded HS200 and SDR104 read/write/hash, fsync and runtime-PM checks. See <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSchulzCode%2FY2Linux%2Fblob%2Fdocs-archive-2026-12%2Fdocs%2Fvalidation%2FY2-PLATFORM-V1-STORAGE.md">the Platform 1.0 storage pass</a> for exact modes, measurements and remaining qualification gaps. The record below preserves the source-only state at its original date.</p></blockquote>
 <blockquote><p><strong>Source and software record, 2026-10-01.</strong> The ceilings below come from stock Y2 binaries, the MT6582 BSP source, the installed eMMC&#x27;s EXT_CSD and the MT6323 regulator tables. The implementation is software-validated. <strong>No bus mode above 50 MHz has run on a Y2 under Linux yet.</strong> The candidate section records what was built. Physical results belong in a separate report.</p></blockquote>
 <p>Before this pass both hosts ran at 50 MHz SDR. The eMMC used 8-bit HS52 and the SD used 4-bit SD High Speed at 3.3 V. That limit came from our own device tree, not from the hardware.</p>
 <h2 id="answers">Answers</h2>

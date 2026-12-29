@@ -26,17 +26,17 @@
   <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Reborn Settings v2: places that say what they hold, and every setting explained - Innioasis Updater</title>
-  <meta name="description" content="Reborn Settings v2: places that say what they hold, and every setting explained <!-- knowledge-base-scope: planning -- Planning scope. The owner's request of 2026-11-30 "">
+  <meta name="description" content="Reborn Settings v2: places that say what they hold, and every setting explained In releases since Beta 9.3.46; Beta 10 changed the pages again. The owner's request of 202">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2reborn-docs-ui-reborn-settings-v2-plan.html">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Innioasis Updater">
   <meta property="og:title" content="Reborn Settings v2: places that say what they hold, and every setting explained - Innioasis Updater">
-  <meta property="og:description" content="Reborn Settings v2: places that say what they hold, and every setting explained <!-- knowledge-base-scope: planning -- Planning scope. The owner's request of 2026-11-30 "">
+  <meta property="og:description" content="Reborn Settings v2: places that say what they hold, and every setting explained In releases since Beta 9.3.46; Beta 10 changed the pages again. The owner's request of 202">
   <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2reborn-docs-ui-reborn-settings-v2-plan.html">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Reborn Settings v2: places that say what they hold, and every setting explained - Innioasis Updater">
-  <meta name="twitter:description" content="Reborn Settings v2: places that say what they hold, and every setting explained <!-- knowledge-base-scope: planning -- Planning scope. The owner's request of 2026-11-30 "">
+  <meta name="twitter:description" content="Reborn Settings v2: places that say what they hold, and every setting explained In releases since Beta 9.3.46; Beta 10 changed the pages again. The owner's request of 202">
   <link rel="icon" href="../y1_illustration.png">
   <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
   <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
@@ -51,10 +51,7 @@
 <a class="lumen-skip-link" href="#main">Skip to content</a>
 <div id="nav-root"></div>
 <main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../post-install/index.html">← All documentation</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Y2Reborn</p><h1>Reborn Settings v2: places that say what they hold, and every setting explained</h1><p class="lumen-lead">Documentation published by SchulzCode/Y2Reborn.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../post-install/index.html">All documentation →</a><a class="lumen-button" href="../post-install/index.html">All documentation</a></div></header><article class="lumen-doc-body"><h1 id="reborn-settings-v2-places-that-say-what-they-hold-and-every-setting-explained">Reborn Settings v2: places that say what they hold, and every setting explained</h1>
-<!-- knowledge-base-scope: planning -->
-> **Planning scope.** The owner's request of 2026-11-30 ("a better navigation within the settings menu that
-> makes sense while using it, and explain each setting more"), the decisions taken and what was built. The
-> resulting tree and the rules for adding a setting are in [REBORN-SETTINGS-MAP.md](REBORN-SETTINGS-MAP.md).
+<blockquote><p><strong>In releases since Beta 9.3.46; Beta 10 changed the pages again.</strong> The owner&#x27;s request of 2026-11-30 (&quot;a better navigation within the settings menu that makes sense while using it, and explain each setting more&quot;), the decisions taken and what was built. The resulting tree and the rules for adding a setting are in <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSchulzCode%2FY2Reborn%2Fblob%2Fmain%2Fdocs%2Fui%2FREBORN-SETTINGS-MAP.md">REBORN-SETTINGS-MAP.md</a>.</p></blockquote>
 <h2 id="what-was-wrong">What was wrong</h2>
 <ol><li><strong>Names that did not say what was inside.</strong> Customize (&quot;how Reborn behaves&quot;) held Home&#x27;s order, list<p>behaviour, the buttons, the wheel click, haptics, FM Radio and audiobook series. People look for the click under Sound or the buzz under Buttons, not under Customize.</p></li><li><strong>Things apart that belong together.</strong> Skin was a place while Smooth Scrolling sat in Customize › Browsing;<p>Battery Saver was on Display while the battery itself was only in the hidden service menu; the Bluetooth codecs were only in the service menu; Time Zone and Date &amp; Time were two rows; the player&#x27;s Name hid in About.</p></li><li><strong>Only Customize explained itself.</strong> About fifteen rows had a line (<code>customize::hint</code>); Sound, Display,<p>Library and System had none.</p></li><li><strong>No sense of where you are.</strong> Pages showed their own title only, three levels deep.</li></ol>
 <h2 id="decisions-owner-2026-11-30-no-settings-search-for-now-do-everything-as-you-recommend">Decisions (owner, 2026-11-30: &quot;no settings search for now, do everything as you recommend&quot;)</h2>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sync apps: music from a server onto the player - Innioasis Updater</title>
+  <meta name="description" content="Sync apps: music from a server onto the player Status: since Beta 10.1 "api": 3 . Tested on one player. Music Sync is an SDK example. There’s no sync app in the store yet">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-developer-sync-apps.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Sync apps: music from a server onto the player - Innioasis Updater">
+  <meta property="og:description" content="Sync apps: music from a server onto the player Status: since Beta 10.1 "api": 3 . Tested on one player. Music Sync is an SDK example. There’s no sync app in the store yet">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-developer-sync-apps.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sync apps: music from a server onto the player - Innioasis Updater">
+  <meta name="twitter:description" content="Sync apps: music from a server onto the player Status: since Beta 10.1 "api": 3 . Tested on one player. Music Sync is an SDK example. There’s no sync app in the store yet">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-developer-sync-apps.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-developer-sync-apps.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Sync apps: music from a server onto the player</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="sync-apps-music-from-a-server-onto-the-player">Sync apps: music from a server onto the player</h1>
+<p>Status: <strong>since Beta 10.1</strong> (<code>&quot;api&quot;: 3</code>). Tested on one player. Music Sync is an SDK example. There’s no sync app in the store yet.</p>
+<p>An app can bring music from a server or service onto the player. Reborn needs no change for it: the app loads the files, and when it is left they are in the library like any others. This page is for people who want to make such an app. Read <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fdeveloper%2FAPP-GUIDE.md">Make an app</a> first.</p>
+<h2 id="start-from-the-example">Start from the example</h2>
+<p><a href="https://github.com/schulzcode/y2linux/blob/HEAD/sdk/music-sync" target="_blank" rel="noopener noreferrer"><code>sdk/music-sync</code></a> is a whole app: it logs in to a Subsonic or OpenSubsonic server (Navidrome, Gonic, Airsonic, Ampache, Nextcloud Music and others), lets the owner choose playlists and starred music, and keeps the player the same as that choice. You may copy it (MIT).</p>
+<pre><code class="language-sh">python3 sdk/music-sync/server.py ~/Music --user me --password secret     # a small server from a folder
+y2app sim sdk/music-sync                                                 # the app in a window: 127.0.0.1:4533</code></pre>
+<table><thead><tr><th>File</th><th>What it does</th><th>For another service</th></tr></thead><tbody><tr><td><code>main.c</code></td><td>The pages: login, what, where, sync</td><td>Change what can be chosen</td></tr><tr><td><code>server.c</code></td><td>Login and questions to the server</td><td><strong>Replace it</strong></td></tr><tr><td><code>sync.c</code></td><td>What is wanted, compare, remove, load</td><td>The song&#x27;s fields in <code>want_song</code>; the rest can stay</td></tr><tr><td><code>server.py</code></td><td>The server to try it with, with bad days</td><td>Write the like for your service: it makes testing easy</td></tr></tbody></table>
+<h2 id="what-the-player-does-for-you">What the player does for you</h2>
+<ul><li><strong>One folder for your app</strong> on each storage: <code>App Music/&lt;id&gt;</code>. You name files <code>sd/Artist/Album/01 Song.flac</code> or<p><code>internal/…</code>; other music can&#x27;t be read, changed or deleted.</p></li><li><strong>Transfers use temporary files.</strong> Y2Linux moves each file into place once the transfer finishes.<p>The <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-10.1.md%23how-it-was-tested&amp;anchor=how-it-was-tested">device tests</a> covered interrupted Wi-Fi and closing the app mid-transfer. <strong>Exit the app before removing the SD card.</strong> Pulling the card during a sync hasn’t been tested on hardware.</p></li><li><strong>It checks</strong> the free space, the card&#x27;s state and the kind of file. <code>y2_music_problem(errno)</code> has the words for the owner.</li><li><strong>Reborn looks for new, changed and deleted songs</strong> each time an app is left. Playlists (<code>m3u8</code>) with paths relative to<p>themselves work too: <code>../Artist/Album/01 Song.flac</code>.</p></li></ul>
+<p>What it doesn&#x27;t do: sync in the background. An app works while it is open, also with the screen off (<code>y2_keep_awake</code>), and no music plays meanwhile.</p>
+<h2 id="what-makes-a-good-one-and-what-the-store-looks-for">What makes a good one, and what the store looks for</h2>
+<ol><li><strong>It is for everybody.</strong> No address, account or key of yours in the code. The owner names the server or logs in on the<p>player.</p></li><li><strong>Easy to set up.</strong> Ask for as little as possible: writing with the wheel is slow. Take <code>192.168.1.20</code> and find out the<p>rest. <strong>Try the login at once</strong>, and say what is wrong in words the owner can act on.</p></li><li><strong>Keep no password.</strong> Save the token the server gives you. If a service only has passwords, say so on the page.</li><li><strong>The owner chooses where to save</strong> (<code>y2_choose_storage</code>), with the free space in view, and can change it later.</li><li><strong>Ask before you delete</strong>, with how many and how much. Cancel is the first answer. Delete nothing when a list of the<p>server did not come whole: an error must never look like an empty list.</p></li><li><strong>Load only what is missing or changed</strong>, and go on after a break where it stopped.</li><li><strong>Show what happens,</strong> and let Back stop it at any time. Return <code>false</code> from <code>go_on</code> for that.</li><li><strong>One bad song is not the end;</strong> a full or missing storage is. Say at the end how many did not come.</li><li><strong>Say in the form which servers it talks to</strong> and what it sends there. Only services whose terms allow downloads by<p>such an app, and only what the owner may have: no apps that take music from streaming services or get around a protection.</p></li></ol>
+<h2 id="try-the-bad-days">Try the bad days</h2>
+<pre><code class="language-sh">y2app sim my-app --card full            # or missing, damaged
+python3 sdk/music-sync/server.py ~/Music --password secret --break-after 500     # every second file ends early</code></pre>
+<p><code>--slow</code> and <code>--error</code> are there too. Stop the server in the middle of a sync, leave the app in the middle, start it again. <code>tests/test_sdk_music.py</code> does all of this with the example.</p>
+<p>Files of the simulator are in <code>build/sim/files</code>. On a player: <code>y2app install my-app --to</code> your card.</p></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

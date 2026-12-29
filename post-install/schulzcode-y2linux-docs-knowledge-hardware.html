@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Innioasis Y2's hardware - Innioasis Updater</title>
+  <meta name="description" content="The Innioasis Y2's hardware What the project found out about the board, from the stock firmware, donor sources and tests on a player. Where the running system uses a valu">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-knowledge-hardware.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="The Innioasis Y2's hardware - Innioasis Updater">
+  <meta property="og:description" content="The Innioasis Y2's hardware What the project found out about the board, from the stock firmware, donor sources and tests on a player. Where the running system uses a valu">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-knowledge-hardware.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Innioasis Y2's hardware - Innioasis Updater">
+  <meta name="twitter:description" content="The Innioasis Y2's hardware What the project found out about the board, from the stock firmware, donor sources and tests on a player. Where the running system uses a valu">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-knowledge-hardware.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-knowledge-hardware.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>The Innioasis Y2&#x27;s hardware</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="the-innioasis-y2s-hardware">The Innioasis Y2&#x27;s hardware</h1>
+<p>What the project found out about the board, from the stock firmware, donor sources and tests on a player. Where the running system uses a value, the source is the <a href="https://github.com/schulzcode/y2linux/blob/HEAD/kernel/dts/innioasis-y2.dts" target="_blank" rel="noopener noreferrer">device tree</a> and the drivers in <a href="https://github.com/schulzcode/y2linux/blob/HEAD/kernel" target="_blank" rel="noopener noreferrer"><code>kernel/</code></a>. Links to the archive lead to the research behind a finding.</p>
+<h2 id="board">Board</h2>
+<table><thead><tr><th>Part</th><th>Finding</th></tr></thead><tbody><tr><td>SoC</td><td>MediaTek MT6582, four Cortex-A7 cores (ARMv7, NEON, VFPv4)</td></tr><tr><td>Board name</td><td><code>eastaeon82_wet_kk</code>; stock is Android 4.4.2 with kernel 3.4.67</td></tr><tr><td>Memory</td><td>1 GiB at <code>0x80000000</code>; Linux gets <code>0x3e000000</code> bytes, the radio firmware the last 33 MiB from <code>0xbdf00000</code></td></tr><tr><td>Internal storage</td><td>eMMC on MSDC0 (<code>0x11230000</code>), HS200 at up to 200 MHz (<a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-STORAGE-CEILING.md">limits</a>)</td></tr><tr><td>SD card</td><td>MSDC1 (<code>0x11240000</code>), up to SDR104</td></tr><tr><td>Power chip</td><td>MT6323 behind PWRAP (<code>0x1000d000</code>)</td></tr><tr><td>Display</td><td>480 × 360 over DSI, panel GC9503V or ST7701S</td></tr><tr><td>GPU</td><td>Mali-400 MP2 r1p1 (<code>0x13010000</code>), 500.5 MHz</td></tr><tr><td>Headphones</td><td>CS43131 on I2C1 <code>0x30</code>, with a 22.5792 MHz crystal</td></tr><tr><td>Speaker amplifier</td><td>I2C1 <code>0x58</code>, AW87559 or OCA72559 depending on the unit</td></tr><tr><td>Click wheel</td><td>APT32F on I2C0 <code>0x51</code>, reset on GPIO56</td></tr><tr><td>Buttons</td><td>GPIO 6 (previous), 7 (back), 9 (next), 10 (play), 54 (select); Power through the MT6323</td></tr><tr><td>Radios</td><td>MT6627 (Wi-Fi 2.4 GHz b/g/n, Bluetooth, FM) behind the SoC&#x27;s CONSYS (<code>0x18070000</code>)</td></tr><tr><td>USB</td><td>MUSB (<code>0x11200000</code>), used as a device only</td></tr><tr><td>Battery</td><td>JHCY 484648, 1300 mAh, 4.81 Wh (read from the cell)</td></tr></tbody></table>
+<h2 id="start">Start</h2>
+<p>The boot ROM starts the stock preloader, then the stock loader LK. Neither is changed. LK loads the <code>BOOTIMG</code> partition: an Android boot image with 2 KiB pages, whose kernel and ramdisk each carry a 512-byte MediaTek header (magic <code>0x58881688</code>). It puts the kernel at <code>0x80008000</code>, the ramdisk at <code>0x84000000</code> and the tags at <code>0x80000100</code>, with machine id <code>0x19b6</code>. The memory it occupies (<code>0x81800000</code>, 40 MiB) stays reserved. At the hand-over the screen shows the framebuffer at <code>0xbfb00000</code>. LK starts <code>RECOVERY</code> instead when <code>MISC</code> asks for it (<a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Farchitecture%2Fplatform-ota-v2.md">updates</a>).</p>
+<p>Sources: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSchulzCode%2FY2Linux%2Fblob%2Fdocs-archive-2026-12%2Fdocs%2Fknowledge%2Fboot-chain.md">loader hand-over</a>, <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fknowledge%2Finitial-ram-map.md">memory policy</a>.</p>
+<h2 id="storage-addresses">Storage addresses</h2>
+<p>Three address spaces must not be mixed: the stock kernel&#x27;s logical disk, native eMMC sectors (logical + <code>0xb80000</code> bytes, which is 23,552 sectors) and the scatter file&#x27;s linear addresses (logical + <code>0x1400000</code>). Details: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fknowledge%2Fpartition-map.md">partition map</a>, <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fknowledge%2Fstorage06-addressing-correction.md">the correction</a>, <a href="https://github.com/schulzcode/y2linux/blob/HEAD/docs/architecture/production-partitions.json" target="_blank" rel="noopener noreferrer">partitions as data</a>.</p>
+<h2 id="sound">Sound</h2>
+<p>The SoC&#x27;s AFE (<code>0x11220000</code>) sends I2S to the CS43131. The DAC&#x27;s supplies come up in order: VGP2 at 1.8 V, then GPIO 20, 18 and 15. The crystal clocks 44.1 kHz directly; 48 kHz would need the DAC&#x27;s PLL, which stock never runs and which stops the crystal on some units (<a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fknowledge%2Fcs43131-crystal.md">crystal findings</a>). At most 16 bits reach the DAC on the way stock uses. Level and safety: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fknowledge%2Fheadphone-drive.md">headphone drive</a>. Speaker and motor: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fknowledge%2Fspeaker-and-haptics.md">speaker and haptics</a>.</p>
+<p>Sources: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSchulzCode%2FY2Linux%2Fblob%2Fdocs-archive-2026-12%2Fdocs%2Fknowledge%2Faudio-path.md">audio path</a>, <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSchulzCode%2FY2Linux%2Fblob%2Fdocs-archive-2026-12%2Fdocs%2Fvalidation%2FY2-HIGHRES-AUDIO-COMPLETION.md">resolution study</a>.</p>
+<h2 id="processor-graphics-video">Processor, graphics, video</h2>
+<table><thead><tr><th>Clock</th><th>Voltage</th></tr></thead><tbody><tr><td>598, 747.5 and 1040 MHz</td><td>1.15 V</td></tr><tr><td>1196 MHz</td><td>1.20 V</td></tr><tr><td>1300 MHz</td><td>1.25 V</td></tr></tbody></table>
+<p>Sources: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSchulzCode%2FY2Linux%2Fblob%2Fdocs-archive-2026-12%2Fdocs%2Fknowledge%2Fhardware-final-dvfs.md">frequency study</a>, <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSchulzCode%2FY2Linux%2Fblob%2Fdocs-archive-2026-12%2Fdocs%2Fknowledge%2Fgpu-platform.md">GPU</a>, <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fknowledge%2Fvideo-decoder.md">video decoder registers</a>.</p>
+<h2 id="power">Power</h2>
+<ul><li>Charging: input protection at 7 V, battery protection at 4.3 V, constant voltage 4.175 V<p>(<a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fknowledge%2Fcharging-current-policy.md">policy</a>, <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fknowledge%2Fm4-charging.md">stock&#x27;s charging states</a>).</p></li><li>There is no usable battery temperature sensor and no current sensor. Drain and capacity are estimates.</li><li>Sleep: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Farchitecture%2Fdeep-suspend.md">deep suspend</a>, <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fknowledge%2Fstock-suspend-re-ledger.md">what stock does</a>,<p><a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fknowledge%2Fstp-psm.md">the radio&#x27;s power saving</a>.</p></li></ul>
+<h2 id="radios">Radios</h2>
+<p>The connectivity core needs MediaTek&#x27;s firmware, which each player takes from its owner&#x27;s Innioasis package (<a href="https://github.com/schulzcode/y2linux/blob/HEAD/docs/knowledge/evidence/m5-firmware-inventory.json" target="_blank" rel="noopener noreferrer">inventory</a>). Bluetooth runs over BTIF with DMA. The Wi-Fi firmware does its own authentication and knows open, WEP, WPA and WPA2 only. Source: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSchulzCode%2FY2Linux%2Fblob%2Fdocs-archive-2026-12%2Fdocs%2Fknowledge%2Fm5-connectivity-implementation.md">connectivity research</a>.</p>
+<h2 id="research-records">Research records</h2>
+<p>Dated records that code refers to. They describe the bring-up of September 2026, not today&#x27;s system: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fknowledge%2Fdonor-audit.md">donor audit</a>, <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fknowledge%2Fm2-pwrap-probe.md">PWRAP probe</a>, <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fknowledge%2Finitial-ram-map.md">memory policy</a>, <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fknowledge%2Fm4-charging.md">charging</a>, <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fknowledge%2Fm4-power-platform.md">power platform</a>, <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fknowledge%2Fm4-end-user-power.md">power completion</a>, <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fknowledge%2Fstorage03-corrections.md">USB and storage corrections</a>.</p></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

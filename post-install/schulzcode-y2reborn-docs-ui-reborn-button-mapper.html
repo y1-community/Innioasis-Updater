@@ -25,18 +25,18 @@
   <meta name="author" content="Ryan Specter &amp; Innioasis Community">
   <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Button Mapper: plan - Innioasis Updater</title>
-  <meta name="description" content="Button Mapper: plan Owner request 2026-11-13: a custom button mapper with an animated UI. Any button the Y2 has can be given any action Reborn has, in two stages screen o">
+  <title>Button Mapper - Innioasis Updater</title>
+  <meta name="description" content="Button Mapper Owner request 2026-11-13: a custom button mapper with an animated UI. Any button the Y2 has can be given any action Reborn has, in two stages screen on and">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2reborn-docs-ui-reborn-button-mapper.html">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Innioasis Updater">
-  <meta property="og:title" content="Button Mapper: plan - Innioasis Updater">
-  <meta property="og:description" content="Button Mapper: plan Owner request 2026-11-13: a custom button mapper with an animated UI. Any button the Y2 has can be given any action Reborn has, in two stages screen o">
+  <meta property="og:title" content="Button Mapper - Innioasis Updater">
+  <meta property="og:description" content="Button Mapper Owner request 2026-11-13: a custom button mapper with an animated UI. Any button the Y2 has can be given any action Reborn has, in two stages screen on and">
   <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2reborn-docs-ui-reborn-button-mapper.html">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Button Mapper: plan - Innioasis Updater">
-  <meta name="twitter:description" content="Button Mapper: plan Owner request 2026-11-13: a custom button mapper with an animated UI. Any button the Y2 has can be given any action Reborn has, in two stages screen o">
+  <meta name="twitter:title" content="Button Mapper - Innioasis Updater">
+  <meta name="twitter:description" content="Button Mapper Owner request 2026-11-13: a custom button mapper with an animated UI. Any button the Y2 has can be given any action Reborn has, in two stages screen on and">
   <link rel="icon" href="../y1_illustration.png">
   <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
   <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
@@ -50,9 +50,9 @@
 <body class="site-themes-app">
 <a class="lumen-skip-link" href="#main">Skip to content</a>
 <div id="nav-root"></div>
-<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../post-install/index.html">← All documentation</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Y2Reborn</p><h1>Button Mapper: plan</h1><p class="lumen-lead">Documentation published by SchulzCode/Y2Reborn.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../post-install/index.html">All documentation →</a><a class="lumen-button" href="../post-install/index.html">All documentation</a></div></header><article class="lumen-doc-body"><h1 id="button-mapper-plan">Button Mapper: plan</h1>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../post-install/index.html">← All documentation</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Y2Reborn</p><h1>Button Mapper</h1><p class="lumen-lead">Documentation published by SchulzCode/Y2Reborn.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../post-install/index.html">All documentation →</a><a class="lumen-button" href="../post-install/index.html">All documentation</a></div></header><article class="lumen-doc-body"><h1 id="button-mapper">Button Mapper</h1>
 <p>Owner request 2026-11-13: a custom button mapper with an animated UI. Any button the Y2 has can be given any action Reborn has, in two stages (<strong>screen on</strong> and <strong>screen off</strong>). Presets, with <strong>Reborn Default</strong> (how the buttons work today) always there to go back to. Above all, nobody may lock themselves out of the player.</p>
-<p>Status: <strong>phases 0-2 and most of 3 built (2026-11-13), owner test build; not published.</strong> Assessed against Beta 9.3.28. The owner left every decision in section 7 to the proposals (&quot;do all as you think it is best&quot;). What was built differs from the first draft where section 8 says so.</p>
+<p>In releases since Beta 9.3.29. Assessed against Beta 9.3.28. The owner left every decision in section 7 to the proposals (&quot;do all as you think it is best&quot;). What was built differs from the first draft where section 8 says so.</p>
 <h2 id="1-is-it-possible-today">1. Is it possible today?</h2>
 <table><thead><tr><th>Part</th><th>Possible today?</th><th>Why</th></tr></thead><tbody><tr><td>Screen on: remap the buttons, the wheel and the volume buttons</td><td><strong>Yes, Reborn only</strong></td><td>Every press already passes one place, <code>reborn_platform::input::ActionRouter::route</code> (physical event → <code>Action</code>); the UI then gives the action its meaning per screen. A table can replace the hard-coded <code>match</code> there. No kernel or platform change</td></tr><tr><td>Screen off, player awake (music playing, or the first minutes after a pause)</td><td><strong>Yes, Reborn only</strong></td><td>The router already knows <code>screen_on</code>; &quot;Buttons While Screen Off&quot; (Locked / Buttons / Wheel and Buttons) is a fixed version of exactly this stage</td></tr><tr><td>Screen off, player <strong>asleep</strong> (paused for a while, then the system suspended)</td><td><strong>No, only Power works</strong></td><td>Power is the only wake source the kernel enables (<code>mtk-pmic-keys</code> wakeup=enabled). The five front buttons are <strong>polled GPIOs</strong> (<code>gpio-keys-polled</code>, every 20 ms, <code>kernel/dts/innioasis-y2.dts:185</code>): no interrupt, so nothing can wake on them. The wheel (EINT 55) and the volume buttons (keypad, SPI 116) have interrupts and the SPM&#x27;s suspend wake mask already includes <code>WAKE_SRC_KP</code> and <code>WAKE_SRC_EINT</code> (<code>spm-suspend-policy.h:13</code>), but neither device is wake-enabled, and the sleep helper treats every wake as &quot;wake the screen&quot;</td></tr><tr><td>Power</td><td>Yes technically, <strong>but it must stay fixed</strong> (see 3)</td><td>Power is the only button that wakes the player from sleep, and Power held (Quick Menu, Power Off) is the guaranteed way out</td></tr></tbody></table>
 <p>What playing music means for the stages: while a song plays the player never sleeps, so the &quot;screen off&quot; stage covers listening completely. It is the paused, asleep player where only Power works. Waking on other buttons is a kernel and power project of its own (phase 4); everything else needs no kernel change.</p>

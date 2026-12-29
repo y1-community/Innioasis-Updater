@@ -25,18 +25,18 @@
   <meta name="author" content="Ryan Specter &amp; Innioasis Community">
   <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Reborn Audiobooks (plan, Beta 8.19+) - Innioasis Updater</title>
-  <meta name="description" content="Reborn Audiobooks plan, Beta 8.19+ Owner request 2026-10-21: audiobooks as a full feature, a Home entry that can be switched on and off, chapters, remembering where the l">
+  <title>Reborn Audiobooks - Innioasis Updater</title>
+  <meta name="description" content="Reborn Audiobooks In releases since Beta 8.19. The plan of October 2026 and what was found while building it. Owner request 2026-10-21: audiobooks as a full feature, a Ho">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2reborn-docs-ui-reborn-audiobooks.html">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Innioasis Updater">
-  <meta property="og:title" content="Reborn Audiobooks (plan, Beta 8.19+) - Innioasis Updater">
-  <meta property="og:description" content="Reborn Audiobooks plan, Beta 8.19+ Owner request 2026-10-21: audiobooks as a full feature, a Home entry that can be switched on and off, chapters, remembering where the l">
+  <meta property="og:title" content="Reborn Audiobooks - Innioasis Updater">
+  <meta property="og:description" content="Reborn Audiobooks In releases since Beta 8.19. The plan of October 2026 and what was found while building it. Owner request 2026-10-21: audiobooks as a full feature, a Ho">
   <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2reborn-docs-ui-reborn-audiobooks.html">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Reborn Audiobooks (plan, Beta 8.19+) - Innioasis Updater">
-  <meta name="twitter:description" content="Reborn Audiobooks plan, Beta 8.19+ Owner request 2026-10-21: audiobooks as a full feature, a Home entry that can be switched on and off, chapters, remembering where the l">
+  <meta name="twitter:title" content="Reborn Audiobooks - Innioasis Updater">
+  <meta name="twitter:description" content="Reborn Audiobooks In releases since Beta 8.19. The plan of October 2026 and what was found while building it. Owner request 2026-10-21: audiobooks as a full feature, a Ho">
   <link rel="icon" href="../y1_illustration.png">
   <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
   <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
@@ -50,7 +50,8 @@
 <body class="site-themes-app">
 <a class="lumen-skip-link" href="#main">Skip to content</a>
 <div id="nav-root"></div>
-<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../post-install/index.html">← All documentation</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Y2Reborn</p><h1>Reborn Audiobooks (plan, Beta 8.19+)</h1><p class="lumen-lead">Documentation published by SchulzCode/Y2Reborn.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../post-install/index.html">All documentation →</a><a class="lumen-button" href="../post-install/index.html">All documentation</a></div></header><article class="lumen-doc-body"><h1 id="reborn-audiobooks-plan-beta-819">Reborn Audiobooks (plan, Beta 8.19+)</h1>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../post-install/index.html">← All documentation</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Y2Reborn</p><h1>Reborn Audiobooks</h1><p class="lumen-lead">Documentation published by SchulzCode/Y2Reborn.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../post-install/index.html">All documentation →</a><a class="lumen-button" href="../post-install/index.html">All documentation</a></div></header><article class="lumen-doc-body"><h1 id="reborn-audiobooks">Reborn Audiobooks</h1>
+<p>In releases since Beta 8.19. The plan of October 2026 and what was found while building it.</p>
 <p>Owner request (2026-10-21): audiobooks as a full feature, a Home entry that can be switched on and off, chapters, remembering where the listener stopped, built on Reborn&#x27;s FFmpeg layer. Y2Player had the feature; it was assessed, not copied.</p>
 <h2 id="owner-decisions">Owner decisions</h2>
 <ul><li><strong>What is a book:</strong> a folder named <code>Audiobooks</code> / <code>Hörbücher</code> (any case, anywhere in the path;<p>Y2Player&#x27;s <code>AUDIOBOOKS</code> rule), every <code>.m4b</code>, and files tagged genre <code>Audiobook</code> / <code>Hörbuch</code>.</p></li><li><strong>Playback speed</strong> 0.75–2.0×, per book, in this feature (Y2Linux FFmpeg gains <code>atempo</code>).</li><li><strong>Sleep timer</strong> (15/30/45/60 min, end of chapter, fade-out) in this feature; it works for music too.</li><li><strong>Home entry</strong> shown automatically once the library holds a book; switched off and on in<p>Customize &gt; Home Menu.</p></li></ul>

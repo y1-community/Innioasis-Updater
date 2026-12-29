@@ -26,17 +26,17 @@
   <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Storage04: one production platform - Innioasis Updater</title>
-  <meta name="description" content="Storage04: one production platform <!-- knowledge-base-scope: retained-research-/-scoped-evidence -- Historical record. The dates, candidate identity, "current" claims, n">
+  <meta name="description" content="Storage04: one production platform Written while the hardware was being brought up and kept because the code still refers to it. What holds today is in the current state">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-knowledge-storage04-production-platform.html">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Innioasis Updater">
   <meta property="og:title" content="Storage04: one production platform - Innioasis Updater">
-  <meta property="og:description" content="Storage04: one production platform <!-- knowledge-base-scope: retained-research-/-scoped-evidence -- Historical record. The dates, candidate identity, "current" claims, n">
+  <meta property="og:description" content="Storage04: one production platform Written while the hardware was being brought up and kept because the code still refers to it. What holds today is in the current state">
   <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-knowledge-storage04-production-platform.html">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Storage04: one production platform - Innioasis Updater">
-  <meta name="twitter:description" content="Storage04: one production platform <!-- knowledge-base-scope: retained-research-/-scoped-evidence -- Historical record. The dates, candidate identity, "current" claims, n">
+  <meta name="twitter:description" content="Storage04: one production platform Written while the hardware was being brought up and kept because the code still refers to it. What holds today is in the current state">
   <link rel="icon" href="../y1_illustration.png">
   <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
   <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
@@ -51,10 +51,7 @@
 <a class="lumen-skip-link" href="#main">Skip to content</a>
 <div id="nav-root"></div>
 <main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Storage04: one production platform</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="storage04-one-production-platform">Storage04: one production platform</h1>
-<!-- knowledge-base-scope: retained-research-/-scoped-evidence -->
-> **Historical record.** The dates, candidate identity, "current" claims,
-> next steps and permissions below belong to this recorded boundary. See
-> [current state](../CURRENT_PLATFORM_STATE.md) for the latest physically observed result.
+<blockquote><p>Written while the hardware was being brought up and kept because the code still refers to it. What holds today is in the <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2FCURRENT_PLATFORM_STATE.md">current state</a> and in <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fknowledge%2Fhardware.md">hardware</a>.</p></blockquote>
 <p>Storage03 was manually flashed but failed internal-root discovery and USB startup. Its latest owner photograph shows rescue alive, no partition rows and USB recovery -19 before any write. Storage04 is its uniquely versioned successor, not another diagnostic firmware. The same platform serves normal, rescue and diagnostic userspace. Physical acceptance is still required; no assistant flashed hardware.</p>
 <h2 id="evidence-and-cause-boundaries">Evidence and cause boundaries</h2>
 <p>Executing the locked Linux 6.18 <code>block/partitions/msdos.c</code> against the retained factory MBR/EBR1/EBR2 exposes p5=166912/1679360 and p7=2104320/1638400 sectors. The sentinel extended lengths do not require a compatibility parser. Primary partitions also parse normally; the oversized legacy FAT is clipped by the block core. The fixture test also rejects missing signatures and invalid boot flags. No physical MBR/EBR readback from this failed boot exists. Factory parsing success does not prove that the current card returns those bytes. Do not invent a new partition map or claim this identifies the device&#x27;s precise failure.</p>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The platform in Rust - Innioasis Updater</title>
+  <meta name="description" content="The platform in Rust Until October 2026 the platform service was Python. It was ported and then rewritten as ordinary Rust; since Beta 9.0 the player has no Python. Tools">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-design-platform-rust.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="The platform in Rust - Innioasis Updater">
+  <meta property="og:description" content="The platform in Rust Until October 2026 the platform service was Python. It was ported and then rewritten as ordinary Rust; since Beta 9.0 the player has no Python. Tools">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-design-platform-rust.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The platform in Rust - Innioasis Updater">
+  <meta name="twitter:description" content="The platform in Rust Until October 2026 the platform service was Python. It was ported and then rewritten as ordinary Rust; since Beta 9.0 the player has no Python. Tools">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-design-platform-rust.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-design-platform-rust.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>The platform in Rust</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="the-platform-in-rust">The platform in Rust</h1>
+<p>Until October 2026 the platform service was Python. It was ported and then rewritten as ordinary Rust; since Beta 9.0 the player has no Python. Tools on the computer (build, release, report reading) stay Python.</p>
+<h2 id="why">Why</h2>
+<p>Measured on a player (28 and 29 October 2026):</p>
+<table><thead><tr><th></th><th>Python</th><th>Rust</th></tr></thead><tbody><tr><td>Memory of the four services</td><td>35.0 MB PSS</td><td>4.6 MB PSS</td></tr><tr><td>Processor time, awake and idle</td><td>about 92 s an hour</td><td>19.6 s an hour, with Wi-Fi on</td></tr><tr><td><code>status --reborn --pss</code></td><td>1.49 s</td><td>0.48 s, nearly all of it in Reborn&#x27;s own answer</td></tr><tr><td>System files</td><td>130 MB</td><td>111 MB</td></tr></tbody></table>
+<h2 id="layout">Layout</h2>
+<p><code>platform/</code> is one Cargo workspace with vendored crates and the same pinned toolchain as Reborn.</p>
+<table><thead><tr><th>Crate</th><th>Job</th></tr></thead><tbody><tr><td><code>y2p-contract</code></td><td>Types of every record the platform shares with Reborn. Lives here; <code>release.py sync-contract</code> copies it to Y2Reborn, and a release build refuses a difference</td></tr><tr><td><code>y2p-core</code></td><td>Paths under a test root, atomic JSON, commands with deadlines, locks, clocks</td></tr><tr><td><code>y2-platform</code></td><td>The service and command line: power, sleep, storage, network, updates, reports, programs</td></tr><tr><td><code>y2-radiod</code></td><td>The <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Farchitecture%2Fradio-daemon.md">radio daemon</a></td></tr></tbody></table>
+<h2 id="rules-that-stay">Rules that stay</h2>
+<ol><li><strong>Reborn and the platform change together.</strong> Commands, exit codes, field names, value types and reason texts are a<p>contract (<a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fplatform%2FCONTRACT.md">CONTRACT.md</a>, checked against recorded answers in both repositories).</p></li><li><strong><code>/data</code> survives an update and a rollback.</strong> An older release must read what a newer one wrote: fields may be added,<p>never renamed, removed or retyped. <code>tools/development/record-compat.py</code> checks it.</p></li><li><strong>Critical paths keep their decisions</strong>: updates and recovery, sleep entry and wake, low battery and shutdown, SD card<p>repair and mounting, boot order. A change there is a commit of its own with its own test on a player.</p></li><li><strong>A broken record is handled once, as a whole</strong>: a default or a refusal with a stable reason, never a crash.</li></ol>
+<p>Development scripts that need Python on the player can&#x27;t run any more; they are marked in their first lines.</p>
+<p>History: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSchulzCode%2FY2Linux%2Fblob%2Fdocs-archive-2026-12%2Fdocs%2Fplanning%2FPLATFORM-RUST-PORT-PLAN.md">port</a>, <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSchulzCode%2FY2Linux%2Fblob%2Fdocs-archive-2026-12%2Fdocs%2Fplanning%2FPLATFORM-RUST-REFACTOR-PLAN.md">refactor</a>, <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSchulzCode%2FY2Linux%2Fblob%2Fdocs-archive-2026-12%2Fdocs%2Fplanning%2FPLATFORM-RUST-IDIOMATIC-PLAN.md">idiomatic Rust</a>.</p></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

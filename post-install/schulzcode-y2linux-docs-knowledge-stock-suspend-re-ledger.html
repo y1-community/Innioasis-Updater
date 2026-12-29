@@ -26,17 +26,17 @@
   <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Stock suspend reverse-engineering ledger (POWER-FINAL-16) - Innioasis Updater</title>
-  <meta name="description" content="Stock suspend reverse-engineering ledger POWER-FINAL-16 <!-- knowledge-base-scope: retained-research -- Target: the Y2's own stock FM kernel, evidence-private/20260908-ra">
+  <meta name="description" content="Stock suspend reverse-engineering ledger POWER-FINAL-16 Target: the Y2's own stock FM kernel, evidence-private/20260908-ram-map/fm-decompressed.bin base 0xc0008000, wrapp">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-knowledge-stock-suspend-re-ledger.html">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Innioasis Updater">
   <meta property="og:title" content="Stock suspend reverse-engineering ledger (POWER-FINAL-16) - Innioasis Updater">
-  <meta property="og:description" content="Stock suspend reverse-engineering ledger POWER-FINAL-16 <!-- knowledge-base-scope: retained-research -- Target: the Y2's own stock FM kernel, evidence-private/20260908-ra">
+  <meta property="og:description" content="Stock suspend reverse-engineering ledger POWER-FINAL-16 Target: the Y2's own stock FM kernel, evidence-private/20260908-ram-map/fm-decompressed.bin base 0xc0008000, wrapp">
   <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-knowledge-stock-suspend-re-ledger.html">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Stock suspend reverse-engineering ledger (POWER-FINAL-16) - Innioasis Updater">
-  <meta name="twitter:description" content="Stock suspend reverse-engineering ledger POWER-FINAL-16 <!-- knowledge-base-scope: retained-research -- Target: the Y2's own stock FM kernel, evidence-private/20260908-ra">
+  <meta name="twitter:description" content="Stock suspend reverse-engineering ledger POWER-FINAL-16 Target: the Y2's own stock FM kernel, evidence-private/20260908-ram-map/fm-decompressed.bin base 0xc0008000, wrapp">
   <link rel="icon" href="../y1_illustration.png">
   <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
   <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
@@ -51,7 +51,6 @@
 <a class="lumen-skip-link" href="#main">Skip to content</a>
 <div id="nav-root"></div>
 <main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Stock suspend reverse-engineering ledger (POWER-FINAL-16)</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="stock-suspend-reverse-engineering-ledger-power-final-16">Stock suspend reverse-engineering ledger (POWER-FINAL-16)</h1>
-<!-- knowledge-base-scope: retained-research -->
 <p>Target: the Y2&#x27;s own stock FM kernel, <code>evidence-private/20260908-ram-map/fm-decompressed.bin</code> (base 0xc0008000), wrapped with its 54,692 kallsyms into <code>out/rea/fm-kernel.elf</code> (SHA-256 <code>329466b3…b6d003</code>, generator script kept in the session scratchpad and reproducible: one PT_LOAD at 0xc0008000 plus <code>.symtab</code> from <code>fm-symbols.json</code>). Analysed with REA 6.4 / Ghidra 12.1.2 default auto-analysis. Everything below is **static analysis of the shipped stock image** (pseudocode is Ghidra output, not source). Nothing here was observed running. Evidence IDs are REA session records from 2026-10-12.</p>
 <p>Goal of 16: stock sleep parity, ≈0.1 points/h (≈1 % per night; ≈1.3 mA average on the stock 1300 mAh model). 15 measured ≈1.6 points/h (voltage-derived), i.e. roughly 20 mA average. Maintenance wakes are <strong>not</strong> the cause: 2.6 s awake per 1800 s (0.14 % duty, archive 109, boot e2952adf rows). The floor while suspended is the gap.</p>
 <h2 id="findings">Findings</h2>

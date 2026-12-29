@@ -25,18 +25,18 @@
   <meta name="author" content="Ryan Specter &amp; Innioasis Community">
   <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Reborn: one way to browse every kind of media (plan) - Innioasis Updater</title>
-  <meta name="description" content="Reborn: one way to browse every kind of media plan Owner request, 2026-12-29: people complain that videos and podcasts can't be browsed the way music can no folder view a">
+  <title>Reborn: one way to browse every kind of media - Innioasis Updater</title>
+  <meta name="description" content="Reborn: one way to browse every kind of media Owner request, 2026-12-29: people complain that videos and podcasts can't be browsed the way music can no folder view and so">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2reborn-docs-ui-reborn-unified-browsing-plan.html">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Innioasis Updater">
-  <meta property="og:title" content="Reborn: one way to browse every kind of media (plan) - Innioasis Updater">
-  <meta property="og:description" content="Reborn: one way to browse every kind of media plan Owner request, 2026-12-29: people complain that videos and podcasts can't be browsed the way music can no folder view a">
+  <meta property="og:title" content="Reborn: one way to browse every kind of media - Innioasis Updater">
+  <meta property="og:description" content="Reborn: one way to browse every kind of media Owner request, 2026-12-29: people complain that videos and podcasts can't be browsed the way music can no folder view and so">
   <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2reborn-docs-ui-reborn-unified-browsing-plan.html">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Reborn: one way to browse every kind of media (plan) - Innioasis Updater">
-  <meta name="twitter:description" content="Reborn: one way to browse every kind of media plan Owner request, 2026-12-29: people complain that videos and podcasts can't be browsed the way music can no folder view a">
+  <meta name="twitter:title" content="Reborn: one way to browse every kind of media - Innioasis Updater">
+  <meta name="twitter:description" content="Reborn: one way to browse every kind of media Owner request, 2026-12-29: people complain that videos and podcasts can't be browsed the way music can no folder view and so">
   <link rel="icon" href="../y1_illustration.png">
   <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
   <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
@@ -50,9 +50,9 @@
 <body class="site-themes-app">
 <a class="lumen-skip-link" href="#main">Skip to content</a>
 <div id="nav-root"></div>
-<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../post-install/index.html">← All documentation</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Y2Reborn</p><h1>Reborn: one way to browse every kind of media (plan)</h1><p class="lumen-lead">Documentation published by SchulzCode/Y2Reborn.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../post-install/index.html">All documentation →</a><a class="lumen-button" href="../post-install/index.html">All documentation</a></div></header><article class="lumen-doc-body"><h1 id="reborn-one-way-to-browse-every-kind-of-media-plan">Reborn: one way to browse every kind of media (plan)</h1>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../post-install/index.html">← All documentation</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Y2Reborn</p><h1>Reborn: one way to browse every kind of media</h1><p class="lumen-lead">Documentation published by SchulzCode/Y2Reborn.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../post-install/index.html">All documentation →</a><a class="lumen-button" href="../post-install/index.html">All documentation</a></div></header><article class="lumen-doc-body"><h1 id="reborn-one-way-to-browse-every-kind-of-media">Reborn: one way to browse every kind of media</h1>
 <p>Owner request, 2026-12-29: people complain that videos and podcasts can&#x27;t be browsed the way music can (no folder view and so on). Make every kind of media look and behave the same, and collect what the open issues of both repositories say about UI and UX.</p>
-<p><strong>Approved by the owner on 2026-12-29</strong>, all of it and before 1.0. What was built differently from the plan is in <a href="#8-as-built">section 8</a>. The state described in section 2 was read at Reborn <code>42f5ba05</code> and Y2Linux <code>d947179e</code> (Beta 9.3.81); issues read on 2026-12-29 (46 open in Y2Reborn, 13 in Y2Linux). &quot;Rendered&quot; means drawn with <code>reborn-preview</code> from fixture data on the computer, not seen on a player.</p>
+<p><strong>In releases since Beta 10.</strong> Approved by the owner on 2026-12-29. What was built differently from the plan is in <a href="#8-as-built">section 8</a>. The state described in section 2 was read at Reborn <code>42f5ba05</code> and Y2Linux <code>d947179e</code> (Beta 9.3.81); issues read on 2026-12-29 (46 open in Y2Reborn, 13 in Y2Linux). &quot;Rendered&quot; means drawn with <code>reborn-preview</code> from fixture data on the computer, not seen on a player.</p>
 <h2 id="1-the-short-version">1. The short version</h2>
 <ul><li>Music has a menu of views, folders, sorting, letters and search. Audiobooks have one list. Videos have one<p>flat list. Podcasts have nothing: they are songs, or audiobooks if the listener files them there.</p></li><li>The cause is in the code: music goes through one list engine (<code>catalog.rs</code>), while Audiobooks and Videos<p>each have their own, so a feature added to music never reaches them.</p></li><li>Plan: <strong>four shelves with one behaviour</strong> (Music, Audiobooks, Podcasts, Videos). Each has the same start<p>page, folder view, rows, hold menu, resume and search. Only the names of the views differ.</p></li><li>Order: fix the dead ends, move everything onto one engine, then Videos, Audiobooks, Podcasts, search, and<p>last the smaller requests from the issues.</p></li></ul>
 <h2 id="2-how-it-is-today">2. How it is today</h2>
