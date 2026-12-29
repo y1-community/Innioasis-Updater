@@ -17,7 +17,7 @@
         "name": "bootimg.img.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-353/bootimg.img.gz",
         "size": 7615427,
-        "download_count": 58,
+        "download_count": 90,
         "content_type": "application/gzip",
         "created_at": "2026-12-29T18:02:23Z",
         "updated_at": "2026-12-29T18:02:29Z",
@@ -28,7 +28,7 @@
         "name": "linux-6.18.56.tar.xz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-353/linux-6.18.56.tar.xz",
         "size": 154807564,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/x-xz",
         "created_at": "2026-12-29T18:02:30Z",
         "updated_at": "2026-12-29T18:04:32Z",
@@ -39,7 +39,7 @@
         "name": "manifest.json",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-353/manifest.json",
         "size": 4267,
-        "download_count": 112,
+        "download_count": 192,
         "content_type": "application/json",
         "created_at": "2026-12-29T18:03:22Z",
         "updated_at": "2026-12-29T18:03:23Z",
@@ -50,7 +50,7 @@
         "name": "manifest.sig",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-353/manifest.sig",
         "size": 64,
-        "download_count": 112,
+        "download_count": 188,
         "content_type": "application/pgp-signature",
         "created_at": "2026-12-29T18:03:24Z",
         "updated_at": "2026-12-29T18:03:24Z",
@@ -61,7 +61,7 @@
         "name": "recovery.img.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-353/recovery.img.gz",
         "size": 7615440,
-        "download_count": 57,
+        "download_count": 89,
         "content_type": "application/gzip",
         "created_at": "2026-12-29T18:03:25Z",
         "updated_at": "2026-12-29T18:03:49Z",
@@ -72,7 +72,7 @@
         "name": "releases.json",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-353/releases.json",
         "size": 301,
-        "download_count": 111,
+        "download_count": 193,
         "content_type": "application/json",
         "created_at": "2026-12-29T18:03:50Z",
         "updated_at": "2026-12-29T18:03:51Z",
@@ -83,7 +83,7 @@
         "name": "releases.sig",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-353/releases.sig",
         "size": 64,
-        "download_count": 110,
+        "download_count": 190,
         "content_type": "application/pgp-signature",
         "created_at": "2026-12-29T18:03:51Z",
         "updated_at": "2026-12-29T18:03:52Z",
@@ -94,7 +94,7 @@
         "name": "rootfs.ext4.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-353/rootfs.ext4.gz",
         "size": 58726744,
-        "download_count": 57,
+        "download_count": 87,
         "content_type": "application/gzip",
         "created_at": "2026-12-29T18:03:52Z",
         "updated_at": "2026-12-29T18:04:46Z",
@@ -105,7 +105,7 @@
         "name": "SHA256SUMS",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-353/SHA256SUMS",
         "size": 1047,
-        "download_count": 2,
+        "download_count": 5,
         "content_type": "application/octet-stream",
         "created_at": "2026-12-29T18:01:56Z",
         "updated_at": "2026-12-29T18:01:56Z",
@@ -116,7 +116,7 @@
         "name": "Y2Linux-1.0.0-beta.10.1-first-install.zip",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-353/Y2Linux-1.0.0-beta.10.1-first-install.zip",
         "size": 74969862,
-        "download_count": 27,
+        "download_count": 63,
         "content_type": "application/zip",
         "created_at": "2026-12-29T18:01:56Z",
         "updated_at": "2026-12-29T18:03:21Z",
@@ -127,7 +127,7 @@
         "name": "Y2Linux-1.0.0-beta.10.1-sources-buildroot-legal-info.tar",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-353/Y2Linux-1.0.0-beta.10.1-sources-buildroot-legal-info.tar",
         "size": 22958080,
-        "download_count": 2,
+        "download_count": 4,
         "content_type": "application/x-tar",
         "created_at": "2026-12-29T18:01:56Z",
         "updated_at": "2026-12-29T18:02:22Z",
@@ -138,7 +138,7 @@
         "name": "Y2Linux-build-packages-659dd9956e4e.tar",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-353/Y2Linux-build-packages-659dd9956e4e.tar",
         "size": 285399040,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/x-tar",
         "created_at": "2026-12-29T18:01:56Z",
         "updated_at": "2026-12-29T18:05:17Z",
@@ -149,7 +149,7 @@
         "name": "Y2Linux-sources-third-party-8b306cd5181e.tar",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-353/Y2Linux-sources-third-party-8b306cd5181e.tar",
         "size": 381706240,
-        "download_count": 1,
+        "download_count": 3,
         "content_type": "application/x-tar",
         "created_at": "2026-12-29T18:01:56Z",
         "updated_at": "2026-12-29T18:05:51Z",
@@ -160,26 +160,70 @@
         "name": "Y2Linux-sources-toolchain-f7cda4c7d213.tar",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-353/Y2Linux-sources-toolchain-f7cda4c7d213.tar",
         "size": 142807040,
-        "download_count": 1,
+        "download_count": 2,
         "content_type": "application/x-tar",
         "created_at": "2026-12-29T18:01:57Z",
         "updated_at": "2026-12-29T18:03:50Z",
         "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/966633804"
       }
     ],
-    "mirror_downloads": 0,
-    "downloads": 27,
+    "mirror_downloads": 8,
+    "downloads": 71,
     "download_breakdown": {
       "tag": "baseline-353",
-      "mirrors": "",
+      "mirrors": "y1-community/y2linux-mirror",
       "firmware": [
         {
           "name": "Y2Linux-1.0.0-beta.10.1-first-install.zip",
           "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-353/Y2Linux-1.0.0-beta.10.1-first-install.zip",
-          "downloads": 27
+          "downloads": 64,
+          "mirror_downloads": 1
         }
       ],
-      "portable": []
+      "portable": [
+        {
+          "platform": "windows",
+          "name": "Y2Linux-1.0.0-beta.10.1-first-install-windows.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-353/Y2Linux-1.0.0-beta.10.1-first-install-windows.zip",
+          "size": 264475906,
+          "downloads": 1
+        },
+        {
+          "platform": "windows-legacy",
+          "name": "Y2Linux-1.0.0-beta.10.1-first-install-windows-legacy.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-353/Y2Linux-1.0.0-beta.10.1-first-install-windows-legacy.zip",
+          "size": 149568954,
+          "downloads": 1
+        },
+        {
+          "platform": "linux",
+          "name": "Y2Linux-1.0.0-beta.10.1-first-install-linux.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-353/Y2Linux-1.0.0-beta.10.1-first-install-linux.zip",
+          "size": 376413191,
+          "downloads": 1
+        },
+        {
+          "platform": "linux-arm64",
+          "name": "Y2Linux-1.0.0-beta.10.1-first-install-linux-arm64.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-353/Y2Linux-1.0.0-beta.10.1-first-install-linux-arm64.zip",
+          "size": 201316261,
+          "downloads": 1
+        },
+        {
+          "platform": "linux-legacy",
+          "name": "Y2Linux-1.0.0-beta.10.1-first-install-linux-legacy.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-353/Y2Linux-1.0.0-beta.10.1-first-install-linux-legacy.zip",
+          "size": 147983280,
+          "downloads": 1
+        },
+        {
+          "platform": "macos",
+          "name": "Y2Linux-1.0.0-beta.10.1-first-install-macos.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-353/Y2Linux-1.0.0-beta.10.1-first-install-macos.zip",
+          "size": 183985903,
+          "downloads": 2
+        }
+      ]
     }
   },
   {
@@ -299,7 +343,7 @@
         "name": "Y2Linux-1.0.0-beta.10-first-install.zip",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-351/Y2Linux-1.0.0-beta.10-first-install.zip",
         "size": 74961530,
-        "download_count": 7,
+        "download_count": 8,
         "content_type": "application/zip",
         "created_at": "2026-12-29T17:16:32Z",
         "updated_at": "2026-12-29T17:18:07Z",
@@ -351,7 +395,7 @@
       }
     ],
     "mirror_downloads": 8,
-    "downloads": 15,
+    "downloads": 16,
     "download_breakdown": {
       "tag": "baseline-351",
       "mirrors": "y1-community/y2linux-mirror",
@@ -359,7 +403,7 @@
         {
           "name": "Y2Linux-1.0.0-beta.10-first-install.zip",
           "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-351/Y2Linux-1.0.0-beta.10-first-install.zip",
-          "downloads": 8,
+          "downloads": 9,
           "mirror_downloads": 1
         }
       ],
@@ -427,7 +471,7 @@
         "name": "bootimg.img.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/bootimg.img.gz",
         "size": 7615427,
-        "download_count": 125,
+        "download_count": 126,
         "content_type": "application/gzip",
         "created_at": "2026-12-29T02:19:44Z",
         "updated_at": "2026-12-29T02:20:08Z",
@@ -449,7 +493,7 @@
         "name": "manifest.json",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/manifest.json",
         "size": 4270,
-        "download_count": 411,
+        "download_count": 412,
         "content_type": "application/json",
         "created_at": "2026-12-29T02:20:46Z",
         "updated_at": "2026-12-29T02:20:47Z",
@@ -460,7 +504,7 @@
         "name": "manifest.sig",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/manifest.sig",
         "size": 64,
-        "download_count": 409,
+        "download_count": 410,
         "content_type": "application/pgp-signature",
         "created_at": "2026-12-29T02:20:48Z",
         "updated_at": "2026-12-29T02:20:48Z",
@@ -471,7 +515,7 @@
         "name": "recovery.img.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/recovery.img.gz",
         "size": 7615441,
-        "download_count": 125,
+        "download_count": 126,
         "content_type": "application/gzip",
         "created_at": "2026-12-29T02:20:49Z",
         "updated_at": "2026-12-29T02:20:59Z",
@@ -504,7 +548,7 @@
         "name": "rootfs.ext4.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/rootfs.ext4.gz",
         "size": 58217394,
-        "download_count": 126,
+        "download_count": 127,
         "content_type": "application/gzip",
         "created_at": "2026-12-29T02:21:00Z",
         "updated_at": "2026-12-29T02:21:52Z",
@@ -526,7 +570,7 @@
         "name": "Y2Linux-1.0.0-beta.9.3.81-first-install.zip",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/Y2Linux-1.0.0-beta.9.3.81-first-install.zip",
         "size": 74450815,
-        "download_count": 145,
+        "download_count": 149,
         "content_type": "application/zip",
         "created_at": "2026-12-29T02:19:18Z",
         "updated_at": "2026-12-29T02:20:57Z",
@@ -578,7 +622,7 @@
       }
     ],
     "mirror_downloads": 17,
-    "downloads": 162,
+    "downloads": 166,
     "download_breakdown": {
       "tag": "baseline-344",
       "mirrors": "y1-community/y2linux-mirror",
@@ -586,7 +630,7 @@
         {
           "name": "Y2Linux-1.0.0-beta.9.3.81-first-install.zip",
           "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/Y2Linux-1.0.0-beta.9.3.81-first-install.zip",
-          "downloads": 147,
+          "downloads": 151,
           "mirror_downloads": 2
         }
       ],
@@ -881,7 +925,7 @@
         "name": "bootimg.img.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/bootimg.img.gz",
         "size": 7611802,
-        "download_count": 56,
+        "download_count": 58,
         "content_type": "application/gzip",
         "created_at": "2026-12-28T22:12:58Z",
         "updated_at": "2026-12-28T22:13:06Z",
@@ -903,7 +947,7 @@
         "name": "manifest.json",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/manifest.json",
         "size": 4269,
-        "download_count": 160,
+        "download_count": 162,
         "content_type": "application/json",
         "created_at": "2026-12-28T22:13:44Z",
         "updated_at": "2026-12-28T22:13:44Z",
@@ -914,7 +958,7 @@
         "name": "manifest.sig",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/manifest.sig",
         "size": 64,
-        "download_count": 156,
+        "download_count": 158,
         "content_type": "application/pgp-signature",
         "created_at": "2026-12-28T22:13:46Z",
         "updated_at": "2026-12-28T22:13:46Z",
@@ -925,7 +969,7 @@
         "name": "recovery.img.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/recovery.img.gz",
         "size": 7611828,
-        "download_count": 54,
+        "download_count": 56,
         "content_type": "application/gzip",
         "created_at": "2026-12-28T22:13:47Z",
         "updated_at": "2026-12-28T22:13:55Z",
@@ -958,7 +1002,7 @@
         "name": "rootfs.ext4.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/rootfs.ext4.gz",
         "size": 58122476,
-        "download_count": 53,
+        "download_count": 55,
         "content_type": "application/gzip",
         "created_at": "2026-12-28T22:13:59Z",
         "updated_at": "2026-12-28T22:14:58Z",
@@ -1434,7 +1478,7 @@
         "name": "Y2Linux-1.0.0-beta.9.3.77-first-install.zip",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-333/Y2Linux-1.0.0-beta.9.3.77-first-install.zip",
         "size": 74004416,
-        "download_count": 25,
+        "download_count": 26,
         "content_type": "application/zip",
         "created_at": "2026-12-28T20:12:34Z",
         "updated_at": "2026-12-28T20:14:12Z",
@@ -1486,7 +1530,7 @@
       }
     ],
     "mirror_downloads": 7,
-    "downloads": 32,
+    "downloads": 33,
     "download_breakdown": {
       "tag": "baseline-333",
       "mirrors": "y1-community/y2linux-mirror",
@@ -1494,7 +1538,7 @@
         {
           "name": "Y2Linux-1.0.0-beta.9.3.77-first-install.zip",
           "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-333/Y2Linux-1.0.0-beta.9.3.77-first-install.zip",
-          "downloads": 26,
+          "downloads": 27,
           "mirror_downloads": 1
         }
       ],
