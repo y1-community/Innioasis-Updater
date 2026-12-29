@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reborn: the app drawer on its own, Skins up front, Settings with room - Innioasis Updater</title>
+  <meta name="description" content="Reborn: the app drawer on its own, Skins up front, Settings with room <!-- knowledge-base-scope: planning -- Planning scope. Owner request, 2026-12-29, approved the same">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2reborn-docs-ui-reborn-apps-skins-settings-plan.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Reborn: the app drawer on its own, Skins up front, Settings with room - Innioasis Updater">
+  <meta property="og:description" content="Reborn: the app drawer on its own, Skins up front, Settings with room <!-- knowledge-base-scope: planning -- Planning scope. Owner request, 2026-12-29, approved the same">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2reborn-docs-ui-reborn-apps-skins-settings-plan.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Reborn: the app drawer on its own, Skins up front, Settings with room - Innioasis Updater">
+  <meta name="twitter:description" content="Reborn: the app drawer on its own, Skins up front, Settings with room <!-- knowledge-base-scope: planning -- Planning scope. Owner request, 2026-12-29, approved the same">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2reborn-docs-ui-reborn-apps-skins-settings-plan.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2reborn-docs-ui-reborn-apps-skins-settings-plan.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../post-install/index.html">← All documentation</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Y2Reborn</p><h1>Reborn: the app drawer on its own, Skins up front, Settings with room</h1><p class="lumen-lead">Documentation published by SchulzCode/Y2Reborn.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../post-install/index.html">All documentation →</a><a class="lumen-button" href="../post-install/index.html">All documentation</a></div></header><article class="lumen-doc-body"><h1 id="reborn-the-app-drawer-on-its-own-skins-up-front-settings-with-room">Reborn: the app drawer on its own, Skins up front, Settings with room</h1>
+<!-- knowledge-base-scope: planning -->
+> **Planning scope.** Owner request, 2026-12-29, approved the same day with every recommendation; section "As built" at the
+> end says where the result differs. Read at Reborn `abeb5a44` (Beta 9.3.82), with today's screens drawn by `reborn-preview`. The pictures here
+> are mockups at the player's 480 × 360, not renders of real code.
+<p><img src="https://raw.githubusercontent.com/SchulzCode/Y2Reborn/main/docs/ui/previews/apps-skins-settings/overview.png" alt="All six mockups" loading="lazy" decoding="async"></p>
+<h2 id="1-the-short-version">1. The short version</h2>
+<ul><li><strong>App drawer:</strong> the wheel goes along the top row, then the bottom row, then to the next page. Installing, updating,<p>moving and removing apps all happen in the drawer. Apps leaves Home and Settings › Library › Home Menu.</p></li><li><strong>Skins</strong> becomes a place of its own in Settings, opening as a gallery of pictures instead of a list of names.</li><li><strong>Settings:</strong> taller rows on the left, and on the right what the place in focus holds and how it is set now. The<p>places are cut again so that every page fits without scrolling, and Browsing, a whole level, goes away.</p></li><li>No setting is removed. Seven move; section 4 lists each one.</li></ul>
+<h2 id="2-the-app-drawer">2. The app drawer</h2>
+<h3 id="today">Today</h3>
+<ul><li>Tiles are numbered down, then across (<code>app_drawer::place</code>), so each wheel step jumps between the rows.</li><li>Apps are managed in three places: the drawer, the All Apps list and the Apps row on Home. The list and the app<p>pages look like Settings pages.</p></li><li>Start screens (apps that replace Reborn) and apps lying on the SD card are not in the drawer, only in All Apps.</li></ul>
+<h3 id="proposal">Proposal</h3>
+<p><strong>Order.</strong> Pages of eight, four across and two down. The wheel goes 1 to 4 along the top, 5 to 8 along the bottom, then the next page slides in. Dots show the pages once there is more than one. (Running along the <em>whole</em> top row first would fly back to the start with more than eight tiles; pages avoid that.)</p>
+<p><strong>Tiles.</strong> Reborn first, then the apps, then Get Apps and Manage.</p>
+<table><thead><tr><th>Tile</th><th>Shows</th><th>Select</th><th>Hold Select</th></tr></thead><tbody><tr><td>An app</td><td>icon, name, a mark when an update is there</td><td>opens it</td><td>its menu: Open, Update, Move, About This App, Remove</td></tr><tr><td>An app on a storage, not installed</td><td>dimmed, &quot;On SD Card&quot;</td><td>its page with what it may use, and Install</td><td>the same page</td></tr><tr><td>Get Apps</td><td>number of updates</td><td>the store</td><td>nothing</td></tr><tr><td>Manage</td><td></td><td>the page below</td><td>nothing</td></tr></tbody></table>
+<p><strong>Manage</strong> replaces All Apps and holds only what belongs to no single app: <strong>Update All</strong>, <strong>Start Screen ›</strong> (Reborn or an app that replaces it) and <strong>Couldn&#x27;t Be Used ›</strong> (rejected folders and why, only while there are any).</p>
+<p><strong>Its own look.</strong> The store, an app&#x27;s page and Manage get the drawer&#x27;s design (icon, name, big buttons) and no longer use the settings list or a skin&#x27;s list layout. They keep the skin&#x27;s colours, so the change from Home is not a jolt.</p>
+<p><strong>The way in.</strong> Holding Back on Home, as today. With the row on Home gone it is the only way in, so three things come with it:</p>
+<ol><li>A message, once, on Home: &quot;Your apps: hold Back.&quot; Only on a platform that has apps.</li><li><strong>App Drawer</strong> as a command in Buttons, so it can go on any button.</li><li>Holding Back can be given another command today. If a layout leaves no way to the drawer, saving it says so.</li></ol>
+<h2 id="3-skins">3. Skins</h2>
+<ul><li><strong>Settings › Skins</strong>, fourth, right after Sound. In focus, the panel shows a picture of the skin in use.</li><li>The page is a gallery: one large picture, its neighbours at the sides, the wheel turns, Select uses it.</li><li>Order: <strong>Get Skins</strong>, the skin in use, then the others A to Z. It opens on the skin in use, so the store is one step<p>back and the other skins are one step on.</p></li><li>Hold Select stays: the skin&#x27;s page, its pictures, Remove.</li><li>Pictures: a skin from the store keeps its first picture when it is downloaded. Shipped skins need a small picture in<p>the image; <strong>its size has to be measured first</strong>. A skin copied by hand shows its colours, as now.</p></li><li>A skin that can&#x27;t be used stays in the gallery with its reason.</li></ul>
+<h2 id="4-settings">4. Settings</h2>
+<h3 id="why-it-feels-cramped">Why it feels cramped</h3>
+<ol><li>The first page squeezes eight places into 36 px rows with values in 11 px type. A ninth place would make it worse.</li><li>The map allows six rows on a page, but five fit above the explaining line. Library, Browsing and Buttons &amp; Wheel<p>therefore scroll and hide their last row (Last.fm, FM Radio, Lists Wrap Around).</p></li><li>A place shows one value. Everything else can only be found by going in.</li><li>Library mixes three questions: what Home shows, how lists look, and where the files are. Home Menu, which people ask<p>for often, is hidden in it, and the list settings are one level deeper in Browsing.</p></li><li>Battery is a place with a single setting.</li></ol>
+<h3 id="the-new-first-page">The new first page</h3>
+<p>Rows of 44 px on the left, seven in view, the last two by scrolling. On the right the place in focus, with its rows and values. It is for reading only: Select goes in, as always. Home already has this shape, so it is nothing new to learn.</p>
+<p>Skins draw Settings with their own list, as now: they get the new places and values, without the panel.</p>
+<h3 id="the-new-tree">The new tree</h3>
+<p>At most <strong>five</strong> rows on a page.</p>
+<pre><code>Settings
+├ Bluetooth          the switch, devices, Search for Devices · Sound Quality › · Name
+├ Wi-Fi              as now
+├ Sound              Equalizer › · Normalize Volume · Balance › · Playback › · Output ›          (as now)
+├ Skins              the gallery, Get Skins                                                      (new place)
+├ Home &amp; Lists       Home Menu › · Cover Flow · Sorting › · Play and Shuffle All · Artists List
+│  └ Sorting         the four of today · Audiobook Series
+├ Music &amp; Storage    Scan for Music · Storage › · Wi-Fi Share › · Last.fm ›
+├ Display &amp; Battery  Brightness · Screen Off After › · Battery Saver ›     (the charge in the panel and on top)
+├ Buttons &amp; Wheel    Buttons › · Hold Time › · Scrolling › · Wheel Click · Haptics ›
+│  └ Scrolling       Letters › (today&#x27;s Fast Scrolling) · Lists Wrap Around › · Smooth Scrolling
+└ System             Software Update › · Date &amp; Time › · Error Reports › · Reset &amp; Maintenance › · About ›</code></pre>
+<table><thead><tr><th>Setting</th><th>From</th><th>To</th><th>Why</th></tr></thead><tbody><tr><td>Skin</td><td>Display &amp; Skin</td><td>its own place</td><td>your request; it is what people change for fun</td></tr><tr><td>Battery Saver</td><td>Battery</td><td>Display &amp; Battery</td><td>it dims the screen and turns it off sooner</td></tr><tr><td>Smooth Scrolling</td><td>Display &amp; Skin</td><td>Buttons &amp; Wheel › Scrolling</td><td>all three scrolling settings together</td></tr><tr><td>Lists Wrap Around</td><td>Buttons &amp; Wheel</td><td>Buttons &amp; Wheel › Scrolling</td><td>the same</td></tr><tr><td>Audiobook Series</td><td>Library › Browsing</td><td>Home &amp; Lists › Sorting</td><td>how books are grouped</td></tr><tr><td>Name</td><td>System</td><td>Bluetooth</td><td>it is the name other devices see over Bluetooth</td></tr><tr><td>FM Radio</td><td>Library › Browsing</td><td>the Radio page</td><td>hold Select on FM Radio to hide it; Internet Radio ends with Show FM Radio</td></tr></tbody></table>
+<p>Cover Flow, Sorting, Play and Shuffle All, Artists List and Home Menu keep their names and move up with their page.</p>
+<h3 id="what-stays">What stays</h3>
+<p>Hold Select for the longer explanation and Restore Default, the line under each page, the path in the title, the Quick Menu, every default and every value people have set.</p>
+<h2 id="5-how-it-would-be-built">5. How it would be built</h2>
+<p>Each step can be released alone, in this order.</p>
+<table><thead><tr><th>Step</th><th>What</th><th>Mainly touches</th></tr></thead><tbody><tr><td>1</td><td>Drawer: order and pages</td><td><code>app_drawer.rs</code> and its tests</td></tr><tr><td>2</td><td>Drawer: the hold menu, Move, Manage, the look of its pages, the store</td><td><code>app_drawer.rs</code>, <code>apps_page.rs</code>, <code>reorder.rs</code>, one new saved setting for the order</td></tr><tr><td>3</td><td>The way in, then Apps off Home and Home Menu</td><td><code>home.rs</code>, <code>pages.rs</code>, <code>buttons.rs</code>, <code>actions.rs</code></td></tr><tr><td>4</td><td>The new tree</td><td><code>pages.rs</code>, <code>customize.rs</code>, <code>settings_help.rs</code>, the settings map</td></tr><tr><td>5</td><td>The first page with its panel</td><td><code>views_settings.rs</code></td></tr><tr><td>6</td><td>The Skins gallery</td><td><code>views_store.rs</code>, <code>skin_store.rs</code></td></tr></tbody></table>
+<ul><li><strong>Restore Previous System:</strong> no new <code>Screen</code> value; pages stay sub-pages with a filter. The app order and the new<p>button command must be checked against the version before: it has to start and keep the other settings.</p></li><li><strong>Rules to change first:</strong> Y2Linux <code>FEATURE-BASELINE.md</code> freezes the eight Settings places and Home&#x27;s places until<p>1.0, and the settings map says six rows. Both need your yes, which this plan asks for.</p></li><li><strong>Skins:</strong> all shipped and store skins are drawn with the new pages before a release, as lists get other rows.</li><li><strong>Texts:</strong> guides, the website and the app guide name the old places (Settings → Display &amp; Skin → Skin, Home → Apps).</li><li><strong>On a player:</strong> the wheel in the drawer, holding Back, the speed of the panel and the gallery with a large library.<p>Settings was slow once because it counted songs on every frame (Y2Reborn #85).</p></li></ul>
+<h2 id="6-questions-for-the-owner">6. Questions for the owner</h2>
+<ol><li><strong>Pages in the drawer</strong> (top row, bottom row, next page)? <em>Recommended: yes.</em></li><li><strong>Nine places, with the last two by scrolling?</strong> Otherwise two have to be merged, or the rows stay small.<p><em>Recommended: nine with larger rows.</em></p></li><li><strong>Battery together with Display?</strong> <em>Recommended: yes, the charge is always at the top of the screen anyway.</em></li><li><strong>The drawer&#x27;s colours:</strong> those of the skin, or always Reborn&#x27;s own? <em>Recommended: the skin&#x27;s.</em></li></ol>
+<h2 id="as-built-2026-12-29">As built (2026-12-29)</h2>
+<p>Approved by the owner on 2026-12-29 with all four recommendations. Differences from the plan above:</p>
+<ul><li>The hold menu of an app is a panel of its own with the app&#x27;s icon, not the sheet of a song.</li><li><strong>Update All</strong> leaves out an update that asks for more permissions than were granted; it has a row of its own.</li><li>The player&#x27;s Bluetooth name is <strong>This Player&#x27;s Name</strong> on Bluetooth.</li><li>Pictures of the shipped skins come with Reborn (<code>skin-pictures/</code>, 280 kB), so Skins works without Wi-Fi. A skin<p>copied by hand has no picture and shows its two colours.</p></li><li>The way back for a hidden FM Radio is Radio&#x27;s last row.</li></ul></article><p class="lumen-doc-footer-note">These are Y2Reborn's own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?software=schulzcode-y2reborn">SchulzCode's <em>Y2Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=SchulzCode%2FY2Reborn&amp;software=schulzcode-y2reborn" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

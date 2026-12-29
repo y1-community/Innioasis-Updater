@@ -26,17 +26,17 @@
   <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>The skin store - Innioasis Updater</title>
-  <meta name="description" content="The skin store Apps have a store of their own APP-STORE.md. People find skins under Settings → Display & Skin → Skin → Get Skins on the player and in the gallery https://">
+  <meta name="description" content="The skin store Apps have a store of their own APP-STORE.md. People find skins under Settings → Skins → Get Skins on the player and in the gallery https://schulzcode.githu">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2reborn-docs-skin-store.html">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Innioasis Updater">
   <meta property="og:title" content="The skin store - Innioasis Updater">
-  <meta property="og:description" content="The skin store Apps have a store of their own APP-STORE.md. People find skins under Settings → Display & Skin → Skin → Get Skins on the player and in the gallery https://">
+  <meta property="og:description" content="The skin store Apps have a store of their own APP-STORE.md. People find skins under Settings → Skins → Get Skins on the player and in the gallery https://schulzcode.githu">
   <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2reborn-docs-skin-store.html">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="The skin store - Innioasis Updater">
-  <meta name="twitter:description" content="The skin store Apps have a store of their own APP-STORE.md. People find skins under Settings → Display & Skin → Skin → Get Skins on the player and in the gallery https://">
+  <meta name="twitter:description" content="The skin store Apps have a store of their own APP-STORE.md. People find skins under Settings → Skins → Get Skins on the player and in the gallery https://schulzcode.githu">
   <link rel="icon" href="../y1_illustration.png">
   <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
   <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
@@ -52,7 +52,7 @@
 <div id="nav-root"></div>
 <main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../post-install/index.html">← All documentation</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Y2Reborn</p><h1>The skin store</h1><p class="lumen-lead">Documentation published by SchulzCode/Y2Reborn.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../post-install/index.html">All documentation →</a><a class="lumen-button" href="../post-install/index.html">All documentation</a></div></header><article class="lumen-doc-body"><h1 id="the-skin-store">The skin store</h1>
 <p>Apps have <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSchulzCode%2FY2Reborn%2Fblob%2Fmain%2Fdocs%2FAPP-STORE.md">a store of their own</a>.</p>
-<p>People find skins under <strong>Settings → Display &amp; Skin → Skin → Get Skins</strong> on the player and in the <a href="https://schulzcode.github.io/Y2Reborn/skins/" target="_blank" rel="noopener noreferrer">gallery</a> on the website, and share their own with <a href="https://schulzcode.github.io/Y2Reborn/skins/submit.html" target="_blank" rel="noopener noreferrer">Submit a skin</a>. Everything lies in this repository and on its GitHub Pages: there is no server, no account but GitHub&#x27;s, and no secret on GitHub.</p>
+<p>People find skins under <strong>Settings → Skins → Get Skins</strong> on the player and in the <a href="https://schulzcode.github.io/Y2Reborn/skins/" target="_blank" rel="noopener noreferrer">gallery</a> on the website, and share their own with <a href="https://schulzcode.github.io/Y2Reborn/skins/submit.html" target="_blank" rel="noopener noreferrer">Submit a skin</a>. Everything lies in this repository and on its GitHub Pages: there is no server, no account but GitHub&#x27;s, and no secret on GitHub.</p>
 <h2 id="from-a-maker-to-a-player">From a maker to a player</h2>
 <ol><li><strong>The website</strong> checks the folder or zip in the browser, packs it and opens GitHub&#x27;s<p><a href="https://github.com/SchulzCode/Y2Reborn/blob/main/.github/ISSUE_TEMPLATE/10-skin.yml" target="_blank" rel="noopener noreferrer">form</a> filled in. The maker drags the zip in. Nothing leaves their computer before that.</p></li><li><strong><a href="https://github.com/SchulzCode/Y2Reborn/blob/main/.github/workflows/skin.yml" target="_blank" rel="noopener noreferrer"><code>skin.yml</code></a></strong> checks the zip and opens a pull request with the skin in<p><code>community-skins/&lt;id&gt;/</code>, or answers in the issue what to fix. A new zip in a comment by the same person is a new version of the same pull request.</p></li><li><strong>The maintainer</strong> looks at the screenshots and the origin of the pictures and fonts. Merging accepts the<p>skin; closing declines it. Merging alone puts nothing in the store.</p></li><li><strong><code>python3 tools/skins/skins.py publish</code></strong>, on the maintainer&#x27;s computer, cleans, packs, pictures and signs every<p>new or changed skin into <code>site/skins/store/</code>. With the push of <code>main</code> it is in the gallery and on the players.</p></li></ol>
 <h2 id="what-protects-the-player">What protects the player</h2>

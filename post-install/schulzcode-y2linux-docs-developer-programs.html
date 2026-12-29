@@ -59,7 +59,7 @@
 <p><strong>Want to make an app? <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fdeveloper%2FAPP-GUIDE.md">Make an app</a> is the guide.</strong> This page is the contract underneath, for other languages, for homes, and for the curious. The owner&#x27;s side: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2FAPPS.md">Apps</a>.</p>
 <p>Interface 1 is in Beta 9.3.76 and later. Interface 2 (permissions, isolation) is in Beta 9.3.80 and later.</p>
 <h2 id="install-it">Install it</h2>
-<ol><li>Make a folder with the program and its <code>manifest.json</code>, and copy it into <strong>Apps</strong> on Internal Storage or the SD<p>card: <code>Apps/hello/hello</code>, <code>Apps/hello/manifest.json</code>.</p></li><li>On the player: <strong>Home &gt; Apps</strong>, choose it, <strong>Install</strong> (in the launcher: <strong>Install Hello</strong>).</li></ol>
+<ol><li>Make a folder with the program and its <code>manifest.json</code>, and copy it into <strong>Apps</strong> on Internal Storage or the SD<p>card: <code>Apps/hello/hello</code>, <code>Apps/hello/manifest.json</code>.</p></li><li>On the player: hold <strong>Back</strong> on Home, choose it, <strong>Install</strong> (in the launcher: <strong>Install Hello</strong>).</li></ol>
 <p>The player copies the folder to its own storage (at most 128 MB and 2 000 files). A new version installs over the old one and keeps what the program saved; Remove deletes both. From a shell:</p>
 <pre><code class="language-sh">y2-platform app list
 y2-platform app install --from /media/sd/Apps/hello
