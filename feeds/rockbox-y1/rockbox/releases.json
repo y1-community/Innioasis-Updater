@@ -28,7 +28,7 @@
         "name": "update.zip",
         "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7/update.zip",
         "size": 33575121,
-        "download_count": 106,
+        "download_count": 107,
         "content_type": "application/zip",
         "created_at": "2026-12-15T02:58:28Z",
         "updated_at": "2026-12-15T02:58:30Z",
@@ -36,7 +36,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 106,
+    "downloads": 107,
     "download_breakdown": {
       "tag": "nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7",
       "mirrors": "",
@@ -44,7 +44,7 @@
         {
           "name": "update.zip",
           "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7/update.zip",
-          "downloads": 106
+          "downloads": 107
         }
       ],
       "portable": []
@@ -68,7 +68,7 @@
         "name": "rockbox.apk",
         "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6.1/rockbox.apk",
         "size": 16533880,
-        "download_count": 52,
+        "download_count": 53,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-11-12T13:10:02Z",
         "updated_at": "2026-11-12T13:10:04Z",
@@ -136,7 +136,7 @@
         "name": "rockbox.apk",
         "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6/rockbox.apk",
         "size": 16537976,
-        "download_count": 34,
+        "download_count": 35,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-10-29T00:50:28Z",
         "updated_at": "2026-10-29T00:50:29Z",
@@ -170,7 +170,7 @@
         "name": "rockbox.apk",
         "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-11d9072b8ae950dfe76b8d867f67ff1a048a8c24/rockbox.apk",
         "size": 16476536,
-        "download_count": 19,
+        "download_count": 20,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-10-23T17:25:57Z",
         "updated_at": "2026-10-23T17:25:58Z",
@@ -204,7 +204,7 @@
         "name": "rockbox.apk",
         "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-9733397325a7c3239cac067d86ca7682b11136b2/rockbox.apk",
         "size": 16476536,
-        "download_count": 21,
+        "download_count": 22,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-10-18T17:47:36Z",
         "updated_at": "2026-10-18T17:47:37Z",
@@ -238,7 +238,7 @@
         "name": "rockbox.apk",
         "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-e879e4813d025c07d66dd89e17065fdedd3ba5c5/rockbox.apk",
         "size": 16451893,
-        "download_count": 22,
+        "download_count": 23,
         "content_type": "application/vnd.android.package-archive",
         "created_at": "2026-10-05T20:31:59Z",
         "updated_at": "2026-10-05T20:32:00Z",
@@ -517,8 +517,8 @@
         "url": "https://api.github.com/repos/rockbox-y1/rockbox/releases/assets/421443278"
       }
     ],
-    "mirror_downloads": 160,
-    "downloads": 160,
+    "mirror_downloads": 163,
+    "downloads": 163,
     "download_breakdown": {
       "tag": "stable-v0.5",
       "mirrors": "y1-community/rockbox-mirror",

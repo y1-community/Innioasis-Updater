@@ -4,39 +4,39 @@
   <title>Innioasis and Timmkoo firmware releases</title>
   <link rel="alternate" type="text/html" href="https://innioasis.app/firmware-list.html"/>
   <link rel="self" type="application/atom+xml" href="https://innioasis.app/feeds/firmware-feed.xml"/>
-  <updated>2026-12-29T14:52:37Z</updated>
+  <updated>2026-12-29T16:03:56Z</updated>
   <inni:schema_version>2</inni:schema_version>
   <inni:manifest_url>https://innioasis.app/slidia_manifest.xml</inni:manifest_url>
   <inni:firmware_list_url>https://innioasis.app/firmware-list.html</inni:firmware_list_url>
   <inni:packages>
-    <inni:package name="Original Software" brand="Innioasis" repo="y1-community/y1-stock-rom" portable_zips="y1-community/y1-stock-rom-mirror" device="Y1" url="https://github.com/y1-community/y1-stock-rom" type="img" handler="Custom Firmware" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg"/>
-    <inni:package name="Rockbox (240p - recommended)" rockbox_no_themes="true" brand="Innioasis" repo="nugget-audio/nugget-y1" is_240p_themes="true" portable_zips="y1-community/nugget-y1-mirror" device="Y1" url="https://github.com/nugget-audio/nugget-y1" type="img" handler="Custom Firmware" post_install="https://nugget-audio.github.io/y1/inupdater/ftu/index.html" icon="https://nugget-audio.github.io/y1/inupdater/icn.png" description="Nugget for Y1 makes your Innioasis Y1 last longer, be faster and easier to use with Rockbox. Based on Linux, running Rockbox, it&#x27;s stable and open."/>
-    <inni:package name="Nugget" brand="Innioasis" repo="nugget-audio/nugget-y1" is_240p_themes="true" portable_zips="y1-community/nugget-y1-mirror" device="Y1" url="https://github.com/nugget-audio/nugget-y1" type="img" handler="Custom Firmware" post_install="https://nugget-audio.github.io/y1/inupdater/ftu/index.html" icon="https://nugget-audio.github.io/y1/inupdater/icn.png" description="Nugget for Y1 makes your Innioasis Y1 last longer, be faster and easier to use with Rockbox. Based on Linux, running Rockbox, it&#x27;s stable and open."/>
-    <inni:package name="Rockbox (360p)" brand="Innioasis" repo="rockbox-y1/rockbox" is_rockbox_android_port="true" portable_zips="y1-community/rockbox-mirror" device="Y1" url="https://github.com/rockbox-y1/rockbox" type="img" icon="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" handler="Custom Firmware"/>
-    <inni:package name="Original Software" brand="Innioasis" repo="y1-community/y1-stock-rom" portable_zips="y1-community/y1-stock-rom-mirror" device="Y2" url="https://github.com/y1-community/y1-stock-rom" type="img" handler="Custom Firmware" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg"/>
-    <inni:package name="Original Software" brand="Innioasis" repo="y1-community/g1-stock-rom" device="G1" url="https://github.com/y1-community/g1-stock-rom" type="img" handler="Custom Firmware" package_name="rom_g1.zip" portable_zips="y1-community/g1-stock-rom-mirror" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg"/>
-    <inni:package name="Original Software" brand="Innioasis" repo="y1-community/g3-stock-rom" device="G3" url="https://github.com/y1-community/g3-stock-rom" type="img" handler="Custom Firmware" package_name="rom_g3.zip" portable_zips="y1-community/g3-stock-rom-mirror" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg"/>
-    <inni:package name="Original Software" brand="Innioasis" repo="y1-community/g5-stock-rom" device="G5" url="https://github.com/y1-community/g5-stock-rom" type="img" handler="Custom Firmware" package_name="rom_g5.zip" portable_zips="y1-community/g5-stock-rom-mirror" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg"/>
-    <inni:package name="Original Software" brand="Timmkoo" repo="y1-community/q3-stock-rom" device="Q3" url="https://github.com/y1-community/q3-stock-rom" type="img" handler="Custom Firmware" package_name="rom_q3.zip" portable_zips="y1-community/q3-stock-rom-mirror" icon="https://innioasis.app/assets/timmkoo_icon.jpeg"/>
-    <inni:package name="Lithium (Android 7)" brand="Timmkoo" repo="NoahDomingues/Lithium" portable_zips="y1-community/lithium-mirror" device="Q3" url="https://github.com/NoahDomingues/Lithium" type="img" handler="Custom Firmware" install_first="y1-community/q3-stock-rom" package_name="Lithium*.zip" icon="https://innioasis.app/assets/lithium_icon.jpg"/>
-    <inni:package name="Original Software" brand="Timmkoo" repo="y1-community/q5-stock-rom" device="Q5" url="https://github.com/y1-community/q5-stock-rom" type="img" handler="Custom Firmware" package_name="rom_q5.zip" portable_zips="y1-community/q5-stock-rom-mirror" icon="https://innioasis.app/assets/timmkoo_icon.jpeg"/>
-    <inni:package name="Lithium (Android 7)" brand="Timmkoo" repo="NoahDomingues/Lithium" portable_zips="y1-community/lithium-mirror" device="Q5" url="https://github.com/NoahDomingues/Lithium" type="img" handler="Custom Firmware" install_first="y1-community/q5-stock-rom" package_name="Lithium*.zip" icon="https://innioasis.app/assets/lithium_icon.jpg"/>
-    <inni:package name="Rockbox (360p by SpyceMagic)" brand="Innioasis" do_not_keep_data="true" repo="spycemagic/y2-rockbox" portable_zips="y1-community/spycemagic-y2-rockbox-mirror" device="Y2" url="https://github.com/spycemagic/y2-rockbox" rockbox_no_themes="true" icon="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" type="img" handler="Custom Firmware" install_first="y1-community/y1-stock-rom" install_first_when="classyplayer/classy,FabianZettl/Inniclassic,theproject/solar,y1-community/y2-ata-rom,ismileblue/y1_launcher" install_first_once="true"/>
-    <inni:package name="Reborn" brand="Innioasis" repo="schulzcode/y2linux" portable_zips="y1-community/y2linux-mirror" device="Y2" url="https://github.com/schulzcode/y2linux" type="img" post_install="https://innioasis.app/y2reborn_wifibt.html" handler="Custom Firmware" icon="https://innioasis.app/assets/reborn_icon.jpg" install_first="y1-community/y1-stock-rom" install_first_when="classyplayer/classy,FabianZettl/Inniclassic,theproject/solar,y1-community/y2-ata-rom,ismileblue/y1_launcher" install_first_once="true"/>
-    <inni:package name="Rondo" brand="Innioasis" repo="jarvissax/rondo" portable_zips="y1-community/rondo-mirror" device="Y1" url="https://github.com/jarvissax/rondo" post_install="https://github.com/jarvissax/rondo/blob/main/docs/install.md#first-start" icon="https://innioasis.app/assets/rondo_icon.jpg" type="img" handler="Custom Firmware"/>
-    <inni:package name="Koensayr" brand="Innioasis" repo="ryan-specter/koensayr-auto" portable_zips="y1-community/koensayr-auto-mirror" derivative="y1-community/y1-stock-rom" device="Y1" url="https://github.com/ryan-specter/koensayr-auto" type="img" handler="Custom Firmware" icon="https://avatars.githubusercontent.com/u/10089013"/>
-    <inni:package name="JJ Launcher" brand="Innioasis" repo="ismileblue/y1_launcher" portable_zips="y1-community/y1_launcher-mirror" device="Y1" url="https://github.com/ismileblue/y1_launcher" type="img" handler="Custom Firmware"/>
-    <inni:package name="Solar" brand="Innioasis" repo="thesolarproject/solar" portable_zips="y1-community/solar-mirror" device="Y1" url="https://github.com/thesolarproject/solar" type="img" handler="Custom Firmware" icon="https://raw.githubusercontent.com/thesolarproject/solar/main/app/src/main/assets/logo/square_full_logo_colour.png"/>
-    <inni:package name="Solar" brand="Innioasis" repo="thesolarproject/solar" portable_zips="y1-community/solar-mirror" device="Y2" url="https://github.com/thesolarproject/solar" type="img" handler="Custom Firmware" icon="https://raw.githubusercontent.com/thesolarproject/solar/main/app/src/main/assets/logo/square_full_logo_colour.png"/>
-    <inni:package name="inniclassic" brand="Innioasis" repo="FabianZettl/inniclassic" portable_zips="y1-community/inniclassic-mirror" device="Y1" url="https://github.com/FabianZettl/inniclassic" type="img" handler="Custom Firmware"/>
-    <inni:package name="Classy" brand="Innioasis" repo="ClassyPlayer/Classy" PMT_format_needed="true" portable_zips="y1-community/classy-mirror" device="Y2" url="https://github.com/ClassyPlayer/Classy" type="img" icon="https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png" handler="Custom Firmware"/>
-    <inni:package name="Classy" brand="Innioasis" repo="ClassyPlayer/Classy" PMT_format_needed="true" portable_zips="y1-community/classy-mirror" device="Y1" url="https://github.com/ClassyPlayer/Classy" type="img" icon="https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png" handler="Custom Firmware" package_name_y1="rom_y1_type_a.zip" package_name_y1_type_b="rom_y1_type_b.zip"/>
-    <inni:package name="Y2Player" brand="Innioasis" repo="schulzcode/Y2Player" portable_zips="y1-community/y2player-mirror" device="Y2" url="https://github.com/schulzcode/Y2Player" type="img" handler="Custom Firmware" install_first="y1-community/y1-stock-rom" install_first_when="ClassyPlayer/Classy,FabianZettl/inniclassic,ismileblue/y1_launcher,jarvissax/rondo,y1-community/y2-ata-rom"/>
-    <inni:package name="Better-Y" brand="Innioasis" repo="Leska1337/better-Y" portable_zips="y1-community/better-y-mirror" derivative="y1-community/y1-stock-rom" device="Y1" url="https://github.com/Leska1337/better-Y" type="img" icon="https://github.com/Leska1337/better-Y/raw/main/screenshots/1.2.0/better-y-updater.png" handler="Custom Firmware"/>
-    <inni:package name="Android 4.2 (Dev)" brand="Innioasis" repo="y1-community/y1-ata-rom" portable_zips="y1-community/y1-ata-rom-mirror" device="Y1" url="https://github.com/y1-community/y1-ata-rom" type="img" handler="Custom Firmware"/>
-    <inni:package name="Android 4.4 (Dev)" brand="Innioasis" repo="y1-community/y2-ata-rom" portable_zips="y1-community/y2-ata-rom-mirror" device="Y2" url="https://github.com/y1-community/y2-ata-rom" type="img" handler="Custom Firmware"/>
-    <inni:package name="Linux for Y1 (Dev)" brand="Innioasis" repo="y1-community/y1-linux-rom" portable_zips="y1-community/y1-linux-rom-mirror" device="Y1" url="https://github.com/y1-community/y1-linux-rom" type="img" handler="Custom Firmware"/>
-    <inni:package name="Sonora Pocket" brand="Innioasis" repo="Bretteroo/SonoraPocket" portable_zips="y1-community/sonorapocket-mirror" device="Y2" url="https://sonoracontroller.com/pocket/" type="img" handler="Custom Firmware" package_name="sonora-pocket-y2-[0-9]*.zip" icon="https://sonoracontroller.com/pocket/img/pocket-icon.png" post_install="https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md#3-enable-wi-fi" install_first="y1-community/y1-stock-rom" install_first_when="classyplayer/classy,FabianZettl/Inniclassic,thesolarproject/solar,y1-community/y2-ata-rom,ismileblue/y1_launcher" install_first_once="true" description="A controller for Sonos devices. It runs on the player itself through your home&#x27;s Wi-Fi."/>
+    <inni:package name="Original Software" brand="Innioasis" repo="y1-community/y1-stock-rom" portable_zips="y1-community/y1-stock-rom-mirror" device="Y1" url="https://github.com/y1-community/y1-stock-rom" type="img" handler="Custom Firmware" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" project_site="https://www.innioasis.com" www_url="https://www.innioasis.com" chat_url="https://discord.gg/zHrT2zrcek" author="Innioasis" author_url="https://www.innioasis.com"/>
+    <inni:package name="Rockbox (240p - recommended)" rockbox_no_themes="true" brand="Innioasis" repo="nugget-audio/nugget-y1" is_240p_themes="true" portable_zips="y1-community/nugget-y1-mirror" device="Y1" url="https://github.com/nugget-audio/nugget-y1" type="img" handler="Custom Firmware" post_install="https://nugget-audio.github.io/y1/inupdater/ftu/index.html" icon="https://nugget-audio.github.io/y1/inupdater/icn.png" description="Nugget for Y1 makes your Innioasis Y1 last longer, be faster and easier to use with Rockbox. Based on Linux, running Rockbox, it&#x27;s stable and open." project_site="https://nugget-audio.github.io/y1/" www_url="https://nugget-audio.github.io/y1/" author="nugget-audio" author_url="https://github.com/nugget-audio"/>
+    <inni:package name="Nugget" brand="Innioasis" repo="nugget-audio/nugget-y1" is_240p_themes="true" portable_zips="y1-community/nugget-y1-mirror" device="Y1" url="https://github.com/nugget-audio/nugget-y1" type="img" handler="Custom Firmware" post_install="https://nugget-audio.github.io/y1/inupdater/ftu/index.html" icon="https://nugget-audio.github.io/y1/inupdater/icn.png" description="Nugget for Y1 makes your Innioasis Y1 last longer, be faster and easier to use with Rockbox. Based on Linux, running Rockbox, it&#x27;s stable and open." project_site="https://nugget-audio.github.io/y1/" www_url="https://nugget-audio.github.io/y1/" author="nugget-audio" author_url="https://github.com/nugget-audio"/>
+    <inni:package name="Rockbox (360p)" brand="Innioasis" repo="rockbox-y1/rockbox" is_rockbox_android_port="true" portable_zips="y1-community/rockbox-mirror" device="Y1" url="https://github.com/rockbox-y1/rockbox" type="img" icon="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" handler="Custom Firmware" project_site="https://www.rockbox.org/" www_url="https://www.rockbox.org/" author="Rockbox" author_url="https://www.rockbox.org/"/>
+    <inni:package name="Original Software" brand="Innioasis" repo="y1-community/y1-stock-rom" portable_zips="y1-community/y1-stock-rom-mirror" device="Y2" url="https://github.com/y1-community/y1-stock-rom" type="img" handler="Custom Firmware" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" project_site="https://www.innioasis.com" www_url="https://www.innioasis.com" chat_url="https://discord.gg/zHrT2zrcek" author="Innioasis" author_url="https://www.innioasis.com"/>
+    <inni:package name="Original Software" brand="Innioasis" repo="y1-community/g1-stock-rom" device="G1" url="https://github.com/y1-community/g1-stock-rom" type="img" handler="Custom Firmware" package_name="rom_g1.zip" portable_zips="y1-community/g1-stock-rom-mirror" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" project_site="https://www.innioasis.com" www_url="https://www.innioasis.com" chat_url="https://discord.gg/zHrT2zrcek" author="Innioasis" author_url="https://www.innioasis.com"/>
+    <inni:package name="Original Software" brand="Innioasis" repo="y1-community/g3-stock-rom" device="G3" url="https://github.com/y1-community/g3-stock-rom" type="img" handler="Custom Firmware" package_name="rom_g3.zip" portable_zips="y1-community/g3-stock-rom-mirror" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" project_site="https://www.innioasis.com" www_url="https://www.innioasis.com" chat_url="https://discord.gg/zHrT2zrcek" author="Innioasis" author_url="https://www.innioasis.com"/>
+    <inni:package name="Original Software" brand="Innioasis" repo="y1-community/g5-stock-rom" device="G5" url="https://github.com/y1-community/g5-stock-rom" type="img" handler="Custom Firmware" package_name="rom_g5.zip" portable_zips="y1-community/g5-stock-rom-mirror" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" project_site="https://www.innioasis.com" www_url="https://www.innioasis.com" chat_url="https://discord.gg/zHrT2zrcek" author="Innioasis" author_url="https://www.innioasis.com"/>
+    <inni:package name="Original Software" brand="Timmkoo" repo="y1-community/q3-stock-rom" device="Q3" url="https://github.com/y1-community/q3-stock-rom" type="img" handler="Custom Firmware" package_name="rom_q3.zip" portable_zips="y1-community/q3-stock-rom-mirror" icon="https://innioasis.app/assets/timmkoo_icon.jpeg" project_site="https://github.com/y1-community/q3-stock-rom" chat_url="https://discord.gg/zHrT2zrcek" author="Timmkoo" author_url="https://github.com/y1-community"/>
+    <inni:package name="Lithium (Android 7)" brand="Timmkoo" repo="NoahDomingues/Lithium" portable_zips="y1-community/lithium-mirror" device="Q3" url="https://github.com/NoahDomingues/Lithium" type="img" handler="Custom Firmware" install_first="y1-community/q3-stock-rom" package_name="Lithium*.zip" icon="https://innioasis.app/assets/lithium_icon.jpg" project_site="https://lithium.timmkoo.de" www_url="https://lithium.timmkoo.de" chat_url="https://discord.gg/zHrT2zrcek" author="Noah Domingues" author_url="https://github.com/NoahDomingues"/>
+    <inni:package name="Original Software" brand="Timmkoo" repo="y1-community/q5-stock-rom" device="Q5" url="https://github.com/y1-community/q5-stock-rom" type="img" handler="Custom Firmware" package_name="rom_q5.zip" portable_zips="y1-community/q5-stock-rom-mirror" icon="https://innioasis.app/assets/timmkoo_icon.jpeg" project_site="https://github.com/y1-community/q5-stock-rom" chat_url="https://discord.gg/zHrT2zrcek" author="Timmkoo" author_url="https://github.com/y1-community"/>
+    <inni:package name="Lithium (Android 7)" brand="Timmkoo" repo="NoahDomingues/Lithium" portable_zips="y1-community/lithium-mirror" device="Q5" url="https://github.com/NoahDomingues/Lithium" type="img" handler="Custom Firmware" install_first="y1-community/q5-stock-rom" package_name="Lithium*.zip" icon="https://innioasis.app/assets/lithium_icon.jpg" project_site="https://lithium.timmkoo.de" www_url="https://lithium.timmkoo.de" chat_url="https://discord.gg/zHrT2zrcek" author="Noah Domingues" author_url="https://github.com/NoahDomingues"/>
+    <inni:package name="Rockbox (360p by SpyceMagic)" brand="Innioasis" do_not_keep_data="true" repo="spycemagic/y2-rockbox" portable_zips="y1-community/spycemagic-y2-rockbox-mirror" device="Y2" url="https://github.com/spycemagic/y2-rockbox" rockbox_no_themes="true" icon="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" type="img" handler="Custom Firmware" install_first="y1-community/y1-stock-rom" install_first_when="classyplayer/classy,FabianZettl/Inniclassic,theproject/solar,y1-community/y2-ata-rom,ismileblue/y1_launcher" install_first_once="true" project_site="https://spycemagic.github.io/Y2-Rockbox/" www_url="https://spycemagic.github.io/Y2-Rockbox/" author="spycemagic" author_url="https://github.com/spycemagic"/>
+    <inni:package name="Reborn" brand="Innioasis" repo="schulzcode/y2linux" portable_zips="y1-community/y2linux-mirror" device="Y2" url="https://github.com/schulzcode/y2linux" type="img" post_install="https://innioasis.app/y2reborn_wifibt.html" handler="Custom Firmware" icon="https://innioasis.app/assets/reborn_icon.jpg" install_first="y1-community/y1-stock-rom" install_first_when="classyplayer/classy,FabianZettl/Inniclassic,theproject/solar,y1-community/y2-ata-rom,ismileblue/y1_launcher" install_first_once="true" project_site="https://schulzcode.github.io/Y2Reborn/" www_url="https://schulzcode.github.io/Y2Reborn/" chat_url="https://discord.gg/zHrT2zrcek" author="schulzcode" author_url="https://github.com/schulzcode"/>
+    <inni:package name="Rondo" brand="Innioasis" repo="jarvissax/rondo" portable_zips="y1-community/rondo-mirror" device="Y1" url="https://github.com/jarvissax/rondo" post_install="https://github.com/jarvissax/rondo/blob/main/docs/install.md#first-start" icon="https://innioasis.app/assets/rondo_icon.jpg" type="img" handler="Custom Firmware" project_site="https://jarvissax.github.io/rondo/" www_url="https://jarvissax.github.io/rondo/" author="jarvissax" author_url="https://github.com/jarvissax"/>
+    <inni:package name="Koensayr" brand="Innioasis" repo="ryan-specter/koensayr-auto" portable_zips="y1-community/koensayr-auto-mirror" derivative="y1-community/y1-stock-rom" device="Y1" url="https://github.com/ryan-specter/koensayr-auto" type="img" handler="Custom Firmware" icon="https://avatars.githubusercontent.com/u/10089013" project_site="https://github.com/ryan-specter/koensayr-auto" author="Ryan Specter" author_url="https://github.com/ryan-specter"/>
+    <inni:package name="JJ Launcher" brand="Innioasis" repo="ismileblue/y1_launcher" portable_zips="y1-community/y1_launcher-mirror" device="Y1" url="https://github.com/ismileblue/y1_launcher" type="img" handler="Custom Firmware" project_site="https://github.com/ismileblue/y1_launcher" author="ismileblue" author_url="https://github.com/ismileblue"/>
+    <inni:package name="Solar" brand="Innioasis" repo="thesolarproject/solar" portable_zips="y1-community/solar-mirror" device="Y1" url="https://github.com/thesolarproject/solar" type="img" handler="Custom Firmware" icon="https://raw.githubusercontent.com/thesolarproject/solar/main/app/src/main/assets/logo/square_full_logo_colour.png" project_site="https://github.com/thesolarproject/solar" author="The Solar Project" author_url="https://github.com/thesolarproject"/>
+    <inni:package name="Solar" brand="Innioasis" repo="thesolarproject/solar" portable_zips="y1-community/solar-mirror" device="Y2" url="https://github.com/thesolarproject/solar" type="img" handler="Custom Firmware" icon="https://raw.githubusercontent.com/thesolarproject/solar/main/app/src/main/assets/logo/square_full_logo_colour.png" project_site="https://github.com/thesolarproject/solar" author="The Solar Project" author_url="https://github.com/thesolarproject"/>
+    <inni:package name="inniclassic" brand="Innioasis" repo="FabianZettl/inniclassic" portable_zips="y1-community/inniclassic-mirror" device="Y1" url="https://github.com/FabianZettl/inniclassic" type="img" handler="Custom Firmware" project_site="https://github.com/FabianZettl/inniclassic" author="Fabian Zettl" author_url="https://github.com/FabianZettl"/>
+    <inni:package name="Classy" brand="Innioasis" repo="ClassyPlayer/Classy" PMT_format_needed="true" portable_zips="y1-community/classy-mirror" device="Y2" url="https://github.com/ClassyPlayer/Classy" type="img" icon="https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png" handler="Custom Firmware" project_site="https://classyplayer.github.io/Classy/" www_url="https://classyplayer.github.io/Classy/" author="ClassyPlayer" author_url="https://github.com/ClassyPlayer"/>
+    <inni:package name="Classy" brand="Innioasis" repo="ClassyPlayer/Classy" PMT_format_needed="true" portable_zips="y1-community/classy-mirror" device="Y1" url="https://github.com/ClassyPlayer/Classy" type="img" icon="https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png" handler="Custom Firmware" package_name_y1="rom_y1_type_a.zip" package_name_y1_type_b="rom_y1_type_b.zip" project_site="https://classyplayer.github.io/Classy/" www_url="https://classyplayer.github.io/Classy/" author="ClassyPlayer" author_url="https://github.com/ClassyPlayer"/>
+    <inni:package name="Y2Player" brand="Innioasis" repo="schulzcode/Y2Player" portable_zips="y1-community/y2player-mirror" device="Y2" url="https://github.com/schulzcode/Y2Player" type="img" handler="Custom Firmware" install_first="y1-community/y1-stock-rom" install_first_when="ClassyPlayer/Classy,FabianZettl/inniclassic,ismileblue/y1_launcher,jarvissax/rondo,y1-community/y2-ata-rom" project_site="https://github.com/schulzcode/Y2Player" author="schulzcode" author_url="https://github.com/schulzcode"/>
+    <inni:package name="Better-Y" brand="Innioasis" repo="Leska1337/better-Y" portable_zips="y1-community/better-y-mirror" derivative="y1-community/y1-stock-rom" device="Y1" url="https://github.com/Leska1337/better-Y" type="img" icon="https://github.com/Leska1337/better-Y/raw/main/screenshots/1.2.0/better-y-updater.png" handler="Custom Firmware" project_site="https://github.com/Leska1337/better-Y" author="Leska1337" author_url="https://github.com/Leska1337"/>
+    <inni:package name="Android 4.2 (Dev)" brand="Innioasis" repo="y1-community/y1-ata-rom" portable_zips="y1-community/y1-ata-rom-mirror" device="Y1" url="https://github.com/y1-community/y1-ata-rom" type="img" handler="Custom Firmware" project_site="https://github.com/y1-community/y1-ata-rom" chat_url="https://discord.gg/zHrT2zrcek" author="y1-community" author_url="https://github.com/y1-community"/>
+    <inni:package name="Android 4.4 (Dev)" brand="Innioasis" repo="y1-community/y2-ata-rom" portable_zips="y1-community/y2-ata-rom-mirror" device="Y2" url="https://github.com/y1-community/y2-ata-rom" type="img" handler="Custom Firmware" project_site="https://github.com/y1-community/y2-ata-rom" chat_url="https://discord.gg/zHrT2zrcek" author="y1-community" author_url="https://github.com/y1-community"/>
+    <inni:package name="Linux for Y1 (Dev)" brand="Innioasis" repo="y1-community/y1-linux-rom" portable_zips="y1-community/y1-linux-rom-mirror" device="Y1" url="https://github.com/y1-community/y1-linux-rom" type="img" handler="Custom Firmware" project_site="https://github.com/y1-community/y1-linux-rom" chat_url="https://discord.gg/zHrT2zrcek" author="y1-community" author_url="https://github.com/y1-community"/>
+    <inni:package name="Sonora Pocket" brand="Innioasis" repo="Bretteroo/SonoraPocket" portable_zips="y1-community/sonorapocket-mirror" device="Y2" url="https://sonoracontroller.com/pocket/" type="img" handler="Custom Firmware" package_name="sonora-pocket-y2-[0-9]*.zip" icon="https://sonoracontroller.com/pocket/img/pocket-icon.png" post_install="https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md#3-enable-wi-fi" install_first="y1-community/y1-stock-rom" install_first_when="classyplayer/classy,FabianZettl/Inniclassic,thesolarproject/solar,y1-community/y2-ata-rom,ismileblue/y1_launcher" install_first_once="true" description="A controller for Sonos devices. It runs on the player itself through your home&#x27;s Wi-Fi." project_site="https://www.sonoracontroller.com/pocket/" www_url="https://www.sonoracontroller.com/pocket/" author="Bretteroo" author_url="https://github.com/Bretteroo"/>
   </inni:packages>
   <inni:mirrors>
     <inni:mirror repo="y1-community/better-y-mirror" source_repo="Leska1337/better-Y" updated_at="2026-12-06T13:40:20Z">
@@ -2945,8 +2945,8 @@
           <inni:package platform="windows" name="rom-windows.zip" url="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom-windows.zip" size="723556941" downloads="48"/>
           <inni:package platform="windows-legacy" name="rom-windows-legacy.zip" url="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom-windows-legacy.zip" size="608649903" downloads="5"/>
           <inni:package platform="linux" name="rom-linux.zip" url="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom-linux.zip" size="835494179" downloads="13"/>
-          <inni:package platform="linux-arm64" name="rom-linux-arm64.zip" url="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom-linux-arm64.zip" size="660397249" downloads="4"/>
-          <inni:package platform="linux-legacy" name="rom-linux-legacy.zip" url="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom-linux-legacy.zip" size="607064188" downloads="5"/>
+          <inni:package platform="linux-arm64" name="rom-linux-arm64.zip" url="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom-linux-arm64.zip" size="660397249" downloads="5"/>
+          <inni:package platform="linux-legacy" name="rom-linux-legacy.zip" url="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom-linux-legacy.zip" size="607064188" downloads="7"/>
           <inni:package platform="macos" name="rom-macos.zip" url="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom-macos.zip" size="643066766" downloads="22"/>
         </inni:mirror_asset>
         <inni:mirror_asset name="rom_type_b.zip" tag="stable-v0.5" original_url="" original_size="441539020" mirror_original_url="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom_type_b.zip">
@@ -8835,7 +8835,7 @@
     <inni:repo>y1-community/y1-stock-rom</inni:repo>
     <inni:tag_name>3.2.8-fm</inni:tag_name>
     <inni:name>System Software 3.2.8 for Innioasis Y2</inni:name>
-    <inni:downloads>5512</inni:downloads>
+    <inni:downloads>5524</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.8-fm/rom_y2.zip" title="rom_y2.zip" length="343937239" type="application/zip"/>
@@ -8977,7 +8977,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
     <inni:repo>y1-community/y1-stock-rom</inni:repo>
     <inni:tag_name>3.2.0-fm</inni:tag_name>
     <inni:name>System Software 3.2.0 for Innioasis Y2 with FM Radio</inni:name>
-    <inni:downloads>1627</inni:downloads>
+    <inni:downloads>1628</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/rom_y2.zip" title="rom_y2.zip" length="355558382" type="application/zip"/>
@@ -9084,7 +9084,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
     <inni:repo>y1-community/y1-stock-rom</inni:repo>
     <inni:tag_name>3.1.2</inni:tag_name>
     <inni:name>Original System Software 3.1.2 for Innioasis Y1</inni:name>
-    <inni:downloads>14655</inni:downloads>
+    <inni:downloads>14657</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/rom.zip" title="rom.zip" length="250125316" type="application/zip"/>
@@ -9469,7 +9469,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=G1&gt;</content>
     <inni:repo>y1-community/g1-stock-rom</inni:repo>
     <inni:tag_name>MX3-9_G1_MULTI-V3.03-20260826</inni:tag_name>
     <inni:name>MX3-9_G1_MULTI-V3.03-20260826</inni:name>
-    <inni:downloads>276</inni:downloads>
+    <inni:downloads>277</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/g1-stock-rom/releases/download/MX3-9_G1_MULTI-V3.03-20260826/rom_g1.zip" title="rom_g1.zip" length="1573225707" type="application/octet-stream"/>
@@ -9625,7 +9625,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=G1&gt;</content>
     <inni:repo>y1-community/g3-stock-rom</inni:repo>
     <inni:tag_name>MX3-G3-EN-WM-V6.01-20260805</inni:tag_name>
     <inni:name>MX3-G3-EN-WM-V6.01-20260805</inni:name>
-    <inni:downloads>396</inni:downloads>
+    <inni:downloads>398</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/g3-stock-rom/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3.zip" title="rom_g3.zip" length="1646117102" type="application/octet-stream"/>
@@ -9859,7 +9859,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=G3&gt;</content>
     <inni:repo>y1-community/g5-stock-rom</inni:repo>
     <inni:tag_name>MX4_EN-V1.11-20260727</inni:tag_name>
     <inni:name>MX4_EN-V1.11-20260727</inni:name>
-    <inni:downloads>419</inni:downloads>
+    <inni:downloads>420</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/y1-community/g5-stock-rom/releases/download/MX4_EN-V1.11-20260727/rom_g5.zip" title="rom_g5.zip" length="2048654340" type="application/octet-stream"/>
@@ -10251,7 +10251,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=Q5&gt;</content>
     <inni:repo>schulzcode/y2linux</inni:repo>
     <inni:tag_name>baseline-344</inni:tag_name>
     <inni:name>Y2Linux 1.0 Beta 9.3.81</inni:name>
-    <inni:downloads>110</inni:downloads>
+    <inni:downloads>127</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://innioasis.app/assets/reborn_icon.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/bootimg.img.gz" title="bootimg.img.gz" length="7615427" type="application/gzip"/>
@@ -10350,7 +10350,7 @@ The platform gate, the Reborn tests and the release image tests passed. With the
     <inni:repo>schulzcode/y2linux</inni:repo>
     <inni:tag_name>baseline-343</inni:tag_name>
     <inni:name>Y2Linux 1.0 Beta 9.3.80</inni:name>
-    <inni:downloads>25</inni:downloads>
+    <inni:downloads>26</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://innioasis.app/assets/reborn_icon.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-343/bootimg.img.gz" title="bootimg.img.gz" length="7615587" type="application/gzip"/>
@@ -11224,7 +11224,7 @@ The platform gate, the Reborn tests and the release image tests passed. New test
     <inni:repo>jarvissax/rondo</inni:repo>
     <inni:tag_name>v4.4.1</inni:tag_name>
     <inni:name>Rondo 4.4.1</inni:name>
-    <inni:downloads>312</inni:downloads>
+    <inni:downloads>313</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/jarvissax/rondo/releases/download/v4.4.1/updater.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/jarvissax/rondo/releases/download/v4.4.1/rom.zip" title="rom.zip" length="528888419" type="application/zip"/>
@@ -12634,7 +12634,7 @@ The firmware is built with [`firmware/build.sh`](https://github.com/jarvissax/ro
     <inni:repo>rockbox-y1/rockbox</inni:repo>
     <inni:tag_name>nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7</inni:tag_name>
     <inni:name>Rockbox-Y1 Nightly-15-12-2026</inni:name>
-    <inni:downloads>106</inni:downloads>
+    <inni:downloads>107</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/rockbox-y1/rockbox/releases/download/nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7/rockbox.apk" title="rockbox.apk" length="15002265" type="application/vnd.android.package-archive"/>
@@ -12856,7 +12856,7 @@ If you want to support this project financially, please send your kindness to Pa
     <inni:repo>rockbox-y1/rockbox</inni:repo>
     <inni:tag_name>stable-v0.5</inni:tag_name>
     <inni:name>Rockbox-Y1 v0.5</inni:name>
-    <inni:downloads>160</inni:downloads>
+    <inni:downloads>163</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.5/rockbox.apk" title="rockbox.apk" length="16402741" type="application/vnd.android.package-archive"/>
@@ -13246,7 +13246,7 @@ Includes these languages:
     <inni:repo>spycemagic/y2-rockbox</inni:repo>
     <inni:tag_name>v0.2.5-beta</inni:tag_name>
     <inni:name>V2.5</inni:name>
-    <inni:downloads>3812</inni:downloads>
+    <inni:downloads>3817</inni:downloads>
     <inni:prerelease>true</inni:prerelease>
     <inni:icon_url>https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/INSTALL-GUIDE.md" title="INSTALL-GUIDE.md" length="4237" type="application/octet-stream"/>
@@ -16883,7 +16883,7 @@ Features
     <inni:repo>ismileblue/y1_launcher</inni:repo>
     <inni:tag_name>launcher-v0.11.6hotfix4</inni:tag_name>
     <inni:name>JJ Launcher ROM v0.11.6hotfix4</inni:name>
-    <inni:downloads>445</inni:downloads>
+    <inni:downloads>447</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/ismileblue/y1_launcher/releases/download/launcher-v0.11.6hotfix4/rom.zip" title="rom.zip" length="456284202" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/ismileblue/y1_launcher/releases/download/launcher-v0.11.6hotfix4/rom_type_b.zip" title="rom_type_b.zip" length="399793497" type="application/zip"/>
@@ -18277,7 +18277,7 @@ See [CHANGELOG.md](https://github.com/FabianZettl/jj-launcher-classic/blob/maste
     <inni:repo>ClassyPlayer/Classy</inni:repo>
     <inni:tag_name>20261221-beta</inni:tag_name>
     <inni:name>Classy 20261221 (beta)</inni:name>
-    <inni:downloads>358</inni:downloads>
+    <inni:downloads>360</inni:downloads>
     <inni:prerelease>true</inni:prerelease>
     <inni:icon_url>https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/Classy-20261221-beta-y1.apk" title="Classy-20261221-beta-y1.apk" length="33839233" type="application/vnd.android.package-archive"/>
@@ -20098,7 +20098,7 @@ Full changelog: https://github.com/JonaszPotoniec/inniclassic-y2/compare/v1.5.0.
     <inni:repo>schulzcode/Y2Player</inni:repo>
     <inni:tag_name>Release2.5</inni:tag_name>
     <inni:name>Y2Player V2.5</inni:name>
-    <inni:downloads>1773</inni:downloads>
+    <inni:downloads>1774</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Player/releases/download/Release2.5/rom_y2.zip" title="rom_y2.zip" length="296365314" type="application/zip"/>
     <link rel="enclosure" href="https://github.com/SchulzCode/Y2Player/releases/download/Release2.5/system.img" title="system.img" length="369235868" type="application/octet-stream"/>
@@ -21564,7 +21564,7 @@ adb shell rm -rf /data/data/com.innioasis.y1/code_cache/secondary-dexes/
     <inni:repo>Leska1337/better-Y</inni:repo>
     <inni:tag_name>v1.2.1</inni:tag_name>
     <inni:name>Version v1.2.1</inni:name>
-    <inni:downloads>676</inni:downloads>
+    <inni:downloads>680</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://github.com/Leska1337/better-Y/raw/main/screenshots/plus_logo.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/Leska1337/better-Y/releases/download/v1.2.1/better-Y_3.1.2_v1.2.1.apk" title="better-Y_3.1.2_v1.2.1.apk" length="59897592" type="application/vnd.android.package-archive"/>
@@ -23222,7 +23222,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
     <inni:repo>nugget-audio/nugget-y1</inni:repo>
     <inni:tag_name>2.2.2</inni:tag_name>
     <inni:name>2.2.2</inni:name>
-    <inni:downloads>2210</inni:downloads>
+    <inni:downloads>2217</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://nugget-audio.github.io/y1/inupdater/icn.png</inni:icon_url>
     <link rel="enclosure" href="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/allsdcard.zip" title="allsdcard.zip" length="231175732" type="application/x-zip-compressed"/>
@@ -26542,7 +26542,7 @@ Used for building ROM releases
     <inni:repo>y1-community/rockbox-mirror</inni:repo>
     <inni:tag_name>stable-v0.5</inni:tag_name>
     <inni:name>Portable Flashing Package: Rockbox-Y1 v0.5</inni:name>
-    <inni:downloads>37</inni:downloads>
+    <inni:downloads>40</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rockbox.apk" title="rockbox.apk" length="16402741" type="application/vnd.android.package-archive"/>
     <link rel="enclosure" href="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom-linux-arm64.zip" title="rom-linux-arm64.zip" length="660397249" type="application/zip"/>
@@ -29352,7 +29352,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=Q3&gt;
     <inni:repo>NoahDomingues/Lithium</inni:repo>
     <inni:tag_name>v7.1.06.13.25</inni:tag_name>
     <inni:name>Lithium 7 Beta</inni:name>
-    <inni:downloads>1484</inni:downloads>
+    <inni:downloads>1485</inni:downloads>
     <inni:prerelease>false</inni:prerelease>
     <inni:icon_url>https://innioasis.app/assets/lithium_icon.jpg</inni:icon_url>
     <link rel="enclosure" href="https://github.com/NoahDomingues/Lithium/releases/download/v7.1.06.13.25/Lithium.Beta.v7.1.06.13.25.zip" title="Lithium.Beta.v7.1.06.13.25.zip" length="307094451" type="application/x-zip-compressed"/>

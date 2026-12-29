@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<releases_backup generated_at="2026-12-29T14:52:37Z">
-  <repository name="y1-community/y1-stock-rom" downloads="148141" release_count="11" stars="9" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark="">
+<releases_backup generated_at="2026-12-29T16:03:56Z">
+  <repository name="y1-community/y1-stock-rom" downloads="148313" release_count="11" stars="9" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark="">
     <release id="460526281" tag_name="3.2.8-fm" name="System Software 3.2.8 for Innioasis Y2" published_at="2026-11-27T11:39:40Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.2.8-fm" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark_url="">
       <body>## What&#x27;s in this update?
 
@@ -37,7 +37,7 @@ The current Y2 firmware, and the one to install. It fixes the two cosmetic bugs 
 Install it with Updater CE (https://innioasis.app/guide.html), or flash the release ZIP with SP Flash Tool or MTK Client using the drivers for your system. Downloads, notes and guides: https://innioasis.app/firmware.html?model=Y2&amp;software=original-y1
 </body>
       <assets>
-        <asset id="800253406" name="rom_y2.zip" size="343937239" download_count="5101" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.8-fm/rom_y2.zip"/>
+        <asset id="800253406" name="rom_y2.zip" size="343937239" download_count="5113" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.8-fm/rom_y2.zip"/>
       </assets>
     </release>
     <release id="444843295" tag_name="3.2.4-fm" name="Original System Software 3.2.4 for Innioasis Y2" published_at="2026-11-13T23:34:58Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.2.4-fm" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark_url="">
@@ -80,7 +80,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
 </body>
       <assets>
         <asset id="748854114" name="rom_y2.zip" size="343742697" download_count="1186" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/rom_y2.zip"/>
-        <asset id="746061830" name="updater.jpg" size="30612" download_count="18131" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg"/>
+        <asset id="746061830" name="updater.jpg" size="30612" download_count="18172" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg"/>
       </assets>
     </release>
     <release id="387902888" tag_name="3.2.1" name="System Software 3.2.1 for Innioasis Y2" published_at="2026-09-13T13:11:31Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.2.1" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.1/updater.jpg" icon_dark_url="">
@@ -113,7 +113,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
 </body>
       <assets>
         <asset id="561232474" name="rom_y2.zip" size="355560849" download_count="2456" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.1/rom_y2.zip"/>
-        <asset id="627525120" name="updater.jpg" size="30612" download_count="7249" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.1/updater.jpg"/>
+        <asset id="627525120" name="updater.jpg" size="30612" download_count="7259" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.1/updater.jpg"/>
       </assets>
     </release>
     <release id="387891487" tag_name="3.2.0-fm" name="System Software 3.2.0 for Innioasis Y2 with FM Radio" published_at="2026-09-13T12:42:26Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.2.0-fm" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/updater.jpg" icon_dark_url="">
@@ -155,9 +155,9 @@ The biggest Y2 update yet. FM radio comes to the Y2, Settings is rebuilt into cl
 Install it with Updater CE (https://innioasis.app/guide.html), or flash the release ZIP with SP Flash Tool or MTK Client using the drivers for your system. Downloads, notes and guides: https://innioasis.app/firmware.html?model=Y2&amp;software=original-y1
 </body>
       <assets>
-        <asset id="561172655" name="rom_y2.zip" size="355558382" download_count="1303" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/rom_y2.zip"/>
-        <asset id="703033870" name="system.img" size="859826928" download_count="3084" content_type="application/x-apple-diskimage" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/system.img"/>
-        <asset id="627525519" name="updater.jpg" size="30612" download_count="6855" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/updater.jpg"/>
+        <asset id="561172655" name="rom_y2.zip" size="355558382" download_count="1304" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/rom_y2.zip"/>
+        <asset id="703033870" name="system.img" size="859826928" download_count="3098" content_type="application/x-apple-diskimage" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/system.img"/>
+        <asset id="627525519" name="updater.jpg" size="30612" download_count="6865" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/updater.jpg"/>
       </assets>
     </release>
     <release id="343049934" tag_name="3.1.7" name="Original System Software 3.1.7 for Innioasis Y2" published_at="2026-06-22T17:03:20Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.1.7" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.7/updater.jpg" icon_dark_url="">
@@ -202,7 +202,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
 </body>
       <assets>
         <asset id="454784243" name="rom_y2.zip" size="354780496" download_count="1725" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.7/rom_y2.zip"/>
-        <asset id="627526019" name="updater.jpg" size="30612" download_count="6538" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.7/updater.jpg"/>
+        <asset id="627526019" name="updater.jpg" size="30612" download_count="6548" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.7/updater.jpg"/>
       </assets>
     </release>
     <release id="354826587" tag_name="3.1.2" name="Original System Software 3.1.2 for Innioasis Y1" published_at="2026-07-16T02:03:48Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.1.2" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/updater.jpg" icon_dark_url="">
@@ -242,8 +242,8 @@ The final Y1 stock release, and the one to be on. It features improved support f
 Install it with Updater CE (https://innioasis.app/guide.html), or flash the release ZIP with SP Flash Tool or MTK Client using the drivers for your system. Downloads, notes and guides: https://innioasis.app/firmware.html?model=Y1&amp;software=original-y1
 </body>
       <assets>
-        <asset id="478638297" name="rom.zip" size="250125316" download_count="13774" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/rom.zip"/>
-        <asset id="627528645" name="updater.jpg" size="30612" download_count="27265" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/updater.jpg"/>
+        <asset id="478638297" name="rom.zip" size="250125316" download_count="13776" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/rom.zip"/>
+        <asset id="627528645" name="updater.jpg" size="30612" download_count="27302" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/updater.jpg"/>
       </assets>
     </release>
     <release id="312645750" tag_name="3.0.7" name="System Software 3.0.7 for Innioasis Y1" published_at="2026-04-23T09:52:31Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.0.7" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.0.7/updater.jpg" icon_dark_url="">
@@ -280,7 +280,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
 </body>
       <assets>
         <asset id="404575917" name="rom.zip" size="249544334" download_count="8409" content_type="application/x-zip-compressed" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.0.7/rom.zip"/>
-        <asset id="627526526" name="updater.jpg" size="30612" download_count="22170" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.0.7/updater.jpg"/>
+        <asset id="627526526" name="updater.jpg" size="30612" download_count="22195" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.0.7/updater.jpg"/>
       </assets>
     </release>
     <release id="269918612" tag_name="3.0.2" name="System Software 3.0.2" published_at="2025-12-12T15:15:38Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/3.0.2" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.0.2/updater.jpg" icon_dark_url="">
@@ -318,7 +318,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
 </body>
       <assets>
         <asset id="327883399" name="rom.zip" size="259502414" download_count="11162" content_type="application/x-zip-compressed" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.0.2/rom.zip"/>
-        <asset id="627526996" name="updater.jpg" size="30612" download_count="1064" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.0.2/updater.jpg"/>
+        <asset id="627526996" name="updater.jpg" size="30612" download_count="1067" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.0.2/updater.jpg"/>
       </assets>
     </release>
     <release id="257931800" tag_name="2.8.2" name="System Software Update 2.8.2" published_at="2025-10-28T18:47:56Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/2.8.2" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/2.8.2/updater.jpg" icon_dark_url="">
@@ -383,7 +383,7 @@ Downloads, notes and guides: https://innioasis.app/firmware.html?model=Y1&amp;so
 </body>
       <assets>
         <asset id="313062124" name="rom.zip" size="234564048" download_count="4991" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/2.8.2/rom.zip"/>
-        <asset id="627527758" name="updater.jpg" size="30612" download_count="1048" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/2.8.2/updater.jpg"/>
+        <asset id="627527758" name="updater.jpg" size="30612" download_count="1051" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/2.8.2/updater.jpg"/>
       </assets>
     </release>
     <release id="252878260" tag_name="type-b-1.7.6" name="System Software Update 1.7.6 (for type B Y1)" published_at="2025-10-08T00:22:11Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/type-b-1.7.6" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/type-b-1.7.6/updater.jpg" icon_dark_url="">
@@ -416,7 +416,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
 </body>
       <assets>
         <asset id="301721497" name="rom_type_b.zip" size="176318503" download_count="1330" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/type-b-1.7.6/rom_type_b.zip"/>
-        <asset id="627528169" name="updater.jpg" size="30612" download_count="685" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/type-b-1.7.6/updater.jpg"/>
+        <asset id="627528169" name="updater.jpg" size="30612" download_count="686" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/type-b-1.7.6/updater.jpg"/>
       </assets>
     </release>
     <release id="233635878" tag_name="ADB-2.1.9" name="System Software Update 2.1.9" published_at="2025-07-18T23:09:12Z" prerelease="false" html_url="https://github.com/y1-community/y1-stock-rom/releases/tag/ADB-2.1.9" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/ADB-2.1.9/updater.jpg" icon_dark_url="">
@@ -455,11 +455,11 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
       <assets>
         <asset id="291002806" name="com.innioasis.y1_2.1.9.apk" size="50514056" download_count="56" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/ADB-2.1.9/com.innioasis.y1_2.1.9.apk"/>
         <asset id="300431681" name="rom.zip" size="241163025" download_count="1541" content_type="application/zip" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/ADB-2.1.9/rom.zip"/>
-        <asset id="627524721" name="updater.jpg" size="30612" download_count="1018" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/ADB-2.1.9/updater.jpg"/>
+        <asset id="627524721" name="updater.jpg" size="30612" download_count="1021" content_type="image/jpeg" browser_download_url="https://github.com/y1-community/y1-stock-rom/releases/download/ADB-2.1.9/updater.jpg"/>
       </assets>
     </release>
   </repository>
-  <repository name="y1-community/g1-stock-rom" downloads="1221" release_count="6" stars="0" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark="">
+  <repository name="y1-community/g1-stock-rom" downloads="1222" release_count="6" stars="0" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark="">
     <release id="434802941" tag_name="MX3-G1-EN-WM-V5.01-20260805" name="MX3-G1-EN-WM-V5.01-20260805" published_at="2026-11-05T05:05:03Z" prerelease="false" html_url="https://github.com/y1-community/g1-stock-rom/releases/tag/MX3-G1-EN-WM-V5.01-20260805" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark_url="">
       <body>Original Innioasis G1 software **MX3-G1-EN-WM-V5.01-20260805**.
 
@@ -546,7 +546,7 @@ This wipes the player. Back up music and recordings first.
 
 Full archive: &lt;https://innioasis.app/firmware.html?model=G1&gt;</body>
       <assets>
-        <asset id="712107937" name="rom_g1.zip" size="1573225707" download_count="158" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/g1-stock-rom/releases/download/MX3-9_G1_MULTI-V3.03-20260826/rom_g1.zip"/>
+        <asset id="712107937" name="rom_g1.zip" size="1573225707" download_count="159" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/g1-stock-rom/releases/download/MX3-9_G1_MULTI-V3.03-20260826/rom_g1.zip"/>
         <asset id="712114674" name="SHA256SUMS.MX3-9_G1_MULTI-V3.03-20260826" size="78" download_count="18" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/g1-stock-rom/releases/download/MX3-9_G1_MULTI-V3.03-20260826/SHA256SUMS.MX3-9_G1_MULTI-V3.03-20260826"/>
       </assets>
     </release>
@@ -641,7 +641,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=G1&gt;</body>
       </assets>
     </release>
   </repository>
-  <repository name="y1-community/g3-stock-rom" downloads="705" release_count="6" stars="0" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark="">
+  <repository name="y1-community/g3-stock-rom" downloads="707" release_count="6" stars="0" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark="">
     <release id="434826010" tag_name="MX3-G3-EN-WM-V6.01-20260805" name="MX3-G3-EN-WM-V6.01-20260805" published_at="2026-11-05T05:45:56Z" prerelease="false" html_url="https://github.com/y1-community/g3-stock-rom/releases/tag/MX3-G3-EN-WM-V6.01-20260805" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark_url="">
       <body>Original Innioasis G3 software **MX3-G3-EN-WM-V6.01-20260805**.
 
@@ -668,7 +668,7 @@ This wipes the player. Back up music and recordings first.
 
 Full archive: &lt;https://innioasis.app/firmware.html?model=G3&gt;</body>
       <assets>
-        <asset id="712235749" name="rom_g3.zip" size="1646117102" download_count="316" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/g3-stock-rom/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3.zip"/>
+        <asset id="712235749" name="rom_g3.zip" size="1646117102" download_count="318" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/g3-stock-rom/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3.zip"/>
         <asset id="712241354" name="SHA256SUMS.MX3-G3-EN-WM-V6.01-20260805" size="78" download_count="16" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/g3-stock-rom/releases/download/MX3-G3-EN-WM-V6.01-20260805/SHA256SUMS.MX3-G3-EN-WM-V6.01-20260805"/>
       </assets>
     </release>
@@ -823,7 +823,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=G3&gt;</body>
       </assets>
     </release>
   </repository>
-  <repository name="y1-community/g5-stock-rom" downloads="415" release_count="1" stars="0" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark="">
+  <repository name="y1-community/g5-stock-rom" downloads="416" release_count="1" stars="0" icon="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark="">
     <release id="434778791" tag_name="MX4_EN-V1.11-20260727" name="MX4_EN-V1.11-20260727" published_at="2026-11-05T04:21:06Z" prerelease="false" html_url="https://github.com/y1-community/g5-stock-rom/releases/tag/MX4_EN-V1.11-20260727" icon_url="https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg" icon_dark_url="">
       <body>Original Innioasis G5 software **MX4_EN-V1.11-20260727**.
 
@@ -850,7 +850,7 @@ This wipes the player. Back up music and recordings first.
 
 Full archive: &lt;https://innioasis.app/firmware.html?model=G5&gt;</body>
       <assets>
-        <asset id="712038771" name="rom_g5.zip" size="2048654340" download_count="374" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/g5-stock-rom/releases/download/MX4_EN-V1.11-20260727/rom_g5.zip"/>
+        <asset id="712038771" name="rom_g5.zip" size="2048654340" download_count="375" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/g5-stock-rom/releases/download/MX4_EN-V1.11-20260727/rom_g5.zip"/>
         <asset id="712047709" name="SHA256SUMS.MX4_EN-V1.11-20260727" size="78" download_count="41" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/g5-stock-rom/releases/download/MX4_EN-V1.11-20260727/SHA256SUMS.MX4_EN-V1.11-20260727"/>
       </assets>
     </release>
@@ -1140,7 +1140,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=Q5&gt;</body>
       </assets>
     </release>
   </repository>
-  <repository name="schulzcode/y2linux" downloads="32231" release_count="10" stars="91" icon="https://innioasis.app/assets/reborn_icon.jpg" icon_dark="">
+  <repository name="schulzcode/y2linux" downloads="32446" release_count="10" stars="91" icon="https://innioasis.app/assets/reborn_icon.jpg" icon_dark="">
     <release id="501756668" tag_name="baseline-344" name="Y2Linux 1.0 Beta 9.3.81" published_at="2026-12-29T02:23:09Z" prerelease="false" html_url="https://github.com/SchulzCode/Y2Linux/releases/tag/baseline-344" icon_url="https://innioasis.app/assets/reborn_icon.jpg" icon_dark_url="">
       <body>**Y2Linux 1.0 Beta 9.3.81**: a small fix for people who start the player with something other than Reborn.
 
@@ -1215,16 +1215,16 @@ The platform gate, the Reborn tests and the release image tests passed. With the
 &lt;!-- /github-only --&gt;
 </body>
       <assets>
-        <asset id="962228820" name="bootimg.img.gz" size="7615427" download_count="100" content_type="application/gzip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/bootimg.img.gz"/>
+        <asset id="962228820" name="bootimg.img.gz" size="7615427" download_count="113" content_type="application/gzip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/bootimg.img.gz"/>
         <asset id="962230708" name="linux-6.18.56.tar.xz" size="154807564" download_count="2" content_type="application/x-xz" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/linux-6.18.56.tar.xz"/>
-        <asset id="962233589" name="manifest.json" size="4270" download_count="321" content_type="application/json" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/manifest.json"/>
-        <asset id="962233665" name="manifest.sig" size="64" download_count="318" content_type="application/pgp-signature" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/manifest.sig"/>
-        <asset id="962233790" name="recovery.img.gz" size="7615441" download_count="100" content_type="application/gzip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/recovery.img.gz"/>
-        <asset id="962234301" name="releases.json" size="303" download_count="334" content_type="application/json" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/releases.json"/>
-        <asset id="962234360" name="releases.sig" size="64" download_count="333" content_type="application/pgp-signature" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/releases.sig"/>
-        <asset id="962234372" name="rootfs.ext4.gz" size="58217394" download_count="101" content_type="application/gzip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/rootfs.ext4.gz"/>
+        <asset id="962233589" name="manifest.json" size="4270" download_count="360" content_type="application/json" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/manifest.json"/>
+        <asset id="962233665" name="manifest.sig" size="64" download_count="358" content_type="application/pgp-signature" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/manifest.sig"/>
+        <asset id="962233790" name="recovery.img.gz" size="7615441" download_count="113" content_type="application/gzip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/recovery.img.gz"/>
+        <asset id="962234301" name="releases.json" size="303" download_count="373" content_type="application/json" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/releases.json"/>
+        <asset id="962234360" name="releases.sig" size="64" download_count="373" content_type="application/pgp-signature" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/releases.sig"/>
+        <asset id="962234372" name="rootfs.ext4.gz" size="58217394" download_count="114" content_type="application/gzip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/rootfs.ext4.gz"/>
         <asset id="962226821" name="SHA256SUMS" size="1051" download_count="4" content_type="application/octet-stream" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/SHA256SUMS"/>
-        <asset id="962226822" name="Y2Linux-1.0.0-beta.9.3.81-first-install.zip" size="74450815" download_count="96" content_type="application/zip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/Y2Linux-1.0.0-beta.9.3.81-first-install.zip"/>
+        <asset id="962226822" name="Y2Linux-1.0.0-beta.9.3.81-first-install.zip" size="74450815" download_count="113" content_type="application/zip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/Y2Linux-1.0.0-beta.9.3.81-first-install.zip"/>
         <asset id="962226819" name="Y2Linux-1.0.0-beta.9.3.81-sources-buildroot-legal-info.tar" size="22958080" download_count="3" content_type="application/x-tar" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/Y2Linux-1.0.0-beta.9.3.81-sources-buildroot-legal-info.tar"/>
         <asset id="962226818" name="Y2Linux-build-packages-659dd9956e4e.tar" size="285399040" download_count="2" content_type="application/x-tar" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/Y2Linux-build-packages-659dd9956e4e.tar"/>
         <asset id="962226820" name="Y2Linux-sources-third-party-8b306cd5181e.tar" size="381706240" download_count="2" content_type="application/x-tar" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/Y2Linux-sources-third-party-8b306cd5181e.tar"/>
@@ -1314,7 +1314,7 @@ The platform gate, the Reborn, store and SDK tests and the release image tests p
         <asset id="962088144" name="releases.sig" size="64" download_count="33" content_type="application/pgp-signature" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-343/releases.sig"/>
         <asset id="962088204" name="rootfs.ext4.gz" size="58213708" download_count="16" content_type="application/gzip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-343/rootfs.ext4.gz"/>
         <asset id="962082787" name="SHA256SUMS" size="1051" download_count="3" content_type="application/octet-stream" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-343/SHA256SUMS"/>
-        <asset id="962082785" name="Y2Linux-1.0.0-beta.9.3.80-first-install.zip" size="74453518" download_count="18" content_type="application/zip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-343/Y2Linux-1.0.0-beta.9.3.80-first-install.zip"/>
+        <asset id="962082785" name="Y2Linux-1.0.0-beta.9.3.80-first-install.zip" size="74453518" download_count="19" content_type="application/zip" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-343/Y2Linux-1.0.0-beta.9.3.80-first-install.zip"/>
         <asset id="962082786" name="Y2Linux-1.0.0-beta.9.3.80-sources-buildroot-legal-info.tar" size="22958080" download_count="3" content_type="application/x-tar" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-343/Y2Linux-1.0.0-beta.9.3.80-sources-buildroot-legal-info.tar"/>
         <asset id="962082783" name="Y2Linux-build-packages-659dd9956e4e.tar" size="285399040" download_count="2" content_type="application/x-tar" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-343/Y2Linux-build-packages-659dd9956e4e.tar"/>
         <asset id="962082792" name="Y2Linux-sources-third-party-8b306cd5181e.tar" size="381706240" download_count="2" content_type="application/x-tar" browser_download_url="https://github.com/SchulzCode/Y2Linux/releases/download/baseline-343/Y2Linux-sources-third-party-8b306cd5181e.tar"/>
@@ -2025,7 +2025,7 @@ The platform gate, the Reborn tests and the release image tests passed. New test
       </assets>
     </release>
   </repository>
-  <repository name="jarvissax/rondo" downloads="11172" release_count="40" stars="9" icon="https://innioasis.app/assets/rondo_icon.jpg" icon_dark="">
+  <repository name="jarvissax/rondo" downloads="11211" release_count="40" stars="9" icon="https://innioasis.app/assets/rondo_icon.jpg" icon_dark="">
     <release id="464755768" tag_name="v4.4.1" name="Rondo 4.4.1" published_at="2026-12-01T12:41:36Z" prerelease="false" html_url="https://github.com/jarvissax/rondo/releases/tag/v4.4.1" icon_url="https://github.com/jarvissax/rondo/releases/download/v4.4.1/updater.png" icon_dark_url="">
       <body>Whole Spotify playlists and your Spotify account, and podcasts that play again at once after a pause.
 An update for the 4.0 firmware: Settings › System › Software update, the dashboard or the
@@ -2064,9 +2064,9 @@ a server, whole playlists and the Spotify account need Rondo server 3.11.0.
 - **A dashboard page opened from a link before pairing** stayed empty after pairing.
 </body>
       <assets>
-        <asset id="817389368" name="rom.zip" size="528888419" download_count="275" content_type="application/zip" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.4.1/rom.zip"/>
+        <asset id="817389368" name="rom.zip" size="528888419" download_count="276" content_type="application/zip" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.4.1/rom.zip"/>
         <asset id="817381660" name="rondo-4.4.1.rondo" size="18386806" download_count="8" content_type="application/octet-stream" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.4.1/rondo-4.4.1.rondo"/>
-        <asset id="817389366" name="updater.png" size="12952" download_count="652" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.4.1/updater.png"/>
+        <asset id="817389366" name="updater.png" size="12952" download_count="656" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.4.1/updater.png"/>
       </assets>
     </release>
     <release id="464761735" tag_name="server-v3.11.0" name="Rondo server 3.11.0" published_at="2026-12-01T12:46:16Z" prerelease="false" html_url="https://github.com/jarvissax/rondo/releases/tag/server-v3.11.0" icon_url="https://innioasis.app/assets/rondo_icon.jpg" icon_dark_url="">
@@ -2140,7 +2140,7 @@ YouTube Music one need Rondo server 3.9.0.
       <assets>
         <asset id="812615703" name="rom.zip" size="528918647" download_count="9" content_type="application/zip" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.4.0/rom.zip"/>
         <asset id="812608037" name="rondo-4.4.0.rondo" size="18357709" download_count="6" content_type="application/octet-stream" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.4.0/rondo-4.4.0.rondo"/>
-        <asset id="812615701" name="updater.png" size="12952" download_count="391" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.4.0/updater.png"/>
+        <asset id="812615701" name="updater.png" size="12952" download_count="393" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.4.0/updater.png"/>
       </assets>
     </release>
     <release id="463138493" tag_name="server-v3.9.0" name="Rondo server 3.9.0" published_at="2026-11-30T09:21:27Z" prerelease="false" html_url="https://github.com/jarvissax/rondo/releases/tag/server-v3.9.0" icon_url="https://innioasis.app/assets/rondo_icon.jpg" icon_dark_url="">
@@ -2199,7 +2199,7 @@ server 3.1.0 or newer; your phone&#x27;s progress through a server needs Rondo s
       <assets>
         <asset id="791516100" name="rom.zip" size="528942176" download_count="63" content_type="application/zip" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.3.0/rom.zip"/>
         <asset id="791507067" name="rondo-4.3.0.rondo" size="18153191" download_count="4" content_type="application/octet-stream" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.3.0/rondo-4.3.0.rondo"/>
-        <asset id="791516102" name="updater.png" size="12952" download_count="445" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.3.0/updater.png"/>
+        <asset id="791516102" name="updater.png" size="12952" download_count="447" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.3.0/updater.png"/>
       </assets>
     </release>
     <release id="458040621" tag_name="v4.2.0" name="Rondo 4.2.0" published_at="2026-11-25T11:50:04Z" prerelease="false" html_url="https://github.com/jarvissax/rondo/releases/tag/v4.2.0" icon_url="https://github.com/jarvissax/rondo/releases/download/v4.2.0/updater.png" icon_dark_url="">
@@ -2281,7 +2281,7 @@ the card.
       <assets>
         <asset id="791349873" name="rom.zip" size="528976494" download_count="4" content_type="application/zip" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.2.0/rom.zip"/>
         <asset id="791340703" name="rondo-4.2.0.rondo" size="18122052" download_count="4" content_type="application/octet-stream" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.2.0/rondo-4.2.0.rondo"/>
-        <asset id="791349874" name="updater.png" size="12952" download_count="355" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.2.0/updater.png"/>
+        <asset id="791349874" name="updater.png" size="12952" download_count="357" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.2.0/updater.png"/>
       </assets>
     </release>
     <release id="458092002" tag_name="server-v3.8.1" name="Rondo server 3.8.1" published_at="2026-11-25T12:36:12Z" prerelease="false" html_url="https://github.com/jarvissax/rondo/releases/tag/server-v3.8.1" icon_url="https://innioasis.app/assets/rondo_icon.jpg" icon_dark_url="">
@@ -2380,7 +2380,7 @@ than 4.2.0 works with it as before.
       <assets>
         <asset id="787373672" name="rom.zip" size="529387207" download_count="17" content_type="application/zip" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.1.2/rom.zip"/>
         <asset id="787364622" name="rondo-4.1.2.rondo" size="17642813" download_count="4" content_type="application/octet-stream" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.1.2/rondo-4.1.2.rondo"/>
-        <asset id="787373673" name="updater.png" size="12952" download_count="393" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.1.2/updater.png"/>
+        <asset id="787373673" name="updater.png" size="12952" download_count="395" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.1.2/updater.png"/>
       </assets>
     </release>
     <release id="456377034" tag_name="v4.1.1" name="Rondo 4.1.1" published_at="2026-11-24T06:25:02Z" prerelease="false" html_url="https://github.com/jarvissax/rondo/releases/tag/v4.1.1" icon_url="https://github.com/jarvissax/rondo/releases/download/v4.1.1/updater.png" icon_dark_url="">
@@ -2408,7 +2408,7 @@ than 4.2.0 works with it as before.
       <assets>
         <asset id="785988353" name="rom.zip" size="529416978" download_count="7" content_type="application/zip" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.1.1/rom.zip"/>
         <asset id="785974390" name="rondo-4.1.1.rondo" size="17531339" download_count="5" content_type="application/octet-stream" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.1.1/rondo-4.1.1.rondo"/>
-        <asset id="785988365" name="updater.png" size="12952" download_count="370" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.1.1/updater.png"/>
+        <asset id="785988365" name="updater.png" size="12952" download_count="372" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.1.1/updater.png"/>
       </assets>
     </release>
     <release id="456381668" tag_name="server-v3.6.1" name="Rondo server 3.6.1" published_at="2026-11-24T06:26:05Z" prerelease="false" html_url="https://github.com/jarvissax/rondo/releases/tag/server-v3.6.1" icon_url="https://innioasis.app/assets/rondo_icon.jpg" icon_dark_url="">
@@ -2445,7 +2445,7 @@ than 4.2.0 works with it as before.
       <assets>
         <asset id="779513569" name="rom.zip" size="529427429" download_count="41" content_type="application/zip" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.1.0/rom.zip"/>
         <asset id="779507029" name="rondo-4.1.0.rondo" size="17527612" download_count="5" content_type="application/octet-stream" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.1.0/rondo-4.1.0.rondo"/>
-        <asset id="779513573" name="updater.png" size="12952" download_count="434" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.1.0/updater.png"/>
+        <asset id="779513573" name="updater.png" size="12952" download_count="436" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.1.0/updater.png"/>
       </assets>
     </release>
     <release id="454547997" tag_name="server-v3.6.0" name="Rondo server 3.6.0" published_at="2026-11-22T15:34:49Z" prerelease="false" html_url="https://github.com/jarvissax/rondo/releases/tag/server-v3.6.0" icon_url="https://innioasis.app/assets/rondo_icon.jpg" icon_dark_url="">
@@ -2483,7 +2483,7 @@ than 4.2.0 works with it as before.
       <assets>
         <asset id="775943220" name="rom.zip" size="529630108" download_count="31" content_type="application/zip" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.0.3/rom.zip"/>
         <asset id="775937608" name="rondo-4.0.3.rondo" size="17434834" download_count="5" content_type="application/octet-stream" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.0.3/rondo-4.0.3.rondo"/>
-        <asset id="775943218" name="updater.png" size="12952" download_count="447" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.0.3/updater.png"/>
+        <asset id="775943218" name="updater.png" size="12952" download_count="449" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.0.3/updater.png"/>
       </assets>
     </release>
     <release id="453742762" tag_name="v4.0.2" name="Rondo 4.0.2" published_at="2026-11-21T14:18:47Z" prerelease="false" html_url="https://github.com/jarvissax/rondo/releases/tag/v4.0.2" icon_url="https://github.com/jarvissax/rondo/releases/download/v4.0.2/updater.png" icon_dark_url="">
@@ -2509,7 +2509,7 @@ An update for the 4.0 firmware: Settings › System › Software update, the das
       <assets>
         <asset id="775815118" name="rom.zip" size="529633262" download_count="10" content_type="application/zip" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.0.2/rom.zip"/>
         <asset id="775809129" name="rondo-4.0.2.rondo" size="17434913" download_count="6" content_type="application/octet-stream" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.0.2/rondo-4.0.2.rondo"/>
-        <asset id="775815112" name="updater.png" size="12952" download_count="411" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.0.2/updater.png"/>
+        <asset id="775815112" name="updater.png" size="12952" download_count="413" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.0.2/updater.png"/>
       </assets>
     </release>
     <release id="449951792" tag_name="v4.0.1" name="Rondo 4.0.1" published_at="2026-11-18T12:26:29Z" prerelease="false" html_url="https://github.com/jarvissax/rondo/releases/tag/v4.0.1" icon_url="https://github.com/jarvissax/rondo/releases/download/v4.0.1/updater.png" icon_dark_url="">
@@ -2551,7 +2551,7 @@ An update for the 4.0 firmware: Settings › System › Software update, the das
       <assets>
         <asset id="763323134" name="rom.zip" size="529631161" download_count="80" content_type="application/zip" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.0.1/rom.zip"/>
         <asset id="763315656" name="rondo-4.0.1.rondo" size="17434265" download_count="8" content_type="application/octet-stream" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.0.1/rondo-4.0.1.rondo"/>
-        <asset id="763323132" name="updater.png" size="12952" download_count="530" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.0.1/updater.png"/>
+        <asset id="763323132" name="updater.png" size="12952" download_count="532" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.0.1/updater.png"/>
       </assets>
     </release>
     <release id="448611223" tag_name="v4.0.0" name="Rondo 4.0.0" published_at="2026-11-17T12:38:31Z" prerelease="false" html_url="https://github.com/jarvissax/rondo/releases/tag/v4.0.0" icon_url="https://github.com/jarvissax/rondo/releases/download/v4.0.0/updater.png" icon_dark_url="">
@@ -2576,7 +2576,7 @@ An update for the 4.0 firmware: Settings › System › Software update, the das
       <assets>
         <asset id="759019957" name="rom.zip" size="529762843" download_count="48" content_type="application/zip" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.0.0/rom.zip"/>
         <asset id="759011872" name="rondo-4.0.0.rondo" size="17284286" download_count="6" content_type="application/octet-stream" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.0.0/rondo-4.0.0.rondo"/>
-        <asset id="759019959" name="updater.png" size="12952" download_count="506" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.0.0/updater.png"/>
+        <asset id="759019959" name="updater.png" size="12952" download_count="508" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v4.0.0/updater.png"/>
       </assets>
     </release>
     <release id="447010273" tag_name="v3.1.2" name="Rondo 3.1.2" published_at="2026-11-16T12:28:18Z" prerelease="false" html_url="https://github.com/jarvissax/rondo/releases/tag/v3.1.2" icon_url="https://github.com/jarvissax/rondo/releases/download/v3.1.2/updater.png" icon_dark_url="">
@@ -2606,7 +2606,7 @@ An update for the 3.0 firmware: Settings › System › Software update, the das
       <assets>
         <asset id="754776453" name="rom.zip" size="529766730" download_count="28" content_type="application/zip" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v3.1.2/rom.zip"/>
         <asset id="754769069" name="rondo-3.1.2.rondo" size="17284177" download_count="5" content_type="application/octet-stream" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v3.1.2/rondo-3.1.2.rondo"/>
-        <asset id="754776450" name="updater.png" size="12952" download_count="533" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v3.1.2/updater.png"/>
+        <asset id="754776450" name="updater.png" size="12952" download_count="535" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v3.1.2/updater.png"/>
       </assets>
     </release>
     <release id="446951632" tag_name="v3.1.1" name="Rondo 3.1.1" published_at="2026-11-16T11:31:36Z" prerelease="false" html_url="https://github.com/jarvissax/rondo/releases/tag/v3.1.1" icon_url="https://github.com/jarvissax/rondo/releases/download/v3.1.1/updater.png" icon_dark_url="">
@@ -2629,7 +2629,7 @@ An update for the 3.0 firmware: Settings › System › Software update, the das
       <assets>
         <asset id="754610065" name="rom.zip" size="529764548" download_count="15" content_type="application/zip" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v3.1.1/rom.zip"/>
         <asset id="754600778" name="rondo-3.1.1.rondo" size="17283860" download_count="5" content_type="application/octet-stream" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v3.1.1/rondo-3.1.1.rondo"/>
-        <asset id="754610068" name="updater.png" size="12952" download_count="507" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v3.1.1/updater.png"/>
+        <asset id="754610068" name="updater.png" size="12952" download_count="509" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v3.1.1/updater.png"/>
       </assets>
     </release>
     <release id="446898263" tag_name="v3.1.0" name="Rondo 3.1.0" published_at="2026-11-16T10:38:14Z" prerelease="false" html_url="https://github.com/jarvissax/rondo/releases/tag/v3.1.0" icon_url="https://github.com/jarvissax/rondo/releases/download/v3.1.0/updater.png" icon_dark_url="">
@@ -2658,7 +2658,7 @@ An update for the 3.0 firmware: Settings › System › Software update, the das
       <assets>
         <asset id="754449234" name="rom.zip" size="529772302" download_count="13" content_type="application/zip" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v3.1.0/rom.zip"/>
         <asset id="754442952" name="rondo-3.1.0.rondo" size="17283396" download_count="5" content_type="application/octet-stream" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v3.1.0/rondo-3.1.0.rondo"/>
-        <asset id="754449229" name="updater.png" size="12952" download_count="497" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v3.1.0/updater.png"/>
+        <asset id="754449229" name="updater.png" size="12952" download_count="499" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v3.1.0/updater.png"/>
       </assets>
     </release>
     <release id="446729411" tag_name="v3.0.5" name="Rondo 3.0.5" published_at="2026-11-16T07:39:10Z" prerelease="false" html_url="https://github.com/jarvissax/rondo/releases/tag/v3.0.5" icon_url="https://github.com/jarvissax/rondo/releases/download/v3.0.5/updater.png" icon_dark_url="">
@@ -2686,7 +2686,7 @@ changes with it too (WhatsApp, Settings › Server, colored tiles): the update p
       <assets>
         <asset id="753932986" name="rom.zip" size="529770848" download_count="14" content_type="application/zip" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v3.0.5/rom.zip"/>
         <asset id="753927084" name="rondo-3.0.5.rondo" size="17281563" download_count="5" content_type="application/octet-stream" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v3.0.5/rondo-3.0.5.rondo"/>
-        <asset id="753932990" name="updater.png" size="12952" download_count="503" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v3.0.5/updater.png"/>
+        <asset id="753932990" name="updater.png" size="12952" download_count="505" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v3.0.5/updater.png"/>
       </assets>
     </release>
     <release id="446955786" tag_name="server-v3.5.1" name="Rondo server 3.5.1" published_at="2026-11-16T11:34:34Z" prerelease="false" html_url="https://github.com/jarvissax/rondo/releases/tag/server-v3.5.1" icon_url="https://innioasis.app/assets/rondo_icon.jpg" icon_dark_url="">
@@ -2983,7 +2983,7 @@ If your Y1 runs Rondo 1.0.1, **Settings › Software update**, **Install** in th
       <assets>
         <asset id="704945383" name="rom.zip" size="528028371" download_count="84" content_type="application/zip" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v1.0.2/rom.zip"/>
         <asset id="704898289" name="rondo-1.0.2.apk" size="6423022" download_count="30" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v1.0.2/rondo-1.0.2.apk"/>
-        <asset id="704945379" name="updater.png" size="12952" download_count="778" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v1.0.2/updater.png"/>
+        <asset id="704945379" name="updater.png" size="12952" download_count="780" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v1.0.2/updater.png"/>
       </assets>
     </release>
     <release id="432404909" tag_name="v1.0.1" name="Rondo 1.0.1" published_at="2026-11-03T07:52:27Z" prerelease="false" html_url="https://github.com/jarvissax/rondo/releases/tag/v1.0.1" icon_url="https://github.com/jarvissax/rondo/releases/download/v1.0.1/updater.png" icon_dark_url="">
@@ -3024,7 +3024,7 @@ Only for the **Y1 Type A** (players that shipped with software 2.0.0 or later), 
       <assets>
         <asset id="704788605" name="rom.zip" size="528031354" download_count="37" content_type="application/zip" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v1.0.1/rom.zip"/>
         <asset id="704784362" name="rondo-1.0.1.apk" size="6423015" download_count="25" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v1.0.1/rondo-1.0.1.apk"/>
-        <asset id="704788606" name="updater.png" size="12952" download_count="679" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v1.0.1/updater.png"/>
+        <asset id="704788606" name="updater.png" size="12952" download_count="681" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v1.0.1/updater.png"/>
       </assets>
     </release>
     <release id="431423072" tag_name="v1.0.0" name="Rondo 1.0.0" published_at="2026-11-02T12:24:15Z" prerelease="false" html_url="https://github.com/jarvissax/rondo/releases/tag/v1.0.0" icon_url="https://github.com/jarvissax/rondo/releases/download/v1.0.0/updater.png" icon_dark_url="">
@@ -3073,22 +3073,22 @@ The firmware is built with [`firmware/build.sh`](https://github.com/jarvissax/ro
       <assets>
         <asset id="701648157" name="rom.zip" size="528038771" download_count="40" content_type="application/zip" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v1.0.0/rom.zip"/>
         <asset id="701646360" name="rondo-1.0.0.apk" size="6421197" download_count="26" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v1.0.0/rondo-1.0.0.apk"/>
-        <asset id="701647593" name="updater.png" size="12952" download_count="752" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v1.0.0/updater.png"/>
+        <asset id="701647593" name="updater.png" size="12952" download_count="754" content_type="image/png" browser_download_url="https://github.com/jarvissax/rondo/releases/download/v1.0.0/updater.png"/>
       </assets>
     </release>
   </repository>
-  <repository name="rockbox-y1/rockbox" downloads="2042" release_count="27" stars="89" icon="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark="">
+  <repository name="rockbox-y1/rockbox" downloads="2048" release_count="27" stars="89" icon="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark="">
     <release id="482609598" tag_name="nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7" name="Rockbox-Y1 Nightly-15-12-2026" published_at="2026-12-15T02:58:31Z" prerelease="false" html_url="https://github.com/rockbox-y1/rockbox/releases/tag/nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7" icon_url="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark_url="">
       <body></body>
       <assets>
         <asset id="882971279" name="rockbox.apk" size="15002265" download_count="28" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/rockbox-y1/rockbox/releases/download/nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7/rockbox.apk"/>
-        <asset id="882971365" name="update.zip" size="33575121" download_count="106" content_type="application/zip" browser_download_url="https://github.com/rockbox-y1/rockbox/releases/download/nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7/update.zip"/>
+        <asset id="882971365" name="update.zip" size="33575121" download_count="107" content_type="application/zip" browser_download_url="https://github.com/rockbox-y1/rockbox/releases/download/nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7/update.zip"/>
       </assets>
     </release>
     <release id="442964318" tag_name="stable-v0.6.1" name=" Rockbox-Y1 v0.6.1" published_at="2026-11-12T13:11:00Z" prerelease="false" html_url="https://github.com/rockbox-y1/rockbox/releases/tag/stable-v0.6.1" icon_url="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark_url="">
       <body></body>
       <assets>
-        <asset id="739536420" name="rockbox.apk" size="16533880" download_count="52" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6.1/rockbox.apk"/>
+        <asset id="739536420" name="rockbox.apk" size="16533880" download_count="53" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6.1/rockbox.apk"/>
       </assets>
     </release>
     <release id="439788201" tag_name="nightly-a8c63c04f0030dca6bc193a437767e1838067b67" name="Rockbox-Y1 Nightly-10-11-2026" published_at="2026-11-10T00:04:39Z" prerelease="false" html_url="https://github.com/rockbox-y1/rockbox/releases/tag/nightly-a8c63c04f0030dca6bc193a437767e1838067b67" icon_url="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark_url="">
@@ -3111,25 +3111,25 @@ My work will now fully focus on bringing this fork closer to upstream Rockbox by
 
 If you want to support this project financially, please send your kindness to Partners in Health to fight child mortality in impoverished communities: https://www.pih.org/maternal-center-excellence</body>
       <assets>
-        <asset id="686875556" name="rockbox.apk" size="16537976" download_count="34" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6/rockbox.apk"/>
+        <asset id="686875556" name="rockbox.apk" size="16537976" download_count="35" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6/rockbox.apk"/>
       </assets>
     </release>
     <release id="422123866" tag_name="nightly-11d9072b8ae950dfe76b8d867f67ff1a048a8c24" name="Rockbox-Y1 Nightly-23-10-2026" published_at="2026-10-23T17:26:30Z" prerelease="true" html_url="https://github.com/rockbox-y1/rockbox/releases/tag/nightly-11d9072b8ae950dfe76b8d867f67ff1a048a8c24" icon_url="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark_url="">
       <body></body>
       <assets>
-        <asset id="669851654" name="rockbox.apk" size="16476536" download_count="19" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/rockbox-y1/rockbox/releases/download/nightly-11d9072b8ae950dfe76b8d867f67ff1a048a8c24/rockbox.apk"/>
+        <asset id="669851654" name="rockbox.apk" size="16476536" download_count="20" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/rockbox-y1/rockbox/releases/download/nightly-11d9072b8ae950dfe76b8d867f67ff1a048a8c24/rockbox.apk"/>
       </assets>
     </release>
     <release id="416603768" tag_name="nightly-9733397325a7c3239cac067d86ca7682b11136b2" name="Rockbox-Y1 Nightly-18-10-2026" published_at="2026-10-18T17:48:11Z" prerelease="true" html_url="https://github.com/rockbox-y1/rockbox/releases/tag/nightly-9733397325a7c3239cac067d86ca7682b11136b2" icon_url="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark_url="">
       <body></body>
       <assets>
-        <asset id="654087553" name="rockbox.apk" size="16476536" download_count="21" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/rockbox-y1/rockbox/releases/download/nightly-9733397325a7c3239cac067d86ca7682b11136b2/rockbox.apk"/>
+        <asset id="654087553" name="rockbox.apk" size="16476536" download_count="22" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/rockbox-y1/rockbox/releases/download/nightly-9733397325a7c3239cac067d86ca7682b11136b2/rockbox.apk"/>
       </assets>
     </release>
     <release id="404077513" tag_name="nightly-e879e4813d025c07d66dd89e17065fdedd3ba5c5" name="Rockbox-Y1 Nightly-05-10-2026" published_at="2026-10-05T20:32:29Z" prerelease="true" html_url="https://github.com/rockbox-y1/rockbox/releases/tag/nightly-e879e4813d025c07d66dd89e17065fdedd3ba5c5" icon_url="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark_url="">
       <body></body>
       <assets>
-        <asset id="613566017" name="rockbox.apk" size="16451893" download_count="22" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/rockbox-y1/rockbox/releases/download/nightly-e879e4813d025c07d66dd89e17065fdedd3ba5c5/rockbox.apk"/>
+        <asset id="613566017" name="rockbox.apk" size="16451893" download_count="23" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/rockbox-y1/rockbox/releases/download/nightly-e879e4813d025c07d66dd89e17065fdedd3ba5c5/rockbox.apk"/>
       </assets>
     </release>
     <release id="396139441" tag_name="nightly-107480ccb359ec26a8f9d161d4e86efd3d6b1144" name="Rockbox-Y1 Nightly-24-09-2026" published_at="2026-09-24T22:57:19Z" prerelease="true" html_url="https://github.com/rockbox-y1/rockbox/releases/tag/nightly-107480ccb359ec26a8f9d161d4e86efd3d6b1144" icon_url="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark_url="">
@@ -3448,7 +3448,7 @@ Includes these languages:
       </assets>
     </release>
   </repository>
-  <repository name="spycemagic/y2-rockbox" downloads="8899" release_count="3" stars="16" icon="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark="">
+  <repository name="spycemagic/y2-rockbox" downloads="8911" release_count="3" stars="16" icon="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark="">
     <release id="399114725" tag_name="v0.2.5-beta" name="V2.5" published_at="2026-09-29T12:16:14Z" prerelease="true" html_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/tag/v0.2.5-beta" icon_url="https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png" icon_dark_url="">
       <body>&gt; **Historical prerelease. No stable Y2 firmware is currently approved.** Historical V2.5 beta. A clean installation erases internal data. Verify backups and recovery before any installation. For source review use [source revision 07](https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/Y2-Rockbox-V2.5-Source-r07.zip) and SHA256SUMS.txt. Automatic GitHub archives omit the populated player submodule.
 &gt;
@@ -3505,13 +3505,13 @@ Tool. On Windows, Updater CE uses its full Y2 installation route. Follow every
 connection prompt and wait for an explicit completion message.
 </body>
       <assets>
-        <asset id="598138113" name="INSTALL-GUIDE.md" size="4237" download_count="119" content_type="application/octet-stream" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/INSTALL-GUIDE.md"/>
+        <asset id="598138113" name="INSTALL-GUIDE.md" size="4237" download_count="121" content_type="application/octet-stream" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/INSTALL-GUIDE.md"/>
         <asset id="598138112" name="LICENSE.txt" size="15127" download_count="25" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/LICENSE.txt"/>
         <asset id="598138142" name="NOTICE.txt" size="1010" download_count="32" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/NOTICE.txt"/>
-        <asset id="598138114" name="README-FIRST.md" size="1061" download_count="70" content_type="application/octet-stream" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/README-FIRST.md"/>
-        <asset id="598159552" name="RELEASE-NOTES.md" size="2108" download_count="49" content_type="application/octet-stream" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/RELEASE-NOTES.md"/>
-        <asset id="598138148" name="rockbox-y2-v2.5-release-square.png" size="1585171" download_count="1930" content_type="image/png" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/rockbox-y2-v2.5-release-square.png"/>
-        <asset id="598138117" name="rom_y2.zip" size="361644736" download_count="3801" content_type="application/zip" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/rom_y2.zip"/>
+        <asset id="598138114" name="README-FIRST.md" size="1061" download_count="71" content_type="application/octet-stream" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/README-FIRST.md"/>
+        <asset id="598159552" name="RELEASE-NOTES.md" size="2108" download_count="50" content_type="application/octet-stream" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/RELEASE-NOTES.md"/>
+        <asset id="598138148" name="rockbox-y2-v2.5-release-square.png" size="1585171" download_count="1933" content_type="image/png" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/rockbox-y2-v2.5-release-square.png"/>
+        <asset id="598138117" name="rom_y2.zip" size="361644736" download_count="3806" content_type="application/zip" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/rom_y2.zip"/>
         <asset id="956913493" name="SHA256SUMS.txt" size="678" download_count="6" content_type="text/plain; charset=utf-8" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/SHA256SUMS.txt"/>
         <asset id="956913488" name="Y2-Rockbox-V2.5-Source-r07.zip" size="70153291" download_count="4" content_type="application/zip" browser_download_url="https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/Y2-Rockbox-V2.5-Source-r07.zip"/>
       </assets>
@@ -6391,7 +6391,7 @@ Features
       </assets>
     </release>
   </repository>
-  <repository name="ismileblue/y1_launcher" downloads="26035" release_count="30" stars="27" icon="" icon_dark="">
+  <repository name="ismileblue/y1_launcher" downloads="26037" release_count="30" stars="27" icon="" icon_dark="">
     <release id="381272060" tag_name="v0.11.6hotfix4" name="JJ Launcher v0.11. 6 hotfix4" published_at="2026-09-02T13:13:17Z" prerelease="false" html_url="https://github.com/ismileblue/y1_launcher/releases/tag/v0.11.6hotfix4" icon_url="" icon_dark_url="">
       <body></body>
       <assets>
@@ -6401,7 +6401,7 @@ Features
     <release id="381336792" tag_name="launcher-v0.11.6hotfix4" name="JJ Launcher ROM v0.11.6hotfix4" published_at="2026-09-02T14:37:17Z" prerelease="false" html_url="https://github.com/ismileblue/y1_launcher/releases/tag/launcher-v0.11.6hotfix4" icon_url="" icon_dark_url="">
       <body></body>
       <assets>
-        <asset id="541305499" name="rom.zip" size="456284202" download_count="114" content_type="application/zip" browser_download_url="https://github.com/ismileblue/y1_launcher/releases/download/launcher-v0.11.6hotfix4/rom.zip"/>
+        <asset id="541305499" name="rom.zip" size="456284202" download_count="116" content_type="application/zip" browser_download_url="https://github.com/ismileblue/y1_launcher/releases/download/launcher-v0.11.6hotfix4/rom.zip"/>
         <asset id="541305502" name="rom_type_b.zip" size="399793497" download_count="41" content_type="application/zip" browser_download_url="https://github.com/ismileblue/y1_launcher/releases/download/launcher-v0.11.6hotfix4/rom_type_b.zip"/>
         <asset id="541305498" name="rom_y2.zip" size="443402625" download_count="142" content_type="application/zip" browser_download_url="https://github.com/ismileblue/y1_launcher/releases/download/launcher-v0.11.6hotfix4/rom_y2.zip"/>
       </assets>
@@ -7443,7 +7443,7 @@ See [CHANGELOG.md](https://github.com/FabianZettl/jj-launcher-classic/blob/maste
       </assets>
     </release>
   </repository>
-  <repository name="ClassyPlayer/Classy" downloads="5750" release_count="43" stars="33" icon="https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png" icon_dark="">
+  <repository name="ClassyPlayer/Classy" downloads="5756" release_count="43" stars="33" icon="https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png" icon_dark="">
     <release id="491951646" tag_name="20261221-beta" name="Classy 20261221 (beta)" published_at="2026-12-21T22:29:35Z" prerelease="true" html_url="https://github.com/ClassyPlayer/Classy/releases/tag/20261221-beta" icon_url="https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png" icon_dark_url="">
       <body>&gt; [!WARNING]
 &gt; **This is a beta.** It may have bugs that are not in the stable release. Players get it in **Settings → About → Update Channel → Beta** (older releases: **Settings → General → System Update → Update Channel → Beta**).
@@ -7485,13 +7485,13 @@ Automated build with full support for **Innioasis Y1** (Type A &amp; Type B) and
 
 **Full Changelog**: https://github.com/ClassyPlayer/Classy/compare/20261215-beta.2...20261221-beta</body>
       <assets>
-        <asset id="918217587" name="Classy-20261221-beta-y1.apk" size="33839233" download_count="23" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/Classy-20261221-beta-y1.apk"/>
+        <asset id="918217587" name="Classy-20261221-beta-y1.apk" size="33839233" download_count="24" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/Classy-20261221-beta-y1.apk"/>
         <asset id="918217583" name="Classy-20261221-beta.apk" size="33825856" download_count="32" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/Classy-20261221-beta.apk"/>
-        <asset id="918217585" name="rom_y1_type_a.zip" size="463889710" download_count="147" content_type="application/zip" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/rom_y1_type_a.zip"/>
+        <asset id="918217585" name="rom_y1_type_a.zip" size="463889710" download_count="149" content_type="application/zip" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/rom_y1_type_a.zip"/>
         <asset id="918217588" name="rom_y1_type_b.zip" size="454331121" download_count="5" content_type="application/zip" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/rom_y1_type_b.zip"/>
         <asset id="918217582" name="rom_y2.zip" size="487322915" download_count="179" content_type="application/zip" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/rom_y2.zip"/>
         <asset id="918217586" name="SHA256SUMS.txt" size="430" download_count="10" content_type="text/plain" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/SHA256SUMS.txt"/>
-        <asset id="918217581" name="update-y1.json" size="357" download_count="53" content_type="application/json" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/update-y1.json"/>
+        <asset id="918217581" name="update-y1.json" size="357" download_count="56" content_type="application/json" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/update-y1.json"/>
         <asset id="918217589" name="update.json" size="348" download_count="54" content_type="application/json" browser_download_url="https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/update.json"/>
       </assets>
     </release>
@@ -8879,7 +8879,7 @@ Full changelog: https://github.com/JonaszPotoniec/inniclassic-y2/compare/v1.5.0.
       </assets>
     </release>
   </repository>
-  <repository name="schulzcode/Y2Player" downloads="3686" release_count="10" stars="32" icon="" icon_dark="">
+  <repository name="schulzcode/Y2Player" downloads="3687" release_count="10" stars="32" icon="" icon_dark="">
     <release id="382972860" tag_name="Release2.5" name="Y2Player V2.5" published_at="2026-09-04T19:40:36Z" prerelease="false" html_url="https://github.com/SchulzCode/Y2Player/releases/tag/Release2.5" icon_url="" icon_dark_url="">
       <body># Y2Player v2.5 - Search, FM Radio, Faster Navigation, and Playback Reliability
 
@@ -9195,7 +9195,7 @@ For FM problems, also mention whether wired headphones were connected and whethe
 Thank you to everyone who submitted issues, tested builds, provided diagnostics, and helped investigate the Y2’s different hardware revisions. Your reports directly shaped the Search interface, navigation improvements, timer redesign, playback fixes, and hardware compatibility behavior in this release.
 </body>
       <assets>
-        <asset id="544807385" name="rom_y2.zip" size="296365314" download_count="1697" content_type="application/zip" browser_download_url="https://github.com/SchulzCode/Y2Player/releases/download/Release2.5/rom_y2.zip"/>
+        <asset id="544807385" name="rom_y2.zip" size="296365314" download_count="1698" content_type="application/zip" browser_download_url="https://github.com/SchulzCode/Y2Player/releases/download/Release2.5/rom_y2.zip"/>
         <asset id="544805127" name="system.img" size="369235868" download_count="85" content_type="application/octet-stream" browser_download_url="https://github.com/SchulzCode/Y2Player/releases/download/Release2.5/system.img"/>
       </assets>
     </release>
@@ -10251,7 +10251,7 @@ adb shell rm -rf /data/data/com.innioasis.y1/code_cache/secondary-dexes/
       </assets>
     </release>
   </repository>
-  <repository name="Leska1337/better-Y" downloads="1562" release_count="3" stars="14" icon="https://github.com/Leska1337/better-Y/raw/main/screenshots/plus_logo.png" icon_dark="">
+  <repository name="Leska1337/better-Y" downloads="1566" release_count="3" stars="14" icon="https://github.com/Leska1337/better-Y/raw/main/screenshots/plus_logo.png" icon_dark="">
     <release id="469347632" tag_name="v1.2.1" name="Version v1.2.1" published_at="2026-12-04T15:37:41Z" prerelease="false" html_url="https://github.com/Leska1337/better-Y/releases/tag/v1.2.1" icon_url="https://github.com/Leska1337/better-Y/raw/main/screenshots/plus_logo.png" icon_dark_url="">
       <body>![Image](https://github.com/Leska1337/better-Y/blob/main/screenshots/1.2.0/1.2.0-header.png &quot;Header&quot;)
 
@@ -10739,7 +10739,7 @@ Type B is a Y1 that shipped from the factory with an OS older than 2.0.0. On suc
 </body>
       <assets>
         <asset id="832746253" name="better-Y_3.1.2_v1.2.1.apk" size="59897592" download_count="20" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/Leska1337/better-Y/releases/download/v1.2.1/better-Y_3.1.2_v1.2.1.apk"/>
-        <asset id="832745198" name="rom.zip" size="180919261" download_count="556" content_type="application/x-zip-compressed" browser_download_url="https://github.com/Leska1337/better-Y/releases/download/v1.2.1/rom.zip"/>
+        <asset id="832745198" name="rom.zip" size="180919261" download_count="560" content_type="application/x-zip-compressed" browser_download_url="https://github.com/Leska1337/better-Y/releases/download/v1.2.1/rom.zip"/>
         <asset id="832744014" name="rom_type_b.zip" size="180938879" download_count="15" content_type="application/x-zip-compressed" browser_download_url="https://github.com/Leska1337/better-Y/releases/download/v1.2.1/rom_type_b.zip"/>
       </assets>
     </release>
@@ -11770,7 +11770,7 @@ Install it with Updater CE (https://innioasis.app/guide.html), or flash the rele
       </assets>
     </release>
   </repository>
-  <repository name="nugget-audio/nugget-y1" downloads="5688" release_count="32" stars="13" icon="https://nugget-audio.github.io/y1/inupdater/icn.png" icon_dark="">
+  <repository name="nugget-audio/nugget-y1" downloads="5695" release_count="32" stars="13" icon="https://nugget-audio.github.io/y1/inupdater/icn.png" icon_dark="">
     <release id="491618025" tag_name="2.2.2" name="2.2.2" published_at="2026-12-21T17:57:27Z" prerelease="false" html_url="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.2.2" icon_url="https://nugget-audio.github.io/y1/inupdater/icn.png" icon_dark_url="">
       <body>_🇺🇸 EN_
 # [Welcome to Nugget/Rockbox (240p)!](https://nugget-audio.github.io/y1/) 
@@ -11812,7 +11812,7 @@ Ver 2.2.2
         <asset id="917154638" name="logo.bin" size="98733" download_count="2" content_type="application/octet-stream" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/logo.bin"/>
         <asset id="917154671" name="meui_pkg.zip" size="27451025" download_count="56" content_type="application/x-zip-compressed" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/meui_pkg.zip"/>
         <asset id="917154810" name="nugget_system.zip" size="198369439" download_count="79" content_type="application/x-zip-compressed" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/nugget_system.zip"/>
-        <asset id="917153996" name="rom.zip" size="6172639" download_count="1971" content_type="application/x-zip-compressed" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/rom.zip"/>
+        <asset id="917153996" name="rom.zip" size="6172639" download_count="1978" content_type="application/x-zip-compressed" browser_download_url="https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/rom.zip"/>
       </assets>
     </release>
     <release id="491454315" tag_name="2.2.1" name="2.2.1" published_at="2026-12-21T15:50:47Z" prerelease="false" html_url="https://github.com/Nugget-Audio/nugget-y1/releases/tag/2.2.1" icon_url="https://nugget-audio.github.io/y1/inupdater/icn.png" icon_dark_url="">
@@ -14150,7 +14150,7 @@ Fix some issues relating to the idle wake up audio silence.
       </assets>
     </release>
   </repository>
-  <repository name="y1-community/rockbox-mirror" downloads="968" release_count="26" stars="0" icon="" icon_dark="">
+  <repository name="y1-community/rockbox-mirror" downloads="971" release_count="26" stars="0" icon="" icon_dark="">
     <release id="470840860" tag_name="nightly-6b7d301" name="Portable Flashing Package: Rockbox-Y1 Nightly-12-06-2026" published_at="2026-12-06T02:37:07Z" prerelease="false" html_url="https://github.com/y1-community/rockbox-mirror/releases/tag/nightly-6b7d301" icon_url="" icon_dark_url="">
       <body>&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=rockbox-y1%2Frockbox&amp;amp;tag=nightly-6b7d301#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/rockbox-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
@@ -14594,8 +14594,8 @@ New:
 </body>
       <assets>
         <asset id="706394550" name="rockbox.apk" size="16402741" download_count="2" content_type="application/vnd.android.package-archive" browser_download_url="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rockbox.apk"/>
-        <asset id="789084177" name="rom-linux-arm64.zip" size="660397249" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom-linux-arm64.zip"/>
-        <asset id="781069919" name="rom-linux-legacy.zip" size="607064188" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom-linux-legacy.zip"/>
+        <asset id="789084177" name="rom-linux-arm64.zip" size="660397249" download_count="3" content_type="application/zip" browser_download_url="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom-linux-arm64.zip"/>
+        <asset id="781069919" name="rom-linux-legacy.zip" size="607064188" download_count="4" content_type="application/zip" browser_download_url="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom-linux-legacy.zip"/>
         <asset id="789084165" name="rom-linux.zip" size="835494179" download_count="2" content_type="application/zip" browser_download_url="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom-linux.zip"/>
         <asset id="781070449" name="rom-macos.zip" size="643066766" download_count="7" content_type="application/zip" browser_download_url="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom-macos.zip"/>
         <asset id="781069923" name="rom-windows-legacy.zip" size="608649903" download_count="3" content_type="application/zip" browser_download_url="https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.5/rom-windows-legacy.zip"/>
@@ -17058,7 +17058,7 @@ Full archive: &lt;https://innioasis.app/firmware.html?model=Q3&gt;
       </assets>
     </release>
   </repository>
-  <repository name="NoahDomingues/Lithium" downloads="1998" release_count="5" stars="11" icon="https://innioasis.app/assets/lithium_icon.jpg" icon_dark="">
+  <repository name="NoahDomingues/Lithium" downloads="1999" release_count="5" stars="11" icon="https://innioasis.app/assets/lithium_icon.jpg" icon_dark="">
     <release id="225161267" tag_name="v7.1.06.13.25" name="Lithium 7 Beta" published_at="2025-06-13T12:57:19Z" prerelease="false" html_url="https://github.com/NoahDomingues/Lithium/releases/tag/v7.1.06.13.25" icon_url="https://innioasis.app/assets/lithium_icon.jpg" icon_dark_url="">
       <body>## Lithium 7 Beta (pre-release) v7.1.06.13.25
 
@@ -17079,7 +17079,7 @@ If you have any issues, feel free to join the **[discussion](https://github.com/
 
 #### A massive thank you to **Meowing Kibble** for the new initial boot logo, and for other contributions (and for working on the speaker issue)!</body>
       <assets>
-        <asset id="263633229" name="Lithium.Beta.v7.1.06.13.25.zip" size="307094451" download_count="1484" content_type="application/x-zip-compressed" browser_download_url="https://github.com/NoahDomingues/Lithium/releases/download/v7.1.06.13.25/Lithium.Beta.v7.1.06.13.25.zip"/>
+        <asset id="263633229" name="Lithium.Beta.v7.1.06.13.25.zip" size="307094451" download_count="1485" content_type="application/x-zip-compressed" browser_download_url="https://github.com/NoahDomingues/Lithium/releases/download/v7.1.06.13.25/Lithium.Beta.v7.1.06.13.25.zip"/>
       </assets>
     </release>
     <release id="224055014" tag_name="v7.1.06.09.25" name="Lithium 7 Beta" published_at="2025-06-09T14:45:37Z" prerelease="true" html_url="https://github.com/NoahDomingues/Lithium/releases/tag/v7.1.06.09.25" icon_url="https://innioasis.app/assets/lithium_icon.jpg" icon_dark_url="">
@@ -50780,7 +50780,7 @@ Support for the full Innioasis and Timmkoo product line in Updater CE and Firmwa
       </assets>
     </release>
   </repository>
-  <repository name="y1-community/Innioasis-Updater" downloads="82815" release_count="75" stars="56" icon="" icon_dark="">
+  <repository name="y1-community/Innioasis-Updater" downloads="82842" release_count="75" stars="56" icon="" icon_dark="">
     <release id="436409733" tag_name="2.5.6.5" name="Innioasis Updater, 2.5.6.5 for Windows, Mac and Linux" published_at="2026-11-06T11:18:33Z" prerelease="false" html_url="https://github.com/y1-community/Innioasis-Updater/releases/tag/2.5.6.5" icon_url="" icon_dark_url="">
       <body>In this release changes include:
 
@@ -50797,8 +50797,8 @@ Support for the full Innioasis and Timmkoo product line in Updater CE and Firmwa
 
 *Where two firmwares are compatible with eachother, for example if coming from the original software to a newer version of the original software, or a mod of it like Better-Y or Koensayr</body>
       <assets>
-        <asset id="780387263" name="Innioasis.Updater.for.Mac.dmg" size="109258325" download_count="2902" content_type="application/x-diskcopy" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/Innioasis.Updater.for.Mac.dmg"/>
-        <asset id="780426157" name="installer.exe" size="98323238" download_count="7164" content_type="application/x-msdownload" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/installer.exe"/>
+        <asset id="780387263" name="Innioasis.Updater.for.Mac.dmg" size="109258325" download_count="2911" content_type="application/x-diskcopy" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/Innioasis.Updater.for.Mac.dmg"/>
+        <asset id="780426157" name="installer.exe" size="98323238" download_count="7180" content_type="application/x-msdownload" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/installer.exe"/>
         <asset id="788023953" name="run_linux.sh" size="53935" download_count="40" content_type="application/x-sh" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/run_linux.sh"/>
         <asset id="788023952" name="run_linux.sh.sha256" size="79" download_count="4" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/run_linux.sh.sha256"/>
         <asset id="788023949" name="UpdaterCE-arm64.appimage" size="114379272" download_count="50" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE-arm64.appimage"/>
@@ -50814,7 +50814,7 @@ Support for the full Innioasis and Timmkoo product line in Updater CE and Firmwa
         <asset id="788030637" name="UpdaterCE-Lite.tar.gz" size="228617765" download_count="9" content_type="application/x-gtar" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE-Lite.tar.gz"/>
         <asset id="788030828" name="UpdaterCE-Lite.tar.gz.sha256" size="88" download_count="9" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE-Lite.tar.gz.sha256"/>
         <asset id="780449836" name="UpdaterCE-Windows-Portable.zip" size="189956744" download_count="63" content_type="application/x-zip-compressed" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE-Windows-Portable.zip"/>
-        <asset id="788023950" name="UpdaterCE.appimage" size="247806456" download_count="1364" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE.appimage"/>
+        <asset id="788023950" name="UpdaterCE.appimage" size="247806456" download_count="1366" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE.appimage"/>
         <asset id="788023956" name="UpdaterCE.appimage.sha256" size="85" download_count="51" content_type="application/octet-stream" browser_download_url="https://github.com/y1-community/Innioasis-Updater/releases/download/2.5.6.5/UpdaterCE.appimage.sha256"/>
       </assets>
     </release>
