@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Make an app - Innioasis Updater</title>
+  <meta name="description" content="Make an app <!-- knowledge-base-scope: source-contract -- Source-contract scope. Program interface 2, in Beta 9.3.80 and later. The tool: sdk/y2app ../../sdk/y2app. The l">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-developer-app-guide.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Make an app - Innioasis Updater">
+  <meta property="og:description" content="Make an app <!-- knowledge-base-scope: source-contract -- Source-contract scope. Program interface 2, in Beta 9.3.80 and later. The tool: sdk/y2app ../../sdk/y2app. The l">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-developer-app-guide.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Make an app - Innioasis Updater">
+  <meta name="twitter:description" content="Make an app <!-- knowledge-base-scope: source-contract -- Source-contract scope. Program interface 2, in Beta 9.3.80 and later. The tool: sdk/y2app ../../sdk/y2app. The l">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-developer-app-guide.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-developer-app-guide.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Make an app</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="make-an-app">Make an app</h1>
+<!-- knowledge-base-scope: source-contract -->
+> **Source-contract scope.** Program interface 2, in Beta 9.3.80 and later. The tool:
+> [`sdk/y2app`](../../sdk/y2app). The library: [`sdk/c`](../../sdk/c). What happens underneath:
+> [Programs on Y2Linux](PROGRAMS.md).
+<p>An app is a small C or C++ program. It has the screen (480 × 360), the wheel and the buttons to itself, and with permissions also sound, the internet, the music and books on the player, and the motor. You write and try it on your computer; a player is only needed at the end.</p>
+<h2 id="1-get-the-tools">1. Get the tools</h2>
+<p>Linux, or Windows with WSL. On Debian and Ubuntu:</p>
+<pre><code class="language-sh">sudo apt install git python3 gcc libsdl2-dev pkg-config gcc-arm-linux-gnueabihf
+git clone --depth 1 https://github.com/SchulzCode/Y2Linux
+export PATH=&quot;$PATH:$PWD/Y2Linux/sdk&quot;</code></pre>
+<p>Another compiler for the player: <code>Y2_CC=/path/to/arm-…-gnueabihf-gcc</code>.</p>
+<h2 id="2-an-app-in-a-minute">2. An app in a minute</h2>
+<pre><code class="language-sh">y2app new &quot;My App&quot;
+y2app sim my-app</code></pre>
+<p>The first line makes the folder <code>my-app</code> with an app that works. The second opens it in a window:</p>
+<table><thead><tr><th>On the player</th><th>In the window</th></tr></thead><tbody><tr><td>Wheel</td><td>Up and down, or the mouse wheel</td></tr><tr><td>Select</td><td>Enter</td></tr><tr><td>Back (hold: leave)</td><td>Esc</td></tr><tr><td>Previous, Next, Play</td><td>Left, Right, Space</td></tr><tr><td>Power (screen off and on)</td><td>F1</td></tr></tbody></table>
+<p>Change <code>main.c</code>, run <code>y2app sim</code> again. Mistakes with memory stop the app there and say in which line, before they become a crash on a player.</p>
+<h2 id="3-how-an-app-is-built-up">3. How an app is built up</h2>
+<pre><code class="language-c">#include &quot;y2program.h&quot;
+
+int main(void) {
+    y2_program *p = y2_open();
+    if (!p) return 1;
+    draw(p);                              /* yours: y2_fill, y2_text, ..., then y2_present(p) */
+    for (;;) {
+        y2_event e = y2_wait(p, -1);      /* sleeps until something happens */
+        if (e.kind == Y2_END) break;      /* the player wants the app to end: save, leave */
+        if (e.kind == Y2_PRESSED) { /* e.button: Y2_SELECT, Y2_WHEEL_ON, ... */ }
+        draw(p);
+    }
+    y2_close(p);
+}</code></pre>
+<p>Two rules matter:</p>
+<ul><li><strong>On <code>Y2_END</code>, leave within five seconds.</strong> After that the player ends the app.</li><li><strong>Wait with <code>y2_wait</code>, never with a loop or <code>sleep</code>.</strong> An app that waits costs no battery. For a clock or an animation<p>give it a time (<code>y2_wait(p, 1000)</code>), and stop the animation while <code>y2_lit(p)</code> is false.</p></li></ul>
+<p>Every function is explained in <a href="https://github.com/schulzcode/y2linux/blob/HEAD/sdk/c/y2program.h" target="_blank" rel="noopener noreferrer"><code>y2program.h</code></a>.</p>
+<h2 id="4-pages-you-dont-have-to-draw">4. Pages you don&#x27;t have to draw</h2>
+<p><code>#include &quot;y2ui.h&quot;</code> for the usual ones. Each draws, waits and comes back with the answer:</p>
+<table><thead><tr><th></th><th></th></tr></thead><tbody><tr><td><code>y2_menu</code></td><td>A list to choose from</td></tr><tr><td><code>y2_message</code></td><td>A text to read, scrolled by the wheel</td></tr><tr><td><code>y2_confirm</code></td><td>A question with Cancel</td></tr><tr><td><code>y2_enter_text</code></td><td>Writing with the wheel</td></tr><tr><td><code>y2_working</code></td><td>&quot;Loading …&quot;, with or without a bar</td></tr></tbody></table>
+<p>They answer <code>Y2_WENT_BACK</code> for Back and <code>Y2_MUST_END</code> when the app has to end. Colours: <code>y2_style</code>.</p>
+<h2 id="5-permissions">5. Permissions</h2>
+<p>An app gets nothing beyond the screen and the buttons unless its <code>manifest.json</code> names it. The owner reads the list before installing, so ask for what you use and nothing else.</p>
+<table><thead><tr><th>Permission</th><th>What it gives</th><th>Functions</th></tr></thead><tbody><tr><td><code>sound</code></td><td>Playing sound, and its volume</td><td><code>y2_sound_open</code>, <code>y2_sound_write</code>, <code>y2_volume</code></td></tr><tr><td><code>network</code></td><td>The internet, while Wi-Fi is on</td><td><code>y2_fetch</code>, or sockets of your own</td></tr><tr><td><code>files</code></td><td><strong>Reading</strong> Internal Storage and the SD card</td><td><code>y2_open_file</code>, <code>y2_list</code></td></tr><tr><td><code>vibration</code></td><td>The motor</td><td><code>y2_vibrate</code></td></tr></tbody></table>
+<p>The app&#x27;s own files need none: <code>y2_save</code> and <code>y2_load</code>. They stay when the app is updated and go when it is removed.</p>
+<p>An app is a user of its own on the player. It can&#x27;t read other apps, the player&#x27;s settings or passwords, can&#x27;t change your music, can&#x27;t use Bluetooth, and can&#x27;t start or stop anything. It cannot do more by trying: a call it may not make fails with <code>EACCES</code> or <code>EPERM</code>, and very few end the app.</p>
+<p><strong>Sound.</strong> <code>y2_sound_write</code> takes what fits, about 0.2 seconds, and returns how much that was. Fill it, then <code>y2_wait(p, 40)</code>, and so on. It returns -1 when the headphones were pulled out: stop then. The player sets the output and has a ceiling on the volume. Playing with the screen off works; the player stays awake while sound is open.</p>
+<p><strong>The internet.</strong> <code>y2_fetch</code> waits for the answer, so show <code>y2_working</code> before it. Wi-Fi is often off: say so and offer to try again. Never put a secret key in an app; everyone can read it there.</p>
+<h2 id="6-manifestjson">6. manifest.json</h2>
+<pre><code class="language-json">{
+  &quot;schema&quot;: 1,
+  &quot;id&quot;: &quot;my-app&quot;,
+  &quot;name&quot;: &quot;My App&quot;,
+  &quot;version&quot;: &quot;1&quot;,
+  &quot;api&quot;: 2,
+  &quot;role&quot;: &quot;app&quot;,
+  &quot;exec&quot;: &quot;my-app&quot;,
+  &quot;description&quot;: &quot;What it does, in a sentence.&quot;,
+  &quot;permissions&quot;: [&quot;sound&quot;]
+}</code></pre>
+<p>Keep <code>id</code> for good: it is the app&#x27;s folder and its saved files. <code>version</code> is any short text. Pictures and other data go into a folder <code>assets</code>; the app finds them there (<code>fopen(&quot;assets/…&quot;)</code>). A <code>LICENSE</code> file travels along too.</p>
+<p>Put a picture named <code>icon.png</code> beside it: square, 80 to 512 pixels wide (160 is best), at most 256 KB. The player rounds its corners. Without one the app shows the first letter of its name.</p>
+<h2 id="7-on-a-player">7. On a player</h2>
+<pre><code class="language-sh">y2app install my-app --to /media/you/SDCARD</code></pre>
+<p>Then on the player: <strong>Home &gt; Apps &gt; My App &gt; Install</strong> (or hold Back on Home, then <strong>All Apps</strong>), and <strong>Open</strong>. <code>y2app pack</code> makes a zip to give to others instead; its <code>Apps</code> folder goes onto Internal Storage or the SD card.</p>
+<p>If it ends by itself, the last lines it wrote to <code>stderr</code> are on the player in <code>/data/logs/session/&lt;id&gt;/startup-last.jsonl</code>.</p>
+<h2 id="8-examples-to-copy-from">8. Examples to copy from</h2>
+<table><thead><tr><th></th><th>Shows</th></tr></thead><tbody><tr><td><a href="https://github.com/schulzcode/y2linux/blob/HEAD/sdk/hello/hello.c" target="_blank" rel="noopener noreferrer">hello</a></td><td>The smallest app</td></tr><tr><td><a href="https://github.com/schulzcode/y2linux/blob/HEAD/sdk/metronome/metronome.c" target="_blank" rel="noopener noreferrer">metronome</a></td><td>Sound that goes on with the screen off, saving</td></tr><tr><td><a href="https://github.com/schulzcode/y2linux/blob/HEAD/sdk/reader/reader.c" target="_blank" rel="noopener noreferrer">reader</a></td><td>Files, lists, a long text</td></tr><tr><td><a href="https://github.com/schulzcode/y2linux/blob/HEAD/sdk/news/news.c" target="_blank" rel="noopener noreferrer">news</a></td><td>The internet, writing with the wheel</td></tr></tbody></table>
+<p><code>y2app sim reader --files FOLDER</code> uses <code>FOLDER/internal</code> and <code>FOLDER/sd</code> as the storages.</p>
+<h2 id="9-pictures-without-a-window">9. Pictures without a window</h2>
+<p><code>screenshots.txt</code> in the app&#x27;s folder says what to press; <code>y2app sim my-app --shots pictures</code> runs it and writes PNGs:</p>
+<pre><code>wait 700
+shot 1-start
+wheel 3
+select
+wait 300
+shot 2-list
+end</code></pre>
+<p>Steps: <code>select</code>, <code>back</code>, <code>play</code>, <code>next</code>, <code>previous</code>, <code>wheel N</code> (minus: back), <code>wait MS</code>, <code>shot NAME</code>, <code>dark</code>, <code>light</code>, <code>end</code>. The store takes its pictures this way too.</p>
+<h2 id="10-into-the-store">10. Into the store</h2>
+<p>Put the source into a public Git repository and fill in the <a href="https://github.com/SchulzCode/Y2Reborn/issues/new?template=11-app.yml" target="_blank" rel="noopener noreferrer">form</a>. <a href="https://schulzcode.github.io/Y2Reborn/apps/submit.html" target="_blank" rel="noopener noreferrer">Submit an app</a> explains each field and has a list to go through before. Your app is built from that source, never from a program you send. What it has to keep to, and what happens then: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSchulzCode%2FY2Reborn%2Fblob%2Fmain%2Fdocs%2FAPP-STORE.md">The app store</a>.</p>
+<p>Before you submit, <code>y2app check</code> finds most of what the store would send back.</p>
+<h2 id="what-doesnt-work">What doesn&#x27;t work</h2>
+<ul><li><strong>Text</strong> in Chinese, Japanese, Korean, Arabic, Hebrew or Indic scripts, and emoji: the built-in letters are Latin, Greek<p>and Cyrillic. Draw your own with <code>y2_image</code> if you need them.</p></li><li><strong>In the background:</strong> an app ends when you leave it, and Reborn&#x27;s music stops while it is open.</li><li><strong>Bluetooth headphones, FM and writing to the storages.</strong></li><li><strong>Python, JavaScript, .NET and Java:</strong> the player has none of them. Rust, Go or Zig can speak the<p><a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fdeveloper%2FPROGRAMS.md%23the-session-socket&amp;anchor=the-session-socket">session&#x27;s protocol</a> themselves, for apps you share on your own; the store builds C and C++.</p></li></ul></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

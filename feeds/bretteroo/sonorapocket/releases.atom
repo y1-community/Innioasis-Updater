@@ -4,7 +4,61 @@
   <title>Release notes from Bretteroo/SonoraPocket</title>
   <link rel="alternate" type="text/html" href="https://innioasis.app/firmware.html"/>
   <link rel="self" type="application/atom+xml" href="https://innioasis.app/feeds/bretteroo/sonorapocket/releases.atom"/>
-  <updated>2026-12-27T21:03:51Z</updated>
+  <updated>2026-12-29T01:41:06Z</updated>
+  <entry>
+    <id>tag:innioasis.app,2026:Bretteroo/SonoraPocket/v0.1.1</id>
+    <updated>2026-12-29T01:41:06Z</updated>
+    <published>2026-12-29T01:41:06Z</published>
+    <title>Sonora Pocket 0.1.1</title>
+    <link rel="alternate" type="text/html" href="https://github.com/Bretteroo/SonoraPocket/releases/tag/v0.1.1"/>
+    <innioasis:tag_name>v0.1.1</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>15</innioasis:downloads>
+    <innioasis:icon_url>https://sonoracontroller.com/pocket/img/pocket-icon.png</innioasis:icon_url>
+    <link rel="enclosure" href="https://github.com/Bretteroo/SonoraPocket/releases/download/v0.1.1/sonora-pocket-y2-0.1.1.zip" title="sonora-pocket-y2-0.1.1.zip" length="221599013" type="application/zip" innioasis:download_count="3" innioasis:asset_id="962055895"/>
+    <link rel="enclosure" href="https://github.com/Bretteroo/SonoraPocket/releases/download/v0.1.1/sonora-pocket-y2-update-0.1.1.zip" title="sonora-pocket-y2-update-0.1.1.zip" length="74034397" type="application/zip" innioasis:download_count="4" innioasis:asset_id="962055885"/>
+    <content type="text">Sonora Pocket 0.1.1 fixes problems with waking up, slow speakers, long playlists, and missing pictures.
+
+## What&#x27;s new
+
+* When the player enters sleep (timing is based on your settings), it turns off the wifi radio.  When it wakes up, it now shows &quot;Reconnecting to Wi-Fi...&quot; until it can reach your speakers, usually for a few seconds. We do this because a command sent to speakers before wifi was ready wouldn&#x27;t work and would just error out anyway. You&#x27;ll see the same message if Wi-Fi drops while you&#x27;re using the player.
+* Press Back to put that message away and go on without Wi-Fi. Settings, FM Radio, and Doom don&#x27;t need it.
+* The page of a music service that has closed down now offers to remove it from Sonos. It used to send you to the Sonos app. Services like that are no longer listed when you add one, either.  Thanks CBC for getting out of the biz so I had a service to test this with.  And thanks to the Sonos team for putting dead services on the &quot;reaper&quot; subdomain so Sonora had something obvious to look for!
+* Spinning the wheel fast to jump by letter now works in long lists of Sonos Favorites, Sonos Playlists, My Radio Stations, and My Radio Shows, too.
+* Change Location is now the first row of Local Radio. It used to be the last.
+
+## Fixes
+
+* After a sleep, the player could go on showing what was playing before it, for up to half an hour. It now checks every speaker as soon as Wi-Fi is back.
+* Play, Pause, and Stop show on the screen as soon as you press them. With a speaker on weak Wi-Fi, that could take several seconds.
+* One slow speaker no longer holds up the others.
+* If a speaker doesn&#x27;t answer, the player names the room and asks you to try again. It used to show a raw network error, sometimes even when the press had worked.
+* If a speaker doesn&#x27;t take a volume change or a mute, the screen goes back to what the speaker is really set to.
+* A playlist of more than 100 songs was missing a song at every hundred, with a second All Songs row in its place. Past the first hundred, Play from Here started at the wrong song, and Edit removed or moved the wrong one.
+* A long list stays where you left it when the player sleeps. It used to jump back to its first hundred rows.
+* A long message stays inside its row.
+* Some radio stations showed part of their web address as the title. They now keep their name.
+* The player no longer looks up every speaker again each time a room starts or stops playing, which is less work for it and for your Wi-Fi.
+* The message that music was added to the queue now appears once it is there. It used to appear as soon as you pressed, even if the speaker then turned the music down.
+* When This device can&#x27;t play something, the message no longer says &quot;This browser.&quot; If a service needs a sign-in here as well as on your speakers, the message now says so and takes you to it.
+* If your system has two accounts for one music service, This device could ask you to link the service again, and some songs could be missing their cover or format badge. Both are fixed.
+* The cover of what This device played last is there again after you turn the player on. It used to stay blank.
+* Some rows had a blank square instead of a picture, like Likes and Playlists on SoundCloud. Those have SoundCloud&#x27;s own icons now, and a row without a picture shows a drawing of what it is. If a picture can&#x27;t be loaded, the player tries again by itself.
+* The songs of an album are numbered.
+* A song&#x27;s cover stays on the screen until the next one has loaded, and then fades into it. It used to go blank in between.
+* This device names the music service for every song of a list. It used to say &quot;Queue&quot; from the second song on.
+* Info &amp; Options shows the music service under its title, and the pages that pick a playlist show the song you&#x27;re adding.
+
+## Files
+
+### Innioasis Y2
+
+- `sonora-pocket-y2-0.1.1.zip` is for installing from a computer. It puts Sonora Pocket and Y2Linux 1.0 Beta 9.3.73 on the player. Updater CE downloads it for you: follow [devices/y2/INSTALL.md](https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md).
+- `sonora-pocket-y2-update-0.1.1.zip` is the update players install by themselves. You don&#x27;t need to download it.
+
+Sonora Pocket is free software under AGPL-3.0-only. It is not affiliated with Sonos, Inc. or Innioasis.
+</content>
+  </entry>
   <entry>
     <id>tag:innioasis.app,2026:Bretteroo/SonoraPocket/v0.1.0</id>
     <updated>2026-12-27T21:03:51Z</updated>
@@ -13,10 +67,10 @@
     <link rel="alternate" type="text/html" href="https://github.com/Bretteroo/SonoraPocket/releases/tag/v0.1.0"/>
     <innioasis:tag_name>v0.1.0</innioasis:tag_name>
     <innioasis:prerelease>false</innioasis:prerelease>
-    <innioasis:downloads>27</innioasis:downloads>
+    <innioasis:downloads>29</innioasis:downloads>
     <innioasis:icon_url>https://sonoracontroller.com/pocket/img/pocket-icon.png</innioasis:icon_url>
-    <link rel="enclosure" href="https://github.com/Bretteroo/SonoraPocket/releases/download/v0.1.0/sonora-pocket-y2-0.1.0.zip" title="sonora-pocket-y2-0.1.0.zip" length="221362556" type="application/zip" innioasis:download_count="8" innioasis:asset_id="954420591"/>
-    <link rel="enclosure" href="https://github.com/Bretteroo/SonoraPocket/releases/download/v0.1.0/sonora-pocket-y2-update-0.1.0.zip" title="sonora-pocket-y2-update-0.1.0.zip" length="73911617" type="application/zip" innioasis:download_count="11" innioasis:asset_id="954420588"/>
+    <link rel="enclosure" href="https://github.com/Bretteroo/SonoraPocket/releases/download/v0.1.0/sonora-pocket-y2-0.1.0.zip" title="sonora-pocket-y2-0.1.0.zip" length="221362556" type="application/zip" innioasis:download_count="9" innioasis:asset_id="954420591"/>
+    <link rel="enclosure" href="https://github.com/Bretteroo/SonoraPocket/releases/download/v0.1.0/sonora-pocket-y2-update-0.1.0.zip" title="sonora-pocket-y2-update-0.1.0.zip" length="73911617" type="application/zip" innioasis:download_count="12" innioasis:asset_id="954420588"/>
     <content type="text">Sonora Pocket 0.1.0 now has 200 visual styles to choose from, gets more out of a charge, and fixes a long list of small things.
 
 ## What&#x27;s new

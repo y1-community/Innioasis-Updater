@@ -4,7 +4,94 @@
   <title>Release notes from y1-community/sonorapocket-mirror</title>
   <link rel="alternate" type="text/html" href="https://innioasis.app/firmware.html"/>
   <link rel="self" type="application/atom+xml" href="https://innioasis.app/feeds/y1-community/sonorapocket-mirror/releases.atom"/>
-  <updated>2026-12-27T23:46:54Z</updated>
+  <updated>2026-12-29T03:04:36Z</updated>
+  <entry>
+    <id>tag:innioasis.app,2026:y1-community/sonorapocket-mirror/v0.1.1</id>
+    <updated>2026-12-29T03:04:36Z</updated>
+    <published>2026-12-29T03:04:36Z</published>
+    <title>Portable Flashing Package: Sonora Pocket 0.1.1</title>
+    <link rel="alternate" type="text/html" href="https://github.com/y1-community/sonorapocket-mirror/releases/tag/v0.1.1"/>
+    <innioasis:tag_name>v0.1.1</innioasis:tag_name>
+    <innioasis:prerelease>false</innioasis:prerelease>
+    <innioasis:downloads>8</innioasis:downloads>
+    <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.1/sonora-pocket-y2-0.1.1-linux-arm64.zip" title="sonora-pocket-y2-0.1.1-linux-arm64.zip" length="348689309" type="application/zip" innioasis:download_count="1" innioasis:asset_id="962424962"/>
+    <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.1/sonora-pocket-y2-0.1.1-linux-legacy.zip" title="sonora-pocket-y2-0.1.1-linux-legacy.zip" length="295356304" type="application/zip" innioasis:download_count="1" innioasis:asset_id="962424957"/>
+    <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.1/sonora-pocket-y2-0.1.1-linux.zip" title="sonora-pocket-y2-0.1.1-linux.zip" length="523786239" type="application/zip" innioasis:download_count="1" innioasis:asset_id="962424955"/>
+    <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.1/sonora-pocket-y2-0.1.1-macos.zip" title="sonora-pocket-y2-0.1.1-macos.zip" length="331358884" type="application/zip" innioasis:download_count="1" innioasis:asset_id="962426025"/>
+    <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.1/sonora-pocket-y2-0.1.1-windows-legacy.zip" title="sonora-pocket-y2-0.1.1-windows-legacy.zip" length="296942021" type="application/zip" innioasis:download_count="1" innioasis:asset_id="962424956"/>
+    <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.1/sonora-pocket-y2-0.1.1-windows.zip" title="sonora-pocket-y2-0.1.1-windows.zip" length="411849001" type="application/zip" innioasis:download_count="1" innioasis:asset_id="962424960"/>
+    <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.1/sonora-pocket-y2-0.1.1.zip" title="sonora-pocket-y2-0.1.1.zip" length="221094177" type="application/zip" innioasis:download_count="1" innioasis:asset_id="962426349"/>
+    <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.1/sonora-pocket-y2-update-0.1.1.zip" title="sonora-pocket-y2-update-0.1.1.zip" length="73748519" type="application/zip" innioasis:download_count="1" innioasis:asset_id="962426470"/>
+    <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.1/stats.txt" title="stats.txt" length="4448" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="962591868"/>
+    <content type="text">&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/guide.html?repo=Bretteroo%2FSonoraPocket&amp;amp;tag=v0.1.1#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/sonorapocket-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+### Downloads
+
+**Y2 · Stock**
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=Bretteroo%2FSonoraPocket&amp;amp;tag=v0.1.1&amp;amp;asset=sonora-pocket-y2-0.1.1.zip&amp;amp;platform=windows&amp;amp;mirror=y1-community%2Fsonorapocket-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/sonorapocket-mirror/main/.mirror-assets/release-button-windows.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Windows for Y2 · Stock - x86-64 · portable package&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=Bretteroo%2FSonoraPocket&amp;amp;tag=v0.1.1&amp;amp;asset=sonora-pocket-y2-0.1.1.zip&amp;amp;platform=windows-legacy&amp;amp;mirror=y1-community%2Fsonorapocket-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/sonorapocket-mirror/main/.mirror-assets/release-button-windows-legacy.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Windows 7 for Y2 · Stock - XP/7/8.1 · SP Flash Tool guide&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=Bretteroo%2FSonoraPocket&amp;amp;tag=v0.1.1&amp;amp;asset=sonora-pocket-y2-0.1.1.zip&amp;amp;platform=linux&amp;amp;mirror=y1-community%2Fsonorapocket-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/sonorapocket-mirror/main/.mirror-assets/release-button-linux.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Linux for Y2 · Stock - x86-64 · portable package&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=Bretteroo%2FSonoraPocket&amp;amp;tag=v0.1.1&amp;amp;asset=sonora-pocket-y2-0.1.1.zip&amp;amp;platform=linux-arm64&amp;amp;mirror=y1-community%2Fsonorapocket-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/sonorapocket-mirror/main/.mirror-assets/release-button-linux-arm64.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for Linux arm64 for Y2 · Stock - portable package&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=Bretteroo%2FSonoraPocket&amp;amp;tag=v0.1.1&amp;amp;asset=sonora-pocket-y2-0.1.1.zip&amp;amp;platform=linux-legacy&amp;amp;mirror=y1-community%2Fsonorapocket-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/sonorapocket-mirror/main/.mirror-assets/release-button-linux-legacy.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for 32-bit Linux for Y2 · Stock - pre-AppImage · SP Flash Tool&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://innioasis.app/firmware.html?repo=Bretteroo%2FSonoraPocket&amp;amp;tag=v0.1.1&amp;amp;asset=sonora-pocket-y2-0.1.1.zip&amp;amp;platform=macos&amp;amp;mirror=y1-community%2Fsonorapocket-mirror&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/sonorapocket-mirror/main/.mirror-assets/release-button-macos.svg&quot; width=&quot;400&quot; alt=&quot;Download .zip for macOS 12+ for Y2 · Stock - Intel + Apple silicon&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+---
+
+Sonora Pocket 0.1.1 fixes problems with waking up, slow speakers, long playlists, and missing pictures.
+
+## What&#x27;s new
+
+* When the player enters sleep (timing is based on your settings), it turns off the wifi radio.  When it wakes up, it now shows &quot;Reconnecting to Wi-Fi...&quot; until it can reach your speakers, usually for a few seconds. We do this because a command sent to speakers before wifi was ready wouldn&#x27;t work and would just error out anyway. You&#x27;ll see the same message if Wi-Fi drops while you&#x27;re using the player.
+* Press Back to put that message away and go on without Wi-Fi. Settings, FM Radio, and Doom don&#x27;t need it.
+* The page of a music service that has closed down now offers to remove it from Sonos. It used to send you to the Sonos app. Services like that are no longer listed when you add one, either.  Thanks CBC for getting out of the biz so I had a service to test this with.  And thanks to the Sonos team for putting dead services on the &quot;reaper&quot; subdomain so Sonora had something obvious to look for!
+* Spinning the wheel fast to jump by letter now works in long lists of Sonos Favorites, Sonos Playlists, My Radio Stations, and My Radio Shows, too.
+* Change Location is now the first row of Local Radio. It used to be the last.
+
+## Fixes
+
+* After a sleep, the player could go on showing what was playing before it, for up to half an hour. It now checks every speaker as soon as Wi-Fi is back.
+* Play, Pause, and Stop show on the screen as soon as you press them. With a speaker on weak Wi-Fi, that could take several seconds.
+* One slow speaker no longer holds up the others.
+* If a speaker doesn&#x27;t answer, the player names the room and asks you to try again. It used to show a raw network error, sometimes even when the press had worked.
+* If a speaker doesn&#x27;t take a volume change or a mute, the screen goes back to what the speaker is really set to.
+* A playlist of more than 100 songs was missing a song at every hundred, with a second All Songs row in its place. Past the first hundred, Play from Here started at the wrong song, and Edit removed or moved the wrong one.
+* A long list stays where you left it when the player sleeps. It used to jump back to its first hundred rows.
+* A long message stays inside its row.
+* Some radio stations showed part of their web address as the title. They now keep their name.
+* The player no longer looks up every speaker again each time a room starts or stops playing, which is less work for it and for your Wi-Fi.
+* The message that music was added to the queue now appears once it is there. It used to appear as soon as you pressed, even if the speaker then turned the music down.
+* When This device can&#x27;t play something, the message no longer says &quot;This browser.&quot; If a service needs a sign-in here as well as on your speakers, the message now says so and takes you to it.
+* If your system has two accounts for one music service, This device could ask you to link the service again, and some songs could be missing their cover or format badge. Both are fixed.
+* The cover of what This device played last is there again after you turn the player on. It used to stay blank.
+* Some rows had a blank square instead of a picture, like Likes and Playlists on SoundCloud. Those have SoundCloud&#x27;s own icons now, and a row without a picture shows a drawing of what it is. If a picture can&#x27;t be loaded, the player tries again by itself.
+* The songs of an album are numbered.
+* A song&#x27;s cover stays on the screen until the next one has loaded, and then fades into it. It used to go blank in between.
+* This device names the music service for every song of a list. It used to say &quot;Queue&quot; from the second song on.
+* Info &amp; Options shows the music service under its title, and the pages that pick a playlist show the song you&#x27;re adding.
+
+## Files
+
+### Innioasis Y2
+
+- `sonora-pocket-y2-0.1.1.zip` is for installing from a computer. It puts Sonora Pocket and Y2Linux 1.0 Beta 9.3.73 on the player. Updater CE downloads it for you: follow [devices/y2/INSTALL.md](https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md).
+- `sonora-pocket-y2-update-0.1.1.zip` is the update players install by themselves. You don&#x27;t need to download it.
+
+Sonora Pocket is free software under AGPL-3.0-only. It is not affiliated with Sonos, Inc. or Innioasis.
+
+&lt;!-- portable-mirror:{&quot;assets&quot;:[{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;sonora-pocket-y2-0.1.1-windows.zip&quot;,&quot;platform&quot;:&quot;windows&quot;,&quot;sha256&quot;:&quot;725f12d1b26048a35f51ab151efaa8a51c90345f1febeae5c365aeae6b70f949&quot;,&quot;size&quot;:411849001,&quot;source_asset&quot;:&quot;sonora-pocket-y2-0.1.1.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;sonora-pocket-y2-0.1.1-windows-legacy.zip&quot;,&quot;platform&quot;:&quot;windows-legacy&quot;,&quot;sha256&quot;:&quot;f94645dbbe2e6b6953d07739407cefeb0c7c0bc4650e0b15dfb775ce713c94e9&quot;,&quot;size&quot;:296942021,&quot;source_asset&quot;:&quot;sonora-pocket-y2-0.1.1.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;sonora-pocket-y2-0.1.1-linux.zip&quot;,&quot;platform&quot;:&quot;linux&quot;,&quot;sha256&quot;:&quot;41e7655bf604999b5ab6d4fd7f5ad15d7e71473899c48e7b68d21f67e63f9e2c&quot;,&quot;size&quot;:523786239,&quot;source_asset&quot;:&quot;sonora-pocket-y2-0.1.1.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;sonora-pocket-y2-0.1.1-linux-arm64.zip&quot;,&quot;platform&quot;:&quot;linux-arm64&quot;,&quot;sha256&quot;:&quot;c146831ae72ab93ce14a761be6b1ccb9bdb52d8336fad4019da015bbd558addf&quot;,&quot;size&quot;:348689309,&quot;source_asset&quot;:&quot;sonora-pocket-y2-0.1.1.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;sonora-pocket-y2-0.1.1-linux-legacy.zip&quot;,&quot;platform&quot;:&quot;linux-legacy&quot;,&quot;sha256&quot;:&quot;22ca032f4ccdab4cf79e7f3a97ac602df45ad4411d0148bffe31d97c025a77be&quot;,&quot;size&quot;:295356304,&quot;source_asset&quot;:&quot;sonora-pocket-y2-0.1.1.zip&quot;,&quot;type&quot;:&quot;Stock&quot;},{&quot;model&quot;:&quot;Y2&quot;,&quot;name&quot;:&quot;sonora-pocket-y2-0.1.1-macos.zip&quot;,&quot;platform&quot;:&quot;macos&quot;,&quot;sha256&quot;:&quot;4c93072ee7beba3bfc8241e46c697f5f1896fe6062c0ec5c70737fc47bbbdb31&quot;,&quot;size&quot;:331358884,&quot;source_asset&quot;:&quot;sonora-pocket-y2-0.1.1.zip&quot;,&quot;type&quot;:&quot;Stock&quot;}],&quot;built_at&quot;:&quot;2026-12-29T03:04:35Z&quot;,&quot;button_assets&quot;:[{&quot;name&quot;:&quot;release-button-updater.svg&quot;,&quot;size&quot;:1540},{&quot;name&quot;:&quot;release-button-windows.svg&quot;,&quot;size&quot;:1522},{&quot;name&quot;:&quot;release-button-windows-legacy.svg&quot;,&quot;size&quot;:1536},{&quot;name&quot;:&quot;release-button-linux.svg&quot;,&quot;size&quot;:1518},{&quot;name&quot;:&quot;release-button-linux-arm64.svg&quot;,&quot;size&quot;:1510},{&quot;name&quot;:&quot;release-button-linux-legacy.svg&quot;,&quot;size&quot;:1538},{&quot;name&quot;:&quot;release-button-macos.svg&quot;,&quot;size&quot;:1516}],&quot;failures&quot;:[],&quot;fingerprint&quot;:&quot;bd1683c1dded2e85b04fc316fc610fe51161a13df8f4760edf714d7c28be6eb5&quot;,&quot;original_asset_sizes&quot;:{&quot;sonora-pocket-y2-0.1.1.zip&quot;:221094177,&quot;sonora-pocket-y2-update-0.1.1.zip&quot;:73748519},&quot;original_assets&quot;:[&quot;sonora-pocket-y2-0.1.1.zip&quot;,&quot;sonora-pocket-y2-update-0.1.1.zip&quot;],&quot;platforms&quot;:{&quot;linux&quot;:&quot;b8fe8ae5b40fd8f625ada94618436355b2400a3b83fe5a56046e562f53bb3579&quot;,&quot;linux-arm64&quot;:&quot;b31708de4bec75b0d911d139fa3b9b2257fe35e9d6b50f576f7cd5d019dac4ab&quot;,&quot;linux-legacy&quot;:&quot;33e1d4e0ce5e2188b89ae1c591ef11b6775c841724667620884ede5704e2c122&quot;,&quot;macos&quot;:&quot;59d6e09bdf1c3a032ba8e93ba30a3d435ddb1e7572e78a4e19196fa82a3386df&quot;,&quot;windows&quot;:&quot;e3b87c1e3eda0617f22f296b93dcb61d16a65fa73b699ffb4c0373a7ed59707f&quot;,&quot;windows-legacy&quot;:&quot;1eaf2df17e4fe5a275fe622387f66957d9718e58bf95c3db483b936155f5b141&quot;},&quot;skipped&quot;:[{&quot;name&quot;:&quot;sonora-pocket-y2-update-0.1.1.zip&quot;,&quot;reason&quot;:&quot;no scatter file&quot;}],&quot;source_fingerprint&quot;:&quot;d6a88d413c24d064dd023e8381cf6a793d774947c7292edf161a4cb06ba25512&quot;,&quot;stats&quot;:{&quot;baseline&quot;:{},&quot;generated_at&quot;:&quot;2026-12-29T03:04:35Z&quot;,&quot;retired&quot;:{}},&quot;updater&quot;:{&quot;linux&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable.zip&quot;,&quot;size&quot;:304397377,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-arm64&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Linux-Portable-arm64.zip&quot;,&quot;size&quot;:128413832,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;linux-legacy&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;flash_tool_linux.zip&quot;,&quot;size&quot;:73234593,&quot;tag&quot;:&quot;flash_tool&quot;},&quot;macos&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;Innioasis.Updater.for.Mac.dmg&quot;,&quot;size&quot;:109258325,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows&quot;:{&quot;driver&quot;:null,&quot;name&quot;:&quot;UpdaterCE-Windows-Portable.zip&quot;,&quot;size&quot;:189956744,&quot;tag&quot;:&quot;2.5.6.5&quot;},&quot;windows-legacy&quot;:{&quot;driver&quot;:{&quot;digest&quot;:&quot;sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98&quot;,&quot;id&quot;:735816514,&quot;name&quot;:&quot;1.Install.Driver.First.and.Reboot.PC.exe&quot;,&quot;repo&quot;:&quot;y1-community/innioasis-updater&quot;,&quot;size&quot;:9534578,&quot;tag&quot;:&quot;flash_tool&quot;,&quot;updated_at&quot;:&quot;2026-11-11T14:32:21Z&quot;,&quot;url&quot;:&quot;https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe&quot;},&quot;name&quot;:&quot;flash_tool_windows.zip&quot;,&quot;size&quot;:65386356,&quot;tag&quot;:&quot;flash_tool&quot;}},&quot;v&quot;:17} --&gt;
+</content>
+  </entry>
   <entry>
     <id>tag:innioasis.app,2026:y1-community/sonorapocket-mirror/v0.1.0</id>
     <updated>2026-12-27T23:46:54Z</updated>
@@ -22,7 +109,7 @@
     <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.0/sonora-pocket-y2-0.1.0-windows.zip" title="sonora-pocket-y2-0.1.0-windows.zip" length="411628006" type="application/zip" innioasis:download_count="1" innioasis:asset_id="955089472"/>
     <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.0/sonora-pocket-y2-0.1.0.zip" title="sonora-pocket-y2-0.1.0.zip" length="220873185" type="application/zip" innioasis:download_count="1" innioasis:asset_id="955090230"/>
     <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.0/sonora-pocket-y2-update-0.1.0.zip" title="sonora-pocket-y2-update-0.1.0.zip" length="73631205" type="application/zip" innioasis:download_count="1" innioasis:asset_id="955090486"/>
-    <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.0/stats.txt" title="stats.txt" length="4453" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="960618055"/>
+    <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.0/stats.txt" title="stats.txt" length="4453" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="962591700"/>
     <content type="text">&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=Bretteroo%2FSonoraPocket&amp;amp;tag=v0.1.0#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/sonorapocket-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;
@@ -124,7 +211,7 @@ Sonora Pocket is free software under AGPL-3.0-only. It is not affiliated with So
     <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.4/sonora-pocket-y2-0.0.4-windows.zip" title="sonora-pocket-y2-0.0.4-windows.zip" length="328681975" type="application/zip" innioasis:download_count="1" innioasis:asset_id="931963066"/>
     <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.4/sonora-pocket-y2-0.0.4.zip" title="sonora-pocket-y2-0.0.4.zip" length="137926842" type="application/zip" innioasis:download_count="1" innioasis:asset_id="931964912"/>
     <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.4/sonora-pocket-y2-update-0.0.4.zip" title="sonora-pocket-y2-update-0.0.4.zip" length="64274761" type="application/zip" innioasis:download_count="1" innioasis:asset_id="931965034"/>
-    <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.4/stats.txt" title="stats.txt" length="4454" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="960617838"/>
+    <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.4/stats.txt" title="stats.txt" length="4454" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="962591540"/>
     <content type="text">&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=Bretteroo%2FSonoraPocket&amp;amp;tag=v0.0.4#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/sonorapocket-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;
@@ -194,7 +281,7 @@ Sonora Pocket is free software under AGPL-3.0-only. It is not affiliated with So
     <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.3/sonora-pocket-y2-0.0.3-windows.zip" title="sonora-pocket-y2-0.0.3-windows.zip" length="328538912" type="application/zip" innioasis:download_count="1" innioasis:asset_id="931945439"/>
     <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.3/sonora-pocket-y2-0.0.3.zip" title="sonora-pocket-y2-0.0.3.zip" length="137783777" type="application/zip" innioasis:download_count="1" innioasis:asset_id="931946612"/>
     <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.3/sonora-pocket-y2-update-0.0.3.zip" title="sonora-pocket-y2-update-0.0.3.zip" length="64135658" type="application/zip" innioasis:download_count="1" innioasis:asset_id="931946827"/>
-    <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.3/stats.txt" title="stats.txt" length="4453" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="960617664"/>
+    <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.3/stats.txt" title="stats.txt" length="4453" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="962591374"/>
     <content type="text">&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=Bretteroo%2FSonoraPocket&amp;amp;tag=v0.0.3#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/sonorapocket-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;
@@ -270,7 +357,7 @@ Sonora Pocket is free software under AGPL-3.0-only. It is not affiliated with So
     <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.2/sonora-pocket-y2-0.0.2-windows.zip" title="sonora-pocket-y2-0.0.2-windows.zip" length="327866290" type="application/zip" innioasis:download_count="1" innioasis:asset_id="931927997"/>
     <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.2/sonora-pocket-y2-0.0.2.zip" title="sonora-pocket-y2-0.0.2.zip" length="137107219" type="application/zip" innioasis:download_count="1" innioasis:asset_id="931929144"/>
     <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.2/sonora-pocket-y2-update-0.0.2.zip" title="sonora-pocket-y2-update-0.0.2.zip" length="63475549" type="application/zip" innioasis:download_count="1" innioasis:asset_id="931929305"/>
-    <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.2/stats.txt" title="stats.txt" length="4451" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="960617517"/>
+    <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.2/stats.txt" title="stats.txt" length="4451" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="962591225"/>
     <content type="text">&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=Bretteroo%2FSonoraPocket&amp;amp;tag=v0.0.2#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/sonorapocket-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;
@@ -344,7 +431,7 @@ Sonora Pocket is free software under AGPL-3.0-only. It is not affiliated with So
     <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.1/Sonora-Pocket-Y2-0.0.1-windows-legacy.zip" title="Sonora-Pocket-Y2-0.0.1-windows-legacy.zip" length="212769320" type="application/zip" innioasis:download_count="1" innioasis:asset_id="931910769"/>
     <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.1/Sonora-Pocket-Y2-0.0.1-windows.zip" title="Sonora-Pocket-Y2-0.0.1-windows.zip" length="327676306" type="application/zip" innioasis:download_count="1" innioasis:asset_id="931910753"/>
     <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.1/Sonora-Pocket-Y2-0.0.1.zip" title="Sonora-Pocket-Y2-0.0.1.zip" length="200196889" type="application/zip" innioasis:download_count="1" innioasis:asset_id="931911627"/>
-    <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.1/stats.txt" title="stats.txt" length="3991" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="960617365"/>
+    <link rel="enclosure" href="https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.1/stats.txt" title="stats.txt" length="3991" type="text/plain; charset=utf-8" innioasis:download_count="0" innioasis:asset_id="962591076"/>
     <content type="text">&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://innioasis.app/guide.html?repo=Bretteroo%2FSonoraPocket&amp;amp;tag=v0.0.1#download-updater&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/y1-community/sonorapocket-mirror/main/.mirror-assets/release-button-updater.svg&quot; width=&quot;400&quot; alt=&quot;Get it on Updater CE - with guided install&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;

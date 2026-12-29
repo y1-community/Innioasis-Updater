@@ -26,17 +26,17 @@
   <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Roadmap gap audit - Innioasis Updater</title>
-  <meta name="description" content="Roadmap gap audit Programs: Reborn separated from the platform — admission, 2026-12-27 Boundary. Production scope: replacement front ends and installed apps move from "Af">
+  <meta name="description" content="Roadmap gap audit Apps for everyone: isolation, SDK and store — admission, 2026-12-29 Boundary. Production scope: apps change from "root, install only what you trust" to">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-planning-roadmap-gap-audit.html">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Innioasis Updater">
   <meta property="og:title" content="Roadmap gap audit - Innioasis Updater">
-  <meta property="og:description" content="Roadmap gap audit Programs: Reborn separated from the platform — admission, 2026-12-27 Boundary. Production scope: replacement front ends and installed apps move from "Af">
+  <meta property="og:description" content="Roadmap gap audit Apps for everyone: isolation, SDK and store — admission, 2026-12-29 Boundary. Production scope: apps change from "root, install only what you trust" to">
   <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-planning-roadmap-gap-audit.html">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Roadmap gap audit - Innioasis Updater">
-  <meta name="twitter:description" content="Roadmap gap audit Programs: Reborn separated from the platform — admission, 2026-12-27 Boundary. Production scope: replacement front ends and installed apps move from "Af">
+  <meta name="twitter:description" content="Roadmap gap audit Apps for everyone: isolation, SDK and store — admission, 2026-12-29 Boundary. Production scope: apps change from "root, install only what you trust" to">
   <link rel="icon" href="../y1_illustration.png">
   <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
   <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
@@ -51,6 +51,11 @@
 <a class="lumen-skip-link" href="#main">Skip to content</a>
 <div id="nav-root"></div>
 <main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Roadmap gap audit</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="roadmap-gap-audit">Roadmap gap audit</h1>
+<h2 id="apps-for-everyone-isolation-sdk-and-store--admission-2026-12-29">Apps for everyone: isolation, SDK and store — admission, 2026-12-29</h2>
+<p><strong>Boundary.</strong> Production scope: apps change from &quot;root, install only what you trust&quot; to isolated programs with permissions, an SDK and a store (owner&#x27;s word, 2026-12-29). Kernel: two options, <code>CONFIG_SECCOMP</code> and <code>CONFIG_SECCOMP_FILTER</code>. No memory layout, partition or <code>/data</code> schema change. Plan: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fplanning%2FAPP-PLATFORM-PLAN.md">APP-PLATFORM-PLAN.md</a>.</p>
+<p><strong>Evidence.</strong> Owner&#x27;s player, read over SSH on 2026-12-29: release 1.0.0-beta.9.3.79, kernel 6.18.56, one app installed (<code>hello</code>, root). Nodes of the eMMC, I2C, input, sound and display are root&#x27;s, mode 0600; no setuid file; <code>/data</code> is <code>nosuid,nodev</code>. Open to any user today: the system bus socket, <code>/media/internal</code>, some folders of <code>/data</code>, the kernel log. The kernel has neither seccomp, namespaces, cgroups nor an LSM. Image is 11.1 of 12 MiB.</p>
+<table><thead><tr><th>Area</th><th>Before</th><th>Plan</th></tr></thead><tbody><tr><td>An app&#x27;s rights</td><td>root</td><td>own user, no privileges, seccomp, limits</td></tr><tr><td>Files, sound, network</td><td>everything</td><td>by permission, named before installing</td></tr><tr><td>Developer&#x27;s side</td><td>C library with libdrm, one page</td><td>SDK with simulator, tool, examples, guide</td></tr><tr><td>Getting apps</td><td>by hand</td><td>by hand, and a signed store built from public source</td></tr></tbody></table>
+<p><strong>Gate decision.</strong> Source work, offline qualification and an image build are admitted. Milestones stay as they are. Flashing, pushing, publishing and putting the store online wait for the owner. The checks in the plan&#x27;s &quot;Before a release&quot; are open until done on a player.</p>
 <h2 id="programs-reborn-separated-from-the-platform--admission-2026-12-27">Programs: Reborn separated from the platform — admission, 2026-12-27</h2>
 <p><strong>Boundary.</strong> Production scope: replacement front ends and installed apps move from &quot;After 1.0&quot; into the platform (owner decision, 2026-12-27; Y2Linux #189, #183, Y2Reborn #260). No memory layout, kernel, partition or <code>/data</code> schema change. Plan: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fplanning%2FPROGRAMS-PLAN.md">PROGRAMS-PLAN.md</a>.</p>
 <p><strong>Evidence.</strong> Owner&#x27;s player, read over SSH on 2026-12-27: release 1.0.0-beta.9.3.72 (sequence 23000), update state Acknowledged; root 325 MB free, <code>/data</code> 341 MB free of 770 MB, mounted <code>nosuid,nodev</code> (programs can run there); <code>/media/internal</code> and <code>/media/sd</code> are <code>noexec</code>; <code>/data/apps</code> exists since the first data layout and is empty; Back is on <code>event0</code>, Power on <code>event1</code>. 9.3.73 is published and not device-tested.</p>

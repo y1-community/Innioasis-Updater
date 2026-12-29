@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The app store - Innioasis Updater</title>
+  <meta name="description" content="The app store People find apps under Home → Apps → Get Apps on the player and on the website https://schulzcode.github.io/Y2Reborn/apps/, and share their own with Submit">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2reborn-docs-app-store.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="The app store - Innioasis Updater">
+  <meta property="og:description" content="The app store People find apps under Home → Apps → Get Apps on the player and on the website https://schulzcode.github.io/Y2Reborn/apps/, and share their own with Submit">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2reborn-docs-app-store.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The app store - Innioasis Updater">
+  <meta name="twitter:description" content="The app store People find apps under Home → Apps → Get Apps on the player and on the website https://schulzcode.github.io/Y2Reborn/apps/, and share their own with Submit">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2reborn-docs-app-store.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2reborn-docs-app-store.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../post-install/index.html">← All documentation</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Y2Reborn</p><h1>The app store</h1><p class="lumen-lead">Documentation published by SchulzCode/Y2Reborn.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../post-install/index.html">All documentation →</a><a class="lumen-button" href="../post-install/index.html">All documentation</a></div></header><article class="lumen-doc-body"><h1 id="the-app-store">The app store</h1>
+<p>People find apps under <strong>Home → Apps → Get Apps</strong> on the player and on the <a href="https://schulzcode.github.io/Y2Reborn/apps/" target="_blank" rel="noopener noreferrer">website</a>, and share their own with <a href="https://schulzcode.github.io/Y2Reborn/apps/submit.html" target="_blank" rel="noopener noreferrer">Submit an app</a>, where every step is explained. It works like the <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSchulzCode%2FY2Reborn%2Fblob%2Fmain%2Fdocs%2FSKIN-STORE.md">skin store</a>: everything lies in this repository and on its GitHub Pages, with no server and no secret on GitHub. The store opened empty with Beta 9.3.80. How to make an app: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSchulzCode%2FY2Linux%2Fblob%2Fmain%2Fdocs%2Fdeveloper%2FAPP-GUIDE.md">the guide</a>.</p>
+<p>A skin is data. <strong>An app is a program</strong>, so three things are different: it runs locked in, only its source is accepted, and a person reads that source.</p>
+<h2 id="what-an-app-has-to-be">What an app has to be</h2>
+<ul><li>Made with the SDK, in C or C++, and built by <code>y2app build</code> alone. A <code>Makefile</code> or a finished program in it is ignored or<p>refused; libraries you use go in as source.</p></li><li><code>&quot;api&quot;: 2</code>, <code>&quot;role&quot;: &quot;app&quot;</code>, a <code>description</code>, and no <code>full_access</code>.</li><li>Source in a public repository on GitHub, GitLab or Codeberg, under one of the form&#x27;s licences.</li><li>Only the permissions it needs. With <code>network</code>, the form says which servers it talks to and what it sends there.</li><li>At most 8 MB packed. <code>assets</code> may hold pictures, sounds, texts, fonts and data.</li><li><code>screenshots.txt</code> with at least one <code>shot</code>: those are its pictures in the store.</li><li>Nothing that hides what it does, copies someone&#x27;s work, collects what people do, or needs a paid key in its code.</li></ul>
+<p><code>y2app check</code> finds the first two, and <code>y2app sim --shots pictures</code> shows the pictures.</p>
+<h2 id="from-a-maker-to-a-player">From a maker to a player</h2>
+<ol><li><strong>The <a href="https://github.com/SchulzCode/Y2Reborn/issues/new?template=11-app.yml" target="_blank" rel="noopener noreferrer">form</a>.</strong> Repository, commit or tag, folder, licence, and what the app does.</li><li><strong><a href="https://github.com/SchulzCode/Y2Reborn/blob/main/.github/workflows/app.yml" target="_blank" rel="noopener noreferrer"><code>app.yml</code></a></strong> fetches the source, builds it and runs it in the simulator, then opens a pull<p>request with the source in <code>community-apps/&lt;id&gt;/</code> and the pictures, or answers in the issue what to fix. After a fix the maker edits the issue or writes <code>/check</code>.</p></li><li><strong>The maintainer</strong> reads the code. The pull request lists the permissions, marks new ones, and has the list of what to<p>check. Merging accepts the app; closing declines it. Merging alone puts nothing in the store.</p></li><li><strong><code>python3 tools/apps/apps.py publish</code></strong> on the maintainer&#x27;s computer builds every new or changed app from<p><code>community-apps/</code>, signs it, and puts it into <code>site/apps/store/</code>. With the push of <code>main</code> it is on the players.</p></li></ol>
+<p>A new version goes the same way: the form again, or the same issue while it is open. Only the person who submitted an app can send a new version of it.</p>
+<h2 id="what-protects-the-player">What protects the player</h2>
+<table><thead><tr><th>Where</th><th>What</th></tr></thead><tbody><tr><td>Submission</td><td>Only source, texts and assets with plain names; no links and no finished programs. Code with characters that make it look different from what it does is refused (<code>app_source.py</code>).</td></tr><tr><td>GitHub</td><td>The job that builds a stranger&#x27;s code can only read this public repository. The job that may write builds and runs nothing, and checks every file of the source again. Neither runs a script from a submission, and text of an issue never reaches a shell line.</td></tr><tr><td>Review</td><td>A person reads the source. This is the only part that can tell whether an app is honest.</td></tr><tr><td>Publishing</td><td>The program is built from the merged source, in a sandbox without network, home or other processes, with 2 GB of memory at most. <strong>No program that anybody sent, and none that GitHub built, is ever signed.</strong> <code>catalog.signed</code> names each file with its size and SHA-256 and is signed with an Ed25519 key that signs apps alone and is only on the maintainer&#x27;s computer.</td></tr><tr><td>Player, installing</td><td><code>reborn-store</code> reads the list only when the signature holds and refuses one older than the newest it has seen; checks size and SHA-256; takes plain files only; and refuses an app that asks for anything the page didn&#x27;t show. The platform copies it and renames it into place, so a power cut leaves the old app or the new one.</td></tr><tr><td>Player, running</td><td>The app is a user of its own with no rights, behind a system call filter, and gets the devices and files of its permissions only (Y2Linux <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSchulzCode%2FY2Linux%2Fblob%2Fmain%2Fdocs%2Fdeveloper%2FPROGRAMS.md">PROGRAMS.md</a>). It can&#x27;t write to the storages, the settings or the system, can&#x27;t grab the buttons, and can&#x27;t keep Back or Power from working. A player that can&#x27;t do this opens no app.</td></tr><tr><td>Taking back</td><td><code>withdraw</code> removes an app; players that have it show why, and don&#x27;t open it any more, from the next time they see the list.</td></tr></tbody></table>
+<p>What stays possible: an app with <code>network</code> <strong>and</strong> <code>files</code> could send files away. Reading the code is what finds that, and the player shows both permissions before it installs. A hole in the Linux kernel could let an app out.</p>
+<h2 id="on-the-player">On the player</h2>
+<ul><li>What an app may use stands on its page before Install. An update that wants more says &quot;New in this version&quot;.</li><li>The list is asked for when Get Apps opens, and when Apps opens with an app from the store on the player, at most every ten<p>minutes. Nothing is fetched in the background. The last list is kept, so an app that was taken back stays closed offline.</p></li><li>An app copied by hand into <code>Apps</code> isn&#x27;t from the store and says so. One with full access asks first.</li><li><code>store.json</code> in an installed app holds its revision; <code>y2-platform app list</code> tells it as <code>store_revision</code>.</li></ul>
+<h2 id="the-maintainers-commands">The maintainer&#x27;s commands</h2>
+<pre><code>tools/apps/apps.py check FOLDER [--shots DIR]     would it be accepted? builds it and takes its pictures
+tools/apps/apps.py publish                        new and changed apps into the store, built and signed
+tools/apps/apps.py withdraw ID &quot;reason&quot;           take an app back
+tools/apps/apps.py verify                         the store as a player checks it</code></pre>
+<p>They need Y2Linux beside this repository (or <code>Y2_SDK=…/sdk</code>), an ARM compiler (that of a Y2Linux build is found by itself, or <code>Y2_CC</code>), gcc, bubblewrap, a systemd user session, Pillow and <code>cryptography</code>. After a change to the SDK that every app should get, raise <code>RECIPE</code> in <code>app_store.py</code>. A withdrawn app returns once its source changes.</p>
+<h2 id="keys">Keys</h2>
+<p><code>~/.local/share/y2reborn/signing/</code> holds <code>apps-2026-a.json</code> (in use) and <code>apps-2026-b.json</code> (spare), beside the skins&#x27; keys and under the <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSchulzCode%2FY2Reborn%2Fblob%2Fmain%2Fdocs%2FSKIN-STORE.md%23keys&amp;anchor=keys">same rules</a>: in no repository, a copy of the first, the second away from this computer. Reborn knows both public keys (<code>crates/reborn-store/src/apps.rs</code>).</p>
+<h2 id="once-on-github">Once on GitHub</h2>
+<p>A label <code>app</code>. The setting for pull requests is the skins&#x27; one.</p>
+<h2 id="tests">Tests</h2>
+<p><code>cargo test</code>, <code>python3 -m unittest tools/apps/tests/test_apps.py</code>, <code>node --test tools/apps/tests/*.mjs</code>.</p></article><p class="lumen-doc-footer-note">These are Y2Reborn's own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?software=schulzcode-y2reborn">SchulzCode's <em>Y2Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=SchulzCode%2FY2Reborn&amp;software=schulzcode-y2reborn" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

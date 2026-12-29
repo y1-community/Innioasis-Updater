@@ -1,5 +1,1165 @@
 [
   {
+    "id": 501830250,
+    "tag_name": "baseline-344",
+    "name": "Portable Flashing Package: Y2Linux 1.0 Beta 9.3.81",
+    "body": "<p align=\"center\">\n  <a href=\"https://innioasis.app/guide.html?repo=schulzcode%2Fy2linux&amp;tag=baseline-344#download-updater\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-updater.svg\" width=\"400\" alt=\"Get it on Updater CE - with guided install\"></a>\n</p>\n\n### Downloads\n\n**Y2 \u00b7 Stock**\n\n<p align=\"center\">\n  <a href=\"https://innioasis.app/firmware.html?repo=schulzcode%2Fy2linux&amp;tag=baseline-344&amp;asset=Y2Linux-1.0.0-beta.9.3.81-first-install.zip&amp;platform=windows&amp;mirror=y1-community%2Fy2linux-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-windows.svg\" width=\"400\" alt=\"Download .zip for Windows for Y2 \u00b7 Stock - x86-64 \u00b7 portable package\"></a>\n  <a href=\"https://innioasis.app/firmware.html?repo=schulzcode%2Fy2linux&amp;tag=baseline-344&amp;asset=Y2Linux-1.0.0-beta.9.3.81-first-install.zip&amp;platform=windows-legacy&amp;mirror=y1-community%2Fy2linux-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-windows-legacy.svg\" width=\"400\" alt=\"Download .zip for Windows 7 for Y2 \u00b7 Stock - XP/7/8.1 \u00b7 SP Flash Tool guide\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://innioasis.app/firmware.html?repo=schulzcode%2Fy2linux&amp;tag=baseline-344&amp;asset=Y2Linux-1.0.0-beta.9.3.81-first-install.zip&amp;platform=linux&amp;mirror=y1-community%2Fy2linux-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-linux.svg\" width=\"400\" alt=\"Download .zip for Linux for Y2 \u00b7 Stock - x86-64 \u00b7 portable package\"></a>\n  <a href=\"https://innioasis.app/firmware.html?repo=schulzcode%2Fy2linux&amp;tag=baseline-344&amp;asset=Y2Linux-1.0.0-beta.9.3.81-first-install.zip&amp;platform=linux-arm64&amp;mirror=y1-community%2Fy2linux-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-linux-arm64.svg\" width=\"400\" alt=\"Download .zip for Linux arm64 for Y2 \u00b7 Stock - portable package\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://innioasis.app/firmware.html?repo=schulzcode%2Fy2linux&amp;tag=baseline-344&amp;asset=Y2Linux-1.0.0-beta.9.3.81-first-install.zip&amp;platform=linux-legacy&amp;mirror=y1-community%2Fy2linux-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-linux-legacy.svg\" width=\"400\" alt=\"Download .zip for 32-bit Linux for Y2 \u00b7 Stock - pre-AppImage \u00b7 SP Flash Tool\"></a>\n  <a href=\"https://innioasis.app/firmware.html?repo=schulzcode%2Fy2linux&amp;tag=baseline-344&amp;asset=Y2Linux-1.0.0-beta.9.3.81-first-install.zip&amp;platform=macos&amp;mirror=y1-community%2Fy2linux-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-macos.svg\" width=\"400\" alt=\"Download .zip for macOS 12+ for Y2 \u00b7 Stock - Intel + Apple silicon\"></a>\n</p>\n\n---\n\n**Y2Linux 1.0 Beta 9.3.81**: a small fix for people who start the player with something other than Reborn.\n\n## What's new\n- **Home \u2192 Apps says why Reborn took over** when another start screen kept stopping or didn't say it was ready.\n- New since Beta 9.3.80: **apps**. Hold **Back** (the upper button of the wheel) for about a second to see them all. The app store (Home \u2192 Apps \u2192 Get Apps) is **still empty**; **[you can make an app yourself](https://schulzcode.github.io/Y2Reborn/apps/submit.html)**.\n\n## Fixed\n- **Start with the Player** works again for a start screen that Reborn had replaced. Before, choosing it did nothing until the player was restarted.\n\n## Known issues\n- Music stops while an app is open, and an app ends when you leave it. Apps can't use Bluetooth headphones or FM.\n- How an app sounds, and falling asleep while an app is open, have not been tried on a player yet.\n- The fixes for damaged and slow SD cards from Beta 9.3.73 have not been tried with such cards on a real player yet. If a card behaves worse than before, please send an error report.\n- Some players still use much more battery than others while asleep (Y2Linux #198); the cause is not known yet.\n- After another firmware the player can start without Internal Storage (the SD card works). To get it, install the stock firmware, start it once, then install Y2Linux.\n- A player whose Power button reads as pressed stays dark after Power Off but keeps using battery until the button is released or a charger is connected.\n- Why a station's stream pauses a couple of minutes after the screen goes off is not known yet; the player now plays on through those pauses.\n- A speaker that refused the player's volume keeps the player's own volume until it is forgotten and paired again.\n- On a genre's albums the **All Songs** tile in Cover Flow stays a plain colour (it opens the songs, it doesn't play them).\n- A skin that uses the new parts from 9.3.65 is greyed out on older players; update first.\n- A player without Wi-Fi yet can't update over the air: install this release with the Innioasis Updater CE, then copy `system.img` again.\n- On a player from the recent batch with factory data, Wi-Fi and Bluetooth use standard settings rather than the player's own factory calibration for now.\n- If music was paused long enough for Wi-Fi to switch off and you then start it again from the headphones with the screen off, turning the screen on can still cause one short Bluetooth dropout.\n- A car radio that shows its own fixed PIN and can't take one can't pair yet.\n- In some films the sound runs slightly ahead of the picture over time, depending on the file. If you see it, please open an issue and share one such file.\n- Something wrong? Send an error report (Settings \u2192 System \u2192 Error Reports). **Restore Previous System** (Settings \u2192 System \u2192 About, tap Version seven times, then Diagnostics) takes you back to the version you had, with your data kept.\n\nMore details in plain words: **[Beta 9.3.81 report](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-9.3.81.md)**.\n\n<!-- github-only -->\n\n## More known issues\n- In Big Type, Gilded Grove and Lowercase the large list font has no room left for Cyrillic; those rows use Reborn's font for it.\n- In skins that put facts above the rows (Classic and its relatives), the Battery page leaves a gap between the charge and Battery Saver.\n\n## Already running Y2Linux\nSettings \u2192 System \u2192 Software Update \u2192 **Update Now**. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. (On Beta 9.2.8 and older: Settings \u2192 About & Updates \u2192 Check for Updates \u2192 **Update Now**.)\n\n## Install with the Innioasis Updater (easiest)\nThe community **Innioasis Updater CE** installs Y2Linux for you, on **Windows, macOS and Linux**. No SP Flash Tool needed.\n\n1. Download Innioasis Updater CE for your computer from [innioasis.app](https://innioasis.app/guide.html#download-updater) and open it.\n2. Choose **Y2**, then **Reborn (Y2Linux)** and the latest release.\n3. Click **Install / Restore**, switch the Y2 off and connect it when the updater asks. Wait until it confirms, then unplug.\n4. Connect the Y2 to the computer and **copy** `system.img` from the Innioasis Y2 firmware package v3.2.0 (or 3.2.8) into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nStep-by-step guides for each computer: [Reborn (Y2Linux) install guide](https://innioasis.app/guides/reborn-y2linux-y2.html). The way back to stock is in the updater too: choose **Y2** and **Original Software**.\n\n## Install with SP Flash Tool\nYou need SP Flash Tool v5.2032, a USB cable, **`Y2Linux-1.0.0-beta.9.3.81-first-install.zip`** below and the **Innioasis Y2 firmware package v3.2.0 or 3.2.8** (it is also your way back to stock).\n\n1. Unpack both.\n2. SP Flash Tool \u2192 **Download Only** \u2192 load `MT6582_Android_scatter.txt` **from the Y2Linux zip**. Exactly BOOTIMG, RECOVERY, ANDROID and USRDATA are ticked.\n3. Click Download and connect the switched-off Y2; wait for the green tick.\n4. Unplug and press Power: the player sets up its Internal Storage (a few seconds), then Y2Linux and Reborn start, music works.\n5. Connect the Y2 to the computer and **copy** (don't move) `system.img` from the Innioasis package into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nFull guide: [INSTALL](https://github.com/SchulzCode/Y2Linux/blob/main/docs/INSTALL.md) \u00b7 How updates work: [Recovery and updates](https://github.com/SchulzCode/Y2Linux/blob/main/docs/RECOVERY-AND-UPDATES.md) \u00b7 Storage: [Storage](https://github.com/SchulzCode/Y2Linux/blob/main/docs/STORAGE.md) \u00b7 [Videos](https://github.com/SchulzCode/Y2Linux/blob/main/docs/VIDEO.md) \u00b7 [FM radio](https://github.com/SchulzCode/Y2Linux/blob/main/docs/FM-RADIO.md) \u00b7 [Wi-Fi Share](https://github.com/SchulzCode/Y2Linux/blob/main/docs/WIFI-SHARE.md) \u00b7 [Buttons](https://github.com/SchulzCode/Y2Linux/blob/main/docs/BUTTONS.md) \u00b7 [Audiobooks](https://github.com/SchulzCode/Y2Linux/blob/main/docs/AUDIOBOOKS.md) \u00b7 Headphone settings: [Headphone output](https://github.com/SchulzCode/Y2Linux/blob/main/docs/HEADPHONE-OUTPUT.md) \u00b7 [Last.fm](https://github.com/SchulzCode/Y2Linux/blob/main/docs/LASTFM.md) \u00b7 [Error reports](https://github.com/SchulzCode/Y2Linux/blob/main/docs/ERROR-REPORTS.md) \u00b7 [Apps](https://github.com/SchulzCode/Y2Linux/blob/main/docs/APPS.md) and [making one](https://github.com/SchulzCode/Y2Linux/blob/main/docs/developer/APP-GUIDE.md) \u00b7 Skins: [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md) and [skin store](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/SKIN-STORE.md)\n\n## How it was tested\nThe platform gate, the Reborn tests and the release image tests passed. With the release build itself (344), on the developer's player: installed over the air, healthy after the restart; a test start screen that never says it is ready was replaced by Reborn after 30 seconds, and chosen again it started at once and stayed. Not tried on a player: the new sentence in Home \u2192 Apps.\n\n## Files\n- `Y2Linux-1.0.0-beta.9.3.81-first-install.zip`: images, scatter files and checksums for SP Flash Tool. The data image has no SSH key (developers: `tools/production/first_owner.py`).\n- `manifest.json`, `manifest.sig`, `rootfs.ext4.gz`, `bootimg.img.gz`, `recovery.img.gz`: the signed over-the-air update (Ed25519 key `platform-v1-release-20261015`, sequence 24900).\n- `releases.json`, `releases.sig`: the signed list of releases players read (which release to install, from which tag, and any release that was withdrawn).\n- `Y2Linux-1.0.0-beta.9.3.81-sources-buildroot-legal-info.tar` (licences, manifests, this project's packages) and the third-party, toolchain and Linux sources linked below: corresponding sources. Our own code: Y2Linux and Y2Reborn at tag `baseline-344`. The video chip is driven by this project's own driver; no MediaTek video code is on the player. The speaker amplifier driver is Chris Hendrickson's GPL-2.0 AW87559 driver. The headphone profiles are AutoEq results (MIT, Jaakko Pasanen); their licence ships with them. The emoji and symbol fonts are Noto fonts under the SIL Open Font License 1.1.\n- `Y2Linux-build-packages-\u2026.tar`: the locked Alpine Linux build tools, for people who build Y2Linux themselves (`tools/build/prepare.py` fetches it when needed). Nothing in it is on the player.\n- `SHA256SUMS` for the attached files.\n\n<!-- /github-only -->\n\n<!-- portable-mirror:{\"assets\":[{\"model\":\"Y2\",\"name\":\"Y2Linux-1.0.0-beta.9.3.81-first-install-windows.zip\",\"platform\":\"windows\",\"sha256\":\"7f359c3708417b966b0556391ec84bb773f8ab79427218eec3412f090a4db0c8\",\"size\":263957798,\"source_asset\":\"Y2Linux-1.0.0-beta.9.3.81-first-install.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"Y2Linux-1.0.0-beta.9.3.81-first-install-windows-legacy.zip\",\"platform\":\"windows-legacy\",\"sha256\":\"96b830010384dfc7dbf540b5f7d06c6a9fa8ccee67827a4a7de4d4afeb94d91a\",\"size\":149050856,\"source_asset\":\"Y2Linux-1.0.0-beta.9.3.81-first-install.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"Y2Linux-1.0.0-beta.9.3.81-first-install-linux.zip\",\"platform\":\"linux\",\"sha256\":\"2d4ea0cfadba03e39d94554a6cc4603a0481f0fc52a3c59d326775a89b5d30b8\",\"size\":375895083,\"source_asset\":\"Y2Linux-1.0.0-beta.9.3.81-first-install.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"Y2Linux-1.0.0-beta.9.3.81-first-install-linux-arm64.zip\",\"platform\":\"linux-arm64\",\"sha256\":\"dcc990d5c8259678716fd94274f04ae604f1297ad92ebe0f20a40fb4abc0be2b\",\"size\":200798153,\"source_asset\":\"Y2Linux-1.0.0-beta.9.3.81-first-install.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"Y2Linux-1.0.0-beta.9.3.81-first-install-linux-legacy.zip\",\"platform\":\"linux-legacy\",\"sha256\":\"47ed86529ee758f41cab0d224b36fa16543e52962607d97f70425d65e860a471\",\"size\":147465182,\"source_asset\":\"Y2Linux-1.0.0-beta.9.3.81-first-install.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"Y2Linux-1.0.0-beta.9.3.81-first-install-macos.zip\",\"platform\":\"macos\",\"sha256\":\"2b220de0f5cd0b5f69c44710cea141397a8532bc60c42c096fdc0602ba9a5d7d\",\"size\":183467794,\"source_asset\":\"Y2Linux-1.0.0-beta.9.3.81-first-install.zip\",\"type\":\"Stock\"}],\"built_at\":\"2026-12-29T03:46:43Z\",\"button_assets\":[{\"name\":\"release-button-updater.svg\",\"size\":1540},{\"name\":\"release-button-windows.svg\",\"size\":1522},{\"name\":\"release-button-windows-legacy.svg\",\"size\":1536},{\"name\":\"release-button-linux.svg\",\"size\":1518},{\"name\":\"release-button-linux-arm64.svg\",\"size\":1510},{\"name\":\"release-button-linux-legacy.svg\",\"size\":1538},{\"name\":\"release-button-macos.svg\",\"size\":1516}],\"failures\":[],\"fingerprint\":\"9ba3a09a4805e0fbd14025b61d0f1feec03f109add42a14c8cad02576c0d5d3b\",\"original_asset_sizes\":{\"SHA256SUMS\":1051,\"Y2Linux-1.0.0-beta.9.3.81-first-install.zip\":74262517,\"Y2Linux-1.0.0-beta.9.3.81-sources-buildroot-legal-info.tar\":22958080,\"Y2Linux-build-packages-659dd9956e4e.tar\":285399040,\"Y2Linux-sources-third-party-8b306cd5181e.tar\":381706240,\"Y2Linux-sources-toolchain-f7cda4c7d213.tar\":142807040,\"bootimg.img.gz\":7615427,\"linux-6.18.56.tar.xz\":154807564,\"manifest.json\":4270,\"manifest.sig\":64,\"recovery.img.gz\":7615441,\"releases.json\":303,\"releases.sig\":64,\"rootfs.ext4.gz\":58217394},\"original_assets\":[\"bootimg.img.gz\",\"linux-6.18.56.tar.xz\",\"manifest.json\",\"manifest.sig\",\"recovery.img.gz\",\"releases.json\",\"releases.sig\",\"rootfs.ext4.gz\",\"SHA256SUMS\",\"Y2Linux-1.0.0-beta.9.3.81-first-install.zip\",\"Y2Linux-1.0.0-beta.9.3.81-sources-buildroot-legal-info.tar\",\"Y2Linux-build-packages-659dd9956e4e.tar\",\"Y2Linux-sources-third-party-8b306cd5181e.tar\",\"Y2Linux-sources-toolchain-f7cda4c7d213.tar\"],\"platforms\":{\"linux\":\"57f1b0fa119698b1b5aebc3718d3e96e985d8c2405c5ebd5364daa417de5ba42\",\"linux-arm64\":\"de48003e0ca39ca45347e73b4bcc6033e86a5bfc9799834ef0ef73f3113bbfda\",\"linux-legacy\":\"96d1a6a2d2e36159c0de1cf22464e1b8a6f83be19492e8d030fcaaf9f6ceb490\",\"macos\":\"4ee9011387c322f333fecce28aa5628aaa6f999abe544811f0f8056952e1d027\",\"windows\":\"e1563327cc5ec9c8ccd89e76841e186f9459e201135d7e5b278b13959c652205\",\"windows-legacy\":\"d6b3c9e59233d988f0ae17d0f484c92a1edd324b1d03ca924fbce614cd5cd42d\"},\"skipped\":[],\"source_fingerprint\":\"e7288cff56f51585d0b766e725a699a9b3c53b686042cda9aea7627780eb7dfe\",\"stats\":{\"baseline\":{},\"generated_at\":\"2026-12-29T03:46:43Z\",\"retired\":{}},\"updater\":{\"linux\":{\"driver\":null,\"name\":\"UpdaterCE-Linux-Portable.zip\",\"size\":304397377,\"tag\":\"2.5.6.5\"},\"linux-arm64\":{\"driver\":null,\"name\":\"UpdaterCE-Linux-Portable-arm64.zip\",\"size\":128413832,\"tag\":\"2.5.6.5\"},\"linux-legacy\":{\"driver\":null,\"name\":\"flash_tool_linux.zip\",\"size\":73234593,\"tag\":\"flash_tool\"},\"macos\":{\"driver\":null,\"name\":\"Innioasis.Updater.for.Mac.dmg\",\"size\":109258325,\"tag\":\"2.5.6.5\"},\"windows\":{\"driver\":null,\"name\":\"UpdaterCE-Windows-Portable.zip\",\"size\":189956744,\"tag\":\"2.5.6.5\"},\"windows-legacy\":{\"driver\":{\"digest\":\"sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98\",\"id\":735816514,\"name\":\"1.Install.Driver.First.and.Reboot.PC.exe\",\"repo\":\"y1-community/innioasis-updater\",\"size\":9534578,\"tag\":\"flash_tool\",\"updated_at\":\"2026-11-11T14:32:21Z\",\"url\":\"https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe\"},\"name\":\"flash_tool_windows.zip\",\"size\":65386356,\"tag\":\"flash_tool\"}},\"v\":17} -->\n",
+    "draft": false,
+    "prerelease": false,
+    "created_at": "2026-12-29T03:43:16Z",
+    "published_at": "2026-12-29T03:46:44Z",
+    "html_url": "https://github.com/y1-community/y2linux-mirror/releases/tag/baseline-344",
+    "icon_url": "",
+    "icon_dark_url": "",
+    "assets": [
+      {
+        "id": 962605956,
+        "name": "bootimg.img.gz",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-344/bootimg.img.gz",
+        "size": 7615427,
+        "download_count": 1,
+        "content_type": "application/gzip",
+        "created_at": "2026-12-29T03:46:54Z",
+        "updated_at": "2026-12-29T03:47:06Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962605956"
+      },
+      {
+        "id": 962606452,
+        "name": "linux-6.18.56.tar.xz",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-344/linux-6.18.56.tar.xz",
+        "size": 154807564,
+        "download_count": 0,
+        "content_type": "application/x-xz",
+        "created_at": "2026-12-29T03:47:02Z",
+        "updated_at": "2026-12-29T03:47:18Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962606452"
+      },
+      {
+        "id": 962606524,
+        "name": "manifest.json",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-344/manifest.json",
+        "size": 4270,
+        "download_count": 1,
+        "content_type": "application/json",
+        "created_at": "2026-12-29T03:47:03Z",
+        "updated_at": "2026-12-29T03:47:04Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962606524"
+      },
+      {
+        "id": 962606575,
+        "name": "manifest.sig",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-344/manifest.sig",
+        "size": 64,
+        "download_count": 1,
+        "content_type": "application/pgp-signature",
+        "created_at": "2026-12-29T03:47:04Z",
+        "updated_at": "2026-12-29T03:47:05Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962606575"
+      },
+      {
+        "id": 962608534,
+        "name": "recovery.img.gz",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-344/recovery.img.gz",
+        "size": 7615441,
+        "download_count": 1,
+        "content_type": "application/gzip",
+        "created_at": "2026-12-29T03:47:36Z",
+        "updated_at": "2026-12-29T03:47:37Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962608534"
+      },
+      {
+        "id": 962608530,
+        "name": "releases.json",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-344/releases.json",
+        "size": 303,
+        "download_count": 1,
+        "content_type": "application/json",
+        "created_at": "2026-12-29T03:47:36Z",
+        "updated_at": "2026-12-29T03:47:36Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962608530"
+      },
+      {
+        "id": 962608536,
+        "name": "releases.sig",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-344/releases.sig",
+        "size": 64,
+        "download_count": 1,
+        "content_type": "application/pgp-signature",
+        "created_at": "2026-12-29T03:47:36Z",
+        "updated_at": "2026-12-29T03:47:36Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962608536"
+      },
+      {
+        "id": 962608535,
+        "name": "rootfs.ext4.gz",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-344/rootfs.ext4.gz",
+        "size": 58217394,
+        "download_count": 1,
+        "content_type": "application/gzip",
+        "created_at": "2026-12-29T03:47:36Z",
+        "updated_at": "2026-12-29T03:47:38Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962608535"
+      },
+      {
+        "id": 962608532,
+        "name": "SHA256SUMS",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-344/SHA256SUMS",
+        "size": 1051,
+        "download_count": 1,
+        "content_type": "application/octet-stream",
+        "created_at": "2026-12-29T03:47:36Z",
+        "updated_at": "2026-12-29T03:47:36Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962608532"
+      },
+      {
+        "id": 962610656,
+        "name": "stats.txt",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-344/stats.txt",
+        "size": 3226,
+        "download_count": 1,
+        "content_type": "text/plain; charset=utf-8",
+        "created_at": "2026-12-29T03:48:09Z",
+        "updated_at": "2026-12-29T03:48:10Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962610656"
+      },
+      {
+        "id": 962605269,
+        "name": "Y2Linux-1.0.0-beta.9.3.81-first-install-linux-arm64.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-344/Y2Linux-1.0.0-beta.9.3.81-first-install-linux-arm64.zip",
+        "size": 200798153,
+        "download_count": 2,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T03:46:46Z",
+        "updated_at": "2026-12-29T03:47:35Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962605269"
+      },
+      {
+        "id": 962605277,
+        "name": "Y2Linux-1.0.0-beta.9.3.81-first-install-linux-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-344/Y2Linux-1.0.0-beta.9.3.81-first-install-linux-legacy.zip",
+        "size": 147465182,
+        "download_count": 2,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T03:46:46Z",
+        "updated_at": "2026-12-29T03:46:53Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962605277"
+      },
+      {
+        "id": 962605278,
+        "name": "Y2Linux-1.0.0-beta.9.3.81-first-install-linux.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-344/Y2Linux-1.0.0-beta.9.3.81-first-install-linux.zip",
+        "size": 375895083,
+        "download_count": 2,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T03:46:46Z",
+        "updated_at": "2026-12-29T03:47:02Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962605278"
+      },
+      {
+        "id": 962605898,
+        "name": "Y2Linux-1.0.0-beta.9.3.81-first-install-macos.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-344/Y2Linux-1.0.0-beta.9.3.81-first-install-macos.zip",
+        "size": 183467794,
+        "download_count": 2,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T03:46:54Z",
+        "updated_at": "2026-12-29T03:47:03Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962605898"
+      },
+      {
+        "id": 962605273,
+        "name": "Y2Linux-1.0.0-beta.9.3.81-first-install-windows-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-344/Y2Linux-1.0.0-beta.9.3.81-first-install-windows-legacy.zip",
+        "size": 149050856,
+        "download_count": 2,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T03:46:46Z",
+        "updated_at": "2026-12-29T03:46:54Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962605273"
+      },
+      {
+        "id": 962605279,
+        "name": "Y2Linux-1.0.0-beta.9.3.81-first-install-windows.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-344/Y2Linux-1.0.0-beta.9.3.81-first-install-windows.zip",
+        "size": 263957798,
+        "download_count": 2,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T03:46:46Z",
+        "updated_at": "2026-12-29T03:47:11Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962605279"
+      },
+      {
+        "id": 962608582,
+        "name": "Y2Linux-1.0.0-beta.9.3.81-first-install.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-344/Y2Linux-1.0.0-beta.9.3.81-first-install.zip",
+        "size": 74262517,
+        "download_count": 2,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T03:47:36Z",
+        "updated_at": "2026-12-29T03:47:40Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962608582"
+      },
+      {
+        "id": 962608583,
+        "name": "Y2Linux-1.0.0-beta.9.3.81-sources-buildroot-legal-info.tar",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-344/Y2Linux-1.0.0-beta.9.3.81-sources-buildroot-legal-info.tar",
+        "size": 22958080,
+        "download_count": 1,
+        "content_type": "application/x-tar",
+        "created_at": "2026-12-29T03:47:36Z",
+        "updated_at": "2026-12-29T03:47:38Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962608583"
+      },
+      {
+        "id": 962608589,
+        "name": "Y2Linux-build-packages-659dd9956e4e.tar",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-344/Y2Linux-build-packages-659dd9956e4e.tar",
+        "size": 285399040,
+        "download_count": 0,
+        "content_type": "application/x-tar",
+        "created_at": "2026-12-29T03:47:37Z",
+        "updated_at": "2026-12-29T03:47:52Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962608589"
+      },
+      {
+        "id": 962608663,
+        "name": "Y2Linux-sources-third-party-8b306cd5181e.tar",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-344/Y2Linux-sources-third-party-8b306cd5181e.tar",
+        "size": 381706240,
+        "download_count": 0,
+        "content_type": "application/x-tar",
+        "created_at": "2026-12-29T03:47:37Z",
+        "updated_at": "2026-12-29T03:48:09Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962608663"
+      },
+      {
+        "id": 962608722,
+        "name": "Y2Linux-sources-toolchain-f7cda4c7d213.tar",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-344/Y2Linux-sources-toolchain-f7cda4c7d213.tar",
+        "size": 142807040,
+        "download_count": 0,
+        "content_type": "application/x-tar",
+        "created_at": "2026-12-29T03:47:39Z",
+        "updated_at": "2026-12-29T03:47:48Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962608722"
+      }
+    ],
+    "mirror_downloads": 0,
+    "downloads": 14,
+    "download_breakdown": {
+      "tag": "baseline-344",
+      "mirrors": "",
+      "firmware": [
+        {
+          "name": "Y2Linux-1.0.0-beta.9.3.81-first-install-linux-arm64.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-344/Y2Linux-1.0.0-beta.9.3.81-first-install-linux-arm64.zip",
+          "downloads": 2
+        },
+        {
+          "name": "Y2Linux-1.0.0-beta.9.3.81-first-install-linux-legacy.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-344/Y2Linux-1.0.0-beta.9.3.81-first-install-linux-legacy.zip",
+          "downloads": 2
+        },
+        {
+          "name": "Y2Linux-1.0.0-beta.9.3.81-first-install-linux.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-344/Y2Linux-1.0.0-beta.9.3.81-first-install-linux.zip",
+          "downloads": 2
+        },
+        {
+          "name": "Y2Linux-1.0.0-beta.9.3.81-first-install-macos.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-344/Y2Linux-1.0.0-beta.9.3.81-first-install-macos.zip",
+          "downloads": 2
+        },
+        {
+          "name": "Y2Linux-1.0.0-beta.9.3.81-first-install-windows-legacy.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-344/Y2Linux-1.0.0-beta.9.3.81-first-install-windows-legacy.zip",
+          "downloads": 2
+        },
+        {
+          "name": "Y2Linux-1.0.0-beta.9.3.81-first-install-windows.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-344/Y2Linux-1.0.0-beta.9.3.81-first-install-windows.zip",
+          "downloads": 2
+        },
+        {
+          "name": "Y2Linux-1.0.0-beta.9.3.81-first-install.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-344/Y2Linux-1.0.0-beta.9.3.81-first-install.zip",
+          "downloads": 2
+        }
+      ],
+      "portable": []
+    }
+  },
+  {
+    "id": 501745466,
+    "tag_name": "baseline-343",
+    "name": "Portable Flashing Package: Y2Linux 1.0 Beta 9.3.80",
+    "body": "<p align=\"center\">\n  <a href=\"https://innioasis.app/guide.html?repo=schulzcode%2Fy2linux&amp;tag=baseline-343#download-updater\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-updater.svg\" width=\"400\" alt=\"Get it on Updater CE - with guided install\"></a>\n</p>\n\n### Downloads\n\n**Y2 \u00b7 Stock**\n\n<p align=\"center\">\n  <a href=\"https://innioasis.app/firmware.html?repo=schulzcode%2Fy2linux&amp;tag=baseline-343&amp;asset=Y2Linux-1.0.0-beta.9.3.80-first-install.zip&amp;platform=windows&amp;mirror=y1-community%2Fy2linux-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-windows.svg\" width=\"400\" alt=\"Download .zip for Windows for Y2 \u00b7 Stock - x86-64 \u00b7 portable package\"></a>\n  <a href=\"https://innioasis.app/firmware.html?repo=schulzcode%2Fy2linux&amp;tag=baseline-343&amp;asset=Y2Linux-1.0.0-beta.9.3.80-first-install.zip&amp;platform=windows-legacy&amp;mirror=y1-community%2Fy2linux-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-windows-legacy.svg\" width=\"400\" alt=\"Download .zip for Windows 7 for Y2 \u00b7 Stock - XP/7/8.1 \u00b7 SP Flash Tool guide\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://innioasis.app/firmware.html?repo=schulzcode%2Fy2linux&amp;tag=baseline-343&amp;asset=Y2Linux-1.0.0-beta.9.3.80-first-install.zip&amp;platform=linux&amp;mirror=y1-community%2Fy2linux-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-linux.svg\" width=\"400\" alt=\"Download .zip for Linux for Y2 \u00b7 Stock - x86-64 \u00b7 portable package\"></a>\n  <a href=\"https://innioasis.app/firmware.html?repo=schulzcode%2Fy2linux&amp;tag=baseline-343&amp;asset=Y2Linux-1.0.0-beta.9.3.80-first-install.zip&amp;platform=linux-arm64&amp;mirror=y1-community%2Fy2linux-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-linux-arm64.svg\" width=\"400\" alt=\"Download .zip for Linux arm64 for Y2 \u00b7 Stock - portable package\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://innioasis.app/firmware.html?repo=schulzcode%2Fy2linux&amp;tag=baseline-343&amp;asset=Y2Linux-1.0.0-beta.9.3.80-first-install.zip&amp;platform=linux-legacy&amp;mirror=y1-community%2Fy2linux-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-linux-legacy.svg\" width=\"400\" alt=\"Download .zip for 32-bit Linux for Y2 \u00b7 Stock - pre-AppImage \u00b7 SP Flash Tool\"></a>\n  <a href=\"https://innioasis.app/firmware.html?repo=schulzcode%2Fy2linux&amp;tag=baseline-343&amp;asset=Y2Linux-1.0.0-beta.9.3.80-first-install.zip&amp;platform=macos&amp;mirror=y1-community%2Fy2linux-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-macos.svg\" width=\"400\" alt=\"Download .zip for macOS 12+ for Y2 \u00b7 Stock - Intel + Apple silicon\"></a>\n</p>\n\n---\n\n**Y2Linux 1.0 Beta 9.3.80**: apps for everyone, with a drawer, a store and a guide to make your own.\n\n## What's new\n- **All your apps in two rows**: hold **Back** (the upper button of the wheel) for about a second on Home or in an app. Turn the wheel, press Select, and the app opens. It looks like the skin you use.\n- **Get Apps** (Home \u2192 Apps \u2192 Get Apps): an app store on the player. It has just opened and is **still empty**; a new player starts with Reborn alone.\n- **Apps are locked in**: an app has to ask for sound, the internet, reading your files or vibration, and you see that before you install it. Before this version an app could do everything on the player.\n- **Smooth switching**: the last picture stays with moving dots until the next program is there, instead of a dark screen.\n- **Make an app yourself** in C or C++ and try it in a window on your computer: **[every step, from the first line to the store](https://schulzcode.github.io/Y2Reborn/apps/submit.html)**.\n\n## Known issues\n- Music stops while an app is open, and an app ends when you leave it. Apps can't use Bluetooth headphones or FM.\n- How an app sounds, and falling asleep while an app is open, have not been tried on a player yet.\n- The fixes for damaged and slow SD cards from Beta 9.3.73 have not been tried with such cards on a real player yet. If a card behaves worse than before, please send an error report.\n- Some players still use much more battery than others while asleep (Y2Linux #198); the cause is not known yet.\n- After another firmware the player can start without Internal Storage (the SD card works). To get it, install the stock firmware, start it once, then install Y2Linux.\n- A player whose Power button reads as pressed stays dark after Power Off but keeps using battery until the button is released or a charger is connected.\n- Why a station's stream pauses a couple of minutes after the screen goes off is not known yet; the player now plays on through those pauses.\n- A speaker that refused the player's volume keeps the player's own volume until it is forgotten and paired again.\n- On a genre's albums the **All Songs** tile in Cover Flow stays a plain colour (it opens the songs, it doesn't play them).\n- A skin that uses the new parts from 9.3.65 is greyed out on older players; update first.\n- A player without Wi-Fi yet can't update over the air: install this release with the Innioasis Updater CE, then copy `system.img` again.\n- On a player from the recent batch with factory data, Wi-Fi and Bluetooth use standard settings rather than the player's own factory calibration for now.\n- If music was paused long enough for Wi-Fi to switch off and you then start it again from the headphones with the screen off, turning the screen on can still cause one short Bluetooth dropout.\n- A car radio that shows its own fixed PIN and can't take one can't pair yet.\n- In some films the sound runs slightly ahead of the picture over time, depending on the file. If you see it, please open an issue and share one such file.\n- Something wrong? Send an error report (Settings \u2192 System \u2192 Error Reports). **Restore Previous System** (Settings \u2192 System \u2192 About, tap Version seven times, then Diagnostics) takes you back to the version you had, with your data kept.\n\nMore details in plain words: **[Beta 9.3.80 report](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-9.3.80.md)**.\n\n<!-- github-only -->\n\n## More known issues\n- In Big Type, Gilded Grove and Lowercase the large list font has no room left for Cyrillic; those rows use Reborn's font for it.\n- In skins that put facts above the rows (Classic and its relatives), the Battery page leaves a gap between the charge and Battery Saver.\n\n## Already running Y2Linux\nSettings \u2192 System \u2192 Software Update \u2192 **Update Now**. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. (On Beta 9.2.8 and older: Settings \u2192 About & Updates \u2192 Check for Updates \u2192 **Update Now**.)\n\n## Install with the Innioasis Updater (easiest)\nThe community **Innioasis Updater CE** installs Y2Linux for you, on **Windows, macOS and Linux**. No SP Flash Tool needed.\n\n1. Download Innioasis Updater CE for your computer from [innioasis.app](https://innioasis.app/guide.html#download-updater) and open it.\n2. Choose **Y2**, then **Reborn (Y2Linux)** and the latest release.\n3. Click **Install / Restore**, switch the Y2 off and connect it when the updater asks. Wait until it confirms, then unplug.\n4. Connect the Y2 to the computer and **copy** `system.img` from the Innioasis Y2 firmware package v3.2.0 (or 3.2.8) into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nStep-by-step guides for each computer: [Reborn (Y2Linux) install guide](https://innioasis.app/guides/reborn-y2linux-y2.html). The way back to stock is in the updater too: choose **Y2** and **Original Software**.\n\n## Install with SP Flash Tool\nYou need SP Flash Tool v5.2032, a USB cable, **`Y2Linux-1.0.0-beta.9.3.80-first-install.zip`** below and the **Innioasis Y2 firmware package v3.2.0 or 3.2.8** (it is also your way back to stock).\n\n1. Unpack both.\n2. SP Flash Tool \u2192 **Download Only** \u2192 load `MT6582_Android_scatter.txt` **from the Y2Linux zip**. Exactly BOOTIMG, RECOVERY, ANDROID and USRDATA are ticked.\n3. Click Download and connect the switched-off Y2; wait for the green tick.\n4. Unplug and press Power: the player sets up its Internal Storage (a few seconds), then Y2Linux and Reborn start, music works.\n5. Connect the Y2 to the computer and **copy** (don't move) `system.img` from the Innioasis package into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nFull guide: [INSTALL](https://github.com/SchulzCode/Y2Linux/blob/main/docs/INSTALL.md) \u00b7 How updates work: [Recovery and updates](https://github.com/SchulzCode/Y2Linux/blob/main/docs/RECOVERY-AND-UPDATES.md) \u00b7 Storage: [Storage](https://github.com/SchulzCode/Y2Linux/blob/main/docs/STORAGE.md) \u00b7 [Videos](https://github.com/SchulzCode/Y2Linux/blob/main/docs/VIDEO.md) \u00b7 [FM radio](https://github.com/SchulzCode/Y2Linux/blob/main/docs/FM-RADIO.md) \u00b7 [Wi-Fi Share](https://github.com/SchulzCode/Y2Linux/blob/main/docs/WIFI-SHARE.md) \u00b7 [Buttons](https://github.com/SchulzCode/Y2Linux/blob/main/docs/BUTTONS.md) \u00b7 [Audiobooks](https://github.com/SchulzCode/Y2Linux/blob/main/docs/AUDIOBOOKS.md) \u00b7 Headphone settings: [Headphone output](https://github.com/SchulzCode/Y2Linux/blob/main/docs/HEADPHONE-OUTPUT.md) \u00b7 [Last.fm](https://github.com/SchulzCode/Y2Linux/blob/main/docs/LASTFM.md) \u00b7 [Error reports](https://github.com/SchulzCode/Y2Linux/blob/main/docs/ERROR-REPORTS.md) \u00b7 [Apps](https://github.com/SchulzCode/Y2Linux/blob/main/docs/APPS.md) and [making one](https://github.com/SchulzCode/Y2Linux/blob/main/docs/developer/APP-GUIDE.md) \u00b7 Skins: [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md) and [skin store](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/SKIN-STORE.md)\n\n## How it was tested\nThe platform gate, the Reborn, store and SDK tests and the release image tests passed. On the developer's player, with test builds 338 to 342 of the same code: an app written to break out was refused everything it tried, and an app that refuses to end was ended; three apps opened and closed twelve times in a row; list, download and install from a test store; deep sleep and wake with the new kernel. With the release build itself (343): installed over the air on that player, healthy after the restart.\n\n## Files\n- `Y2Linux-1.0.0-beta.9.3.80-first-install.zip`: images, scatter files and checksums for SP Flash Tool. The data image has no SSH key (developers: `tools/production/first_owner.py`).\n- `manifest.json`, `manifest.sig`, `rootfs.ext4.gz`, `bootimg.img.gz`, `recovery.img.gz`: the signed over-the-air update (Ed25519 key `platform-v1-release-20261015`, sequence 24800).\n- `releases.json`, `releases.sig`: the signed list of releases players read (which release to install, from which tag, and any release that was withdrawn).\n- `Y2Linux-1.0.0-beta.9.3.80-sources-buildroot-legal-info.tar` (licences, manifests, this project's packages) and the third-party, toolchain and Linux sources linked below: corresponding sources. Our own code: Y2Linux and Y2Reborn at tag `baseline-343`. The video chip is driven by this project's own driver; no MediaTek video code is on the player. The speaker amplifier driver is Chris Hendrickson's GPL-2.0 AW87559 driver. The headphone profiles are AutoEq results (MIT, Jaakko Pasanen); their licence ships with them. The emoji and symbol fonts are Noto fonts under the SIL Open Font License 1.1.\n- `Y2Linux-build-packages-\u2026.tar`: the locked Alpine Linux build tools, for people who build Y2Linux themselves (`tools/build/prepare.py` fetches it when needed). Nothing in it is on the player.\n- `SHA256SUMS` for the attached files.\n\n<!-- /github-only -->\n\n<!-- portable-mirror:{\"assets\":[{\"model\":\"Y2\",\"name\":\"Y2Linux-1.0.0-beta.9.3.80-first-install-windows.zip\",\"platform\":\"windows\",\"sha256\":\"511619d7885fa22adc40c00e95ce35a3006816b225160977894bc63bc431cbdb\",\"size\":263951584,\"source_asset\":\"Y2Linux-1.0.0-beta.9.3.80-first-install.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"Y2Linux-1.0.0-beta.9.3.80-first-install-windows-legacy.zip\",\"platform\":\"windows-legacy\",\"sha256\":\"3d8f446df8a27b0d69c1ba59ad9715cf4c326a5bf478588c9ce77db150a45b70\",\"size\":149044644,\"source_asset\":\"Y2Linux-1.0.0-beta.9.3.80-first-install.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"Y2Linux-1.0.0-beta.9.3.80-first-install-linux.zip\",\"platform\":\"linux\",\"sha256\":\"dc2e53a687b5a87b03cc86d53548c6338f53c770e1cd02328c4cca97c925e701\",\"size\":375888869,\"source_asset\":\"Y2Linux-1.0.0-beta.9.3.80-first-install.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"Y2Linux-1.0.0-beta.9.3.80-first-install-linux-arm64.zip\",\"platform\":\"linux-arm64\",\"sha256\":\"8793c0898553850d8ee5ad191ba63f7694384966956eba642d0aac944560d2ed\",\"size\":200791939,\"source_asset\":\"Y2Linux-1.0.0-beta.9.3.80-first-install.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"Y2Linux-1.0.0-beta.9.3.80-first-install-linux-legacy.zip\",\"platform\":\"linux-legacy\",\"sha256\":\"cfbb9544a771bc9d89b59c6a5b8184b69749c73d980d0743b51f978b4f485205\",\"size\":147458970,\"source_asset\":\"Y2Linux-1.0.0-beta.9.3.80-first-install.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"Y2Linux-1.0.0-beta.9.3.80-first-install-macos.zip\",\"platform\":\"macos\",\"sha256\":\"90193a9f7df7e967e5353e54d437a083907f65a0ed97c924503f19edcd5173ef\",\"size\":183461580,\"source_asset\":\"Y2Linux-1.0.0-beta.9.3.80-first-install.zip\",\"type\":\"Stock\"}],\"built_at\":\"2026-12-29T02:05:51Z\",\"button_assets\":[{\"name\":\"release-button-updater.svg\",\"size\":1540},{\"name\":\"release-button-windows.svg\",\"size\":1522},{\"name\":\"release-button-windows-legacy.svg\",\"size\":1536},{\"name\":\"release-button-linux.svg\",\"size\":1518},{\"name\":\"release-button-linux-arm64.svg\",\"size\":1510},{\"name\":\"release-button-linux-legacy.svg\",\"size\":1538},{\"name\":\"release-button-macos.svg\",\"size\":1516}],\"failures\":[],\"fingerprint\":\"368f67acca3a498dfc248531f5cc725f08a7ad98052db7b540cbe450c3ec1581\",\"original_asset_sizes\":{\"SHA256SUMS\":1051,\"Y2Linux-1.0.0-beta.9.3.80-first-install.zip\":74256303,\"Y2Linux-1.0.0-beta.9.3.80-sources-buildroot-legal-info.tar\":22958080,\"Y2Linux-build-packages-659dd9956e4e.tar\":285399040,\"Y2Linux-sources-third-party-8b306cd5181e.tar\":381706240,\"Y2Linux-sources-toolchain-f7cda4c7d213.tar\":142807040,\"bootimg.img.gz\":7615587,\"linux-6.18.56.tar.xz\":154807564,\"manifest.json\":4270,\"manifest.sig\":64,\"recovery.img.gz\":7615597,\"releases.json\":303,\"releases.sig\":64,\"rootfs.ext4.gz\":58213708},\"original_assets\":[\"bootimg.img.gz\",\"linux-6.18.56.tar.xz\",\"manifest.json\",\"manifest.sig\",\"recovery.img.gz\",\"releases.json\",\"releases.sig\",\"rootfs.ext4.gz\",\"SHA256SUMS\",\"Y2Linux-1.0.0-beta.9.3.80-first-install.zip\",\"Y2Linux-1.0.0-beta.9.3.80-sources-buildroot-legal-info.tar\",\"Y2Linux-build-packages-659dd9956e4e.tar\",\"Y2Linux-sources-third-party-8b306cd5181e.tar\",\"Y2Linux-sources-toolchain-f7cda4c7d213.tar\"],\"platforms\":{\"linux\":\"1c467abb4cb8f7b494cc066fe2378df4d9ef3e9a56f1cdf85f1bdcdcc96e9f01\",\"linux-arm64\":\"243738456a1bc2049df091b4ade467924610f177ee63112cb5c3345649a77388\",\"linux-legacy\":\"2dd6ac213089465ec34aa5b3ff134798a5a9704516c20564daf3b848fbab6b23\",\"macos\":\"bee7790e17a781348aebe5377f28dc7d63898e97800e5c7cb9e9e72c95be4492\",\"windows\":\"37b3d26a0d09b32cdb40caf7e167cbd8da77c01c1ee4f16c24cd67ce67bd7750\",\"windows-legacy\":\"46d82cff04a604011e7f50410d182d3a6757b0c48665b2eea9f0e807726e0b40\"},\"skipped\":[],\"source_fingerprint\":\"56148ab397ed9c9223c16f21f833420f7ddc468b92244e8954332e23b3f4ffb0\",\"stats\":{\"baseline\":{},\"generated_at\":\"2026-12-29T02:05:51Z\",\"retired\":{}},\"updater\":{\"linux\":{\"driver\":null,\"name\":\"UpdaterCE-Linux-Portable.zip\",\"size\":304397377,\"tag\":\"2.5.6.5\"},\"linux-arm64\":{\"driver\":null,\"name\":\"UpdaterCE-Linux-Portable-arm64.zip\",\"size\":128413832,\"tag\":\"2.5.6.5\"},\"linux-legacy\":{\"driver\":null,\"name\":\"flash_tool_linux.zip\",\"size\":73234593,\"tag\":\"flash_tool\"},\"macos\":{\"driver\":null,\"name\":\"Innioasis.Updater.for.Mac.dmg\",\"size\":109258325,\"tag\":\"2.5.6.5\"},\"windows\":{\"driver\":null,\"name\":\"UpdaterCE-Windows-Portable.zip\",\"size\":189956744,\"tag\":\"2.5.6.5\"},\"windows-legacy\":{\"driver\":{\"digest\":\"sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98\",\"id\":735816514,\"name\":\"1.Install.Driver.First.and.Reboot.PC.exe\",\"repo\":\"y1-community/innioasis-updater\",\"size\":9534578,\"tag\":\"flash_tool\",\"updated_at\":\"2026-11-11T14:32:21Z\",\"url\":\"https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe\"},\"name\":\"flash_tool_windows.zip\",\"size\":65386356,\"tag\":\"flash_tool\"}},\"v\":17} -->\n",
+    "draft": false,
+    "prerelease": false,
+    "created_at": "2026-12-29T01:52:41Z",
+    "published_at": "2026-12-29T02:05:52Z",
+    "html_url": "https://github.com/y1-community/y2linux-mirror/releases/tag/baseline-343",
+    "icon_url": "",
+    "icon_dark_url": "",
+    "assets": [
+      {
+        "id": 962170783,
+        "name": "bootimg.img.gz",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-343/bootimg.img.gz",
+        "size": 7615587,
+        "download_count": 1,
+        "content_type": "application/gzip",
+        "created_at": "2026-12-29T02:06:10Z",
+        "updated_at": "2026-12-29T02:06:11Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962170783"
+      },
+      {
+        "id": 962170807,
+        "name": "linux-6.18.56.tar.xz",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-343/linux-6.18.56.tar.xz",
+        "size": 154807564,
+        "download_count": 0,
+        "content_type": "application/x-xz",
+        "created_at": "2026-12-29T02:06:11Z",
+        "updated_at": "2026-12-29T02:06:27Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962170807"
+      },
+      {
+        "id": 962170866,
+        "name": "manifest.json",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-343/manifest.json",
+        "size": 4270,
+        "download_count": 1,
+        "content_type": "application/json",
+        "created_at": "2026-12-29T02:06:12Z",
+        "updated_at": "2026-12-29T02:06:12Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962170866"
+      },
+      {
+        "id": 962170934,
+        "name": "manifest.sig",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-343/manifest.sig",
+        "size": 64,
+        "download_count": 1,
+        "content_type": "application/pgp-signature",
+        "created_at": "2026-12-29T02:06:12Z",
+        "updated_at": "2026-12-29T02:06:13Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962170934"
+      },
+      {
+        "id": 962172087,
+        "name": "recovery.img.gz",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-343/recovery.img.gz",
+        "size": 7615597,
+        "download_count": 1,
+        "content_type": "application/gzip",
+        "created_at": "2026-12-29T02:06:28Z",
+        "updated_at": "2026-12-29T02:06:29Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962172087"
+      },
+      {
+        "id": 962172080,
+        "name": "releases.json",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-343/releases.json",
+        "size": 303,
+        "download_count": 1,
+        "content_type": "application/json",
+        "created_at": "2026-12-29T02:06:28Z",
+        "updated_at": "2026-12-29T02:06:28Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962172080"
+      },
+      {
+        "id": 962172074,
+        "name": "releases.sig",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-343/releases.sig",
+        "size": 64,
+        "download_count": 1,
+        "content_type": "application/pgp-signature",
+        "created_at": "2026-12-29T02:06:28Z",
+        "updated_at": "2026-12-29T02:06:28Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962172074"
+      },
+      {
+        "id": 962172081,
+        "name": "rootfs.ext4.gz",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-343/rootfs.ext4.gz",
+        "size": 58213708,
+        "download_count": 1,
+        "content_type": "application/gzip",
+        "created_at": "2026-12-29T02:06:28Z",
+        "updated_at": "2026-12-29T02:06:43Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962172081"
+      },
+      {
+        "id": 962172083,
+        "name": "SHA256SUMS",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-343/SHA256SUMS",
+        "size": 1051,
+        "download_count": 1,
+        "content_type": "application/octet-stream",
+        "created_at": "2026-12-29T02:06:28Z",
+        "updated_at": "2026-12-29T02:06:29Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962172083"
+      },
+      {
+        "id": 962592986,
+        "name": "stats.txt",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-343/stats.txt",
+        "size": 5843,
+        "download_count": 1,
+        "content_type": "text/plain; charset=utf-8",
+        "created_at": "2026-12-29T03:43:40Z",
+        "updated_at": "2026-12-29T03:43:40Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962592986"
+      },
+      {
+        "id": 962169602,
+        "name": "Y2Linux-1.0.0-beta.9.3.80-first-install-linux-arm64.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-343/Y2Linux-1.0.0-beta.9.3.80-first-install-linux-arm64.zip",
+        "size": 200791939,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T02:05:54Z",
+        "updated_at": "2026-12-29T02:06:21Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962169602"
+      },
+      {
+        "id": 962169597,
+        "name": "Y2Linux-1.0.0-beta.9.3.80-first-install-linux-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-343/Y2Linux-1.0.0-beta.9.3.80-first-install-linux-legacy.zip",
+        "size": 147458970,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T02:05:54Z",
+        "updated_at": "2026-12-29T02:06:16Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962169597"
+      },
+      {
+        "id": 962169595,
+        "name": "Y2Linux-1.0.0-beta.9.3.80-first-install-linux.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-343/Y2Linux-1.0.0-beta.9.3.80-first-install-linux.zip",
+        "size": 375888869,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T02:05:54Z",
+        "updated_at": "2026-12-29T02:06:10Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962169595"
+      },
+      {
+        "id": 962170558,
+        "name": "Y2Linux-1.0.0-beta.9.3.80-first-install-macos.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-343/Y2Linux-1.0.0-beta.9.3.80-first-install-macos.zip",
+        "size": 183461580,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T02:06:07Z",
+        "updated_at": "2026-12-29T02:06:27Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962170558"
+      },
+      {
+        "id": 962169601,
+        "name": "Y2Linux-1.0.0-beta.9.3.80-first-install-windows-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-343/Y2Linux-1.0.0-beta.9.3.80-first-install-windows-legacy.zip",
+        "size": 149044644,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T02:05:54Z",
+        "updated_at": "2026-12-29T02:06:10Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962169601"
+      },
+      {
+        "id": 962169605,
+        "name": "Y2Linux-1.0.0-beta.9.3.80-first-install-windows.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-343/Y2Linux-1.0.0-beta.9.3.80-first-install-windows.zip",
+        "size": 263951584,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T02:05:54Z",
+        "updated_at": "2026-12-29T02:06:07Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962169605"
+      },
+      {
+        "id": 962172137,
+        "name": "Y2Linux-1.0.0-beta.9.3.80-first-install.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-343/Y2Linux-1.0.0-beta.9.3.80-first-install.zip",
+        "size": 74256303,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T02:06:29Z",
+        "updated_at": "2026-12-29T02:06:51Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962172137"
+      },
+      {
+        "id": 962172143,
+        "name": "Y2Linux-1.0.0-beta.9.3.80-sources-buildroot-legal-info.tar",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-343/Y2Linux-1.0.0-beta.9.3.80-sources-buildroot-legal-info.tar",
+        "size": 22958080,
+        "download_count": 1,
+        "content_type": "application/x-tar",
+        "created_at": "2026-12-29T02:06:29Z",
+        "updated_at": "2026-12-29T02:06:31Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962172143"
+      },
+      {
+        "id": 962172142,
+        "name": "Y2Linux-build-packages-659dd9956e4e.tar",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-343/Y2Linux-build-packages-659dd9956e4e.tar",
+        "size": 285399040,
+        "download_count": 0,
+        "content_type": "application/x-tar",
+        "created_at": "2026-12-29T02:06:29Z",
+        "updated_at": "2026-12-29T02:06:55Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962172142"
+      },
+      {
+        "id": 962172220,
+        "name": "Y2Linux-sources-third-party-8b306cd5181e.tar",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-343/Y2Linux-sources-third-party-8b306cd5181e.tar",
+        "size": 381706240,
+        "download_count": 0,
+        "content_type": "application/x-tar",
+        "created_at": "2026-12-29T02:06:30Z",
+        "updated_at": "2026-12-29T02:06:56Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962172220"
+      },
+      {
+        "id": 962172320,
+        "name": "Y2Linux-sources-toolchain-f7cda4c7d213.tar",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-343/Y2Linux-sources-toolchain-f7cda4c7d213.tar",
+        "size": 142807040,
+        "download_count": 0,
+        "content_type": "application/x-tar",
+        "created_at": "2026-12-29T02:06:31Z",
+        "updated_at": "2026-12-29T02:06:59Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962172320"
+      }
+    ],
+    "mirror_downloads": 0,
+    "downloads": 7,
+    "download_breakdown": {
+      "tag": "baseline-343",
+      "mirrors": "",
+      "firmware": [
+        {
+          "name": "Y2Linux-1.0.0-beta.9.3.80-first-install-linux-arm64.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-343/Y2Linux-1.0.0-beta.9.3.80-first-install-linux-arm64.zip",
+          "downloads": 1
+        },
+        {
+          "name": "Y2Linux-1.0.0-beta.9.3.80-first-install-linux-legacy.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-343/Y2Linux-1.0.0-beta.9.3.80-first-install-linux-legacy.zip",
+          "downloads": 1
+        },
+        {
+          "name": "Y2Linux-1.0.0-beta.9.3.80-first-install-linux.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-343/Y2Linux-1.0.0-beta.9.3.80-first-install-linux.zip",
+          "downloads": 1
+        },
+        {
+          "name": "Y2Linux-1.0.0-beta.9.3.80-first-install-macos.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-343/Y2Linux-1.0.0-beta.9.3.80-first-install-macos.zip",
+          "downloads": 1
+        },
+        {
+          "name": "Y2Linux-1.0.0-beta.9.3.80-first-install-windows-legacy.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-343/Y2Linux-1.0.0-beta.9.3.80-first-install-windows-legacy.zip",
+          "downloads": 1
+        },
+        {
+          "name": "Y2Linux-1.0.0-beta.9.3.80-first-install-windows.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-343/Y2Linux-1.0.0-beta.9.3.80-first-install-windows.zip",
+          "downloads": 1
+        },
+        {
+          "name": "Y2Linux-1.0.0-beta.9.3.80-first-install.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-343/Y2Linux-1.0.0-beta.9.3.80-first-install.zip",
+          "downloads": 1
+        }
+      ],
+      "portable": []
+    }
+  },
+  {
+    "id": 501740993,
+    "tag_name": "baseline-337",
+    "name": "Portable Flashing Package: Y2Linux 1.0 Beta 9.3.79",
+    "body": "<p align=\"center\">\n  <a href=\"https://innioasis.app/guide.html?repo=schulzcode%2Fy2linux&amp;tag=baseline-337#download-updater\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-updater.svg\" width=\"400\" alt=\"Get it on Updater CE - with guided install\"></a>\n</p>\n\n### Downloads\n\n**Y2 \u00b7 Stock**\n\n<p align=\"center\">\n  <a href=\"https://innioasis.app/firmware.html?repo=schulzcode%2Fy2linux&amp;tag=baseline-337&amp;asset=Y2Linux-1.0.0-beta.9.3.79-first-install.zip&amp;platform=windows&amp;mirror=y1-community%2Fy2linux-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-windows.svg\" width=\"400\" alt=\"Download .zip for Windows for Y2 \u00b7 Stock - x86-64 \u00b7 portable package\"></a>\n  <a href=\"https://innioasis.app/firmware.html?repo=schulzcode%2Fy2linux&amp;tag=baseline-337&amp;asset=Y2Linux-1.0.0-beta.9.3.79-first-install.zip&amp;platform=windows-legacy&amp;mirror=y1-community%2Fy2linux-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-windows-legacy.svg\" width=\"400\" alt=\"Download .zip for Windows 7 for Y2 \u00b7 Stock - XP/7/8.1 \u00b7 SP Flash Tool guide\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://innioasis.app/firmware.html?repo=schulzcode%2Fy2linux&amp;tag=baseline-337&amp;asset=Y2Linux-1.0.0-beta.9.3.79-first-install.zip&amp;platform=linux&amp;mirror=y1-community%2Fy2linux-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-linux.svg\" width=\"400\" alt=\"Download .zip for Linux for Y2 \u00b7 Stock - x86-64 \u00b7 portable package\"></a>\n  <a href=\"https://innioasis.app/firmware.html?repo=schulzcode%2Fy2linux&amp;tag=baseline-337&amp;asset=Y2Linux-1.0.0-beta.9.3.79-first-install.zip&amp;platform=linux-arm64&amp;mirror=y1-community%2Fy2linux-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-linux-arm64.svg\" width=\"400\" alt=\"Download .zip for Linux arm64 for Y2 \u00b7 Stock - portable package\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://innioasis.app/firmware.html?repo=schulzcode%2Fy2linux&amp;tag=baseline-337&amp;asset=Y2Linux-1.0.0-beta.9.3.79-first-install.zip&amp;platform=linux-legacy&amp;mirror=y1-community%2Fy2linux-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-linux-legacy.svg\" width=\"400\" alt=\"Download .zip for 32-bit Linux for Y2 \u00b7 Stock - pre-AppImage \u00b7 SP Flash Tool\"></a>\n  <a href=\"https://innioasis.app/firmware.html?repo=schulzcode%2Fy2linux&amp;tag=baseline-337&amp;asset=Y2Linux-1.0.0-beta.9.3.79-first-install.zip&amp;platform=macos&amp;mirror=y1-community%2Fy2linux-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-macos.svg\" width=\"400\" alt=\"Download .zip for macOS 12+ for Y2 \u00b7 Stock - Intel + Apple silicon\"></a>\n</p>\n\n---\n\n**Y2Linux 1.0 Beta 9.3.79**: the right cover for songs in mixed folders, and Get Skins says when it needs Wi-Fi.\n\n## Fixed\n- **Wrong covers**: with songs of several albums in one folder, a single picture there (such as `folder.jpg`) showed for all of them. Now each song's own cover comes first. A folder with one album still uses its folder picture. (Y2Reborn #323)\n- **Get Skins without Wi-Fi**: new skins were grey and had no picture, without a clear reason. Now **Connect to Wi-Fi** stands right there.\n- In Get Skins, a skin's picture loads by itself once Wi-Fi is back.\n\nAlso new, since Beta 9.3.78: **Get Skins** (Settings \u2192 Display & Skin \u2192 Skin) downloads skins right on the player. The store now has **39 skins**, 17 of them by TECH4NEWBS. See them **[on the website](https://schulzcode.github.io/Y2Reborn/skins/)**.\n\n## Known issues\n- Get Skins is new. Downloading worked on the developer's player; a weak or dropping Wi-Fi has not been tried on a real one.\n- A song without a cover of its own still gets the folder's picture, also in a mixed folder.\n- Music stops while an app is open.\n- The fixes for damaged and slow SD cards from Beta 9.3.73 have not been tried with such cards on a real player yet. If a card behaves worse than before, please send an error report.\n- Some players still use much more battery than others while asleep (Y2Linux #198); the cause is not known yet.\n- After another firmware the player can start without Internal Storage (the SD card works). To get it, install the stock firmware, start it once, then install Y2Linux.\n- A player whose Power button reads as pressed stays dark after Power Off but keeps using battery until the button is released or a charger is connected.\n- Why a station's stream pauses a couple of minutes after the screen goes off is not known yet; the player now plays on through those pauses.\n- A speaker that refused the player's volume keeps the player's own volume until it is forgotten and paired again.\n- On a genre's albums the **All Songs** tile in Cover Flow stays a plain colour (it opens the songs, it doesn't play them).\n- A skin that uses the new parts from 9.3.65 is greyed out on older players; update first.\n- A player without Wi-Fi yet can't update over the air: install this release with the Innioasis Updater CE, then copy `system.img` again.\n- On a player from the recent batch with factory data, Wi-Fi and Bluetooth use standard settings rather than the player's own factory calibration for now.\n- If music was paused long enough for Wi-Fi to switch off and you then start it again from the headphones with the screen off, turning the screen on can still cause one short Bluetooth dropout.\n- A car radio that shows its own fixed PIN and can't take one can't pair yet.\n- In some films the sound runs slightly ahead of the picture over time, depending on the file. If you see it, please open an issue and share one such file.\n- Something wrong? Send an error report (Settings \u2192 System \u2192 Error Reports). **Restore Previous System** (Settings \u2192 System \u2192 About, tap Version seven times, then Diagnostics) takes you back to the version you had, with your data kept.\n\nMore details in plain words: **[Beta 9.3.79 report](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-9.3.79.md)**.\n\n<!-- github-only -->\n\n## More known issues\n- In Big Type, Gilded Grove and Lowercase the large list font has no room left for Cyrillic; those rows use Reborn's font for it.\n- In skins that put facts above the rows (Classic and its relatives), the Battery page leaves a gap between the charge and Battery Saver.\n\n## Already running Y2Linux\nSettings \u2192 System \u2192 Software Update \u2192 **Update Now**. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. (On Beta 9.2.8 and older: Settings \u2192 About & Updates \u2192 Check for Updates \u2192 **Update Now**.)\n\n## Install with the Innioasis Updater (easiest)\nThe community **Innioasis Updater CE** installs Y2Linux for you, on **Windows, macOS and Linux**. No SP Flash Tool needed.\n\n1. Download Innioasis Updater CE for your computer from [innioasis.app](https://innioasis.app/guide.html#download-updater) and open it.\n2. Choose **Y2**, then **Reborn (Y2Linux)** and the latest release.\n3. Click **Install / Restore**, switch the Y2 off and connect it when the updater asks. Wait until it confirms, then unplug.\n4. Connect the Y2 to the computer and **copy** `system.img` from the Innioasis Y2 firmware package v3.2.0 (or 3.2.8) into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nStep-by-step guides for each computer: [Reborn (Y2Linux) install guide](https://innioasis.app/guides/reborn-y2linux-y2.html). The way back to stock is in the updater too: choose **Y2** and **Original Software**.\n\n## Install with SP Flash Tool\nYou need SP Flash Tool v5.2032, a USB cable, **`Y2Linux-1.0.0-beta.9.3.79-first-install.zip`** below and the **Innioasis Y2 firmware package v3.2.0 or 3.2.8** (it is also your way back to stock).\n\n1. Unpack both.\n2. SP Flash Tool \u2192 **Download Only** \u2192 load `MT6582_Android_scatter.txt` **from the Y2Linux zip**. Exactly BOOTIMG, RECOVERY, ANDROID and USRDATA are ticked.\n3. Click Download and connect the switched-off Y2; wait for the green tick.\n4. Unplug and press Power: the player sets up its Internal Storage (a few seconds), then Y2Linux and Reborn start, music works.\n5. Connect the Y2 to the computer and **copy** (don't move) `system.img` from the Innioasis package into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nFull guide: [INSTALL](https://github.com/SchulzCode/Y2Linux/blob/main/docs/INSTALL.md) \u00b7 How updates work: [Recovery and updates](https://github.com/SchulzCode/Y2Linux/blob/main/docs/RECOVERY-AND-UPDATES.md) \u00b7 Storage: [Storage](https://github.com/SchulzCode/Y2Linux/blob/main/docs/STORAGE.md) \u00b7 [Videos](https://github.com/SchulzCode/Y2Linux/blob/main/docs/VIDEO.md) \u00b7 [FM radio](https://github.com/SchulzCode/Y2Linux/blob/main/docs/FM-RADIO.md) \u00b7 [Wi-Fi Share](https://github.com/SchulzCode/Y2Linux/blob/main/docs/WIFI-SHARE.md) \u00b7 [Buttons](https://github.com/SchulzCode/Y2Linux/blob/main/docs/BUTTONS.md) \u00b7 [Audiobooks](https://github.com/SchulzCode/Y2Linux/blob/main/docs/AUDIOBOOKS.md) \u00b7 Headphone settings: [Headphone output](https://github.com/SchulzCode/Y2Linux/blob/main/docs/HEADPHONE-OUTPUT.md) \u00b7 [Last.fm](https://github.com/SchulzCode/Y2Linux/blob/main/docs/LASTFM.md) \u00b7 [Error reports](https://github.com/SchulzCode/Y2Linux/blob/main/docs/ERROR-REPORTS.md) \u00b7 [Apps](https://github.com/SchulzCode/Y2Linux/blob/main/docs/APPS.md) \u00b7 Skins: [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md) and [skin store](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/SKIN-STORE.md)\n\n## How it was tested\nThe platform gate, the Reborn tests and the release image tests passed. On the developer's player, with test build 336 of the same code: the MP3 from the report beside an unrelated `folder.jpg` showed the wrong cover on Beta 9.3.78 and its own cover now; Get Skins without Wi-Fi, and with Wi-Fi coming back while a skin's page was open. The person who reported the covers has not tried this version yet. With the release build itself (337): installed over the air on that player, healthy after the restart.\n\n## Files\n- `Y2Linux-1.0.0-beta.9.3.79-first-install.zip`: images, scatter files and checksums for SP Flash Tool. The data image has no SSH key (developers: `tools/production/first_owner.py`).\n- `manifest.json`, `manifest.sig`, `rootfs.ext4.gz`, `bootimg.img.gz`, `recovery.img.gz`: the signed over-the-air update (Ed25519 key `platform-v1-release-20261015`, sequence 24200).\n- `releases.json`, `releases.sig`: the signed list of releases players read (which release to install, from which tag, and any release that was withdrawn).\n- `Y2Linux-1.0.0-beta.9.3.79-sources-buildroot-legal-info.tar` (licences, manifests, this project's packages) and the third-party, toolchain and Linux sources linked below: corresponding sources. Our own code: Y2Linux and Y2Reborn at tag `baseline-337`. The video chip is driven by this project's own driver; no MediaTek video code is on the player. The speaker amplifier driver is Chris Hendrickson's GPL-2.0 AW87559 driver. The headphone profiles are AutoEq results (MIT, Jaakko Pasanen); their licence ships with them. The emoji and symbol fonts are Noto fonts under the SIL Open Font License 1.1.\n- `Y2Linux-build-packages-\u2026.tar`: the locked Alpine Linux build tools, for people who build Y2Linux themselves (`tools/build/prepare.py` fetches it when needed). Nothing in it is on the player.\n- `SHA256SUMS` for the attached files.\n\n<!-- /github-only -->\n\n<!-- portable-mirror:{\"assets\":[{\"model\":\"Y2\",\"name\":\"Y2Linux-1.0.0-beta.9.3.79-first-install-windows.zip\",\"platform\":\"windows\",\"sha256\":\"d6f021f5b76eed637199f45fe6bb0c8630cbc8ed231f1b7cd01fa2066be69320\",\"size\":263856432,\"source_asset\":\"Y2Linux-1.0.0-beta.9.3.79-first-install.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"Y2Linux-1.0.0-beta.9.3.79-first-install-windows-legacy.zip\",\"platform\":\"windows-legacy\",\"sha256\":\"fcc8bf8b241a0733a2c4782339825ba52c023009f4e4b7aab150eba0a08bb6fc\",\"size\":148949492,\"source_asset\":\"Y2Linux-1.0.0-beta.9.3.79-first-install.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"Y2Linux-1.0.0-beta.9.3.79-first-install-linux.zip\",\"platform\":\"linux\",\"sha256\":\"61444b410cac16482f3519ab881232470bef8d6a3924f1ff2f4b2b535fa32bb6\",\"size\":375793717,\"source_asset\":\"Y2Linux-1.0.0-beta.9.3.79-first-install.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"Y2Linux-1.0.0-beta.9.3.79-first-install-linux-arm64.zip\",\"platform\":\"linux-arm64\",\"sha256\":\"1901394bbc1378599d5d06ac9725dd6205ddcefc669a5377b24c02efa88c2bfe\",\"size\":200696787,\"source_asset\":\"Y2Linux-1.0.0-beta.9.3.79-first-install.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"Y2Linux-1.0.0-beta.9.3.79-first-install-linux-legacy.zip\",\"platform\":\"linux-legacy\",\"sha256\":\"ece6046f463fba38f7f751e32adfffb3176a5fe149c7d0b0fbb662c0b089f9ca\",\"size\":147363818,\"source_asset\":\"Y2Linux-1.0.0-beta.9.3.79-first-install.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"Y2Linux-1.0.0-beta.9.3.79-first-install-macos.zip\",\"platform\":\"macos\",\"sha256\":\"98ce9eef90b5492a6ad6fed8676a409452f15e275318872f6a424610dfb320b9\",\"size\":183366427,\"source_asset\":\"Y2Linux-1.0.0-beta.9.3.79-first-install.zip\",\"type\":\"Stock\"}],\"built_at\":\"2026-12-29T02:00:42Z\",\"button_assets\":[{\"name\":\"release-button-updater.svg\",\"size\":1540},{\"name\":\"release-button-windows.svg\",\"size\":1522},{\"name\":\"release-button-windows-legacy.svg\",\"size\":1536},{\"name\":\"release-button-linux.svg\",\"size\":1518},{\"name\":\"release-button-linux-arm64.svg\",\"size\":1510},{\"name\":\"release-button-linux-legacy.svg\",\"size\":1538},{\"name\":\"release-button-macos.svg\",\"size\":1516}],\"failures\":[],\"fingerprint\":\"ee2fc64fea36543277b3c6c87c81e9a292ea2d39947ac332c77038b86d3c94ac\",\"original_asset_sizes\":{\"SHA256SUMS\":1051,\"Y2Linux-1.0.0-beta.9.3.79-first-install.zip\":74161137,\"Y2Linux-1.0.0-beta.9.3.79-sources-buildroot-legal-info.tar\":22958080,\"Y2Linux-build-packages-659dd9956e4e.tar\":285399040,\"Y2Linux-sources-third-party-8b306cd5181e.tar\":381706240,\"Y2Linux-sources-toolchain-f7cda4c7d213.tar\":142807040,\"bootimg.img.gz\":7611802,\"linux-6.18.56.tar.xz\":154807564,\"manifest.json\":4269,\"manifest.sig\":64,\"recovery.img.gz\":7611828,\"releases.json\":303,\"releases.sig\":64,\"rootfs.ext4.gz\":58122476},\"original_assets\":[\"bootimg.img.gz\",\"linux-6.18.56.tar.xz\",\"manifest.json\",\"manifest.sig\",\"recovery.img.gz\",\"releases.json\",\"releases.sig\",\"rootfs.ext4.gz\",\"SHA256SUMS\",\"Y2Linux-1.0.0-beta.9.3.79-first-install.zip\",\"Y2Linux-1.0.0-beta.9.3.79-sources-buildroot-legal-info.tar\",\"Y2Linux-build-packages-659dd9956e4e.tar\",\"Y2Linux-sources-third-party-8b306cd5181e.tar\",\"Y2Linux-sources-toolchain-f7cda4c7d213.tar\"],\"platforms\":{\"linux\":\"38931e5fb41ac6b348520fb87a29d36bc3d204fa61389d0d6b14311bc2420171\",\"linux-arm64\":\"32cc2a52b8a1fb3afa8ce967b38728d607e33b6fdfeaf3134924dac10fc99448\",\"linux-legacy\":\"38cff6d336c88e22f6f9d557c28c7581b61b6315be3183d26efab2a03e9bdf1b\",\"macos\":\"168eb8aab16afe1291b02f478960f7c49c35056a630f301fc316af07895aac8c\",\"windows\":\"836a17b47068bad6a89b00eadd131ce2abe62dbfbc0a05944e3fd8f894c2d8d5\",\"windows-legacy\":\"c62767c626063a05b4ae37f8a8494886bd3f8ec20dacb3f55cc5e88285bca99d\"},\"skipped\":[],\"source_fingerprint\":\"168134623595cf22660c413c222b3b0d4a0b15cbe6627cb006fe8039c9439c78\",\"stats\":{\"baseline\":{},\"generated_at\":\"2026-12-29T02:00:42Z\",\"retired\":{}},\"updater\":{\"linux\":{\"driver\":null,\"name\":\"UpdaterCE-Linux-Portable.zip\",\"size\":304397377,\"tag\":\"2.5.6.5\"},\"linux-arm64\":{\"driver\":null,\"name\":\"UpdaterCE-Linux-Portable-arm64.zip\",\"size\":128413832,\"tag\":\"2.5.6.5\"},\"linux-legacy\":{\"driver\":null,\"name\":\"flash_tool_linux.zip\",\"size\":73234593,\"tag\":\"flash_tool\"},\"macos\":{\"driver\":null,\"name\":\"Innioasis.Updater.for.Mac.dmg\",\"size\":109258325,\"tag\":\"2.5.6.5\"},\"windows\":{\"driver\":null,\"name\":\"UpdaterCE-Windows-Portable.zip\",\"size\":189956744,\"tag\":\"2.5.6.5\"},\"windows-legacy\":{\"driver\":{\"digest\":\"sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98\",\"id\":735816514,\"name\":\"1.Install.Driver.First.and.Reboot.PC.exe\",\"repo\":\"y1-community/innioasis-updater\",\"size\":9534578,\"tag\":\"flash_tool\",\"updated_at\":\"2026-11-11T14:32:21Z\",\"url\":\"https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe\"},\"name\":\"flash_tool_windows.zip\",\"size\":65386356,\"tag\":\"flash_tool\"}},\"v\":17} -->\n",
+    "draft": false,
+    "prerelease": false,
+    "created_at": "2026-12-29T01:52:41Z",
+    "published_at": "2026-12-29T02:00:43Z",
+    "html_url": "https://github.com/y1-community/y2linux-mirror/releases/tag/baseline-337",
+    "icon_url": "",
+    "icon_dark_url": "",
+    "assets": [
+      {
+        "id": 962147231,
+        "name": "bootimg.img.gz",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/bootimg.img.gz",
+        "size": 7611802,
+        "download_count": 1,
+        "content_type": "application/gzip",
+        "created_at": "2026-12-29T02:01:04Z",
+        "updated_at": "2026-12-29T02:01:05Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962147231"
+      },
+      {
+        "id": 962147324,
+        "name": "linux-6.18.56.tar.xz",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/linux-6.18.56.tar.xz",
+        "size": 154807564,
+        "download_count": 0,
+        "content_type": "application/x-xz",
+        "created_at": "2026-12-29T02:01:05Z",
+        "updated_at": "2026-12-29T02:01:10Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962147324"
+      },
+      {
+        "id": 962147335,
+        "name": "manifest.json",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/manifest.json",
+        "size": 4269,
+        "download_count": 1,
+        "content_type": "application/json",
+        "created_at": "2026-12-29T02:01:05Z",
+        "updated_at": "2026-12-29T02:01:05Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962147335"
+      },
+      {
+        "id": 962147403,
+        "name": "manifest.sig",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/manifest.sig",
+        "size": 64,
+        "download_count": 1,
+        "content_type": "application/pgp-signature",
+        "created_at": "2026-12-29T02:01:06Z",
+        "updated_at": "2026-12-29T02:01:06Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962147403"
+      },
+      {
+        "id": 962149473,
+        "name": "recovery.img.gz",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/recovery.img.gz",
+        "size": 7611828,
+        "download_count": 1,
+        "content_type": "application/gzip",
+        "created_at": "2026-12-29T02:01:33Z",
+        "updated_at": "2026-12-29T02:01:34Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962149473"
+      },
+      {
+        "id": 962149475,
+        "name": "releases.json",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/releases.json",
+        "size": 303,
+        "download_count": 1,
+        "content_type": "application/json",
+        "created_at": "2026-12-29T02:01:33Z",
+        "updated_at": "2026-12-29T02:01:33Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962149475"
+      },
+      {
+        "id": 962149477,
+        "name": "releases.sig",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/releases.sig",
+        "size": 64,
+        "download_count": 1,
+        "content_type": "application/pgp-signature",
+        "created_at": "2026-12-29T02:01:33Z",
+        "updated_at": "2026-12-29T02:01:33Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962149477"
+      },
+      {
+        "id": 962149469,
+        "name": "rootfs.ext4.gz",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/rootfs.ext4.gz",
+        "size": 58122476,
+        "download_count": 1,
+        "content_type": "application/gzip",
+        "created_at": "2026-12-29T02:01:33Z",
+        "updated_at": "2026-12-29T02:01:54Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962149469"
+      },
+      {
+        "id": 962149474,
+        "name": "SHA256SUMS",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/SHA256SUMS",
+        "size": 1051,
+        "download_count": 1,
+        "content_type": "application/octet-stream",
+        "created_at": "2026-12-29T02:01:33Z",
+        "updated_at": "2026-12-29T02:01:33Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962149474"
+      },
+      {
+        "id": 962592838,
+        "name": "stats.txt",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/stats.txt",
+        "size": 5843,
+        "download_count": 1,
+        "content_type": "text/plain; charset=utf-8",
+        "created_at": "2026-12-29T03:43:38Z",
+        "updated_at": "2026-12-29T03:43:38Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962592838"
+      },
+      {
+        "id": 962145753,
+        "name": "Y2Linux-1.0.0-beta.9.3.79-first-install-linux-arm64.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/Y2Linux-1.0.0-beta.9.3.79-first-install-linux-arm64.zip",
+        "size": 200696787,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T02:00:45Z",
+        "updated_at": "2026-12-29T02:01:32Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962145753"
+      },
+      {
+        "id": 962145752,
+        "name": "Y2Linux-1.0.0-beta.9.3.79-first-install-linux-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/Y2Linux-1.0.0-beta.9.3.79-first-install-linux-legacy.zip",
+        "size": 147363818,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T02:00:45Z",
+        "updated_at": "2026-12-29T02:01:03Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962145752"
+      },
+      {
+        "id": 962145756,
+        "name": "Y2Linux-1.0.0-beta.9.3.79-first-install-linux.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/Y2Linux-1.0.0-beta.9.3.79-first-install-linux.zip",
+        "size": 375793717,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T02:00:45Z",
+        "updated_at": "2026-12-29T02:01:14Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962145756"
+      },
+      {
+        "id": 962146841,
+        "name": "Y2Linux-1.0.0-beta.9.3.79-first-install-macos.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/Y2Linux-1.0.0-beta.9.3.79-first-install-macos.zip",
+        "size": 183366427,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T02:00:58Z",
+        "updated_at": "2026-12-29T02:01:04Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962146841"
+      },
+      {
+        "id": 962145759,
+        "name": "Y2Linux-1.0.0-beta.9.3.79-first-install-windows-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/Y2Linux-1.0.0-beta.9.3.79-first-install-windows-legacy.zip",
+        "size": 148949492,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T02:00:45Z",
+        "updated_at": "2026-12-29T02:01:16Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962145759"
+      },
+      {
+        "id": 962145765,
+        "name": "Y2Linux-1.0.0-beta.9.3.79-first-install-windows.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/Y2Linux-1.0.0-beta.9.3.79-first-install-windows.zip",
+        "size": 263856432,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T02:00:45Z",
+        "updated_at": "2026-12-29T02:00:58Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962145765"
+      },
+      {
+        "id": 962149529,
+        "name": "Y2Linux-1.0.0-beta.9.3.79-first-install.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/Y2Linux-1.0.0-beta.9.3.79-first-install.zip",
+        "size": 74161137,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T02:01:34Z",
+        "updated_at": "2026-12-29T02:01:38Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962149529"
+      },
+      {
+        "id": 962149536,
+        "name": "Y2Linux-1.0.0-beta.9.3.79-sources-buildroot-legal-info.tar",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/Y2Linux-1.0.0-beta.9.3.79-sources-buildroot-legal-info.tar",
+        "size": 22958080,
+        "download_count": 1,
+        "content_type": "application/x-tar",
+        "created_at": "2026-12-29T02:01:34Z",
+        "updated_at": "2026-12-29T02:01:44Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962149536"
+      },
+      {
+        "id": 962149534,
+        "name": "Y2Linux-build-packages-659dd9956e4e.tar",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/Y2Linux-build-packages-659dd9956e4e.tar",
+        "size": 285399040,
+        "download_count": 0,
+        "content_type": "application/x-tar",
+        "created_at": "2026-12-29T02:01:34Z",
+        "updated_at": "2026-12-29T02:02:21Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962149534"
+      },
+      {
+        "id": 962149579,
+        "name": "Y2Linux-sources-third-party-8b306cd5181e.tar",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/Y2Linux-sources-third-party-8b306cd5181e.tar",
+        "size": 381706240,
+        "download_count": 0,
+        "content_type": "application/x-tar",
+        "created_at": "2026-12-29T02:01:34Z",
+        "updated_at": "2026-12-29T02:01:49Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962149579"
+      },
+      {
+        "id": 962149840,
+        "name": "Y2Linux-sources-toolchain-f7cda4c7d213.tar",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/Y2Linux-sources-toolchain-f7cda4c7d213.tar",
+        "size": 142807040,
+        "download_count": 0,
+        "content_type": "application/x-tar",
+        "created_at": "2026-12-29T02:01:38Z",
+        "updated_at": "2026-12-29T02:01:45Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962149840"
+      }
+    ],
+    "mirror_downloads": 0,
+    "downloads": 7,
+    "download_breakdown": {
+      "tag": "baseline-337",
+      "mirrors": "",
+      "firmware": [
+        {
+          "name": "Y2Linux-1.0.0-beta.9.3.79-first-install-linux-arm64.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/Y2Linux-1.0.0-beta.9.3.79-first-install-linux-arm64.zip",
+          "downloads": 1
+        },
+        {
+          "name": "Y2Linux-1.0.0-beta.9.3.79-first-install-linux-legacy.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/Y2Linux-1.0.0-beta.9.3.79-first-install-linux-legacy.zip",
+          "downloads": 1
+        },
+        {
+          "name": "Y2Linux-1.0.0-beta.9.3.79-first-install-linux.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/Y2Linux-1.0.0-beta.9.3.79-first-install-linux.zip",
+          "downloads": 1
+        },
+        {
+          "name": "Y2Linux-1.0.0-beta.9.3.79-first-install-macos.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/Y2Linux-1.0.0-beta.9.3.79-first-install-macos.zip",
+          "downloads": 1
+        },
+        {
+          "name": "Y2Linux-1.0.0-beta.9.3.79-first-install-windows-legacy.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/Y2Linux-1.0.0-beta.9.3.79-first-install-windows-legacy.zip",
+          "downloads": 1
+        },
+        {
+          "name": "Y2Linux-1.0.0-beta.9.3.79-first-install-windows.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/Y2Linux-1.0.0-beta.9.3.79-first-install-windows.zip",
+          "downloads": 1
+        },
+        {
+          "name": "Y2Linux-1.0.0-beta.9.3.79-first-install.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/Y2Linux-1.0.0-beta.9.3.79-first-install.zip",
+          "downloads": 1
+        }
+      ],
+      "portable": []
+    }
+  },
+  {
+    "id": 501737582,
+    "tag_name": "baseline-335",
+    "name": "Portable Flashing Package: Y2Linux 1.0 Beta 9.3.78",
+    "body": "<p align=\"center\">\n  <a href=\"https://innioasis.app/guide.html?repo=schulzcode%2Fy2linux&amp;tag=baseline-335#download-updater\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-updater.svg\" width=\"400\" alt=\"Get it on Updater CE - with guided install\"></a>\n</p>\n\n### Downloads\n\n**Y2 \u00b7 Stock**\n\n<p align=\"center\">\n  <a href=\"https://innioasis.app/firmware.html?repo=schulzcode%2Fy2linux&amp;tag=baseline-335&amp;asset=Y2Linux-1.0.0-beta.9.3.78-first-install.zip&amp;platform=windows&amp;mirror=y1-community%2Fy2linux-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-windows.svg\" width=\"400\" alt=\"Download .zip for Windows for Y2 \u00b7 Stock - x86-64 \u00b7 portable package\"></a>\n  <a href=\"https://innioasis.app/firmware.html?repo=schulzcode%2Fy2linux&amp;tag=baseline-335&amp;asset=Y2Linux-1.0.0-beta.9.3.78-first-install.zip&amp;platform=windows-legacy&amp;mirror=y1-community%2Fy2linux-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-windows-legacy.svg\" width=\"400\" alt=\"Download .zip for Windows 7 for Y2 \u00b7 Stock - XP/7/8.1 \u00b7 SP Flash Tool guide\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://innioasis.app/firmware.html?repo=schulzcode%2Fy2linux&amp;tag=baseline-335&amp;asset=Y2Linux-1.0.0-beta.9.3.78-first-install.zip&amp;platform=linux&amp;mirror=y1-community%2Fy2linux-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-linux.svg\" width=\"400\" alt=\"Download .zip for Linux for Y2 \u00b7 Stock - x86-64 \u00b7 portable package\"></a>\n  <a href=\"https://innioasis.app/firmware.html?repo=schulzcode%2Fy2linux&amp;tag=baseline-335&amp;asset=Y2Linux-1.0.0-beta.9.3.78-first-install.zip&amp;platform=linux-arm64&amp;mirror=y1-community%2Fy2linux-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-linux-arm64.svg\" width=\"400\" alt=\"Download .zip for Linux arm64 for Y2 \u00b7 Stock - portable package\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://innioasis.app/firmware.html?repo=schulzcode%2Fy2linux&amp;tag=baseline-335&amp;asset=Y2Linux-1.0.0-beta.9.3.78-first-install.zip&amp;platform=linux-legacy&amp;mirror=y1-community%2Fy2linux-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-linux-legacy.svg\" width=\"400\" alt=\"Download .zip for 32-bit Linux for Y2 \u00b7 Stock - pre-AppImage \u00b7 SP Flash Tool\"></a>\n  <a href=\"https://innioasis.app/firmware.html?repo=schulzcode%2Fy2linux&amp;tag=baseline-335&amp;asset=Y2Linux-1.0.0-beta.9.3.78-first-install.zip&amp;platform=macos&amp;mirror=y1-community%2Fy2linux-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/y2linux-mirror/main/.mirror-assets/release-button-macos.svg\" width=\"400\" alt=\"Download .zip for macOS 12+ for Y2 \u00b7 Stock - Intel + Apple silicon\"></a>\n</p>\n\n---\n\n**Y2Linux 1.0 Beta 9.3.78**: get new skins right on the player.\n\n## What's new\n- **Get Skins**: browse skins with pictures and download them over Wi-Fi, in Settings \u2192 Display & Skin \u2192 Skin \u2192 **Get Skins**. Update and remove them there too. They go into the **Skins** folder, as before.\n- The same skins are **[on the website](https://schulzcode.github.io/Y2Reborn/skins/)**, with pictures of their screens.\n- **Safe to download**: a skin holds only pictures, fonts and layout, never programs, and the player refuses files that were tampered with.\n- If a skin keeps Reborn from starting twice in a row, Reborn starts in its own look, and the skin list says which skin it was.\n- Three skins have new names: Winamp is now **Green Display**, Walkman is **Tangerine** and Zune is **Lowercase**.\n\nThe skins that came with Reborn are all still there.\n\n## Known issues\n- Get Skins is new. Downloading worked on the developer's player; a weak or dropping Wi-Fi has not been tried on a real one.\n- Music stops while an app is open.\n- The fixes for damaged and slow SD cards from Beta 9.3.73 have not been tried with such cards on a real player yet. If a card behaves worse than before, please send an error report.\n- Some players still use much more battery than others while asleep (Y2Linux #198); the cause is not known yet.\n- After another firmware the player can start without Internal Storage (the SD card works). To get it, install the stock firmware, start it once, then install Y2Linux.\n- A player whose Power button reads as pressed stays dark after Power Off but keeps using battery until the button is released or a charger is connected.\n- Why a station's stream pauses a couple of minutes after the screen goes off is not known yet; the player now plays on through those pauses.\n- A speaker that refused the player's volume keeps the player's own volume until it is forgotten and paired again.\n- On a genre's albums the **All Songs** tile in Cover Flow stays a plain colour (it opens the songs, it doesn't play them).\n- A skin that uses the new parts from 9.3.65 is greyed out on older players; update first.\n- A player without Wi-Fi yet can't update over the air: install this release with the Innioasis Updater CE, then copy `system.img` again.\n- On a player from the recent batch with factory data, Wi-Fi and Bluetooth use standard settings rather than the player's own factory calibration for now.\n- If music was paused long enough for Wi-Fi to switch off and you then start it again from the headphones with the screen off, turning the screen on can still cause one short Bluetooth dropout.\n- A car radio that shows its own fixed PIN and can't take one can't pair yet.\n- In some films the sound runs slightly ahead of the picture over time, depending on the file. If you see it, please open an issue and share one such file.\n- Something wrong? Send an error report (Settings \u2192 System \u2192 Error Reports). **Restore Previous System** (Settings \u2192 System \u2192 About, tap Version seven times, then Diagnostics) takes you back to the version you had, with your data kept.\n\nMore details in plain words: **[Beta 9.3.78 report](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-9.3.78.md)**.\n\n<!-- github-only -->\n\n## More known issues\n- In Big Type, Gilded Grove and Lowercase the large list font has no room left for Cyrillic; those rows use Reborn's font for it.\n- In skins that put facts above the rows (Classic and its relatives), the Battery page leaves a gap between the charge and Battery Saver.\n\n## Already running Y2Linux\nSettings \u2192 System \u2192 Software Update \u2192 **Update Now**. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. (On Beta 9.2.8 and older: Settings \u2192 About & Updates \u2192 Check for Updates \u2192 **Update Now**.)\n\n## Install with the Innioasis Updater (easiest)\nThe community **Innioasis Updater CE** installs Y2Linux for you, on **Windows, macOS and Linux**. No SP Flash Tool needed.\n\n1. Download Innioasis Updater CE for your computer from [innioasis.app](https://innioasis.app/guide.html#download-updater) and open it.\n2. Choose **Y2**, then **Reborn (Y2Linux)** and the latest release.\n3. Click **Install / Restore**, switch the Y2 off and connect it when the updater asks. Wait until it confirms, then unplug.\n4. Connect the Y2 to the computer and **copy** `system.img` from the Innioasis Y2 firmware package v3.2.0 (or 3.2.8) into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nStep-by-step guides for each computer: [Reborn (Y2Linux) install guide](https://innioasis.app/guides/reborn-y2linux-y2.html). The way back to stock is in the updater too: choose **Y2** and **Original Software**.\n\n## Install with SP Flash Tool\nYou need SP Flash Tool v5.2032, a USB cable, **`Y2Linux-1.0.0-beta.9.3.78-first-install.zip`** below and the **Innioasis Y2 firmware package v3.2.0 or 3.2.8** (it is also your way back to stock).\n\n1. Unpack both.\n2. SP Flash Tool \u2192 **Download Only** \u2192 load `MT6582_Android_scatter.txt` **from the Y2Linux zip**. Exactly BOOTIMG, RECOVERY, ANDROID and USRDATA are ticked.\n3. Click Download and connect the switched-off Y2; wait for the green tick.\n4. Unplug and press Power: the player sets up its Internal Storage (a few seconds), then Y2Linux and Reborn start, music works.\n5. Connect the Y2 to the computer and **copy** (don't move) `system.img` from the Innioasis package into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nFull guide: [INSTALL](https://github.com/SchulzCode/Y2Linux/blob/main/docs/INSTALL.md) \u00b7 How updates work: [Recovery and updates](https://github.com/SchulzCode/Y2Linux/blob/main/docs/RECOVERY-AND-UPDATES.md) \u00b7 Storage: [Storage](https://github.com/SchulzCode/Y2Linux/blob/main/docs/STORAGE.md) \u00b7 [Videos](https://github.com/SchulzCode/Y2Linux/blob/main/docs/VIDEO.md) \u00b7 [FM radio](https://github.com/SchulzCode/Y2Linux/blob/main/docs/FM-RADIO.md) \u00b7 [Wi-Fi Share](https://github.com/SchulzCode/Y2Linux/blob/main/docs/WIFI-SHARE.md) \u00b7 [Buttons](https://github.com/SchulzCode/Y2Linux/blob/main/docs/BUTTONS.md) \u00b7 [Audiobooks](https://github.com/SchulzCode/Y2Linux/blob/main/docs/AUDIOBOOKS.md) \u00b7 Headphone settings: [Headphone output](https://github.com/SchulzCode/Y2Linux/blob/main/docs/HEADPHONE-OUTPUT.md) \u00b7 [Last.fm](https://github.com/SchulzCode/Y2Linux/blob/main/docs/LASTFM.md) \u00b7 [Error reports](https://github.com/SchulzCode/Y2Linux/blob/main/docs/ERROR-REPORTS.md) \u00b7 [Apps](https://github.com/SchulzCode/Y2Linux/blob/main/docs/APPS.md) \u00b7 Skins: [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md) and [skin store](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/SKIN-STORE.md)\n\n## How it was tested\nThe platform gate, the Reborn tests and the release image tests passed. On the developer's player, with a test build of the same store: downloading with the screen off, updating a skin on the SD card, a connection lost during an update, removing the skin in use, two forced crashes in a row, and a download from the real website over Wi-Fi. With the release build itself (335): installed over the air on that player, confirmed healthy after the restart, and one skin downloaded from the website, used and removed.\n\n## Files\n- `Y2Linux-1.0.0-beta.9.3.78-first-install.zip`: images, scatter files and checksums for SP Flash Tool. The data image has no SSH key (developers: `tools/production/first_owner.py`).\n- `manifest.json`, `manifest.sig`, `rootfs.ext4.gz`, `bootimg.img.gz`, `recovery.img.gz`: the signed over-the-air update (Ed25519 key `platform-v1-release-20261015`, sequence 24000).\n- `releases.json`, `releases.sig`: the signed list of releases players read (which release to install, from which tag, and any release that was withdrawn).\n- `Y2Linux-1.0.0-beta.9.3.78-sources-buildroot-legal-info.tar` (licences, manifests, this project's packages) and the third-party, toolchain and Linux sources linked below: corresponding sources. Our own code: Y2Linux and Y2Reborn at tag `baseline-335`. The video chip is driven by this project's own driver; no MediaTek video code is on the player. The speaker amplifier driver is Chris Hendrickson's GPL-2.0 AW87559 driver. The headphone profiles are AutoEq results (MIT, Jaakko Pasanen); their licence ships with them. The emoji and symbol fonts are Noto fonts under the SIL Open Font License 1.1.\n- `Y2Linux-build-packages-\u2026.tar`: the locked Alpine Linux build tools, for people who build Y2Linux themselves (`tools/build/prepare.py` fetches it when needed). Nothing in it is on the player.\n- `SHA256SUMS` for the attached files.\n\n<!-- /github-only -->\n\n<!-- portable-mirror:{\"assets\":[{\"model\":\"Y2\",\"name\":\"Y2Linux-1.0.0-beta.9.3.78-first-install-windows.zip\",\"platform\":\"windows\",\"sha256\":\"3dfc8ea19260fd1f344f74c9e365c91943bef9bdc69d54f0dff5e92eb58188ae\",\"size\":263849950,\"source_asset\":\"Y2Linux-1.0.0-beta.9.3.78-first-install.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"Y2Linux-1.0.0-beta.9.3.78-first-install-windows-legacy.zip\",\"platform\":\"windows-legacy\",\"sha256\":\"bdb0340568e401b958bf4ed8a65a8a92378b2d75d4e654fa47ec09a182df5141\",\"size\":148943010,\"source_asset\":\"Y2Linux-1.0.0-beta.9.3.78-first-install.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"Y2Linux-1.0.0-beta.9.3.78-first-install-linux.zip\",\"platform\":\"linux\",\"sha256\":\"2a837fd7c976d887dc628fbc2634c1c7bc16181dbcbe61a35e9e552de6a2d149\",\"size\":375787235,\"source_asset\":\"Y2Linux-1.0.0-beta.9.3.78-first-install.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"Y2Linux-1.0.0-beta.9.3.78-first-install-linux-arm64.zip\",\"platform\":\"linux-arm64\",\"sha256\":\"fa390bb7b24fed786103031234213f6dbdd92000b62c0cfd0a08a946aef0b9ca\",\"size\":200690305,\"source_asset\":\"Y2Linux-1.0.0-beta.9.3.78-first-install.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"Y2Linux-1.0.0-beta.9.3.78-first-install-linux-legacy.zip\",\"platform\":\"linux-legacy\",\"sha256\":\"c80f9ed08123d3da5bc1c8e2db8ea7267c9f7f4e9787772bd69c1ca879db6ef4\",\"size\":147357338,\"source_asset\":\"Y2Linux-1.0.0-beta.9.3.78-first-install.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"Y2Linux-1.0.0-beta.9.3.78-first-install-macos.zip\",\"platform\":\"macos\",\"sha256\":\"bc58817360ba192666508822bb1a0eb3f5e2d146bc893753c85357c37898871c\",\"size\":183359945,\"source_asset\":\"Y2Linux-1.0.0-beta.9.3.78-first-install.zip\",\"type\":\"Stock\"}],\"built_at\":\"2026-12-29T01:56:30Z\",\"button_assets\":[{\"name\":\"release-button-updater.svg\",\"size\":1540},{\"name\":\"release-button-windows.svg\",\"size\":1522},{\"name\":\"release-button-windows-legacy.svg\",\"size\":1536},{\"name\":\"release-button-linux.svg\",\"size\":1518},{\"name\":\"release-button-linux-arm64.svg\",\"size\":1510},{\"name\":\"release-button-linux-legacy.svg\",\"size\":1538},{\"name\":\"release-button-macos.svg\",\"size\":1516}],\"failures\":[],\"fingerprint\":\"f70c1db6263b5b860553fc819b7b30b58767aef4f6d540c69a0f911d88eaae44\",\"original_asset_sizes\":{\"SHA256SUMS\":1051,\"Y2Linux-1.0.0-beta.9.3.78-first-install.zip\":74154649,\"Y2Linux-1.0.0-beta.9.3.78-sources-buildroot-legal-info.tar\":22958080,\"Y2Linux-build-packages-659dd9956e4e.tar\":285399040,\"Y2Linux-sources-third-party-8b306cd5181e.tar\":381706240,\"Y2Linux-sources-toolchain-f7cda4c7d213.tar\":142807040,\"bootimg.img.gz\":7611667,\"linux-6.18.56.tar.xz\":154807564,\"manifest.json\":4270,\"manifest.sig\":64,\"recovery.img.gz\":7611689,\"releases.json\":303,\"releases.sig\":64,\"rootfs.ext4.gz\":58117821},\"original_assets\":[\"bootimg.img.gz\",\"linux-6.18.56.tar.xz\",\"manifest.json\",\"manifest.sig\",\"recovery.img.gz\",\"releases.json\",\"releases.sig\",\"rootfs.ext4.gz\",\"SHA256SUMS\",\"Y2Linux-1.0.0-beta.9.3.78-first-install.zip\",\"Y2Linux-1.0.0-beta.9.3.78-sources-buildroot-legal-info.tar\",\"Y2Linux-build-packages-659dd9956e4e.tar\",\"Y2Linux-sources-third-party-8b306cd5181e.tar\",\"Y2Linux-sources-toolchain-f7cda4c7d213.tar\"],\"platforms\":{\"linux\":\"60dba1b8883c57102f5491074b8f595eef21380f6353629597f5acfbc6221f0d\",\"linux-arm64\":\"688fe6f022022468c810f66277513b99dffdd9117f4face02ed60086d31401b3\",\"linux-legacy\":\"b2c2774580fb59db92e3d2e73c4d7df6f48981db4f0ea7324b5c200bdc7c3734\",\"macos\":\"56790769f883f24ae4b5ae86ba36a00772023b1f385b95c389af0d3fd87f8f15\",\"windows\":\"a57405612809612913e0ff6cd32a46b0c3dd1dc7bbfaabbe5191c4a0d3c67e51\",\"windows-legacy\":\"3c080e163ddf48b6b89c0eb1d0488d5ae280174f80aaf7da552c27732b1f7f68\"},\"skipped\":[],\"source_fingerprint\":\"1a9c608ed32fdf5fe3233b4fcf1358f922de234ae43c6c73c1390de317d4abd5\",\"stats\":{\"baseline\":{},\"generated_at\":\"2026-12-29T01:56:30Z\",\"retired\":{}},\"updater\":{\"linux\":{\"driver\":null,\"name\":\"UpdaterCE-Linux-Portable.zip\",\"size\":304397377,\"tag\":\"2.5.6.5\"},\"linux-arm64\":{\"driver\":null,\"name\":\"UpdaterCE-Linux-Portable-arm64.zip\",\"size\":128413832,\"tag\":\"2.5.6.5\"},\"linux-legacy\":{\"driver\":null,\"name\":\"flash_tool_linux.zip\",\"size\":73234593,\"tag\":\"flash_tool\"},\"macos\":{\"driver\":null,\"name\":\"Innioasis.Updater.for.Mac.dmg\",\"size\":109258325,\"tag\":\"2.5.6.5\"},\"windows\":{\"driver\":null,\"name\":\"UpdaterCE-Windows-Portable.zip\",\"size\":189956744,\"tag\":\"2.5.6.5\"},\"windows-legacy\":{\"driver\":{\"digest\":\"sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98\",\"id\":735816514,\"name\":\"1.Install.Driver.First.and.Reboot.PC.exe\",\"repo\":\"y1-community/innioasis-updater\",\"size\":9534578,\"tag\":\"flash_tool\",\"updated_at\":\"2026-11-11T14:32:21Z\",\"url\":\"https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe\"},\"name\":\"flash_tool_windows.zip\",\"size\":65386356,\"tag\":\"flash_tool\"}},\"v\":17} -->\n",
+    "draft": false,
+    "prerelease": false,
+    "created_at": "2026-12-29T01:52:41Z",
+    "published_at": "2026-12-29T01:56:31Z",
+    "html_url": "https://github.com/y1-community/y2linux-mirror/releases/tag/baseline-335",
+    "icon_url": "",
+    "icon_dark_url": "",
+    "assets": [
+      {
+        "id": 962128218,
+        "name": "bootimg.img.gz",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/bootimg.img.gz",
+        "size": 7611667,
+        "download_count": 1,
+        "content_type": "application/gzip",
+        "created_at": "2026-12-29T01:56:42Z",
+        "updated_at": "2026-12-29T01:56:42Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962128218"
+      },
+      {
+        "id": 962128312,
+        "name": "linux-6.18.56.tar.xz",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/linux-6.18.56.tar.xz",
+        "size": 154807564,
+        "download_count": 0,
+        "content_type": "application/x-xz",
+        "created_at": "2026-12-29T01:56:43Z",
+        "updated_at": "2026-12-29T01:56:58Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962128312"
+      },
+      {
+        "id": 962128431,
+        "name": "manifest.json",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/manifest.json",
+        "size": 4270,
+        "download_count": 1,
+        "content_type": "application/json",
+        "created_at": "2026-12-29T01:56:44Z",
+        "updated_at": "2026-12-29T01:56:45Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962128431"
+      },
+      {
+        "id": 962128483,
+        "name": "manifest.sig",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/manifest.sig",
+        "size": 64,
+        "download_count": 1,
+        "content_type": "application/pgp-signature",
+        "created_at": "2026-12-29T01:56:45Z",
+        "updated_at": "2026-12-29T01:56:45Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962128483"
+      },
+      {
+        "id": 962129811,
+        "name": "recovery.img.gz",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/recovery.img.gz",
+        "size": 7611689,
+        "download_count": 1,
+        "content_type": "application/gzip",
+        "created_at": "2026-12-29T01:57:03Z",
+        "updated_at": "2026-12-29T01:57:04Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962129811"
+      },
+      {
+        "id": 962129806,
+        "name": "releases.json",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/releases.json",
+        "size": 303,
+        "download_count": 1,
+        "content_type": "application/json",
+        "created_at": "2026-12-29T01:57:03Z",
+        "updated_at": "2026-12-29T01:57:04Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962129806"
+      },
+      {
+        "id": 962129810,
+        "name": "releases.sig",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/releases.sig",
+        "size": 64,
+        "download_count": 1,
+        "content_type": "application/pgp-signature",
+        "created_at": "2026-12-29T01:57:03Z",
+        "updated_at": "2026-12-29T01:57:04Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962129810"
+      },
+      {
+        "id": 962129864,
+        "name": "rootfs.ext4.gz",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/rootfs.ext4.gz",
+        "size": 58117821,
+        "download_count": 1,
+        "content_type": "application/gzip",
+        "created_at": "2026-12-29T01:57:04Z",
+        "updated_at": "2026-12-29T01:57:19Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962129864"
+      },
+      {
+        "id": 962129814,
+        "name": "SHA256SUMS",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/SHA256SUMS",
+        "size": 1051,
+        "download_count": 1,
+        "content_type": "application/octet-stream",
+        "created_at": "2026-12-29T01:57:03Z",
+        "updated_at": "2026-12-29T01:57:04Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962129814"
+      },
+      {
+        "id": 962592661,
+        "name": "stats.txt",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/stats.txt",
+        "size": 5841,
+        "download_count": 1,
+        "content_type": "text/plain; charset=utf-8",
+        "created_at": "2026-12-29T03:43:35Z",
+        "updated_at": "2026-12-29T03:43:35Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962592661"
+      },
+      {
+        "id": 962127513,
+        "name": "Y2Linux-1.0.0-beta.9.3.78-first-install-linux-arm64.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/Y2Linux-1.0.0-beta.9.3.78-first-install-linux-arm64.zip",
+        "size": 200690305,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T01:56:33Z",
+        "updated_at": "2026-12-29T01:56:44Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962127513"
+      },
+      {
+        "id": 962127516,
+        "name": "Y2Linux-1.0.0-beta.9.3.78-first-install-linux-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/Y2Linux-1.0.0-beta.9.3.78-first-install-linux-legacy.zip",
+        "size": 147357338,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T01:56:33Z",
+        "updated_at": "2026-12-29T01:56:41Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962127516"
+      },
+      {
+        "id": 962127518,
+        "name": "Y2Linux-1.0.0-beta.9.3.78-first-install-linux.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/Y2Linux-1.0.0-beta.9.3.78-first-install-linux.zip",
+        "size": 375787235,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T01:56:33Z",
+        "updated_at": "2026-12-29T01:56:51Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962127518"
+      },
+      {
+        "id": 962128196,
+        "name": "Y2Linux-1.0.0-beta.9.3.78-first-install-macos.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/Y2Linux-1.0.0-beta.9.3.78-first-install-macos.zip",
+        "size": 183359945,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T01:56:41Z",
+        "updated_at": "2026-12-29T01:57:02Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962128196"
+      },
+      {
+        "id": 962127517,
+        "name": "Y2Linux-1.0.0-beta.9.3.78-first-install-windows-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/Y2Linux-1.0.0-beta.9.3.78-first-install-windows-legacy.zip",
+        "size": 148943010,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T01:56:33Z",
+        "updated_at": "2026-12-29T01:56:41Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962127517"
+      },
+      {
+        "id": 962127508,
+        "name": "Y2Linux-1.0.0-beta.9.3.78-first-install-windows.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/Y2Linux-1.0.0-beta.9.3.78-first-install-windows.zip",
+        "size": 263849950,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T01:56:33Z",
+        "updated_at": "2026-12-29T01:56:47Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962127508"
+      },
+      {
+        "id": 962129892,
+        "name": "Y2Linux-1.0.0-beta.9.3.78-first-install.zip",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/Y2Linux-1.0.0-beta.9.3.78-first-install.zip",
+        "size": 74154649,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T01:57:05Z",
+        "updated_at": "2026-12-29T01:57:20Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962129892"
+      },
+      {
+        "id": 962129895,
+        "name": "Y2Linux-1.0.0-beta.9.3.78-sources-buildroot-legal-info.tar",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/Y2Linux-1.0.0-beta.9.3.78-sources-buildroot-legal-info.tar",
+        "size": 22958080,
+        "download_count": 1,
+        "content_type": "application/x-tar",
+        "created_at": "2026-12-29T01:57:05Z",
+        "updated_at": "2026-12-29T01:57:07Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962129895"
+      },
+      {
+        "id": 962129908,
+        "name": "Y2Linux-build-packages-659dd9956e4e.tar",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/Y2Linux-build-packages-659dd9956e4e.tar",
+        "size": 285399040,
+        "download_count": 0,
+        "content_type": "application/x-tar",
+        "created_at": "2026-12-29T01:57:05Z",
+        "updated_at": "2026-12-29T01:57:19Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962129908"
+      },
+      {
+        "id": 962129899,
+        "name": "Y2Linux-sources-third-party-8b306cd5181e.tar",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/Y2Linux-sources-third-party-8b306cd5181e.tar",
+        "size": 381706240,
+        "download_count": 0,
+        "content_type": "application/x-tar",
+        "created_at": "2026-12-29T01:57:05Z",
+        "updated_at": "2026-12-29T01:57:19Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962129899"
+      },
+      {
+        "id": 962130103,
+        "name": "Y2Linux-sources-toolchain-f7cda4c7d213.tar",
+        "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/Y2Linux-sources-toolchain-f7cda4c7d213.tar",
+        "size": 142807040,
+        "download_count": 0,
+        "content_type": "application/x-tar",
+        "created_at": "2026-12-29T01:57:07Z",
+        "updated_at": "2026-12-29T01:57:13Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962130103"
+      }
+    ],
+    "mirror_downloads": 0,
+    "downloads": 7,
+    "download_breakdown": {
+      "tag": "baseline-335",
+      "mirrors": "",
+      "firmware": [
+        {
+          "name": "Y2Linux-1.0.0-beta.9.3.78-first-install-linux-arm64.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/Y2Linux-1.0.0-beta.9.3.78-first-install-linux-arm64.zip",
+          "downloads": 1
+        },
+        {
+          "name": "Y2Linux-1.0.0-beta.9.3.78-first-install-linux-legacy.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/Y2Linux-1.0.0-beta.9.3.78-first-install-linux-legacy.zip",
+          "downloads": 1
+        },
+        {
+          "name": "Y2Linux-1.0.0-beta.9.3.78-first-install-linux.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/Y2Linux-1.0.0-beta.9.3.78-first-install-linux.zip",
+          "downloads": 1
+        },
+        {
+          "name": "Y2Linux-1.0.0-beta.9.3.78-first-install-macos.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/Y2Linux-1.0.0-beta.9.3.78-first-install-macos.zip",
+          "downloads": 1
+        },
+        {
+          "name": "Y2Linux-1.0.0-beta.9.3.78-first-install-windows-legacy.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/Y2Linux-1.0.0-beta.9.3.78-first-install-windows-legacy.zip",
+          "downloads": 1
+        },
+        {
+          "name": "Y2Linux-1.0.0-beta.9.3.78-first-install-windows.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/Y2Linux-1.0.0-beta.9.3.78-first-install-windows.zip",
+          "downloads": 1
+        },
+        {
+          "name": "Y2Linux-1.0.0-beta.9.3.78-first-install.zip",
+          "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/Y2Linux-1.0.0-beta.9.3.78-first-install.zip",
+          "downloads": 1
+        }
+      ],
+      "portable": []
+    }
+  },
+  {
     "id": 501469425,
     "tag_name": "baseline-333",
     "name": "Portable Flashing Package: Y2Linux 1.0 Beta 9.3.77",
@@ -112,15 +1272,15 @@
         "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/960881278"
       },
       {
-        "id": 960895273,
+        "id": 962592520,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-333/stats.txt",
-        "size": 3221,
+        "size": 5843,
         "download_count": 1,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-28T21:07:57Z",
-        "updated_at": "2026-12-28T21:07:58Z",
-        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/960895273"
+        "created_at": "2026-12-29T03:43:33Z",
+        "updated_at": "2026-12-29T03:43:33Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962592520"
       },
       {
         "id": 960863434,
@@ -402,15 +1562,15 @@
         "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/960835042"
       },
       {
-        "id": 960848831,
+        "id": 962592368,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-332/stats.txt",
-        "size": 3226,
+        "size": 5843,
         "download_count": 1,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-28T20:57:33Z",
-        "updated_at": "2026-12-28T20:57:33Z",
-        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/960848831"
+        "created_at": "2026-12-29T03:43:30Z",
+        "updated_at": "2026-12-29T03:43:31Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962592368"
       },
       {
         "id": 960824783,
@@ -692,15 +1852,15 @@
         "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/954115997"
       },
       {
-        "id": 960809912,
+        "id": 962592213,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-326/stats.txt",
         "size": 5851,
         "download_count": 1,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-28T20:48:49Z",
-        "updated_at": "2026-12-28T20:48:49Z",
-        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/960809912"
+        "created_at": "2026-12-29T03:43:28Z",
+        "updated_at": "2026-12-29T03:43:28Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962592213"
       },
       {
         "id": 954112403,
@@ -982,15 +2142,15 @@
         "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/954099978"
       },
       {
-        "id": 960809716,
+        "id": 962592035,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-325/stats.txt",
         "size": 5721,
         "download_count": 1,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-28T20:48:47Z",
-        "updated_at": "2026-12-28T20:48:47Z",
-        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/960809716"
+        "created_at": "2026-12-29T03:43:26Z",
+        "updated_at": "2026-12-29T03:43:26Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962592035"
       },
       {
         "id": 954098106,
@@ -1261,15 +2421,15 @@
         "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/907187322"
       },
       {
-        "id": 960809522,
+        "id": 962591888,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-324/stats.txt",
         "size": 5742,
         "download_count": 1,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-28T20:48:44Z",
-        "updated_at": "2026-12-28T20:48:45Z",
-        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/960809522"
+        "created_at": "2026-12-29T03:43:23Z",
+        "updated_at": "2026-12-29T03:43:23Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962591888"
       },
       {
         "id": 907185665,
@@ -1540,15 +2700,15 @@
         "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/888009919"
       },
       {
-        "id": 960809330,
+        "id": 962591740,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-323/stats.txt",
         "size": 5729,
         "download_count": 1,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-28T20:48:42Z",
-        "updated_at": "2026-12-28T20:48:42Z",
-        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/960809330"
+        "created_at": "2026-12-29T03:43:21Z",
+        "updated_at": "2026-12-29T03:43:21Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962591740"
       },
       {
         "id": 888009200,
@@ -1819,15 +2979,15 @@
         "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/872233789"
       },
       {
-        "id": 960809118,
+        "id": 962111312,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-322/stats.txt",
         "size": 5730,
         "download_count": 1,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-28T20:48:40Z",
-        "updated_at": "2026-12-28T20:48:40Z",
-        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/960809118"
+        "created_at": "2026-12-29T01:52:46Z",
+        "updated_at": "2026-12-29T01:52:46Z",
+        "url": "https://api.github.com/repos/y1-community/y2linux-mirror/releases/assets/962111312"
       },
       {
         "id": 872232967,
@@ -9092,7 +10252,7 @@
         "name": "Y2Linux-1.0.0-beta.9.3.36-first-install-windows.zip",
         "browser_download_url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-269/Y2Linux-1.0.0-beta.9.3.36-first-install-windows.zip",
         "size": 258869873,
-        "download_count": 14,
+        "download_count": 15,
         "content_type": "application/zip",
         "created_at": "2026-11-23T03:14:32Z",
         "updated_at": "2026-11-23T03:14:45Z",
@@ -9122,7 +10282,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 21,
+    "downloads": 22,
     "download_breakdown": {
       "tag": "baseline-269",
       "mirrors": "",
@@ -9155,7 +10315,7 @@
         {
           "name": "Y2Linux-1.0.0-beta.9.3.36-first-install-windows.zip",
           "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-269/Y2Linux-1.0.0-beta.9.3.36-first-install-windows.zip",
-          "downloads": 14
+          "downloads": 15
         },
         {
           "name": "Y2Linux-1.0.0-beta.9.3.36-first-install.zip",

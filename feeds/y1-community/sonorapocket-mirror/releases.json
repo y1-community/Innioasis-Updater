@@ -1,5 +1,168 @@
 [
   {
+    "id": 501795111,
+    "tag_name": "v0.1.1",
+    "name": "Portable Flashing Package: Sonora Pocket 0.1.1",
+    "body": "<p align=\"center\">\n  <a href=\"https://innioasis.app/guide.html?repo=Bretteroo%2FSonoraPocket&amp;tag=v0.1.1#download-updater\"><img src=\"https://raw.githubusercontent.com/y1-community/sonorapocket-mirror/main/.mirror-assets/release-button-updater.svg\" width=\"400\" alt=\"Get it on Updater CE - with guided install\"></a>\n</p>\n\n### Downloads\n\n**Y2 \u00b7 Stock**\n\n<p align=\"center\">\n  <a href=\"https://innioasis.app/firmware.html?repo=Bretteroo%2FSonoraPocket&amp;tag=v0.1.1&amp;asset=sonora-pocket-y2-0.1.1.zip&amp;platform=windows&amp;mirror=y1-community%2Fsonorapocket-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/sonorapocket-mirror/main/.mirror-assets/release-button-windows.svg\" width=\"400\" alt=\"Download .zip for Windows for Y2 \u00b7 Stock - x86-64 \u00b7 portable package\"></a>\n  <a href=\"https://innioasis.app/firmware.html?repo=Bretteroo%2FSonoraPocket&amp;tag=v0.1.1&amp;asset=sonora-pocket-y2-0.1.1.zip&amp;platform=windows-legacy&amp;mirror=y1-community%2Fsonorapocket-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/sonorapocket-mirror/main/.mirror-assets/release-button-windows-legacy.svg\" width=\"400\" alt=\"Download .zip for Windows 7 for Y2 \u00b7 Stock - XP/7/8.1 \u00b7 SP Flash Tool guide\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://innioasis.app/firmware.html?repo=Bretteroo%2FSonoraPocket&amp;tag=v0.1.1&amp;asset=sonora-pocket-y2-0.1.1.zip&amp;platform=linux&amp;mirror=y1-community%2Fsonorapocket-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/sonorapocket-mirror/main/.mirror-assets/release-button-linux.svg\" width=\"400\" alt=\"Download .zip for Linux for Y2 \u00b7 Stock - x86-64 \u00b7 portable package\"></a>\n  <a href=\"https://innioasis.app/firmware.html?repo=Bretteroo%2FSonoraPocket&amp;tag=v0.1.1&amp;asset=sonora-pocket-y2-0.1.1.zip&amp;platform=linux-arm64&amp;mirror=y1-community%2Fsonorapocket-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/sonorapocket-mirror/main/.mirror-assets/release-button-linux-arm64.svg\" width=\"400\" alt=\"Download .zip for Linux arm64 for Y2 \u00b7 Stock - portable package\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://innioasis.app/firmware.html?repo=Bretteroo%2FSonoraPocket&amp;tag=v0.1.1&amp;asset=sonora-pocket-y2-0.1.1.zip&amp;platform=linux-legacy&amp;mirror=y1-community%2Fsonorapocket-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/sonorapocket-mirror/main/.mirror-assets/release-button-linux-legacy.svg\" width=\"400\" alt=\"Download .zip for 32-bit Linux for Y2 \u00b7 Stock - pre-AppImage \u00b7 SP Flash Tool\"></a>\n  <a href=\"https://innioasis.app/firmware.html?repo=Bretteroo%2FSonoraPocket&amp;tag=v0.1.1&amp;asset=sonora-pocket-y2-0.1.1.zip&amp;platform=macos&amp;mirror=y1-community%2Fsonorapocket-mirror\"><img src=\"https://raw.githubusercontent.com/y1-community/sonorapocket-mirror/main/.mirror-assets/release-button-macos.svg\" width=\"400\" alt=\"Download .zip for macOS 12+ for Y2 \u00b7 Stock - Intel + Apple silicon\"></a>\n</p>\n\n---\n\nSonora Pocket 0.1.1 fixes problems with waking up, slow speakers, long playlists, and missing pictures.\n\n## What's new\n\n* When the player enters sleep (timing is based on your settings), it turns off the wifi radio.  When it wakes up, it now shows \"Reconnecting to Wi-Fi...\" until it can reach your speakers, usually for a few seconds. We do this because a command sent to speakers before wifi was ready wouldn't work and would just error out anyway. You'll see the same message if Wi-Fi drops while you're using the player.\n* Press Back to put that message away and go on without Wi-Fi. Settings, FM Radio, and Doom don't need it.\n* The page of a music service that has closed down now offers to remove it from Sonos. It used to send you to the Sonos app. Services like that are no longer listed when you add one, either.  Thanks CBC for getting out of the biz so I had a service to test this with.  And thanks to the Sonos team for putting dead services on the \"reaper\" subdomain so Sonora had something obvious to look for!\n* Spinning the wheel fast to jump by letter now works in long lists of Sonos Favorites, Sonos Playlists, My Radio Stations, and My Radio Shows, too.\n* Change Location is now the first row of Local Radio. It used to be the last.\n\n## Fixes\n\n* After a sleep, the player could go on showing what was playing before it, for up to half an hour. It now checks every speaker as soon as Wi-Fi is back.\n* Play, Pause, and Stop show on the screen as soon as you press them. With a speaker on weak Wi-Fi, that could take several seconds.\n* One slow speaker no longer holds up the others.\n* If a speaker doesn't answer, the player names the room and asks you to try again. It used to show a raw network error, sometimes even when the press had worked.\n* If a speaker doesn't take a volume change or a mute, the screen goes back to what the speaker is really set to.\n* A playlist of more than 100 songs was missing a song at every hundred, with a second All Songs row in its place. Past the first hundred, Play from Here started at the wrong song, and Edit removed or moved the wrong one.\n* A long list stays where you left it when the player sleeps. It used to jump back to its first hundred rows.\n* A long message stays inside its row.\n* Some radio stations showed part of their web address as the title. They now keep their name.\n* The player no longer looks up every speaker again each time a room starts or stops playing, which is less work for it and for your Wi-Fi.\n* The message that music was added to the queue now appears once it is there. It used to appear as soon as you pressed, even if the speaker then turned the music down.\n* When This device can't play something, the message no longer says \"This browser.\" If a service needs a sign-in here as well as on your speakers, the message now says so and takes you to it.\n* If your system has two accounts for one music service, This device could ask you to link the service again, and some songs could be missing their cover or format badge. Both are fixed.\n* The cover of what This device played last is there again after you turn the player on. It used to stay blank.\n* Some rows had a blank square instead of a picture, like Likes and Playlists on SoundCloud. Those have SoundCloud's own icons now, and a row without a picture shows a drawing of what it is. If a picture can't be loaded, the player tries again by itself.\n* The songs of an album are numbered.\n* A song's cover stays on the screen until the next one has loaded, and then fades into it. It used to go blank in between.\n* This device names the music service for every song of a list. It used to say \"Queue\" from the second song on.\n* Info & Options shows the music service under its title, and the pages that pick a playlist show the song you're adding.\n\n## Files\n\n### Innioasis Y2\n\n- `sonora-pocket-y2-0.1.1.zip` is for installing from a computer. It puts Sonora Pocket and Y2Linux 1.0 Beta 9.3.73 on the player. Updater CE downloads it for you: follow [devices/y2/INSTALL.md](https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md).\n- `sonora-pocket-y2-update-0.1.1.zip` is the update players install by themselves. You don't need to download it.\n\nSonora Pocket is free software under AGPL-3.0-only. It is not affiliated with Sonos, Inc. or Innioasis.\n\n<!-- portable-mirror:{\"assets\":[{\"model\":\"Y2\",\"name\":\"sonora-pocket-y2-0.1.1-windows.zip\",\"platform\":\"windows\",\"sha256\":\"725f12d1b26048a35f51ab151efaa8a51c90345f1febeae5c365aeae6b70f949\",\"size\":411849001,\"source_asset\":\"sonora-pocket-y2-0.1.1.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"sonora-pocket-y2-0.1.1-windows-legacy.zip\",\"platform\":\"windows-legacy\",\"sha256\":\"f94645dbbe2e6b6953d07739407cefeb0c7c0bc4650e0b15dfb775ce713c94e9\",\"size\":296942021,\"source_asset\":\"sonora-pocket-y2-0.1.1.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"sonora-pocket-y2-0.1.1-linux.zip\",\"platform\":\"linux\",\"sha256\":\"41e7655bf604999b5ab6d4fd7f5ad15d7e71473899c48e7b68d21f67e63f9e2c\",\"size\":523786239,\"source_asset\":\"sonora-pocket-y2-0.1.1.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"sonora-pocket-y2-0.1.1-linux-arm64.zip\",\"platform\":\"linux-arm64\",\"sha256\":\"c146831ae72ab93ce14a761be6b1ccb9bdb52d8336fad4019da015bbd558addf\",\"size\":348689309,\"source_asset\":\"sonora-pocket-y2-0.1.1.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"sonora-pocket-y2-0.1.1-linux-legacy.zip\",\"platform\":\"linux-legacy\",\"sha256\":\"22ca032f4ccdab4cf79e7f3a97ac602df45ad4411d0148bffe31d97c025a77be\",\"size\":295356304,\"source_asset\":\"sonora-pocket-y2-0.1.1.zip\",\"type\":\"Stock\"},{\"model\":\"Y2\",\"name\":\"sonora-pocket-y2-0.1.1-macos.zip\",\"platform\":\"macos\",\"sha256\":\"4c93072ee7beba3bfc8241e46c697f5f1896fe6062c0ec5c70737fc47bbbdb31\",\"size\":331358884,\"source_asset\":\"sonora-pocket-y2-0.1.1.zip\",\"type\":\"Stock\"}],\"built_at\":\"2026-12-29T03:04:35Z\",\"button_assets\":[{\"name\":\"release-button-updater.svg\",\"size\":1540},{\"name\":\"release-button-windows.svg\",\"size\":1522},{\"name\":\"release-button-windows-legacy.svg\",\"size\":1536},{\"name\":\"release-button-linux.svg\",\"size\":1518},{\"name\":\"release-button-linux-arm64.svg\",\"size\":1510},{\"name\":\"release-button-linux-legacy.svg\",\"size\":1538},{\"name\":\"release-button-macos.svg\",\"size\":1516}],\"failures\":[],\"fingerprint\":\"bd1683c1dded2e85b04fc316fc610fe51161a13df8f4760edf714d7c28be6eb5\",\"original_asset_sizes\":{\"sonora-pocket-y2-0.1.1.zip\":221094177,\"sonora-pocket-y2-update-0.1.1.zip\":73748519},\"original_assets\":[\"sonora-pocket-y2-0.1.1.zip\",\"sonora-pocket-y2-update-0.1.1.zip\"],\"platforms\":{\"linux\":\"b8fe8ae5b40fd8f625ada94618436355b2400a3b83fe5a56046e562f53bb3579\",\"linux-arm64\":\"b31708de4bec75b0d911d139fa3b9b2257fe35e9d6b50f576f7cd5d019dac4ab\",\"linux-legacy\":\"33e1d4e0ce5e2188b89ae1c591ef11b6775c841724667620884ede5704e2c122\",\"macos\":\"59d6e09bdf1c3a032ba8e93ba30a3d435ddb1e7572e78a4e19196fa82a3386df\",\"windows\":\"e3b87c1e3eda0617f22f296b93dcb61d16a65fa73b699ffb4c0373a7ed59707f\",\"windows-legacy\":\"1eaf2df17e4fe5a275fe622387f66957d9718e58bf95c3db483b936155f5b141\"},\"skipped\":[{\"name\":\"sonora-pocket-y2-update-0.1.1.zip\",\"reason\":\"no scatter file\"}],\"source_fingerprint\":\"d6a88d413c24d064dd023e8381cf6a793d774947c7292edf161a4cb06ba25512\",\"stats\":{\"baseline\":{},\"generated_at\":\"2026-12-29T03:04:35Z\",\"retired\":{}},\"updater\":{\"linux\":{\"driver\":null,\"name\":\"UpdaterCE-Linux-Portable.zip\",\"size\":304397377,\"tag\":\"2.5.6.5\"},\"linux-arm64\":{\"driver\":null,\"name\":\"UpdaterCE-Linux-Portable-arm64.zip\",\"size\":128413832,\"tag\":\"2.5.6.5\"},\"linux-legacy\":{\"driver\":null,\"name\":\"flash_tool_linux.zip\",\"size\":73234593,\"tag\":\"flash_tool\"},\"macos\":{\"driver\":null,\"name\":\"Innioasis.Updater.for.Mac.dmg\",\"size\":109258325,\"tag\":\"2.5.6.5\"},\"windows\":{\"driver\":null,\"name\":\"UpdaterCE-Windows-Portable.zip\",\"size\":189956744,\"tag\":\"2.5.6.5\"},\"windows-legacy\":{\"driver\":{\"digest\":\"sha256:3cf1997d5a33411e2385e1e492689adc88b87255845a99e9c12965361602df98\",\"id\":735816514,\"name\":\"1.Install.Driver.First.and.Reboot.PC.exe\",\"repo\":\"y1-community/innioasis-updater\",\"size\":9534578,\"tag\":\"flash_tool\",\"updated_at\":\"2026-11-11T14:32:21Z\",\"url\":\"https://github.com/y1-community/Innioasis-Updater/releases/download/flash_tool/1.Install.Driver.First.and.Reboot.PC.exe\"},\"name\":\"flash_tool_windows.zip\",\"size\":65386356,\"tag\":\"flash_tool\"}},\"v\":17} -->\n",
+    "draft": false,
+    "prerelease": false,
+    "created_at": "2026-12-29T03:00:43Z",
+    "published_at": "2026-12-29T03:04:36Z",
+    "html_url": "https://github.com/y1-community/sonorapocket-mirror/releases/tag/v0.1.1",
+    "icon_url": "",
+    "icon_dark_url": "",
+    "assets": [
+      {
+        "id": 962424962,
+        "name": "sonora-pocket-y2-0.1.1-linux-arm64.zip",
+        "browser_download_url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.1/sonora-pocket-y2-0.1.1-linux-arm64.zip",
+        "size": 348689309,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T03:04:38Z",
+        "updated_at": "2026-12-29T03:04:55Z",
+        "url": "https://api.github.com/repos/y1-community/sonorapocket-mirror/releases/assets/962424962"
+      },
+      {
+        "id": 962424957,
+        "name": "sonora-pocket-y2-0.1.1-linux-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.1/sonora-pocket-y2-0.1.1-linux-legacy.zip",
+        "size": 295356304,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T03:04:37Z",
+        "updated_at": "2026-12-29T03:04:51Z",
+        "url": "https://api.github.com/repos/y1-community/sonorapocket-mirror/releases/assets/962424957"
+      },
+      {
+        "id": 962424955,
+        "name": "sonora-pocket-y2-0.1.1-linux.zip",
+        "browser_download_url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.1/sonora-pocket-y2-0.1.1-linux.zip",
+        "size": 523786239,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T03:04:37Z",
+        "updated_at": "2026-12-29T03:04:57Z",
+        "url": "https://api.github.com/repos/y1-community/sonorapocket-mirror/releases/assets/962424955"
+      },
+      {
+        "id": 962426025,
+        "name": "sonora-pocket-y2-0.1.1-macos.zip",
+        "browser_download_url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.1/sonora-pocket-y2-0.1.1-macos.zip",
+        "size": 331358884,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T03:04:51Z",
+        "updated_at": "2026-12-29T03:05:28Z",
+        "url": "https://api.github.com/repos/y1-community/sonorapocket-mirror/releases/assets/962426025"
+      },
+      {
+        "id": 962424956,
+        "name": "sonora-pocket-y2-0.1.1-windows-legacy.zip",
+        "browser_download_url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.1/sonora-pocket-y2-0.1.1-windows-legacy.zip",
+        "size": 296942021,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T03:04:37Z",
+        "updated_at": "2026-12-29T03:05:00Z",
+        "url": "https://api.github.com/repos/y1-community/sonorapocket-mirror/releases/assets/962424956"
+      },
+      {
+        "id": 962424960,
+        "name": "sonora-pocket-y2-0.1.1-windows.zip",
+        "browser_download_url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.1/sonora-pocket-y2-0.1.1-windows.zip",
+        "size": 411849001,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T03:04:37Z",
+        "updated_at": "2026-12-29T03:05:08Z",
+        "url": "https://api.github.com/repos/y1-community/sonorapocket-mirror/releases/assets/962424960"
+      },
+      {
+        "id": 962426349,
+        "name": "sonora-pocket-y2-0.1.1.zip",
+        "browser_download_url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.1/sonora-pocket-y2-0.1.1.zip",
+        "size": 221094177,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T03:04:56Z",
+        "updated_at": "2026-12-29T03:05:15Z",
+        "url": "https://api.github.com/repos/y1-community/sonorapocket-mirror/releases/assets/962426349"
+      },
+      {
+        "id": 962426470,
+        "name": "sonora-pocket-y2-update-0.1.1.zip",
+        "browser_download_url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.1/sonora-pocket-y2-update-0.1.1.zip",
+        "size": 73748519,
+        "download_count": 1,
+        "content_type": "application/zip",
+        "created_at": "2026-12-29T03:04:58Z",
+        "updated_at": "2026-12-29T03:05:14Z",
+        "url": "https://api.github.com/repos/y1-community/sonorapocket-mirror/releases/assets/962426470"
+      },
+      {
+        "id": 962591868,
+        "name": "stats.txt",
+        "browser_download_url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.1/stats.txt",
+        "size": 4448,
+        "download_count": 0,
+        "content_type": "text/plain; charset=utf-8",
+        "created_at": "2026-12-29T03:43:23Z",
+        "updated_at": "2026-12-29T03:43:23Z",
+        "url": "https://api.github.com/repos/y1-community/sonorapocket-mirror/releases/assets/962591868"
+      }
+    ],
+    "mirror_downloads": 0,
+    "downloads": 8,
+    "download_breakdown": {
+      "tag": "v0.1.1",
+      "mirrors": "",
+      "firmware": [
+        {
+          "name": "sonora-pocket-y2-0.1.1-linux-arm64.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.1/sonora-pocket-y2-0.1.1-linux-arm64.zip",
+          "downloads": 1
+        },
+        {
+          "name": "sonora-pocket-y2-0.1.1-linux-legacy.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.1/sonora-pocket-y2-0.1.1-linux-legacy.zip",
+          "downloads": 1
+        },
+        {
+          "name": "sonora-pocket-y2-0.1.1-linux.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.1/sonora-pocket-y2-0.1.1-linux.zip",
+          "downloads": 1
+        },
+        {
+          "name": "sonora-pocket-y2-0.1.1-macos.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.1/sonora-pocket-y2-0.1.1-macos.zip",
+          "downloads": 1
+        },
+        {
+          "name": "sonora-pocket-y2-0.1.1-windows-legacy.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.1/sonora-pocket-y2-0.1.1-windows-legacy.zip",
+          "downloads": 1
+        },
+        {
+          "name": "sonora-pocket-y2-0.1.1-windows.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.1/sonora-pocket-y2-0.1.1-windows.zip",
+          "downloads": 1
+        },
+        {
+          "name": "sonora-pocket-y2-0.1.1.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.1/sonora-pocket-y2-0.1.1.zip",
+          "downloads": 1
+        },
+        {
+          "name": "sonora-pocket-y2-update-0.1.1.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.1/sonora-pocket-y2-update-0.1.1.zip",
+          "downloads": 1
+        }
+      ],
+      "portable": []
+    }
+  },
+  {
     "id": 500135593,
     "tag_name": "v0.1.0",
     "name": "Portable Flashing Package: Sonora Pocket 0.1.0",
@@ -101,15 +264,15 @@
         "url": "https://api.github.com/repos/y1-community/sonorapocket-mirror/releases/assets/955090486"
       },
       {
-        "id": 960618055,
+        "id": 962591700,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.0/stats.txt",
         "size": 4453,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-28T20:05:58Z",
-        "updated_at": "2026-12-28T20:05:59Z",
-        "url": "https://api.github.com/repos/y1-community/sonorapocket-mirror/releases/assets/960618055"
+        "created_at": "2026-12-29T03:43:20Z",
+        "updated_at": "2026-12-29T03:43:21Z",
+        "url": "https://api.github.com/repos/y1-community/sonorapocket-mirror/releases/assets/962591700"
       }
     ],
     "mirror_downloads": 0,
@@ -264,15 +427,15 @@
         "url": "https://api.github.com/repos/y1-community/sonorapocket-mirror/releases/assets/931965034"
       },
       {
-        "id": 960617838,
+        "id": 962591540,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.4/stats.txt",
         "size": 4454,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-28T20:05:56Z",
-        "updated_at": "2026-12-28T20:05:56Z",
-        "url": "https://api.github.com/repos/y1-community/sonorapocket-mirror/releases/assets/960617838"
+        "created_at": "2026-12-29T03:43:18Z",
+        "updated_at": "2026-12-29T03:43:18Z",
+        "url": "https://api.github.com/repos/y1-community/sonorapocket-mirror/releases/assets/962591540"
       }
     ],
     "mirror_downloads": 0,
@@ -427,15 +590,15 @@
         "url": "https://api.github.com/repos/y1-community/sonorapocket-mirror/releases/assets/931946827"
       },
       {
-        "id": 960617664,
+        "id": 962591374,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.3/stats.txt",
         "size": 4453,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-28T20:05:54Z",
-        "updated_at": "2026-12-28T20:05:54Z",
-        "url": "https://api.github.com/repos/y1-community/sonorapocket-mirror/releases/assets/960617664"
+        "created_at": "2026-12-29T03:43:15Z",
+        "updated_at": "2026-12-29T03:43:16Z",
+        "url": "https://api.github.com/repos/y1-community/sonorapocket-mirror/releases/assets/962591374"
       }
     ],
     "mirror_downloads": 0,
@@ -590,15 +753,15 @@
         "url": "https://api.github.com/repos/y1-community/sonorapocket-mirror/releases/assets/931929305"
       },
       {
-        "id": 960617517,
+        "id": 962591225,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.2/stats.txt",
         "size": 4451,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-28T20:05:52Z",
-        "updated_at": "2026-12-28T20:05:52Z",
-        "url": "https://api.github.com/repos/y1-community/sonorapocket-mirror/releases/assets/960617517"
+        "created_at": "2026-12-29T03:43:13Z",
+        "updated_at": "2026-12-29T03:43:13Z",
+        "url": "https://api.github.com/repos/y1-community/sonorapocket-mirror/releases/assets/962591225"
       }
     ],
     "mirror_downloads": 0,
@@ -742,15 +905,15 @@
         "url": "https://api.github.com/repos/y1-community/sonorapocket-mirror/releases/assets/931911627"
       },
       {
-        "id": 960617365,
+        "id": 962591076,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.0.1/stats.txt",
         "size": 3991,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-28T20:05:50Z",
-        "updated_at": "2026-12-28T20:05:50Z",
-        "url": "https://api.github.com/repos/y1-community/sonorapocket-mirror/releases/assets/960617365"
+        "created_at": "2026-12-29T03:43:10Z",
+        "updated_at": "2026-12-29T03:43:11Z",
+        "url": "https://api.github.com/repos/y1-community/sonorapocket-mirror/releases/assets/962591076"
       }
     ],
     "mirror_downloads": 0,
