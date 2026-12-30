@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nugget Kernels (Linux 6.18.56 — Nugget OS 3.0.0) - Innioasis Updater</title>
+  <meta name="description" content="Nugget Kernels Linux 6.18.56 — Nugget OS 3.0.0 🌐 한국어 kr/KERNELS.md English Nugget OS 3.0.0 ships dedicated Nugget Kernels for each supported Innioasis player, built from">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/nugget-audio-nugget-y1-docs-kernels.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Nugget Kernels (Linux 6.18.56 — Nugget OS 3.0.0) - Innioasis Updater">
+  <meta property="og:description" content="Nugget Kernels Linux 6.18.56 — Nugget OS 3.0.0 🌐 한국어 kr/KERNELS.md English Nugget OS 3.0.0 ships dedicated Nugget Kernels for each supported Innioasis player, built from">
+  <meta property="og:url" content="https://innioasis.app/post-install/nugget-audio-nugget-y1-docs-kernels.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nugget Kernels (Linux 6.18.56 — Nugget OS 3.0.0) - Innioasis Updater">
+  <meta name="twitter:description" content="Nugget Kernels Linux 6.18.56 — Nugget OS 3.0.0 🌐 한국어 kr/KERNELS.md English Nugget OS 3.0.0 ships dedicated Nugget Kernels for each supported Innioasis player, built from">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/nugget-audio-nugget-y1-docs-kernels.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/nugget-audio-nugget-y1-docs-kernels.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y1&amp;software=rockbox-240p-recommended-y1">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Rockbox (240p - recommended) · Y1</p><h1>Nugget Kernels (Linux 6.18.56 — Nugget OS 3.0.0)</h1><p class="lumen-lead">Community firmware package for the Y1.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y1&amp;software=rockbox-240p-recommended-y1">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y1&amp;software=rockbox-240p-recommended-y1">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="nugget-kernels-linux-61856--nugget-os-300">Nugget Kernels (Linux 6.18.56 — Nugget OS 3.0.0)</h1>
+<p>🌐 <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fnugget-audio%2Fnugget-y1%2Fblob%2FHEAD%2Fdocs%2Fkr%2FKERNELS.md">한국어</a> | <strong>English</strong></p>
+<p>Nugget OS <strong>3.0.0</strong> ships dedicated <strong>Nugget Kernels</strong> for each supported Innioasis player, built from the same upstream <strong>Linux 6.18.56</strong> base and tuned specifically for <strong>long-term stability</strong>, <strong>clean standard Linux interfaces</strong>, and <strong>maximum battery life</strong> during continuous audio playback and deep standby.</p>
+<blockquote><p><strong>Licensing Boundary:</strong> Nugget userspace and InniLib are MIT-licensed (<code>LICENSE</code>). All Linux kernel patches, drivers, configs, and Device Tree sources under <code>kernels/</code> are licensed under <strong>GPL-2.0-only</strong> (<code>kernels/LICENSE</code>).</p></blockquote>
+<hr>
+<h2 id="1-device-matrix">1. Device Matrix</h2>
+<table><thead><tr><th style="text-align:left">Property</th><th style="text-align:left">Nugget Y1 Kernel</th><th style="text-align:left">Nugget Y2 Kernel</th></tr></thead><tbody><tr><td style="text-align:left"><strong>Directory</strong></td><td style="text-align:left"><code>kernels/y1/</code></td><td style="text-align:left"><code>kernels/y2/</code></td></tr><tr><td style="text-align:left"><strong>Upstream Base</strong></td><td style="text-align:left">Linux 6.18.56 (<code>Y1Linux</code> heritage)</td><td style="text-align:left">Linux 6.18.56 (<code>Y2Linux</code> heritage)</td></tr><tr><td style="text-align:left"><strong>Target SoC</strong></td><td style="text-align:left">MediaTek MT6572 (2× Cortex-A7)</td><td style="text-align:left">MediaTek MT6582 (4× Cortex-A7)</td></tr><tr><td style="text-align:left"><strong>PMIC / Combo</strong></td><td style="text-align:left">MT6323 PMIC + MT6627 Wi-Fi/BT/FM</td><td style="text-align:left">MT6323 PMIC + MT6627 Wi-Fi/BT/FM</td></tr><tr><td style="text-align:left"><strong>Audio Hardware</strong></td><td style="text-align:left">MT6572 AFE + MT6323 Codec (ALSA Playback + Capture + HW Transparency)</td><td style="text-align:left">MT6582 AFE + CS43131 DAC + AW87559 Speaker (ALSA PCM)</td></tr><tr><td style="text-align:left"><strong>Display</strong></td><td style="text-align:left">SimpleFB/Y1 FB + Mali-400 Lima (480×360, RGB565)</td><td style="text-align:left">MTK DRM/DSI + fbdev emulation (GC9503V &amp; ST7701S, 480×360)</td></tr><tr><td style="text-align:left"><strong>Backlight</strong></td><td style="text-align:left"><code>y1-backlight</code> (MT6323 4-ISINK, 0–255 extended step+duty)</td><td style="text-align:left"><code>y2-backlight</code> (PWM / PMIC)</td></tr><tr><td style="text-align:left"><strong>Input</strong></td><td style="text-align:left"><code>apt32f-wheel</code> + keypad + <code>y1-pmic-keys</code> (Center + ACCDET MFB)</td><td style="text-align:left"><code>apt32f-wheel</code> + keypad + PMIC keys + regulator haptics</td></tr><tr><td style="text-align:left"><strong>USB Gadget</strong></td><td style="text-align:left">MT6572 MUSB + Inventra HSDMA + ConfigFS (MSC, iPod VPD, ACM, FunctionFS ADB)</td><td style="text-align:left">MT6582 MUSB + ConfigFS + <code>raw-gadget</code></td></tr><tr><td style="text-align:left"><strong>Connectivity</strong></td><td style="text-align:left">MT6572/MT6627 CONSYS (<code>hci0</code> Bluetooth + <code>wlan0</code> cfg80211)</td><td style="text-align:left">MT6582/MT6627 CONSYS (<code>hci0</code> Bluetooth + <code>wlan0</code> cfg80211)</td></tr><tr><td style="text-align:left"><strong>Kernel Config</strong></td><td style="text-align:left"><code>kernels/y1/config/nugget-y1.config</code></td><td style="text-align:left"><code>kernels/y2/config/nugget-y2.config</code></td></tr><tr><td style="text-align:left"><strong>Device Tree</strong></td><td style="text-align:left"><code>kernels/y1/dts/innioasis-y1.dts</code></td><td style="text-align:left"><code>kernels/y2/dts/innioasis-y2-production.dts</code></td></tr><tr><td style="text-align:left"><strong>Local Version</strong></td><td style="text-align:left"><code>-nugget-y1</code></td><td style="text-align:left"><code>-nugget-y2</code></td></tr></tbody></table>
+<hr>
+<h2 id="2-nugget-y1-platform-drivers-kernelsy1platform">2. Nugget Y1 Platform Drivers (<code>kernels/y1/platform/</code>)</h2>
+<table><thead><tr><th style="text-align:left">Driver</th><th style="text-align:left">Hardware Block</th><th style="text-align:left">Exposed Interfaces &amp; Behavior</th></tr></thead><tbody><tr><td style="text-align:left"><code>y1_audio.c</code></td><td style="text-align:left">MT6572 AFE (<code>0x11140000</code>) + MT6323 PMIC DAC/ADC</td><td style="text-align:left">ALSA card <code>y1audio</code>: <code>/dev/snd/pcmC0D0p</code> (44.1/48 kHz S16LE playback), <code>/dev/snd/pcmC0D0c</code> (8/16/32/48 kHz S16LE mic capture), <code>/dev/snd/controlC0</code> (<code>Master Playback Volume</code>, <code>Headphone PGA Index</code> L/R 0..7 with 1-step depop ramp, <code>Speaker Playback Switch</code>, <code>Transparency Switch</code>, <code>Transparency Volume</code>, <code>Capture Source</code>, <code>Capture PGA</code>), <code>/proc/y1_audio</code> debug dump.</td></tr><tr><td style="text-align:left"><code>y1_pmic_keys.c</code></td><td style="text-align:left">MT6323 PWRKEY + ACCDET + MT6572 EINT16</td><td style="text-align:left"><code>y1-pmic-keys</code> (<code>KEY_ENTER</code> Center Select with EINT16 hardware wakeup IRQ for real Linux suspend), <code>ACCDET</code> (<code>KEY_PLAYPAUSE</code> wired headset MFB with 32 kHz clock ungate &amp; ~12 ms debounce), <code>/proc/y1_jack</code> (<code>0</code>=unplugged, <code>1</code>=headset w/ mic, <code>2</code>=headphones).</td></tr><tr><td style="text-align:left"><code>y1_backlight.c</code></td><td style="text-align:left">MT6323 4-ISINK (<code>0x330..0x356</code>)</td><td style="text-align:left"><code>/sys/class/backlight/y1-backlight</code> (<code>0..255</code>): <code>0</code>=off, <code>1..15</code>=ultra-dim (4 mA), <code>16..220</code>=linear standard (8–16 mA), <code>221..255</code>=high-brightness boost (20–24 mA).</td></tr><tr><td style="text-align:left"><code>y1_cpufreq.c</code></td><td style="text-align:left">MT6572 INFRACFG <code>TOP_CKDIV1</code> + APMIXEDSYS</td><td style="text-align:left"><code>/sys/devices/system/cpu/cpu0/cpufreq/</code> (<code>y1-cpufreq</code>): OPP table <code>299000 494000 598000 747500 1001000 1196000 1300000</code> kHz, governors <code>userspace</code>, <code>powersave</code>, <code>ondemand</code>, <code>performance</code>, <code>conservative</code>, <code>schedutil</code>.</td></tr><tr><td style="text-align:left"><code>y1_battery.c</code></td><td style="text-align:left">MT6323 AUXADC ch7 + Linear Charger</td><td style="text-align:left"><code>/sys/class/power_supply/battery</code> &amp; <code>usb</code>, 4× oversampled VBAT, IR-drop compensation, monotonic rate-limited SOC, <code>fast_charge</code> (450/800 mA) and <code>charge_enable</code> sysfs attributes, 16 s hardware charger WDT petted every 2 s.</td></tr><tr><td style="text-align:left"><code>y1_usb.c</code></td><td style="text-align:left">MT6572 MUSB (<code>0x11100000</code>) + PHY (<code>0x11110800</code>)</td><td style="text-align:left">Peripheral-mode <code>musb-hdrc.1.auto</code> with Inventra TX HSDMA + double-FIFO RX PIO, disconnect-safe DMA IRQ gating, ConfigFS (<code>mass_storage</code>, <code>acm</code>, <code>ffs.adb</code>).</td></tr><tr><td style="text-align:left"><code>y1_ipod_vpd.c</code></td><td style="text-align:left">Built-in <code>f_mass_storage</code> EVPD hook (<code>05-ipod-vpd-inquiry.patch</code>)</td><td style="text-align:left"><code>/proc/y1_ipod_vpd</code>: write <code>&quot;on &lt;serial&gt; &lt;guid&gt;&quot;</code> or <code>&quot;off&quot;</code>. Serves standard Apple INQUIRY (<code>&quot;Apple   iPod            1.62&quot;</code>) and EVPD pages <code>0x00</code>, <code>0x80</code> (Unit Serial Number), <code>0xC0</code>, and <code>0xC2..0xFF</code> (<code>SysInfoExtended</code> XML).</td></tr><tr><td style="text-align:left"><code>connectivity/</code></td><td style="text-align:left">MT6572 SPM/INFRACFG/BTIF + MT6627 CONSYS (<code>18070000.consys</code>)</td><td style="text-align:left">Deferred activation via <code>/sys/devices/platform/soc/18070000.consys/activate</code> (<code>echo 1</code>), exposing standard Linux Bluetooth <code>hci0</code> (<code>/sys/class/bluetooth/hci0</code>) and <code>cfg80211</code> Wi-Fi <code>wlan0</code>. Includes resilient <code>runtime_suspend</code> teardown so PM runtime never locks out Bluetooth.</td></tr><tr><td style="text-align:left"><code>apt32f-wheel.c</code></td><td style="text-align:left">APT32F Capacitive Wheel (<code>i2c-1 @ 0x51</code>)</td><td style="text-align:left">Standard <code>evdev</code> clickwheel events + 8-pad smooth scrolling interface at <code>/proc/y1_wheel_pads</code>.</td></tr><tr><td style="text-align:left"><code>y1_fb.c</code></td><td style="text-align:left">MT6572 Display OVL/RDMA0</td><td style="text-align:left">480×360 RGB565 <code>/dev/fb0</code>, dynamic refresh control (<code>/proc/y1_refresh</code>), and eco mode (<code>/proc/dispsys/eco_mode</code>).</td></tr></tbody></table>
+<hr>
+<h2 id="3-kernel-patches-queue-kernelsy1patches">3. Kernel Patches Queue (<code>kernels/y1/patches/</code>)</h2>
+<ul><li><code>0001-arm-allow-explicit-virt-ext-disable.patch</code> — Clean ARMv7 boot on MediaTek LK without HYP mode.</li><li><code>0002-y1-head-S-wdt-stop.patch</code> — Disables preloader watchdog during early kernel decompression.</li><li><code>0003-y1-inventra-dma.patch</code> — Enables Mentor Inventra HSDMA for <code>Y1_PLATFORM</code>.</li><li><code>0004-y1-musb-gadget-fixes.patch</code> — Zero-length DMA guard, unmap fix, RX FIFO preserve on ep restart, and <code>MUSB_DMA_STATUS_BUS_ABORT</code> handling.</li><li><code>0005-y1-mt6323-rtc.patch</code> — MT6323 RTC year/epoch compatibility.</li><li><code>05-ipod-vpd-inquiry.patch</code> — Routes 16-bit SCSI INQUIRY / EVPD requests in <code>f_mass_storage.c</code> to <code>y1_ipod_vpd_inquiry()</code>.</li></ul>
+<hr>
+<h2 id="4-stability--battery-life-tuning-kernelscommonnugget-commonconfig">4. Stability &amp; Battery-Life Tuning (<code>kernels/common/nugget-common.config</code>)</h2>
+<ol><li><strong>Tickless Idle &amp; Low Timer Overhead (<code>CONFIG_NO_HZ_IDLE=y</code>, <code>CONFIG_HZ_100=y</code>)</strong> — Minimizes timer wakeups during screen-off audio playback and deep idle.</li><li><strong>CPU Frequency Scaling &amp; Thermal Protection (<code>CONFIG_CPU_FREQ</code>, <code>CONFIG_CPU_IDLE</code>, <code>CONFIG_THERMAL</code>)</strong> — Locks cleanly at 299 MHz during single-core playback while protecting against thermal runaway during charging.</li><li><strong>Real Suspend &amp; Hardware Wakeup (<code>CONFIG_PM</code>, <code>CONFIG_SUSPEND</code>)</strong> — True Linux <code>mem</code> / <code>freeze</code> sleep woken by MT6323 PWRKEY EINT16 IRQ without legacy Android <code>earlysuspend</code>.</li><li><strong>Watchdog &amp; Crash Telemetry (<code>CONFIG_MEDIATEK_WATCHDOG</code>, <code>CONFIG_PANIC_TIMEOUT=5</code>, <code>CONFIG_PSTORE_RAM</code>)</strong> — Hardware watchdog prevents hangs; panics auto-reboot after 5 s and persist logs across reboots in <code>ramoops</code> (<code>/sys/fs/pstore</code>, <code>0x9de00000</code>).</li><li><strong>Minimal Footprint (<code>CONFIG_CC_OPTIMIZE_FOR_SIZE</code>, <code>CONFIG_DEBUG_INFO_NONE</code>)</strong> — Fast cold boot and maximum free RAM for audio buffers, Rockbox TagCache, and album art.</li></ol>
+<hr>
+<h2 id="5-building-nugget-kernels">5. Building Nugget Kernels</h2>
+<p><code>kernels/build_kernel.sh</code> downloads and verifies <code>linux-6.18.56.tar.xz</code> (or clones via <code>--git</code>), applies each device&#x27;s patch queue, overlays platform/audio drivers and DTS, compiles <code>zImage</code> + DTB, and packs a flashable MTK boot image:</p>
+<pre><code class="language-bash"># Build Nugget Y1 kernel -&gt; kernels/out/y1/boot_nugget_y1.img
+./kernels/build_kernel.sh --device y1
+
+# Build Nugget Y2 kernel -&gt; kernels/out/y2/boot_nugget_y2.img
+./kernels/build_kernel.sh --device y2
+
+# Embed Nugget initramfs into the kernel image
+./kernels/build_kernel.sh --device y1 --initramfs ramdisk_nugget.img
+
+# Build both Y1 and Y2 kernels
+./kernels/build_kernel.sh --device all</code></pre>
+<hr>
+<h2 id="6-legacy-y1-34-kernel-fallback">6. Legacy Y1 3.4 Kernel Fallback</h2>
+<p>When booted on a legacy stock Android 3.4.67 kernel, <strong>InniLib 2.0</strong> detects the kernel flavor at runtime (<code>inni_kernel_is_nugget() == false</code>) and transparently falls back to <code>/dev/graphics/fb0</code>, <code>/dev/eac</code>, <code>/sys/class/leds/lcd-backlight</code>, <code>/dev/stpbt</code>, and <code>/sys/class/android_usb/android0</code>.</p></article><p class="lumen-doc-footer-note">These are Rockbox (240p - recommended)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y1&amp;software=rockbox-240p-recommended-y1">nugget-audio's <em>Rockbox (240p - recommended)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=nugget-audio%2Fnugget-y1&amp;software=rockbox-240p-recommended-y1" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

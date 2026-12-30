@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Y2Linux 1.0 Beta 10.2: a newer base - Innioasis Updater</title>
+  <meta name="description" content="Y2Linux 1.0 Beta 10.2: a newer base Release 1.0.0-beta.10.2 , Y2Reborn 1.0.0-beta.10.2 , kernel 6.18.71-y2linux-1.0.0-beta.10.2 , update sequence 25900, root 2026.08-plat">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-10.2.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Y2Linux 1.0 Beta 10.2: a newer base - Innioasis Updater">
+  <meta property="og:description" content="Y2Linux 1.0 Beta 10.2: a newer base Release 1.0.0-beta.10.2 , Y2Reborn 1.0.0-beta.10.2 , kernel 6.18.71-y2linux-1.0.0-beta.10.2 , update sequence 25900, root 2026.08-plat">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-10.2.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Y2Linux 1.0 Beta 10.2: a newer base - Innioasis Updater">
+  <meta name="twitter:description" content="Y2Linux 1.0 Beta 10.2: a newer base Release 1.0.0-beta.10.2 , Y2Reborn 1.0.0-beta.10.2 , kernel 6.18.71-y2linux-1.0.0-beta.10.2 , update sequence 25900, root 2026.08-plat">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-10.2.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-10.2.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Y2Linux 1.0 Beta 10.2: a newer base</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="y2linux-10-beta-102-a-newer-base">Y2Linux 1.0 Beta 10.2: a newer base</h1>
+<p>Release <code>1.0.0-beta.10.2</code>, Y2Reborn <code>1.0.0-beta.10.2</code>, kernel <code>6.18.71-y2linux-1.0.0-beta.10.2</code>, update sequence 25900, root <code>2026.08-platform-v1.376</code>. GitHub release <code>baseline-354</code> (build 354). Previous release: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-10.1.md">Beta 10.1</a>.</p>
+<p>This report is written for people who use the player. A short technical appendix is at the end.</p>
+<h2 id="in-short">In short</h2>
+<ul><li><strong>The parts underneath are up to date</strong>: Linux, and the libraries for sound, video, Bluetooth, Wi-Fi and secure<p>connections, with their makers&#x27; fixes.</p></li><li><strong>Copying from a computer over USB is a little faster</strong>: 16.0 MB/s instead of 14.5 in our test.</li><li>Menus, settings and features are the same as in Beta 10.1.</li></ul>
+<h2 id="how-it-was-tested">How it was tested</h2>
+<ul><li>The platform gate and the 591 release image tests passed.</li><li>On the developer&#x27;s player (ST7701S panel), with this very build, installed as an update:<ul><li>every kind of file operation over USB; a 64 MiB file copied both ways came back identical;</li><li>MP3, FLAC up to 96 kHz, AAC and WAV: play, pause, resume, seek;</li><li>ten videos: nine dropped at most one frame; a 1440p video dropped 11 to 19 frames in 10 seconds;</li><li>one deep sleep of 42 seconds with the cable in; Wi-Fi and the SD card came back;</li><li>Wi-Fi, secure connections, the clock, SD card reading and writing, a Bluetooth scan, menus and two apps.</li></ul></li><li><strong>Not tested on a player:</strong> a Bluetooth headset, sleep without the cable, battery use, players with the other display<p>panel (GC9503V), repairing an exFAT card, and Restore Previous System from this version.</p></li></ul>
+<h2 id="updating">Updating</h2>
+<p>Settings → System → Software Update → <strong>Update Now</strong>. Everything stays. <strong>Restore Previous System</strong> (Settings → System → About, tap Version seven times, then Diagnostics) goes back to the version you had.</p>
+<h2 id="known-issues">Known issues</h2>
+<ul><li>1440p videos, which the video chip can&#x27;t play, may stutter more than before: one run on Beta 10.1 dropped 3 frames in 10<p>seconds. Videos up to 1080p played well.</p></li><li>One short sound gap at the start of a 1080p video was seen once and not again in eight more starts.</li><li>Everything listed for <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-10.1.md%23known-issues&amp;anchor=known-issues">Beta 10.1</a> still applies.</li></ul>
+<h2 id="technical-appendix">Technical appendix</h2>
+<ul><li>Linux 6.18.71 (was 6.18.56), Buildroot 2026.08.3, uMTP-Responder 2.0.0, OpenSSL 4.0.4, curl 8.24.0, D-Bus 1.16.6,<p>Dropbear 2026.95, OpenSSH 10.6p2, FFmpeg 9.0.3, BlueZ 5.88, Mesa 26.2.8, GLib 2.90.3, SQLite 3.55.0, zlib 1.4, expat 2.11.0, PCRE2 10.50, libffi 3.8.3, exfatprogs 1.4.5, procps-ng 4.0.8, iperf3 3.22.2, and newer Rust crates.</p></li><li>What was left out and why, and all results:<p><a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fplanning%2Froadmap-gap-audit.md%23version-updates-linux-61871-buildroot-2026083-and-the-libraries--admission-2026-12-29&amp;anchor=version-updates-linux-61871-buildroot-2026083-and-the-libraries--admission-2026-12-29">scope audit</a>.</p></li><li>No memory, partition, <code>/data</code> schema or program interface change.</li><li>Images built from Linux <code>2d79136d</code>, Reborn <code>4cca827c</code>.</li></ul></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

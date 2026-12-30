@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nugget 커널 (Linux 6.18.56 — Innioasis Y1 & Y2) - Innioasis Updater</title>
+  <meta name="description" content="Nugget 커널 Linux 6.18.56 — Innioasis Y1 & Y2 🌐 한국어 English ../KERNELS.md Nugget OS는 지원되는 각 Innioasis 기기를 위해 동일한 업스트림 Linux 6.18.56 기반의 전용 Nugget 커널 을 제공합니다. Nugget 커널은 장시간">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/nugget-audio-nugget-y1-docs-kr-kernels.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Nugget 커널 (Linux 6.18.56 — Innioasis Y1 & Y2) - Innioasis Updater">
+  <meta property="og:description" content="Nugget 커널 Linux 6.18.56 — Innioasis Y1 & Y2 🌐 한국어 English ../KERNELS.md Nugget OS는 지원되는 각 Innioasis 기기를 위해 동일한 업스트림 Linux 6.18.56 기반의 전용 Nugget 커널 을 제공합니다. Nugget 커널은 장시간">
+  <meta property="og:url" content="https://innioasis.app/post-install/nugget-audio-nugget-y1-docs-kr-kernels.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nugget 커널 (Linux 6.18.56 — Innioasis Y1 & Y2) - Innioasis Updater">
+  <meta name="twitter:description" content="Nugget 커널 Linux 6.18.56 — Innioasis Y1 & Y2 🌐 한국어 English ../KERNELS.md Nugget OS는 지원되는 각 Innioasis 기기를 위해 동일한 업스트림 Linux 6.18.56 기반의 전용 Nugget 커널 을 제공합니다. Nugget 커널은 장시간">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/nugget-audio-nugget-y1-docs-kr-kernels.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/nugget-audio-nugget-y1-docs-kr-kernels.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y1&amp;software=rockbox-240p-recommended-y1">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Rockbox (240p - recommended) · Y1</p><h1>Nugget 커널 (Linux 6.18.56 — Innioasis Y1 &amp; Y2)</h1><p class="lumen-lead">Community firmware package for the Y1.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y1&amp;software=rockbox-240p-recommended-y1">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y1&amp;software=rockbox-240p-recommended-y1">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="nugget--linux-61856--innioasis-y1--y2">Nugget 커널 (Linux 6.18.56 — Innioasis Y1 &amp; Y2)</h1>
+<p>🌐 <strong>한국어</strong> | <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fnugget-audio%2Fnugget-y1%2Fblob%2FHEAD%2Fdocs%2FKERNELS.md">English</a></p>
+<p>Nugget OS는 지원되는 각 Innioasis 기기를 위해 동일한 업스트림 <strong>Linux 6.18.56</strong> 기반의 전용 <strong>Nugget 커널</strong>을 제공합니다. Nugget 커널은 장시간 음악 재생과 대기 상태에서의 <strong>안정성</strong>과 <strong>배터리 수명 극대화</strong>를 최우선으로 설계되었습니다.</p>
+<blockquote><p><strong>라이선스 구분:</strong> Nugget 유저스페이스와 InniLib은 MIT 라이선스(<code>LICENSE</code>)를 따르며, <code>kernels/</code> 하위 리눅스 커널 패치·드라이버·설정·Device Tree 소스는 <strong>GPL-2.0-only</strong>(<code>kernels/LICENSE</code>)를 따릅니다.</p></blockquote>
+<hr>
+<h2 id="1">1. 기기별 커널 구성</h2>
+<table><thead><tr><th style="text-align:left">항목</th><th style="text-align:left">Nugget Y1 커널</th><th style="text-align:left">Nugget Y2 커널</th></tr></thead><tbody><tr><td style="text-align:left"><strong>디렉터리</strong></td><td style="text-align:left"><code>kernels/y1/</code></td><td style="text-align:left"><code>kernels/y2/</code></td></tr><tr><td style="text-align:left"><strong>업스트림 기반</strong></td><td style="text-align:left">Linux 6.18.56 (<code>Y1Linux</code> 기반)</td><td style="text-align:left">Linux 6.18.56 (<code>Y2Linux</code> 기반)</td></tr><tr><td style="text-align:left"><strong>타깃 SoC</strong></td><td style="text-align:left">MediaTek MT6572 (2× Cortex-A7)</td><td style="text-align:left">MediaTek MT6582 (4× Cortex-A7)</td></tr><tr><td style="text-align:left"><strong>PMIC / 무선 콤보</strong></td><td style="text-align:left">MT6323 PMIC + MT6627 Wi-Fi/BT/FM</td><td style="text-align:left">MT6323 PMIC + MT6627 Wi-Fi/BT/FM</td></tr><tr><td style="text-align:left"><strong>오디오 하드웨어</strong></td><td style="text-align:left">MT6572 AFE + MT6323 코덱 (ALSA PCM)</td><td style="text-align:left">MT6582 AFE + CS43131 DAC + AW87559 스피커 (ALSA PCM)</td></tr><tr><td style="text-align:left"><strong>디스플레이</strong></td><td style="text-align:left">SimpleFB/Y1 FB + Mali-400 Lima (480×360)</td><td style="text-align:left">MTK DRM/DSI + fbdev 에뮬레이션 (GC9503V &amp; ST7701S, 480×360)</td></tr><tr><td style="text-align:left"><strong>입력 장치</strong></td><td style="text-align:left"><code>apt32f-wheel</code> + 키패드 + PMIC 키</td><td style="text-align:left"><code>apt32f-wheel</code> + 키패드 + PMIC 키 + 레귤레이터 햅틱</td></tr><tr><td style="text-align:left"><strong>커널 설정</strong></td><td style="text-align:left"><code>kernels/y1/config/nugget-y1.config</code></td><td style="text-align:left"><code>kernels/y2/config/nugget-y2.config</code></td></tr><tr><td style="text-align:left"><strong>Device Tree</strong></td><td style="text-align:left"><code>kernels/y1/dts/innioasis-y1.dts</code></td><td style="text-align:left"><code>kernels/y2/dts/innioasis-y2-production.dts</code></td></tr><tr><td style="text-align:left"><strong>로컬 버전</strong></td><td style="text-align:left"><code>-nugget-y1</code></td><td style="text-align:left"><code>-nugget-y2</code></td></tr></tbody></table>
+<hr>
+<h2 id="2">2. 안정성 및 배터리 수명 설계</h2>
+<p>두 Nugget 커널은 <code>kernels/common/nugget-common.config</code>의 공통 최적화 기준을 공유합니다:</p>
+<ol><li><strong>틱리스 유휴 및 저오버헤드 타이머 (<code>CONFIG_NO_HZ_IDLE=y</code>, <code>CONFIG_HZ_100=y</code>)</strong><ul><li>화면 꺼짐 음악 재생 및 유휴 상태에서 불필요한 타이머 인터럽트를 줄여 소비 전력을 낮춥니다.</li></ul></li><li><strong>CPU 주파수 스케일링·유휴·코어 핫플러그 (<code>CONFIG_CPU_FREQ</code>, <code>CONFIG_CPU_IDLE</code>, <code>CONFIG_HOTPLUG_CPU</code>)</strong><ul><li>싱글 코어 저클럭 재생(<code>powersave</code> / <code>schedutil</code> / <code>ondemand</code> / <code>userspace</code>) 및 SPM/WFI 전력 차단을 지원합니다.</li><li>열 제어(<code>CONFIG_THERMAL</code>, <code>CONFIG_CPU_THERMAL</code>)로 충전 및 디코딩 중 과열을 방지합니다.</li></ul></li><li><strong>표준 리눅스 절전 (<code>CONFIG_PM</code>, <code>CONFIG_SUSPEND</code>)</strong><ul><li>안드로이드 레거시 커널 의존성을 제거하고 검증된 suspend-to-idle / mem 절전 경로를 사용합니다.</li></ul></li><li><strong>하드웨어 워치독 및 크래시 기록 (<code>CONFIG_MEDIATEK_WATCHDOG</code>, <code>CONFIG_PANIC_TIMEOUT=5</code>, <code>CONFIG_PSTORE_RAM</code>)</strong><ul><li>시스템 멈춤을 방지하고 패닉 발생 시 5초 후 자동 재부팅하며, <code>ramoops</code>(<code>/sys/fs/pstore</code>)에 직전 부팅 로그를 보존합니다.</li></ul></li><li><strong>경량 바이너리 및 메모리 최적화 (<code>CONFIG_CC_OPTIMIZE_FOR_SIZE</code>, <code>CONFIG_DEBUG_INFO_NONE</code>)</strong><ul><li>빠른 부팅 속도와 충분한 오디오 버퍼·앨범아트 메모리를 확보합니다.</li></ul></li><li><strong>InniLib을 위한 표준 리눅스 인터페이스</strong><ul><li>두 커널 모두 <code>/dev/fb0</code>, <code>/dev/snd/pcmC0D0p</code>, <code>/dev/input/event*</code>, <code>/sys/class/backlight/*</code>, <code>/sys/class/power_supply/*</code>, <code>cfg80211</code>, HCI Bluetooth, USB ConfigFS + <code>raw-gadget</code>을 표준 방식으로 제공합니다.</li></ul></li></ol>
+<hr>
+<h2 id="3-nugget">3. Nugget 커널 빌드 방법</h2>
+<p><code>kernels/build_kernel.sh</code>는 <code>linux-6.18.56.tar.xz</code>를 자동으로 다운로드·검증(또는 <code>--git</code>으로 클론)하고, 기기별 패치 및 드라이버를 적용한 뒤 <code>zImage-dtb</code>와 플래시 가능한 MTK 부트 이미지를 생성합니다:</p>
+<pre><code class="language-bash"># Nugget Y1 커널 빌드 -&gt; kernels/out/y1/boot_nugget_y1.img
+./kernels/build_kernel.sh --device y1
+
+# Nugget Y2 커널 빌드 -&gt; kernels/out/y2/boot_nugget_y2.img
+./kernels/build_kernel.sh --device y2
+
+# Nugget initramfs 내장 빌드
+./kernels/build_kernel.sh --device y1 --initramfs ramdisk_nugget.img
+
+# tarball 대신 git clone 사용
+./kernels/build_kernel.sh --device y2 --git
+
+# Y1과 Y2 커널 모두 빌드
+./kernels/build_kernel.sh --device all</code></pre>
+<hr>
+<h2 id="4--y1-34">4. 레거시 Y1 3.4 커널 전환 호환성</h2>
+<p>순정 안드로이드 3.4.67 커널에서 Nugget Y1 6.18.56 커널로 전환하는 기간 동안, <strong>InniLib</strong>은 런타임에 커널을 자동 감지(<code>inni_kernel_is_nugget()</code>)하여 레거시 3.4 커널에서는 <code>/dev/graphics/fb0</code>, <code>/dev/eac</code>, <code>/sys/class/leds/lcd-backlight</code>, <code>/sys/class/android_usb/android0</code> 경로로 자동 폴백합니다.</p></article><p class="lumen-doc-footer-note">These are Rockbox (240p - recommended)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y1&amp;software=rockbox-240p-recommended-y1">nugget-audio's <em>Rockbox (240p - recommended)</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=nugget-audio%2Fnugget-y1&amp;software=rockbox-240p-recommended-y1" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

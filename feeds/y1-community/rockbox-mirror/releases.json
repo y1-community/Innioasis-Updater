@@ -72,7 +72,7 @@
         "name": "rom-windows.zip",
         "browser_download_url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-6b7d301/rom-windows.zip",
         "size": 704725375,
-        "download_count": 10,
+        "download_count": 11,
         "content_type": "application/zip",
         "created_at": "2026-12-06T02:37:09Z",
         "updated_at": "2026-12-06T02:37:39Z",
@@ -83,7 +83,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-6b7d301/rom.zip",
         "size": 514773046,
-        "download_count": 6,
+        "download_count": 10,
         "content_type": "application/zip",
         "created_at": "2026-12-06T02:38:03Z",
         "updated_at": "2026-12-06T02:38:29Z",
@@ -179,7 +179,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 39,
+    "downloads": 44,
     "download_breakdown": {
       "tag": "nightly-6b7d301",
       "mirrors": "",
@@ -212,12 +212,12 @@
         {
           "name": "rom-windows.zip",
           "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-6b7d301/rom-windows.zip",
-          "downloads": 10
+          "downloads": 11
         },
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/rockbox-mirror/releases/download/nightly-6b7d301/rom.zip",
-          "downloads": 6
+          "downloads": 10
         },
         {
           "name": "rom_type_b-linux-arm64.zip",
@@ -353,7 +353,7 @@
         "name": "rom.zip",
         "browser_download_url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom.zip",
         "size": 580899192,
-        "download_count": 20,
+        "download_count": 24,
         "content_type": "application/zip",
         "created_at": "2026-11-13T01:24:19Z",
         "updated_at": "2026-11-13T01:24:35Z",
@@ -460,7 +460,7 @@
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 145,
+    "downloads": 149,
     "download_breakdown": {
       "tag": "stable-v0.6.1",
       "mirrors": "",
@@ -498,7 +498,7 @@
         {
           "name": "rom.zip",
           "url": "https://github.com/y1-community/rockbox-mirror/releases/download/stable-v0.6.1/rom.zip",
-          "downloads": 20
+          "downloads": 24
         },
         {
           "name": "rom_type_b-linux-arm64.zip",
