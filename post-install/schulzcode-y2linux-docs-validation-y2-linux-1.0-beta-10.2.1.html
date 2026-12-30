@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Y2Linux 1.0 Beta 10.2.1: fixes for reported problems - Innioasis Updater</title>
+  <meta name="description" content="Y2Linux 1.0 Beta 10.2.1: fixes for reported problems Release 1.0.0-beta.10.2.1 , Y2Reborn 1.0.0-beta.10.2.1 , kernel 6.18.71-y2linux-1.0.0-beta.10.2.1 , update sequence 2">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-10.2.1.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Y2Linux 1.0 Beta 10.2.1: fixes for reported problems - Innioasis Updater">
+  <meta property="og:description" content="Y2Linux 1.0 Beta 10.2.1: fixes for reported problems Release 1.0.0-beta.10.2.1 , Y2Reborn 1.0.0-beta.10.2.1 , kernel 6.18.71-y2linux-1.0.0-beta.10.2.1 , update sequence 2">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-10.2.1.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Y2Linux 1.0 Beta 10.2.1: fixes for reported problems - Innioasis Updater">
+  <meta name="twitter:description" content="Y2Linux 1.0 Beta 10.2.1: fixes for reported problems Release 1.0.0-beta.10.2.1 , Y2Reborn 1.0.0-beta.10.2.1 , kernel 6.18.71-y2linux-1.0.0-beta.10.2.1 , update sequence 2">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-10.2.1.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-10.2.1.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Y2Linux 1.0 Beta 10.2.1: fixes for reported problems</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="y2linux-10-beta-1021-fixes-for-reported-problems">Y2Linux 1.0 Beta 10.2.1: fixes for reported problems</h1>
+<p>Release <code>1.0.0-beta.10.2.1</code>, Y2Reborn <code>1.0.0-beta.10.2.1</code>, kernel <code>6.18.71-y2linux-1.0.0-beta.10.2.1</code>, update sequence 26200, root <code>2026.08-platform-v1.379</code>. GitHub release <code>baseline-357</code> (build 357). Previous release: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-10.2.md">Beta 10.2</a>.</p>
+<p>This report is written for people who use the player. A short technical appendix is at the end.</p>
+<h2 id="in-short">In short</h2>
+<table><thead><tr><th>Report</th><th>What is better</th><th>Checked on the player</th></tr></thead><tbody><tr><td><a href="https://github.com/SchulzCode/Y2Reborn/issues/298" target="_blank" rel="noopener noreferrer">Reborn #298</a></td><td>A song on the SD card can be deleted</td><td>Failed on 10.2 with the reported message, works now; the card is write-protected again afterwards</td></tr><tr><td><a href="https://github.com/SchulzCode/Y2Reborn/issues/304" target="_blank" rel="noopener noreferrer">Reborn #304</a></td><td>Files Not Read lists every unread file, also after a quick scan</td><td>Two broken files stayed listed through quick scans, and came back after the list was removed and the player restarted</td></tr><tr><td><a href="https://github.com/SchulzCode/Y2Linux/issues/192" target="_blank" rel="noopener noreferrer">Y2Linux #192</a></td><td>Long audiobooks scroll smoothly</td><td>A book of 1,200 files: 14.5 pictures a second on 10.2, 27.6 now (the recorder&#x27;s limit is about 30)</td></tr><tr><td><a href="https://github.com/SchulzCode/Y2Linux/issues/215" target="_blank" rel="noopener noreferrer">Y2Linux #215</a></td><td>A picture in the book&#x27;s folder shows in lists and Cover Flow</td><td>Missing on 10.2, there now</td></tr><tr><td><a href="https://github.com/SchulzCode/Y2Reborn/issues/369" target="_blank" rel="noopener noreferrer">Reborn #369</a></td><td>One series in several spellings is one series</td><td>Five test books made three entries on 10.2 and one now. Whether the reporter&#x27;s books are tagged like this is not known</td></tr><tr><td><a href="https://github.com/SchulzCode/Y2Reborn/issues/373" target="_blank" rel="noopener noreferrer">Reborn #373</a></td><td>Scrolling up in a skin&#x27;s settings keeps the page still</td><td>Big Type, Settings</td></tr><tr><td><a href="https://github.com/SchulzCode/Y2Reborn/issues/374" target="_blank" rel="noopener noreferrer">Reborn #374</a></td><td>Moving pictures in skins keep their speed while paused</td><td>3.9 pictures a second paused on 10.2, 15.1 now</td></tr><tr><td><a href="https://github.com/SchulzCode/Y2Reborn/issues/377" target="_blank" rel="noopener noreferrer">Reborn #377</a></td><td>Turning the screen on shows the current song at once</td><td>On 10.2 the old cover was lit first; in 3 of 3 tries the new one stands complete at the first light</td></tr><tr><td><a href="https://github.com/SchulzCode/Y2Reborn/issues/378" target="_blank" rel="noopener noreferrer">Reborn #378</a></td><td>The charging screen no longer flickers</td><td>Its drawing, run on the running player: the old one was empty for a moment in every frame, the new one never. Not seen on a switched-off player</td></tr><tr><td><a href="https://github.com/SchulzCode/Y2Reborn/issues/217" target="_blank" rel="noopener noreferrer">Reborn #217</a></td><td>This Player&#x27;s Name is in Settings → System → About too</td><td>There with Bluetooth off</td></tr><tr><td><a href="https://github.com/SchulzCode/Y2Linux/issues/214" target="_blank" rel="noopener noreferrer">Y2Linux #214</a></td><td>The percentage falls while the cable is in but nothing charges (fix by jonasevcik)</td><td>99, 98, 97 in seven minutes with charging stopped</td></tr></tbody></table>
+<p>Two more come from error reports, not from issues:</p>
+<ul><li><strong>Display settings that did not arrive</strong> (23 of about 900 reported starts): turning the screen off could then fail. The<p>player now reads one of them back and sets the display again. Why they get lost is not known. It did not happen on the developer&#x27;s player, so the repair itself has not been seen at work.</p></li><li><strong>A freeze seconds after the start</strong> on some players with the GC9503V display: a diagnostic readout that ran at that<p>moment is gone. That it was the cause is likely, not proven.</p></li></ul>
+<h2 id="how-it-was-tested">How it was tested</h2>
+<ul><li>The platform gate, all Reborn tests and the 601 release image tests passed.</li><li>The checks in the table ran on the developer&#x27;s player (ST7701S panel). #377 got a second change after the first round; #298,<p>#374 and #377 were checked again after it.</p></li><li>Also: FLAC at 96 kHz, MP3 and AAC with seeking and no sound gap, Bluetooth on and off, Wi-Fi, six times screen off and on,<p>a deep sleep of 42 seconds with the cable in, three restarts.</p></li><li>The published build 357 has the same player and system code as the tested build 356; only its number differs. It was<p>installed as an update and checked briefly.</p></li><li><strong>Not tested on a player:</strong> a Bluetooth headset, sleep without the cable, battery use, the other display panel (GC9503V), the<p>charging screen of a switched-off player, and Restore Previous System from this version.</p></li></ul>
+<h2 id="updating">Updating</h2>
+<p>Settings → System → Software Update → <strong>Update Now</strong>. Everything stays. <strong>Restore Previous System</strong> (Settings → System → About, tap Version seven times, then Diagnostics) goes back to the version you had.</p>
+<h2 id="known-issues">Known issues</h2>
+<ul><li>Some players restart or switch off without leaving a trace, also on Beta 10.2. The cause is not known.</li><li>Everything listed for <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-10.2.md%23known-issues&amp;anchor=known-issues">Beta 10.2</a> still applies.</li></ul>
+<h2 id="technical-appendix">Technical appendix</h2>
+<ul><li>DSI patch 0017: the interrupt enable register is read back after a modeset; if it differs, the block is power-cycled and<p>programmed again, three times at most. The scan sampler no longer dumps register blocks after an enable.</p></li><li>Library: a new table <code>scan_folder_unread</code>, added without a schema change; older versions ignore it.</li><li>No memory, partition or program interface change.</li><li>Images built from Linux <code>1b272711</code>, Reborn <code>60af310e</code>.</li></ul></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

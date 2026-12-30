@@ -73,7 +73,7 @@
 <ol><li>The first page squeezes eight places into 36 px rows with values in 11 px type. A ninth place would make it worse.</li><li>The map allows six rows on a page, but five fit above the explaining line. Library, Browsing and Buttons &amp; Wheel<p>therefore scroll and hide their last row (Last.fm, FM Radio, Lists Wrap Around).</p></li><li>A place shows one value. Everything else can only be found by going in.</li><li>Library mixes three questions: what Home shows, how lists look, and where the files are. Home Menu, which people ask<p>for often, is hidden in it, and the list settings are one level deeper in Browsing.</p></li><li>Battery is a place with a single setting.</li></ol>
 <h3 id="the-new-first-page">The new first page</h3>
 <p>Rows of 44 px on the left, seven in view, the last two by scrolling. On the right the place in focus, with its rows and values. It is for reading only: Select goes in, as always. Home already has this shape, so it is nothing new to learn.</p>
-<p>Skins draw Settings with their own list, as now: they get the new places and values, without the panel.</p>
+<p>Every skin has the same two halves, made from its <code>list</code> layout (<code>skin/halves.rs</code>; decided 2026-12-30, before that skins showed Settings as a plain list without the panel).</p>
 <h3 id="the-new-tree">The new tree</h3>
 <p>At most <strong>five</strong> rows on a page.</p>
 <pre><code>Settings

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Battery: what is normal, and what to do about drain - Innioasis Updater</title>
+  <meta name="description" content="Battery: what is normal, and what to do about drain Y2Linux is a complete system of its own, with its own drivers for the charger, sleep and screen. It doesn't depend on">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-battery.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Battery: what is normal, and what to do about drain - Innioasis Updater">
+  <meta property="og:description" content="Battery: what is normal, and what to do about drain Y2Linux is a complete system of its own, with its own drivers for the charger, sleep and screen. It doesn't depend on">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-battery.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Battery: what is normal, and what to do about drain - Innioasis Updater">
+  <meta name="twitter:description" content="Battery: what is normal, and what to do about drain Y2Linux is a complete system of its own, with its own drivers for the charger, sleep and screen. It doesn't depend on">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-battery.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-battery.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Battery: what is normal, and what to do about drain</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="battery-what-is-normal-and-what-to-do-about-drain">Battery: what is normal, and what to do about drain</h1>
+<p>Y2Linux is a complete system of its own, with its own drivers for the charger, sleep and screen. It doesn&#x27;t depend on the manufacturer&#x27;s code, so faults can be found and fixed here. Reports from owners have led to many of these fixes.</p>
+<h2 id="what-is-normal">What is normal</h2>
+<p>The battery holds about 1300 mAh, so <strong>13 mA for an hour is about 1 %</strong>.</p>
+<table><thead><tr><th>The player is</th><th>Roughly</th><th>What it means</th></tr></thead><tbody><tr><td>asleep, as it should be</td><td>1 to 6 mA</td><td>a few percent in a night</td></tr><tr><td>asleep, but using too much</td><td>25 to 36 mA</td><td>2 to 3 % an hour. Some players do this on some starts, and the cause isn&#x27;t known yet</td></tr><tr><td>awake with a dark screen</td><td>about 60 mA</td><td>4 to 5 % an hour: it didn&#x27;t go to sleep at all</td></tr></tbody></table>
+<p><strong>More than about 1 % an hour asleep is worth a report.</strong> These are estimates: the player has no sensor for current, so they come from the battery&#x27;s voltage. The percentage does too. It can jump by a few percent right after you unplug the cable or stop the music, and one short test says little.</p>
+<h2 id="before-you-report-drain">Before you report drain</h2>
+<ol><li><strong>Update:</strong> Settings → System → Software Update. These causes are fixed:</li></ol>
+<table><thead><tr><th>Fixed in</th><th>What kept the battery busy</th></tr></thead><tbody><tr><td>Beta 9.3.21</td><td>no sleep while Bluetooth was off or not set up</td></tr><tr><td>Beta 9.3.51</td><td>on some starts the chip answered too late, and every sleep was refused</td></tr><tr><td>Beta 9.3.56</td><td>the processor ran too fast while playing with the screen off</td></tr><tr><td>Beta 9.3.63</td><td>the screen stayed powered in the first sleep after a start</td></tr><tr><td>Beta 9.3.66</td><td>no sleep after a start on an Apple or &quot;fast&quot; phone charger</td></tr><tr><td>Beta 9.3.72</td><td>one failed sleep blocked all later ones; restarts after Power Off when the Power button read as pressed</td></tr><tr><td>Beta 9.3.76</td><td>too much use asleep without the Wi-Fi and Bluetooth firmware</td></tr></tbody></table>
+<ol><li><strong>Restart once</strong> without the cable: hold <strong>Power</strong> and choose <strong>Restart</strong>.</li><li><strong>Test one night:</strong> stop the music, unplug the cable and turn the screen off. Write down the time and the percentage before and after.</li></ol>
+<h2 id="report-it">Report it</h2>
+<p>The next morning, <strong>before you restart the player</strong>, choose Settings → System → Error Reports → <strong>Send Report Now</strong> (it needs Wi-Fi), or <strong>Save Report</strong> and attach the file. Then <a href="https://github.com/SchulzCode/Y2Linux/issues/new/choose" target="_blank" rel="noopener noreferrer">open an issue</a> with:</p>
+<ul><li>the <strong>Install ID</strong> from the Error Reports page,</li><li>the times and percentages,</li><li>whether it happened asleep, while playing, or switched off,</li><li>what was on: Wi-Fi, Bluetooth, an SD card.</li></ul>
+<p>The report shows whether the player slept, what refused the sleep and the battery&#x27;s voltage before and after. It has no song titles, Wi-Fi names or passwords (<a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2FERROR-REPORTS.md">what is in a report</a>).</p>
+<h2 id="make-it-last-longer">Make it last longer</h2>
+<ul><li><strong>Settings → Display &amp; Battery:</strong> a darker screen, a shorter <strong>Screen Off After</strong>, and <strong>Battery Saver</strong>.</li><li><strong>Bluetooth:</strong> keep <strong>AAC Quality</strong> on <strong>Standard</strong>. High makes the player work harder and get warmer.</li><li>Turn off Wi-Fi and Bluetooth when you don&#x27;t need them.</li></ul>
+<h2 id="when-it-may-be-the-battery-itself">When it may be the battery itself</h2>
+<p>A worn or faulty battery drops quickly while playing, jumps down by many percent or switches the player off early. If the newest version doesn&#x27;t help, the original firmware is a good comparison: when the player does the same there, it is probably the hardware, and a case for the seller.</p></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

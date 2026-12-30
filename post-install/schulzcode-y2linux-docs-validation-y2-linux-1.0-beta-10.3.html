@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Y2Linux 1.0 Beta 10.3: games can use every button - Innioasis Updater</title>
+  <meta name="description" content="Y2Linux 1.0 Beta 10.3: games can use every button Release 1.0.0-beta.10.3 , Y2Reborn 1.0.0-beta.10.3 , kernel 6.18.71-y2linux-1.0.0-beta.10.3 , update sequence 26400, roo">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-10.3.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Y2Linux 1.0 Beta 10.3: games can use every button - Innioasis Updater">
+  <meta property="og:description" content="Y2Linux 1.0 Beta 10.3: games can use every button Release 1.0.0-beta.10.3 , Y2Reborn 1.0.0-beta.10.3 , kernel 6.18.71-y2linux-1.0.0-beta.10.3 , update sequence 26400, roo">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-10.3.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Y2Linux 1.0 Beta 10.3: games can use every button - Innioasis Updater">
+  <meta name="twitter:description" content="Y2Linux 1.0 Beta 10.3: games can use every button Release 1.0.0-beta.10.3 , Y2Reborn 1.0.0-beta.10.3 , kernel 6.18.71-y2linux-1.0.0-beta.10.3 , update sequence 26400, roo">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-10.3.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-10.3.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Y2Linux 1.0 Beta 10.3: games can use every button</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="y2linux-10-beta-103-games-can-use-every-button">Y2Linux 1.0 Beta 10.3: games can use every button</h1>
+<p>Release <code>1.0.0-beta.10.3</code>, Y2Reborn <code>1.0.0-beta.10.3</code>, kernel <code>6.18.71-y2linux-1.0.0-beta.10.3</code>, update sequence 26400, root <code>2026.08-platform-v1.381</code>. GitHub release <code>baseline-359</code> (build 359). Previous release: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-10.2.2.md">Beta 10.2.2</a>.</p>
+<p>This report is written for people who use the player. A short technical appendix is at the end.</p>
+<h2 id="in-short">In short</h2>
+<ul><li><strong>Apps that are games can now use every button,</strong> also Back, which used to leave an app when held. In such a game you **hold<p>Power for one second** to get its menu. If the game doesn&#x27;t react, the player leaves it and returns to Reborn.</p></li><li><strong>Cartridge 2,</strong> the new version of the Game Boy app, needs this release. It is in Get Apps:<p><a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2FCARTRIDGE.md">its controls and how to leave a game</a>.</p></li><li>Music, settings and all other apps work as before. In them, holding Back still leaves the app.</li></ul>
+<h2 id="how-it-was-tested">How it was tested</h2>
+<ul><li>The platform gate, the platform&#x27;s and Reborn&#x27;s tests and the 601 release image tests passed.</li><li>Build 359 was installed as an update on the developer&#x27;s player (ST7701S panel) and passed the<p><a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Ftests%2FREADME.md">standard test</a>:</p></li></ul>
+<table><thead><tr><th>Step</th><th>Result</th><th>What was seen</th></tr></thead><tbody><tr><td>Start</td><td>passed</td><td>1.0.0-beta.10.3, every health check is well, no kernel warning</td></tr><tr><td>Play</td><td>passed</td><td>8 s of a song, no gap, no error</td></tr><tr><td>Sleep and wake</td><td>passed</td><td>slept with the kernel suspended (1x), woke up, USB and charging are back</td></tr><tr><td>Update</td><td>passed</td><td>the last update is Acknowledged, looking for updates works</td></tr><tr><td>Restart</td><td>passed</td><td>back after 24 s; every health check is well, no kernel warning</td></tr></tbody></table>
+<ul><li>On the same player, with Cartridge 2: all eight Game Boy buttons, B together with a direction and A, the menu, saving and<p>loading, dark screen and back, leaving, and an app that hangs.</p></li><li><strong>Not tested on a player:</strong> a Bluetooth headset, sleep without the cable, battery use, the other display panel (GC9503V) and<p>Restore Previous System from this version.</p></li></ul>
+<h2 id="updating">Updating</h2>
+<p>Settings → System → Software Update → <strong>Update Now</strong>. Everything stays. <strong>Restore Previous System</strong> (Settings → System → About, tap Version seven times, then Diagnostics) goes back to the version you had. Cartridge 2 doesn&#x27;t open on older versions.</p>
+<h2 id="known-issues">Known issues</h2>
+<ul><li>In a game that uses every button, Start and Select may share one button, so they can&#x27;t be pressed together.</li></ul>
+<p>Everything listed for <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-10.2.1.md%23known-issues&amp;anchor=known-issues">Beta 10.2.1</a> still applies.</p>
+<h2 id="technical-appendix">Technical appendix</h2>
+<ul><li>Program interface 4: <code>&quot;buttons&quot;: &quot;game&quot;</code> in the manifest. The session sends <code>menu</code> after Power was held for 1 s and leaves the<p>app when it hasn&#x27;t answered within 1.5 s; 3 s is still Power Off (<a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fdeveloper%2FPROGRAMS.md">programs</a>).</p></li><li>The SDK has <code>Y2_MENU</code>; its simulator can hold buttons.</li><li>No change to the kernel (only its name), memory, partitions or stored data.</li><li>Images built from Linux <code>564b7691</code>, Reborn <code>344e5041</code>.</li></ul></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

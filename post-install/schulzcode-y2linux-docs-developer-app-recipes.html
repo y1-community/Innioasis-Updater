@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recipes for apps - Innioasis Updater</title>
+  <meta name="description" content="Recipes for apps Small pieces of code for what almost every app needs and what most often goes wrong. Copy them. A test tests/test app recipes.py (../../tests/test app re">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-developer-app-recipes.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Recipes for apps - Innioasis Updater">
+  <meta property="og:description" content="Recipes for apps Small pieces of code for what almost every app needs and what most often goes wrong. Copy them. A test tests/test app recipes.py (../../tests/test app re">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-developer-app-recipes.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Recipes for apps - Innioasis Updater">
+  <meta name="twitter:description" content="Recipes for apps Small pieces of code for what almost every app needs and what most often goes wrong. Copy them. A test tests/test app recipes.py (../../tests/test app re">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-developer-app-recipes.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-developer-app-recipes.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Recipes for apps</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="recipes-for-apps">Recipes for apps</h1>
+<p>Small pieces of code for what almost every app needs and what most often goes wrong. Copy them. A test (<a href="https://github.com/schulzcode/y2linux/blob/HEAD/tests/test_app_recipes.py" target="_blank" rel="noopener noreferrer"><code>tests/test_app_recipes.py</code></a>) builds and tries them with the SDK, so they fit the version beside them. New to the SDK? Begin with <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fdeveloper%2FAPP-GUIDE.md">Make an app</a>.</p>
+<pre><code class="language-c">#include &quot;y2json.h&quot;
+#include &quot;y2ui.h&quot;
+#include &lt;ctype.h&gt;
+#include &lt;errno.h&gt;
+#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+#include &lt;string.h&gt;</code></pre>
+<h2 id="settings-that-survive-an-update">Settings that survive an update</h2>
+<p>One struct, one place that reads it and one that writes it. Everything read is checked: the file may be from an older version of your app, or half of what you expect.</p>
+<pre><code class="language-c">typedef struct { char storage[12]; int quality; } settings;
+enum { QUALITIES = 4 };
+
+static settings settings_load(y2_program *p) {
+    settings s = {.storage = &quot;&quot;, .quality = 0};                   /* what holds when nothing was saved */
+    char *text = y2_load(p, &quot;settings&quot;, NULL);
+    y2_json *all = text ? y2_json_read(text) : NULL;
+    const char *storage = y2_json_text(all, &quot;storage&quot;);
+    int64_t quality = y2_json_number(all, &quot;quality&quot;);
+    if (!strcmp(storage, &quot;sd&quot;) || !strcmp(storage, &quot;internal&quot;)) snprintf(s.storage, sizeof(s.storage), &quot;%s&quot;, storage);
+    if (quality &gt;= 0 &amp;&amp; quality &lt; QUALITIES) s.quality = (int)quality;
+    y2_json_free(all);
+    free(text);
+    return s;
+}
+
+static bool settings_save(y2_program *p, const settings *s) {
+    char text[80];
+    int size = snprintf(text, sizeof(text), &quot;{\&quot;storage\&quot;:\&quot;%s\&quot;,\&quot;quality\&quot;:%d}&quot;, s-&gt;storage, s-&gt;quality);
+    return y2_save(p, &quot;settings&quot;, text, (size_t)size) == 0;       /* whole or not at all, also when the battery dies */
+}</code></pre>
+<p>Add a field and old files still work: a missing one reads as <code>&quot;&quot;</code> or <code>0</code>. Don&#x27;t change what an old field means; give the new meaning a new name. Text the owner wrote may hold a <code>&quot;</code>: save it in a file of its own instead of putting it into JSON by hand.</p>
+<h2 id="pages-that-end-when-the-app-has-to">Pages that end when the app has to</h2>
+<p><code>Y2_MUST_END</code> has to reach <code>main</code> from every depth. The simplest way: each page returns <code>false</code> for &quot;the app ends&quot;, and whoever called it does the same.</p>
+<pre><code class="language-c">static bool about_page(y2_program *p) {
+    return y2_message(p, &quot;About&quot;, &quot;Made with the Y2Linux SDK.&quot;) != Y2_MUST_END;
+}
+
+static bool main_page(y2_program *p) {
+    static const y2_item items[] = {{&quot;Start&quot;, NULL}, {&quot;About&quot;, NULL}};
+    for (int at = 0;;) {
+        at = y2_menu(p, &quot;My App&quot;, items, 2, at);                  /* begins where the owner was */
+        if (at == Y2_MUST_END) return false;
+        if (at == Y2_WENT_BACK) return true;
+        if (at == 1 &amp;&amp; !about_page(p)) return false;
+    }
+}</code></pre>
+<h2 id="the-address-of-a-server">The address of a server</h2>
+<p>Take what people write, and find out the rest. <code>tries</code> makes the addresses to try in turn. An address with <code>http://</code> or <code>https://</code> is taken as it is.</p>
+<pre><code class="language-c">/* Address number `turn` for what the owner wrote, such as &quot;192.168.1.20&quot;; false when there are no more. */
+static bool tries(const char *written, int port, int turn, char *address, size_t size) {
+    while (isspace((unsigned char)*written)) written++;
+    size_t length = strlen(written);
+    while (length &amp;&amp; (written[length - 1] == &#x27;/&#x27; || isspace((unsigned char)written[length - 1]))) length--;
+    bool whole = strstr(written, &quot;://&quot;) != NULL, has_port = !whole &amp;&amp; memchr(written, &#x27;:&#x27;, length) != NULL;
+    int count = whole ? 1 : has_port ? 2 : 3, used;
+    if (!length || turn &gt;= count) return false;
+    if (whole) used = snprintf(address, size, &quot;%.*s&quot;, (int)length, written);
+    else if (turn &lt; 2) used = snprintf(address, size, &quot;%s%.*s&quot;, turn ? &quot;http://&quot; : &quot;https://&quot;, (int)length, written);
+    else used = snprintf(address, size, &quot;http://%.*s:%d&quot;, (int)length, written, port);
+    return used &gt;= 0 &amp;&amp; (size_t)used &lt; size;
+}</code></pre>
+<p>Stop at the first address where <strong>your kind of server</strong> answers, also when it says &quot;wrong password&quot;. Ask something harmless first, without the password: many services have a <code>ping</code> or <code>status</code>. Send the login only to the address that answered. When that is <code>http</code> outside the home network, say so before the login.</p>
+<h2 id="what-went-wrong-in-words">What went wrong, in words</h2>
+<p>One function knows what a status means, and every page uses it.</p>
+<pre><code class="language-c">/* NULL when it worked, else what to tell the owner. `status` is what y2_request() returned. */
+static const char *problem_of(int status) {
+    if (status &gt;= 200 &amp;&amp; status &lt; 300) return NULL;
+    if (status == -1 &amp;&amp; errno == EACCES) return &quot;This app may not use the internet.&quot;;     /* no &quot;network&quot; in manifest.json */
+    if (status == -1) return &quot;The server doesn&#x27;t answer. Is Wi-Fi on, and is the address right?&quot;;
+    if (status == 401 || status == 403) return &quot;The server doesn&#x27;t accept this user and password.&quot;;
+    if (status == 404) return &quot;This isn&#x27;t there any more, or the address is not quite right.&quot;;
+    if (status == 429) return &quot;The server asks for a break. Try again in a few minutes.&quot;;
+    if (status &gt;= 300 &amp;&amp; status &lt; 400) return &quot;The server has moved. Enter its new address.&quot;;
+    return &quot;The server has a problem. Try again later.&quot;;
+}</code></pre>
+<p>An app can&#x27;t tell Wi-Fi that is off from a server that is: both are -1, so name both. Read <code>errno</code> right after the call: anything in between may change it. Write the number to <code>stderr</code> for yourself, never the address with a token in it.</p>
+<h2 id="asking-a-server">Asking a server</h2>
+<p><code>y2_request</code> waits until the answer is there and can&#x27;t be stopped by a button: up to 8 seconds to connect, and then until nothing came for 20. So show something first, ask for one page of a list and not for all of it, and check what came.</p>
+<pre><code class="language-c">enum { PAGE = 50 };
+typedef struct { char id[64], title[160]; } entry;
+
+/* Fill `list` with one page; how many, or -1 with `*problem` in words. */
+static int load_page(y2_program *p, const char *url, entry list[PAGE], const char **problem) {
+    char *body = NULL;
+    y2_working(p, &quot;Loading …&quot;, -1);
+    int status = y2_request(p, url, &amp;(y2_ask){0}, &amp;body, NULL), count = 0;
+    *problem = problem_of(status);
+    y2_json *all = *problem ? NULL : y2_json_read(body);
+    free(body);
+    if (!*problem &amp;&amp; !y2_json_at(all, &quot;items&quot;)) *problem = &quot;There is a server, but not the right kind.&quot;;
+    for (const y2_json *one = y2_json_first(y2_json_at(all, &quot;items&quot;)); one &amp;&amp; count &lt; PAGE; one = y2_json_next(one)) {
+        const char *id = y2_json_text(one, &quot;id&quot;), *title = y2_json_text(one, &quot;title&quot;);
+        if (!*id || strlen(id) &gt;= sizeof(list-&gt;id)) continue;     /* a cut id would be another one */
+        snprintf(list[count].id, sizeof(list-&gt;id), &quot;%s&quot;, id);
+        snprintf(list[count++].title, sizeof(list-&gt;title), &quot;%s&quot;, *title ? title : &quot;Untitled&quot;);
+    }
+    y2_json_free(all);
+    return *problem ? -1 : count;
+}</code></pre>
+<p>An error is not an empty list. An app that deletes what &quot;isn&#x27;t on the server any more&quot; would delete everything.</p>
+<p>An id goes into an address only through <code>y2_url_text</code>, and into a file&#x27;s name only through <code>y2_music_name</code>.</p>
+<h2 id="something-long-that-back-can-stop">Something long that Back can stop</h2>
+<p><code>y2_music_load</code> calls you several times a second. Draw there, look at the buttons, and return <code>false</code> to stop.</p>
+<pre><code class="language-c">typedef struct { y2_program *p; const char *title; int64_t drawn; bool stop, end; } progress;
+
+static bool go_on(void *with, int64_t have, int64_t all) {
+    progress *g = with;
+    for (y2_event e; (e = y2_wait(g-&gt;p, 0)).kind != Y2_NOTHING;) {
+        if (e.kind == Y2_END) g-&gt;end = true;
+        if (e.kind == Y2_RELEASED &amp;&amp; e.button == Y2_BACK) g-&gt;stop = true;
+        if (e.kind == Y2_REDRAW) g-&gt;drawn = 0;
+    }
+    if (y2_lit(g-&gt;p) &amp;&amp; (!g-&gt;drawn || y2_ms() - g-&gt;drawn &gt; 250)) {      /* four times a second is enough */
+        y2_working(g-&gt;p, g-&gt;title, all &gt; 0 ? (int)(have * 100 / all) : -1);
+        g-&gt;drawn = y2_ms();
+    }
+    return !g-&gt;stop &amp;&amp; !g-&gt;end;
+}</code></pre>
+<p>Around it: <code>y2_keep_awake(p, true)</code> before the first file and <code>false</code> after the last, on every way out. Otherwise the player sleeps in the middle, or never again while the app is open.</p>
+<h2 id="logic-you-can-test-without-a-player">Logic you can test without a player</h2>
+<p>Put what thinks (rules of a game, comparing two lists, reading an answer) into files that don&#x27;t call the SDK. A plain C program can then check them in a second:</p>
+<pre><code>my-app/              the repository
+├── app/             the folder you name in the store&#x27;s form
+│   ├── manifest.json, icon.png, screenshots.txt, LICENSE
+│   ├── main.c       the pages
+│   └── rules.c      no call to the SDK
+└── tests/
+    └── test_rules.c gcc -Iapp tests/test_rules.c app/rules.c -o /tmp/t &amp;&amp; /tmp/t</code></pre>
+<p><strong>Keep tests outside the app&#x27;s folder.</strong> <code>y2app</code> compiles every <code>.c</code> file in it, also in a folder <code>tests</code>, and a second <code>main</code> stops the build.</p></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

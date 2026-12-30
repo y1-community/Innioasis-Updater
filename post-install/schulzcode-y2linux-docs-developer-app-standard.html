@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What makes a good app - Innioasis Updater</title>
+  <meta name="description" content="What makes a good app Status: since 2026-12-30. The standard for apps in the store, and good advice for any other. Make an app APP-GUIDE.md explains the SDK; this page sa">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-developer-app-standard.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="What makes a good app - Innioasis Updater">
+  <meta property="og:description" content="What makes a good app Status: since 2026-12-30. The standard for apps in the store, and good advice for any other. Make an app APP-GUIDE.md explains the SDK; this page sa">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-developer-app-standard.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="What makes a good app - Innioasis Updater">
+  <meta name="twitter:description" content="What makes a good app Status: since 2026-12-30. The standard for apps in the store, and good advice for any other. Make an app APP-GUIDE.md explains the SDK; this page sa">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-developer-app-standard.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-developer-app-standard.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>What makes a good app</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="what-makes-a-good-app">What makes a good app</h1>
+<p>Status: since 2026-12-30. The standard for apps in the store, and good advice for any other. <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fdeveloper%2FAPP-GUIDE.md">Make an app</a> explains the SDK; this page says what we look for when we read your code.</p>
+<p>**The goal: somebody who has never met you installs the app and uses it within two minutes, without a computer and without reading instructions.** An app that only works with your server, your account or your files is a fine project, but not one for the store.</p>
+<h2 id="before-the-first-line-of-code">Before the first line of code</h2>
+<p>Apps are rarely sent back for bad code. More often a well made app does something the store can&#x27;t take, or works only with the maker&#x27;s own server. Ten minutes here can save you weeks:</p>
+<ol><li><strong>Write one sentence:</strong> who uses it, for what, with what they already have. &quot;People with a Jellyfin server take films along&quot; is an app.<p>&quot;A client for my server&quot; isn&#x27;t one for the store.</p></li><li><strong>Look whether it&#x27;s there already:</strong> in Reborn, in the <a href="https://schulzcode.github.io/Y2Reborn/apps/" target="_blank" rel="noopener noreferrer">store</a>, in the<p><a href="https://github.com/SchulzCode/Y2Reborn/issues?q=is%3Aissue" target="_blank" rel="noopener noreferrer">issues</a>, and in <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2FNOT-PLANNED.md">what won&#x27;t be built</a>.</p></li><li><strong>Look whether an app can do it:</strong> the <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fdeveloper%2FAPP-GUIDE.md%23limits&amp;anchor=limits">limits</a> and <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fdeveloper%2FAPP-GUIDE.md%23what-doesnt-work&amp;anchor=what-doesnt-work">what doesn&#x27;t work</a>.</li><li><strong>Unsure, or more than a weekend of work? <a href="https://github.com/SchulzCode/Y2Linux/issues/new/choose" target="_blank" rel="noopener noreferrer">Ask first</a>,</strong> with that sentence,<p>the services it talks to and the permissions it needs. If the SDK lacks something, say what the app can&#x27;t do today.</p></li><li><strong>Make the smallest version that is useful</strong> and submit that. It is read sooner, and the next version is easy.</li></ol>
+<table><thead><tr><th>Often sent back</th><th>Instead</th></tr></thead><tbody><tr><td>A music or video player</td><td>Something Reborn doesn&#x27;t do; put files into the library and let Reborn play them</td></tr><tr><td>Works only with the maker&#x27;s server</td><td>A standard or a server many people run; the address starts empty</td></tr><tr><td>Named after one service, with its fields all over the code</td><td>A general id, and <a href="#one-file-for-each-service">one file for each service</a></td></tr><tr><td>Loads FFmpeg, libcurl or another library of the player</td><td>The SDK&#x27;s functions, or the library&#x27;s source in the app</td></tr><tr><td>Needs a file from a computer or a developer key</td><td>Everything on the player</td></tr><tr><td>Takes music or videos from a streaming service</td><td>What the owner has, from a service that allows it</td></tr></tbody></table>
+<h2 id="1-made-for-everybody">1. Made for everybody</h2>
+<ul><li><strong>Nothing of yours in it.</strong> No address, account, key or list of yours, also not as a default. A field for a server starts<p>empty.</p></li><li><strong>Build for the kind of service, not for one.</strong> If your app loads audiobooks from server A, somebody will ask for server B<p>next week. You don&#x27;t have to support B now, but adding it should mean one new file (see <a href="#one-file-for-each-service">below</a>).</p></li><li><strong>Give it a general id and name before the first release:</strong> <code>audiobook-sync</code>, not the name of one server. The id is the<p>app&#x27;s folder and its saved files for good, so changing it later separates people from their downloads and logins.</p></li><li><strong>Use what people already run.</strong> A standard that many servers speak (OpenSubsonic, WebDAV, RSS, OPDS) reaches more people<p>than an API of your own. An app that needs a server only you wrote reaches almost nobody.</p></li><li><strong>Only services whose terms allow what the app does.</strong> A box to tick &quot;I have permission&quot; doesn&#x27;t change the terms. Apps that<p>take music or videos from streaming services are not accepted.</p></li></ul>
+<h2 id="2-easy-to-set-up">2. Easy to set up</h2>
+<ul><li><strong>Everything on the player.</strong> No file to write on a computer first, no developer account to open, no key to create.</li><li><strong>Ask for as little as possible.</strong> Writing with the wheel is slow. Accept <code>192.168.1.20</code> and find out the rest: <code>https</code>,<p>then <code>http</code>, then the usual port. Require no special path.</p></li><li><strong>Servers at home often have no <code>https</code>.</strong> Allow <code>http</code> for private addresses, and say that the login is then sent<p>unencrypted. Never switch off the check of a certificate.</p></li><li><strong>Try the login at once,</strong> and say what is wrong in words people can act on: &quot;Wrong password&quot;, not &quot;Error 401&quot;.</li><li><strong>Keep a token, not the password.</strong> Send a login only to the server it was entered for.</li><li><strong>Good defaults.</strong> The app is useful before anybody opens its settings, and has few of them.</li></ul>
+<h2 id="3-at-home-on-the-player">3. At home on the player</h2>
+<ul><li><strong>Use the SDK&#x27;s pages</strong> (<code>y2_menu</code>, <code>y2_message</code>, <code>y2_confirm</code>, <code>y2_enter_text</code>, <code>y2_choose_storage</code>, <code>y2_working</code>). People know<p>them, and they get better with the SDK. Draw your own only for what they can&#x27;t show. If one lacks something, <a href="https://github.com/SchulzCode/Y2Linux/issues/new/choose" target="_blank" rel="noopener noreferrer">tell us</a> instead of copying it.</p></li><li><strong>Buttons mean what they mean everywhere:</strong> the wheel moves, Select opens, Back goes one page back.</li><li><strong>Leave playing to Reborn.</strong> An app that brings music puts it into the library with the <code>music</code> permission. A second player<p>is a lot of code, uses more battery and can&#x27;t use Bluetooth headphones.</p></li><li><strong>Only the permissions you use.</strong> <code>files</code> to read one setup file is too much: ask on the player instead.</li><li><strong>Ask before deleting,</strong> and let Back stop anything that takes longer than a second.</li><li><strong>Readable at arm&#x27;s length.</strong> The screen is small: <code>Y2_NORMAL</code> for what matters, <code>Y2_SMALL</code> for notes, strong contrast, and nothing said by<p>colour alone. Long titles are cut with <code>y2_text_fit</code>, not drawn over the edge.</p></li><li><strong>Easy on the battery.</strong> Nothing moves while nothing happens, and <code>y2_keep_awake</code> is on only while something is copied or played.</li></ul>
+<h2 id="4-honest-with-the-owner">4. Honest with the owner</h2>
+<ul><li><strong>Collect nothing.</strong> No statistics, no tracking, no &quot;calling home&quot;, no advertising. The app contacts the servers its description names, and<p>only for what the owner asked.</p></li><li><strong>Say what is sent where,</strong> in the description or on a page of the app, and in the form.</li><li><strong>Keep what is private in the app&#x27;s own files</strong> (<code>y2_save</code>), and offer <strong>Log Out</strong>, which deletes the login.</li><li><strong>Others&#x27; work with its licence.</strong> Pictures, fonts, sounds and libraries need one that lets you pass them on. Put its text beside <code>manifest.json</code> as<p><code>LICENSE-&lt;name&gt;</code>: the store takes these along, but not licence files in deeper folders.</p></li></ul>
+<h2 id="5-clean-code">5. Clean code</h2>
+<p>A person reads every line before an app is accepted. Code that is easy to read gets in sooner.</p>
+<ul><li><strong>Short.</strong> The best line is the one the SDK already has. Use <code>y2_request</code>, <code>y2_music_load</code>, <code>y2json.h</code> and <code>y2_picture</code>; don&#x27;t load<p>libcurl or other libraries of the player yourself, because they can change with any update.</p></li><li><strong>It builds with <code>y2app build</code> alone:</strong> no script that downloads or patches something first. Think twice before adding a large<p>library for a small feature. If you need one, put its unchanged source into a folder <code>vendor</code>, and write down its version, where it is from and what you changed.</p></li><li><strong>One file, one job:</strong> pages, service, download. A function does one thing and is named for it; when it no longer fits on a<p>screen, split it.</p></li><li><strong>Names in plain English,</strong> no abbreviations, no code left over from trying things out.</li><li><strong>Comments say why,</strong> not what the next line does.</li><li><strong>Don&#x27;t trust what comes from outside.</strong> A server&#x27;s answer can be too long, empty or wrong. Check sizes and ids before they<p>become part of a path or an address, use <code>snprintf</code>, and look at what every call returns.</p></li><li><strong>No secrets in logs,</strong> and none in the source.</li><li><strong>Every way out cleans up:</strong> <code>free</code> what you got, end <code>y2_keep_awake</code>, close the sound, and go home on <code>Y2_MUST_END</code> from every page.</li><li><strong>Copy from the <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fdeveloper%2FAPP-RECIPES.md">recipes</a>:</strong> settings, addresses, error words, long lists and downloads, tried already.</li><li><strong>Wait with <code>y2_wait</code>,</strong> and draw only when something changed and <code>y2_lit</code> is true.</li></ul>
+<h3 id="one-file-for-each-service">One file for each service</h3>
+<p>The pages, the queue and the download never see an address or a JSON field of the service. They work with plain structs, and each service fills them in:</p>
+<pre><code class="language-c">typedef struct { char id[101], title[192], author[192]; } book;
+
+typedef struct {
+    const char *id, *name;                                    /* &quot;audiobookshelf&quot;, &quot;Audiobookshelf&quot; */
+    const char *(*login)(y2_program *, account *, const char *user, const char *secret);   /* NULL, or what is wrong */
+    int (*books)(y2_program *, const account *, const char *search, int page, book **);
+    int (*parts)(y2_program *, const account *, const book *, part **);
+} service;
+
+static const service *const services[] = {&amp;audiobookshelf};   /* the next one: one file and one name here */</code></pre>
+<p>A quick test: search your code for the service&#x27;s name and its JSON fields. They should be in its own file and nowhere else. <a href="https://github.com/schulzcode/y2linux/blob/HEAD/sdk/music-sync" target="_blank" rel="noopener noreferrer"><code>sdk/music-sync</code></a> is built like this: <a href="https://github.com/schulzcode/y2linux/blob/HEAD/sdk/music-sync/service.h" target="_blank" rel="noopener noreferrer"><code>service.h</code></a> is the interface, and <code>subsonic.c</code> the only file that knows Subsonic.</p>
+<h2 id="6-tried-when-things-go-wrong">6. Tried when things go wrong</h2>
+<p><code>y2app sim</code> is enough for most of it:</p>
+<ul><li>Wi-Fi off, a wrong address, a wrong password, a server that stops in the middle.</li><li>An empty list, a list with thousands of entries, very long titles, titles in Greek or Japanese.</li><li>No SD card, and a full one (<code>--card missing</code>, <code>--card full</code>).</li><li>Holding Back in the middle of everything, then opening the app again.</li><li>The screen off while it works.</li></ul>
+<p>Then once on a real player. Say in the form what you tried there.</p>
+<h2 id="if-you-use-an-ai-tool">If you use an AI tool</h2>
+<p>That&#x27;s fine, and many apps begin that way. <strong>You are the author:</strong> you have read every line, can say why it is there, and answer questions about it yourself. Say in the form that you used one. AI tools often invent functions the SDK doesn&#x27;t have, write far more than is needed, and claim tests they didn&#x27;t run.</p>
+<p><code>y2app new</code> puts instructions against that into your app as <code>AGENTS.md</code>, which most AI tools read by themselves (<code>CLAUDE.md</code> points Claude Code to it). Your app is older? Copy <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fsdk%2Fapp-agents.md"><code>sdk/app-agents.md</code></a> into its folder as <code>AGENTS.md</code>. Add what is special about your app; the store leaves both files out.</p>
+<h2 id="after-it-is-in-the-store">After it is in the store</h2>
+<ul><li><strong>You look after it.</strong> Watch the issues of your repository. If you stop, write it in the readme, so somebody else can go on.</li><li><strong>A new version is the <a href="https://github.com/SchulzCode/Y2Reborn/issues/new?template=11-app.yml" target="_blank" rel="noopener noreferrer">form</a> again,</strong> from the same GitHub account, with the same <code>id</code><p>and a new <code>version</code>. Say what changed.</p></li><li><strong>Old saved files must still work.</strong> Install the old version, use it, then install the new one over it.</li><li><strong>A new permission is a big step</strong> for the owner, who is asked again. Add one only for something they would miss.</li><li><strong>Something is unsafe?</strong> Write at once in your app&#x27;s issue. The store can take an app back until it is fixed.</li></ul>
+<h2 id="what-is-checked-by-itself">What is checked by itself</h2>
+<p><code>y2app check</code> looks through your source for the points above that a program can see: addresses in the code, an id that names one service, permissions nobody uses, a service&#x27;s fields in several files, libraries loaded past the SDK, sound that may stutter, very long functions. The store runs the same check and writes the hints into your issue and for the person who reads your code. They are hints: a search can be wrong, and none of them refuses an app. The rules are in <a href="https://github.com/schulzcode/y2linux/blob/HEAD/sdk/app_standard.py" target="_blank" rel="noopener noreferrer"><code>sdk/app_standard.py</code></a>.</p>
+<h2 id="before-you-submit">Before you submit</h2>
+<ul><li><input type="checkbox" disabled> A stranger can set it up on the player alone, with their own server or account.</li><li><input type="checkbox" disabled> No address, account or key of mine is in it.</li><li><input type="checkbox" disabled> The id and the name are general enough to keep for good.</li><li><input type="checkbox" disabled> What belongs to one service is in one file.</li><li><input type="checkbox" disabled> It uses the SDK&#x27;s pages and functions where they exist, and builds with <code>y2app build</code> alone.</li><li><input type="checkbox" disabled> Every permission is used, and I can say for what.</li><li><input type="checkbox" disabled> It collects nothing, and I named every server it talks to.</li><li><input type="checkbox" disabled> Everything by others is listed with its licence.</li><li><input type="checkbox" disabled> I have read every line myself, also what an AI tool wrote.</li><li><input type="checkbox" disabled> I tried it without Wi-Fi, with a wrong login and with a full card.</li><li><input type="checkbox" disabled> <code>y2app check</code> finds nothing, or I can say why its hints don&#x27;t fit.</li></ul></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

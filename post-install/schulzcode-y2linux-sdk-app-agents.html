@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Instructions for AI tools working on this app - Innioasis Updater</title>
+  <meta name="description" content="Instructions for AI tools working on this app This is an app for Y2Linux, a music player with a 480 x 360 screen, a wheel and a few buttons. It is written in C or C++ wit">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-sdk-app-agents.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Instructions for AI tools working on this app - Innioasis Updater">
+  <meta property="og:description" content="Instructions for AI tools working on this app This is an app for Y2Linux, a music player with a 480 x 360 screen, a wheel and a few buttons. It is written in C or C++ wit">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-sdk-app-agents.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Instructions for AI tools working on this app - Innioasis Updater">
+  <meta name="twitter:description" content="Instructions for AI tools working on this app This is an app for Y2Linux, a music player with a 480 x 360 screen, a wheel and a few buttons. It is written in C or C++ wit">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-sdk-app-agents.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-sdk-app-agents.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Instructions for AI tools working on this app</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="instructions-for-ai-tools-working-on-this-app">Instructions for AI tools working on this app</h1>
+<p>This is an app for Y2Linux, a music player with a 480 x 360 screen, a wheel and a few buttons. It is written in C or C++ with the Y2Linux SDK. A person reads every line before the app gets into the store, so short and clear code wins.</p>
+<h2 id="read-first">Read first</h2>
+<p>In a copy of <a href="https://github.com/SchulzCode/Y2Linux:" target="_blank" rel="noopener noreferrer">https://github.com/SchulzCode/Y2Linux:</a></p>
+<ul><li><code>docs/developer/APP-STANDARD.md</code>: what makes a good app, and what is sent back</li><li><code>docs/developer/APP-RECIPES.md</code>: tried code for settings, servers, errors, lists and downloads</li><li><code>docs/developer/APP-GUIDE.md</code>: the SDK, its limits, and what doesn&#x27;t work</li><li><code>docs/developer/SYNC-APPS.md</code> and <code>sdk/music-sync</code>: only for an app that brings files from a server</li></ul>
+<h2 id="rules">Rules</h2>
+<ul><li>Use only functions that are in <code>sdk/c/y2program.h</code>, <code>y2ui.h</code> and <code>y2json.h</code>. Look them up there. If one is missing, say so: never invent one,<p>and don&#x27;t load libraries of the player.</p></li><li>Use the SDK&#x27;s pages and the recipes before you write your own.</li><li>The app is for everybody: no address, account or key in the code, and everything is set up on the player.</li><li>What belongs to one service is in one file, behind a small interface of plain structs.</li><li>One file, one job. A function fits on a screen. Comments say why, not what.</li><li>Handle every error, in words the owner can act on. <code>Y2_MUST_END</code> goes back to <code>main</code> from every page.</li><li>Ask only for permissions in <code>manifest.json</code> that the app uses.</li><li>Wait with <code>y2_wait</code>, never with <code>sleep</code> or an empty loop.</li><li>Change only what was asked for. No code for later, and nothing left over from trying things out.</li></ul>
+<h2 id="after-each-change">After each change</h2>
+<pre><code class="language-sh">y2app check .
+y2app sim . --shots build/pictures</code></pre>
+<p>Read the hints, look at the pictures, and say honestly what you did not try. Only a person can try the app on a real player.</p></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

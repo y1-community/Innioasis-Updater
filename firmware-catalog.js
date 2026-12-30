@@ -312,8 +312,8 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg",
       "icon_dark_url": "",
       "body": "## What's in this update?\n\nThe current Y2 firmware, and the one to install. It fixes the two cosmetic bugs reported most often since launch, and keeps every feature from 3.2.0 onward.\n\n- **The player is called Y2 again.** The launcher name had accidentally been left as `\u6536\u97f3\u673a` \u2014 Chinese for \"radio\" \u2014 since the first Y2 build. It now reports **Y2** wherever the system asks for the app name, so launchers, settings screens and connected tools show the right thing.\n- **The Unseen theme no longer draws a stray File Manager icon.** With native icon fallback enabled, Unseen was silently pulling the system File Manager icon into the home screen. The theme now explicitly blanks that slot, so its hidden layout stays hidden.\n- **General performance, bug and stability fixes** across the player.\n- **All five bundled themes are consistent.** HoloBubble, Unseen, Melody Munchkin, HoloFacet and Classic each ship a complete settings set and are identical whether loaded from the firmware or copied out to `/Themes/` on USB storage.\n\n## For theme creators\n\n- The theme format is the same as 3.2.0, so no theme needs rewriting.\n- If a theme relies on native icon fallback for the File Manager slot but wants it empty, declare the slot explicitly as transparent. That is exactly the fix Unseen received in this release, and the pattern to copy.\n- Themes from 3.1.7 and later load unchanged; Y1 themes still will not install, because the two formats differ.\n\n## Good to know\n\n- The **ROM version is 3.2.8** while the launcher reports **3.2.9**; both are correct for this release.\n- This is the newest Y2 stock firmware. Y1 owners should look at Y1 3.1.2 instead \u2014 the two firmwares are not interchangeable.\n\n## Details\n\n| | |\n| --- | --- |\n| Platform | Innioasis Y2 |\n| ROM version | 3.2.8 |\n| Launcher version | 3.2.9 |\n| Published | 27 November 2026 |\n| Android base | 4.4.4 |\n\n## Install\n\nInstall it with Updater CE (https://innioasis.app/guide.html), or flash the release ZIP with SP Flash Tool or MTK Client using the drivers for your system. Downloads, notes and guides: https://innioasis.app/firmware.html?model=Y2&software=original-y1\n",
-      "downloads": 5761,
-      "mirror_downloads": 438,
+      "downloads": 5837,
+      "mirror_downloads": 445,
       "download_breakdown": {
         "tag": "3.2.8-fm",
         "mirrors": "y1-community/y1-stock-rom-mirror",
@@ -321,7 +321,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_y2.zip",
             "url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.8-fm/rom_y2.zip",
-            "downloads": 5334,
+            "downloads": 5403,
             "mirror_downloads": 11
           }
         ],
@@ -331,7 +331,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
             "name": "rom_y2-windows.zip",
             "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-windows.zip",
             "size": 533097158,
-            "downloads": 248
+            "downloads": 253
           },
           {
             "platform": "windows-legacy",
@@ -345,7 +345,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
             "name": "rom_y2-linux.zip",
             "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-linux.zip",
             "size": 645034396,
-            "downloads": 87
+            "downloads": 88
           },
           {
             "platform": "linux-arm64",
@@ -366,7 +366,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
             "name": "rom_y2-macos.zip",
             "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.2.8-fm/rom_y2-macos.zip",
             "size": 452606972,
-            "downloads": 71
+            "downloads": 72
           }
         ]
       },
@@ -376,7 +376,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_y2.zip",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.8-fm/rom_y2.zip",
           "size": 343937239,
-          "download_count": 5323,
+          "download_count": 5392,
           "content_type": "application/zip"
         }
       ]
@@ -391,7 +391,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg",
       "icon_dark_url": "",
       "body": "## What's in this update?\n\nThis is the software currently being shipped on Y2 retail units, and the build most people will be upgrading from. It is 3.2.0 with retail polish rather than a new feature release.\n\n- **General performance and stability improvements.**\n- **About screen tidied.** The version line is shortened from `System Version:` to simply `Version:`, which is easier to read and easier to quote when asking for support.\n- **Everything from 3.2.0 remains:** FM radio, categorized Settings, speaker toggle, headphone gain, click wheel sensitivity and volume, album art style, video scan modes, continue-playing prompts, and the full 3.1.7 music, video and file manager features.\n\n## Where this image comes from\n\nInnioasis have once again failed to release this as an update to existing users, nor do they actually post what changes their firmwares include. This firmware release was imaged from a retail Y2 unit purchased on November 12 by the **Community Firmware Archive and Updater CE maintainer**, and tested against both of Updater's installation methods \u2014 SP Flash Tool and MTKclient \u2014 and the underlying tools themselves, on a pre-3.2.4 unit and a 3.2.4 unit, with success. The image was taken before any use of the player.\n\n## For theme creators\n\nThe theme format is unchanged from 3.2.0. Themes built for 3.2.0 work exactly the same here, and the bundled themes are identical.\n\n## Good to know\n\n- The **ROM version is 3.2.4** while the launcher inside it reports **3.2.3**, so both numbers are correct \u2014 check About to see which you have.\n- Devices on this build show `\u6536\u97f3\u673a` as the launcher name in some places; that is fixed in 3.2.8.\n- Upgrading to 3.2.8 is safe and keeps your themes and settings.\n\n## Details\n\n| | |\n| --- | --- |\n| Platform | Innioasis Y2 |\n| ROM version | 3.2.4 |\n| Launcher version | 3.2.3 |\n| Build date | 19 August 2026 |\n| Published | 13 November 2026 |\n| Android base | 4.4.4 |\n\n## Install\n\nInstall it with Updater CE (https://innioasis.app/guide.html), or flash the release ZIP with SP Flash Tool or MTK Client using the drivers for your system. Downloads, notes and guides: https://innioasis.app/firmware.html?model=Y2&software=original-y1\n",
-      "downloads": 1297,
+      "downloads": 1298,
       "mirror_downloads": 108,
       "download_breakdown": {
         "tag": "3.2.4-fm",
@@ -400,7 +400,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_y2.zip",
             "url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/rom_y2.zip",
-            "downloads": 1196,
+            "downloads": 1197,
             "mirror_downloads": 7
           }
         ],
@@ -455,7 +455,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_y2.zip",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/rom_y2.zip",
           "size": 343742697,
-          "download_count": 1189,
+          "download_count": 1190,
           "content_type": "application/zip"
         },
         {
@@ -463,7 +463,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.jpg",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg",
           "size": 30612,
-          "download_count": 18699,
+          "download_count": 18866,
           "content_type": "image/jpeg"
         }
       ]
@@ -550,7 +550,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.jpg",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.1/updater.jpg",
           "size": 30612,
-          "download_count": 7435,
+          "download_count": 7481,
           "content_type": "image/jpeg"
         }
       ]
@@ -565,7 +565,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/updater.jpg",
       "icon_dark_url": "",
       "body": "## What's in this update?\n\nThe biggest Y2 update yet. FM radio comes to the Y2, Settings is rebuilt into clear categories, and the sound and click wheel finally become adjustable.\n\n- **FM Radio on the Y2.** This release adds FM Radio functionality to supported Y2 players, with the channel list and favourites familiar from the Y1.\n- **Settings, organised.** The long flat list is replaced by six categories \u2014 **Keys & Wheel**, **Audio**, **Display**, **Personalization**, **Files & Storage** and **System** \u2014 with Bluetooth, About and Factory reset kept at the top level. Bluetooth also moves from the home screen into Settings.\n- **Speaker on/off.** Audio \u2192 Speaker enables or disables the built-in speaker, handy when you only listen on headphones.\n- **Headphone gain.** Audio \u2192 Headphone Gain offers four output levels \u2014 Low, Standard, High and Maximum \u2014 so quiet IEMs and harder-to-drive headphones can both be matched.\n- **Click wheel control.** Keys & Wheel adds Click Wheel Sensitivity (Low, Standard, High) and Adjust Volume with Click Wheel (on or off). Screen-off Media Mode now also accepts the centre button.\n- **Album art style.** Music \u2192 Settings \u2192 Album Art Style switches the now-playing cover between **Perspective** (tilted with a glossy reflection) and **Flat** (square with a reflection).\n- **Video scanning you control.** Auto Scan Common Folders, Scan Specified Folders Only, or Scan Entire TF Card, instead of deleting scan paths by hand.\n- **Pick up where you left off.** Music and video both ask whether to continue from where you stopped.\n\n## Which Y2 build do I need?\n\n**Some earlier Y2 revisions may not have the underlying hardware needed for FM Radio.** If yours does not, use the alternative 3.2.0 release published without FM instead of this one.\n\n## For theme creators\n\n- Themes can set `showNativeIcon`, which decides whether the system icon is drawn when a theme does not supply one. All five bundled themes enable it; omit the key and it stays off.\n- Settings theming grows from 50 to 67 slots: six category icons, four headphone gain icons, two speaker icons, three wheel sensitivity icons and two wheel volume icons.\n- **Bluetooth has no separate Settings slot.** The Settings \u2192 Bluetooth icon is drawn from the home screen Bluetooth entry, so a theme that blanks the home icon blanks the settings icon too.\n\n## Details\n\n| | |\n| --- | --- |\n| Platform | Innioasis Y2 (FM-equipped units) |\n| Version | 3.2.0 |\n| Build date | 13 August 2026 |\n| Published | 13 September 2026 |\n| Android base | 4.4.4 |\n\n## Install\n\nInstall it with Updater CE (https://innioasis.app/guide.html), or flash the release ZIP with SP Flash Tool or MTK Client using the drivers for your system. Downloads, notes and guides: https://innioasis.app/firmware.html?model=Y2&software=original-y1\n",
-      "downloads": 1645,
+      "downloads": 1646,
       "mirror_downloads": 327,
       "download_breakdown": {
         "tag": "3.2.0-fm",
@@ -574,7 +574,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_y2.zip",
             "url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/rom_y2.zip",
-            "downloads": 1338,
+            "downloads": 1339,
             "mirror_downloads": 20
           }
         ],
@@ -629,7 +629,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_y2.zip",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/rom_y2.zip",
           "size": 355558382,
-          "download_count": 1318,
+          "download_count": 1319,
           "content_type": "application/zip"
         },
         {
@@ -637,7 +637,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "system.img",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/system.img",
           "size": 859826928,
-          "download_count": 3202,
+          "download_count": 3240,
           "content_type": "application/x-apple-diskimage"
         },
         {
@@ -645,7 +645,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.jpg",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.0-fm/updater.jpg",
           "size": 30612,
-          "download_count": 7043,
+          "download_count": 7090,
           "content_type": "image/jpeg"
         }
       ]
@@ -660,7 +660,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.1.7/updater.jpg",
       "icon_dark_url": "",
       "body": "## What's in this update?\n\n**This is the original launch-day 3.1.7 firmware for Innioasis Y2.**\n\nThis can be used to restore your Y2 back to its factory conditions and get things back up and running if something has gone wrong. It is also the biggest single jump over the Y1: a lighter default look, a real file manager, deeper theme support, and proper music and video settings.\n\n- **A lighter default theme.** HoloPebble now uses a pastel light appearance with dark status bar text, so the home screen is readable in daylight. The original dark Y1 look ships as a fifth bundled theme, **Classic**.\n- **A file manager on the device.** Browse internal storage and the TF card, copy, cut, delete, rename and inspect properties, sort the list, show hidden files and extensions, and format internal storage or the TF card without a computer.\n- **Music improvements.** A dedicated music settings screen controls song name display and library sorting, with separate artist and album views. Playlists can be imported from M3U files, matched against the music on the card, and exported back out.\n- **Video improvements.** Speed playback from 0.5x to 2.0x, hardware or software decoding when a file refuses to play, configurable short and long press actions for previous/next (including seek jumps and continuous seek), loop mode, auto-stop, subtitle loading and custom scan paths.\n- **Screen-off button behaviour.** Full Lock (only power works) or Media Mode (play/pause, previous and next still work).\n- **Fewer storage surprises.** The player offers to rescan after storage changes, warns when a TF card is damaged, and caps bulk selections at 10,000 items so large libraries stay responsive.\n\n## Not in this release\n\n- No FM radio on the home screen, and Settings is a single flat list. Both arrive in 3.2.0.\n- Speaker on/off, headphone gain, wheel sensitivity and album art style are also not in this release.\n\n## For theme creators\n\n- Themes can define a **File Manager** icon, bringing the home screen to 13 slots.\n- Selected states can use true **nine-patch (`.9.png`) images**, which is how Melody Munchkin and Classic draw their selection bars.\n- Themes can set **font scaling** (default 1.1, with Melody Munchkin using 1.0).\n- Theme names are length-checked, and pure black or fully transparent wallpapers are rejected with a clear message instead of producing an unreadable screen.\n\n## Details\n\n| | |\n| --- | --- |\n| Platform | Innioasis Y2 |\n| Version | 3.1.7 |\n| Build date | 1 June 2026 |\n| Published | 22 June 2026 |\n| Android base | 4.4.4 |\n\n## Install\n\nInstall it with Updater CE (https://innioasis.app/guide.html), or flash the release ZIP with SP Flash Tool or MTK Client using the drivers for your system. Downloads, notes and guides: https://innioasis.app/firmware.html?model=Y2&software=original-y1\n",
-      "downloads": 1951,
+      "downloads": 1952,
       "mirror_downloads": 223,
       "download_breakdown": {
         "tag": "3.1.7",
@@ -669,7 +669,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_y2.zip",
             "url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.1.7/rom_y2.zip",
-            "downloads": 1739,
+            "downloads": 1740,
             "mirror_downloads": 11
           }
         ],
@@ -710,7 +710,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_y2.zip",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.1.7/rom_y2.zip",
           "size": 354780496,
-          "download_count": 1728,
+          "download_count": 1729,
           "content_type": "application/zip"
         },
         {
@@ -718,7 +718,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.jpg",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.1.7/updater.jpg",
           "size": 30612,
-          "download_count": 6721,
+          "download_count": 6769,
           "content_type": "image/jpeg"
         }
       ]
@@ -733,8 +733,8 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/updater.jpg",
       "icon_dark_url": "",
       "body": "## What's in this update?\n\nThe final Y1 stock release, and the one to be on. It features improved support for AirPods Pro 2, AirPods 3 and later, and fixes the Bluetooth problems that made modern earbuds unreliable on the Y1.\n\n- **AirPods and modern headsets connect properly.** Pairing and A2DP connection handling has been reworked for AirPods Pro 2, AirPods 3 and other newer headsets, including the case where two devices compete for the connection and the player gives up. Audio is less likely to fall back to the internal speaker mid-track, and reconnecting after leaving range is more reliable.\n- **Everything from earlier Y1 releases is included:** video playback, the e-book reader, the launcher selector, first-boot language setup, and the bundled HoloPebble, HoloBubble, Unseen, Melody Munchkin and HoloFacet themes.\n- **The most stable Y1 build available.** Later builds exist for Y2 only; 3.1.2 is where the Y1 line ends.\n\n## For theme creators\n\n3.1.2 is the last word on the Y1 theme format, and it is deliberately narrower than the Y2 format:\n\n- Themes use a folder in `/Themes/` with a `config.json`, exactly as in 2.1.9 through 3.0.7.\n- Nine-patch (`.9.png`) selection backgrounds are **not** supported; use plain images for selected states.\n- There is no per-theme font scaling, no native-icon fallback toggle and no File Manager slot, because the Y1 has no File Manager.\n- Every Y1 theme in the InnioasisY1Themes gallery targets this format, so a theme that looks right on 3.0.7 looks right here.\n\n## Before you update\n\n- **Type A Y1 hardware only.** Installing this on a Type B scroll-wheel unit disables the wheel.\n- If you are on 2.8.2 or newer, themes carry over with no changes; only the Bluetooth behaviour changes.\n\n## Details\n\n| | |\n| --- | --- |\n| Platform | Innioasis Y1 (Type A) |\n| Version | 3.1.2 |\n| Published | 16 July 2026 |\n| Android base | 4.2.2 |\n\n## Install\n\nInstall it with Updater CE (https://innioasis.app/guide.html), or flash the release ZIP with SP Flash Tool or MTK Client using the drivers for your system. Downloads, notes and guides: https://innioasis.app/firmware.html?model=Y1&software=original-y1\n",
-      "downloads": 14814,
-      "mirror_downloads": 889,
+      "downloads": 14853,
+      "mirror_downloads": 890,
       "download_breakdown": {
         "tag": "3.1.2",
         "mirrors": "y1-community/y1-stock-rom-mirror",
@@ -742,7 +742,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom.zip",
             "url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/rom.zip",
-            "downloads": 13959,
+            "downloads": 13997,
             "mirror_downloads": 34
           }
         ],
@@ -766,7 +766,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
             "name": "rom-linux.zip",
             "url": "https://github.com/y1-community/y1-stock-rom-mirror/releases/download/3.1.2/rom-linux.zip",
             "size": 489675639,
-            "downloads": 103
+            "downloads": 104
           },
           {
             "platform": "linux-arm64",
@@ -797,7 +797,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom.zip",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/rom.zip",
           "size": 250125316,
-          "download_count": 13925,
+          "download_count": 13963,
           "content_type": "application/zip"
         },
         {
@@ -805,7 +805,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.jpg",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.1.2/updater.jpg",
           "size": 30612,
-          "download_count": 27912,
+          "download_count": 28091,
           "content_type": "image/jpeg"
         }
       ]
@@ -892,7 +892,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.jpg",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.0.7/updater.jpg",
           "size": 30612,
-          "download_count": 22666,
+          "download_count": 22810,
           "content_type": "image/jpeg"
         }
       ]
@@ -979,7 +979,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.jpg",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.0.2/updater.jpg",
           "size": 30612,
-          "download_count": 1080,
+          "download_count": 1086,
           "content_type": "image/jpeg"
         }
       ]
@@ -1066,7 +1066,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.jpg",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/2.8.2/updater.jpg",
           "size": 30612,
-          "download_count": 1065,
+          "download_count": 1071,
           "content_type": "image/jpeg"
         }
       ]
@@ -1153,7 +1153,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.jpg",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/type-b-1.7.6/updater.jpg",
           "size": 30612,
-          "download_count": 696,
+          "download_count": 699,
           "content_type": "image/jpeg"
         }
       ]
@@ -1248,7 +1248,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.jpg",
           "browser_download_url": "https://github.com/y1-community/y1-stock-rom/releases/download/ADB-2.1.9/updater.jpg",
           "size": 30612,
-          "download_count": 1035,
+          "download_count": 1042,
           "content_type": "image/jpeg"
         }
       ]
@@ -1265,7 +1265,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg",
       "icon_dark_url": "",
       "body": "Original Innioasis G1 software **MX3-G1-EN-WM-V5.01-20260805**.\n\n- Model: **G1** (Innioasis)\n- Package: `rom_g1.zip`\n- Build tag: `MX3-G1-EN-WM-V5.01-20260805`\n- Build date: 2026-08-05\n\n## Install\n\n1. Download `rom_g1.zip` (every numbered volume if the release has more than one, then `cat rom_g1.zip.* > rom_g1.zip`).\n2. Unzip it. Keep the scatter file next to the images.\n3. Open SP Flash Tool, choose **Download Only**, load the scatter file from the archive and flash.\n4. Or use Innioasis Updater CE: <https://innioasis.app/guide.html>\n\nThis wipes the player. Back up music and recordings first.\n\n## Files\n\n| File | Size |\n| --- | --- |\n| `rom_g1.zip` | 1569.6 MB |\n| `SHA256SUMS` | 0.0 MB |\n\nFull archive: <https://innioasis.app/firmware.html?model=G1>",
-      "downloads": 752,
+      "downloads": 763,
       "mirror_downloads": 152,
       "download_breakdown": {
         "tag": "MX3-G1-EN-WM-V5.01-20260805",
@@ -1274,7 +1274,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_g1.zip",
             "url": "https://github.com/y1-community/g1-stock-rom/releases/download/MX3-G1-EN-WM-V5.01-20260805/rom_g1.zip",
-            "downloads": 624,
+            "downloads": 635,
             "mirror_downloads": 24
           }
         ],
@@ -1329,7 +1329,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_g1.zip",
           "browser_download_url": "https://github.com/y1-community/g1-stock-rom/releases/download/MX3-G1-EN-WM-V5.01-20260805/rom_g1.zip",
           "size": 1645800503,
-          "download_count": 600,
+          "download_count": 611,
           "content_type": "application/octet-stream"
         },
         {
@@ -1439,7 +1439,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg",
       "icon_dark_url": "",
       "body": "Original Innioasis G1 software **MX3-9_G1_MULTI-V3.03-20260826**.\n\n- Model: **G1** (Innioasis)\n- Package: `rom_g1.zip`\n- Build tag: `MX3-9_G1_MULTI-V3.03-20260826`\n- Build date: 2026-08-26\n\n## Install\n\n1. Download `rom_g1.zip` (every numbered volume if the release has more than one, then `cat rom_g1.zip.* > rom_g1.zip`).\n2. Unzip it. Keep the scatter file next to the images.\n3. Open SP Flash Tool, choose **Download Only**, load the scatter file from the archive and flash.\n4. Or use Innioasis Updater CE: <https://innioasis.app/guide.html>\n\nThis wipes the player. Back up music and recordings first.\n\n## Files\n\n| File | Size |\n| --- | --- |\n| `rom_g1.zip` | 1500.3 MB |\n| `SHA256SUMS` | 0.0 MB |\n\nFull archive: <https://innioasis.app/firmware.html?model=G1>",
-      "downloads": 288,
+      "downloads": 289,
       "mirror_downloads": 118,
       "download_breakdown": {
         "tag": "MX3-9_G1_MULTI-V3.03-20260826",
@@ -1448,7 +1448,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_g1.zip",
             "url": "https://github.com/y1-community/g1-stock-rom/releases/download/MX3-9_G1_MULTI-V3.03-20260826/rom_g1.zip",
-            "downloads": 170
+            "downloads": 171
           }
         ],
         "portable": [
@@ -1502,7 +1502,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_g1.zip",
           "browser_download_url": "https://github.com/y1-community/g1-stock-rom/releases/download/MX3-9_G1_MULTI-V3.03-20260826/rom_g1.zip",
           "size": 1573225707,
-          "download_count": 170,
+          "download_count": 171,
           "content_type": "application/octet-stream"
         },
         {
@@ -1510,7 +1510,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "SHA256SUMS.MX3-9_G1_MULTI-V3.03-20260826",
           "browser_download_url": "https://github.com/y1-community/g1-stock-rom/releases/download/MX3-9_G1_MULTI-V3.03-20260826/SHA256SUMS.MX3-9_G1_MULTI-V3.03-20260826",
           "size": 78,
-          "download_count": 21,
+          "download_count": 22,
           "content_type": "application/octet-stream"
         }
       ]
@@ -1612,7 +1612,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg",
       "icon_dark_url": "",
       "body": "Original Innioasis G1 software **MX3-9_EN-V1.04-20260805**.\n\n- Model: **G1** (Innioasis)\n- Package: `rom_g1.zip`\n- Build tag: `MX3-9_EN-V1.04-20260805`\n- Build date: 2026-08-05\n\n## Install\n\n1. Download `rom_g1.zip` (every numbered volume if the release has more than one, then `cat rom_g1.zip.* > rom_g1.zip`).\n2. Unzip it. Keep the scatter file next to the images.\n3. Open SP Flash Tool, choose **Download Only**, load the scatter file from the archive and flash.\n4. Or use Innioasis Updater CE: <https://innioasis.app/guide.html>\n\nThis wipes the player. Back up music and recordings first.\n\n## Files\n\n| File | Size |\n| --- | --- |\n| `rom_g1.zip` | 1569.1 MB |\n| `SHA256SUMS` | 0.0 MB |\n\nFull archive: <https://innioasis.app/firmware.html?model=G1>",
-      "downloads": 244,
+      "downloads": 245,
       "mirror_downloads": 91,
       "download_breakdown": {
         "tag": "MX3-9_EN-V1.04-20260805",
@@ -1621,7 +1621,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_g1.zip",
             "url": "https://github.com/y1-community/g1-stock-rom/releases/download/MX3-9_EN-V1.04-20260805/rom_g1.zip",
-            "downloads": 168,
+            "downloads": 169,
             "mirror_downloads": 15
           }
         ],
@@ -1676,7 +1676,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_g1.zip",
           "browser_download_url": "https://github.com/y1-community/g1-stock-rom/releases/download/MX3-9_EN-V1.04-20260805/rom_g1.zip",
           "size": 1645347061,
-          "download_count": 153,
+          "download_count": 154,
           "content_type": "application/octet-stream"
         },
         {
@@ -1788,7 +1788,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg",
       "icon_dark_url": "",
       "body": "Original Innioasis G3 software **MX3-G3-EN-WM-V6.01-20260805**.\n\n- Model: **G3** (Innioasis)\n- Package: `rom_g3.zip`\n- Build tag: `MX3-G3-EN-WM-V6.01-20260805`\n- Build date: 2026-08-05\n\n## Install\n\n1. Download `rom_g3.zip` (every numbered volume if the release has more than one, then `cat rom_g3.zip.* > rom_g3.zip`).\n2. Unzip it. Keep the scatter file next to the images.\n3. Open SP Flash Tool, choose **Download Only**, load the scatter file from the archive and flash.\n4. Or use Innioasis Updater CE: <https://innioasis.app/guide.html>\n\nThis wipes the player. Back up music and recordings first.\n\n## Files\n\n| File | Size |\n| --- | --- |\n| `rom_g3.zip` | 1569.9 MB |\n| `SHA256SUMS` | 0.0 MB |\n\nFull archive: <https://innioasis.app/firmware.html?model=G3>",
-      "downloads": 410,
+      "downloads": 414,
       "mirror_downloads": 80,
       "download_breakdown": {
         "tag": "MX3-G3-EN-WM-V6.01-20260805",
@@ -1797,7 +1797,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_g3.zip",
             "url": "https://github.com/y1-community/g3-stock-rom/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3.zip",
-            "downloads": 339,
+            "downloads": 343,
             "mirror_downloads": 9
           }
         ],
@@ -1852,7 +1852,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_g3.zip",
           "browser_download_url": "https://github.com/y1-community/g3-stock-rom/releases/download/MX3-G3-EN-WM-V6.01-20260805/rom_g3.zip",
           "size": 1646117102,
-          "download_count": 330,
+          "download_count": 334,
           "content_type": "application/octet-stream"
         },
         {
@@ -1961,7 +1961,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg",
       "icon_dark_url": "",
       "body": "Original Innioasis G3 software **MX3-9_G3_MULTI-V4.03-20260826**.\n\n- Model: **G3** (Innioasis)\n- Package: `rom_g3.zip`\n- Build tag: `MX3-9_G3_MULTI-V4.03-20260826`\n- Build date: 2026-08-26\n\n## Install\n\n1. Download `rom_g3.zip` (every numbered volume if the release has more than one, then `cat rom_g3.zip.* > rom_g3.zip`).\n2. Unzip it. Keep the scatter file next to the images.\n3. Open SP Flash Tool, choose **Download Only**, load the scatter file from the archive and flash.\n4. Or use Innioasis Updater CE: <https://innioasis.app/guide.html>\n\nThis wipes the player. Back up music and recordings first.\n\n## Files\n\n| File | Size |\n| --- | --- |\n| `rom_g3.zip` | 1500.6 MB |\n| `SHA256SUMS` | 0.0 MB |\n\nFull archive: <https://innioasis.app/firmware.html?model=G3>",
-      "downloads": 151,
+      "downloads": 153,
       "mirror_downloads": 83,
       "download_breakdown": {
         "tag": "MX3-9_G3_MULTI-V4.03-20260826",
@@ -1970,7 +1970,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_g3.zip",
             "url": "https://github.com/y1-community/g3-stock-rom/releases/download/MX3-9_G3_MULTI-V4.03-20260826/rom_g3.zip",
-            "downloads": 80,
+            "downloads": 82,
             "mirror_downloads": 12
           }
         ],
@@ -2025,7 +2025,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_g3.zip",
           "browser_download_url": "https://github.com/y1-community/g3-stock-rom/releases/download/MX3-9_G3_MULTI-V4.03-20260826/rom_g3.zip",
           "size": 1573503257,
-          "download_count": 68,
+          "download_count": 70,
           "content_type": "application/octet-stream"
         },
         {
@@ -2134,7 +2134,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg",
       "icon_dark_url": "",
       "body": "Original Innioasis G3 software **MX3-9_EN_G3-V2.04-20260805**.\n\n- Model: **G3** (Innioasis)\n- Package: `rom_g3.zip`\n- Build tag: `MX3-9_EN_G3-V2.04-20260805`\n- Build date: 2026-08-05\n\n## Install\n\n1. Download `rom_g3.zip` (every numbered volume if the release has more than one, then `cat rom_g3.zip.* > rom_g3.zip`).\n2. Unzip it. Keep the scatter file next to the images.\n3. Open SP Flash Tool, choose **Download Only**, load the scatter file from the archive and flash.\n4. Or use Innioasis Updater CE: <https://innioasis.app/guide.html>\n\nThis wipes the player. Back up music and recordings first.\n\n## Files\n\n| File | Size |\n| --- | --- |\n| `rom_g3.zip` | 1569.4 MB |\n| `SHA256SUMS` | 0.0 MB |\n\nFull archive: <https://innioasis.app/firmware.html?model=G3>",
-      "downloads": 130,
+      "downloads": 132,
       "mirror_downloads": 55,
       "download_breakdown": {
         "tag": "MX3-9_EN_G3-V2.04-20260805",
@@ -2143,7 +2143,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_g3.zip",
             "url": "https://github.com/y1-community/g3-stock-rom/releases/download/MX3-9_EN_G3-V2.04-20260805/rom_g3.zip",
-            "downloads": 87,
+            "downloads": 89,
             "mirror_downloads": 12
           }
         ],
@@ -2198,7 +2198,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_g3.zip",
           "browser_download_url": "https://github.com/y1-community/g3-stock-rom/releases/download/MX3-9_EN_G3-V2.04-20260805/rom_g3.zip",
           "size": 1645622491,
-          "download_count": 75,
+          "download_count": 77,
           "content_type": "application/octet-stream"
         },
         {
@@ -2310,7 +2310,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://github.com/y1-community/y1-stock-rom/releases/download/3.2.4-fm/updater.jpg",
       "icon_dark_url": "",
       "body": "Original Innioasis G5 software **MX4_EN-V1.11-20260727**.\n\n- Model: **G5** (Innioasis)\n- Package: `rom_g5.zip`\n- Build tag: `MX4_EN-V1.11-20260727`\n- Build date: 2026-07-27\n\n## Install\n\n1. Download `rom_g5.zip` (every numbered volume if the release has more than one, then `cat rom_g5.zip.* > rom_g5.zip`).\n2. Unzip it. Keep the scatter file next to the images.\n3. Open SP Flash Tool, choose **Download Only**, load the scatter file from the archive and flash.\n4. Or use Innioasis Updater CE: <https://innioasis.app/guide.html>\n\nThis wipes the player. Back up music and recordings first.\n\n## Files\n\n| File | Size |\n| --- | --- |\n| `rom_g5.zip` | 1953.7 MB |\n| `SHA256SUMS` | 0.0 MB |\n\nFull archive: <https://innioasis.app/firmware.html?model=G5>",
-      "downloads": 431,
+      "downloads": 433,
       "mirror_downloads": 45,
       "download_breakdown": {
         "tag": "MX4_EN-V1.11-20260727",
@@ -2319,7 +2319,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_g5.zip",
             "url": "https://github.com/y1-community/g5-stock-rom/releases/download/MX4_EN-V1.11-20260727/rom_g5.zip",
-            "downloads": 422,
+            "downloads": 424,
             "mirror_downloads": 36,
             "mirror_unallocated": 31
           }
@@ -2347,7 +2347,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_g5.zip",
           "browser_download_url": "https://github.com/y1-community/g5-stock-rom/releases/download/MX4_EN-V1.11-20260727/rom_g5.zip",
           "size": 2048654340,
-          "download_count": 386,
+          "download_count": 388,
           "content_type": "application/octet-stream"
         },
         {
@@ -2372,7 +2372,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "",
       "icon_dark_url": "",
       "body": "Original Innioasis R1 software **R1_V1.48.20250425**.\n\n- Model: **R1** (Innioasis)\n- Package: `rom_r1.zip`\n- Build tag: `R1_V1.48.20250425`\n- Build date: 2025-04-25\n\n## Install\n\n1. Download `rom_r1.zip` (every numbered volume if the release has more than one, then `cat rom_r1.zip.* > rom_r1.zip`).\n2. Unzip it. Keep the scatter file next to the images.\n3. Open SP Flash Tool, choose **Download Only**, load the scatter file from the archive and flash.\n4. Or use Innioasis Updater CE: <https://innioasis.app/guide.html>\n\nThis wipes the player. Back up music and recordings first.\n\n## Files\n\n| File | Size |\n| --- | --- |\n| `rom_r1.zip` | 503.5 MB |\n| `SHA256SUMS` | 0.0 MB |\n\nFull archive: <https://innioasis.app/firmware.html?model=R1>",
-      "downloads": 43,
+      "downloads": 44,
       "mirror_downloads": 0,
       "download_breakdown": {
         "tag": "R1_V1.48.20250425",
@@ -2381,7 +2381,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_r1.zip",
             "url": "https://github.com/y1-community/r1-stock-rom/releases/download/R1_V1.48.20250425/rom_r1.zip",
-            "downloads": 43
+            "downloads": 44
           }
         ],
         "portable": []
@@ -2392,7 +2392,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_r1.zip",
           "browser_download_url": "https://github.com/y1-community/r1-stock-rom/releases/download/R1_V1.48.20250425/rom_r1.zip",
           "size": 527923763,
-          "download_count": 43,
+          "download_count": 44,
           "content_type": "application/octet-stream"
         },
         {
@@ -2417,7 +2417,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "",
       "icon_dark_url": "",
       "body": "Original Innioasis PR1 software **R2-V1.34-20260208**.\n\n- Model: **PR1** (Innioasis)\n- Package: `rom_pr1.zip`\n- Build tag: `R2-V1.34-20260208`\n- Build date: 2026-02-08\n\n## Install\n\n1. Download `rom_pr1.zip` (every numbered volume if the release has more than one, then `cat rom_pr1.zip.* > rom_pr1.zip`).\n2. Unzip it. Keep the scatter file next to the images.\n3. Open SP Flash Tool, choose **Download Only**, load the scatter file from the archive and flash.\n4. Or use Innioasis Updater CE: <https://innioasis.app/guide.html>\n\nThis wipes the player. Back up music and recordings first.\n\n## Files\n\n| File | Size |\n| --- | --- |\n| `rom_pr1.zip.001` | 1900.0 MB |\n| `rom_pr1.zip.002` | 1900.0 MB |\n| `rom_pr1.zip.003` | 629.2 MB |\n| `SHA256SUMS` | 0.0 MB |\n\nFull archive: <https://innioasis.app/firmware.html?model=PR1>",
-      "downloads": 145,
+      "downloads": 146,
       "mirror_downloads": 0,
       "download_breakdown": {
         "tag": "R2-V1.34-20260208",
@@ -2426,7 +2426,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_pr1.zip",
             "url": "https://github.com/y1-community/pr1-stock-rom/releases/download/R2-V1.34-20260208/rom_pr1.zip",
-            "downloads": 145
+            "downloads": 146
           }
         ],
         "portable": []
@@ -2437,7 +2437,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_pr1.zip",
           "browser_download_url": "https://github.com/y1-community/pr1-stock-rom/releases/download/R2-V1.34-20260208/rom_pr1.zip",
           "size": 754108851,
-          "download_count": 145,
+          "download_count": 146,
           "content_type": "application/octet-stream"
         },
         {
@@ -2705,8 +2705,8 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://innioasis.app/assets/timmkoo_icon.jpeg",
       "icon_dark_url": "",
       "body": "Original Timmkoo Q3 software **MX2-ES-WV4.01-20250619**.\n\n- Model: **Q3** (Timmkoo)\n- Package: `rom_q3.zip`\n- Build tag: `MX2-ES-WV4.01-20250619`\n- Build date: 2025-06-19\n\n## Install\n\n1. Download `rom_q3.zip` (every numbered volume if the release has more than one, then `cat rom_q3.zip.* > rom_q3.zip`).\n2. Unzip it. Keep the scatter file next to the images.\n3. Open SP Flash Tool, choose **Download Only**, load the scatter file from the archive and flash.\n4. Or use Innioasis Updater CE: <https://innioasis.app/guide.html>\n\nThis wipes the player. Back up music and recordings first.\n\n## Files\n\n| File | Size |\n| --- | --- |\n| `rom_q3.zip` | 269.0 MB |\n| `SHA256SUMS` | 0.0 MB |\n\nFull archive: <https://innioasis.app/firmware.html?model=Q3>",
-      "downloads": 101,
-      "mirror_downloads": 35,
+      "downloads": 102,
+      "mirror_downloads": 36,
       "download_breakdown": {
         "tag": "MX2-ES-WV4.01-20250619",
         "mirrors": "y1-community/q3-stock-rom-mirror",
@@ -2723,7 +2723,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
             "name": "rom_q3-windows.zip",
             "url": "https://github.com/y1-community/q3-stock-rom-mirror/releases/download/MX2-ES-WV4.01-20250619/rom_q3-windows.zip",
             "size": 475511510,
-            "downloads": 13
+            "downloads": 14
           },
           {
             "platform": "windows-legacy",
@@ -2793,7 +2793,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://innioasis.app/assets/timmkoo_icon.jpeg",
       "icon_dark_url": "",
       "body": "Original Timmkoo Q5 software **MX2D_Q5D-WV3.28-20250619**.\n\n- Model: **Q5** (Timmkoo)\n- Package: `rom_q5.zip`\n- Build tag: `MX2D_Q5D-WV3.28-20250619`\n- Build date: 2025-06-19\n\n## Install\n\n1. Download `rom_q5.zip` (every numbered volume if the release has more than one, then `cat rom_q5.zip.* > rom_q5.zip`).\n2. Unzip it. Keep the scatter file next to the images.\n3. Open SP Flash Tool, choose **Download Only**, load the scatter file from the archive and flash.\n4. Or use Innioasis Updater CE: <https://innioasis.app/guide.html>\n\nThis wipes the player. Back up music and recordings first.\n\n## Files\n\n| File | Size |\n| --- | --- |\n| `rom_q5.zip` | 322.1 MB |\n| `SHA256SUMS` | 0.0 MB |\n\nFull archive: <https://innioasis.app/firmware.html?model=Q5>",
-      "downloads": 228,
+      "downloads": 231,
       "mirror_downloads": 60,
       "download_breakdown": {
         "tag": "MX2D_Q5D-WV3.28-20250619",
@@ -2802,7 +2802,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_q5.zip",
             "url": "https://github.com/y1-community/q5-stock-rom/releases/download/MX2D_Q5D-WV3.28-20250619/rom_q5.zip",
-            "downloads": 170,
+            "downloads": 173,
             "mirror_downloads": 2
           }
         ],
@@ -2857,7 +2857,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_q5.zip",
           "browser_download_url": "https://github.com/y1-community/q5-stock-rom/releases/download/MX2D_Q5D-WV3.28-20250619/rom_q5.zip",
           "size": 337730694,
-          "download_count": 168,
+          "download_count": 171,
           "content_type": "application/octet-stream"
         },
         {
@@ -2880,7 +2880,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://innioasis.app/assets/timmkoo_icon.jpeg",
       "icon_dark_url": "",
       "body": "Original Timmkoo Q5 software **MX2-WVGA_TM-WV3.27-20250528**.\n\n- Model: **Q5** (Timmkoo)\n- Package: `rom_q5.zip`\n- Build tag: `MX2-WVGA_TM-WV3.27-20250528`\n- Build date: 2025-05-28\n\n## Install\n\n1. Download `rom_q5.zip` (every numbered volume if the release has more than one, then `cat rom_q5.zip.* > rom_q5.zip`).\n2. Unzip it. Keep the scatter file next to the images.\n3. Open SP Flash Tool, choose **Download Only**, load the scatter file from the archive and flash.\n4. Or use Innioasis Updater CE: <https://innioasis.app/guide.html>\n\nThis wipes the player. Back up music and recordings first.\n\n## Files\n\n| File | Size |\n| --- | --- |\n| `rom_q5.zip` | 328.2 MB |\n| `SHA256SUMS` | 0.0 MB |\n\nFull archive: <https://innioasis.app/firmware.html?model=Q5>",
-      "downloads": 148,
+      "downloads": 149,
       "mirror_downloads": 64,
       "download_breakdown": {
         "tag": "MX2-WVGA_TM-WV3.27-20250528",
@@ -2889,7 +2889,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_q5.zip",
             "url": "https://github.com/y1-community/q5-stock-rom/releases/download/MX2-WVGA_TM-WV3.27-20250528/rom_q5.zip",
-            "downloads": 89,
+            "downloads": 90,
             "mirror_downloads": 5
           }
         ],
@@ -2944,7 +2944,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_q5.zip",
           "browser_download_url": "https://github.com/y1-community/q5-stock-rom/releases/download/MX2-WVGA_TM-WV3.27-20250528/rom_q5.zip",
           "size": 344107791,
-          "download_count": 84,
+          "download_count": 85,
           "content_type": "application/octet-stream"
         },
         {
@@ -2967,7 +2967,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://innioasis.app/assets/timmkoo_icon.jpeg",
       "icon_dark_url": "",
       "body": "Original Timmkoo Q5 software **MX2-ES_Q5-WV5.02-20250619**.\n\n- Model: **Q5** (Timmkoo)\n- Package: `rom_q5.zip`\n- Build tag: `MX2-ES_Q5-WV5.02-20250619`\n- Build date: 2025-06-19\n\n## Install\n\n1. Download `rom_q5.zip` (every numbered volume if the release has more than one, then `cat rom_q5.zip.* > rom_q5.zip`).\n2. Unzip it. Keep the scatter file next to the images.\n3. Open SP Flash Tool, choose **Download Only**, load the scatter file from the archive and flash.\n4. Or use Innioasis Updater CE: <https://innioasis.app/guide.html>\n\nThis wipes the player. Back up music and recordings first.\n\n## Files\n\n| File | Size |\n| --- | --- |\n| `rom_q5.zip` | 328.1 MB |\n| `SHA256SUMS` | 0.0 MB |\n\nFull archive: <https://innioasis.app/firmware.html?model=Q5>",
-      "downloads": 179,
+      "downloads": 182,
       "mirror_downloads": 57,
       "download_breakdown": {
         "tag": "MX2-ES_Q5-WV5.02-20250619",
@@ -2976,7 +2976,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_q5.zip",
             "url": "https://github.com/y1-community/q5-stock-rom/releases/download/MX2-ES_Q5-WV5.02-20250619/rom_q5.zip",
-            "downloads": 130,
+            "downloads": 133,
             "mirror_downloads": 8
           }
         ],
@@ -3031,7 +3031,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_q5.zip",
           "browser_download_url": "https://github.com/y1-community/q5-stock-rom/releases/download/MX2-ES_Q5-WV5.02-20250619/rom_q5.zip",
           "size": 344010052,
-          "download_count": 122,
+          "download_count": 125,
           "content_type": "application/octet-stream"
         },
         {
@@ -3047,6 +3047,833 @@ window.INNIOASIS_HARDCODED_RELEASES = {
   ],
   "schulzcode/y2linux": [
     {
+      "id": 504253011,
+      "tag_name": "baseline-361",
+      "name": "Y2Linux 1.0 Beta 10.3.2",
+      "published_at": "2026-12-30T17:14:35Z",
+      "prerelease": false,
+      "html_url": "https://github.com/SchulzCode/Y2Linux/releases/tag/baseline-361",
+      "icon_url": "https://innioasis.app/assets/reborn_icon.jpg",
+      "icon_dark_url": "",
+      "body": "**Y2Linux 1.0 Beta 10.3.2**: a fix for copying folders to the player from a computer.\n\n## Fixed\n- **Copying over USB:** since Beta 10.2 the player refused to open empty folders for the computer. Copying a skin or another folder from Windows could fail because of that, on Internal Storage and on the SD card. Empty folders open normally again. Thanks to supertails12 for the report.\n\nEverything new in [Beta 10.3.1](https://github.com/SchulzCode/Y2Linux/releases/tag/baseline-360) is included: the same settings pages in every skin and a gallery for new skins. If you use Mini Blue, Gold, Green, Pink or Silver, or Nano Glass, Colour or Video, you keep it when you update from Beta 9.3.78 or newer.\n\n## Known issues\n- On players with the GC9503V display, a rare freeze seconds after the start may be gone since Beta 10.2.1; that has not been confirmed on such a player. If yours still freezes, please send an error report.\n- 1440p videos may stutter. Videos up to 1080p play well.\n- Pulling the SD card out in the middle of a sync has not been tried yet: leave the app first.\n- Music stops while an app is open. Apps can't use Bluetooth headphones or FM.\n- Some players use more battery than others while asleep, and some restart or switch off without a trace; the causes are not known yet.\n- Restore Previous System puts your apps back in their first order.\n- Something wrong? Send an error report (Settings \u2192 System \u2192 Error Reports). **Restore Previous System** (Settings \u2192 System \u2192 About, tap Version seven times, then Diagnostics) takes you back, with your data kept.\n\nMore details in plain words: **[Beta 10.3.2 report](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-10.3.2.md)**.\n\n<!-- github-only -->\n\n## More known issues\n- The fixes for damaged and slow SD cards from Beta 9.3.73 have not been tried with such cards on a real player yet. If a card behaves worse than before, please send an error report.\n- After another firmware the player can start without Internal Storage (the SD card works). To get it, install the stock firmware, start it once, then install Y2Linux.\n- A player whose Power button reads as pressed stays dark after Power Off but keeps using battery until the button is released or a charger is connected.\n- Why a station's stream pauses a couple of minutes after the screen goes off is not known yet; the player now plays on through those pauses.\n- A speaker that refused the player's volume keeps the player's own volume until it is forgotten and paired again.\n- On a genre's albums the **All Songs** tile in Cover Flow stays a plain colour (it opens the songs, it doesn't play them).\n- A skin that uses the new parts from 9.3.65 is greyed out on older players; update first.\n- A player without Wi-Fi yet can't update over the air: install this release with the Innioasis Updater CE, then copy `system.img` again.\n- On a player from the recent batch with factory data, Wi-Fi and Bluetooth use standard settings rather than the player's own factory calibration for now.\n- If music was paused long enough for Wi-Fi to switch off and you then start it again from the headphones with the screen off, turning the screen on can still cause one short Bluetooth dropout.\n- A car radio that shows its own fixed PIN and can't take one can't pair yet.\n- In some films the sound runs slightly ahead of the picture over time, depending on the file. If you see it, please open an issue and share one such file.\n- How an app sounds, and falling asleep while an app is open, have not been tried by many people yet.\n- In Big Type, Gilded Grove and Lowercase the large list font has no room left for Cyrillic; those rows use Reborn's font for it.\n\n## Already running Y2Linux\nSettings \u2192 System \u2192 Software Update \u2192 **Update Now**. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. (On Beta 9.2.8 and older: Settings \u2192 About & Updates \u2192 Check for Updates \u2192 **Update Now**.)\n\n## Install with the Innioasis Updater (easiest)\nThe community **Innioasis Updater CE** installs Y2Linux for you, on **Windows, macOS and Linux**. No SP Flash Tool needed.\n\n1. Download Innioasis Updater CE for your computer from [innioasis.app](https://innioasis.app/guide.html#download-updater) and open it.\n2. Choose **Y2**, then **Reborn (Y2Linux)** and the latest release.\n3. Click **Install / Restore**, switch the Y2 off and connect it when the updater asks. Wait until it confirms, then unplug.\n4. Connect the Y2 to the computer and **copy** `system.img` from the Innioasis Y2 firmware package v3.2.0 (or 3.2.8) into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nStep-by-step guides for each computer: [Reborn (Y2Linux) install guide](https://innioasis.app/guides/reborn-y2linux-y2.html). The way back to stock is in the updater too: choose **Y2** and **Original Software**.\n\n## Install with SP Flash Tool\nYou need SP Flash Tool v5.2032, a USB cable, **`Y2Linux-1.0.0-beta.10.3.2-first-install.zip`** below and the **Innioasis Y2 firmware package v3.2.0 or 3.2.8** (it is also your way back to stock).\n\n1. Unpack both.\n2. SP Flash Tool \u2192 **Download Only** \u2192 load `MT6582_Android_scatter.txt` **from the Y2Linux zip**. Exactly BOOTIMG, RECOVERY, ANDROID and USRDATA are ticked.\n3. Click Download and connect the switched-off Y2; wait for the green tick.\n4. Unplug and press Power: the player sets up its Internal Storage (a few seconds), then Y2Linux and Reborn start, music works.\n5. Connect the Y2 to the computer and **copy** (don't move) `system.img` from the Innioasis package into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nFull guide: [INSTALL](https://github.com/SchulzCode/Y2Linux/blob/main/docs/INSTALL.md) \u00b7 How updates work: [Recovery and updates](https://github.com/SchulzCode/Y2Linux/blob/main/docs/RECOVERY-AND-UPDATES.md) \u00b7 Storage: [Storage](https://github.com/SchulzCode/Y2Linux/blob/main/docs/STORAGE.md) \u00b7 [Videos](https://github.com/SchulzCode/Y2Linux/blob/main/docs/VIDEO.md) \u00b7 [FM radio](https://github.com/SchulzCode/Y2Linux/blob/main/docs/FM-RADIO.md) \u00b7 [Wi-Fi Share](https://github.com/SchulzCode/Y2Linux/blob/main/docs/WIFI-SHARE.md) \u00b7 [Buttons](https://github.com/SchulzCode/Y2Linux/blob/main/docs/BUTTONS.md) \u00b7 [Audiobooks](https://github.com/SchulzCode/Y2Linux/blob/main/docs/AUDIOBOOKS.md) \u00b7 Headphone settings: [Headphone output](https://github.com/SchulzCode/Y2Linux/blob/main/docs/HEADPHONE-OUTPUT.md) \u00b7 [Last.fm](https://github.com/SchulzCode/Y2Linux/blob/main/docs/LASTFM.md) \u00b7 [Error reports](https://github.com/SchulzCode/Y2Linux/blob/main/docs/ERROR-REPORTS.md) \u00b7 [Apps](https://github.com/SchulzCode/Y2Linux/blob/main/docs/APPS.md) and [making one](https://github.com/SchulzCode/Y2Linux/blob/main/docs/developer/APP-GUIDE.md) \u00b7 Skins: [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md) and [skin store](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/SKIN-STORE.md)\n\n## How it was tested\nThe platform gate, all Reborn tests and the 601 release image tests passed. On the developer's player (ST7701S display panel), connected to a Linux computer, Beta 10.3.1 refused every empty folder on both storages; with this build all of them opened and folders and files could be copied into them. The build was installed there as an update and passed the standard test: start, playing, sleep and wake, update check, restart. Not tried: copying from a Windows computer, Bluetooth headphones, sleep without the cable, battery use, and players with the GC9503V display panel.\n\n## Files\n- `Y2Linux-1.0.0-beta.10.3.2-first-install.zip`: images, scatter files and checksums for SP Flash Tool. The data image has no SSH key (developers: `tools/production/first_owner.py`).\n- `manifest.json`, `manifest.sig`, `rootfs.ext4.gz`, `bootimg.img.gz`, `recovery.img.gz`: the signed over-the-air update (Ed25519 key `platform-v1-release-20261015`, sequence 26600).\n- `releases.json`, `releases.sig`: the signed list of releases players read (which release to install, from which tag, and any release that was withdrawn).\n- `Y2Linux-1.0.0-beta.10.3.2-sources-buildroot-legal-info.tar` (licences, manifests, this project's packages) and the third-party, toolchain and Linux sources linked below: corresponding sources. Our own code: Y2Linux and Y2Reborn at tag `baseline-361`. The video chip is driven by this project's own driver; no MediaTek video code is on the player. The speaker amplifier driver is Chris Hendrickson's GPL-2.0 AW87559 driver. The headphone profiles are AutoEq results (MIT, Jaakko Pasanen); their licence ships with them. The emoji and symbol fonts are Noto fonts under the SIL Open Font License 1.1.\n- `Y2Linux-build-packages-\u2026.tar`: the locked Alpine Linux build tools, for people who build Y2Linux themselves (`tools/build/prepare.py` fetches it when needed). Nothing in it is on the player.\n- `SHA256SUMS` for the attached files.\n\n<!-- /github-only -->\n",
+      "downloads": 8,
+      "mirror_downloads": 0,
+      "download_breakdown": {
+        "tag": "baseline-361",
+        "mirrors": "",
+        "firmware": [
+          {
+            "name": "Y2Linux-1.0.0-beta.10.3.2-first-install.zip",
+            "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-361/Y2Linux-1.0.0-beta.10.3.2-first-install.zip",
+            "downloads": 8
+          }
+        ],
+        "portable": []
+      },
+      "assets": [
+        {
+          "id": 972966282,
+          "name": "bootimg.img.gz",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-361/bootimg.img.gz",
+          "size": 7649399,
+          "download_count": 14,
+          "content_type": "application/gzip"
+        },
+        {
+          "id": 972967001,
+          "name": "linux-6.18.71.tar.xz",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-361/linux-6.18.71.tar.xz",
+          "size": 155635300,
+          "download_count": 1,
+          "content_type": "application/x-xz"
+        },
+        {
+          "id": 972968215,
+          "name": "manifest.json",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-361/manifest.json",
+          "size": 4266,
+          "download_count": 32,
+          "content_type": "application/json"
+        },
+        {
+          "id": 972968368,
+          "name": "manifest.sig",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-361/manifest.sig",
+          "size": 64,
+          "download_count": 31,
+          "content_type": "application/pgp-signature"
+        },
+        {
+          "id": 972968503,
+          "name": "recovery.img.gz",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-361/recovery.img.gz",
+          "size": 7649413,
+          "download_count": 14,
+          "content_type": "application/gzip"
+        },
+        {
+          "id": 972969217,
+          "name": "releases.json",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-361/releases.json",
+          "size": 303,
+          "download_count": 35,
+          "content_type": "application/json"
+        },
+        {
+          "id": 972969341,
+          "name": "releases.sig",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-361/releases.sig",
+          "size": 64,
+          "download_count": 33,
+          "content_type": "application/pgp-signature"
+        },
+        {
+          "id": 972969462,
+          "name": "rootfs.ext4.gz",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-361/rootfs.ext4.gz",
+          "size": 57894692,
+          "download_count": 14,
+          "content_type": "application/gzip"
+        },
+        {
+          "id": 972962831,
+          "name": "SHA256SUMS",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-361/SHA256SUMS",
+          "size": 1051,
+          "download_count": 2,
+          "content_type": "application/octet-stream"
+        },
+        {
+          "id": 972962837,
+          "name": "Y2Linux-1.0.0-beta.10.3.2-first-install.zip",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-361/Y2Linux-1.0.0-beta.10.3.2-first-install.zip",
+          "size": 74195331,
+          "download_count": 8,
+          "content_type": "application/zip"
+        },
+        {
+          "id": 972962834,
+          "name": "Y2Linux-1.0.0-beta.10.3.2-sources-buildroot-legal-info.tar",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-361/Y2Linux-1.0.0-beta.10.3.2-sources-buildroot-legal-info.tar",
+          "size": 23029760,
+          "download_count": 2,
+          "content_type": "application/x-tar"
+        },
+        {
+          "id": 972962824,
+          "name": "Y2Linux-build-packages-34df853b6e61.tar",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-361/Y2Linux-build-packages-34df853b6e61.tar",
+          "size": 285399040,
+          "download_count": 1,
+          "content_type": "application/x-tar"
+        },
+        {
+          "id": 972962826,
+          "name": "Y2Linux-sources-third-party-c635a6002fdb.tar",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-361/Y2Linux-sources-third-party-c635a6002fdb.tar",
+          "size": 389939200,
+          "download_count": 1,
+          "content_type": "application/x-tar"
+        },
+        {
+          "id": 972962960,
+          "name": "Y2Linux-sources-toolchain-15e882cc9f81.tar",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-361/Y2Linux-sources-toolchain-15e882cc9f81.tar",
+          "size": 142807040,
+          "download_count": 1,
+          "content_type": "application/x-tar"
+        }
+      ]
+    },
+    {
+      "id": 504221179,
+      "tag_name": "baseline-360",
+      "name": "Y2Linux 1.0 Beta 10.3.1",
+      "published_at": "2026-12-30T16:47:42Z",
+      "prerelease": false,
+      "html_url": "https://github.com/SchulzCode/Y2Linux/releases/tag/baseline-360",
+      "icon_url": "https://innioasis.app/assets/reborn_icon.jpg",
+      "icon_dark_url": "",
+      "body": "**Y2Linux 1.0 Beta 10.3.1**: settings that look the same everywhere, in every skin, and a picture gallery for new skins.\n\n## What's new\n**Settings**\n- Wi-Fi, Bluetooth, Equalizer, Balance, Time Zone, Date & Time, Home Menu, Last.fm, Error Reports and Software Update now have the list on the left and details on the right, like the other settings.\n- The right side shows what you need: a network's signal and whether it needs a password, a headphone's codec, the curve of the equalizer, the time in another country.\n- **Every skin has these settings now**, in its own colours and fonts, also skins you made or copied yourself. A skin's own equalizer, Wi-Fi or Bluetooth screen is no longer used.\n\n**Get Skins** (Settings \u2192 Skins, one turn back from your skin)\n- The same gallery as Skins: large pictures to turn through instead of a list. Updates come first, then new skins, then those you have.\n- A check marks a skin you have, an arrow an update, and a bar shows a download.\n- There are 13 new skins in the store, each with a layout of its own.\n\n**Skins that come with the player**\n- Neon Night, Lowercase, Tangerine and Green Display were made anew.\n- No longer included, because they were so alike: Mini Blue, Gold, Green, Pink and Silver, Nano Glass, Colour and Video. **If you use one of them now, you keep it** (updating from Beta 9.3.78 or newer; from older versions the player shows Reborn's own look, and you can choose another skin).\n\n## Fixed\n- In skins that use different lists on different screens, a list could scroll too early or too late.\n\n## Known issues\n- On players with the GC9503V display, a rare freeze seconds after the start may be gone since Beta 10.2.1; that has not been confirmed on such a player. If yours still freezes, please send an error report.\n- 1440p videos may stutter. Videos up to 1080p play well.\n- Pulling the SD card out in the middle of a sync has not been tried yet: leave the app first.\n- Music stops while an app is open. Apps can't use Bluetooth headphones or FM.\n- Some players use more battery than others while asleep, and some restart or switch off without a trace; the causes are not known yet.\n- Restore Previous System puts your apps back in their first order.\n- Something wrong? Send an error report (Settings \u2192 System \u2192 Error Reports). **Restore Previous System** (Settings \u2192 System \u2192 About, tap Version seven times, then Diagnostics) takes you back, with your data kept.\n\nMore details in plain words: **[Beta 10.3.1 report](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-10.3.1.md)**.\n\n<!-- github-only -->\n\n## More known issues\n- The fixes for damaged and slow SD cards from Beta 9.3.73 have not been tried with such cards on a real player yet. If a card behaves worse than before, please send an error report.\n- After another firmware the player can start without Internal Storage (the SD card works). To get it, install the stock firmware, start it once, then install Y2Linux.\n- A player whose Power button reads as pressed stays dark after Power Off but keeps using battery until the button is released or a charger is connected.\n- Why a station's stream pauses a couple of minutes after the screen goes off is not known yet; the player now plays on through those pauses.\n- A speaker that refused the player's volume keeps the player's own volume until it is forgotten and paired again.\n- On a genre's albums the **All Songs** tile in Cover Flow stays a plain colour (it opens the songs, it doesn't play them).\n- A skin that uses the new parts from 9.3.65 is greyed out on older players; update first.\n- A player without Wi-Fi yet can't update over the air: install this release with the Innioasis Updater CE, then copy `system.img` again.\n- On a player from the recent batch with factory data, Wi-Fi and Bluetooth use standard settings rather than the player's own factory calibration for now.\n- If music was paused long enough for Wi-Fi to switch off and you then start it again from the headphones with the screen off, turning the screen on can still cause one short Bluetooth dropout.\n- A car radio that shows its own fixed PIN and can't take one can't pair yet.\n- In some films the sound runs slightly ahead of the picture over time, depending on the file. If you see it, please open an issue and share one such file.\n- How an app sounds, and falling asleep while an app is open, have not been tried by many people yet.\n- In Big Type, Gilded Grove and Lowercase the large list font has no room left for Cyrillic; those rows use Reborn's font for it.\n\n## Already running Y2Linux\nSettings \u2192 System \u2192 Software Update \u2192 **Update Now**. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. (On Beta 9.2.8 and older: Settings \u2192 About & Updates \u2192 Check for Updates \u2192 **Update Now**.)\n\n## Install with the Innioasis Updater (easiest)\nThe community **Innioasis Updater CE** installs Y2Linux for you, on **Windows, macOS and Linux**. No SP Flash Tool needed.\n\n1. Download Innioasis Updater CE for your computer from [innioasis.app](https://innioasis.app/guide.html#download-updater) and open it.\n2. Choose **Y2**, then **Reborn (Y2Linux)** and the latest release.\n3. Click **Install / Restore**, switch the Y2 off and connect it when the updater asks. Wait until it confirms, then unplug.\n4. Connect the Y2 to the computer and **copy** `system.img` from the Innioasis Y2 firmware package v3.2.0 (or 3.2.8) into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nStep-by-step guides for each computer: [Reborn (Y2Linux) install guide](https://innioasis.app/guides/reborn-y2linux-y2.html). The way back to stock is in the updater too: choose **Y2** and **Original Software**.\n\n## Install with SP Flash Tool\nYou need SP Flash Tool v5.2032, a USB cable, **`Y2Linux-1.0.0-beta.10.3.1-first-install.zip`** below and the **Innioasis Y2 firmware package v3.2.0 or 3.2.8** (it is also your way back to stock).\n\n1. Unpack both.\n2. SP Flash Tool \u2192 **Download Only** \u2192 load `MT6582_Android_scatter.txt` **from the Y2Linux zip**. Exactly BOOTIMG, RECOVERY, ANDROID and USRDATA are ticked.\n3. Click Download and connect the switched-off Y2; wait for the green tick.\n4. Unplug and press Power: the player sets up its Internal Storage (a few seconds), then Y2Linux and Reborn start, music works.\n5. Connect the Y2 to the computer and **copy** (don't move) `system.img` from the Innioasis package into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nFull guide: [INSTALL](https://github.com/SchulzCode/Y2Linux/blob/main/docs/INSTALL.md) \u00b7 How updates work: [Recovery and updates](https://github.com/SchulzCode/Y2Linux/blob/main/docs/RECOVERY-AND-UPDATES.md) \u00b7 Storage: [Storage](https://github.com/SchulzCode/Y2Linux/blob/main/docs/STORAGE.md) \u00b7 [Videos](https://github.com/SchulzCode/Y2Linux/blob/main/docs/VIDEO.md) \u00b7 [FM radio](https://github.com/SchulzCode/Y2Linux/blob/main/docs/FM-RADIO.md) \u00b7 [Wi-Fi Share](https://github.com/SchulzCode/Y2Linux/blob/main/docs/WIFI-SHARE.md) \u00b7 [Buttons](https://github.com/SchulzCode/Y2Linux/blob/main/docs/BUTTONS.md) \u00b7 [Audiobooks](https://github.com/SchulzCode/Y2Linux/blob/main/docs/AUDIOBOOKS.md) \u00b7 Headphone settings: [Headphone output](https://github.com/SchulzCode/Y2Linux/blob/main/docs/HEADPHONE-OUTPUT.md) \u00b7 [Last.fm](https://github.com/SchulzCode/Y2Linux/blob/main/docs/LASTFM.md) \u00b7 [Error reports](https://github.com/SchulzCode/Y2Linux/blob/main/docs/ERROR-REPORTS.md) \u00b7 [Apps](https://github.com/SchulzCode/Y2Linux/blob/main/docs/APPS.md) and [making one](https://github.com/SchulzCode/Y2Linux/blob/main/docs/developer/APP-GUIDE.md) \u00b7 Skins: [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md) and [skin store](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/SKIN-STORE.md)\n\n## How it was tested\nThe platform gate, all Reborn tests and the 601 release image tests passed. The new pages were drawn in all 54 skins of the store and about half of these pictures were looked at. The build was installed as an update on the developer's player (ST7701S display panel) and passed the standard test there: start, playing, sleep and wake, update check, restart. Wi-Fi, Skins and Get Skins were looked at on that player. Not tried on a player: the other new pages, the new pages in a skin, downloading a skin from the new gallery, updating while one of the removed skins is in use, Bluetooth headphones, sleep without the cable, battery use, and players with the GC9503V display panel.\n\n## Files\n- `Y2Linux-1.0.0-beta.10.3.1-first-install.zip`: images, scatter files and checksums for SP Flash Tool. The data image has no SSH key (developers: `tools/production/first_owner.py`).\n- `manifest.json`, `manifest.sig`, `rootfs.ext4.gz`, `bootimg.img.gz`, `recovery.img.gz`: the signed over-the-air update (Ed25519 key `platform-v1-release-20261015`, sequence 26500).\n- `releases.json`, `releases.sig`: the signed list of releases players read (which release to install, from which tag, and any release that was withdrawn).\n- `Y2Linux-1.0.0-beta.10.3.1-sources-buildroot-legal-info.tar` (licences, manifests, this project's packages) and the third-party, toolchain and Linux sources linked below: corresponding sources. Our own code: Y2Linux and Y2Reborn at tag `baseline-360`. The video chip is driven by this project's own driver; no MediaTek video code is on the player. The speaker amplifier driver is Chris Hendrickson's GPL-2.0 AW87559 driver. The headphone profiles are AutoEq results (MIT, Jaakko Pasanen); their licence ships with them. The emoji and symbol fonts are Noto fonts under the SIL Open Font License 1.1.\n- `Y2Linux-build-packages-\u2026.tar`: the locked Alpine Linux build tools, for people who build Y2Linux themselves (`tools/build/prepare.py` fetches it when needed). Nothing in it is on the player.\n- `SHA256SUMS` for the attached files.\n\n<!-- /github-only -->\n",
+      "downloads": 11,
+      "mirror_downloads": 0,
+      "download_breakdown": {
+        "tag": "baseline-360",
+        "mirrors": "",
+        "firmware": [
+          {
+            "name": "Y2Linux-1.0.0-beta.10.3.1-first-install.zip",
+            "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-360/Y2Linux-1.0.0-beta.10.3.1-first-install.zip",
+            "downloads": 11
+          }
+        ],
+        "portable": []
+      },
+      "assets": [
+        {
+          "id": 972837231,
+          "name": "bootimg.img.gz",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-360/bootimg.img.gz",
+          "size": 7649388,
+          "download_count": 19,
+          "content_type": "application/gzip"
+        },
+        {
+          "id": 972837972,
+          "name": "linux-6.18.71.tar.xz",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-360/linux-6.18.71.tar.xz",
+          "size": 155635300,
+          "download_count": 1,
+          "content_type": "application/x-xz"
+        },
+        {
+          "id": 972841601,
+          "name": "manifest.json",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-360/manifest.json",
+          "size": 4268,
+          "download_count": 36,
+          "content_type": "application/json"
+        },
+        {
+          "id": 972841695,
+          "name": "manifest.sig",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-360/manifest.sig",
+          "size": 64,
+          "download_count": 35,
+          "content_type": "application/pgp-signature"
+        },
+        {
+          "id": 972841816,
+          "name": "recovery.img.gz",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-360/recovery.img.gz",
+          "size": 7649404,
+          "download_count": 17,
+          "content_type": "application/gzip"
+        },
+        {
+          "id": 972843322,
+          "name": "releases.json",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-360/releases.json",
+          "size": 303,
+          "download_count": 38,
+          "content_type": "application/json"
+        },
+        {
+          "id": 972843519,
+          "name": "releases.sig",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-360/releases.sig",
+          "size": 64,
+          "download_count": 34,
+          "content_type": "application/pgp-signature"
+        },
+        {
+          "id": 972843651,
+          "name": "rootfs.ext4.gz",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-360/rootfs.ext4.gz",
+          "size": 57896277,
+          "download_count": 18,
+          "content_type": "application/gzip"
+        },
+        {
+          "id": 972835442,
+          "name": "SHA256SUMS",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-360/SHA256SUMS",
+          "size": 1051,
+          "download_count": 2,
+          "content_type": "application/octet-stream"
+        },
+        {
+          "id": 972835432,
+          "name": "Y2Linux-1.0.0-beta.10.3.1-first-install.zip",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-360/Y2Linux-1.0.0-beta.10.3.1-first-install.zip",
+          "size": 74200810,
+          "download_count": 11,
+          "content_type": "application/zip"
+        },
+        {
+          "id": 972835435,
+          "name": "Y2Linux-1.0.0-beta.10.3.1-sources-buildroot-legal-info.tar",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-360/Y2Linux-1.0.0-beta.10.3.1-sources-buildroot-legal-info.tar",
+          "size": 23029760,
+          "download_count": 2,
+          "content_type": "application/x-tar"
+        },
+        {
+          "id": 972835440,
+          "name": "Y2Linux-build-packages-34df853b6e61.tar",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-360/Y2Linux-build-packages-34df853b6e61.tar",
+          "size": 285399040,
+          "download_count": 1,
+          "content_type": "application/x-tar"
+        },
+        {
+          "id": 972835433,
+          "name": "Y2Linux-sources-third-party-c635a6002fdb.tar",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-360/Y2Linux-sources-third-party-c635a6002fdb.tar",
+          "size": 389939200,
+          "download_count": 1,
+          "content_type": "application/x-tar"
+        },
+        {
+          "id": 972835566,
+          "name": "Y2Linux-sources-toolchain-15e882cc9f81.tar",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-360/Y2Linux-sources-toolchain-15e882cc9f81.tar",
+          "size": 142807040,
+          "download_count": 1,
+          "content_type": "application/x-tar"
+        }
+      ]
+    },
+    {
+      "id": 504063837,
+      "tag_name": "baseline-359",
+      "name": "Y2Linux 1.0 Beta 10.3",
+      "published_at": "2026-12-30T14:43:41Z",
+      "prerelease": false,
+      "html_url": "https://github.com/SchulzCode/Y2Linux/releases/tag/baseline-359",
+      "icon_url": "https://innioasis.app/assets/reborn_icon.jpg",
+      "icon_dark_url": "",
+      "body": "**Y2Linux 1.0 Beta 10.3**: games can use every button. Get Cartridge 2, the new Game Boy app.\n\n## What's new\n**Cartridge 2 (Game Boy games)**\n- Update this player first, then get Cartridge 2: hold **Back** on Home, then **Get Apps**, or **Manage \u2192 Update All** if you have Cartridge already.\n- New: a library with large pictures, a picture that fills the screen, and a menu with Save State, Speed and Volume.\n\n**The controls in a game**\n- **Move:** press the edges of the wheel. Don't turn it.\n- **A:** the centre button. **B:** Volume +.\n- **Start:** press Volume \u2013 briefly. **Select:** hold Volume \u2013.\n- **Menu, volume and exit: hold Power for one second.** Holding Back doesn't leave Cartridge, because Back is Up in a game.\n\n**Why these buttons?**\n- It is hard to put a Game Boy's controls on this player. A game needs eight buttons, often several at once; the Y2 has seven to give, because Power stays free for the menu. So Volume \u2013 does two jobs.\n- Cartridge shows a page first where you can try every button. You find it again in its menu under **Controls**.\n\nIn all other apps you still leave by holding **Back**.\n\n## Known issues\n- On players with the GC9503V display, a rare freeze seconds after the start may be gone since Beta 10.2.1; that has not been confirmed on such a player. If yours still freezes, please send an error report.\n- 1440p videos may stutter. Videos up to 1080p play well.\n- Pulling the SD card out in the middle of a sync has not been tried yet: leave the app first.\n- Music stops while an app is open. Apps can't use Bluetooth headphones or FM.\n- Some players use more battery than others while asleep, and some restart or switch off without a trace; the causes are not known yet.\n- Restore Previous System puts your apps back in their first order.\n- Something wrong? Send an error report (Settings \u2192 System \u2192 Error Reports). **Restore Previous System** (Settings \u2192 System \u2192 About, tap Version seven times, then Diagnostics) takes you back, with your data kept.\n\nMore details in plain words: **[Beta 10.3 report](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-10.3.md)**.\n\n<!-- github-only -->\n\n## More known issues\n- The fixes for damaged and slow SD cards from Beta 9.3.73 have not been tried with such cards on a real player yet. If a card behaves worse than before, please send an error report.\n- After another firmware the player can start without Internal Storage (the SD card works). To get it, install the stock firmware, start it once, then install Y2Linux.\n- A player whose Power button reads as pressed stays dark after Power Off but keeps using battery until the button is released or a charger is connected.\n- Why a station's stream pauses a couple of minutes after the screen goes off is not known yet; the player now plays on through those pauses.\n- A speaker that refused the player's volume keeps the player's own volume until it is forgotten and paired again.\n- On a genre's albums the **All Songs** tile in Cover Flow stays a plain colour (it opens the songs, it doesn't play them).\n- A skin that uses the new parts from 9.3.65 is greyed out on older players; update first.\n- A player without Wi-Fi yet can't update over the air: install this release with the Innioasis Updater CE, then copy `system.img` again.\n- On a player from the recent batch with factory data, Wi-Fi and Bluetooth use standard settings rather than the player's own factory calibration for now.\n- If music was paused long enough for Wi-Fi to switch off and you then start it again from the headphones with the screen off, turning the screen on can still cause one short Bluetooth dropout.\n- A car radio that shows its own fixed PIN and can't take one can't pair yet.\n- In some films the sound runs slightly ahead of the picture over time, depending on the file. If you see it, please open an issue and share one such file.\n- How an app sounds, and falling asleep while an app is open, have not been tried by many people yet.\n- In Big Type, Gilded Grove and Lowercase the large list font has no room left for Cyrillic; those rows use Reborn's font for it.\n\n## Already running Y2Linux\nSettings \u2192 System \u2192 Software Update \u2192 **Update Now**. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. (On Beta 9.2.8 and older: Settings \u2192 About & Updates \u2192 Check for Updates \u2192 **Update Now**.)\n\n## Install with the Innioasis Updater (easiest)\nThe community **Innioasis Updater CE** installs Y2Linux for you, on **Windows, macOS and Linux**. No SP Flash Tool needed.\n\n1. Download Innioasis Updater CE for your computer from [innioasis.app](https://innioasis.app/guide.html#download-updater) and open it.\n2. Choose **Y2**, then **Reborn (Y2Linux)** and the latest release.\n3. Click **Install / Restore**, switch the Y2 off and connect it when the updater asks. Wait until it confirms, then unplug.\n4. Connect the Y2 to the computer and **copy** `system.img` from the Innioasis Y2 firmware package v3.2.0 (or 3.2.8) into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nStep-by-step guides for each computer: [Reborn (Y2Linux) install guide](https://innioasis.app/guides/reborn-y2linux-y2.html). The way back to stock is in the updater too: choose **Y2** and **Original Software**.\n\n## Install with SP Flash Tool\nYou need SP Flash Tool v5.2032, a USB cable, **`Y2Linux-1.0.0-beta.10.3-first-install.zip`** below and the **Innioasis Y2 firmware package v3.2.0 or 3.2.8** (it is also your way back to stock).\n\n1. Unpack both.\n2. SP Flash Tool \u2192 **Download Only** \u2192 load `MT6582_Android_scatter.txt` **from the Y2Linux zip**. Exactly BOOTIMG, RECOVERY, ANDROID and USRDATA are ticked.\n3. Click Download and connect the switched-off Y2; wait for the green tick.\n4. Unplug and press Power: the player sets up its Internal Storage (a few seconds), then Y2Linux and Reborn start, music works.\n5. Connect the Y2 to the computer and **copy** (don't move) `system.img` from the Innioasis package into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nFull guide: [INSTALL](https://github.com/SchulzCode/Y2Linux/blob/main/docs/INSTALL.md) \u00b7 How updates work: [Recovery and updates](https://github.com/SchulzCode/Y2Linux/blob/main/docs/RECOVERY-AND-UPDATES.md) \u00b7 Storage: [Storage](https://github.com/SchulzCode/Y2Linux/blob/main/docs/STORAGE.md) \u00b7 [Videos](https://github.com/SchulzCode/Y2Linux/blob/main/docs/VIDEO.md) \u00b7 [FM radio](https://github.com/SchulzCode/Y2Linux/blob/main/docs/FM-RADIO.md) \u00b7 [Wi-Fi Share](https://github.com/SchulzCode/Y2Linux/blob/main/docs/WIFI-SHARE.md) \u00b7 [Buttons](https://github.com/SchulzCode/Y2Linux/blob/main/docs/BUTTONS.md) \u00b7 [Audiobooks](https://github.com/SchulzCode/Y2Linux/blob/main/docs/AUDIOBOOKS.md) \u00b7 Headphone settings: [Headphone output](https://github.com/SchulzCode/Y2Linux/blob/main/docs/HEADPHONE-OUTPUT.md) \u00b7 [Last.fm](https://github.com/SchulzCode/Y2Linux/blob/main/docs/LASTFM.md) \u00b7 [Error reports](https://github.com/SchulzCode/Y2Linux/blob/main/docs/ERROR-REPORTS.md) \u00b7 [Apps](https://github.com/SchulzCode/Y2Linux/blob/main/docs/APPS.md) and [making one](https://github.com/SchulzCode/Y2Linux/blob/main/docs/developer/APP-GUIDE.md) \u00b7 Skins: [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md) and [skin store](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/SKIN-STORE.md)\n\n## How it was tested\nThe platform gate, all Reborn tests and the 601 release image tests passed. All 309 preview screens were drawn and the 30 with the longest texts looked at. The build was installed as an update on the developer's player (ST7701S display panel) and passed the standard test there: start, playing, sleep and wake, update check, restart. Not tried on a player: every new text one by one, Bluetooth headphones, sleep without the cable, battery use, and players with the GC9503V display panel.\n\n## Files\n- `Y2Linux-1.0.0-beta.10.3-first-install.zip`: images, scatter files and checksums for SP Flash Tool. The data image has no SSH key (developers: `tools/production/first_owner.py`).\n- `manifest.json`, `manifest.sig`, `rootfs.ext4.gz`, `bootimg.img.gz`, `recovery.img.gz`: the signed over-the-air update (Ed25519 key `platform-v1-release-20261015`, sequence 26300).\n- `releases.json`, `releases.sig`: the signed list of releases players read (which release to install, from which tag, and any release that was withdrawn).\n- `Y2Linux-1.0.0-beta.10.3-sources-buildroot-legal-info.tar` (licences, manifests, this project's packages) and the third-party, toolchain and Linux sources linked below: corresponding sources. Our own code: Y2Linux and Y2Reborn at tag `baseline-359`. The video chip is driven by this project's own driver; no MediaTek video code is on the player. The speaker amplifier driver is Chris Hendrickson's GPL-2.0 AW87559 driver. The headphone profiles are AutoEq results (MIT, Jaakko Pasanen); their licence ships with them. The emoji and symbol fonts are Noto fonts under the SIL Open Font License 1.1.\n- `Y2Linux-build-packages-\u2026.tar`: the locked Alpine Linux build tools, for people who build Y2Linux themselves (`tools/build/prepare.py` fetches it when needed). Nothing in it is on the player.\n- `SHA256SUMS` for the attached files.\n\n<!-- /github-only -->\n",
+      "downloads": 40,
+      "mirror_downloads": 7,
+      "download_breakdown": {
+        "tag": "baseline-359",
+        "mirrors": "y1-community/y2linux-mirror",
+        "firmware": [
+          {
+            "name": "Y2Linux-1.0.0-beta.10.3-first-install.zip",
+            "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-359/Y2Linux-1.0.0-beta.10.3-first-install.zip",
+            "downloads": 34,
+            "mirror_downloads": 1
+          }
+        ],
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "Y2Linux-1.0.0-beta.10.3-first-install-windows.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-359/Y2Linux-1.0.0-beta.10.3-first-install-windows.zip",
+            "size": 264667151,
+            "downloads": 1
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "Y2Linux-1.0.0-beta.10.3-first-install-windows-legacy.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-359/Y2Linux-1.0.0-beta.10.3-first-install-windows-legacy.zip",
+            "size": 149760201,
+            "downloads": 1
+          },
+          {
+            "platform": "linux",
+            "name": "Y2Linux-1.0.0-beta.10.3-first-install-linux.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-359/Y2Linux-1.0.0-beta.10.3-first-install-linux.zip",
+            "size": 376604436,
+            "downloads": 1
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "Y2Linux-1.0.0-beta.10.3-first-install-linux-arm64.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-359/Y2Linux-1.0.0-beta.10.3-first-install-linux-arm64.zip",
+            "size": 201507506,
+            "downloads": 1
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "Y2Linux-1.0.0-beta.10.3-first-install-linux-legacy.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-359/Y2Linux-1.0.0-beta.10.3-first-install-linux-legacy.zip",
+            "size": 148174527,
+            "downloads": 1
+          },
+          {
+            "platform": "macos",
+            "name": "Y2Linux-1.0.0-beta.10.3-first-install-macos.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-359/Y2Linux-1.0.0-beta.10.3-first-install-macos.zip",
+            "size": 184177147,
+            "downloads": 1
+          }
+        ]
+      },
+      "assets": [
+        {
+          "id": 972219104,
+          "name": "bootimg.img.gz",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-359/bootimg.img.gz",
+          "size": 7649252,
+          "download_count": 45,
+          "content_type": "application/gzip"
+        },
+        {
+          "id": 972220328,
+          "name": "linux-6.18.71.tar.xz",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-359/linux-6.18.71.tar.xz",
+          "size": 155635300,
+          "download_count": 2,
+          "content_type": "application/x-xz"
+        },
+        {
+          "id": 972222313,
+          "name": "manifest.json",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-359/manifest.json",
+          "size": 4266,
+          "download_count": 106,
+          "content_type": "application/json"
+        },
+        {
+          "id": 972222436,
+          "name": "manifest.sig",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-359/manifest.sig",
+          "size": 64,
+          "download_count": 107,
+          "content_type": "application/pgp-signature"
+        },
+        {
+          "id": 972222553,
+          "name": "recovery.img.gz",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-359/recovery.img.gz",
+          "size": 7649279,
+          "download_count": 46,
+          "content_type": "application/gzip"
+        },
+        {
+          "id": 972224698,
+          "name": "releases.json",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-359/releases.json",
+          "size": 301,
+          "download_count": 115,
+          "content_type": "application/json"
+        },
+        {
+          "id": 972224782,
+          "name": "releases.sig",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-359/releases.sig",
+          "size": 64,
+          "download_count": 114,
+          "content_type": "application/pgp-signature"
+        },
+        {
+          "id": 972224915,
+          "name": "rootfs.ext4.gz",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-359/rootfs.ext4.gz",
+          "size": 58861699,
+          "download_count": 46,
+          "content_type": "application/gzip"
+        },
+        {
+          "id": 972215315,
+          "name": "SHA256SUMS",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-359/SHA256SUMS",
+          "size": 1047,
+          "download_count": 3,
+          "content_type": "application/octet-stream"
+        },
+        {
+          "id": 972215316,
+          "name": "Y2Linux-1.0.0-beta.10.3-first-install.zip",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-359/Y2Linux-1.0.0-beta.10.3-first-install.zip",
+          "size": 75163383,
+          "download_count": 33,
+          "content_type": "application/zip"
+        },
+        {
+          "id": 972215313,
+          "name": "Y2Linux-1.0.0-beta.10.3-sources-buildroot-legal-info.tar",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-359/Y2Linux-1.0.0-beta.10.3-sources-buildroot-legal-info.tar",
+          "size": 22988800,
+          "download_count": 3,
+          "content_type": "application/x-tar"
+        },
+        {
+          "id": 972215314,
+          "name": "Y2Linux-build-packages-34df853b6e61.tar",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-359/Y2Linux-build-packages-34df853b6e61.tar",
+          "size": 285399040,
+          "download_count": 2,
+          "content_type": "application/x-tar"
+        },
+        {
+          "id": 972215319,
+          "name": "Y2Linux-sources-third-party-c635a6002fdb.tar",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-359/Y2Linux-sources-third-party-c635a6002fdb.tar",
+          "size": 389939200,
+          "download_count": 2,
+          "content_type": "application/x-tar"
+        },
+        {
+          "id": 972215457,
+          "name": "Y2Linux-sources-toolchain-15e882cc9f81.tar",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-359/Y2Linux-sources-toolchain-15e882cc9f81.tar",
+          "size": 142807040,
+          "download_count": 2,
+          "content_type": "application/x-tar"
+        }
+      ]
+    },
+    {
+      "id": 503985198,
+      "tag_name": "baseline-358",
+      "name": "Y2Linux 1.0 Beta 10.2.2",
+      "published_at": "2026-12-30T13:43:33Z",
+      "prerelease": false,
+      "html_url": "https://github.com/SchulzCode/Y2Linux/releases/tag/baseline-358",
+      "icon_url": "https://innioasis.app/assets/reborn_icon.jpg",
+      "icon_dark_url": "",
+      "body": "**Y2Linux 1.0 Beta 10.2.2**: clearer texts everywhere on the player.\n\n## What's new\n**Texts on the player**\n- Settings, questions, messages and errors in Reborn are rewritten: shorter, and they say what happens and what to do next.\n- Questions that delete something say what is lost, also on the button, such as **Erase and Set Up** for Internal Storage.\n- The page of Wi-Fi Share in your browser and the screens during an update are clearer too.\n- Error messages about the SD card and updates name the right place in Settings.\n\n**Some names changed**\n- **Files Not Read** is now **Unreadable Files** (Settings \u2192 Music & Storage).\n- **SD Card as a USB Stick** is now **Use SD card as a USB drive** (Settings \u2192 Music & Storage \u2192 Storage).\n\nNothing else on the player works differently. If a text is wrong or hard to understand, please open an issue.\n\n## Known issues\n- On players with the GC9503V display, a rare freeze seconds after the start may be gone since Beta 10.2.1; that has not been confirmed on such a player. If yours still freezes, please send an error report.\n- 1440p videos may stutter. Videos up to 1080p play well.\n- Pulling the SD card out in the middle of a sync has not been tried yet: leave the app first.\n- Music stops while an app is open. Apps can't use Bluetooth headphones or FM.\n- Some players use more battery than others while asleep, and some restart or switch off without a trace; the causes are not known yet.\n- Restore Previous System puts your apps back in their first order.\n- Something wrong? Send an error report (Settings \u2192 System \u2192 Error Reports). **Restore Previous System** (Settings \u2192 System \u2192 About, tap Version seven times, then Diagnostics) takes you back, with your data kept.\n\nMore details in plain words: **[Beta 10.2.2 report](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-10.2.2.md)**.\n\n<!-- github-only -->\n\n## More known issues\n- The fixes for damaged and slow SD cards from Beta 9.3.73 have not been tried with such cards on a real player yet. If a card behaves worse than before, please send an error report.\n- After another firmware the player can start without Internal Storage (the SD card works). To get it, install the stock firmware, start it once, then install Y2Linux.\n- A player whose Power button reads as pressed stays dark after Power Off but keeps using battery until the button is released or a charger is connected.\n- Why a station's stream pauses a couple of minutes after the screen goes off is not known yet; the player now plays on through those pauses.\n- A speaker that refused the player's volume keeps the player's own volume until it is forgotten and paired again.\n- On a genre's albums the **All Songs** tile in Cover Flow stays a plain colour (it opens the songs, it doesn't play them).\n- A skin that uses the new parts from 9.3.65 is greyed out on older players; update first.\n- A player without Wi-Fi yet can't update over the air: install this release with the Innioasis Updater CE, then copy `system.img` again.\n- On a player from the recent batch with factory data, Wi-Fi and Bluetooth use standard settings rather than the player's own factory calibration for now.\n- If music was paused long enough for Wi-Fi to switch off and you then start it again from the headphones with the screen off, turning the screen on can still cause one short Bluetooth dropout.\n- A car radio that shows its own fixed PIN and can't take one can't pair yet.\n- In some films the sound runs slightly ahead of the picture over time, depending on the file. If you see it, please open an issue and share one such file.\n- How an app sounds, and falling asleep while an app is open, have not been tried by many people yet.\n- In Big Type, Gilded Grove and Lowercase the large list font has no room left for Cyrillic; those rows use Reborn's font for it.\n\n## Already running Y2Linux\nSettings \u2192 System \u2192 Software Update \u2192 **Update Now**. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. (On Beta 9.2.8 and older: Settings \u2192 About & Updates \u2192 Check for Updates \u2192 **Update Now**.)\n\n## Install with the Innioasis Updater (easiest)\nThe community **Innioasis Updater CE** installs Y2Linux for you, on **Windows, macOS and Linux**. No SP Flash Tool needed.\n\n1. Download Innioasis Updater CE for your computer from [innioasis.app](https://innioasis.app/guide.html#download-updater) and open it.\n2. Choose **Y2**, then **Reborn (Y2Linux)** and the latest release.\n3. Click **Install / Restore**, switch the Y2 off and connect it when the updater asks. Wait until it confirms, then unplug.\n4. Connect the Y2 to the computer and **copy** `system.img` from the Innioasis Y2 firmware package v3.2.0 (or 3.2.8) into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nStep-by-step guides for each computer: [Reborn (Y2Linux) install guide](https://innioasis.app/guides/reborn-y2linux-y2.html). The way back to stock is in the updater too: choose **Y2** and **Original Software**.\n\n## Install with SP Flash Tool\nYou need SP Flash Tool v5.2032, a USB cable, **`Y2Linux-1.0.0-beta.10.2.2-first-install.zip`** below and the **Innioasis Y2 firmware package v3.2.0 or 3.2.8** (it is also your way back to stock).\n\n1. Unpack both.\n2. SP Flash Tool \u2192 **Download Only** \u2192 load `MT6582_Android_scatter.txt` **from the Y2Linux zip**. Exactly BOOTIMG, RECOVERY, ANDROID and USRDATA are ticked.\n3. Click Download and connect the switched-off Y2; wait for the green tick.\n4. Unplug and press Power: the player sets up its Internal Storage (a few seconds), then Y2Linux and Reborn start, music works.\n5. Connect the Y2 to the computer and **copy** (don't move) `system.img` from the Innioasis package into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nFull guide: [INSTALL](https://github.com/SchulzCode/Y2Linux/blob/main/docs/INSTALL.md) \u00b7 How updates work: [Recovery and updates](https://github.com/SchulzCode/Y2Linux/blob/main/docs/RECOVERY-AND-UPDATES.md) \u00b7 Storage: [Storage](https://github.com/SchulzCode/Y2Linux/blob/main/docs/STORAGE.md) \u00b7 [Videos](https://github.com/SchulzCode/Y2Linux/blob/main/docs/VIDEO.md) \u00b7 [FM radio](https://github.com/SchulzCode/Y2Linux/blob/main/docs/FM-RADIO.md) \u00b7 [Wi-Fi Share](https://github.com/SchulzCode/Y2Linux/blob/main/docs/WIFI-SHARE.md) \u00b7 [Buttons](https://github.com/SchulzCode/Y2Linux/blob/main/docs/BUTTONS.md) \u00b7 [Audiobooks](https://github.com/SchulzCode/Y2Linux/blob/main/docs/AUDIOBOOKS.md) \u00b7 Headphone settings: [Headphone output](https://github.com/SchulzCode/Y2Linux/blob/main/docs/HEADPHONE-OUTPUT.md) \u00b7 [Last.fm](https://github.com/SchulzCode/Y2Linux/blob/main/docs/LASTFM.md) \u00b7 [Error reports](https://github.com/SchulzCode/Y2Linux/blob/main/docs/ERROR-REPORTS.md) \u00b7 [Apps](https://github.com/SchulzCode/Y2Linux/blob/main/docs/APPS.md) and [making one](https://github.com/SchulzCode/Y2Linux/blob/main/docs/developer/APP-GUIDE.md) \u00b7 Skins: [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md) and [skin store](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/SKIN-STORE.md)\n\n## How it was tested\nThe platform gate, all Reborn tests and the 601 release image tests passed. All 309 preview screens were drawn and the 30 with the longest texts looked at. The build was installed as an update on the developer's player (ST7701S display panel) and passed the standard test there: start, playing, sleep and wake, update check, restart. Not tried on a player: every new text one by one, Bluetooth headphones, sleep without the cable, battery use, and players with the GC9503V display panel.\n\n## Files\n- `Y2Linux-1.0.0-beta.10.2.2-first-install.zip`: images, scatter files and checksums for SP Flash Tool. The data image has no SSH key (developers: `tools/production/first_owner.py`).\n- `manifest.json`, `manifest.sig`, `rootfs.ext4.gz`, `bootimg.img.gz`, `recovery.img.gz`: the signed over-the-air update (Ed25519 key `platform-v1-release-20261015`, sequence 26300).\n- `releases.json`, `releases.sig`: the signed list of releases players read (which release to install, from which tag, and any release that was withdrawn).\n- `Y2Linux-1.0.0-beta.10.2.2-sources-buildroot-legal-info.tar` (licences, manifests, this project's packages) and the third-party, toolchain and Linux sources linked below: corresponding sources. Our own code: Y2Linux and Y2Reborn at tag `baseline-358`. The video chip is driven by this project's own driver; no MediaTek video code is on the player. The speaker amplifier driver is Chris Hendrickson's GPL-2.0 AW87559 driver. The headphone profiles are AutoEq results (MIT, Jaakko Pasanen); their licence ships with them. The emoji and symbol fonts are Noto fonts under the SIL Open Font License 1.1.\n- `Y2Linux-build-packages-\u2026.tar`: the locked Alpine Linux build tools, for people who build Y2Linux themselves (`tools/build/prepare.py` fetches it when needed). Nothing in it is on the player.\n- `SHA256SUMS` for the attached files.\n\n<!-- /github-only -->\n",
+      "downloads": 25,
+      "mirror_downloads": 7,
+      "download_breakdown": {
+        "tag": "baseline-358",
+        "mirrors": "y1-community/y2linux-mirror",
+        "firmware": [
+          {
+            "name": "Y2Linux-1.0.0-beta.10.2.2-first-install.zip",
+            "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-358/Y2Linux-1.0.0-beta.10.2.2-first-install.zip",
+            "downloads": 19,
+            "mirror_downloads": 1
+          }
+        ],
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "Y2Linux-1.0.0-beta.10.2.2-first-install-windows.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-358/Y2Linux-1.0.0-beta.10.2.2-first-install-windows.zip",
+            "size": 264669441,
+            "downloads": 1
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "Y2Linux-1.0.0-beta.10.2.2-first-install-windows-legacy.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-358/Y2Linux-1.0.0-beta.10.2.2-first-install-windows-legacy.zip",
+            "size": 149762495,
+            "downloads": 1
+          },
+          {
+            "platform": "linux",
+            "name": "Y2Linux-1.0.0-beta.10.2.2-first-install-linux.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-358/Y2Linux-1.0.0-beta.10.2.2-first-install-linux.zip",
+            "size": 376606726,
+            "downloads": 1
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "Y2Linux-1.0.0-beta.10.2.2-first-install-linux-arm64.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-358/Y2Linux-1.0.0-beta.10.2.2-first-install-linux-arm64.zip",
+            "size": 201509796,
+            "downloads": 1
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "Y2Linux-1.0.0-beta.10.2.2-first-install-linux-legacy.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-358/Y2Linux-1.0.0-beta.10.2.2-first-install-linux-legacy.zip",
+            "size": 148176823,
+            "downloads": 1
+          },
+          {
+            "platform": "macos",
+            "name": "Y2Linux-1.0.0-beta.10.2.2-first-install-macos.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-358/Y2Linux-1.0.0-beta.10.2.2-first-install-macos.zip",
+            "size": 184179438,
+            "downloads": 1
+          }
+        ]
+      },
+      "assets": [
+        {
+          "id": 971914845,
+          "name": "bootimg.img.gz",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-358/bootimg.img.gz",
+          "size": 7649172,
+          "download_count": 14,
+          "content_type": "application/gzip"
+        },
+        {
+          "id": 971915612,
+          "name": "linux-6.18.71.tar.xz",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-358/linux-6.18.71.tar.xz",
+          "size": 155635300,
+          "download_count": 2,
+          "content_type": "application/x-xz"
+        },
+        {
+          "id": 971919402,
+          "name": "manifest.json",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-358/manifest.json",
+          "size": 4272,
+          "download_count": 36,
+          "content_type": "application/json"
+        },
+        {
+          "id": 971919497,
+          "name": "manifest.sig",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-358/manifest.sig",
+          "size": 64,
+          "download_count": 36,
+          "content_type": "application/pgp-signature"
+        },
+        {
+          "id": 971919623,
+          "name": "recovery.img.gz",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-358/recovery.img.gz",
+          "size": 7649204,
+          "download_count": 13,
+          "content_type": "application/gzip"
+        },
+        {
+          "id": 971920654,
+          "name": "releases.json",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-358/releases.json",
+          "size": 303,
+          "download_count": 39,
+          "content_type": "application/json"
+        },
+        {
+          "id": 971920805,
+          "name": "releases.sig",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-358/releases.sig",
+          "size": 64,
+          "download_count": 38,
+          "content_type": "application/pgp-signature"
+        },
+        {
+          "id": 971920896,
+          "name": "rootfs.ext4.gz",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-358/rootfs.ext4.gz",
+          "size": 58868175,
+          "download_count": 15,
+          "content_type": "application/gzip"
+        },
+        {
+          "id": 971913039,
+          "name": "SHA256SUMS",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-358/SHA256SUMS",
+          "size": 1051,
+          "download_count": 3,
+          "content_type": "application/octet-stream"
+        },
+        {
+          "id": 971913040,
+          "name": "Y2Linux-1.0.0-beta.10.2.2-first-install.zip",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-358/Y2Linux-1.0.0-beta.10.2.2-first-install.zip",
+          "size": 75156227,
+          "download_count": 18,
+          "content_type": "application/zip"
+        },
+        {
+          "id": 971913045,
+          "name": "Y2Linux-1.0.0-beta.10.2.2-sources-buildroot-legal-info.tar",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-358/Y2Linux-1.0.0-beta.10.2.2-sources-buildroot-legal-info.tar",
+          "size": 22988800,
+          "download_count": 3,
+          "content_type": "application/x-tar"
+        },
+        {
+          "id": 971913044,
+          "name": "Y2Linux-build-packages-34df853b6e61.tar",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-358/Y2Linux-build-packages-34df853b6e61.tar",
+          "size": 285399040,
+          "download_count": 2,
+          "content_type": "application/x-tar"
+        },
+        {
+          "id": 971913043,
+          "name": "Y2Linux-sources-third-party-c635a6002fdb.tar",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-358/Y2Linux-sources-third-party-c635a6002fdb.tar",
+          "size": 389939200,
+          "download_count": 2,
+          "content_type": "application/x-tar"
+        },
+        {
+          "id": 971913138,
+          "name": "Y2Linux-sources-toolchain-15e882cc9f81.tar",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-358/Y2Linux-sources-toolchain-15e882cc9f81.tar",
+          "size": 142807040,
+          "download_count": 2,
+          "content_type": "application/x-tar"
+        }
+      ]
+    },
+    {
+      "id": 503819982,
+      "tag_name": "baseline-357",
+      "name": "Y2Linux 1.0 Beta 10.2.1",
+      "published_at": "2026-12-30T11:23:13Z",
+      "prerelease": false,
+      "html_url": "https://github.com/SchulzCode/Y2Linux/releases/tag/baseline-357",
+      "icon_url": "https://innioasis.app/assets/reborn_icon.jpg",
+      "icon_dark_url": "",
+      "body": "**Y2Linux 1.0 Beta 10.2.1**: fixes for problems you reported in Beta 10 and 10.2.\n\n## What's new\n**Files and library**\n- Deleting a song on the SD card works. It said \"This storage can't be written to\" before.\n- Files Not Read lists every file the player couldn't read, also after a quick scan.\n\n**Audiobooks**\n- Long books with many files or chapters scroll smoothly again.\n- A picture in the book's folder (cover.jpg, cover.png) shows in lists and Cover Flow too.\n- Books of one series stay together when the series is written differently, such as \"The Hunger Games\" and \"Hunger Games Series\".\n\n**Screen and skins**\n- Turning the screen on shows the current song at once, not the one from before.\n- Moving pictures in skins keep their speed while music is paused.\n- Scrolling up from the end of a settings page in a skin no longer moves the whole list by one row.\n- The charging screen of a switched-off player no longer flickers.\n- On some starts the display's settings didn't all arrive, and turning the screen off could then fail. The player now notices this and sets the display again.\n\n**Settings and battery**\n- This Player's Name, the name cars and headphones show, is in Settings \u2192 System \u2192 About, also with Bluetooth off.\n- The battery percentage goes down when the cable is in but the player isn't charging. It stood still before. Thanks to jonasevcik for this fix.\n\n## Known issues\n- On players with the GC9503V display, a rare freeze seconds after the start may be gone: we removed what we think caused it, but could not try it on such a player. If yours still freezes, please send an error report.\n- 1440p videos may stutter. Videos up to 1080p play well.\n- Pulling the SD card out in the middle of a sync has not been tried yet: leave the app first.\n- Music stops while an app is open. Apps can't use Bluetooth headphones or FM.\n- Some players use more battery than others while asleep, and some restart or switch off without a trace; the causes are not known yet.\n- Restore Previous System puts your apps back in their first order.\n- Something wrong? Send an error report (Settings \u2192 System \u2192 Error Reports). **Restore Previous System** (Settings \u2192 System \u2192 About, tap Version seven times, then Diagnostics) takes you back, with your data kept.\n\nMore details in plain words: **[Beta 10.2.1 report](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-10.2.1.md)**.\n\n<!-- github-only -->\n\n## More known issues\n- The fixes for damaged and slow SD cards from Beta 9.3.73 have not been tried with such cards on a real player yet. If a card behaves worse than before, please send an error report.\n- After another firmware the player can start without Internal Storage (the SD card works). To get it, install the stock firmware, start it once, then install Y2Linux.\n- A player whose Power button reads as pressed stays dark after Power Off but keeps using battery until the button is released or a charger is connected.\n- Why a station's stream pauses a couple of minutes after the screen goes off is not known yet; the player now plays on through those pauses.\n- A speaker that refused the player's volume keeps the player's own volume until it is forgotten and paired again.\n- On a genre's albums the **All Songs** tile in Cover Flow stays a plain colour (it opens the songs, it doesn't play them).\n- A skin that uses the new parts from 9.3.65 is greyed out on older players; update first.\n- A player without Wi-Fi yet can't update over the air: install this release with the Innioasis Updater CE, then copy `system.img` again.\n- On a player from the recent batch with factory data, Wi-Fi and Bluetooth use standard settings rather than the player's own factory calibration for now.\n- If music was paused long enough for Wi-Fi to switch off and you then start it again from the headphones with the screen off, turning the screen on can still cause one short Bluetooth dropout.\n- A car radio that shows its own fixed PIN and can't take one can't pair yet.\n- In some films the sound runs slightly ahead of the picture over time, depending on the file. If you see it, please open an issue and share one such file.\n- How an app sounds, and falling asleep while an app is open, have not been tried by many people yet.\n- In Big Type, Gilded Grove and Lowercase the large list font has no room left for Cyrillic; those rows use Reborn's font for it.\n\n## Already running Y2Linux\nSettings \u2192 System \u2192 Software Update \u2192 **Update Now**. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. (On Beta 9.2.8 and older: Settings \u2192 About & Updates \u2192 Check for Updates \u2192 **Update Now**.)\n\n## Install with the Innioasis Updater (easiest)\nThe community **Innioasis Updater CE** installs Y2Linux for you, on **Windows, macOS and Linux**. No SP Flash Tool needed.\n\n1. Download Innioasis Updater CE for your computer from [innioasis.app](https://innioasis.app/guide.html#download-updater) and open it.\n2. Choose **Y2**, then **Reborn (Y2Linux)** and the latest release.\n3. Click **Install / Restore**, switch the Y2 off and connect it when the updater asks. Wait until it confirms, then unplug.\n4. Connect the Y2 to the computer and **copy** `system.img` from the Innioasis Y2 firmware package v3.2.0 (or 3.2.8) into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nStep-by-step guides for each computer: [Reborn (Y2Linux) install guide](https://innioasis.app/guides/reborn-y2linux-y2.html). The way back to stock is in the updater too: choose **Y2** and **Original Software**.\n\n## Install with SP Flash Tool\nYou need SP Flash Tool v5.2032, a USB cable, **`Y2Linux-1.0.0-beta.10.2.1-first-install.zip`** below and the **Innioasis Y2 firmware package v3.2.0 or 3.2.8** (it is also your way back to stock).\n\n1. Unpack both.\n2. SP Flash Tool \u2192 **Download Only** \u2192 load `MT6582_Android_scatter.txt` **from the Y2Linux zip**. Exactly BOOTIMG, RECOVERY, ANDROID and USRDATA are ticked.\n3. Click Download and connect the switched-off Y2; wait for the green tick.\n4. Unplug and press Power: the player sets up its Internal Storage (a few seconds), then Y2Linux and Reborn start, music works.\n5. Connect the Y2 to the computer and **copy** (don't move) `system.img` from the Innioasis package into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nFull guide: [INSTALL](https://github.com/SchulzCode/Y2Linux/blob/main/docs/INSTALL.md) \u00b7 How updates work: [Recovery and updates](https://github.com/SchulzCode/Y2Linux/blob/main/docs/RECOVERY-AND-UPDATES.md) \u00b7 Storage: [Storage](https://github.com/SchulzCode/Y2Linux/blob/main/docs/STORAGE.md) \u00b7 [Videos](https://github.com/SchulzCode/Y2Linux/blob/main/docs/VIDEO.md) \u00b7 [FM radio](https://github.com/SchulzCode/Y2Linux/blob/main/docs/FM-RADIO.md) \u00b7 [Wi-Fi Share](https://github.com/SchulzCode/Y2Linux/blob/main/docs/WIFI-SHARE.md) \u00b7 [Buttons](https://github.com/SchulzCode/Y2Linux/blob/main/docs/BUTTONS.md) \u00b7 [Audiobooks](https://github.com/SchulzCode/Y2Linux/blob/main/docs/AUDIOBOOKS.md) \u00b7 Headphone settings: [Headphone output](https://github.com/SchulzCode/Y2Linux/blob/main/docs/HEADPHONE-OUTPUT.md) \u00b7 [Last.fm](https://github.com/SchulzCode/Y2Linux/blob/main/docs/LASTFM.md) \u00b7 [Error reports](https://github.com/SchulzCode/Y2Linux/blob/main/docs/ERROR-REPORTS.md) \u00b7 [Apps](https://github.com/SchulzCode/Y2Linux/blob/main/docs/APPS.md) and [making one](https://github.com/SchulzCode/Y2Linux/blob/main/docs/developer/APP-GUIDE.md) \u00b7 Skins: [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md) and [skin store](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/SKIN-STORE.md)\n\n## Fixed reports\nY2Reborn [#217](https://github.com/SchulzCode/Y2Reborn/issues/217), [#298](https://github.com/SchulzCode/Y2Reborn/issues/298), [#304](https://github.com/SchulzCode/Y2Reborn/issues/304), [#369](https://github.com/SchulzCode/Y2Reborn/issues/369), [#373](https://github.com/SchulzCode/Y2Reborn/issues/373), [#374](https://github.com/SchulzCode/Y2Reborn/issues/374), [#377](https://github.com/SchulzCode/Y2Reborn/issues/377), [#378](https://github.com/SchulzCode/Y2Reborn/issues/378); Y2Linux [#192](https://github.com/SchulzCode/Y2Linux/issues/192), [#214](https://github.com/SchulzCode/Y2Linux/issues/214), [#215](https://github.com/SchulzCode/Y2Linux/issues/215).\n\n## How it was tested\nThe platform gate and the 601 release image tests passed. On the developer's player (ST7701S display panel) most of these problems were first made to happen on Beta 10.2 and then checked again on this version: details in the report. The last build differs from the one with the full round of checks only in its number; it was installed as an update and checked briefly. Not tried on a player: Bluetooth headphones, sleep without the cable, battery use, players with the GC9503V display panel, and the charging screen of a player that is really switched off (its drawing was tried on the running player).\n\n## Files\n- `Y2Linux-1.0.0-beta.10.2.1-first-install.zip`: images, scatter files and checksums for SP Flash Tool. The data image has no SSH key (developers: `tools/production/first_owner.py`).\n- `manifest.json`, `manifest.sig`, `rootfs.ext4.gz`, `bootimg.img.gz`, `recovery.img.gz`: the signed over-the-air update (Ed25519 key `platform-v1-release-20261015`, sequence 26200).\n- `releases.json`, `releases.sig`: the signed list of releases players read (which release to install, from which tag, and any release that was withdrawn).\n- `Y2Linux-1.0.0-beta.10.2.1-sources-buildroot-legal-info.tar` (licences, manifests, this project's packages) and the third-party, toolchain and Linux sources linked below: corresponding sources. Our own code: Y2Linux and Y2Reborn at tag `baseline-357`. The video chip is driven by this project's own driver; no MediaTek video code is on the player. The speaker amplifier driver is Chris Hendrickson's GPL-2.0 AW87559 driver. The headphone profiles are AutoEq results (MIT, Jaakko Pasanen); their licence ships with them. The emoji and symbol fonts are Noto fonts under the SIL Open Font License 1.1.\n- `Y2Linux-build-packages-\u2026.tar`: the locked Alpine Linux build tools, for people who build Y2Linux themselves (`tools/build/prepare.py` fetches it when needed). Nothing in it is on the player.\n- `SHA256SUMS` for the attached files.\n\n<!-- /github-only -->\n",
+      "downloads": 25,
+      "mirror_downloads": 7,
+      "download_breakdown": {
+        "tag": "baseline-357",
+        "mirrors": "y1-community/y2linux-mirror",
+        "firmware": [
+          {
+            "name": "Y2Linux-1.0.0-beta.10.2.1-first-install.zip",
+            "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-357/Y2Linux-1.0.0-beta.10.2.1-first-install.zip",
+            "downloads": 19,
+            "mirror_downloads": 1
+          }
+        ],
+        "portable": [
+          {
+            "platform": "windows",
+            "name": "Y2Linux-1.0.0-beta.10.2.1-first-install-windows.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-357/Y2Linux-1.0.0-beta.10.2.1-first-install-windows.zip",
+            "size": 264667068,
+            "downloads": 1
+          },
+          {
+            "platform": "windows-legacy",
+            "name": "Y2Linux-1.0.0-beta.10.2.1-first-install-windows-legacy.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-357/Y2Linux-1.0.0-beta.10.2.1-first-install-windows-legacy.zip",
+            "size": 149760124,
+            "downloads": 1
+          },
+          {
+            "platform": "linux",
+            "name": "Y2Linux-1.0.0-beta.10.2.1-first-install-linux.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-357/Y2Linux-1.0.0-beta.10.2.1-first-install-linux.zip",
+            "size": 376604353,
+            "downloads": 1
+          },
+          {
+            "platform": "linux-arm64",
+            "name": "Y2Linux-1.0.0-beta.10.2.1-first-install-linux-arm64.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-357/Y2Linux-1.0.0-beta.10.2.1-first-install-linux-arm64.zip",
+            "size": 201507423,
+            "downloads": 1
+          },
+          {
+            "platform": "linux-legacy",
+            "name": "Y2Linux-1.0.0-beta.10.2.1-first-install-linux-legacy.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-357/Y2Linux-1.0.0-beta.10.2.1-first-install-linux-legacy.zip",
+            "size": 148174450,
+            "downloads": 1
+          },
+          {
+            "platform": "macos",
+            "name": "Y2Linux-1.0.0-beta.10.2.1-first-install-macos.zip",
+            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-357/Y2Linux-1.0.0-beta.10.2.1-first-install-macos.zip",
+            "size": 184177065,
+            "downloads": 1
+          }
+        ]
+      },
+      "assets": [
+        {
+          "id": 971234735,
+          "name": "bootimg.img.gz",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-357/bootimg.img.gz",
+          "size": 7649193,
+          "download_count": 36,
+          "content_type": "application/gzip"
+        },
+        {
+          "id": 971235776,
+          "name": "linux-6.18.71.tar.xz",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-357/linux-6.18.71.tar.xz",
+          "size": 155635300,
+          "download_count": 2,
+          "content_type": "application/x-xz"
+        },
+        {
+          "id": 971240846,
+          "name": "manifest.json",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-357/manifest.json",
+          "size": 4272,
+          "download_count": 72,
+          "content_type": "application/json"
+        },
+        {
+          "id": 971241011,
+          "name": "manifest.sig",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-357/manifest.sig",
+          "size": 64,
+          "download_count": 73,
+          "content_type": "application/pgp-signature"
+        },
+        {
+          "id": 971241121,
+          "name": "recovery.img.gz",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-357/recovery.img.gz",
+          "size": 7649209,
+          "download_count": 33,
+          "content_type": "application/gzip"
+        },
+        {
+          "id": 971241968,
+          "name": "releases.json",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-357/releases.json",
+          "size": 303,
+          "download_count": 73,
+          "content_type": "application/json"
+        },
+        {
+          "id": 971242081,
+          "name": "releases.sig",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-357/releases.sig",
+          "size": 64,
+          "download_count": 72,
+          "content_type": "application/pgp-signature"
+        },
+        {
+          "id": 971242199,
+          "name": "rootfs.ext4.gz",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-357/rootfs.ext4.gz",
+          "size": 58863860,
+          "download_count": 36,
+          "content_type": "application/gzip"
+        },
+        {
+          "id": 971232056,
+          "name": "SHA256SUMS",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-357/SHA256SUMS",
+          "size": 1051,
+          "download_count": 3,
+          "content_type": "application/octet-stream"
+        },
+        {
+          "id": 971232060,
+          "name": "Y2Linux-1.0.0-beta.10.2.1-first-install.zip",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-357/Y2Linux-1.0.0-beta.10.2.1-first-install.zip",
+          "size": 75161938,
+          "download_count": 18,
+          "content_type": "application/zip"
+        },
+        {
+          "id": 971232061,
+          "name": "Y2Linux-1.0.0-beta.10.2.1-sources-buildroot-legal-info.tar",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-357/Y2Linux-1.0.0-beta.10.2.1-sources-buildroot-legal-info.tar",
+          "size": 22988800,
+          "download_count": 3,
+          "content_type": "application/x-tar"
+        },
+        {
+          "id": 971232055,
+          "name": "Y2Linux-build-packages-34df853b6e61.tar",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-357/Y2Linux-build-packages-34df853b6e61.tar",
+          "size": 285399040,
+          "download_count": 2,
+          "content_type": "application/x-tar"
+        },
+        {
+          "id": 971232059,
+          "name": "Y2Linux-sources-third-party-c635a6002fdb.tar",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-357/Y2Linux-sources-third-party-c635a6002fdb.tar",
+          "size": 389939200,
+          "download_count": 2,
+          "content_type": "application/x-tar"
+        },
+        {
+          "id": 971232198,
+          "name": "Y2Linux-sources-toolchain-15e882cc9f81.tar",
+          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-357/Y2Linux-sources-toolchain-15e882cc9f81.tar",
+          "size": 142807040,
+          "download_count": 2,
+          "content_type": "application/x-tar"
+        }
+      ]
+    },
+    {
       "id": 503144359,
       "tag_name": "baseline-354",
       "name": "Y2Linux 1.0 Beta 10.2",
@@ -3056,8 +3883,8 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://innioasis.app/assets/reborn_icon.jpg",
       "icon_dark_url": "",
       "body": "**Y2Linux 1.0 Beta 10.2**: a newer base for your Y2.\n\nMenus, settings and features stay as they were in Beta 10.1. The parts underneath are up to date.\n\n## What's new\nCopying music from your computer is a little faster: 16.0 MB/s instead of 14.5 over USB in our test. The rest of this release is upgrades:\n\n- **Linux** 6.18.56 \u2192 6.18.71\n- **USB file transfer** (uMTP-Responder) development version of 3 October 2026 (after 1.8.1) \u2192 2.0.0\n- **Sound and video**: FFmpeg 9.0.2 \u2192 9.0.3\n- **Bluetooth**: BlueZ 5.87 \u2192 5.88\n- **Graphics**: Mesa 26.2.4 \u2192 26.2.8, expat 2.9.0 \u2192 2.11.0\n- **Secure connections and network**: OpenSSL 4.0.3 \u2192 4.0.4, curl 8.22.0 \u2192 8.24.0, CA certificates 20260816 \u2192 20260816+nmu1, Dropbear 2026.94 \u2192 2026.95, OpenSSH 10.6p1 \u2192 10.6p2, iperf3 3.22 \u2192 3.22.2\n- **SD cards**: exfatprogs 1.4.3 \u2192 1.4.5\n- **Library database**: SQLite 3.54.0 \u2192 3.55.0\n- **System**: D-Bus 1.16.2 \u2192 1.16.6, GLib 2.90.1 \u2192 2.90.3, zlib 1.3.2 \u2192 1.4, PCRE2 10.49 \u2192 10.50, libffi 3.8.0 \u2192 3.8.3, procps-ng 4.0.7 \u2192 4.0.8\n\nComing from an older version? Everything new in [Beta 10](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-10.md) and [Beta 10.1](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-10.1.md) is in here too: the app drawer, the skins gallery, the new Settings, and apps that can add music.\n\n## Known issues\n- 1440p videos may stutter more than before. Videos up to 1080p played well.\n- This version has been tried on one player so far, and not yet with Bluetooth headphones. If something got worse, please send an error report.\n- Syncing in an app works while the app is open, also with the screen off. Pulling the SD card out in the middle of a sync has not been tried yet: leave the app first.\n- Music stops while an app is open. Apps can't use Bluetooth headphones or FM.\n- Some players use more battery than others while asleep; the cause is not known yet.\n- Restore Previous System puts your apps back in their first order.\n- Something wrong? Send an error report (Settings \u2192 System \u2192 Error Reports). **Restore Previous System** (Settings \u2192 System \u2192 About, tap Version seven times, then Diagnostics) takes you back, with your data kept.\n\nMore details in plain words: **[Beta 10.2 report](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-10.2.md)**.\n\n<!-- github-only -->\n\n## More known issues\n- The fixes for damaged and slow SD cards from Beta 9.3.73 have not been tried with such cards on a real player yet. If a card behaves worse than before, please send an error report.\n- After another firmware the player can start without Internal Storage (the SD card works). To get it, install the stock firmware, start it once, then install Y2Linux.\n- A player whose Power button reads as pressed stays dark after Power Off but keeps using battery until the button is released or a charger is connected.\n- Why a station's stream pauses a couple of minutes after the screen goes off is not known yet; the player now plays on through those pauses.\n- A speaker that refused the player's volume keeps the player's own volume until it is forgotten and paired again.\n- On a genre's albums the **All Songs** tile in Cover Flow stays a plain colour (it opens the songs, it doesn't play them).\n- A skin that uses the new parts from 9.3.65 is greyed out on older players; update first.\n- A player without Wi-Fi yet can't update over the air: install this release with the Innioasis Updater CE, then copy `system.img` again.\n- On a player from the recent batch with factory data, Wi-Fi and Bluetooth use standard settings rather than the player's own factory calibration for now.\n- If music was paused long enough for Wi-Fi to switch off and you then start it again from the headphones with the screen off, turning the screen on can still cause one short Bluetooth dropout.\n- A car radio that shows its own fixed PIN and can't take one can't pair yet.\n- In some films the sound runs slightly ahead of the picture over time, depending on the file. If you see it, please open an issue and share one such file.\n- How an app sounds, and falling asleep while an app is open, have not been tried by many people yet.\n- In Big Type, Gilded Grove and Lowercase the large list font has no room left for Cyrillic; those rows use Reborn's font for it.\n\n## Already running Y2Linux\nSettings \u2192 System \u2192 Software Update \u2192 **Update Now**. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. (On Beta 9.2.8 and older: Settings \u2192 About & Updates \u2192 Check for Updates \u2192 **Update Now**.)\n\n## Install with the Innioasis Updater (easiest)\nThe community **Innioasis Updater CE** installs Y2Linux for you, on **Windows, macOS and Linux**. No SP Flash Tool needed.\n\n1. Download Innioasis Updater CE for your computer from [innioasis.app](https://innioasis.app/guide.html#download-updater) and open it.\n2. Choose **Y2**, then **Reborn (Y2Linux)** and the latest release.\n3. Click **Install / Restore**, switch the Y2 off and connect it when the updater asks. Wait until it confirms, then unplug.\n4. Connect the Y2 to the computer and **copy** `system.img` from the Innioasis Y2 firmware package v3.2.0 (or 3.2.8) into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nStep-by-step guides for each computer: [Reborn (Y2Linux) install guide](https://innioasis.app/guides/reborn-y2linux-y2.html). The way back to stock is in the updater too: choose **Y2** and **Original Software**.\n\n## Install with SP Flash Tool\nYou need SP Flash Tool v5.2032, a USB cable, **`Y2Linux-1.0.0-beta.10.2-first-install.zip`** below and the **Innioasis Y2 firmware package v3.2.0 or 3.2.8** (it is also your way back to stock).\n\n1. Unpack both.\n2. SP Flash Tool \u2192 **Download Only** \u2192 load `MT6582_Android_scatter.txt` **from the Y2Linux zip**. Exactly BOOTIMG, RECOVERY, ANDROID and USRDATA are ticked.\n3. Click Download and connect the switched-off Y2; wait for the green tick.\n4. Unplug and press Power: the player sets up its Internal Storage (a few seconds), then Y2Linux and Reborn start, music works.\n5. Connect the Y2 to the computer and **copy** (don't move) `system.img` from the Innioasis package into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nFull guide: [INSTALL](https://github.com/SchulzCode/Y2Linux/blob/main/docs/INSTALL.md) \u00b7 How updates work: [Recovery and updates](https://github.com/SchulzCode/Y2Linux/blob/main/docs/RECOVERY-AND-UPDATES.md) \u00b7 Storage: [Storage](https://github.com/SchulzCode/Y2Linux/blob/main/docs/STORAGE.md) \u00b7 [Videos](https://github.com/SchulzCode/Y2Linux/blob/main/docs/VIDEO.md) \u00b7 [FM radio](https://github.com/SchulzCode/Y2Linux/blob/main/docs/FM-RADIO.md) \u00b7 [Wi-Fi Share](https://github.com/SchulzCode/Y2Linux/blob/main/docs/WIFI-SHARE.md) \u00b7 [Buttons](https://github.com/SchulzCode/Y2Linux/blob/main/docs/BUTTONS.md) \u00b7 [Audiobooks](https://github.com/SchulzCode/Y2Linux/blob/main/docs/AUDIOBOOKS.md) \u00b7 Headphone settings: [Headphone output](https://github.com/SchulzCode/Y2Linux/blob/main/docs/HEADPHONE-OUTPUT.md) \u00b7 [Last.fm](https://github.com/SchulzCode/Y2Linux/blob/main/docs/LASTFM.md) \u00b7 [Error reports](https://github.com/SchulzCode/Y2Linux/blob/main/docs/ERROR-REPORTS.md) \u00b7 [Apps](https://github.com/SchulzCode/Y2Linux/blob/main/docs/APPS.md) and [making one](https://github.com/SchulzCode/Y2Linux/blob/main/docs/developer/APP-GUIDE.md) \u00b7 Skins: [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md) and [skin store](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/SKIN-STORE.md)\n\n## More upgrades, for developers\n- **Rust crates in Y2Linux and Reborn**: serde 1.0.228 \u2192 1.0.230, serde_json 1.0.145 \u2192 1.0.157, libc 0.2.177 \u2192 0.2.192, tar 0.4.44 \u2192 0.4.47, flate2 1.1.5 \u2192 1.2.0, dbus 0.9.9 \u2192 0.9.12. In Y2Linux also regex 1.13.1 \u2192 1.13.2.\n- **Build system**: Buildroot 2026.08 \u2192 2026.08.3.\n\n## How it was tested\nThe platform gate and the 591 release image tests passed. This very build was installed as an update on the developer's player (ST7701S display panel): file operations over USB with a 64 MiB file identical after copying both ways; MP3, FLAC up to 96 kHz, AAC and WAV with pause, resume and seek; ten videos, nine with at most one dropped frame and one in 1440p that dropped 11 to 19 frames in 10 seconds (3 in one run on Beta 10.1); one deep sleep of 42 seconds with the cable in; Wi-Fi, secure connections, the SD card, a Bluetooth scan, menus and two apps. One short sound gap at the start of a 1080p video did not come back in eight more starts. Not tried on a player: Bluetooth headphones, sleep without the cable, battery use, players with the GC9503V display panel, repairing an exFAT card, and Restore Previous System from this version.\n\n## Files\n- `Y2Linux-1.0.0-beta.10.2-first-install.zip`: images, scatter files and checksums for SP Flash Tool. The data image has no SSH key (developers: `tools/production/first_owner.py`).\n- `manifest.json`, `manifest.sig`, `rootfs.ext4.gz`, `bootimg.img.gz`, `recovery.img.gz`: the signed over-the-air update (Ed25519 key `platform-v1-release-20261015`, sequence 25900).\n- `releases.json`, `releases.sig`: the signed list of releases players read (which release to install, from which tag, and any release that was withdrawn).\n- `Y2Linux-1.0.0-beta.10.2-sources-buildroot-legal-info.tar` (licences, manifests, this project's packages) and the third-party, toolchain and Linux sources linked below: corresponding sources. Our own code: Y2Linux and Y2Reborn at tag `baseline-354`. The video chip is driven by this project's own driver; no MediaTek video code is on the player. The speaker amplifier driver is Chris Hendrickson's GPL-2.0 AW87559 driver. The headphone profiles are AutoEq results (MIT, Jaakko Pasanen); their licence ships with them. The emoji and symbol fonts are Noto fonts under the SIL Open Font License 1.1.\n- `Y2Linux-build-packages-\u2026.tar`: the locked Alpine Linux build tools, for people who build Y2Linux themselves (`tools/build/prepare.py` fetches it when needed). Nothing in it is on the player.\n- `SHA256SUMS` for the attached files.\n\n<!-- /github-only -->\n",
-      "downloads": 111,
-      "mirror_downloads": 10,
+      "downloads": 129,
+      "mirror_downloads": 12,
       "download_breakdown": {
         "tag": "baseline-354",
         "mirrors": "y1-community/y2linux-mirror",
@@ -3065,7 +3892,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "Y2Linux-1.0.0-beta.10.2-first-install.zip",
             "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-354/Y2Linux-1.0.0-beta.10.2-first-install.zip",
-            "downloads": 102,
+            "downloads": 118,
             "mirror_downloads": 1
           }
         ],
@@ -3075,7 +3902,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
             "name": "Y2Linux-1.0.0-beta.10.2-first-install-windows.zip",
             "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-354/Y2Linux-1.0.0-beta.10.2-first-install-windows.zip",
             "size": 264660918,
-            "downloads": 1
+            "downloads": 3
           },
           {
             "platform": "windows-legacy",
@@ -3120,7 +3947,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "bootimg.img.gz",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-354/bootimg.img.gz",
           "size": 7649300,
-          "download_count": 123,
+          "download_count": 149,
           "content_type": "application/gzip"
         },
         {
@@ -3136,7 +3963,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "manifest.json",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-354/manifest.json",
           "size": 4313,
-          "download_count": 348,
+          "download_count": 397,
           "content_type": "application/json"
         },
         {
@@ -3144,7 +3971,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "manifest.sig",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-354/manifest.sig",
           "size": 64,
-          "download_count": 351,
+          "download_count": 400,
           "content_type": "application/pgp-signature"
         },
         {
@@ -3152,7 +3979,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "recovery.img.gz",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-354/recovery.img.gz",
           "size": 7649322,
-          "download_count": 123,
+          "download_count": 148,
           "content_type": "application/gzip"
         },
         {
@@ -3160,7 +3987,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "releases.json",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-354/releases.json",
           "size": 301,
-          "download_count": 364,
+          "download_count": 413,
           "content_type": "application/json"
         },
         {
@@ -3168,7 +3995,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "releases.sig",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-354/releases.sig",
           "size": 64,
-          "download_count": 364,
+          "download_count": 410,
           "content_type": "application/pgp-signature"
         },
         {
@@ -3176,7 +4003,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rootfs.ext4.gz",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-354/rootfs.ext4.gz",
           "size": 58852609,
-          "download_count": 125,
+          "download_count": 150,
           "content_type": "application/gzip"
         },
         {
@@ -3192,7 +4019,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "Y2Linux-1.0.0-beta.10.2-first-install.zip",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-354/Y2Linux-1.0.0-beta.10.2-first-install.zip",
           "size": 75151611,
-          "download_count": 101,
+          "download_count": 117,
           "content_type": "application/zip"
         },
         {
@@ -3239,8 +4066,8 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://innioasis.app/assets/reborn_icon.jpg",
       "icon_dark_url": "",
       "body": "**Y2Linux 1.0 Beta 10.1**: apps can now bring music onto your Y2.\n\nThis is a small step that opens a door: until now no app could add a song, so nobody could build one that syncs with a music server.\n\n## What's new\n- **Apps can add music**, if you allow it. An app gets one folder of its own, **App Music**, on Internal Storage or on the SD card, whichever you choose. It can add, replace and delete songs there and nowhere else: your own music stays out of its reach.\n- **You see it before you install**: \"Can add music in its own folder\".\n- **Leave the app, and the songs are in your library**, with covers and playlists. If you remove the app, its music stays.\n- **There is no sync app in the store yet.** This release makes them possible. Makers find a guide and a working example for Navidrome and other Subsonic servers in [Sync apps](https://github.com/SchulzCode/Y2Linux/blob/main/docs/developer/SYNC-APPS.md).\n\nComing from an older version? Everything new in [Beta 10](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-10.md) is in here too: the app drawer, the skins gallery and the new Settings.\n\n## Known issues\n- Syncing works while the app is open, also with the screen off. Leaving the app ends it, and the next sync goes on from there.\n- Pulling the SD card out in the middle of a sync has not been tried yet. Leave the app first.\n- Music stops while an app is open. Apps can't use Bluetooth headphones or FM.\n- Some players use more battery than others while asleep; the cause is not known yet.\n- Restore Previous System puts your apps back in their first order.\n- Something wrong? Send an error report (Settings \u2192 System \u2192 Error Reports). **Restore Previous System** (Settings \u2192 System \u2192 About, tap Version seven times, then Diagnostics) takes you back, with your data kept.\n\nMore details in plain words: **[Beta 10.1 report](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-10.1.md)**.\n\n<!-- github-only -->\n\n## More known issues\n- The fixes for damaged and slow SD cards from Beta 9.3.73 have not been tried with such cards on a real player yet. If a card behaves worse than before, please send an error report.\n- After another firmware the player can start without Internal Storage (the SD card works). To get it, install the stock firmware, start it once, then install Y2Linux.\n- A player whose Power button reads as pressed stays dark after Power Off but keeps using battery until the button is released or a charger is connected.\n- Why a station's stream pauses a couple of minutes after the screen goes off is not known yet; the player now plays on through those pauses.\n- A speaker that refused the player's volume keeps the player's own volume until it is forgotten and paired again.\n- On a genre's albums the **All Songs** tile in Cover Flow stays a plain colour (it opens the songs, it doesn't play them).\n- A skin that uses the new parts from 9.3.65 is greyed out on older players; update first.\n- A player without Wi-Fi yet can't update over the air: install this release with the Innioasis Updater CE, then copy `system.img` again.\n- On a player from the recent batch with factory data, Wi-Fi and Bluetooth use standard settings rather than the player's own factory calibration for now.\n- If music was paused long enough for Wi-Fi to switch off and you then start it again from the headphones with the screen off, turning the screen on can still cause one short Bluetooth dropout.\n- A car radio that shows its own fixed PIN and can't take one can't pair yet.\n- In some films the sound runs slightly ahead of the picture over time, depending on the file. If you see it, please open an issue and share one such file.\n- How an app sounds, and falling asleep while an app is open, have not been tried by many people yet.\n- In Big Type, Gilded Grove and Lowercase the large list font has no room left for Cyrillic; those rows use Reborn's font for it.\n\n## Already running Y2Linux\nSettings \u2192 System \u2192 Software Update \u2192 **Update Now**. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. (On Beta 9.2.8 and older: Settings \u2192 About & Updates \u2192 Check for Updates \u2192 **Update Now**.)\n\n## Install with the Innioasis Updater (easiest)\nThe community **Innioasis Updater CE** installs Y2Linux for you, on **Windows, macOS and Linux**. No SP Flash Tool needed.\n\n1. Download Innioasis Updater CE for your computer from [innioasis.app](https://innioasis.app/guide.html#download-updater) and open it.\n2. Choose **Y2**, then **Reborn (Y2Linux)** and the latest release.\n3. Click **Install / Restore**, switch the Y2 off and connect it when the updater asks. Wait until it confirms, then unplug.\n4. Connect the Y2 to the computer and **copy** `system.img` from the Innioasis Y2 firmware package v3.2.0 (or 3.2.8) into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nStep-by-step guides for each computer: [Reborn (Y2Linux) install guide](https://innioasis.app/guides/reborn-y2linux-y2.html). The way back to stock is in the updater too: choose **Y2** and **Original Software**.\n\n## Install with SP Flash Tool\nYou need SP Flash Tool v5.2032, a USB cable, **`Y2Linux-1.0.0-beta.10.1-first-install.zip`** below and the **Innioasis Y2 firmware package v3.2.0 or 3.2.8** (it is also your way back to stock).\n\n1. Unpack both.\n2. SP Flash Tool \u2192 **Download Only** \u2192 load `MT6582_Android_scatter.txt` **from the Y2Linux zip**. Exactly BOOTIMG, RECOVERY, ANDROID and USRDATA are ticked.\n3. Click Download and connect the switched-off Y2; wait for the green tick.\n4. Unplug and press Power: the player sets up its Internal Storage (a few seconds), then Y2Linux and Reborn start, music works.\n5. Connect the Y2 to the computer and **copy** (don't move) `system.img` from the Innioasis package into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nFull guide: [INSTALL](https://github.com/SchulzCode/Y2Linux/blob/main/docs/INSTALL.md) \u00b7 How updates work: [Recovery and updates](https://github.com/SchulzCode/Y2Linux/blob/main/docs/RECOVERY-AND-UPDATES.md) \u00b7 Storage: [Storage](https://github.com/SchulzCode/Y2Linux/blob/main/docs/STORAGE.md) \u00b7 [Videos](https://github.com/SchulzCode/Y2Linux/blob/main/docs/VIDEO.md) \u00b7 [FM radio](https://github.com/SchulzCode/Y2Linux/blob/main/docs/FM-RADIO.md) \u00b7 [Wi-Fi Share](https://github.com/SchulzCode/Y2Linux/blob/main/docs/WIFI-SHARE.md) \u00b7 [Buttons](https://github.com/SchulzCode/Y2Linux/blob/main/docs/BUTTONS.md) \u00b7 [Audiobooks](https://github.com/SchulzCode/Y2Linux/blob/main/docs/AUDIOBOOKS.md) \u00b7 Headphone settings: [Headphone output](https://github.com/SchulzCode/Y2Linux/blob/main/docs/HEADPHONE-OUTPUT.md) \u00b7 [Last.fm](https://github.com/SchulzCode/Y2Linux/blob/main/docs/LASTFM.md) \u00b7 [Error reports](https://github.com/SchulzCode/Y2Linux/blob/main/docs/ERROR-REPORTS.md) \u00b7 [Apps](https://github.com/SchulzCode/Y2Linux/blob/main/docs/APPS.md) and [making one](https://github.com/SchulzCode/Y2Linux/blob/main/docs/developer/APP-GUIDE.md) \u00b7 Skins: [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md) and [skin store](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/SKIN-STORE.md)\n\n## For app makers\n- New permission `music` with program interface 3 (`\"api\": 3`): add, replace, list and delete music in the app's own folder, `App Music/<id>`, on Internal Storage and the SD card. The player writes the files, so a load that is cut short leaves no half song. Older players say that such an app needs a newer Y2Linux.\n- New in the SDK: loading files of any size, a page to choose the storage, reading JSON, and a simulator with a full, missing or damaged card.\n- [Sync apps](https://github.com/SchulzCode/Y2Linux/blob/main/docs/developer/SYNC-APPS.md): the guide, what the store looks for, and a whole example ([Music Sync](https://github.com/SchulzCode/Y2Linux/tree/main/sdk/music-sync)) with a small server to try it with. You may copy both.\n- Apps with interface 2 work as before.\n\n## How it was tested\nThe platform gate, the Reborn tests, the SDK tests and the release image tests passed. On the developer's player, with the Music Sync example: 300 MB onto the SD card in about 12 seconds and onto Internal Storage in about 10; ten songs from a public Navidrome server over Wi-Fi, most of them with the screen off; leaving the app, ending it and cutting the connection in the middle of a song (nothing half was left); a full Internal Storage; new, changed and removed songs and a playlist with its cover in the library afterwards. The release build itself was installed on that player over the air: a sync went on by itself after Wi-Fi was gone for some seconds, its songs were in the library, and Pinwork, an app made before this release, still opens. Not tried on a player: pulling the SD card during a sync, a full SD card, and what a long sync takes from the battery.\n\n## Files\n- `Y2Linux-1.0.0-beta.10.1-first-install.zip`: images, scatter files and checksums for SP Flash Tool. The data image has no SSH key (developers: `tools/production/first_owner.py`).\n- `manifest.json`, `manifest.sig`, `rootfs.ext4.gz`, `bootimg.img.gz`, `recovery.img.gz`: the signed over-the-air update (Ed25519 key `platform-v1-release-20261015`, sequence 25800).\n- `releases.json`, `releases.sig`: the signed list of releases players read (which release to install, from which tag, and any release that was withdrawn).\n- `Y2Linux-1.0.0-beta.10.1-sources-buildroot-legal-info.tar` (licences, manifests, this project's packages) and the third-party, toolchain and Linux sources linked below: corresponding sources. Our own code: Y2Linux and Y2Reborn at tag `baseline-353`. The video chip is driven by this project's own driver; no MediaTek video code is on the player. The speaker amplifier driver is Chris Hendrickson's GPL-2.0 AW87559 driver. The headphone profiles are AutoEq results (MIT, Jaakko Pasanen); their licence ships with them. The emoji and symbol fonts are Noto fonts under the SIL Open Font License 1.1.\n- `Y2Linux-build-packages-\u2026.tar`: the locked Alpine Linux build tools, for people who build Y2Linux themselves (`tools/build/prepare.py` fetches it when needed). Nothing in it is on the player.\n- `SHA256SUMS` for the attached files.\n\n<!-- /github-only -->\n",
-      "downloads": 107,
-      "mirror_downloads": 9,
+      "downloads": 111,
+      "mirror_downloads": 10,
       "download_breakdown": {
         "tag": "baseline-353",
         "mirrors": "y1-community/y2linux-mirror",
@@ -3248,7 +4075,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "Y2Linux-1.0.0-beta.10.1-first-install.zip",
             "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-353/Y2Linux-1.0.0-beta.10.1-first-install.zip",
-            "downloads": 99,
+            "downloads": 102,
             "mirror_downloads": 1
           }
         ],
@@ -3258,7 +4085,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
             "name": "Y2Linux-1.0.0-beta.10.1-first-install-windows.zip",
             "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-353/Y2Linux-1.0.0-beta.10.1-first-install-windows.zip",
             "size": 264475906,
-            "downloads": 1
+            "downloads": 2
           },
           {
             "platform": "windows-legacy",
@@ -3303,7 +4130,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "bootimg.img.gz",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-353/bootimg.img.gz",
           "size": 7615427,
-          "download_count": 136,
+          "download_count": 143,
           "content_type": "application/gzip"
         },
         {
@@ -3319,7 +4146,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "manifest.json",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-353/manifest.json",
           "size": 4267,
-          "download_count": 305,
+          "download_count": 312,
           "content_type": "application/json"
         },
         {
@@ -3327,7 +4154,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "manifest.sig",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-353/manifest.sig",
           "size": 64,
-          "download_count": 299,
+          "download_count": 306,
           "content_type": "application/pgp-signature"
         },
         {
@@ -3335,7 +4162,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "recovery.img.gz",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-353/recovery.img.gz",
           "size": 7615440,
-          "download_count": 133,
+          "download_count": 138,
           "content_type": "application/gzip"
         },
         {
@@ -3359,7 +4186,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rootfs.ext4.gz",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-353/rootfs.ext4.gz",
           "size": 58726744,
-          "download_count": 132,
+          "download_count": 137,
           "content_type": "application/gzip"
         },
         {
@@ -3375,7 +4202,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "Y2Linux-1.0.0-beta.10.1-first-install.zip",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-353/Y2Linux-1.0.0-beta.10.1-first-install.zip",
           "size": 74969862,
-          "download_count": 98,
+          "download_count": 101,
           "content_type": "application/zip"
         },
         {
@@ -3422,8 +4249,8 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://innioasis.app/assets/reborn_icon.jpg",
       "icon_dark_url": "",
       "body": "**Y2Linux 1.0 Beta 10**: apps, skins, and a new look for finding your way around.\n\nYour Y2 is now more than a music player. It has a store for skins, a store for apps, a kit to make your own apps, and menus laid out again from the ground up.\n\n## Apps\n- **App drawer.** Hold **Back** on Home and your apps are there. Hold Select on one to update, move or remove it.\n- **Get Apps** has the first two: **Pinwork**, a game about music boxes, and **Cartridge**, which plays your own Game Boy games (it comes without any).\n- **Apps can't change your music or settings.** You see what an app may use before you install it, and it gets nothing else.\n- **Make your own** with the SDK: examples, a simulator on your computer and a [guide](https://github.com/SchulzCode/Y2Linux/blob/main/docs/developer/APP-GUIDE.md). Then [submit it](https://schulzcode.github.io/Y2Reborn/apps/submit.html).\n\n## Skins\n- **Settings \u2192 Skins** shows a picture of every look: turn the wheel, press Select. **Get Skins** has the community's skins over Wi-Fi. Made one? [Share it](https://schulzcode.github.io/Y2Reborn/skins/submit.html).\n\n## Settings\n- **Two halves on every page of settings**: the settings on the left, and beside them how the one you are on is set and what it does.\n\n## Music, videos, audiobooks and podcasts\n- **They all browse alike**: Continue, folders, and how much is left on every row. **Podcasts** have their own place, films remember where you stopped, and Search finds both.\n- **Delete\u2026** (hold Select) removes a song, film, episode or book of one file, after asking.\n- **Go to Artist** asks which one when a song has several. **Album Artists** has its own row in Music. Favorite artists stand first.\n- Select **whole albums, artists and genres** together.\n- **Settings \u2192 Home & Lists**: sort genres by size, keep \"The\" and \"A\" when sorting, leave out Play All and Shuffle All, hide Now Playing on Home.\n- **Files Not Read** (Settings \u2192 Music & Storage) lists files a scan could not open. A book can hide its chapters.\n\n## Where things moved\n- **Apps**: hold Back on Home. **Skin**: Settings \u2192 Skins.\n- **Home Menu, Cover Flow, Sorting**: Settings \u2192 Home & Lists.\n- **Storage, Wi-Fi Share, Last.fm, Scan for Music**: Settings \u2192 Music & Storage.\n- **Battery Saver**: Settings \u2192 Display & Battery. **Smooth Scrolling, Letters**: Settings \u2192 Buttons & Wheel \u2192 Scrolling.\n- **Hide FM Radio**: hold Select on FM Radio in Radio.\n\n## Fixed\n- Changed buttons were lost when you pressed Back before saving; Back now goes to Save Changes first.\n- An audiobook with a cover no longer shows up among the videos, and films without tags have a proper name.\n\n## Known issues\n- Music stops while an app is open. Apps can't use Bluetooth headphones or FM.\n- Some players use more battery than others while asleep; the cause is not known yet.\n- Restore Previous System puts your apps back in their first order.\n- Something wrong? Send an error report (Settings \u2192 System \u2192 Error Reports). **Restore Previous System** (Settings \u2192 System \u2192 About, tap Version seven times, then Diagnostics) takes you back, with your data kept.\n\nMore details in plain words: **[Beta 10 report](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-10.md)**.\n\n<!-- github-only -->\n\n## More known issues\n- The fixes for damaged and slow SD cards from Beta 9.3.73 have not been tried with such cards on a real player yet. If a card behaves worse than before, please send an error report.\n- After another firmware the player can start without Internal Storage (the SD card works). To get it, install the stock firmware, start it once, then install Y2Linux.\n- A player whose Power button reads as pressed stays dark after Power Off but keeps using battery until the button is released or a charger is connected.\n- Why a station's stream pauses a couple of minutes after the screen goes off is not known yet; the player now plays on through those pauses.\n- A speaker that refused the player's volume keeps the player's own volume until it is forgotten and paired again.\n- On a genre's albums the **All Songs** tile in Cover Flow stays a plain colour (it opens the songs, it doesn't play them).\n- A skin that uses the new parts from 9.3.65 is greyed out on older players; update first.\n- A player without Wi-Fi yet can't update over the air: install this release with the Innioasis Updater CE, then copy `system.img` again.\n- On a player from the recent batch with factory data, Wi-Fi and Bluetooth use standard settings rather than the player's own factory calibration for now.\n- If music was paused long enough for Wi-Fi to switch off and you then start it again from the headphones with the screen off, turning the screen on can still cause one short Bluetooth dropout.\n- A car radio that shows its own fixed PIN and can't take one can't pair yet.\n- In some films the sound runs slightly ahead of the picture over time, depending on the file. If you see it, please open an issue and share one such file.\n- How an app sounds, and falling asleep while an app is open, have not been tried by many people yet.\n- In Big Type, Gilded Grove and Lowercase the large list font has no room left for Cyrillic; those rows use Reborn's font for it.\n\n## Already running Y2Linux\nSettings \u2192 System \u2192 Software Update \u2192 **Update Now**. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. (On Beta 9.2.8 and older: Settings \u2192 About & Updates \u2192 Check for Updates \u2192 **Update Now**.)\n\n## Install with the Innioasis Updater (easiest)\nThe community **Innioasis Updater CE** installs Y2Linux for you, on **Windows, macOS and Linux**. No SP Flash Tool needed.\n\n1. Download Innioasis Updater CE for your computer from [innioasis.app](https://innioasis.app/guide.html#download-updater) and open it.\n2. Choose **Y2**, then **Reborn (Y2Linux)** and the latest release.\n3. Click **Install / Restore**, switch the Y2 off and connect it when the updater asks. Wait until it confirms, then unplug.\n4. Connect the Y2 to the computer and **copy** `system.img` from the Innioasis Y2 firmware package v3.2.0 (or 3.2.8) into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nStep-by-step guides for each computer: [Reborn (Y2Linux) install guide](https://innioasis.app/guides/reborn-y2linux-y2.html). The way back to stock is in the updater too: choose **Y2** and **Original Software**.\n\n## Install with SP Flash Tool\nYou need SP Flash Tool v5.2032, a USB cable, **`Y2Linux-1.0.0-beta.10-first-install.zip`** below and the **Innioasis Y2 firmware package v3.2.0 or 3.2.8** (it is also your way back to stock).\n\n1. Unpack both.\n2. SP Flash Tool \u2192 **Download Only** \u2192 load `MT6582_Android_scatter.txt` **from the Y2Linux zip**. Exactly BOOTIMG, RECOVERY, ANDROID and USRDATA are ticked.\n3. Click Download and connect the switched-off Y2; wait for the green tick.\n4. Unplug and press Power: the player sets up its Internal Storage (a few seconds), then Y2Linux and Reborn start, music works.\n5. Connect the Y2 to the computer and **copy** (don't move) `system.img` from the Innioasis package into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nFull guide: [INSTALL](https://github.com/SchulzCode/Y2Linux/blob/main/docs/INSTALL.md) \u00b7 How updates work: [Recovery and updates](https://github.com/SchulzCode/Y2Linux/blob/main/docs/RECOVERY-AND-UPDATES.md) \u00b7 Storage: [Storage](https://github.com/SchulzCode/Y2Linux/blob/main/docs/STORAGE.md) \u00b7 [Videos](https://github.com/SchulzCode/Y2Linux/blob/main/docs/VIDEO.md) \u00b7 [FM radio](https://github.com/SchulzCode/Y2Linux/blob/main/docs/FM-RADIO.md) \u00b7 [Wi-Fi Share](https://github.com/SchulzCode/Y2Linux/blob/main/docs/WIFI-SHARE.md) \u00b7 [Buttons](https://github.com/SchulzCode/Y2Linux/blob/main/docs/BUTTONS.md) \u00b7 [Audiobooks](https://github.com/SchulzCode/Y2Linux/blob/main/docs/AUDIOBOOKS.md) \u00b7 Headphone settings: [Headphone output](https://github.com/SchulzCode/Y2Linux/blob/main/docs/HEADPHONE-OUTPUT.md) \u00b7 [Last.fm](https://github.com/SchulzCode/Y2Linux/blob/main/docs/LASTFM.md) \u00b7 [Error reports](https://github.com/SchulzCode/Y2Linux/blob/main/docs/ERROR-REPORTS.md) \u00b7 [Apps](https://github.com/SchulzCode/Y2Linux/blob/main/docs/APPS.md) and [making one](https://github.com/SchulzCode/Y2Linux/blob/main/docs/developer/APP-GUIDE.md) \u00b7 Skins: [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md) and [skin store](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/SKIN-STORE.md)\n\n## For app makers\nY2Linux is the platform; Reborn is the first program on it. The SDK got more since Beta 9.3.81: pictures, fonts of your own, shapes, up to 16 sounds at once, music that keeps its beat, web requests that send data, the volume buttons, and time to save when an app is left. More follows. How the platform, Reborn, apps and both stores fit together, and how to take part: the new [readme](https://github.com/SchulzCode/Y2Linux#readme).\n\n## How it was tested\nThe platform gate, the Reborn tests (1,233) and the release image tests passed. On the developer's player: the new drawer, Settings, the Skins gallery, changing skins, opening and leaving an app, moving apps, and going back with Restore Previous System; the new browsing of videos, audiobooks and podcasts; Delete. Turning the wheel through Settings and Skins is as smooth as the song list with 5,345 songs. The release build itself was installed on that player over the air and looked through once more. Not tried on a player: updating an app with a real update, and more than one page of apps.\n\n## Files\n- `Y2Linux-1.0.0-beta.10-first-install.zip`: images, scatter files and checksums for SP Flash Tool. The data image has no SSH key (developers: `tools/production/first_owner.py`).\n- `manifest.json`, `manifest.sig`, `rootfs.ext4.gz`, `bootimg.img.gz`, `recovery.img.gz`: the signed over-the-air update (Ed25519 key `platform-v1-release-20261015`, sequence 25600).\n- `releases.json`, `releases.sig`: the signed list of releases players read (which release to install, from which tag, and any release that was withdrawn).\n- `Y2Linux-1.0.0-beta.10-sources-buildroot-legal-info.tar` (licences, manifests, this project's packages) and the third-party, toolchain and Linux sources linked below: corresponding sources. Our own code: Y2Linux and Y2Reborn at tag `baseline-351`. The video chip is driven by this project's own driver; no MediaTek video code is on the player. The speaker amplifier driver is Chris Hendrickson's GPL-2.0 AW87559 driver. The headphone profiles are AutoEq results (MIT, Jaakko Pasanen); their licence ships with them. The emoji and symbol fonts are Noto fonts under the SIL Open Font License 1.1.\n- `Y2Linux-build-packages-\u2026.tar`: the locked Alpine Linux build tools, for people who build Y2Linux themselves (`tools/build/prepare.py` fetches it when needed). Nothing in it is on the player.\n- `SHA256SUMS` for the attached files.\n\n<!-- /github-only -->\n",
-      "downloads": 18,
-      "mirror_downloads": 8,
+      "downloads": 20,
+      "mirror_downloads": 9,
       "download_breakdown": {
         "tag": "baseline-351",
         "mirrors": "y1-community/y2linux-mirror",
@@ -3431,7 +4258,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "Y2Linux-1.0.0-beta.10-first-install.zip",
             "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-351/Y2Linux-1.0.0-beta.10-first-install.zip",
-            "downloads": 11,
+            "downloads": 12,
             "mirror_downloads": 1
           }
         ],
@@ -3441,7 +4268,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
             "name": "Y2Linux-1.0.0-beta.10-first-install-windows.zip",
             "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-351/Y2Linux-1.0.0-beta.10-first-install-windows.zip",
             "size": 264460416,
-            "downloads": 2
+            "downloads": 3
           },
           {
             "platform": "windows-legacy",
@@ -3558,7 +4385,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "Y2Linux-1.0.0-beta.10-first-install.zip",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-351/Y2Linux-1.0.0-beta.10-first-install.zip",
           "size": 74961530,
-          "download_count": 10,
+          "download_count": 11,
           "content_type": "application/zip"
         },
         {
@@ -3605,8 +4432,8 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://innioasis.app/assets/reborn_icon.jpg",
       "icon_dark_url": "",
       "body": "**Y2Linux 1.0 Beta 9.3.81**: a small fix for people who start the player with something other than Reborn.\n\n## What's new\n- **Home \u2192 Apps says why Reborn took over** when another start screen kept stopping or didn't say it was ready.\n- New since Beta 9.3.80: **apps**. Hold **Back** (the upper button of the wheel) for about a second to see them all. The app store (Home \u2192 Apps \u2192 Get Apps) is **still empty**; **[you can make an app yourself](https://schulzcode.github.io/Y2Reborn/apps/submit.html)**.\n\n## Fixed\n- **Start with the Player** works again for a start screen that Reborn had replaced. Before, choosing it did nothing until the player was restarted.\n\n## Known issues\n- Music stops while an app is open, and an app ends when you leave it. Apps can't use Bluetooth headphones or FM.\n- How an app sounds, and falling asleep while an app is open, have not been tried on a player yet.\n- The fixes for damaged and slow SD cards from Beta 9.3.73 have not been tried with such cards on a real player yet. If a card behaves worse than before, please send an error report.\n- Some players still use much more battery than others while asleep (Y2Linux #198); the cause is not known yet.\n- After another firmware the player can start without Internal Storage (the SD card works). To get it, install the stock firmware, start it once, then install Y2Linux.\n- A player whose Power button reads as pressed stays dark after Power Off but keeps using battery until the button is released or a charger is connected.\n- Why a station's stream pauses a couple of minutes after the screen goes off is not known yet; the player now plays on through those pauses.\n- A speaker that refused the player's volume keeps the player's own volume until it is forgotten and paired again.\n- On a genre's albums the **All Songs** tile in Cover Flow stays a plain colour (it opens the songs, it doesn't play them).\n- A skin that uses the new parts from 9.3.65 is greyed out on older players; update first.\n- A player without Wi-Fi yet can't update over the air: install this release with the Innioasis Updater CE, then copy `system.img` again.\n- On a player from the recent batch with factory data, Wi-Fi and Bluetooth use standard settings rather than the player's own factory calibration for now.\n- If music was paused long enough for Wi-Fi to switch off and you then start it again from the headphones with the screen off, turning the screen on can still cause one short Bluetooth dropout.\n- A car radio that shows its own fixed PIN and can't take one can't pair yet.\n- In some films the sound runs slightly ahead of the picture over time, depending on the file. If you see it, please open an issue and share one such file.\n- Something wrong? Send an error report (Settings \u2192 System \u2192 Error Reports). **Restore Previous System** (Settings \u2192 System \u2192 About, tap Version seven times, then Diagnostics) takes you back to the version you had, with your data kept.\n\nMore details in plain words: **[Beta 9.3.81 report](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-9.3.81.md)**.\n\n<!-- github-only -->\n\n## More known issues\n- In Big Type, Gilded Grove and Lowercase the large list font has no room left for Cyrillic; those rows use Reborn's font for it.\n- In skins that put facts above the rows (Classic and its relatives), the Battery page leaves a gap between the charge and Battery Saver.\n\n## Already running Y2Linux\nSettings \u2192 System \u2192 Software Update \u2192 **Update Now**. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. (On Beta 9.2.8 and older: Settings \u2192 About & Updates \u2192 Check for Updates \u2192 **Update Now**.)\n\n## Install with the Innioasis Updater (easiest)\nThe community **Innioasis Updater CE** installs Y2Linux for you, on **Windows, macOS and Linux**. No SP Flash Tool needed.\n\n1. Download Innioasis Updater CE for your computer from [innioasis.app](https://innioasis.app/guide.html#download-updater) and open it.\n2. Choose **Y2**, then **Reborn (Y2Linux)** and the latest release.\n3. Click **Install / Restore**, switch the Y2 off and connect it when the updater asks. Wait until it confirms, then unplug.\n4. Connect the Y2 to the computer and **copy** `system.img` from the Innioasis Y2 firmware package v3.2.0 (or 3.2.8) into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nStep-by-step guides for each computer: [Reborn (Y2Linux) install guide](https://innioasis.app/guides/reborn-y2linux-y2.html). The way back to stock is in the updater too: choose **Y2** and **Original Software**.\n\n## Install with SP Flash Tool\nYou need SP Flash Tool v5.2032, a USB cable, **`Y2Linux-1.0.0-beta.9.3.81-first-install.zip`** below and the **Innioasis Y2 firmware package v3.2.0 or 3.2.8** (it is also your way back to stock).\n\n1. Unpack both.\n2. SP Flash Tool \u2192 **Download Only** \u2192 load `MT6582_Android_scatter.txt` **from the Y2Linux zip**. Exactly BOOTIMG, RECOVERY, ANDROID and USRDATA are ticked.\n3. Click Download and connect the switched-off Y2; wait for the green tick.\n4. Unplug and press Power: the player sets up its Internal Storage (a few seconds), then Y2Linux and Reborn start, music works.\n5. Connect the Y2 to the computer and **copy** (don't move) `system.img` from the Innioasis package into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nFull guide: [INSTALL](https://github.com/SchulzCode/Y2Linux/blob/main/docs/INSTALL.md) \u00b7 How updates work: [Recovery and updates](https://github.com/SchulzCode/Y2Linux/blob/main/docs/RECOVERY-AND-UPDATES.md) \u00b7 Storage: [Storage](https://github.com/SchulzCode/Y2Linux/blob/main/docs/STORAGE.md) \u00b7 [Videos](https://github.com/SchulzCode/Y2Linux/blob/main/docs/VIDEO.md) \u00b7 [FM radio](https://github.com/SchulzCode/Y2Linux/blob/main/docs/FM-RADIO.md) \u00b7 [Wi-Fi Share](https://github.com/SchulzCode/Y2Linux/blob/main/docs/WIFI-SHARE.md) \u00b7 [Buttons](https://github.com/SchulzCode/Y2Linux/blob/main/docs/BUTTONS.md) \u00b7 [Audiobooks](https://github.com/SchulzCode/Y2Linux/blob/main/docs/AUDIOBOOKS.md) \u00b7 Headphone settings: [Headphone output](https://github.com/SchulzCode/Y2Linux/blob/main/docs/HEADPHONE-OUTPUT.md) \u00b7 [Last.fm](https://github.com/SchulzCode/Y2Linux/blob/main/docs/LASTFM.md) \u00b7 [Error reports](https://github.com/SchulzCode/Y2Linux/blob/main/docs/ERROR-REPORTS.md) \u00b7 [Apps](https://github.com/SchulzCode/Y2Linux/blob/main/docs/APPS.md) and [making one](https://github.com/SchulzCode/Y2Linux/blob/main/docs/developer/APP-GUIDE.md) \u00b7 Skins: [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md) and [skin store](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/SKIN-STORE.md)\n\n## How it was tested\nThe platform gate, the Reborn tests and the release image tests passed. With the release build itself (344), on the developer's player: installed over the air, healthy after the restart; a test start screen that never says it is ready was replaced by Reborn after 30 seconds, and chosen again it started at once and stayed. Not tried on a player: the new sentence in Home \u2192 Apps.\n\n## Files\n- `Y2Linux-1.0.0-beta.9.3.81-first-install.zip`: images, scatter files and checksums for SP Flash Tool. The data image has no SSH key (developers: `tools/production/first_owner.py`).\n- `manifest.json`, `manifest.sig`, `rootfs.ext4.gz`, `bootimg.img.gz`, `recovery.img.gz`: the signed over-the-air update (Ed25519 key `platform-v1-release-20261015`, sequence 24900).\n- `releases.json`, `releases.sig`: the signed list of releases players read (which release to install, from which tag, and any release that was withdrawn).\n- `Y2Linux-1.0.0-beta.9.3.81-sources-buildroot-legal-info.tar` (licences, manifests, this project's packages) and the third-party, toolchain and Linux sources linked below: corresponding sources. Our own code: Y2Linux and Y2Reborn at tag `baseline-344`. The video chip is driven by this project's own driver; no MediaTek video code is on the player. The speaker amplifier driver is Chris Hendrickson's GPL-2.0 AW87559 driver. The headphone profiles are AutoEq results (MIT, Jaakko Pasanen); their licence ships with them. The emoji and symbol fonts are Noto fonts under the SIL Open Font License 1.1.\n- `Y2Linux-build-packages-\u2026.tar`: the locked Alpine Linux build tools, for people who build Y2Linux themselves (`tools/build/prepare.py` fetches it when needed). Nothing in it is on the player.\n- `SHA256SUMS` for the attached files.\n\n<!-- /github-only -->\n",
-      "downloads": 169,
-      "mirror_downloads": 17,
+      "downloads": 171,
+      "mirror_downloads": 19,
       "download_breakdown": {
         "tag": "baseline-344",
         "mirrors": "y1-community/y2linux-mirror",
@@ -3638,7 +4465,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
             "name": "Y2Linux-1.0.0-beta.9.3.81-first-install-linux.zip",
             "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-344/Y2Linux-1.0.0-beta.9.3.81-first-install-linux.zip",
             "size": 375895083,
-            "downloads": 3
+            "downloads": 4
           },
           {
             "platform": "linux-arm64",
@@ -3659,7 +4486,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
             "name": "Y2Linux-1.0.0-beta.9.3.81-first-install-macos.zip",
             "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-344/Y2Linux-1.0.0-beta.9.3.81-first-install-macos.zip",
             "size": 183467794,
-            "downloads": 2
+            "downloads": 3
           }
         ]
       },
@@ -3669,7 +4496,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "bootimg.img.gz",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/bootimg.img.gz",
           "size": 7615427,
-          "download_count": 128,
+          "download_count": 131,
           "content_type": "application/gzip"
         },
         {
@@ -3685,7 +4512,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "manifest.json",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/manifest.json",
           "size": 4270,
-          "download_count": 414,
+          "download_count": 417,
           "content_type": "application/json"
         },
         {
@@ -3693,7 +4520,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "manifest.sig",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/manifest.sig",
           "size": 64,
-          "download_count": 412,
+          "download_count": 415,
           "content_type": "application/pgp-signature"
         },
         {
@@ -3701,7 +4528,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "recovery.img.gz",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/recovery.img.gz",
           "size": 7615441,
-          "download_count": 127,
+          "download_count": 130,
           "content_type": "application/gzip"
         },
         {
@@ -3725,7 +4552,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rootfs.ext4.gz",
           "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-344/rootfs.ext4.gz",
           "size": 58217394,
-          "download_count": 128,
+          "download_count": 131,
           "content_type": "application/gzip"
         },
         {
@@ -3960,1096 +4787,6 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "content_type": "application/x-tar"
         }
       ]
-    },
-    {
-      "id": 501543161,
-      "tag_name": "baseline-337",
-      "name": "Y2Linux 1.0 Beta 9.3.79",
-      "published_at": "2026-12-28T22:16:36Z",
-      "prerelease": false,
-      "html_url": "https://github.com/SchulzCode/Y2Linux/releases/tag/baseline-337",
-      "icon_url": "https://innioasis.app/assets/reborn_icon.jpg",
-      "icon_dark_url": "",
-      "body": "**Y2Linux 1.0 Beta 9.3.79**: the right cover for songs in mixed folders, and Get Skins says when it needs Wi-Fi.\n\n## Fixed\n- **Wrong covers**: with songs of several albums in one folder, a single picture there (such as `folder.jpg`) showed for all of them. Now each song's own cover comes first. A folder with one album still uses its folder picture. (Y2Reborn #323)\n- **Get Skins without Wi-Fi**: new skins were grey and had no picture, without a clear reason. Now **Connect to Wi-Fi** stands right there.\n- In Get Skins, a skin's picture loads by itself once Wi-Fi is back.\n\nAlso new, since Beta 9.3.78: **Get Skins** (Settings \u2192 Display & Skin \u2192 Skin) downloads skins right on the player. The store now has **39 skins**, 17 of them by TECH4NEWBS. See them **[on the website](https://schulzcode.github.io/Y2Reborn/skins/)**.\n\n## Known issues\n- Get Skins is new. Downloading worked on the developer's player; a weak or dropping Wi-Fi has not been tried on a real one.\n- A song without a cover of its own still gets the folder's picture, also in a mixed folder.\n- Music stops while an app is open.\n- The fixes for damaged and slow SD cards from Beta 9.3.73 have not been tried with such cards on a real player yet. If a card behaves worse than before, please send an error report.\n- Some players still use much more battery than others while asleep (Y2Linux #198); the cause is not known yet.\n- After another firmware the player can start without Internal Storage (the SD card works). To get it, install the stock firmware, start it once, then install Y2Linux.\n- A player whose Power button reads as pressed stays dark after Power Off but keeps using battery until the button is released or a charger is connected.\n- Why a station's stream pauses a couple of minutes after the screen goes off is not known yet; the player now plays on through those pauses.\n- A speaker that refused the player's volume keeps the player's own volume until it is forgotten and paired again.\n- On a genre's albums the **All Songs** tile in Cover Flow stays a plain colour (it opens the songs, it doesn't play them).\n- A skin that uses the new parts from 9.3.65 is greyed out on older players; update first.\n- A player without Wi-Fi yet can't update over the air: install this release with the Innioasis Updater CE, then copy `system.img` again.\n- On a player from the recent batch with factory data, Wi-Fi and Bluetooth use standard settings rather than the player's own factory calibration for now.\n- If music was paused long enough for Wi-Fi to switch off and you then start it again from the headphones with the screen off, turning the screen on can still cause one short Bluetooth dropout.\n- A car radio that shows its own fixed PIN and can't take one can't pair yet.\n- In some films the sound runs slightly ahead of the picture over time, depending on the file. If you see it, please open an issue and share one such file.\n- Something wrong? Send an error report (Settings \u2192 System \u2192 Error Reports). **Restore Previous System** (Settings \u2192 System \u2192 About, tap Version seven times, then Diagnostics) takes you back to the version you had, with your data kept.\n\nMore details in plain words: **[Beta 9.3.79 report](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-9.3.79.md)**.\n\n<!-- github-only -->\n\n## More known issues\n- In Big Type, Gilded Grove and Lowercase the large list font has no room left for Cyrillic; those rows use Reborn's font for it.\n- In skins that put facts above the rows (Classic and its relatives), the Battery page leaves a gap between the charge and Battery Saver.\n\n## Already running Y2Linux\nSettings \u2192 System \u2192 Software Update \u2192 **Update Now**. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. (On Beta 9.2.8 and older: Settings \u2192 About & Updates \u2192 Check for Updates \u2192 **Update Now**.)\n\n## Install with the Innioasis Updater (easiest)\nThe community **Innioasis Updater CE** installs Y2Linux for you, on **Windows, macOS and Linux**. No SP Flash Tool needed.\n\n1. Download Innioasis Updater CE for your computer from [innioasis.app](https://innioasis.app/guide.html#download-updater) and open it.\n2. Choose **Y2**, then **Reborn (Y2Linux)** and the latest release.\n3. Click **Install / Restore**, switch the Y2 off and connect it when the updater asks. Wait until it confirms, then unplug.\n4. Connect the Y2 to the computer and **copy** `system.img` from the Innioasis Y2 firmware package v3.2.0 (or 3.2.8) into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nStep-by-step guides for each computer: [Reborn (Y2Linux) install guide](https://innioasis.app/guides/reborn-y2linux-y2.html). The way back to stock is in the updater too: choose **Y2** and **Original Software**.\n\n## Install with SP Flash Tool\nYou need SP Flash Tool v5.2032, a USB cable, **`Y2Linux-1.0.0-beta.9.3.79-first-install.zip`** below and the **Innioasis Y2 firmware package v3.2.0 or 3.2.8** (it is also your way back to stock).\n\n1. Unpack both.\n2. SP Flash Tool \u2192 **Download Only** \u2192 load `MT6582_Android_scatter.txt` **from the Y2Linux zip**. Exactly BOOTIMG, RECOVERY, ANDROID and USRDATA are ticked.\n3. Click Download and connect the switched-off Y2; wait for the green tick.\n4. Unplug and press Power: the player sets up its Internal Storage (a few seconds), then Y2Linux and Reborn start, music works.\n5. Connect the Y2 to the computer and **copy** (don't move) `system.img` from the Innioasis package into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nFull guide: [INSTALL](https://github.com/SchulzCode/Y2Linux/blob/main/docs/INSTALL.md) \u00b7 How updates work: [Recovery and updates](https://github.com/SchulzCode/Y2Linux/blob/main/docs/RECOVERY-AND-UPDATES.md) \u00b7 Storage: [Storage](https://github.com/SchulzCode/Y2Linux/blob/main/docs/STORAGE.md) \u00b7 [Videos](https://github.com/SchulzCode/Y2Linux/blob/main/docs/VIDEO.md) \u00b7 [FM radio](https://github.com/SchulzCode/Y2Linux/blob/main/docs/FM-RADIO.md) \u00b7 [Wi-Fi Share](https://github.com/SchulzCode/Y2Linux/blob/main/docs/WIFI-SHARE.md) \u00b7 [Buttons](https://github.com/SchulzCode/Y2Linux/blob/main/docs/BUTTONS.md) \u00b7 [Audiobooks](https://github.com/SchulzCode/Y2Linux/blob/main/docs/AUDIOBOOKS.md) \u00b7 Headphone settings: [Headphone output](https://github.com/SchulzCode/Y2Linux/blob/main/docs/HEADPHONE-OUTPUT.md) \u00b7 [Last.fm](https://github.com/SchulzCode/Y2Linux/blob/main/docs/LASTFM.md) \u00b7 [Error reports](https://github.com/SchulzCode/Y2Linux/blob/main/docs/ERROR-REPORTS.md) \u00b7 [Apps](https://github.com/SchulzCode/Y2Linux/blob/main/docs/APPS.md) \u00b7 Skins: [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md) and [skin store](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/SKIN-STORE.md)\n\n## How it was tested\nThe platform gate, the Reborn tests and the release image tests passed. On the developer's player, with test build 336 of the same code: the MP3 from the report beside an unrelated `folder.jpg` showed the wrong cover on Beta 9.3.78 and its own cover now; Get Skins without Wi-Fi, and with Wi-Fi coming back while a skin's page was open. The person who reported the covers has not tried this version yet. With the release build itself (337): installed over the air on that player, healthy after the restart.\n\n## Files\n- `Y2Linux-1.0.0-beta.9.3.79-first-install.zip`: images, scatter files and checksums for SP Flash Tool. The data image has no SSH key (developers: `tools/production/first_owner.py`).\n- `manifest.json`, `manifest.sig`, `rootfs.ext4.gz`, `bootimg.img.gz`, `recovery.img.gz`: the signed over-the-air update (Ed25519 key `platform-v1-release-20261015`, sequence 24200).\n- `releases.json`, `releases.sig`: the signed list of releases players read (which release to install, from which tag, and any release that was withdrawn).\n- `Y2Linux-1.0.0-beta.9.3.79-sources-buildroot-legal-info.tar` (licences, manifests, this project's packages) and the third-party, toolchain and Linux sources linked below: corresponding sources. Our own code: Y2Linux and Y2Reborn at tag `baseline-337`. The video chip is driven by this project's own driver; no MediaTek video code is on the player. The speaker amplifier driver is Chris Hendrickson's GPL-2.0 AW87559 driver. The headphone profiles are AutoEq results (MIT, Jaakko Pasanen); their licence ships with them. The emoji and symbol fonts are Noto fonts under the SIL Open Font License 1.1.\n- `Y2Linux-build-packages-\u2026.tar`: the locked Alpine Linux build tools, for people who build Y2Linux themselves (`tools/build/prepare.py` fetches it when needed). Nothing in it is on the player.\n- `SHA256SUMS` for the attached files.\n\n<!-- /github-only -->\n",
-      "downloads": 89,
-      "mirror_downloads": 7,
-      "download_breakdown": {
-        "tag": "baseline-337",
-        "mirrors": "y1-community/y2linux-mirror",
-        "firmware": [
-          {
-            "name": "Y2Linux-1.0.0-beta.9.3.79-first-install.zip",
-            "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/Y2Linux-1.0.0-beta.9.3.79-first-install.zip",
-            "downloads": 83,
-            "mirror_downloads": 1
-          }
-        ],
-        "portable": [
-          {
-            "platform": "windows",
-            "name": "Y2Linux-1.0.0-beta.9.3.79-first-install-windows.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/Y2Linux-1.0.0-beta.9.3.79-first-install-windows.zip",
-            "size": 263856432,
-            "downloads": 1
-          },
-          {
-            "platform": "windows-legacy",
-            "name": "Y2Linux-1.0.0-beta.9.3.79-first-install-windows-legacy.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/Y2Linux-1.0.0-beta.9.3.79-first-install-windows-legacy.zip",
-            "size": 148949492,
-            "downloads": 1
-          },
-          {
-            "platform": "linux",
-            "name": "Y2Linux-1.0.0-beta.9.3.79-first-install-linux.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/Y2Linux-1.0.0-beta.9.3.79-first-install-linux.zip",
-            "size": 375793717,
-            "downloads": 1
-          },
-          {
-            "platform": "linux-arm64",
-            "name": "Y2Linux-1.0.0-beta.9.3.79-first-install-linux-arm64.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/Y2Linux-1.0.0-beta.9.3.79-first-install-linux-arm64.zip",
-            "size": 200696787,
-            "downloads": 1
-          },
-          {
-            "platform": "linux-legacy",
-            "name": "Y2Linux-1.0.0-beta.9.3.79-first-install-linux-legacy.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/Y2Linux-1.0.0-beta.9.3.79-first-install-linux-legacy.zip",
-            "size": 147363818,
-            "downloads": 1
-          },
-          {
-            "platform": "macos",
-            "name": "Y2Linux-1.0.0-beta.9.3.79-first-install-macos.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-337/Y2Linux-1.0.0-beta.9.3.79-first-install-macos.zip",
-            "size": 183366427,
-            "downloads": 1
-          }
-        ]
-      },
-      "assets": [
-        {
-          "id": 961174313,
-          "name": "bootimg.img.gz",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/bootimg.img.gz",
-          "size": 7611802,
-          "download_count": 60,
-          "content_type": "application/gzip"
-        },
-        {
-          "id": 961174900,
-          "name": "linux-6.18.56.tar.xz",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/linux-6.18.56.tar.xz",
-          "size": 154807564,
-          "download_count": 2,
-          "content_type": "application/x-xz"
-        },
-        {
-          "id": 961177239,
-          "name": "manifest.json",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/manifest.json",
-          "size": 4269,
-          "download_count": 164,
-          "content_type": "application/json"
-        },
-        {
-          "id": 961177369,
-          "name": "manifest.sig",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/manifest.sig",
-          "size": 64,
-          "download_count": 160,
-          "content_type": "application/pgp-signature"
-        },
-        {
-          "id": 961177477,
-          "name": "recovery.img.gz",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/recovery.img.gz",
-          "size": 7611828,
-          "download_count": 58,
-          "content_type": "application/gzip"
-        },
-        {
-          "id": 961178049,
-          "name": "releases.json",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/releases.json",
-          "size": 303,
-          "download_count": 155,
-          "content_type": "application/json"
-        },
-        {
-          "id": 961178156,
-          "name": "releases.sig",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/releases.sig",
-          "size": 64,
-          "download_count": 156,
-          "content_type": "application/pgp-signature"
-        },
-        {
-          "id": 961178249,
-          "name": "rootfs.ext4.gz",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/rootfs.ext4.gz",
-          "size": 58122476,
-          "download_count": 57,
-          "content_type": "application/gzip"
-        },
-        {
-          "id": 961171780,
-          "name": "SHA256SUMS",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/SHA256SUMS",
-          "size": 1051,
-          "download_count": 3,
-          "content_type": "application/octet-stream"
-        },
-        {
-          "id": 961171782,
-          "name": "Y2Linux-1.0.0-beta.9.3.79-first-install.zip",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/Y2Linux-1.0.0-beta.9.3.79-first-install.zip",
-          "size": 74351725,
-          "download_count": 82,
-          "content_type": "application/zip"
-        },
-        {
-          "id": 961171775,
-          "name": "Y2Linux-1.0.0-beta.9.3.79-sources-buildroot-legal-info.tar",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/Y2Linux-1.0.0-beta.9.3.79-sources-buildroot-legal-info.tar",
-          "size": 22958080,
-          "download_count": 3,
-          "content_type": "application/x-tar"
-        },
-        {
-          "id": 961171784,
-          "name": "Y2Linux-build-packages-659dd9956e4e.tar",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/Y2Linux-build-packages-659dd9956e4e.tar",
-          "size": 285399040,
-          "download_count": 2,
-          "content_type": "application/x-tar"
-        },
-        {
-          "id": 961171777,
-          "name": "Y2Linux-sources-third-party-8b306cd5181e.tar",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/Y2Linux-sources-third-party-8b306cd5181e.tar",
-          "size": 381706240,
-          "download_count": 2,
-          "content_type": "application/x-tar"
-        },
-        {
-          "id": 961171864,
-          "name": "Y2Linux-sources-toolchain-f7cda4c7d213.tar",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-337/Y2Linux-sources-toolchain-f7cda4c7d213.tar",
-          "size": 142807040,
-          "download_count": 2,
-          "content_type": "application/x-tar"
-        }
-      ]
-    },
-    {
-      "id": 501502817,
-      "tag_name": "baseline-335",
-      "name": "Y2Linux 1.0 Beta 9.3.78",
-      "published_at": "2026-12-28T21:37:02Z",
-      "prerelease": false,
-      "html_url": "https://github.com/SchulzCode/Y2Linux/releases/tag/baseline-335",
-      "icon_url": "https://innioasis.app/assets/reborn_icon.jpg",
-      "icon_dark_url": "",
-      "body": "**Y2Linux 1.0 Beta 9.3.78**: get new skins right on the player.\n\n## What's new\n- **Get Skins**: browse skins with pictures and download them over Wi-Fi, in Settings \u2192 Display & Skin \u2192 Skin \u2192 **Get Skins**. Update and remove them there too. They go into the **Skins** folder, as before.\n- The same skins are **[on the website](https://schulzcode.github.io/Y2Reborn/skins/)**, with pictures of their screens.\n- **Safe to download**: a skin holds only pictures, fonts and layout, never programs, and the player refuses files that were tampered with.\n- If a skin keeps Reborn from starting twice in a row, Reborn starts in its own look, and the skin list says which skin it was.\n- Three skins have new names: Winamp is now **Green Display**, Walkman is **Tangerine** and Zune is **Lowercase**.\n\nThe skins that came with Reborn are all still there.\n\n## Known issues\n- Get Skins is new. Downloading worked on the developer's player; a weak or dropping Wi-Fi has not been tried on a real one.\n- Music stops while an app is open.\n- The fixes for damaged and slow SD cards from Beta 9.3.73 have not been tried with such cards on a real player yet. If a card behaves worse than before, please send an error report.\n- Some players still use much more battery than others while asleep (Y2Linux #198); the cause is not known yet.\n- After another firmware the player can start without Internal Storage (the SD card works). To get it, install the stock firmware, start it once, then install Y2Linux.\n- A player whose Power button reads as pressed stays dark after Power Off but keeps using battery until the button is released or a charger is connected.\n- Why a station's stream pauses a couple of minutes after the screen goes off is not known yet; the player now plays on through those pauses.\n- A speaker that refused the player's volume keeps the player's own volume until it is forgotten and paired again.\n- On a genre's albums the **All Songs** tile in Cover Flow stays a plain colour (it opens the songs, it doesn't play them).\n- A skin that uses the new parts from 9.3.65 is greyed out on older players; update first.\n- A player without Wi-Fi yet can't update over the air: install this release with the Innioasis Updater CE, then copy `system.img` again.\n- On a player from the recent batch with factory data, Wi-Fi and Bluetooth use standard settings rather than the player's own factory calibration for now.\n- If music was paused long enough for Wi-Fi to switch off and you then start it again from the headphones with the screen off, turning the screen on can still cause one short Bluetooth dropout.\n- A car radio that shows its own fixed PIN and can't take one can't pair yet.\n- In some films the sound runs slightly ahead of the picture over time, depending on the file. If you see it, please open an issue and share one such file.\n- Something wrong? Send an error report (Settings \u2192 System \u2192 Error Reports). **Restore Previous System** (Settings \u2192 System \u2192 About, tap Version seven times, then Diagnostics) takes you back to the version you had, with your data kept.\n\nMore details in plain words: **[Beta 9.3.78 report](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-9.3.78.md)**.\n\n<!-- github-only -->\n\n## More known issues\n- In Big Type, Gilded Grove and Lowercase the large list font has no room left for Cyrillic; those rows use Reborn's font for it.\n- In skins that put facts above the rows (Classic and its relatives), the Battery page leaves a gap between the charge and Battery Saver.\n\n## Already running Y2Linux\nSettings \u2192 System \u2192 Software Update \u2192 **Update Now**. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. (On Beta 9.2.8 and older: Settings \u2192 About & Updates \u2192 Check for Updates \u2192 **Update Now**.)\n\n## Install with the Innioasis Updater (easiest)\nThe community **Innioasis Updater CE** installs Y2Linux for you, on **Windows, macOS and Linux**. No SP Flash Tool needed.\n\n1. Download Innioasis Updater CE for your computer from [innioasis.app](https://innioasis.app/guide.html#download-updater) and open it.\n2. Choose **Y2**, then **Reborn (Y2Linux)** and the latest release.\n3. Click **Install / Restore**, switch the Y2 off and connect it when the updater asks. Wait until it confirms, then unplug.\n4. Connect the Y2 to the computer and **copy** `system.img` from the Innioasis Y2 firmware package v3.2.0 (or 3.2.8) into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nStep-by-step guides for each computer: [Reborn (Y2Linux) install guide](https://innioasis.app/guides/reborn-y2linux-y2.html). The way back to stock is in the updater too: choose **Y2** and **Original Software**.\n\n## Install with SP Flash Tool\nYou need SP Flash Tool v5.2032, a USB cable, **`Y2Linux-1.0.0-beta.9.3.78-first-install.zip`** below and the **Innioasis Y2 firmware package v3.2.0 or 3.2.8** (it is also your way back to stock).\n\n1. Unpack both.\n2. SP Flash Tool \u2192 **Download Only** \u2192 load `MT6582_Android_scatter.txt` **from the Y2Linux zip**. Exactly BOOTIMG, RECOVERY, ANDROID and USRDATA are ticked.\n3. Click Download and connect the switched-off Y2; wait for the green tick.\n4. Unplug and press Power: the player sets up its Internal Storage (a few seconds), then Y2Linux and Reborn start, music works.\n5. Connect the Y2 to the computer and **copy** (don't move) `system.img` from the Innioasis package into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nFull guide: [INSTALL](https://github.com/SchulzCode/Y2Linux/blob/main/docs/INSTALL.md) \u00b7 How updates work: [Recovery and updates](https://github.com/SchulzCode/Y2Linux/blob/main/docs/RECOVERY-AND-UPDATES.md) \u00b7 Storage: [Storage](https://github.com/SchulzCode/Y2Linux/blob/main/docs/STORAGE.md) \u00b7 [Videos](https://github.com/SchulzCode/Y2Linux/blob/main/docs/VIDEO.md) \u00b7 [FM radio](https://github.com/SchulzCode/Y2Linux/blob/main/docs/FM-RADIO.md) \u00b7 [Wi-Fi Share](https://github.com/SchulzCode/Y2Linux/blob/main/docs/WIFI-SHARE.md) \u00b7 [Buttons](https://github.com/SchulzCode/Y2Linux/blob/main/docs/BUTTONS.md) \u00b7 [Audiobooks](https://github.com/SchulzCode/Y2Linux/blob/main/docs/AUDIOBOOKS.md) \u00b7 Headphone settings: [Headphone output](https://github.com/SchulzCode/Y2Linux/blob/main/docs/HEADPHONE-OUTPUT.md) \u00b7 [Last.fm](https://github.com/SchulzCode/Y2Linux/blob/main/docs/LASTFM.md) \u00b7 [Error reports](https://github.com/SchulzCode/Y2Linux/blob/main/docs/ERROR-REPORTS.md) \u00b7 [Apps](https://github.com/SchulzCode/Y2Linux/blob/main/docs/APPS.md) \u00b7 Skins: [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md) and [skin store](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/SKIN-STORE.md)\n\n## How it was tested\nThe platform gate, the Reborn tests and the release image tests passed. On the developer's player, with a test build of the same store: downloading with the screen off, updating a skin on the SD card, a connection lost during an update, removing the skin in use, two forced crashes in a row, and a download from the real website over Wi-Fi. With the release build itself (335): installed over the air on that player, confirmed healthy after the restart, and one skin downloaded from the website, used and removed.\n\n## Files\n- `Y2Linux-1.0.0-beta.9.3.78-first-install.zip`: images, scatter files and checksums for SP Flash Tool. The data image has no SSH key (developers: `tools/production/first_owner.py`).\n- `manifest.json`, `manifest.sig`, `rootfs.ext4.gz`, `bootimg.img.gz`, `recovery.img.gz`: the signed over-the-air update (Ed25519 key `platform-v1-release-20261015`, sequence 24000).\n- `releases.json`, `releases.sig`: the signed list of releases players read (which release to install, from which tag, and any release that was withdrawn).\n- `Y2Linux-1.0.0-beta.9.3.78-sources-buildroot-legal-info.tar` (licences, manifests, this project's packages) and the third-party, toolchain and Linux sources linked below: corresponding sources. Our own code: Y2Linux and Y2Reborn at tag `baseline-335`. The video chip is driven by this project's own driver; no MediaTek video code is on the player. The speaker amplifier driver is Chris Hendrickson's GPL-2.0 AW87559 driver. The headphone profiles are AutoEq results (MIT, Jaakko Pasanen); their licence ships with them. The emoji and symbol fonts are Noto fonts under the SIL Open Font License 1.1.\n- `Y2Linux-build-packages-\u2026.tar`: the locked Alpine Linux build tools, for people who build Y2Linux themselves (`tools/build/prepare.py` fetches it when needed). Nothing in it is on the player.\n- `SHA256SUMS` for the attached files.\n\n<!-- /github-only -->\n",
-      "downloads": 16,
-      "mirror_downloads": 7,
-      "download_breakdown": {
-        "tag": "baseline-335",
-        "mirrors": "y1-community/y2linux-mirror",
-        "firmware": [
-          {
-            "name": "Y2Linux-1.0.0-beta.9.3.78-first-install.zip",
-            "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-335/Y2Linux-1.0.0-beta.9.3.78-first-install.zip",
-            "downloads": 10,
-            "mirror_downloads": 1
-          }
-        ],
-        "portable": [
-          {
-            "platform": "windows",
-            "name": "Y2Linux-1.0.0-beta.9.3.78-first-install-windows.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/Y2Linux-1.0.0-beta.9.3.78-first-install-windows.zip",
-            "size": 263849950,
-            "downloads": 1
-          },
-          {
-            "platform": "windows-legacy",
-            "name": "Y2Linux-1.0.0-beta.9.3.78-first-install-windows-legacy.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/Y2Linux-1.0.0-beta.9.3.78-first-install-windows-legacy.zip",
-            "size": 148943010,
-            "downloads": 1
-          },
-          {
-            "platform": "linux",
-            "name": "Y2Linux-1.0.0-beta.9.3.78-first-install-linux.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/Y2Linux-1.0.0-beta.9.3.78-first-install-linux.zip",
-            "size": 375787235,
-            "downloads": 1
-          },
-          {
-            "platform": "linux-arm64",
-            "name": "Y2Linux-1.0.0-beta.9.3.78-first-install-linux-arm64.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/Y2Linux-1.0.0-beta.9.3.78-first-install-linux-arm64.zip",
-            "size": 200690305,
-            "downloads": 1
-          },
-          {
-            "platform": "linux-legacy",
-            "name": "Y2Linux-1.0.0-beta.9.3.78-first-install-linux-legacy.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/Y2Linux-1.0.0-beta.9.3.78-first-install-linux-legacy.zip",
-            "size": 147357338,
-            "downloads": 1
-          },
-          {
-            "platform": "macos",
-            "name": "Y2Linux-1.0.0-beta.9.3.78-first-install-macos.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-335/Y2Linux-1.0.0-beta.9.3.78-first-install-macos.zip",
-            "size": 183359945,
-            "downloads": 1
-          }
-        ]
-      },
-      "assets": [
-        {
-          "id": 961007645,
-          "name": "bootimg.img.gz",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-335/bootimg.img.gz",
-          "size": 7611667,
-          "download_count": 23,
-          "content_type": "application/gzip"
-        },
-        {
-          "id": 961008546,
-          "name": "linux-6.18.56.tar.xz",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-335/linux-6.18.56.tar.xz",
-          "size": 154807564,
-          "download_count": 2,
-          "content_type": "application/x-xz"
-        },
-        {
-          "id": 961012917,
-          "name": "manifest.json",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-335/manifest.json",
-          "size": 4270,
-          "download_count": 40,
-          "content_type": "application/json"
-        },
-        {
-          "id": 961013061,
-          "name": "manifest.sig",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-335/manifest.sig",
-          "size": 64,
-          "download_count": 38,
-          "content_type": "application/pgp-signature"
-        },
-        {
-          "id": 961013181,
-          "name": "recovery.img.gz",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-335/recovery.img.gz",
-          "size": 7611689,
-          "download_count": 20,
-          "content_type": "application/gzip"
-        },
-        {
-          "id": 961014196,
-          "name": "releases.json",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-335/releases.json",
-          "size": 303,
-          "download_count": 37,
-          "content_type": "application/json"
-        },
-        {
-          "id": 961014342,
-          "name": "releases.sig",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-335/releases.sig",
-          "size": 64,
-          "download_count": 35,
-          "content_type": "application/pgp-signature"
-        },
-        {
-          "id": 961014463,
-          "name": "rootfs.ext4.gz",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-335/rootfs.ext4.gz",
-          "size": 58117821,
-          "download_count": 21,
-          "content_type": "application/gzip"
-        },
-        {
-          "id": 961005613,
-          "name": "SHA256SUMS",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-335/SHA256SUMS",
-          "size": 1051,
-          "download_count": 3,
-          "content_type": "application/octet-stream"
-        },
-        {
-          "id": 961005620,
-          "name": "Y2Linux-1.0.0-beta.9.3.78-first-install.zip",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-335/Y2Linux-1.0.0-beta.9.3.78-first-install.zip",
-          "size": 74344790,
-          "download_count": 9,
-          "content_type": "application/zip"
-        },
-        {
-          "id": 961005619,
-          "name": "Y2Linux-1.0.0-beta.9.3.78-sources-buildroot-legal-info.tar",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-335/Y2Linux-1.0.0-beta.9.3.78-sources-buildroot-legal-info.tar",
-          "size": 22958080,
-          "download_count": 4,
-          "content_type": "application/x-tar"
-        },
-        {
-          "id": 961005611,
-          "name": "Y2Linux-build-packages-659dd9956e4e.tar",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-335/Y2Linux-build-packages-659dd9956e4e.tar",
-          "size": 285399040,
-          "download_count": 5,
-          "content_type": "application/x-tar"
-        },
-        {
-          "id": 961005621,
-          "name": "Y2Linux-sources-third-party-8b306cd5181e.tar",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-335/Y2Linux-sources-third-party-8b306cd5181e.tar",
-          "size": 381706240,
-          "download_count": 2,
-          "content_type": "application/x-tar"
-        },
-        {
-          "id": 961005719,
-          "name": "Y2Linux-sources-toolchain-f7cda4c7d213.tar",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-335/Y2Linux-sources-toolchain-f7cda4c7d213.tar",
-          "size": 142807040,
-          "download_count": 2,
-          "content_type": "application/x-tar"
-        }
-      ]
-    },
-    {
-      "id": 501414706,
-      "tag_name": "baseline-333",
-      "name": "Y2Linux 1.0 Beta 9.3.77",
-      "published_at": "2026-12-28T20:17:02Z",
-      "prerelease": false,
-      "html_url": "https://github.com/SchulzCode/Y2Linux/releases/tag/baseline-333",
-      "icon_url": "https://innioasis.app/assets/reborn_icon.jpg",
-      "icon_dark_url": "",
-      "body": "**Y2Linux 1.0 Beta 9.3.77**: the brightness slider keeps up with the wheel.\n\n## Fixed\n- **The brightness slider no longer lags or jumps**, in the Quick Menu and in Settings. (Y2Linux #205)\n- The **Letters** sliders, **Balance** and the equalizer's bands got the same fix.\n\nAlso new, since Beta 9.3.76: **[Apps](https://github.com/SchulzCode/Y2Linux/blob/main/docs/APPS.md)** beside Reborn, proper sleep without the radio firmware, and Play after the queue has ended.\n\n## Known issues\n- Music stops while an app is open.\n- The fixes for damaged and slow SD cards from Beta 9.3.73 have not been tried with such cards on a real player yet. If a card behaves worse than before, please send an error report.\n- Some players still use much more battery than others while asleep (Y2Linux #198); the cause is not known yet.\n- After another firmware the player can start without Internal Storage (the SD card works). To get it, install the stock firmware, start it once, then install Y2Linux.\n- A player whose Power button reads as pressed stays dark after Power Off but keeps using battery until the button is released or a charger is connected.\n- Why a station's stream pauses a couple of minutes after the screen goes off is not known yet; the player now plays on through those pauses.\n- A speaker that refused the player's volume keeps the player's own volume until it is forgotten and paired again.\n- On a genre's albums the **All Songs** tile in Cover Flow stays a plain colour (it opens the songs, it doesn't play them).\n- A skin that uses the new parts from 9.3.65 is greyed out on older players; update first.\n- A player without Wi-Fi yet can't update over the air: install this release with the Innioasis Updater CE, then copy `system.img` again.\n- On a player from the recent batch with factory data, Wi-Fi and Bluetooth use standard settings rather than the player's own factory calibration for now.\n- If music was paused long enough for Wi-Fi to switch off and you then start it again from the headphones with the screen off, turning the screen on can still cause one short Bluetooth dropout.\n- A car radio that shows its own fixed PIN and can't take one can't pair yet.\n- In some films the sound runs slightly ahead of the picture over time, depending on the file. If you see it, please open an issue and share one such file.\n- Something wrong? Send an error report (Settings \u2192 System \u2192 Error Reports). **Restore Previous System** (Settings \u2192 System \u2192 About, tap Version seven times, then Diagnostics) takes you back to the version you had, with your data kept.\n\nMore details in plain words: **[Beta 9.3.77 report](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-9.3.77.md)**.\n\n<!-- github-only -->\n\n## More known issues\n- In Big Type, Gilded Grove and Zune the large list font has no room left for Cyrillic; those rows use Reborn's font for it.\n- In skins that put facts above the rows (Classic and its relatives), the Battery page leaves a gap between the charge and Battery Saver.\n\n## Already running Y2Linux\nSettings \u2192 System \u2192 Software Update \u2192 **Update Now**. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. (On Beta 9.2.8 and older: Settings \u2192 About & Updates \u2192 Check for Updates \u2192 **Update Now**.)\n\n## Install with the Innioasis Updater (easiest)\nThe community **Innioasis Updater CE** installs Y2Linux for you, on **Windows, macOS and Linux**. No SP Flash Tool needed.\n\n1. Download Innioasis Updater CE for your computer from [innioasis.app](https://innioasis.app/guide.html#download-updater) and open it.\n2. Choose **Y2**, then **Reborn (Y2Linux)** and the latest release.\n3. Click **Install / Restore**, switch the Y2 off and connect it when the updater asks. Wait until it confirms, then unplug.\n4. Connect the Y2 to the computer and **copy** `system.img` from the Innioasis Y2 firmware package v3.2.0 (or 3.2.8) into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nStep-by-step guides for each computer: [Reborn (Y2Linux) install guide](https://innioasis.app/guides/reborn-y2linux-y2.html). The way back to stock is in the updater too: choose **Y2** and **Original Software**.\n\n## Install with SP Flash Tool\nYou need SP Flash Tool v5.2032, a USB cable, **`Y2Linux-1.0.0-beta.9.3.77-first-install.zip`** below and the **Innioasis Y2 firmware package v3.2.0 or 3.2.8** (it is also your way back to stock).\n\n1. Unpack both.\n2. SP Flash Tool \u2192 **Download Only** \u2192 load `MT6582_Android_scatter.txt` **from the Y2Linux zip**. Exactly BOOTIMG, RECOVERY, ANDROID and USRDATA are ticked.\n3. Click Download and connect the switched-off Y2; wait for the green tick.\n4. Unplug and press Power: the player sets up its Internal Storage (a few seconds), then Y2Linux and Reborn start, music works.\n5. Connect the Y2 to the computer and **copy** (don't move) `system.img` from the Innioasis package into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nFull guide: [INSTALL](https://github.com/SchulzCode/Y2Linux/blob/main/docs/INSTALL.md) \u00b7 How updates work: [Recovery and updates](https://github.com/SchulzCode/Y2Linux/blob/main/docs/RECOVERY-AND-UPDATES.md) \u00b7 Storage: [Storage](https://github.com/SchulzCode/Y2Linux/blob/main/docs/STORAGE.md) \u00b7 [Videos](https://github.com/SchulzCode/Y2Linux/blob/main/docs/VIDEO.md) \u00b7 [FM radio](https://github.com/SchulzCode/Y2Linux/blob/main/docs/FM-RADIO.md) \u00b7 [Wi-Fi Share](https://github.com/SchulzCode/Y2Linux/blob/main/docs/WIFI-SHARE.md) \u00b7 [Buttons](https://github.com/SchulzCode/Y2Linux/blob/main/docs/BUTTONS.md) \u00b7 [Audiobooks](https://github.com/SchulzCode/Y2Linux/blob/main/docs/AUDIOBOOKS.md) \u00b7 Headphone settings: [Headphone output](https://github.com/SchulzCode/Y2Linux/blob/main/docs/HEADPHONE-OUTPUT.md) \u00b7 [Last.fm](https://github.com/SchulzCode/Y2Linux/blob/main/docs/LASTFM.md) \u00b7 [Error reports](https://github.com/SchulzCode/Y2Linux/blob/main/docs/ERROR-REPORTS.md) \u00b7 [Apps](https://github.com/SchulzCode/Y2Linux/blob/main/docs/APPS.md) \u00b7 Skins: [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md)\n\n## How it was tested\nThe platform gate, the Reborn tests and the release image tests passed. On the developer's player, ten wheel steps on the Quick Menu's brightness: 20 forced writes to storage and 1.35 s before, none and 0.78 s now. The person who reported it has not tried this version yet.\n\n## Files\n- `Y2Linux-1.0.0-beta.9.3.77-first-install.zip`: images, scatter files and checksums for SP Flash Tool. The data image has no SSH key (developers: `tools/production/first_owner.py`).\n- `manifest.json`, `manifest.sig`, `rootfs.ext4.gz`, `bootimg.img.gz`, `recovery.img.gz`: the signed over-the-air update (Ed25519 key `platform-v1-release-20261015`, sequence 23800).\n- `releases.json`, `releases.sig`: the signed list of releases players read (which release to install, from which tag, and any release that was withdrawn).\n- `Y2Linux-1.0.0-beta.9.3.77-sources-buildroot-legal-info.tar` (licences, manifests, this project's packages) and the third-party, toolchain and Linux sources linked below: corresponding sources. Our own code: Y2Linux and Y2Reborn at tag `baseline-333`. The video chip is driven by this project's own driver; no MediaTek video code is on the player. The speaker amplifier driver is Chris Hendrickson's GPL-2.0 AW87559 driver. The headphone profiles are AutoEq results (MIT, Jaakko Pasanen); their licence ships with them. The emoji and symbol fonts are Noto fonts under the SIL Open Font License 1.1.\n- `Y2Linux-build-packages-\u2026.tar`: the locked Alpine Linux build tools, for people who build Y2Linux themselves (`tools/build/prepare.py` fetches it when needed). Nothing in it is on the player.\n- `SHA256SUMS` for the attached files.\n\n<!-- /github-only -->\n",
-      "downloads": 34,
-      "mirror_downloads": 7,
-      "download_breakdown": {
-        "tag": "baseline-333",
-        "mirrors": "y1-community/y2linux-mirror",
-        "firmware": [
-          {
-            "name": "Y2Linux-1.0.0-beta.9.3.77-first-install.zip",
-            "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-333/Y2Linux-1.0.0-beta.9.3.77-first-install.zip",
-            "downloads": 28,
-            "mirror_downloads": 1
-          }
-        ],
-        "portable": [
-          {
-            "platform": "windows",
-            "name": "Y2Linux-1.0.0-beta.9.3.77-first-install-windows.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-333/Y2Linux-1.0.0-beta.9.3.77-first-install-windows.zip",
-            "size": 263507647,
-            "downloads": 1
-          },
-          {
-            "platform": "windows-legacy",
-            "name": "Y2Linux-1.0.0-beta.9.3.77-first-install-windows-legacy.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-333/Y2Linux-1.0.0-beta.9.3.77-first-install-windows-legacy.zip",
-            "size": 148600707,
-            "downloads": 1
-          },
-          {
-            "platform": "linux",
-            "name": "Y2Linux-1.0.0-beta.9.3.77-first-install-linux.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-333/Y2Linux-1.0.0-beta.9.3.77-first-install-linux.zip",
-            "size": 375444932,
-            "downloads": 1
-          },
-          {
-            "platform": "linux-arm64",
-            "name": "Y2Linux-1.0.0-beta.9.3.77-first-install-linux-arm64.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-333/Y2Linux-1.0.0-beta.9.3.77-first-install-linux-arm64.zip",
-            "size": 200348002,
-            "downloads": 1
-          },
-          {
-            "platform": "linux-legacy",
-            "name": "Y2Linux-1.0.0-beta.9.3.77-first-install-linux-legacy.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-333/Y2Linux-1.0.0-beta.9.3.77-first-install-linux-legacy.zip",
-            "size": 147015033,
-            "downloads": 1
-          },
-          {
-            "platform": "macos",
-            "name": "Y2Linux-1.0.0-beta.9.3.77-first-install-macos.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-333/Y2Linux-1.0.0-beta.9.3.77-first-install-macos.zip",
-            "size": 183017643,
-            "downloads": 1
-          }
-        ]
-      },
-      "assets": [
-        {
-          "id": 960649309,
-          "name": "bootimg.img.gz",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-333/bootimg.img.gz",
-          "size": 7612233,
-          "download_count": 28,
-          "content_type": "application/gzip"
-        },
-        {
-          "id": 960650166,
-          "name": "linux-6.18.56.tar.xz",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-333/linux-6.18.56.tar.xz",
-          "size": 154807564,
-          "download_count": 2,
-          "content_type": "application/x-xz"
-        },
-        {
-          "id": 960654984,
-          "name": "manifest.json",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-333/manifest.json",
-          "size": 4269,
-          "download_count": 64,
-          "content_type": "application/json"
-        },
-        {
-          "id": 960655119,
-          "name": "manifest.sig",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-333/manifest.sig",
-          "size": 64,
-          "download_count": 62,
-          "content_type": "application/pgp-signature"
-        },
-        {
-          "id": 960655214,
-          "name": "recovery.img.gz",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-333/recovery.img.gz",
-          "size": 7612255,
-          "download_count": 28,
-          "content_type": "application/gzip"
-        },
-        {
-          "id": 960655693,
-          "name": "releases.json",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-333/releases.json",
-          "size": 303,
-          "download_count": 65,
-          "content_type": "application/json"
-        },
-        {
-          "id": 960655855,
-          "name": "releases.sig",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-333/releases.sig",
-          "size": 64,
-          "download_count": 63,
-          "content_type": "application/pgp-signature"
-        },
-        {
-          "id": 960655961,
-          "name": "rootfs.ext4.gz",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-333/rootfs.ext4.gz",
-          "size": 57774019,
-          "download_count": 29,
-          "content_type": "application/gzip"
-        },
-        {
-          "id": 960647662,
-          "name": "SHA256SUMS",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-333/SHA256SUMS",
-          "size": 1051,
-          "download_count": 3,
-          "content_type": "application/octet-stream"
-        },
-        {
-          "id": 960647663,
-          "name": "Y2Linux-1.0.0-beta.9.3.77-first-install.zip",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-333/Y2Linux-1.0.0-beta.9.3.77-first-install.zip",
-          "size": 74004416,
-          "download_count": 27,
-          "content_type": "application/zip"
-        },
-        {
-          "id": 960647664,
-          "name": "Y2Linux-1.0.0-beta.9.3.77-sources-buildroot-legal-info.tar",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-333/Y2Linux-1.0.0-beta.9.3.77-sources-buildroot-legal-info.tar",
-          "size": 22958080,
-          "download_count": 3,
-          "content_type": "application/x-tar"
-        },
-        {
-          "id": 960647665,
-          "name": "Y2Linux-build-packages-659dd9956e4e.tar",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-333/Y2Linux-build-packages-659dd9956e4e.tar",
-          "size": 285399040,
-          "download_count": 2,
-          "content_type": "application/x-tar"
-        },
-        {
-          "id": 960647661,
-          "name": "Y2Linux-sources-third-party-8b306cd5181e.tar",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-333/Y2Linux-sources-third-party-8b306cd5181e.tar",
-          "size": 381706240,
-          "download_count": 2,
-          "content_type": "application/x-tar"
-        },
-        {
-          "id": 960647840,
-          "name": "Y2Linux-sources-toolchain-f7cda4c7d213.tar",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-333/Y2Linux-sources-toolchain-f7cda4c7d213.tar",
-          "size": 142807040,
-          "download_count": 2,
-          "content_type": "application/x-tar"
-        }
-      ]
-    },
-    {
-      "id": 501362802,
-      "tag_name": "baseline-332",
-      "name": "Y2Linux 1.0 Beta 9.3.76",
-      "published_at": "2026-12-28T19:31:26Z",
-      "prerelease": false,
-      "html_url": "https://github.com/SchulzCode/Y2Linux/releases/tag/baseline-332",
-      "icon_url": "https://innioasis.app/assets/reborn_icon.jpg",
-      "icon_dark_url": "",
-      "body": "**Y2Linux 1.0 Beta 9.3.76**: Apps beside Reborn, better sleep, smoother scrolling.\n\n## What's new\n- **Apps.** Add other programs to your player: copy an app's folder into **Apps** on Internal Storage or the SD card, then open **Home > Apps**. An app can even start in place of Reborn. Hold **Back** to leave an app. Install only what you trust. ([guide](https://github.com/SchulzCode/Y2Linux/blob/main/docs/APPS.md), Y2Linux #189 #183)\n\n## Fixed\n- **A player without the radio firmware sleeps properly.** It slept only lightly and used much more battery than it should.\n- **Play works after the queue has ended.** It starts the queue again, or goes on to a song you added since. (Y2Reborn #319)\n- **A single wheel step glides** instead of jumping. (Y2Reborn #301, thanks to jonasevcik)\n- **Cover Flow's tilted covers have smooth edges.** (Y2Reborn #266, thanks to jonasevcik)\n\n## Known issues\n- Music stops while an app is open.\n- The fixes for damaged and slow SD cards from Beta 9.3.73 have not been tried with such cards on a real player yet. If a card behaves worse than before, please send an error report.\n- Some players still use much more battery than others while asleep (Y2Linux #198); the cause is not known yet.\n- After another firmware the player can start without Internal Storage (the SD card works). To get it, install the stock firmware, start it once, then install Y2Linux.\n- A player whose Power button reads as pressed stays dark after Power Off but keeps using battery until the button is released or a charger is connected.\n- Why a station's stream pauses a couple of minutes after the screen goes off is not known yet; the player now plays on through those pauses.\n- A speaker that refused the player's volume keeps the player's own volume until it is forgotten and paired again.\n- On a genre's albums the **All Songs** tile in Cover Flow stays a plain colour (it opens the songs, it doesn't play them).\n- A skin that uses the new parts from 9.3.65 is greyed out on older players; update first.\n- A player without Wi-Fi yet can't update over the air: install this release with the Innioasis Updater CE, then copy `system.img` again.\n- On a player from the recent batch with factory data, Wi-Fi and Bluetooth use standard settings rather than the player's own factory calibration for now.\n- If music was paused long enough for Wi-Fi to switch off and you then start it again from the headphones with the screen off, turning the screen on can still cause one short Bluetooth dropout.\n- A car radio that shows its own fixed PIN and can't take one can't pair yet.\n- In some films the sound runs slightly ahead of the picture over time, depending on the file. If you see it, please open an issue and share one such file.\n- Something wrong? Send an error report (Settings \u2192 System \u2192 Error Reports). **Restore Previous System** (Settings \u2192 System \u2192 About, tap Version seven times, then Diagnostics) takes you back to the version you had, with your data kept.\n\nMore details in plain words: **[Beta 9.3.76 report](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-9.3.76.md)**.\n\n<!-- github-only -->\n\n## More known issues\n- In Big Type, Gilded Grove and Zune the large list font has no room left for Cyrillic; those rows use Reborn's font for it.\n- In skins that put facts above the rows (Classic and its relatives), the Battery page leaves a gap between the charge and Battery Saver.\n\n## Already running Y2Linux\nSettings \u2192 System \u2192 Software Update \u2192 **Update Now**. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. (On Beta 9.2.8 and older: Settings \u2192 About & Updates \u2192 Check for Updates \u2192 **Update Now**.)\n\n## Install with the Innioasis Updater (easiest)\nThe community **Innioasis Updater CE** installs Y2Linux for you, on **Windows, macOS and Linux**. No SP Flash Tool needed.\n\n1. Download Innioasis Updater CE for your computer from [innioasis.app](https://innioasis.app/guide.html#download-updater) and open it.\n2. Choose **Y2**, then **Reborn (Y2Linux)** and the latest release.\n3. Click **Install / Restore**, switch the Y2 off and connect it when the updater asks. Wait until it confirms, then unplug.\n4. Connect the Y2 to the computer and **copy** `system.img` from the Innioasis Y2 firmware package v3.2.0 (or 3.2.8) into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nStep-by-step guides for each computer: [Reborn (Y2Linux) install guide](https://innioasis.app/guides/reborn-y2linux-y2.html). The way back to stock is in the updater too: choose **Y2** and **Original Software**.\n\n## Install with SP Flash Tool\nYou need SP Flash Tool v5.2032, a USB cable, **`Y2Linux-1.0.0-beta.9.3.76-first-install.zip`** below and the **Innioasis Y2 firmware package v3.2.0 or 3.2.8** (it is also your way back to stock).\n\n1. Unpack both.\n2. SP Flash Tool \u2192 **Download Only** \u2192 load `MT6582_Android_scatter.txt` **from the Y2Linux zip**. Exactly BOOTIMG, RECOVERY, ANDROID and USRDATA are ticked.\n3. Click Download and connect the switched-off Y2; wait for the green tick.\n4. Unplug and press Power: the player sets up its Internal Storage (a few seconds), then Y2Linux and Reborn start, music works.\n5. Connect the Y2 to the computer and **copy** (don't move) `system.img` from the Innioasis package into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nFull guide: [INSTALL](https://github.com/SchulzCode/Y2Linux/blob/main/docs/INSTALL.md) \u00b7 How updates work: [Recovery and updates](https://github.com/SchulzCode/Y2Linux/blob/main/docs/RECOVERY-AND-UPDATES.md) \u00b7 Storage: [Storage](https://github.com/SchulzCode/Y2Linux/blob/main/docs/STORAGE.md) \u00b7 [Videos](https://github.com/SchulzCode/Y2Linux/blob/main/docs/VIDEO.md) \u00b7 [FM radio](https://github.com/SchulzCode/Y2Linux/blob/main/docs/FM-RADIO.md) \u00b7 [Wi-Fi Share](https://github.com/SchulzCode/Y2Linux/blob/main/docs/WIFI-SHARE.md) \u00b7 [Buttons](https://github.com/SchulzCode/Y2Linux/blob/main/docs/BUTTONS.md) \u00b7 [Audiobooks](https://github.com/SchulzCode/Y2Linux/blob/main/docs/AUDIOBOOKS.md) \u00b7 Headphone settings: [Headphone output](https://github.com/SchulzCode/Y2Linux/blob/main/docs/HEADPHONE-OUTPUT.md) \u00b7 [Last.fm](https://github.com/SchulzCode/Y2Linux/blob/main/docs/LASTFM.md) \u00b7 [Error reports](https://github.com/SchulzCode/Y2Linux/blob/main/docs/ERROR-REPORTS.md) \u00b7 [Apps](https://github.com/SchulzCode/Y2Linux/blob/main/docs/APPS.md) \u00b7 Skins: [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md)\n\n## How it was tested\nThe platform gate, the Reborn tests and the release image tests passed. On the developer's player: sleep with and without the radio firmware, Play after the end of the queue, the radio chip's start, an SD card before and after sleep, and installing, opening and leaving an app. Sleep was judged by the state the chip reports; the battery it saves was not measured.\n\n## Files\n- `Y2Linux-1.0.0-beta.9.3.76-first-install.zip`: images, scatter files and checksums for SP Flash Tool. The data image has no SSH key (developers: `tools/production/first_owner.py`).\n- `manifest.json`, `manifest.sig`, `rootfs.ext4.gz`, `bootimg.img.gz`, `recovery.img.gz`: the signed over-the-air update (Ed25519 key `platform-v1-release-20261015`, sequence 23700).\n- `releases.json`, `releases.sig`: the signed list of releases players read (which release to install, from which tag, and any release that was withdrawn).\n- `Y2Linux-1.0.0-beta.9.3.76-sources-buildroot-legal-info.tar` (licences, manifests, this project's packages) and the third-party, toolchain and Linux sources linked below: corresponding sources. Our own code: Y2Linux and Y2Reborn at tag `baseline-332`. The video chip is driven by this project's own driver; no MediaTek video code is on the player. The speaker amplifier driver is Chris Hendrickson's GPL-2.0 AW87559 driver. The headphone profiles are AutoEq results (MIT, Jaakko Pasanen); their licence ships with them. The emoji and symbol fonts are Noto fonts under the SIL Open Font License 1.1.\n- `Y2Linux-build-packages-\u2026.tar`: the locked Alpine Linux build tools, for people who build Y2Linux themselves (`tools/build/prepare.py` fetches it when needed). Nothing in it is on the player.\n- `SHA256SUMS` for the attached files.\n\n<!-- /github-only -->\n",
-      "downloads": 30,
-      "mirror_downloads": 7,
-      "download_breakdown": {
-        "tag": "baseline-332",
-        "mirrors": "y1-community/y2linux-mirror",
-        "firmware": [
-          {
-            "name": "Y2Linux-1.0.0-beta.9.3.76-first-install.zip",
-            "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-332/Y2Linux-1.0.0-beta.9.3.76-first-install.zip",
-            "downloads": 24,
-            "mirror_downloads": 1
-          }
-        ],
-        "portable": [
-          {
-            "platform": "windows",
-            "name": "Y2Linux-1.0.0-beta.9.3.76-first-install-windows.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-332/Y2Linux-1.0.0-beta.9.3.76-first-install-windows.zip",
-            "size": 263504232,
-            "downloads": 1
-          },
-          {
-            "platform": "windows-legacy",
-            "name": "Y2Linux-1.0.0-beta.9.3.76-first-install-windows-legacy.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-332/Y2Linux-1.0.0-beta.9.3.76-first-install-windows-legacy.zip",
-            "size": 148597292,
-            "downloads": 1
-          },
-          {
-            "platform": "linux",
-            "name": "Y2Linux-1.0.0-beta.9.3.76-first-install-linux.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-332/Y2Linux-1.0.0-beta.9.3.76-first-install-linux.zip",
-            "size": 375441517,
-            "downloads": 1
-          },
-          {
-            "platform": "linux-arm64",
-            "name": "Y2Linux-1.0.0-beta.9.3.76-first-install-linux-arm64.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-332/Y2Linux-1.0.0-beta.9.3.76-first-install-linux-arm64.zip",
-            "size": 200344587,
-            "downloads": 1
-          },
-          {
-            "platform": "linux-legacy",
-            "name": "Y2Linux-1.0.0-beta.9.3.76-first-install-linux-legacy.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-332/Y2Linux-1.0.0-beta.9.3.76-first-install-linux-legacy.zip",
-            "size": 147011618,
-            "downloads": 1
-          },
-          {
-            "platform": "macos",
-            "name": "Y2Linux-1.0.0-beta.9.3.76-first-install-macos.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-332/Y2Linux-1.0.0-beta.9.3.76-first-install-macos.zip",
-            "size": 183014227,
-            "downloads": 1
-          }
-        ]
-      },
-      "assets": [
-        {
-          "id": 960443734,
-          "name": "bootimg.img.gz",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-332/bootimg.img.gz",
-          "size": 7612162,
-          "download_count": 16,
-          "content_type": "application/gzip"
-        },
-        {
-          "id": 960445605,
-          "name": "linux-6.18.56.tar.xz",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-332/linux-6.18.56.tar.xz",
-          "size": 154807564,
-          "download_count": 2,
-          "content_type": "application/x-xz"
-        },
-        {
-          "id": 960447906,
-          "name": "manifest.json",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-332/manifest.json",
-          "size": 4268,
-          "download_count": 34,
-          "content_type": "application/json"
-        },
-        {
-          "id": 960447984,
-          "name": "manifest.sig",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-332/manifest.sig",
-          "size": 64,
-          "download_count": 33,
-          "content_type": "application/pgp-signature"
-        },
-        {
-          "id": 960448124,
-          "name": "recovery.img.gz",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-332/recovery.img.gz",
-          "size": 7612177,
-          "download_count": 16,
-          "content_type": "application/gzip"
-        },
-        {
-          "id": 960449124,
-          "name": "releases.json",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-332/releases.json",
-          "size": 303,
-          "download_count": 36,
-          "content_type": "application/json"
-        },
-        {
-          "id": 960449261,
-          "name": "releases.sig",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-332/releases.sig",
-          "size": 64,
-          "download_count": 34,
-          "content_type": "application/pgp-signature"
-        },
-        {
-          "id": 960449380,
-          "name": "rootfs.ext4.gz",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-332/rootfs.ext4.gz",
-          "size": 57760300,
-          "download_count": 16,
-          "content_type": "application/gzip"
-        },
-        {
-          "id": 960442176,
-          "name": "SHA256SUMS",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-332/SHA256SUMS",
-          "size": 1051,
-          "download_count": 4,
-          "content_type": "application/octet-stream"
-        },
-        {
-          "id": 960442184,
-          "name": "Y2Linux-1.0.0-beta.9.3.76-first-install.zip",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-332/Y2Linux-1.0.0-beta.9.3.76-first-install.zip",
-          "size": 74002541,
-          "download_count": 23,
-          "content_type": "application/zip"
-        },
-        {
-          "id": 960442193,
-          "name": "Y2Linux-1.0.0-beta.9.3.76-sources-buildroot-legal-info.tar",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-332/Y2Linux-1.0.0-beta.9.3.76-sources-buildroot-legal-info.tar",
-          "size": 22947840,
-          "download_count": 3,
-          "content_type": "application/x-tar"
-        },
-        {
-          "id": 960442179,
-          "name": "Y2Linux-build-packages-659dd9956e4e.tar",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-332/Y2Linux-build-packages-659dd9956e4e.tar",
-          "size": 285399040,
-          "download_count": 2,
-          "content_type": "application/x-tar"
-        },
-        {
-          "id": 960442177,
-          "name": "Y2Linux-sources-third-party-8b306cd5181e.tar",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-332/Y2Linux-sources-third-party-8b306cd5181e.tar",
-          "size": 381706240,
-          "download_count": 2,
-          "content_type": "application/x-tar"
-        },
-        {
-          "id": 960442275,
-          "name": "Y2Linux-sources-toolchain-f7cda4c7d213.tar",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-332/Y2Linux-sources-toolchain-f7cda4c7d213.tar",
-          "size": 142807040,
-          "download_count": 2,
-          "content_type": "application/x-tar"
-        }
-      ]
-    },
-    {
-      "id": 499744584,
-      "tag_name": "baseline-326",
-      "name": "Y2Linux 1.0 Beta 9.3.73",
-      "published_at": "2026-12-27T16:20:10Z",
-      "prerelease": false,
-      "html_url": "https://github.com/SchulzCode/Y2Linux/releases/tag/baseline-326",
-      "icon_url": "https://innioasis.app/assets/reborn_icon.jpg",
-      "icon_dark_url": "",
-      "body": "**Y2Linux 1.0 Beta 9.3.73**: SD cards that lost their music, long audiobooks, queueing songs.\n\n## Fixed\n- **A card named on a Mac works again.** The player took the way macOS writes the card's name for damage. (Y2Linux #201)\n- **A card with real errors plays its music.** Settings said \"Playing only\", but the library stayed empty. (Y2Linux #201)\n- **A slow SD card is no longer lost.** The player waits longer for it and tries again. (Y2Linux #191)\n- **Audiobooks with a thousand files or more scroll smoothly.** (Y2Linux #192)\n- **Queue several songs without losing your place.** On Up Next, **Play Next** and **Add to Queue** go on to the next song instead of jumping up to the queue. (Y2Linux #193)\n- **A FLAC no longer stops with an error** when you resume or seek close to its end. (Y2Reborn #318, thanks to jonasevcik)\n- **Bluetooth reads On right after the screen wakes**, not Off for a moment. (Y2Reborn #327, thanks to jonasevcik)\n- **Audiobook chapters that couldn't be read once are read again** when you open the book. (Y2Reborn #276)\n\n## Known issues\n- This version was tested on a computer only, not yet on a real player. If an SD card behaves worse than before, please send an error report.\n- Some players still use much more battery than others while asleep (Y2Linux #198); the cause is not known yet.\n- Without the radio firmware, sleep probably uses somewhat more battery than with it.\n- After another firmware the player can start without Internal Storage (the SD card works). To get it, install the stock firmware, start it once, then install Y2Linux.\n- A player whose Power button reads as pressed stays dark after Power Off but keeps using battery until the button is released or a charger is connected.\n- Why a station's stream pauses a couple of minutes after the screen goes off is not known yet; the player now plays on through those pauses.\n- A speaker that refused the player's volume keeps the player's own volume until it is forgotten and paired again.\n- On a genre's albums the **All Songs** tile in Cover Flow stays a plain colour (it opens the songs, it doesn't play them).\n- A skin that uses the new parts from 9.3.65 is greyed out on older players; update first.\n- A player without Wi-Fi yet can't update over the air: install this release with the Innioasis Updater CE, then copy `system.img` again.\n- On a player from the recent batch with factory data, Wi-Fi and Bluetooth use standard settings rather than the player's own factory calibration for now.\n- If music was paused long enough for Wi-Fi to switch off and you then start it again from the headphones with the screen off, turning the screen on can still cause one short Bluetooth dropout.\n- A car radio that shows its own fixed PIN and can't take one can't pair yet.\n- In some films the sound runs slightly ahead of the picture over time, depending on the file (Y2Linux #145). If you see it, please share one such file on the issue.\n- Something wrong? Send an error report (Settings \u2192 System \u2192 Error Reports). **Restore Previous System** (Settings \u2192 System \u2192 About, tap Version seven times, then Diagnostics) takes you back to the version you had, with your data kept.\n\nMore details in plain words: **[Beta 9.3.73 report](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-9.3.73.md)**.\n\n<!-- github-only -->\n\n## More known issues\n- In Big Type, Gilded Grove and Zune the large list font has no room left for Cyrillic; those rows use Reborn's font for it.\n- In skins that put facts above the rows (Classic and its relatives), the Battery page leaves a gap between the charge and Battery Saver.\n\n## Already running Y2Linux\nSettings \u2192 System \u2192 Software Update \u2192 **Update Now**. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. (On Beta 9.2.8 and older: Settings \u2192 About & Updates \u2192 Check for Updates \u2192 **Update Now**.)\n\n## Install with the Innioasis Updater (easiest)\nThe community **Innioasis Updater CE** installs Y2Linux for you, on **Windows, macOS and Linux**. No SP Flash Tool needed.\n\n1. Download Innioasis Updater CE for your computer from [innioasis.app](https://innioasis.app/guide.html#download-updater) and open it.\n2. Choose **Y2**, then **Reborn (Y2Linux)** and the latest release.\n3. Click **Install / Restore**, switch the Y2 off and connect it when the updater asks. Wait until it confirms, then unplug.\n4. Connect the Y2 to the computer and **copy** `system.img` from the Innioasis Y2 firmware package v3.2.0 (or 3.2.8) into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nStep-by-step guides for each computer: [Reborn (Y2Linux) install guide](https://innioasis.app/guides/reborn-y2linux-y2.html). The way back to stock is in the updater too: choose **Y2** and **Original Software**.\n\n## Install with SP Flash Tool\nYou need SP Flash Tool v5.2032, a USB cable, **`Y2Linux-1.0.0-beta.9.3.73-first-install.zip`** below and the **Innioasis Y2 firmware package v3.2.0 or 3.2.8** (it is also your way back to stock).\n\n1. Unpack both.\n2. SP Flash Tool \u2192 **Download Only** \u2192 load `MT6582_Android_scatter.txt` **from the Y2Linux zip**. Exactly BOOTIMG, RECOVERY, ANDROID and USRDATA are ticked.\n3. Click Download and connect the switched-off Y2; wait for the green tick.\n4. Unplug and press Power: the player sets up its Internal Storage (a few seconds), then Y2Linux and Reborn start, music works.\n5. Connect the Y2 to the computer and **copy** (don't move) `system.img` from the Innioasis package into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nFull guide: [INSTALL](https://github.com/SchulzCode/Y2Linux/blob/main/docs/INSTALL.md) \u00b7 How updates work: [Recovery and updates](https://github.com/SchulzCode/Y2Linux/blob/main/docs/RECOVERY-AND-UPDATES.md) \u00b7 Storage: [Storage](https://github.com/SchulzCode/Y2Linux/blob/main/docs/STORAGE.md) \u00b7 [Videos](https://github.com/SchulzCode/Y2Linux/blob/main/docs/VIDEO.md) \u00b7 [FM radio](https://github.com/SchulzCode/Y2Linux/blob/main/docs/FM-RADIO.md) \u00b7 [Wi-Fi Share](https://github.com/SchulzCode/Y2Linux/blob/main/docs/WIFI-SHARE.md) \u00b7 [Buttons](https://github.com/SchulzCode/Y2Linux/blob/main/docs/BUTTONS.md) \u00b7 [Audiobooks](https://github.com/SchulzCode/Y2Linux/blob/main/docs/AUDIOBOOKS.md) \u00b7 Headphone settings: [Headphone output](https://github.com/SchulzCode/Y2Linux/blob/main/docs/HEADPHONE-OUTPUT.md) \u00b7 [Last.fm](https://github.com/SchulzCode/Y2Linux/blob/main/docs/LASTFM.md) \u00b7 [Error reports](https://github.com/SchulzCode/Y2Linux/blob/main/docs/ERROR-REPORTS.md) \u00b7 Skins: [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md)\n\n## How it was tested\nThe platform gate, the Reborn tests and the release image tests passed. The card messages come from the real file system checker and from players' reports; slow, swapped and failing cards were tested in the test programs. Chapter lists were timed with up to 1,600 files, and the FLAC error was reproduced with test files, both on a computer. This version has not run on a real player yet: the developer's was not available.\n\n## Files\n- `Y2Linux-1.0.0-beta.9.3.73-first-install.zip`: images, scatter files and checksums for SP Flash Tool. The data image has no SSH key (developers: `tools/production/first_owner.py`).\n- `manifest.json`, `manifest.sig`, `rootfs.ext4.gz`, `bootimg.img.gz`, `recovery.img.gz`: the signed over-the-air update (Ed25519 key `platform-v1-release-20261015`, sequence 23100).\n- `releases.json`, `releases.sig`: the signed list of releases players read (which release to install, from which tag, and any release that was withdrawn).\n- `Y2Linux-1.0.0-beta.9.3.73-sources-buildroot-legal-info.tar` (licences, manifests, this project's packages) and the third-party, toolchain and Linux sources linked below: corresponding sources. Our own code: Y2Linux and Y2Reborn at tag `baseline-326`. The video chip is driven by this project's own driver; no MediaTek video code is on the player. The speaker amplifier driver is Chris Hendrickson's GPL-2.0 AW87559 driver. The headphone profiles are AutoEq results (MIT, Jaakko Pasanen); their licence ships with them. The emoji and symbol fonts are Noto fonts under the SIL Open Font License 1.1.\n- `Y2Linux-build-packages-\u2026.tar`: the locked Alpine Linux build tools, for people who build Y2Linux themselves (`tools/build/prepare.py` fetches it when needed). Nothing in it is on the player.\n- `SHA256SUMS` for the attached files.\n\n<!-- /github-only -->\n",
-      "downloads": 308,
-      "mirror_downloads": 18,
-      "download_breakdown": {
-        "tag": "baseline-326",
-        "mirrors": "y1-community/y2linux-mirror",
-        "firmware": [
-          {
-            "name": "Y2Linux-1.0.0-beta.9.3.73-first-install.zip",
-            "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/Y2Linux-1.0.0-beta.9.3.73-first-install.zip",
-            "downloads": 291,
-            "mirror_downloads": 1
-          }
-        ],
-        "portable": [
-          {
-            "platform": "windows",
-            "name": "Y2Linux-1.0.0-beta.9.3.73-first-install-windows.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-326/Y2Linux-1.0.0-beta.9.3.73-first-install-windows.zip",
-            "size": 263415921,
-            "downloads": 8
-          },
-          {
-            "platform": "windows-legacy",
-            "name": "Y2Linux-1.0.0-beta.9.3.73-first-install-windows-legacy.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-326/Y2Linux-1.0.0-beta.9.3.73-first-install-windows-legacy.zip",
-            "size": 148508981,
-            "downloads": 1
-          },
-          {
-            "platform": "linux",
-            "name": "Y2Linux-1.0.0-beta.9.3.73-first-install-linux.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-326/Y2Linux-1.0.0-beta.9.3.73-first-install-linux.zip",
-            "size": 375353206,
-            "downloads": 4
-          },
-          {
-            "platform": "linux-arm64",
-            "name": "Y2Linux-1.0.0-beta.9.3.73-first-install-linux-arm64.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-326/Y2Linux-1.0.0-beta.9.3.73-first-install-linux-arm64.zip",
-            "size": 200256276,
-            "downloads": 1
-          },
-          {
-            "platform": "linux-legacy",
-            "name": "Y2Linux-1.0.0-beta.9.3.73-first-install-linux-legacy.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-326/Y2Linux-1.0.0-beta.9.3.73-first-install-linux-legacy.zip",
-            "size": 146923307,
-            "downloads": 1
-          },
-          {
-            "platform": "macos",
-            "name": "Y2Linux-1.0.0-beta.9.3.73-first-install-macos.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-326/Y2Linux-1.0.0-beta.9.3.73-first-install-macos.zip",
-            "size": 182925916,
-            "downloads": 2
-          }
-        ]
-      },
-      "assets": [
-        {
-          "id": 953171505,
-          "name": "bootimg.img.gz",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/bootimg.img.gz",
-          "size": 7612103,
-          "download_count": 197,
-          "content_type": "application/gzip"
-        },
-        {
-          "id": 953172044,
-          "name": "linux-6.18.56.tar.xz",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/linux-6.18.56.tar.xz",
-          "size": 154807564,
-          "download_count": 2,
-          "content_type": "application/x-xz"
-        },
-        {
-          "id": 953175114,
-          "name": "manifest.json",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/manifest.json",
-          "size": 4280,
-          "download_count": 692,
-          "content_type": "application/json"
-        },
-        {
-          "id": 953175231,
-          "name": "manifest.sig",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/manifest.sig",
-          "size": 64,
-          "download_count": 684,
-          "content_type": "application/pgp-signature"
-        },
-        {
-          "id": 953175365,
-          "name": "recovery.img.gz",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/recovery.img.gz",
-          "size": 7612125,
-          "download_count": 194,
-          "content_type": "application/gzip"
-        },
-        {
-          "id": 953176310,
-          "name": "releases.json",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/releases.json",
-          "size": 303,
-          "download_count": 652,
-          "content_type": "application/json"
-        },
-        {
-          "id": 953176440,
-          "name": "releases.sig",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/releases.sig",
-          "size": 64,
-          "download_count": 650,
-          "content_type": "application/pgp-signature"
-        },
-        {
-          "id": 953176564,
-          "name": "rootfs.ext4.gz",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/rootfs.ext4.gz",
-          "size": 57678059,
-          "download_count": 194,
-          "content_type": "application/gzip"
-        },
-        {
-          "id": 953168677,
-          "name": "SHA256SUMS",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/SHA256SUMS",
-          "size": 1051,
-          "download_count": 13,
-          "content_type": "application/octet-stream"
-        },
-        {
-          "id": 953168680,
-          "name": "Y2Linux-1.0.0-beta.9.3.73-first-install.zip",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/Y2Linux-1.0.0-beta.9.3.73-first-install.zip",
-          "size": 73910295,
-          "download_count": 290,
-          "content_type": "application/zip"
-        },
-        {
-          "id": 953168679,
-          "name": "Y2Linux-1.0.0-beta.9.3.73-sources-buildroot-legal-info.tar",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/Y2Linux-1.0.0-beta.9.3.73-sources-buildroot-legal-info.tar",
-          "size": 22958080,
-          "download_count": 4,
-          "content_type": "application/x-tar"
-        },
-        {
-          "id": 953168681,
-          "name": "Y2Linux-build-packages-659dd9956e4e.tar",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/Y2Linux-build-packages-659dd9956e4e.tar",
-          "size": 285399040,
-          "download_count": 9,
-          "content_type": "application/x-tar"
-        },
-        {
-          "id": 953168683,
-          "name": "Y2Linux-sources-third-party-8b306cd5181e.tar",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/Y2Linux-sources-third-party-8b306cd5181e.tar",
-          "size": 381706240,
-          "download_count": 3,
-          "content_type": "application/x-tar"
-        },
-        {
-          "id": 953168752,
-          "name": "Y2Linux-sources-toolchain-f7cda4c7d213.tar",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-326/Y2Linux-sources-toolchain-f7cda4c7d213.tar",
-          "size": 142807040,
-          "download_count": 3,
-          "content_type": "application/x-tar"
-        }
-      ]
-    },
-    {
-      "id": 499668147,
-      "tag_name": "baseline-325",
-      "name": "Y2Linux 1.0 Beta 9.3.72",
-      "published_at": "2026-12-27T15:01:00Z",
-      "prerelease": false,
-      "html_url": "https://github.com/SchulzCode/Y2Linux/releases/tag/baseline-325",
-      "icon_url": "https://innioasis.app/assets/reborn_icon.jpg",
-      "icon_dark_url": "",
-      "body": "**Y2Linux 1.0 Beta 9.3.72**: players that never slept, installs over other firmwares, Power Off loops.\n\n## Fixed\n- **Players that stopped sleeping sleep again.** If the first sleep came before the Wi-Fi/Bluetooth chip had ever been started (for example without the radio firmware), it failed and the player refused every later sleep, so the battery ran down. A player that is already stuck is freed by this update. (Y2Linux #197, Y2Reborn #326)\n- **Installing over another firmware no longer ends at \"Preparing storage\".** Y2Linux now brings its own table of storage areas instead of using the one another firmware left. (Y2Linux #187)\n- **Power Off no longer turns into restarts** on players whose Power button reads as pressed all the time. (Y2Linux #199)\n\n## New\n- **\"Couldn't Start\" says why**, with a short code such as S1. The [install guide](https://github.com/SchulzCode/Y2Linux/blob/main/docs/INSTALL.md#first-boot) explains each one.\n- **Innioasis firmware 3.2.8 works too** as the source of the Wi-Fi/Bluetooth firmware.\n\n## Known issues\n- Some players still use much more battery than others while asleep (Y2Linux #198); the cause is not known yet.\n- Without the radio firmware, sleep probably uses somewhat more battery than with it.\n- After another firmware the player can start without Internal Storage (the SD card works). To get it, install the stock firmware, start it once, then install Y2Linux.\n- A player whose Power button reads as pressed stays dark after Power Off but keeps using battery until the button is released or a charger is connected.\n- Why a station's stream pauses a couple of minutes after the screen goes off is not known yet; the player now plays on through those pauses.\n- A speaker that refused the player's volume keeps the player's own volume until it is forgotten and paired again.\n- On a genre's albums the **All Songs** tile in Cover Flow stays a plain colour (it opens the songs, it doesn't play them).\n- A skin that uses the new parts from 9.3.65 is greyed out on older players; update first.\n- A player without Wi-Fi yet can't update over the air: install this release with the Innioasis Updater CE, then copy `system.img` again.\n- On a player from the recent batch with factory data, Wi-Fi and Bluetooth use standard settings rather than the player's own factory calibration for now.\n- If music was paused long enough for Wi-Fi to switch off and you then start it again from the headphones with the screen off, turning the screen on can still cause one short Bluetooth dropout.\n- A car radio that shows its own fixed PIN and can't take one can't pair yet.\n- In some films the sound runs slightly ahead of the picture over time, depending on the file (Y2Linux #145). If you see it, please share one such file on the issue.\n- Something wrong? Send an error report (Settings \u2192 System \u2192 Error Reports). **Restore Previous System** (Settings \u2192 System \u2192 About, tap Version seven times, then Diagnostics) takes you back to the version you had, with your data kept.\n\nMore details in plain words: **[Beta 9.3.72 report](https://github.com/SchulzCode/Y2Linux/blob/main/docs/validation/Y2-LINUX-1.0-BETA-9.3.72.md)**.\n\n<!-- github-only -->\n\n## More known issues\n- In Big Type, Gilded Grove and Zune the large list font has no room left for Cyrillic; those rows use Reborn's font for it.\n- In skins that put facts above the rows (Classic and its relatives), the Battery page leaves a gap between the charge and Battery Saver.\n\n## Already running Y2Linux\nSettings \u2192 System \u2192 Software Update \u2192 **Update Now**. Your music, playlists, settings, Wi-Fi networks and Bluetooth pairings stay. (On Beta 9.2.8 and older: Settings \u2192 About & Updates \u2192 Check for Updates \u2192 **Update Now**.)\n\n## Install with the Innioasis Updater (easiest)\nThe community **Innioasis Updater CE** installs Y2Linux for you, on **Windows, macOS and Linux**. No SP Flash Tool needed.\n\n1. Download Innioasis Updater CE for your computer from [innioasis.app](https://innioasis.app/guide.html#download-updater) and open it.\n2. Choose **Y2**, then **Reborn (Y2Linux)** and the latest release.\n3. Click **Install / Restore**, switch the Y2 off and connect it when the updater asks. Wait until it confirms, then unplug.\n4. Connect the Y2 to the computer and **copy** `system.img` from the Innioasis Y2 firmware package v3.2.0 (or 3.2.8) into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nStep-by-step guides for each computer: [Reborn (Y2Linux) install guide](https://innioasis.app/guides/reborn-y2linux-y2.html). The way back to stock is in the updater too: choose **Y2** and **Original Software**.\n\n## Install with SP Flash Tool\nYou need SP Flash Tool v5.2032, a USB cable, **`Y2Linux-1.0.0-beta.9.3.72-first-install.zip`** below and the **Innioasis Y2 firmware package v3.2.0 or 3.2.8** (it is also your way back to stock).\n\n1. Unpack both.\n2. SP Flash Tool \u2192 **Download Only** \u2192 load `MT6582_Android_scatter.txt` **from the Y2Linux zip**. Exactly BOOTIMG, RECOVERY, ANDROID and USRDATA are ticked.\n3. Click Download and connect the switched-off Y2; wait for the green tick.\n4. Unplug and press Power: the player sets up its Internal Storage (a few seconds), then Y2Linux and Reborn start, music works.\n5. Connect the Y2 to the computer and **copy** (don't move) `system.img` from the Innioasis package into the **Firmware** folder on **Internal Storage**. The player takes the Wi-Fi/Bluetooth firmware from it and turns the radios on.\n\nFull guide: [INSTALL](https://github.com/SchulzCode/Y2Linux/blob/main/docs/INSTALL.md) \u00b7 How updates work: [Recovery and updates](https://github.com/SchulzCode/Y2Linux/blob/main/docs/RECOVERY-AND-UPDATES.md) \u00b7 Storage: [Storage](https://github.com/SchulzCode/Y2Linux/blob/main/docs/STORAGE.md) \u00b7 [Videos](https://github.com/SchulzCode/Y2Linux/blob/main/docs/VIDEO.md) \u00b7 [FM radio](https://github.com/SchulzCode/Y2Linux/blob/main/docs/FM-RADIO.md) \u00b7 [Wi-Fi Share](https://github.com/SchulzCode/Y2Linux/blob/main/docs/WIFI-SHARE.md) \u00b7 [Buttons](https://github.com/SchulzCode/Y2Linux/blob/main/docs/BUTTONS.md) \u00b7 [Audiobooks](https://github.com/SchulzCode/Y2Linux/blob/main/docs/AUDIOBOOKS.md) \u00b7 Headphone settings: [Headphone output](https://github.com/SchulzCode/Y2Linux/blob/main/docs/HEADPHONE-OUTPUT.md) \u00b7 [Last.fm](https://github.com/SchulzCode/Y2Linux/blob/main/docs/LASTFM.md) \u00b7 [Error reports](https://github.com/SchulzCode/Y2Linux/blob/main/docs/ERROR-REPORTS.md) \u00b7 Skins: [skin guide](https://github.com/SchulzCode/Y2Reborn/blob/main/docs/skins.md)\n\n## How it was tested\nThe platform gate, the Reborn tests and the release image tests passed. The sleep failure was reproduced on the developer's player with Beta 9.3.70 and is gone after updating the same player; Wi-Fi, Bluetooth, storage and Power Off with the cable connected work there. Not tried on a player that had another firmware, or on one whose Power button reads as pressed.\n\n## Files\n- `Y2Linux-1.0.0-beta.9.3.72-first-install.zip`: images, scatter files and checksums for SP Flash Tool. The data image has no SSH key (developers: `tools/production/first_owner.py`).\n- `manifest.json`, `manifest.sig`, `rootfs.ext4.gz`, `bootimg.img.gz`, `recovery.img.gz`: the signed over-the-air update (Ed25519 key `platform-v1-release-20261015`, sequence 23000).\n- `releases.json`, `releases.sig`: the signed list of releases players read (which release to install, from which tag, and any release that was withdrawn).\n- `Y2Linux-1.0.0-beta.9.3.72-sources-buildroot-legal-info.tar` (licences, manifests, this project's packages) and the third-party, toolchain and Linux sources linked below: corresponding sources. Our own code: Y2Linux and Y2Reborn at tag `baseline-325`. The video chip is driven by this project's own driver; no MediaTek video code is on the player. The speaker amplifier driver is Chris Hendrickson's GPL-2.0 AW87559 driver. The headphone profiles are AutoEq results (MIT, Jaakko Pasanen); their licence ships with them. The emoji and symbol fonts are Noto fonts under the SIL Open Font License 1.1.\n- `SHA256SUMS` for the attached files.\n\n<!-- /github-only -->\n",
-      "downloads": 37,
-      "mirror_downloads": 7,
-      "download_breakdown": {
-        "tag": "baseline-325",
-        "mirrors": "y1-community/y2linux-mirror",
-        "firmware": [
-          {
-            "name": "Y2Linux-1.0.0-beta.9.3.72-first-install.zip",
-            "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-325/Y2Linux-1.0.0-beta.9.3.72-first-install.zip",
-            "downloads": 31,
-            "mirror_downloads": 1
-          }
-        ],
-        "portable": [
-          {
-            "platform": "windows",
-            "name": "Y2Linux-1.0.0-beta.9.3.72-first-install-windows.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-325/Y2Linux-1.0.0-beta.9.3.72-first-install-windows.zip",
-            "size": 263412234,
-            "downloads": 1
-          },
-          {
-            "platform": "windows-legacy",
-            "name": "Y2Linux-1.0.0-beta.9.3.72-first-install-windows-legacy.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-325/Y2Linux-1.0.0-beta.9.3.72-first-install-windows-legacy.zip",
-            "size": 148505294,
-            "downloads": 1
-          },
-          {
-            "platform": "linux",
-            "name": "Y2Linux-1.0.0-beta.9.3.72-first-install-linux.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-325/Y2Linux-1.0.0-beta.9.3.72-first-install-linux.zip",
-            "size": 375349519,
-            "downloads": 1
-          },
-          {
-            "platform": "linux-arm64",
-            "name": "Y2Linux-1.0.0-beta.9.3.72-first-install-linux-arm64.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-325/Y2Linux-1.0.0-beta.9.3.72-first-install-linux-arm64.zip",
-            "size": 200252589,
-            "downloads": 1
-          },
-          {
-            "platform": "linux-legacy",
-            "name": "Y2Linux-1.0.0-beta.9.3.72-first-install-linux-legacy.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-325/Y2Linux-1.0.0-beta.9.3.72-first-install-linux-legacy.zip",
-            "size": 146919620,
-            "downloads": 1
-          },
-          {
-            "platform": "macos",
-            "name": "Y2Linux-1.0.0-beta.9.3.72-first-install-macos.zip",
-            "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-325/Y2Linux-1.0.0-beta.9.3.72-first-install-macos.zip",
-            "size": 182922230,
-            "downloads": 1
-          }
-        ]
-      },
-      "assets": [
-        {
-          "id": 952818122,
-          "name": "bootimg.img.gz",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-325/bootimg.img.gz",
-          "size": 7612311,
-          "download_count": 22,
-          "content_type": "application/gzip"
-        },
-        {
-          "id": 952818538,
-          "name": "linux-6.18.56.tar.xz",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-325/linux-6.18.56.tar.xz",
-          "size": 154807564,
-          "download_count": 2,
-          "content_type": "application/x-xz"
-        },
-        {
-          "id": 952820910,
-          "name": "manifest.json",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-325/manifest.json",
-          "size": 4268,
-          "download_count": 47,
-          "content_type": "application/json"
-        },
-        {
-          "id": 952820997,
-          "name": "manifest.sig",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-325/manifest.sig",
-          "size": 64,
-          "download_count": 46,
-          "content_type": "application/pgp-signature"
-        },
-        {
-          "id": 952821129,
-          "name": "recovery.img.gz",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-325/recovery.img.gz",
-          "size": 7612337,
-          "download_count": 21,
-          "content_type": "application/gzip"
-        },
-        {
-          "id": 952821694,
-          "name": "releases.json",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-325/releases.json",
-          "size": 303,
-          "download_count": 42,
-          "content_type": "application/json"
-        },
-        {
-          "id": 952821821,
-          "name": "releases.sig",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-325/releases.sig",
-          "size": 64,
-          "download_count": 40,
-          "content_type": "application/pgp-signature"
-        },
-        {
-          "id": 952821942,
-          "name": "rootfs.ext4.gz",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-325/rootfs.ext4.gz",
-          "size": 57668237,
-          "download_count": 21,
-          "content_type": "application/gzip"
-        },
-        {
-          "id": 952818033,
-          "name": "SHA256SUMS",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-325/SHA256SUMS",
-          "size": 945,
-          "download_count": 4,
-          "content_type": "application/octet-stream"
-        },
-        {
-          "id": 952818036,
-          "name": "Y2Linux-1.0.0-beta.9.3.72-first-install.zip",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-325/Y2Linux-1.0.0-beta.9.3.72-first-install.zip",
-          "size": 73906671,
-          "download_count": 30,
-          "content_type": "application/zip"
-        },
-        {
-          "id": 952818040,
-          "name": "Y2Linux-1.0.0-beta.9.3.72-sources-buildroot-legal-info.tar",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-325/Y2Linux-1.0.0-beta.9.3.72-sources-buildroot-legal-info.tar",
-          "size": 22958080,
-          "download_count": 3,
-          "content_type": "application/x-tar"
-        },
-        {
-          "id": 952818031,
-          "name": "Y2Linux-sources-third-party-8b306cd5181e.tar",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-325/Y2Linux-sources-third-party-8b306cd5181e.tar",
-          "size": 381706240,
-          "download_count": 2,
-          "content_type": "application/x-tar"
-        },
-        {
-          "id": 952818030,
-          "name": "Y2Linux-sources-toolchain-f7cda4c7d213.tar",
-          "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-325/Y2Linux-sources-toolchain-f7cda4c7d213.tar",
-          "size": 142807040,
-          "download_count": 2,
-          "content_type": "application/x-tar"
-        }
-      ]
     }
   ],
   "jarvissax/rondo": [
@@ -5063,7 +4800,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://github.com/jarvissax/rondo/releases/download/v4.4.1/updater.png",
       "icon_dark_url": "",
       "body": "Whole Spotify playlists and your Spotify account, and podcasts that play again at once after a pause.\nAn update for the 4.0 firmware: Settings \u203a System \u203a Software update, the dashboard or the\n[update page](https://jarvissax.github.io/rondo/). It works with Rondo server 3.1.0 or newer; through\na server, whole playlists and the Spotify account need Rondo server 3.11.0.\n\n### New\n\n- **Whole Spotify playlists:** the dashboard's Spotify page reads every song of a playlist from its\n  link, up to 5000 (a YouTube Music playlist's most), Spotify's own playlists too, instead of the\n  first 100. Rondo reads Spotify the way its web player does, through your Rondo server or by itself\n  in direct mode, so it works without a server too. With an older server it still gets the first 100,\n  and says so.\n- **Your Spotify account** (optional): sign in for your Liked Songs, your private playlists and\n  **Your playlists**, every playlist in your library to pick from. In direct mode, upload a cookies.txt\n  from open.spotify.com on the dashboard (it stays on your Rondo); through a server, sign in on its\n  admin page. Rondo only reads; it never changes anything in the account. Spotify's terms don't allow\n  apps like this one, so use it at your own risk.\n\n### Changed\n\n- **No more files from Spotify:** opening an Exportify `.csv` or Spotify's data download is gone; a\n  playlist's link and the account cover all of it.\n- **Songs are looked for as a playlist's pages come in,** under the playlist's own cover.\n\n### Fixed\n\n- **Play after a pause in a podcast or an audiobook took seconds**\n  ([#11](https://github.com/jarvissax/rondo/issues/11)). Play after a pause goes back a little, and an\n  MP3 opened at a place far into it (that, a saved place, a seek) was read from its start up to there:\n  1.6 s at 40 minutes into an hour, more from the card. It now jumps there at once (0.2 s from Play to\n  sound), streamed episodes too; a variable-bitrate MP3 lands within its own table of contents'\n  precision.\n- **The dashboard's Spotify page showed no progress** while it looked for songs: it only refreshed on\n  the YouTube page.\n- **A dashboard page opened from a link before pairing** stayed empty after pairing.\n",
-      "downloads": 323,
+      "downloads": 331,
       "mirror_downloads": 38,
       "download_breakdown": {
         "tag": "v4.4.1",
@@ -5072,7 +4809,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom.zip",
             "url": "https://github.com/jarvissax/rondo/releases/download/v4.4.1/rom.zip",
-            "downloads": 288,
+            "downloads": 296,
             "mirror_downloads": 3
           }
         ],
@@ -5127,7 +4864,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom.zip",
           "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v4.4.1/rom.zip",
           "size": 528888419,
-          "download_count": 285,
+          "download_count": 293,
           "content_type": "application/zip"
         },
         {
@@ -5143,7 +4880,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.png",
           "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v4.4.1/updater.png",
           "size": 12952,
-          "download_count": 674,
+          "download_count": 683,
           "content_type": "image/png"
         }
       ]
@@ -5258,7 +4995,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.png",
           "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v4.4.0/updater.png",
           "size": 12952,
-          "download_count": 407,
+          "download_count": 415,
           "content_type": "image/png"
         }
       ]
@@ -5393,7 +5130,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.png",
           "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v4.3.0/updater.png",
           "size": 12952,
-          "download_count": 459,
+          "download_count": 467,
           "content_type": "image/png"
         }
       ]
@@ -5488,7 +5225,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.png",
           "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v4.2.0/updater.png",
           "size": 12952,
-          "download_count": 370,
+          "download_count": 377,
           "content_type": "image/png"
         }
       ]
@@ -5643,7 +5380,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.png",
           "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v4.1.2/updater.png",
           "size": 12952,
-          "download_count": 408,
+          "download_count": 414,
           "content_type": "image/png"
         }
       ]
@@ -5738,7 +5475,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.png",
           "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v4.1.1/updater.png",
           "size": 12952,
-          "download_count": 383,
+          "download_count": 390,
           "content_type": "image/png"
         }
       ]
@@ -5853,7 +5590,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.png",
           "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v4.1.0/updater.png",
           "size": 12952,
-          "download_count": 447,
+          "download_count": 453,
           "content_type": "image/png"
         }
       ]
@@ -5968,7 +5705,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.png",
           "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v4.0.3/updater.png",
           "size": 12952,
-          "download_count": 460,
+          "download_count": 466,
           "content_type": "image/png"
         }
       ]
@@ -6063,7 +5800,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.png",
           "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v4.0.2/updater.png",
           "size": 12952,
-          "download_count": 424,
+          "download_count": 431,
           "content_type": "image/png"
         }
       ]
@@ -6158,7 +5895,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.png",
           "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v4.0.1/updater.png",
           "size": 12952,
-          "download_count": 544,
+          "download_count": 551,
           "content_type": "image/png"
         }
       ]
@@ -6253,7 +5990,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.png",
           "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v4.0.0/updater.png",
           "size": 12952,
-          "download_count": 519,
+          "download_count": 526,
           "content_type": "image/png"
         }
       ]
@@ -6348,7 +6085,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.png",
           "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v3.1.2/updater.png",
           "size": 12952,
-          "download_count": 546,
+          "download_count": 552,
           "content_type": "image/png"
         }
       ]
@@ -6443,7 +6180,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.png",
           "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v3.1.1/updater.png",
           "size": 12952,
-          "download_count": 520,
+          "download_count": 526,
           "content_type": "image/png"
         }
       ]
@@ -6538,7 +6275,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.png",
           "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v3.1.0/updater.png",
           "size": 12952,
-          "download_count": 510,
+          "download_count": 516,
           "content_type": "image/png"
         }
       ]
@@ -6633,7 +6370,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.png",
           "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v3.0.5/updater.png",
           "size": 12952,
-          "download_count": 516,
+          "download_count": 522,
           "content_type": "image/png"
         }
       ]
@@ -7071,7 +6808,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.png",
           "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v1.0.2/updater.png",
           "size": 12952,
-          "download_count": 791,
+          "download_count": 797,
           "content_type": "image/png"
         }
       ]
@@ -7166,7 +6903,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.png",
           "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v1.0.1/updater.png",
           "size": 12952,
-          "download_count": 692,
+          "download_count": 698,
           "content_type": "image/png"
         }
       ]
@@ -7261,7 +6998,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "updater.png",
           "browser_download_url": "https://github.com/jarvissax/rondo/releases/download/v1.0.0/updater.png",
           "size": 12952,
-          "download_count": 771,
+          "download_count": 779,
           "content_type": "image/png"
         }
       ]
@@ -7278,7 +7015,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png",
       "icon_dark_url": "",
       "body": "",
-      "downloads": 112,
+      "downloads": 114,
       "mirror_downloads": 0,
       "download_breakdown": {
         "tag": "nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7",
@@ -7287,7 +7024,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "update.zip",
             "url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7/update.zip",
-            "downloads": 112
+            "downloads": 114
           }
         ],
         "portable": []
@@ -7298,7 +7035,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rockbox.apk",
           "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7/rockbox.apk",
           "size": 15002265,
-          "download_count": 28,
+          "download_count": 30,
           "content_type": "application/vnd.android.package-archive"
         },
         {
@@ -7306,7 +7043,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "update.zip",
           "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/nightly-10e2eec550ecaed25cbbf35b78b234717c74a4f7/update.zip",
           "size": 33575121,
-          "download_count": 112,
+          "download_count": 114,
           "content_type": "application/zip"
         }
       ]
@@ -7321,8 +7058,8 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png",
       "icon_dark_url": "",
       "body": "",
-      "downloads": 298,
-      "mirror_downloads": 298,
+      "downloads": 310,
+      "mirror_downloads": 310,
       "download_breakdown": {
         "tag": "stable-v0.6.1",
         "mirrors": "y1-community/rockbox-mirror",
@@ -7335,7 +7072,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rockbox.apk",
           "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/stable-v0.6.1/rockbox.apk",
           "size": 16533880,
-          "download_count": 53,
+          "download_count": 55,
           "content_type": "application/vnd.android.package-archive"
         }
       ]
@@ -7698,8 +7435,8 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png",
       "icon_dark_url": "",
       "body": "As a preparation for eventually submitting this port to the upstream Rockbox project a lot had to change under the hood.\r\n\r\nFor now this means the removal of very specific and rarely used features like the Apps menu. It also means simpler merges of new upstream features. 360p only, there won't be any future 240p releases.\r\n\r\nIf you have issues, try these steps:\r\n1. Full flash of the new ROM.\r\n2. Delete `.rockbox` on your SD card, this should fix any weird path issues you might encounter (especially shortcuts)\r\n3. Themes have been updated, see here: https://github.com/rockbox-y1/themes/releases/tag/for_the_gays_and_the_theys\r\n4. If you want to use any custom themes that worked for older Rockbox-Y1 versions, you will need to change paths in the theme files from `/.rockbox` to `/sdcard/.rockbox`\r\n5. Install font pack: https://download.rockbox.org/release/4.0/rockbox-fonts-4.0.zip\r\n\r\nNew:\r\n- Discontinuation of the 240p versions\r\n- Updated stock app\r\n- Support for devices that came with stock firmware 3.0.7\r\n- Black screen bug mitigations\r\n- Fixes plugins as start screen\r\n- Fixes audio not pausing on BT disconnect\r\n- Minor fixes (scrobble upload)",
-      "downloads": 165,
-      "mirror_downloads": 165,
+      "downloads": 168,
+      "mirror_downloads": 168,
       "download_breakdown": {
         "tag": "stable-v0.5",
         "mirrors": "y1-community/rockbox-mirror",
@@ -8080,7 +7817,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png",
       "icon_dark_url": "",
       "body": "## Voice Files for Rockbox-Y1 v0.2\r\n\r\nIncludes these languages:\r\n- Basque\r\n- Bulgarian\r\n- Czech\r\n- Dansk\r\n- Deutsch\r\n- Eesti\r\n- English\r\n- Espanol\r\n- Francais\r\n- Greek\r\n- Italiano\r\n- Latviesu\r\n- Magyar\r\n- Moldoveneste\r\n- Nederlands\r\n- Norsk\r\n- Polski\r\n- Portugues-Brasileiro\r\n- Romaneste\r\n- Russian\r\n- Slovak\r\n- Srpski\r\n- Svenska\r\n- Turkce\r\n- Ukrainian",
-      "downloads": 291,
+      "downloads": 292,
       "mirror_downloads": 0,
       "download_breakdown": {
         "tag": "016733367579",
@@ -8089,7 +7826,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "voices.zip",
             "url": "https://github.com/rockbox-y1/rockbox/releases/download/016733367579/voices.zip",
-            "downloads": 291
+            "downloads": 292
           }
         ],
         "portable": []
@@ -8100,7 +7837,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "voices.zip",
           "browser_download_url": "https://github.com/rockbox-y1/rockbox/releases/download/016733367579/voices.zip",
           "size": 76155485,
-          "download_count": 291,
+          "download_count": 292,
           "content_type": "application/zip"
         }
       ]
@@ -8175,7 +7912,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png",
       "icon_dark_url": "",
       "body": "> **Historical prerelease. No stable Y2 firmware is currently approved.** Historical V2.5 beta. A clean installation erases internal data. Verify backups and recovery before any installation. For source review use [source revision 07](https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/Y2-Rockbox-V2.5-Source-r07.zip) and SHA256SUMS.txt. Automatic GitHub archives omit the populated player submodule.\n>\n> See the [firmware reference](https://github.com/SPYCEMAGIC/Y2-Rockbox/blob/main/docs/releases.md) before using any historical package.\n\n---\n\n# Rockbox Y2 V2.5\n\nV2.5 updates the Y2 dual-boot firmware to the official Innioasis **Stock 3.2FM**\nbaseline while retaining Rockbox and Stock boot routes.\n\n## What changed from V2\n\n- Stock mode is updated to version `3.2` from the 3.2FM firmware release.\n- Clean installs default to MacClassic-Dark with a black Rockbox title screen.\n- Boot presentation and route handoff were requalified to prevent persistent\n  upper-screen artifacts.\n- The Community Updater asset is now a complete 3.2FM-based full-ROM package,\n  compatible with the public updater's clean-install route.\n\n## Qualified V2.5 behavior\n\nThe five V2.5 firmware images have passed the full hands-on matrix on macOS and\nWindows:\n\n- Clean, responsive Rockbox root in about 28 seconds on normal cold boots.\n- Clean dark Rockbox title with no persistent upper artifacts.\n- Automatic screen timeout, centre wake, and power-button sleep/wake.\n- USB-storage mount, safe eject, clean return, and foreground retention.\n- Boot Settings switching between Rockbox and Stock.\n- Responsive Stock root reporting version `3.2` from Stock 3.2FM.\n- No microSD card required for installation or normal boot testing.\n\nThe exact public full-ROM archive passed clean Stock 3.2FM installation and the\ncomplete functional matrix on both macOS and Windows.\n\n## Exact public candidate\n\n| Asset | Bytes | SHA-256 |\n|---|---:|---|\n| `rom_y2.zip` | 361,644,736 | `bbdd139a9a52f90570ef04dec4aeb143a361a1d28a90f7be6d37d44c554bee9a` |\n\nThis archive contains the complete official Stock 3.2FM support set. UBOOT,\nBOOTIMG, RECOVERY, LOGO, and ANDROID are the exact V2.5 images already qualified\non both platforms. MBR, EBR1, EBR2, preloader, SEC_RO, cache, userdata, and the\nscatter remain byte-identical to the official 3.2FM baseline.\n\n## Important installation behavior\n\nV2.5 performs a clean full installation and erases internal user data. Back up\nfirst. On macOS, public Updater CE hands the install to the Innioasis Y2 Install\nTool. On Windows, Updater CE uses its full Y2 installation route. Follow every\nconnection prompt and wait for an explicit completion message.\n",
-      "downloads": 4082,
+      "downloads": 4109,
       "mirror_downloads": 143,
       "download_breakdown": {
         "tag": "v0.2.5-beta",
@@ -8184,7 +7921,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_y2.zip",
             "url": "https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/rom_y2.zip",
-            "downloads": 3988,
+            "downloads": 4015,
             "mirror_downloads": 49
           }
         ],
@@ -8279,7 +8016,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rockbox-y2-v2.5-release-square.png",
           "browser_download_url": "https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/rockbox-y2-v2.5-release-square.png",
           "size": 1585171,
-          "download_count": 2001,
+          "download_count": 2016,
           "content_type": "image/png"
         },
         {
@@ -8287,7 +8024,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_y2.zip",
           "browser_download_url": "https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.5-beta/rom_y2.zip",
           "size": 361644736,
-          "download_count": 3939,
+          "download_count": 3966,
           "content_type": "application/zip"
         },
         {
@@ -8318,7 +8055,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png",
       "icon_dark_url": "",
       "body": "> **Historical source correction** \u2014 Use `Y2-Rockbox-Beta-v0.2.0-Source-r04.zip` and the updated `SHA256SUMS.txt`. The archive documents rebuild comparisons and resource differences. Historical firmware and installer bytes are unchanged.\n>\n> **Historical prerelease. No stable Y2 firmware is currently approved.** Update only for the matching Stock 3.1.7 baseline. This five-image package cannot restore an erased player. Avoid mirrored portable installers. Never use a full erase with this update.\n>\n> See the [firmware reference](https://github.com/SPYCEMAGIC/Y2-Rockbox/blob/main/docs/releases.md) before using any historical package.\n\n---\n\n# Y2 Rockbox Beta V2\n\nBeta V2 is a state-preserving update for Innioasis Y2 players on the official\nStock 3.1.7 lineage. This corrected release has passed separate end-to-end\nmacOS and Windows updater qualifications, complete readback verification, and\nthe full physical functional matrix.\n\n> **Manual-download release:** the files below are public for users who want to\n> download and verify them manually. Direct installation through the public\n> Updater CE catalogue is still pending\n> [Updater CE PR #45](https://github.com/y1-community/Innioasis-Updater/pull/45).\n> Downloading a ZIP manually does not make an old or generic updater safe; use\n> only an updater explicitly carrying the guarded Y2 Class A route.\n\n## Download the exact platform asset\n\n| Platform | Asset | Size | SHA-256 |\n|---|---|---:|---|\n| macOS | `Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip` | 361,774,260 | `409DDB4D2D18111FB8C3AB619F10F04B916B6B2A3FC04D1D38011324563F326A` |\n| Windows | `Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip` | 361,774,260 | `409DDB4D2D18111FB8C3AB619F10F04B916B6B2A3FC04D1D38011324563F326A` |\n\nDo not rename either archive to `rom_y2.zip`. Do not use the withdrawn Beta V2\narchives, the old `InnioasisUpdater_Setup_1.1.2.exe`, or a generic full-format\nroute. Follow `INSTALL-GUIDE.md` and use only an updater explicitly carrying the\nguarded Y2 Class A update path.\n\n## Highlights since Beta V1\n\n- Bluetooth access, pairing and A2DP playback from Rockbox and Stock.\n- Hold Previous/Next to seek; optional held-Volume track skipping.\n- Persistent time/date and independently adjustable Rockbox wheel vibration.\n- Stable Rockbox and Stock USB-storage lifecycle.\n- Cleaner boot presentation and reliable saved Rockbox/Stock routing.\n- Centre wake, long-Centre Now Playing context menu, and improved Back/Database navigation.\n- PictureFlow recovery and functional album carousel.\n\n## Physical acceptance\n\nBoth platform routes began from freshly restored official Stock 3.1.7, wrote\nonly UBOOT, BOOTIMG, RECOVERY, LOGO, and ANDROID, and completed mandatory\nreadback verification. After the required complete unplug and one unplugged\npinhole reset, Rockbox reached a clean responsive root in 28 seconds with no\nupper artifacts. Playback, controls, sleep/wake, USB, Stock, Boot Settings,\nsaved routes, and shutdown passed.\n\n## Known limitation and Beta V3\n\nThe final power-down animation can look imperfect; shutdown itself works. Beta\nV3 is expected to cover that presentation polish plus lyrics/theme diagnostics,\nhigh-resolution FLAC stability, DAC/wired-audio qualification, PictureFlow\npolish, and database/playlist presentation controls.\n",
-      "downloads": 381,
+      "downloads": 383,
       "mirror_downloads": 85,
       "download_breakdown": {
         "tag": "v0.2.0-beta",
@@ -8327,13 +8064,13 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip",
             "url": "https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip",
-            "downloads": 131,
+            "downloads": 132,
             "mirror_downloads": 19
           },
           {
             "name": "Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip",
             "url": "https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip",
-            "downloads": 184
+            "downloads": 185
           }
         ],
         "portable": [
@@ -8517,7 +8254,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip",
           "browser_download_url": "https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY.zip",
           "size": 361774260,
-          "download_count": 112,
+          "download_count": 113,
           "content_type": "application/zip"
         },
         {
@@ -8525,7 +8262,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip",
           "browser_download_url": "https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY.zip",
           "size": 361774260,
-          "download_count": 184,
+          "download_count": 185,
           "content_type": "application/zip"
         }
       ]
@@ -8540,7 +8277,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://sc.filehippo.net/images/t_app-icon-l/p/c9b4d9fa-9b65-11e6-a6e7-00163ec9f5fa/2907264561/rockbox-icon.png",
       "icon_dark_url": "",
       "body": "> **Historical prerelease. No stable Y2 firmware is currently approved.** Historical V1 beta. This is an older full installation package. The generic filename rom_y2.zip is reused in later versions. The original release notes give the ROM checksum separately.\n>\n> See the [firmware reference](https://github.com/SPYCEMAGIC/Y2-Rockbox/blob/main/docs/releases.md) before using any historical package.\n\n---\n\nY2 Rockbox Beta v0.1.0 for the Innioasis Y2.\n\nThis beta uses the physically tested V88 firmware base. The release filename is new, but the firmware ZIP is byte-for-byte identical to the tested V88 package.\n\n## Important\n\nFlashing uses InnioasisUpdater 1.1.2 in full format-download mode and erases the complete player. Back up internal storage, microSD content, settings, playlists, and the complete `.rockbox` folder before flashing. Keep the official Y2 stock-recovery package available.\n\nRead `README-FIRST.txt` and the illustrated PDF guide before starting. Verify every download against `SHA256SUMS.txt`.\n\n## Physically tested\n\n- Rockbox and Stock cold-boot routes\n- Boot Settings save, verification, restart, and repeated cold boots\n- 15-minute audio playback and hardware controls\n- Sleep and wake\n- Theme selection and persistence\n- Internal-storage and microSD playback\n- USB storage transfer, safe eject, and automatic Rockbox return\n- Normal power off\n- Official-stock rollback\n\n## Beta limitations\n\n- Bluetooth playback is untested.\n- The both-volume fastboot chord did not open fastboot; do not rely on it.\n- Date/time changes did not persist during testing; the relationship to stock firmware is unresolved.\n- SNAZZ3 deliberately uses visible 30-pixel margins. This is theme layout, not display scaling.\n- The Windows updater executable is unsigned; verify its SHA-256 before running it.\n\n## Firmware SHA-256\n\n`40636D86943F6F0A1461B6D8C9285A1A50252253447B3DC7D11743533A88E4DE`\n\nThe release includes the complete corresponding source, GPL license, and project notice. Innioasis updater and firmware components remain third-party materials.",
-      "downloads": 1616,
+      "downloads": 1620,
       "mirror_downloads": 291,
       "download_breakdown": {
         "tag": "v0.1.0-beta",
@@ -8549,13 +8286,13 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_y2.zip",
             "url": "https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.1.0-beta/rom_y2.zip",
-            "downloads": 1022,
+            "downloads": 1025,
             "mirror_downloads": 10
           },
           {
             "name": "Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater.zip",
             "url": "https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.1.0-beta/Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater.zip",
-            "downloads": 313
+            "downloads": 314
           }
         ],
         "portable": [
@@ -8683,7 +8420,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_y2.zip",
           "browser_download_url": "https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.1.0-beta/rom_y2.zip",
           "size": 366781486,
-          "download_count": 1012,
+          "download_count": 1015,
           "content_type": "application/zip"
         },
         {
@@ -8715,7 +8452,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater.zip",
           "browser_download_url": "https://github.com/SPYCEMAGIC/Y2-Rockbox/releases/download/v0.1.0-beta/Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater.zip",
           "size": 366781486,
-          "download_count": 313,
+          "download_count": 314,
           "content_type": "application/zip"
         }
       ]
@@ -8732,7 +8469,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://github.com/thesolarproject/solar/raw/main/app/src/main/assets/logo/square_full_logo_colour.png",
       "icon_dark_url": "",
       "body": "> **Solar** is a custom firmware and launcher for the Innioasis Y1 \u2014 a full interface replacement with podcast downloads, a global quick menu, **Reach** (Deezer + Soulseek), **Stem Player** (stem separation powered by [Lalal.ai](https://www.lalal.ai)), Y1 theme support, and **Rockbox-Y1** on the same ROM (switch without reboot).\n\n### Features\n\n- \ud83c\udf9b\ufe0f **Stem Player** \u2014 Gen1-style vocal/drums/bass/melody mixing on the wheel; separate local tracks with **Lalal.ai** stem separation (cache local stems; mash up 1\u20133 songs)\n- \ud83c\udfb5 **Reach** \u2014 search, play and download music from Deezer and Soulseek\n- \ud83c\udf99\ufe0f **Podcasts** \u2014 search and download episodes to your Y1 over the internet\n- \u26a1 **Quick menu** \u2014 global context menu for playback, queue, Wi\u2011Fi, Bluetooth, and more\n- \ud83c\udfa8 **Y1 themes** \u2014 install and apply themes from the original Y1 firmware\n- \ud83d\udd0a **Rockbox-Y1** \u2014 co-installed; switch launchers from Settings (no reboot)\n\n## Assets\n\n- `app-release.apk` \u2014 signed Solar launcher\n- `rom.zip` \u2014 Y1 type A ATA firmware (2.0.0+, MT6572, SP Flash Tool included)\n- `rom_type_b.zip` \u2014 Y1 type B ATA firmware (before 2.0.0, MT6572, SP Flash Tool included)\n- `rom_y2.zip` \u2014 Y2 ATA firmware (MT6582, desparsed ext4, permissive root)\n- `rom_a5.zip` \u2014 Timmkoo A5 ATA firmware (MT6572, A5 keylayouts, family pin, SP Flash Tool included, no Rockbox bake)\n\n## Recent commits\n\n- 849f151 fix\n- 7cdb47b Bump stable version for next release.\n- 2d591f2 emulator\n- 9963882 Bump stable version for next release.\n- da799aa bro\n- c8c64b6 Bump stable version for next release.\n- 00a14c4 Merge origin/main: keep the local version bump on the conflict.\n- 4d69e93 bro\n- 1c57098 bluetooth fix 1\n- 1d4c4b4 Bump stable version for next release.\n",
-      "downloads": 704,
+      "downloads": 711,
       "mirror_downloads": 64,
       "download_breakdown": {
         "tag": "20261201-0314",
@@ -8741,7 +8478,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom.zip",
             "url": "https://github.com/y1-community/solar/releases/download/20261201-0314/rom.zip",
-            "downloads": 265,
+            "downloads": 271,
             "mirror_downloads": 1
           },
           {
@@ -8759,7 +8496,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_y2.zip",
             "url": "https://github.com/y1-community/solar/releases/download/20261201-0314/rom_y2.zip",
-            "downloads": 352,
+            "downloads": 353,
             "mirror_downloads": 1
           }
         ],
@@ -8940,7 +8677,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "app-release.apk",
           "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261201-0314/app-release.apk",
           "size": 41582150,
-          "download_count": 72,
+          "download_count": 73,
           "content_type": "application/vnd.android.package-archive"
         },
         {
@@ -8948,7 +8685,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom.zip",
           "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261201-0314/rom.zip",
           "size": 976693063,
-          "download_count": 264,
+          "download_count": 270,
           "content_type": "application/zip"
         },
         {
@@ -8972,7 +8709,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_y2.zip",
           "browser_download_url": "https://github.com/y1-community/solar/releases/download/20261201-0314/rom_y2.zip",
           "size": 637409139,
-          "download_count": 351,
+          "download_count": 352,
           "content_type": "application/zip"
         }
       ]
@@ -22251,7 +21988,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "",
       "icon_dark_url": "",
       "body": "\r\n---\r\n\r\n### \ud83d\ude80 JJ Launcher v0.11.6 Release Notes\r\n\r\n**Important Notice on FLAC Playback**\r\n\r\n* Due to stability issues with the previous downsampling engine, we have reverted to the legacy downsampling engine. Please note that this down-sampling engine downgrade may cause potential side effects or issues with FLAC playback.\r\n\r\n---\r\n\r\n### \ud83c\udf1f Key Updates & Improvements\r\n\r\n* **Audio Engine Downgrade:** Reverted the FLAC downsampling engine to the legacy version for better stability.\r\n* **Opus Album Art Fix:** Fixed an issue where album art for Opus audio files was not displaying properly.\r\n* **Player UI Enhancements:** Added playback speed control, a close button, and a sleep timer function directly to the music player screen.\r\n* **Video Player:** Added a continuous video playback feature.\r\n* **Library UI:** Resized album art thumbnails in the library view for better layout balance.\r\n* **Podcast Engine Overhaul:** Significantly improved podcast streaming and channel loading performance. Special thanks to **ArcSmurf** for the amazing contribution!\r\n* **Language Bug Fix:** Resolved a bug where language settings would randomly reset.\r\n\r\n---\r\n\r\n### \ud83c\udfb5 Last.fm Scrobbling Support & API Announcement\r\n\r\n* **Last.fm Scrobbling Integrated:** You can now scrobble your tracks to Last.fm!\r\n* **Commercial API Access Granted:** Thanks to the support of the Last.fm team, we have been granted **1 year of free commercial API access**.\r\n* **Seamless Login:** Pro users can now use Last.fm scrobbling using only their account credentials (no separate API key required!). Simply launch the web server and log in.\r\n* **Support the Project:** To keep Last.fm integration and other features running continuously in the future, your donations and support are always greatly appreciated!",
-      "downloads": 1555,
+      "downloads": 1559,
       "mirror_downloads": 141,
       "download_breakdown": {
         "tag": "launcher-v0.11.6",
@@ -22260,7 +21997,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom.zip",
             "url": "https://github.com/ismileblue/y1_launcher/releases/download/launcher-v0.11.6/rom.zip",
-            "downloads": 837,
+            "downloads": 841,
             "mirror_downloads": 10
           },
           {
@@ -22411,7 +22148,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom.zip",
           "browser_download_url": "https://github.com/ismileblue/y1_launcher/releases/download/launcher-v0.11.6/rom.zip",
           "size": 456271826,
-          "download_count": 827,
+          "download_count": 831,
           "content_type": "application/zip"
         },
         {
@@ -24397,7 +24134,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "",
       "icon_dark_url": "",
       "body": "## \ud83d\ude80 What's New in v0.8\r\n\r\n### \ud83c\udfa8 1. New Theme Engine Implemented\r\n* A brand-new theme engine has been added to the launcher!\r\n* You can easily design and customize your own themes using the web editor below:\r\n  \ud83d\udc49 [Go to Theme Editor](https://theme-editor-gules.vercel.app/)\r\n\r\n### \ud83d\udd24 2. Fixed Case-Insensitive Song Sorting Bug\r\n* Fixed an issue where uppercase and lowercase song titles were not sorting properly in alphabetical order.\r\n  *(Special thanks to **Whimsical_Sandwich** for reporting this issue!)*\r\n\r\n### \ud83d\udda5\ufe0f 3. Server Connection Page UI Redesign\r\n* Overhauled and improved the User Interface (UI) for the server connection page for a cleaner look.\r\n\r\n### \ud83d\udcc2 4. Added Folder Playback Feature\r\n* You can now browse and play your music files directly by folder structure.\r\n\r\n### \u2764\ufe0f 5. Added Favorites Feature\r\n* Added a bookmarking function so you can easily save and access your favorite songs.\r\n\r\n### \ud83d\udd04 6. Added Rockbox Booting Feature\r\n* Added the ability to boot directly into Rockbox from the launcher.\r\n\r\n> [!WARNING]\r\n> **\u26a0\ufe0f Important Notice regarding Rockbox Booting**\r\n> Please note that **an additional script is required** if you want to safely return to the launcher from Rockbox.",
-      "downloads": 160,
+      "downloads": 161,
       "mirror_downloads": 0,
       "download_breakdown": {
         "tag": "v0.8",
@@ -24406,7 +24143,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "Y1_Themes.zip",
             "url": "https://github.com/ismileblue/y1_launcher/releases/download/v0.8/Y1_Themes.zip",
-            "downloads": 160
+            "downloads": 161
           }
         ],
         "portable": []
@@ -24425,7 +24162,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "Y1_Themes.zip",
           "browser_download_url": "https://github.com/ismileblue/y1_launcher/releases/download/v0.8/Y1_Themes.zip",
           "size": 819854,
-          "download_count": 160,
+          "download_count": 161,
           "content_type": "application/x-zip-compressed"
         }
       ]
@@ -24469,7 +24206,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "",
       "icon_dark_url": "",
       "body": "> [!WARNING]\r\n> <span style=\"color:#d9381e; font-weight:bold;\">\u26a0\ufe0f IMPORTANT: This has only been tested on System Software version 2.1.9. It is highly recommended to check your own firmware version before proceeding with the installation.</span>\r\n\r\n1. \uce7c\ub77c \ud14c\ub9c8\uae30\ub2a5 \uc801\uc6a9\r\n2. \uc704\uc82f\uae30\ub2a5 \ucd94\uac00\r\n3. \ud30c\uc77c \ud0d0\uc0c9\uae30 \uc2dc\uac01\ud654 \uc624\ub958\uc218\uc815(\ub178\ub798 \ud30c\uc77c\uc774 \ub9ce\uc544\uc9c0\uba74 \ub290\ub824\uc9c0\ub294 \ubc84\uadf8 \uc218\uc815)\r\n4. \ub77c\ub514\uc624 \ubc84\ud2bc \uc81c\uac70\r\n5. \ubc30\ud130\ub9ac \ud45c\uc2dc \uc544\uc774\ucf58\uc73c\ub85c \ubcc0\uacbd\r\n6. \uc640\uc774\ud30c\uc774\ub97c \ud1b5\ud55c \uc568\ubc94 \uc790\ub3d9 \ub2e4\uc6b4\ub85c\ub4dc\r\n7. \ucd5c\uc801\ud654 \ubc0f \ubc84\uadf8 \uc218\uc815\r\n-------------------------------------\r\n1. Added color themes\r\n2. Added widget support\r\n3. Fixed visual rendering issues in File Explorer (Resolved slowdowns when loading a large number of songs)\r\n4. Removed radio buttons\r\n5. Replaced battery indicator with an icon\r\n6. Auto-Download Album Art via Wi-Fi\r\n8. Optimized performance and fixed bugs",
-      "downloads": 159,
+      "downloads": 160,
       "mirror_downloads": 0,
       "download_breakdown": {
         "tag": "v0.5",
@@ -24478,7 +24215,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "Y1_Themes.zip",
             "url": "https://github.com/ismileblue/y1_launcher/releases/download/v0.5/Y1_Themes.zip",
-            "downloads": 159
+            "downloads": 160
           }
         ],
         "portable": []
@@ -24497,7 +24234,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "Y1_Themes.zip",
           "browser_download_url": "https://github.com/ismileblue/y1_launcher/releases/download/v0.5/Y1_Themes.zip",
           "size": 339264,
-          "download_count": 159,
+          "download_count": 160,
           "content_type": "application/x-zip-compressed"
         }
       ]
@@ -24609,7 +24346,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "",
       "icon_dark_url": "",
       "body": "**Fixed**\n- Battery Percentage is now a readable text to the left of the battery icon instead of tiny digits inside it (#23)\n\n**New (community PRs)**\n- FM radio keeps playing when the display times out (#13, thanks lskr-dev)\n- Optional RDS station name and radio text (#12, thanks lskr-dev)\n\nIncludes everything from 1.5.1. rom.zip is for the Innioasis Updater (keep the filename); the APK updates an existing install.",
-      "downloads": 431,
+      "downloads": 438,
       "mirror_downloads": 39,
       "download_breakdown": {
         "tag": "v1.5.2",
@@ -24618,7 +24355,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom.zip",
             "url": "https://github.com/FabianZettl/inniclassic/releases/download/v1.5.2/rom.zip",
-            "downloads": 396,
+            "downloads": 403,
             "mirror_downloads": 4
           }
         ],
@@ -24681,7 +24418,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom.zip",
           "browser_download_url": "https://github.com/FabianZettl/inniclassic/releases/download/v1.5.2/rom.zip",
           "size": 463695576,
-          "download_count": 392,
+          "download_count": 399,
           "content_type": "application/zip"
         }
       ]
@@ -25800,7 +25537,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png",
       "icon_dark_url": "",
       "body": "> [!WARNING]\n> **This is a beta.** It may have bugs that are not in the stable release. Players get it in **Settings \u2192 About \u2192 Update Channel \u2192 Beta** (older releases: **Settings \u2192 General \u2192 System Update \u2192 Update Channel \u2192 Beta**).\n\n### Classy Release\n\nAutomated build with full support for **Innioasis Y1** (Type A & Type B) and **Innioasis Y2**.\n\n#### \ud83d\udce6 Release Assets\n\n| File | Target Device | Notes |\n| :--- | :--- | :--- |\n| **`Classy-20261221-beta.apk`** | **Innioasis Y2** (Android 4.4) | Standalone launcher APK (sideload or install) |\n| **`Classy-20261221-beta-y1.apk`** | **Innioasis Y1** (Android 4.2) | Standalone launcher APK (sideload or install) |\n| **`update.json`** / **`update-y1.json`** | Y2 / Y1 | OTA update metadata for in-app updater |\n| **`rom_y2.zip`** | **Innioasis Y2** (MT6582) | Complete flashable ROM with dual-storage, watchdog & clickwheel keylayout |\n| **`rom_y1_type_a.zip`** | **Innioasis Y1** (Type A) | Flashable ROM for Y1 players with original firmware **2.0.0 or higher** |\n| **`rom_y1_type_b.zip`** | **Innioasis Y1** (Type B) | Flashable ROM for Y1 players with original firmware **below 2.0.0** |\n| **`SHA256SUMS.txt`** | All Files | SHA-256 integrity checksums |\n\n#### \u26a1 Flashing Instructions (SP Flash Tool)\n1. Extract the corresponding zip file for your device.\n2. Launch `flash_tool.exe` (or Linux `flash_tool`).\n3. Load the scatter file (`MT6582_Android_scatter.txt` for Y2, `MT6572_Android_scatter.txt` for Y1).\n4. Select **Firmware Upgrade** or **Download Only**.\n5. Power off the device completely, click **Download**, and connect the USB cable.\n\n---\n\n\n## What's Changed\n* feat(voice): search in any language, for albums and more, with selectable speech models by @JonaszPotoniec in https://github.com/ClassyPlayer/Classy/pull/242\n* fix(audiobooks): keep the chapter of a book that shares its folder with other books by @JonaszPotoniec in https://github.com/ClassyPlayer/Classy/pull/251\n* feat(power): add Screenshot action to the Power menu by @JonaszPotoniec in https://github.com/ClassyPlayer/Classy/pull/254\n* feat(voice): read Korean, Ukrainian and Russian names as they are said by @JonaszPotoniec in https://github.com/ClassyPlayer/Classy/pull/252\n* feat(voice): find names in Chinese characters with dictionaries for Japanese and Chinese by @JonaszPotoniec in https://github.com/ClassyPlayer/Classy/pull/253\n* chore(games): switch to litewheel 20261218 and add weekly update workflow by @JonaszPotoniec in https://github.com/ClassyPlayer/Classy/pull/256\n\n\n**Full Changelog**: https://github.com/ClassyPlayer/Classy/compare/20261215-beta.2...20261221-beta",
-      "downloads": 405,
+      "downloads": 420,
       "mirror_downloads": 27,
       "download_breakdown": {
         "tag": "20261221-beta",
@@ -25809,7 +25546,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_y1_type_a.zip",
             "url": "https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/rom_y1_type_a.zip",
-            "downloads": 169,
+            "downloads": 177,
             "mirror_downloads": 1
           },
           {
@@ -25821,7 +25558,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_y2.zip",
             "url": "https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/rom_y2.zip",
-            "downloads": 205,
+            "downloads": 212,
             "mirror_downloads": 1
           }
         ],
@@ -25960,7 +25697,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "Classy-20261221-beta-y1.apk",
           "browser_download_url": "https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/Classy-20261221-beta-y1.apk",
           "size": 33839233,
-          "download_count": 25,
+          "download_count": 26,
           "content_type": "application/vnd.android.package-archive"
         },
         {
@@ -25968,7 +25705,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "Classy-20261221-beta.apk",
           "browser_download_url": "https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/Classy-20261221-beta.apk",
           "size": 33825856,
-          "download_count": 36,
+          "download_count": 39,
           "content_type": "application/vnd.android.package-archive"
         },
         {
@@ -25976,7 +25713,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_y1_type_a.zip",
           "browser_download_url": "https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/rom_y1_type_a.zip",
           "size": 463889710,
-          "download_count": 168,
+          "download_count": 176,
           "content_type": "application/zip"
         },
         {
@@ -25992,7 +25729,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_y2.zip",
           "browser_download_url": "https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/rom_y2.zip",
           "size": 487322915,
-          "download_count": 204,
+          "download_count": 211,
           "content_type": "application/zip"
         },
         {
@@ -26008,7 +25745,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "update-y1.json",
           "browser_download_url": "https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/update-y1.json",
           "size": 357,
-          "download_count": 57,
+          "download_count": 59,
           "content_type": "application/json"
         },
         {
@@ -26016,7 +25753,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "update.json",
           "browser_download_url": "https://github.com/ClassyPlayer/Classy/releases/download/20261221-beta/update.json",
           "size": 348,
-          "download_count": 58,
+          "download_count": 61,
           "content_type": "application/json"
         }
       ]
@@ -26031,7 +25768,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png",
       "icon_dark_url": "",
       "body": "This is a beta release. To get it on the player, choose Settings > About > Update Channel > Beta.\n\n- The Y2 firmware (`rom_y2.zip`) now has the boot loader, the kernel and the partition table of stock firmware 3.2.8, with the Classy system. The earlier firmware had an older kernel and a partition table that did not agree with the factory table. This may fix a new Y2 that stops at the splash screen after the install of Classy; this is not confirmed. The click wheel modules work with the two kernels.\n- An update from the player (Settings > About > Check for Updates) changes only the app, not the kernel. A player that works needs no new flash.\n- Ogg Vorbis and Opus files: the tag reader reads only the header packets of a file, not 1.5 MB. This removes stutter on the Y1 while the next track is prepared.\n\n> [!WARNING]\n> **A flash of the Y2 firmware is a full flash.** It erases the internal storage, the saved Wi-Fi networks and the Bluetooth pairings. Music on the microSD card stays. If Innioasis Updater shows **Keep my settings and media**, turn it off: with kept user data and the new partition table, the player does not start. With SP Flash Tool, use **Firmware Upgrade**, not **Download Only**.\n\nTested with a full flash on one Y2 (Innioasis Updater 2.5.6.5). Not checked yet: the headphone output level with the new kernel.\n\n#### Release assets\n\n| File | Target device | Notes |\n| :--- | :--- | :--- |\n| `Classy-20261215-beta.2.apk` | Innioasis Y2 (Android 4.4) | Standalone launcher APK (sideload or install) |\n| `Classy-20261215-beta.2-y1.apk` | Innioasis Y1 (Android 4.2) | Standalone launcher APK (sideload or install) |\n| `update.json` | Innioasis Y2 | OTA update metadata for the in-app updater |\n| `update-y1.json` | Innioasis Y1 | OTA update metadata for the in-app updater |\n| `rom_y2.zip` | Innioasis Y2 (MT6582) | Complete flashable ROM with dual-storage, watchdog & clickwheel keylayout |\n| `rom_y1_type_a.zip` | Innioasis Y1 (Type A) | Flashable ROM for Y1 players with original firmware 2.0.0 or higher |\n| `rom_y1_type_b.zip` | Innioasis Y1 (Type B) | Flashable ROM for Y1 players with original firmware below 2.0.0 |\n| `SHA256SUMS.txt` | All files | SHA-256 integrity checksums |\n\nFull changelog: https://github.com/ClassyPlayer/Classy/compare/20261215-beta...20261215-beta.2\n\n",
-      "downloads": 227,
+      "downloads": 229,
       "mirror_downloads": 23,
       "download_breakdown": {
         "tag": "20261215-beta.2",
@@ -26052,7 +25789,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_y2.zip",
             "url": "https://github.com/ClassyPlayer/Classy/releases/download/20261215-beta.2/rom_y2.zip",
-            "downloads": 112,
+            "downloads": 114,
             "mirror_downloads": 1
           }
         ],
@@ -26223,7 +25960,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_y2.zip",
           "browser_download_url": "https://github.com/ClassyPlayer/Classy/releases/download/20261215-beta.2/rom_y2.zip",
           "size": 487297125,
-          "download_count": 111,
+          "download_count": 113,
           "content_type": "application/zip"
         },
         {
@@ -26262,7 +25999,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png",
       "icon_dark_url": "",
       "body": "This is a beta release. To get it on the player, choose Settings > About > Update Channel > Beta.\n\n![Closer to the iPod classic](https://github.com/user-attachments/assets/542064fd-518e-48f9-98f4-d8d8286b380e)\n\n- Cover Flow now turns the centre album cover over when you press the centre button, showing the album title, artist, and track list with durations on the back just as on the iPod classic. Pressing Back returns to the cover, holding a track opens Add to Playlist, and picking a track moves the cover into Now Playing while the side covers fade out. Non-square covers also show their centre square in Cover Flow to match Now Playing.\n- The bottom row of Now Playing now slides out to the left on each change and cycles with the centre button through progress, lyrics, scrubber, rating, shuffle, and repeat. Shuffle and Repeat each get an inline wheel selector (`Off | Songs | Albums` and `Off | One | All`) that updates the mode as you turn the wheel, while audiobooks skip the shuffle selector. The new Shuffle Albums mode finishes the current album in track order and then plays the remaining albums in random order (also available in Settings > Playback > Shuffle), and queue reshuffling and queue saves now run in the background.\n- Lists and settings adopt three iPod classic details: setting values are blue, bold, and smaller (white when selected), the selection bar uses the iPod blue gradient, and scrollable lists show a persistent rounded scroll thumb instead of the Android scroll bar. Settings > Menus > Cover Flow > Album Count (On by default) lets you hide the `(N / M)` counter from the Cover Flow title, and the Cover Flow track panel now shares the same list engine so List Glide, Wheel Mode Fine, and the scroll thumb work there too.\n- Settings > About > Library & Storage now displays three pages navigated with the wheel or centre button, with used and free space across the top and page dots at the bottom: a capacity bar broken down into Audio, Video, Photos, and Other; a two-column library counts page (Songs, Albums, Artists, Videos, Photos, Podcasts); and a device page with model, software version, and SD card size.\n- Voice Search now has its own Settings > Voice section, where Speech Model downloads the English speech model (44 MB) directly on the player over Wi-Fi with progress, cancel, and remove options. Turning on Voice Search without a model prompts to download it, the download continues if you leave the screen or turn the screen off, and copying the model files manually into a `Voice` folder on storage still works offline.\n- Updated the games core (`fliwheel`) with upstream's renderer, file I/O, and Y2 frame-time speedups. Game compatibility is much broader on the Y2: retail copies of iPod click-wheel games (such as Bejeweled, Zuma, UNO, Block Breaker, Cubis 2, Mahjong, Sims Bowling, Sonic, Asphalt 4, Cake Mania 3, and Sudoku) now run and draw properly instead of crashing or appearing flipped or black.\n- Cover Flow eliminates blocking GC pauses during a first pass through new albums by reusing thumbnail read buffers and pre-allocating card text bitmaps. Loading the library cache also shares a single `String` across tracks for repeated artist, album, year, genre, album artist, composer, release type, and mood tags, and cuts GC pause times by about 20% on large libraries.\n- Classy is now licensed under GNU GPL v3.0 or later, with updated bundled audio decoder libraries (Opus, ExoPlayer, FFmpeg, and libFLAC).\n\n#### Release assets\n\n| File | Target device | Notes |\n| :--- | :--- | :--- |\n| `Classy-20261215-beta.apk` | Innioasis Y2 (Android 4.4) | Standalone launcher APK (sideload or install) |\n| `Classy-20261215-beta-y1.apk` | Innioasis Y1 (Android 4.2) | Standalone launcher APK (sideload or install) |\n| `update.json` | Innioasis Y2 | OTA update metadata for the in-app updater |\n| `update-y1.json` | Innioasis Y1 | OTA update metadata for the in-app updater |\n| `rom_y2.zip` | Innioasis Y2 (MT6582) | Complete flashable ROM with dual-storage, watchdog & clickwheel keylayout |\n| `rom_y1_type_a.zip` | Innioasis Y1 (Type A) | Flashable ROM for Y1 players with original firmware 2.0.0 or higher |\n| `rom_y1_type_b.zip` | Innioasis Y1 (Type B) | Flashable ROM for Y1 players with original firmware below 2.0.0 |\n| `SHA256SUMS.txt` | All files | SHA-256 integrity checksums |\n\nFull changelog: https://github.com/ClassyPlayer/Classy/compare/20261213-beta...20261215-beta\n",
-      "downloads": 83,
+      "downloads": 84,
       "mirror_downloads": 22,
       "download_breakdown": {
         "tag": "20261215-beta",
@@ -26271,7 +26008,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_y1_type_a.zip",
             "url": "https://github.com/ClassyPlayer/Classy/releases/download/20261215-beta/rom_y1_type_a.zip",
-            "downloads": 33,
+            "downloads": 34,
             "mirror_downloads": 1
           },
           {
@@ -26438,7 +26175,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_y1_type_a.zip",
           "browser_download_url": "https://github.com/ClassyPlayer/Classy/releases/download/20261215-beta/rom_y1_type_a.zip",
           "size": 463912696,
-          "download_count": 32,
+          "download_count": 33,
           "content_type": "application/zip"
         },
         {
@@ -29368,7 +29105,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://github.com/ClassyPlayer/Classy/raw/main/docs/icons/icon.png",
       "icon_dark_url": "",
       "body": "#### Release assets\n\n| File | Target device | Notes |\n| :--- | :--- | :--- |\n| `Classy-20261117.apk` | Innioasis Y2 | Standalone launcher APK (sideload or install) |\n| `update.json` | Innioasis Y2 | OTA update metadata for in-app updater |\n| `rom_y2.zip` | Innioasis Y2 (MT6582) | Complete flashable ROM with dual-storage, watchdog & clickwheel keylayout |\n| `SHA256SUMS.txt` | All files | SHA-256 integrity checksums |\n\nY1 firmware is not in this release. Y1 builds are in the Y1 experimental pre-releases.\n\n\n## What's Changed\n* feat(playlists): show playlist songs with their cover, title and artist by @andsuor in https://github.com/ClassyPlayer/Classy/pull/84\n* fix(podcasts): play or open the chosen episode, not the last Music list by @ferrolho in https://github.com/ClassyPlayer/Classy/pull/89\n* fix(library): skip hidden files and folders in the library scan, such as the macOS ._ files by @ferrolho in https://github.com/ClassyPlayer/Classy/pull/90\n* fix(video): keep the screen on during a video, and fix the length and the diamond of the scrub bar by @ferrolho in https://github.com/ClassyPlayer/Classy/pull/91\n* fix(player): make Repeat All play the whole list, not only the current song by @ferrolho in https://github.com/ClassyPlayer/Classy/pull/88\n* feat(library): list each artist of a multi-artist tag on its own by @andsuor in https://github.com/ClassyPlayer/Classy/pull/85\n* docs(install): keep the file name of the release ROM and clear the Updater CE cache for a local install by @ferrolho in https://github.com/ClassyPlayer/Classy/pull/92\n* feat(audio): add Settings \u2192 Playback \u2192 Mono Audio, which mixes left and right on both channels for one earbud by @ferrolho in https://github.com/ClassyPlayer/Classy/pull/93\n* feat(playlists): show each song's length at the right of a playlist row by @andsuor in https://github.com/ClassyPlayer/Classy/pull/86\n* feat(playlists): keep playlists in Playlists on the microSD card so they can be copied from a computer by @JonaszPotoniec in https://github.com/ClassyPlayer/Classy/pull/97\n* fix(podcasts): list the downloaded episodes of a channel when its feed does not load by @ferrolho in https://github.com/ClassyPlayer/Classy/pull/96\n* fix(quiz): use FLAC songs in Music Quiz, and do not ask again a song whose clip does not play by @ferrolho in https://github.com/ClassyPlayer/Classy/pull/95\n* feat(update): add a beta update channel by @JonaszPotoniec in https://github.com/ClassyPlayer/Classy/pull/100\n* fix(podcasts): make Stream (Play) work over HTTPS on Android 4.4, and show why a stream fails by @ferrolho in https://github.com/ClassyPlayer/Classy/pull/102\n* fix(update): do not offer a release with older code than the installed build by @ferrolho in https://github.com/ClassyPlayer/Classy/pull/104\n* docs: shorten the README and add Files and limits to the website by @ferrolho in https://github.com/ClassyPlayer/Classy/pull/105\n* fix(audio): mix FLAC files with Mono Audio, and play a Music Quiz clip with ExoPlayer when MediaPlayer cannot by @ferrolho in https://github.com/ClassyPlayer/Classy/pull/103\n* fix(audio): keep ExoPlayer's buffer in one block that the player keeps, so that FLAC tracks do not stop at 0:00 on Android 4.4 by @ferrolho in https://github.com/ClassyPlayer/Classy/pull/109\n* refactor(audio): play all music with ExoPlayer, and remove the MediaPlayer path of FLAC files and Music Quiz clips by @ferrolho in https://github.com/ClassyPlayer/Classy/pull/110\n* docs(releasing): add the release cycle, the checks before a promotion and the gh commands by @ferrolho in https://github.com/ClassyPlayer/Classy/pull/112\n* ci(release): publish no Y1 ROMs until main supports the Y1, and use the release-notes layout in the release template by @ferrolho in https://github.com/ClassyPlayer/Classy/pull/113\n* feat(controls): add Settings \u2192 Controls \u2192 Letter Jump and Letter Jump Sensitivity, to turn off or tune the iPod letter jump by @ferrolho in https://github.com/ClassyPlayer/Classy/pull/115\n\n## New Contributors\n* @andsuor made their first contribution in https://github.com/ClassyPlayer/Classy/pull/84\n\n**Full Changelog**: https://github.com/ClassyPlayer/Classy/compare/20261112...20261117",
-      "downloads": 356,
+      "downloads": 358,
       "mirror_downloads": 50,
       "download_breakdown": {
         "tag": "20261117",
@@ -29377,7 +29114,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_y2.zip",
             "url": "https://github.com/ClassyPlayer/Classy/releases/download/20261117/rom_y2.zip",
-            "downloads": 310,
+            "downloads": 312,
             "mirror_downloads": 4
           }
         ],
@@ -29432,7 +29169,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "Classy-20261117.apk",
           "browser_download_url": "https://github.com/ClassyPlayer/Classy/releases/download/20261117/Classy-20261117.apk",
           "size": 25264576,
-          "download_count": 75,
+          "download_count": 77,
           "content_type": "application/vnd.android.package-archive"
         },
         {
@@ -29440,7 +29177,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_y2.zip",
           "browser_download_url": "https://github.com/ClassyPlayer/Classy/releases/download/20261117/rom_y2.zip",
           "size": 483284092,
-          "download_count": 306,
+          "download_count": 308,
           "content_type": "application/zip"
         },
         {
@@ -32365,7 +32102,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "",
       "icon_dark_url": "",
       "body": "# Y2Player v2.5 - Search, FM Radio, Faster Navigation, and Playback Reliability\r\n\r\nVersion 2.5 brings whole-device search, FM radio support for compatible Y2 hardware, faster navigation through large libraries, more flexible sleep-timer controls, and a redesigned equalizer interface.\r\n\r\nThis release also addresses several reported problems involving screen-off playback, shuffle ordering, audiobook seeking, queue controls, embedded artwork, list wrapping, and general navigation.\r\n\r\n## Whole-Device Search\r\n\r\nSearch is now available directly from the main menu.\r\n\r\nThe new wheel-driven QWERTY keyboard searches across:\r\n\r\n- Songs\r\n- Albums\r\n- Artists\r\n- Playlists\r\n- Audiobooks\r\n\r\nTrack searches include title, artist, album, filename, genre, and composer metadata. Matching is accent-insensitive and supports multiple search terms, with exact and prefix matches ranked first.\r\n\r\nSearch results reuse the existing playback and browsing flows. Tracks can be played or opened through their context menus, while albums, artists, playlists, and audiobooks open their corresponding library views.\r\n\r\nThe interface was designed for the Y2\u2019s 480 \u00d7 360 display:\r\n\r\n- The keyboard remains visible at the bottom of the screen.\r\n- Two complete result rows remain visible above it.\r\n- The wheel moves through keys in QWERTY order.\r\n- Left and Right move within the current keyboard row.\r\n- Center enters the selected key.\r\n- Back deletes the previous character.\r\n- The Results key moves focus to the matching items.\r\n- Direct touch works on both keyboard keys and results.\r\n- Playback controls are suppressed while typing to prevent accidental track changes.\r\n\r\nSearch also has separate instructions before typing and a dedicated message when no results are found.\r\n\r\nTo keep it responsive with large libraries, searchable metadata is indexed once per active library. Recent queries are cached, and only the best 100 results are retained. In a synthetic 10,000-track benchmark, ordinary indexed queries completed in approximately 2\u20135 ms, while cached queries completed in approximately 0.02 ms.\r\n\r\n## FM Radio\r\n\r\nY2Player now includes support for the MediaTek MT6627 FM tuner found in newer FM-equipped Y2 hardware revisions.\r\n\r\nThe FM Radio interface supports:\r\n\r\n- Wheel-controlled frequency tuning\r\n- Previous and next station seeking\r\n- Frequency and signal information\r\n- Wired-headphone antenna detection\r\n- Tuner power control\r\n- Safe switching between music playback and FM audio\r\n- Proper tuner cleanup when leaving the FM screen\r\n\r\n### Important Y2 Hardware Notice\r\n\r\nInnioasis has confirmed that there are two Y2 hardware revisions.\r\n\r\nThe original Y2 batch does not contain the required FM radio hardware. These devices may be able to open the FM interface and tune frequencies, but they cannot receive a usable radio signal and will normally output only static.\r\n\r\nNewer Y2 units include the required FM circuitry and use the FM-enabled stock firmware.\r\n\r\nBecause many existing Y2 devices cannot receive FM, the FM Radio entry is hidden by default. Owners of compatible newer hardware can enable it under:\r\n\r\nSettings \u2192 Interface \u2192 FM Radio\r\n\r\nFlashing FM-enabled stock firmware cannot add the missing tuner circuitry to an original Y2. FM reception depends on the physical hardware revision, not only the installed firmware.\r\n\r\n## Faster Alphabet Navigation\r\n\r\nLarge alphabetically sorted libraries now support iPod-style alphabet scrolling.\r\n\r\nNormal and moderately fast wheel movement retain the existing precise scrolling behavior. Sustained fast movement activates an alphabet scrub mode with a large temporary `#` or `A\u2013Z` overlay.\r\n\r\nAlphabet scrolling is available where the visible order is genuinely alphabetical, including supported:\r\n\r\n- Song lists\r\n- Favorites\r\n- Artists\r\n- Albums sorted by title\r\n- Playlists\r\n- Filtered library views\r\n\r\nIt remains disabled for album track order, Recently Played, chronologically sorted albums, Queue, folders, settings, confirmation screens, and circular menus.\r\n\r\nThe first position for each letter is indexed once per visible list, so moving through a large library does not repeatedly scan every row.\r\n\r\n## Improved Sleep Timer\r\n\r\nThe sleep timer now opens a dedicated wheel-controlled selection screen instead of cycling through a small number of presets.\r\n\r\nAvailable choices include:\r\n\r\n- Off\r\n- End of track\r\n- End of album\r\n- End of queue\r\n- Every exact duration from 1 through 60 minutes\r\n\r\nReopening the Sleep Timer screen returns to the currently selected option.\r\n\r\nActive minute timers now show a live remaining-time countdown throughout the interface. Expired timers are cleared correctly instead of remaining visibly enabled after playback stops.\r\n\r\nEnd of Album and End of Queue follow the active playback collection and queue rather than using an approximate duration.\r\n\r\n## More Reliable Screen-Off Playback\r\n\r\nY2Player now holds a service-level playback wake lock throughout Preparing and Playing.\r\n\r\nPreviously, the decoder-level wake lock could be released during the brief asynchronous handoff between one completed track and the next. If the display was asleep at that exact moment, Android could suspend the CPU before the service completed the transition.\r\n\r\nThe new ownership closes that gap while still releasing the wake lock when playback is:\r\n\r\n- Paused\r\n- Idle\r\n- Stopped\r\n- In an error state\r\n- Shutting down\r\n\r\nThis fixes playback potentially stopping at the end of a track until the screen was turned back on.\r\n\r\n## Optional Seeking While Locked\r\n\r\nA new option allows the Y2\u2019s Left and Right buttons to seek while the device is locked instead of changing tracks or audiobook chapters.\r\n\r\nIt can be enabled under:\r\n\r\nSettings \u2192 Audio \u2192 Seeking \u2192 Seek When Locked\r\n\r\nWhen enabled, Left and Right use the configured held-seek interval. The option is disabled by default, and headset or Bluetooth transport controls retain their normal behavior.\r\n\r\n## Wake-Up Seek Fix\r\n\r\nA separate input-routing fix prevents a held seek button from being interpreted as multiple Previous or Next commands when the display wakes.\r\n\r\nWhen the unlocked activity is visible, it now has exclusive ownership of local keypad gestures. The vendor broadcast remains available as a screen-off fallback, while genuine headset and Bluetooth media commands remain unaffected.\r\n\r\nThis is particularly useful for audiobooks, where an interrupted seek could previously skip several chapters.\r\n\r\n## Correct Playback Order After Disabling Shuffle\r\n\r\nDisabling Shuffle now rebuilds the ordered continuation around the currently playing track.\r\n\r\nPreviously, turning Shuffle off after progressing through a playlist could restart or incorrectly arrange the remaining ordered playback.\r\n\r\nThe corrected behavior:\r\n\r\n- Keeps the current track active.\r\n- Restores the remaining playlist or collection order.\r\n- Preserves deliberately added Up Next tracks.\r\n- Keeps those Up Next entries ahead of the restored continuation.\r\n- Handles the final track and progressed shuffle sessions correctly.\r\n\r\n## Queue Control Fixes\r\n\r\nCenter-button behavior in Queue now matches other track lists.\r\n\r\nA short Center press opens the selected queue entry\u2019s action menu. Holding Center uses the corresponding long-press behavior without accidentally performing both actions.\r\n\r\nThis removes inconsistent behavior where Queue treated Center differently from Songs and other track views.\r\n\r\n## Redesigned Equalizer Controls\r\n\r\nEqualizer configuration has been redesigned around explicit wheel-controlled selection screens.\r\n\r\nPreset selection now displays a complete list instead of cycling blindly through available presets. The list includes Custom whenever individual band values are active.\r\n\r\nSelecting an equalizer band opens a dedicated dB value screen:\r\n\r\n- The current value is preselected.\r\n- Values use valid 1 dB steps within the range reported by the device.\r\n- Exact minimum and maximum values remain available.\r\n- Center applies the selected value and returns.\r\n- Back cancels without changing the band.\r\n- Left and Right retain their normal global playback behavior.\r\n\r\nThis replaces the previous short-press and long-press band adjustment system, making the current and resulting values much clearer.\r\n\r\n## Consistent List Wrapping\r\n\r\nThe Wrap Lists preference is now respected across all selectable screens.\r\n\r\nIt applies consistently to:\r\n\r\n- Library lists\r\n- Settings\r\n- Confirmation choices\r\n- Equalizer selectors\r\n- Circular action menus\r\n- Search keyboard navigation\r\n\r\nWhen Wrap Lists is disabled, selection stops at the beginning and end. When enabled, selection continues from the final item to the first and vice versa.\r\n\r\nQueue reordering remains intentionally bounded because that screen edits a target position rather than navigating an ordinary menu.\r\n\r\n## Improved Back Navigation\r\n\r\nHolding the Y2\u2019s top Back button now returns directly to the main menu, matching classic iPod behavior.\r\n\r\n- A short press returns one screen.\r\n- A held press clears the navigation stack and returns home.\r\n- Hold detection works with normal Android key repeats.\r\n- Release-based detection also supports firmware that does not emit repeat events.\r\n- The short Back action is suppressed after a recognized hold.\r\n\r\nBack also dismisses temporary alerts and status messages before navigating away. A second press performs the normal Back action.\r\n\r\nPersistent library, playback, Bluetooth, and diagnostic status information is not intercepted.\r\n\r\n## Artist Navigation Fix\r\n\r\nTrack Options \u2192 Browse Track \u2192 Go to Artist now opens the selected artist\u2019s album list.\r\n\r\nPreviously, this route bypassed the normal artist view and opened a flat list containing every song by that artist.\r\n\r\nThe corrected behavior now matches:\r\n\r\nMusic \u2192 Artists \u2192 Artist Albums\r\n\r\nGo to Album and existing featured-artist normalization remain unchanged.\r\n\r\n## Safer Embedded Artwork\r\n\r\nOversized or malformed embedded artwork is now rejected safely.\r\n\r\nPreviously, invalid artwork data could trigger an exception while constructing the artwork byte array and potentially crash Y2Player.\r\n\r\nThe native metadata bridge now:\r\n\r\n- Enforces the configured artwork-size limit before allocation.\r\n- Detects JNI allocation failures.\r\n- Clears the resulting exception safely.\r\n- Returns no artwork instead of bringing down the application.\r\n\r\nValid embedded and external artwork behavior is unchanged.\r\n\r\n## Cleaner Now Playing Footer\r\n\r\nThe permanent transition-mode item and its divider have been removed from the Now Playing footer.\r\n\r\nShuffle and Repeat remain on the left, while queue position remains right-aligned. This gives the footer a more balanced layout and removes information that did not need to remain visible continuously.\r\n\r\nThis is only a presentation change. Gapless playback, Crossfade, Crossfade Mode, their settings, and their playback behavior remain available.\r\n\r\n## USB Connection Feedback\r\n\r\nConnecting USB now produces a single perceptible haptic response when haptics are enabled and supported by the device.\r\n\r\nThe implementation uses the existing coalesced USB state instead of reacting independently to every Android power and USB broadcast.\r\n\r\nThe following do not cause duplicate vibrations:\r\n\r\n- Initial USB state detection\r\n- Repeated connected-state broadcasts\r\n- Power-state refreshes\r\n- Disconnecting the cable\r\n\r\n## Settings and Backup Compatibility\r\n\r\nThe following new preferences are included in Backup & Restore:\r\n\r\n- FM Radio main-menu visibility\r\n- Seek When Locked\r\n\r\nOlder backups remain compatible and receive safe defaults:\r\n\r\n- FM Radio is hidden.\r\n- Seek When Locked is disabled.\r\n\r\n## Validation\r\n\r\nVersion 2.5 has been checked with the complete debug unit-test suite and Android lint.\r\n\r\nThe latest validation completed successfully with more than 930 unit tests covering navigation, Search, FM state, playback, queue behavior, sleep timers, input routing, artwork, preferences, and backup compatibility.\r\n\r\n## Installation\r\n\r\nThe release provides the existing system-only update path as well as a complete `rom_y2.zip` package for the Innioasis Updater.\r\n\r\nFor the system-only method, use SP Flash Tool in Download Only mode with only the ANDROID partition selected, pointing to the supplied `system.img`.\r\n\r\nDo not select, format, or flash unrelated partitions.\r\n\r\nThe complete `rom_y2.zip` installation performs a full-device installation and erases user data. Before using it:\r\n\r\n1. Export a Y2Player backup.\r\n2. Copy the backup off the device.\r\n3. Copy any important music, playlists, diagnostics, and other files to a computer.\r\n4. Verify the supplied package checksum.\r\n5. Follow the installation instructions for the Y2 specifically.\r\n\r\nDo not use a Y1 package on a Y2.\r\n\r\n## Reporting Problems\r\n\r\nIf you encounter a problem, enable verbose diagnostics before reproducing it:\r\n\r\nSettings \u2192 System \u2192 Diagnostics \u2192 Verbose Diagnostics\r\n\r\nAfter reproducing the problem, export the report:\r\n\r\nSettings \u2192 System \u2192 Diagnostics \u2192 Export Diagnostics\r\n\r\nAttach the exported report to a GitHub issue and include:\r\n\r\n- Whether your Y2 is from the original or FM-enabled hardware batch\r\n- The audio format being played\r\n- Whether playback used the speaker, wired headphones, or Bluetooth\r\n- Whether Shuffle, Repeat, Crossfade, ReplayGain, or the equalizer was enabled\r\n- The exact screen and hardware-button sequence that produced the problem\r\n\r\nFor FM problems, also mention whether wired headphones were connected and whether FM works in the FM-enabled Innioasis stock firmware.\r\n\r\nThank you to everyone who submitted issues, tested builds, provided diagnostics, and helped investigate the Y2\u2019s different hardware revisions. Your reports directly shaped the Search interface, navigation improvements, timer redesign, playback fixes, and hardware compatibility behavior in this release.\r\n",
-      "downloads": 1794,
+      "downloads": 1796,
       "mirror_downloads": 77,
       "download_breakdown": {
         "tag": "Release2.5",
@@ -32374,7 +32111,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_y2.zip",
             "url": "https://github.com/SchulzCode/Y2Player/releases/download/Release2.5/rom_y2.zip",
-            "downloads": 1730,
+            "downloads": 1732,
             "mirror_downloads": 13
           }
         ],
@@ -32429,7 +32166,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_y2.zip",
           "browser_download_url": "https://github.com/SchulzCode/Y2Player/releases/download/Release2.5/rom_y2.zip",
           "size": 296365314,
-          "download_count": 1717,
+          "download_count": 1719,
           "content_type": "application/zip"
         },
         {
@@ -32725,7 +32462,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "",
       "icon_dark_url": "",
       "body": "# Y2Player v2.2 - Interface Redesign, Audiobooks, and Library Browsing\r\n\r\nVersion 2.1 focused on the library scanner and media engine. Version 2.2 is all about the user experience. The biggest additions are proper audiobook support and a redesigned menu system, alongside improvements to artist and album browsing, confirmation prompts for destructive actions, and a cleanup of comments throughout the codebase.\r\n\r\n## Row Icons\r\nMenus now use a much larger and more consistent icon set, with 47 icons in total.\r\n\r\nThese aren't image assets. Every icon is drawn using strokes on a single shared `Path` and `RectF`, both of which are reused for every menu row. Nothing is decoded, cached, or allocated while scrolling, so the new icons come at essentially no runtime cost.\r\n\r\n## Audiobooks\r\nAudiobooks are now a dedicated section on the main menu instead of something you have to reach through the folder browser.\r\n\r\nAny audio files stored inside a folder named `AUDIOBOOKS` are automatically grouped into books. Common folder names such as `Disc 1`, `CD2`, or `Part 3` are collapsed into the parent book, so multi-disc audiobooks appear as a single entry.\r\n\r\nEach audiobook now has its own menu with:\r\n\r\n* Chapters\r\n* Start from Beginning\r\n* Clear Progress\r\n\r\nWhen clearing progress, the player tells you exactly which chapter's position will be forgotten and asks for confirmation before doing so.\r\n\r\n## Menu Ordering\r\nAlmost every menu has been reorganized with one simple goal: the options you use most often are now at the top, while reference and maintenance screens are moved toward the bottom.\r\n\r\n* **Settings** now opens with Bluetooth, followed by Audio, Interface, Library, and System.\r\n* **Music** starts with Shuffle All and Songs, followed by Albums, Artists, Playlists, and finally Folders.\r\n* **System** now ends with About, with Diagnostics and Reset placed just above it.\r\n* **Now Playing** opens with Shuffle, Repeat, and Queue so the playback controls are immediately visible.\r\n* **Track Options** now begin with Play Next and Add to Queue instead of Browse Track and Track Details.\r\n\r\nDestructive actions have also been moved beneath the actions they're related to. For example:\r\n\r\n* Clear Progress is below Start from Beginning.\r\n* Remove is below Play Now.\r\n* Reset sits just above About.\r\n\r\nSeveral menu labels were also shortened to fit the Y2's 480-pixel display more comfortably.\r\n\r\n* Previous Restarts Track \u2192 Previous Button\r\n* Hold Seek Step \u2192 Seek Step When Held\r\n* Import/Export M3U Playlists \u2192 Import/Export Playlists\r\n* Sound Effects (toggle) \u2192 Audio Effects\r\n\r\nThe Favorite menu item now keeps a fixed title, with its enabled state shown in the subtitle. This matches how Shuffle, Repeat, and Theme already behave and prevents the label from constantly changing length.\r\n\r\n## Confirmation for Irreversible Actions\r\nY2Player has six actions that cannot be undone:\r\n\r\n* Forget Bluetooth Device\r\n* Clear Audiobook Progress\r\n* Clear Queue\r\n* Reset Library\r\n* Clear Listening History\r\n* Delete Playlist\r\n\r\nPreviously, Delete Playlist, Clear History, and Clear Queue executed immediately with a single button press.\r\n\r\nAll six actions now use the same confirmation screen. The confirmation clearly states what will happen, and **Cancel** is selected by default so the destructive option is never under the cursor when the dialog opens.\r\n\r\nA static validation also ensures these six operations can only be triggered through their confirmation screens, preventing future changes from accidentally introducing a one-click destructive action.\r\n\r\n## Artist and Album Browsing\r\n\r\nArtist and album browsing has been completely reworked to properly support featured artists.\r\n\r\nPreviously, albums were grouped using the raw `artist` tag, even though the `albumArtist` tag was already scanned, stored in the database, and available. It simply wasn't being used.\r\n\r\nFor example, if one song on an album was tagged as `Daft Punk feat. Pharrell Williams`, the player would:\r\n\r\n* create a separate artist entry named `Daft Punk feat. Pharrell Williams`;\r\n* show only twelve tracks instead of thirteen under Daft Punk;\r\n* completely hide the featured track when opening the album through the artist view.\r\n\r\nAlbums are now grouped using the `albumArtist` tag first, which is exactly what it was designed for. Albums and compilations remain intact without relying on fragile string parsing.\r\n\r\nFeatured artists are then added separately using a conservative parser. It only splits on explicit feature markers:\r\n\r\n* `feat.`\r\n* `feat`\r\n* `ft.`\r\n* `ft`\r\n* `featuring`\r\n* bracketed `with`\r\n\r\nEach marker is matched as a complete word. It intentionally ignores characters like `&`, `,`, and `+` because they appear in legitimate artist names such as Simon & Garfunkel, Earth, Wind & Fire, and Florence + the Machine. A plain `with` is also ignored to avoid incorrectly splitting names like Sleeping with Sirens.\r\n\r\nSince the Y2 has no built-in tag editor, preserving existing metadata is much safer than trying to aggressively interpret it.\r\n\r\nThe end result is:\r\n\r\n* featured artists now appear in their own artist entries;\r\n* selecting that artist shows the albums they appear on, with the album's primary artist displayed underneath;\r\n* opening the album shows only the tracks they contributed to.\r\n\r\nThe full artist credit is still shown on the Now Playing screen, notifications, and in exported M3U playlists.\r\n\r\n`Various Artists` is no longer treated as a standalone artist. Only performers that actually appear on individual tracks receive their own artist entry.\r\n\r\n## Collection Shuffle\r\nVersion 2.1 introduced per-collection Shuffle actions for Songs, Favorites, Recently Played, artists, and playlists.\r\n\r\nAlbums now support this as well, with a Shuffle option automatically added as the first row whenever an album contains more than one track. Single-track albums do not display the option since shuffling would have no effect.\r\n\r\n## Additional Metadata\r\nA new **Additional Metadata** option has also been added to Settings.\r\n\r\nWhen enabled, Y2Player displays extra information throughout the interface where available, providing more detailed information about your music library without affecting the default, cleaner layout for users who prefer it.\r\n\r\n## Navigation\r\nPressing and holding the Play/Pause button from anywhere within the menus now jumps directly back to the Now Playing screen.\r\n\r\n\r\n## Scrobble\r\nY2Player can now export your listening history, making it easy to keep a record of the tracks you've played.",
-      "downloads": 204,
+      "downloads": 205,
       "mirror_downloads": 0,
       "download_breakdown": {
         "tag": "ReleaseV2.2",
@@ -32734,7 +32471,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "system.zip",
             "url": "https://github.com/SchulzCode/Y2Player/releases/download/ReleaseV2.2/system.zip",
-            "downloads": 204
+            "downloads": 205
           }
         ],
         "portable": []
@@ -32745,7 +32482,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "system.zip",
           "browser_download_url": "https://github.com/SchulzCode/Y2Player/releases/download/ReleaseV2.2/system.zip",
           "size": 225481335,
-          "download_count": 204,
+          "download_count": 205,
           "content_type": "application/x-zip-compressed"
         }
       ]
@@ -32760,7 +32497,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "",
       "icon_dark_url": "",
       "body": "# Y2Player v2.1 \u2014 Library Scanner and Media Engine Improvements\r\n\r\nVersion 2.1 is the result of a much deeper development effort than previous Y2Player updates. Its main focus is faster and more reliable library scanning, accompanied by several important metadata, playback-engine, playlist, and diagnostic improvements.\r\n\r\n## Building a Proper Development Environment\r\n\r\nOne of the largest obstacles when developing Y2Player was that the original firmware does not provide a functional ADB environment. Without ADB, it is extremely difficult to profile the application, collect detailed traces, inspect database behavior, or determine what Android is doing during a library scan.\r\n\r\nTo overcome this limitation, I built a static API-19 ARM `adbd` from pinned official Android 4.4.2 source and integrated it into a verified copy of the stock MediaTek boot image.\r\n\r\nThe resulting development image preserves USB mass storage, uses RSA-authorized non-root ADB, and keeps the production security properties enabled. This gave me a reliable way to profile Y2Player directly on the physical hardware without turning the device into an insecure general-purpose debug system.\r\n\r\nWith this environment, I could instrument every stage of the scanner, examine SQLite query plans, collect native FFmpeg timings, monitor memory and wake-lock behavior, and test changes against real and synthetic music libraries.\r\n\r\nThe improvements in v2.1 are therefore based on measured physical-device results rather than trial-and-error optimization.\r\n\r\n## Finding the Main Scanner Bottleneck\r\n\r\nThe largest confirmed scanner problem was an inefficient database lookup.\r\n\r\nDuring a first scan, Y2Player attempts to match each discovered file against an existing database entry. One fallback query compared the storage volume and relative path case-insensitively. Unfortunately, the database did not contain an index that matched both the columns and the required collation.\r\n\r\nAs the library grew, Android\u2019s SQLite implementation repeatedly scanned an increasingly large part of the database. On a synthetic 9,178-file library, this single operation consumed 258.160 seconds more than four minutes and approximately 43% of the instrumented baseline.\r\n\r\nAdding the correct composite, case-insensitive index changed the query into an exact covering-index lookup. The same phase then completed in 4.124 seconds.\r\n\r\nThat is a measured reduction of 98.4%.\r\n\r\nScanner batches were also increased from 64 to 400 files. Unchanged-file update chunks were increased from 192 to 400 while remaining below Android\u2019s SQLite parameter limit. This reduced fingerprint queries and database transactions from 144 to 23.\r\n\r\n## Measured Scanner Results\r\n\r\nThe optimized synthetic first scan completed in:\r\n\r\n**5 minutes 9.882 seconds for 9,178 files.**\r\n\r\nThe instrumentation accounted for 99.83% of that time, leaving only 0.531 seconds unattributed.\r\n\r\nOther measured results include:\r\n\r\n- The problematic relative-path lookup fell from 258.160 to 4.124 seconds.\r\n- Fingerprint-query time fell from 8.109 to 1.913 seconds.\r\n- Database commit time fell from 3.368 to 1.669 seconds.\r\n- An unchanged 9,178-file library fell from 42.106 to 19.070 seconds.\r\n- A real 225-file initial scan improved by approximately 14% after the database and batching changes.\r\n- Later FFmpeg probe tuning reduced repeated real-library scan time by an additional measured average of 12%.\r\n\r\nThe large synthetic library was designed to test scanner scaling, traversal, and database behavior. It is not presented as an exact reproduction of any particular real-world library, since actual scan time also depends on codecs, tags, artwork, directory layout, SD-card performance, fragmentation, and filesystem cache state.\r\n\r\n## Faster Incremental Scanning\r\n\r\nExisting libraries now update more efficiently because metadata extraction only runs for files that have actually changed.\r\n\r\nTests covering adding, modifying, renaming, and deleting individual files confirmed that:\r\n\r\n- Adding one file performs one metadata read.\r\n- Modifying one file performs one metadata read.\r\n- Renaming one file indexes the new path and marks the old path unavailable.\r\n- Deleting one file performs no metadata read and marks the deleted path unavailable.\r\n- Unchanged files perform zero FFmpeg metadata calls and reread zero metadata bytes.\r\n\r\nThe scanner still traverses the library and checks file fingerprints so that removals and external changes are detected correctly. Avoiding that traversal entirely would require a more substantial change-detection architecture.\r\n\r\n## FFmpeg Metadata Improvements\r\n\r\nVersion 2.1 also refines the metadata pipeline introduced alongside the FFmpeg engine.\r\n\r\nThe scanner performs one metadata-only JNI call per changed file. It uses FFmpeg\u2019s container layer but does not initialize an audio decoder, decode PCM, or load embedded artwork into memory during indexing.\r\n\r\nAttached-picture payloads are skipped during scanning. The scanner records whether artwork exists, while the compressed artwork itself is loaded separately and only when required by Now Playing, album views, or remote controls.\r\n\r\nThe retained FFmpeg metadata settings are now:\r\n\r\n- 32 KiB probe size, reduced from 512 KiB.\r\n- 100 ms maximum analysis duration, reduced from 2 seconds.\r\n\r\nThese settings were not chosen based on timing alone. Every candidate was validated against the complete media regression corpus before being accepted.\r\n\r\nOn the controlled physical-card benchmark, the final settings produced:\r\n\r\n- 12.0% lower average scan time.\r\n- 22.9% fewer metadata bytes read.\r\n- 69.7% less time in FFmpeg stream analysis.\r\n- Zero additional metadata failures.\r\n\r\nThe remaining dominant operation is now `avformat_open_input`, particularly for files containing large tag or artwork regions. This is why further substantial improvements will require more than another simple probe-limit adjustment.\r\n\r\n## Metadata Correctness\r\n\r\nThe new regression suite also uncovered several metadata correctness issues.\r\n\r\nVersion 2.1 fixes or improves:\r\n\r\n- Comments and track/disc totals throughout JNI, database storage, and library reloads.\r\n- ReplayGain tags in Vorbis and Opus containers.\r\n- Deterministic selection when duplicate ReplayGain tags exist.\r\n- Rejection of malformed ReplayGain values instead of treating them as zero.\r\n- ADTS AAC sample-rate and channel detection without opening a decoder.\r\n- FLAC bit-depth detection directly from STREAMINFO when required.\r\n- Removal of misleading PCM bit-depth values from lossy codecs.\r\n- More consistent classification of unsupported, corrupt, and partially playable files.\r\n- Detection of skipped invalid packets and unexpectedly short decoded output.\r\n- Handling of extremely large metadata values through a bounded text contract.\r\n- Correct artwork-presence detection without decoding or retaining the image during a scan.\r\n\r\nThese changes also required a database migration so the additional metadata fields remain available after the application restarts.\r\n\r\n## Scanner Reliability and Progress\r\n\r\nLong scans now hold a dedicated partial wake lock only while scanning is active. This prevents the CPU from suspending in the middle of a large scan when the screen turns off.\r\n\r\nPhysical-device testing confirmed that the scanner wake lock is released immediately after the work finishes and is not retained while the application is idle.\r\n\r\nThe interface also displays scan progress while the library is being built, providing visible feedback instead of leaving the user to wonder whether indexing is still active.\r\n\r\n## Playlist Portability\r\n\r\nPlaylist importing has been improved for playlists created on desktop operating systems.\r\n\r\nY2Player can now relocate Windows, macOS, and Linux absolute paths to matching files stored near the playlist on the device. Once one desktop directory has been mapped to a device directory, later entries from the same source directory use the cached mapping instead of repeating the search.\r\n\r\nRelative paths and normal device-local paths continue to work as before.\r\n\r\n## Playback Engine Refinements\r\n\r\nAlthough version 2.0 introduced the new FFmpeg playback engine, version 2.1 contains another substantial internal refinement.\r\n\r\nDecoded audio now remains in float32 throughout Y2Player\u2019s processing path. ReplayGain, balance, fades, ducking, gapless transitions, and crossfade mixing are all applied before one final conversion to PCM16 at the Android 4.4 AudioTrack boundary.\r\n\r\nThis provides several benefits:\r\n\r\n- Temporary signal headroom is preserved during processing.\r\n- Intermediate clipping is avoided.\r\n- Crossfades no longer quantize each track before mixing.\r\n- Reusable buffers eliminate unnecessary per-block allocation.\r\n- Android 4.4 receives the PCM16 format required by its public AudioTrack implementation.\r\n\r\nThe update also fixes a race where an old cancellation request could affect a newly prepared decoder or seek operation. Decoder commands and abort signals are now ordered together so a stale abort cannot cross into replacement work.\r\n\r\nAdditional engine improvements include:\r\n\r\n- Reliable fallback seeking for very short FLAC files without seek tables.\r\n- Bounded recovery from malformed audio packets.\r\n- More deterministic damaged-file warnings.\r\n- Correct gapless and crossfade promotion without flushing AudioTrack.\r\n- No wake-lock gap during a successful prepared-track transition.\r\n- Suppression of expected FFmpeg decoder-rejection noise during metadata-only scans while genuine decoder errors remain visible.\r\n- Removal of an unnecessary duplicate foreground-notification update during playback start.\r\n\r\nNormal playback, gapless promotion, crossfades, screen-off playback, Bluetooth output, physical controls, scanning during playback, notification state, and wake-lock release were validated separately on the physical device.\r\n\r\n## Automated Regression Testing\r\n\r\nOne of the most valuable results of this work is something users will never directly see: a permanent automated media regression suite.\r\n\r\nThe current corpus contains 76 deterministic fixtures:\r\n\r\n- 35 metadata cases.\r\n- 24 technical-format cases.\r\n- 17 malformed or unsupported cases.\r\n\r\nIt covers MP3, FLAC, AAC/M4A, ADTS AAC, ALAC, WAV integer and floating-point PCM, AIFF, Ogg Vorbis, Opus, ReplayGain combinations, embedded artwork, unusual text encodings, truncated files, corrupt metadata, invalid packets, missing tags, and several boundary cases.\r\n\r\nOn the physical Innioasis Y2, the final validation passed:\r\n\r\n- 76 of 76 fixtures.\r\n- 1,394 of 1,394 independently declared metadata assertions.\r\n- Decode-to-EOF checks for every playable fixture.\r\n- Midpoint seek checks for every applicable fixture.\r\n- Production scanner and database comparisons.\r\n- 25 complete resource-test cycles.\r\n- 1,900 metadata calls and 1,900 decode attempts.\r\n- Zero leaked file descriptors.\r\n- Zero leaked threads.\r\n- No crashes, ANRs, SQLite errors, non-finite PCM, or metadata failures.\r\n\r\nThe automated corpus validates the media engine below AudioTrack. Hardware transport, Bluetooth routing, notifications, physical controls, screen-off playback, gapless transitions, crossfades, and wake locks are tested separately on the real device.\r\n\r\n## Firmware Work\r\n\r\nThe firmware pipeline now also contains a guarded patch for the stock primary-audio HAL\u2019s previously inactive DAC-frequency hook.\r\n\r\nThis is groundwork for future 44.1/48 kHz output work. It does not currently change Y2Player\u2019s advertised output format: the application still uses the proven 44.1 kHz stereo PCM16 Android path. Version 2.1 therefore does not claim native high-resolution output.\r\n\r\nThe generated firmware independently verifies the APK, native library, patched HAL, filesystem metadata, SELinux contexts, partition size, and readback hashes before producing `system.img`.\r\n\r\n## Is This the Fastest It Can Possibly Be?\r\n\r\nProbably not.\r\n\r\nThe current scanner architecture prioritizes correctness, compatibility, and reliability. Every new or changed file is still opened through FFmpeg so metadata is handled consistently across all supported formats.\r\n\r\nAfter the database and probe improvements, FFmpeg\u2019s container-opening stage is the main remaining first-scan bottleneck. On an unchanged library, the remaining cost comes from directory traversal, file-stat checks, fingerprint queries, seen-token updates, and rebuilding the in-memory index.\r\n\r\nPotential future work includes:\r\n\r\n- Reducing container and metadata parsing overhead for common formats.\r\n- Improving handling of very large embedded artwork and tag regions.\r\n- Reusing compiled SQLite statements in the changed-file update path.\r\n- Avoiding unnecessary unchanged-file database writes.\r\n- Investigating durable per-directory change detection.\r\n- Measuring cold SD-card block I/O with better kernel tracing.\r\n- Carefully evaluating limited parallel metadata extraction.\r\n\r\nParallel scanning is not automatically faster on this device. The Y2 has limited memory, a relatively slow removable-storage path, and only a small number of CPU cores. Multiple FFmpeg probes could increase contention, memory pressure, or playback interruptions. Any parallel implementation therefore needs to be measured and validated rather than assumed to be an improvement.\r\n\r\n## Looking Ahead\r\n\r\nThe new ADB development environment and permanent regression suite make future optimization much safer.\r\n\r\nChanges can now be tested against known metadata, playback, corruption, seeking, memory, and resource expectations before they reach a release. This makes it possible to improve performance without silently breaking unusual files or introducing subtle playback regressions.\r\n\r\nMy goal remains the same: correctness first, performance second.\r\n\r\nA scan that is consistently accurate and reliable is ultimately more valuable than one that is only marginally faster.\r\n\r\nFeedback from real-world libraries is especially useful. If you have a large collection, unusual metadata, embedded artwork that causes problems, or files that do not behave as expected, I would be very interested in hearing about it. Those reports help identify where Y2Player can improve next.\r\n",
-      "downloads": 205,
+      "downloads": 206,
       "mirror_downloads": 0,
       "download_breakdown": {
         "tag": "ReleaseV2.1",
@@ -32769,7 +32506,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "system.zip",
             "url": "https://github.com/SchulzCode/Y2Player/releases/download/ReleaseV2.1/system.zip",
-            "downloads": 205
+            "downloads": 206
           }
         ],
         "portable": []
@@ -32780,7 +32517,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "system.zip",
           "browser_download_url": "https://github.com/SchulzCode/Y2Player/releases/download/ReleaseV2.1/system.zip",
           "size": 225469939,
-          "download_count": 205,
+          "download_count": 206,
           "content_type": "application/x-zip-compressed"
         }
       ]
@@ -32795,7 +32532,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "",
       "icon_dark_url": "",
       "body": "---\r\n\r\n**Small update!**\r\n\r\nI fixed a race condition that could prevent the SD card from mounting correctly after the update. Please download **Version 2.0** again to get the fix.\r\n\r\n**After installing the updated V2.0, please do the following:**\r\n\r\n1. **Settings \u2192 System \u2192 Diagnostics \u2192 Reset Library**\r\n2. **Settings \u2192 Library \u2192 Storage \u2192 Rescan Library**\r\n\r\nDue to the underlying **FFmpeg** update, the library database schema has changed. As a result, your media library needs to be reindexed.\r\n\r\n### Reporting bugs\r\n\r\nFor future bug reports, please enable **Verbose Diagnostics** first:\r\n\r\n**Settings \u2192 System \u2192 Diagnostics \u2192 Verbose Diagnostics**\r\n\r\nThen use the device until the bug occurs. After that, export the diagnostics:\r\n\r\n**Settings \u2192 System \u2192 Diagnostics \u2192 Export Diagnostics**\r\n\r\nConnect your Y2 to your computer and obtain the log. The framework logs almost everything happening on the device, and these logs help me identify and fix issues much more quickly.\r\n\r\nIf you'd like to report a bug, please create a GitHub issue (many people already do!). Including the diagnostics ZIP with your report makes it much easier to track down the problem.\r\n\r\n\r\n# Y2Player 2.0 - Complete Media Engine Rewrite\r\n\r\nY2Player 2.0 is by far the biggest update since the project started.\r\n\r\nOver the last **two nights**, I completely tore out the old media engine and rebuilt it from scratch.\r\n\r\nWhen I originally started Y2Player, I chose to use Android's stock `MediaPlayer` API. At the time, I underestimated how limited it actually is. The stock media framework is heavily dependent on the device manufacturer and whatever codecs they decided to include. On the Innioasis Y2, that meant limited format support, inconsistent playback behavior, and a lot of restrictions that made adding new features increasingly difficult.\r\n\r\nSo I decided to stop using the stock player and replace it entirely.\r\n\r\nFortunately, one thing worked in my favor. From the beginning, I designed Y2Player with a relatively modular architecture that kept the playback engine separated from the rest of the application. That meant I could swap out the entire media backend with surprisingly few changes to the rest of the codebase. What could have turned into a complete rewrite of the app ended up being almost a plug-and-play replacement of the playback engine.\r\n\r\nY2Player 2.0 now uses the **latest stable release of FFmpeg** as its decoding backend. Instead of relying on Android's outdated media framework, Y2Player now ships with its own modern media engine, providing far better compatibility, stability, and room for future improvements.\r\n\r\n## What's New\r\n\r\n* \u2705 Completely rewritten media engine\r\n* \u2705 Powered by the latest stable version of **FFmpeg**\r\n* \u2705 No longer dependent on Android's stock `MediaPlayer`\r\n* \u2705 Improved playback stability\r\n* \u2705 Much broader codec and container support\r\n* \u2705 Better compatibility with modern audio files\r\n* \u2705 Foundation for future playback improvements\r\n\r\n## Supported Audio Formats\r\n\r\nY2Player 2.0 now supports the most commonly used audio formats, including:\r\n\r\n* MP3\r\n* FLAC\r\n* WAV\r\n* AAC / M4A\r\n* OGG Vorbis\r\n* Opus\r\n* WMA\r\n* AIFF\r\n* And many more\r\n\r\n## Supported Containers\r\n\r\nAudio can now be played from containers such as:\r\n\r\n* MP3\r\n* WAV\r\n* FLAC\r\n* ALAC\r\n* M4A\r\n* MP4\r\n* OGG\r\n* MKV\r\n* WebM\r\n* And many more\r\n\r\n## Why FFmpeg?\r\n\r\nMoving to FFmpeg means Y2Player is no longer limited by the firmware's built-in codec support. Instead, it uses one of the most widely used multimedia libraries available, giving the player a much more capable and reliable playback engine.\r\n\r\nThis rewrite also lays the foundation for future features such as:\r\n\r\n* Real gapless playback\r\n* Real ReplayGain support\r\n* Better metadata handling\r\n* High-resolution audio improvements\r\n* Additional playback enhancements\r\n\r\n---\r\n\r\nThis update took a lot more work than I originally expected, but it was absolutely the right decision.\r\n\r\nIt should also resolve the vast majority of issues users experienced with unsupported audio files. Looking back, the original media engine quickly became the biggest limitation of the project - it was simply a consequence of my inexperience and not fully understanding the limitations of Android's stock media framework.\r\n\r\nWith FFmpeg at its core, Y2Player now has a modern, future-proof media foundation that I can continue building on without being constrained by the original Android media stack. This rewrite also makes future features significantly easier to implement, rather than having to fight against the limitations of the stock player every step of the way.\r\n",
-      "downloads": 195,
+      "downloads": 196,
       "mirror_downloads": 0,
       "download_breakdown": {
         "tag": "ReleaseV2.0",
@@ -32804,7 +32541,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "system.zip",
             "url": "https://github.com/SchulzCode/Y2Player/releases/download/ReleaseV2.0/system.zip",
-            "downloads": 195
+            "downloads": 196
           }
         ],
         "portable": []
@@ -32815,7 +32552,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "system.zip",
           "browser_download_url": "https://github.com/SchulzCode/Y2Player/releases/download/ReleaseV2.0/system.zip",
           "size": 329753589,
-          "download_count": 195,
+          "download_count": 196,
           "content_type": "application/x-zip-compressed"
         }
       ]
@@ -32830,7 +32567,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "",
       "icon_dark_url": "",
       "body": "# Changelog\r\n\r\n## 1.2\r\n\r\nMostly things people asked for. The menu has been reorganised, so a few settings\r\nhave moved. You might need to rescan your library, since i made some changes to the underlying database schema!\r\n\r\n### New\r\n\r\n- **Artists now open that artist's albums** instead of jumping straight to every\r\n  track, so browsing goes Artists \u2192 album \u2192 songs. \"All Songs\" is still the first\r\n  row, which is what pressing an artist used to do.\r\n- **Light theme**, under Settings \u2192 Display \u2192 Theme. The dark design is unchanged\r\n  and remains the default. On a transflective LCD like the Y2's, a light theme is\r\n  also the more readable choice outdoors, because a pale background lets the\r\n  backlight through instead of blocking it.\r\n- **Left/right balance**, under Sound Effects, for asymmetric hearing loss.\r\n  Centred by default. It attenuates the far channel rather than boosting the near\r\n  one, so total loudness drops as you move off centre.\r\n- **Wheel When Screen Off**, under Controls, off by default. With it on, the click\r\n  wheel and its buttons keep working with the display asleep  which also means\r\n  they can be pressed in a pocket, which is why it is off unless you ask for it.\r\n\r\n### Changed\r\n\r\n- **Settings is reordered** by how often each entry is actually opened. Bluetooth\r\n  is first, because connecting a headset is a recurring task rather than a setting.\r\n  Sound Effects is now a top-level entry rather than living inside Playback, so the\r\n  equalizer and balance are three presses away instead of four. Sort Order sits\r\n  next to Storage, since both concern the library.\r\n- **Haptics and System UI Sounds moved off Display** onto a new **Controls** screen,\r\n  together with the setting above. They are feedback for input, not display\r\n  settings.\r\n- Playback's settings are grouped by what they do: what plays next, transitions,\r\n  seeking, volume, then interruptions.\r\n- Sound Effects lists the things you can change before the things you can only\r\n  read.\r\n- Track info states whether the file carries a track number.\r\n\r\n### Fixed\r\n\r\n- **Choppy playback during a library scan** should be much rarer. The scan already\r\n  paused for audio, but only once per 64 files, which left roughly three seconds\r\n  of uninterrupted work between pauses  long enough to starve the playback\r\n  buffer. It now yields every 8 files, for a share of what those files actually\r\n  cost.\r\n- **A Bluetooth headset reported as \"not connected\"** on every screen except the\r\n  Bluetooth screen.\r\n- **The DAC and output rows were hidden** when the device's effect framework was\r\n  missing  which is exactly the firmware whose behaviour those rows explain.\r\n- **Two artists with an identically named album** (a *Greatest Hits* each) opened\r\n  one merged track list. An album reached through an artist is now scoped to that\r\n  artist. The global Albums list still merges shared names on purpose, so a\r\n  compilation stays one album.\r\n- **ALAC files in an `.m4a` were reported as AAC.** They still cannot be played \r\n  see below but they are now identified correctly and labelled, instead of\r\n  failing silently when you press play.\r\n\r\n### Why ALAC still does not play\r\n\r\nApple Lossless needs a decoder, and the Y2 runs Android 4.4. ALAC decoding was\r\nadded to Android in version 12, eight years later. An app cannot supply the\r\nmissing decoder: `MediaPlayer` and `MediaCodec` can only use codecs the operating\r\nsystem already has, so there is no setting or update to this app that would make\r\nan ALAC file play on this hardware.\r\n\r\nWhat 1.2 does instead is stop pretending. The codec is now read out of the file\r\nitself rather than guessed from the container, so an ALAC track is labelled\r\n**not playable** in the list rather than appearing normal and then failing.\r\n\r\n### For Now\r\n**If you have ALAC files, convert them to FLAC.** Both are lossless, so the\r\nconversion is bit-exact for the audio  you lose nothing but Apple's container \r\nand FLAC plays natively on the Y2:\r\n\r\n```\r\nffmpeg -i input.m4a -c:a flac -compression_level 5 output.flac\r\n```\r\n\r\nSupporting ALAC properly would mean bundling a decoder and building a second\r\nplayback path to feed it, duplicating seeking, gapless and crossfade. That is a\r\nlarge amount of machinery for one format that converts losslessly in one command,\r\nso it is not planned.\r\n\r\n### Also still true\r\n\r\n- Formats some firmware adds, such as WMA and APE, are deliberately left\r\n  unlabelled rather than guessed at, because they may well play on your device.\r\n",
-      "downloads": 199,
+      "downloads": 200,
       "mirror_downloads": 0,
       "download_breakdown": {
         "tag": "ReleaseV1.2",
@@ -32839,7 +32576,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "system.zip",
             "url": "https://github.com/SchulzCode/Y2Player/releases/download/ReleaseV1.2/system.zip",
-            "downloads": 199
+            "downloads": 200
           }
         ],
         "portable": []
@@ -32850,7 +32587,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "system.zip",
           "browser_download_url": "https://github.com/SchulzCode/Y2Player/releases/download/ReleaseV1.2/system.zip",
           "size": 330410840,
-          "download_count": 199,
+          "download_count": 200,
           "content_type": "application/x-zip-compressed"
         }
       ]
@@ -32865,7 +32602,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "",
       "icon_dark_url": "",
       "body": "# Changelog\r\n\r\n## 1.1\r\n\r\n### Fixed\r\n\r\n- **Albums copied from a Mac appeared twice.** macOS writes a hidden `._Track.flac` companion beside every file it copies to the player. These were indexed as tracks, so you got a second copy of the album with no metadata that skipped silently when played \u2014 and could not be deleted, because both the desktop and the player hide dot-files. Hidden files are now skipped. One rescan removes the leftovers.\r\n- **Albums listed out of order** when only some files carried a track number, for example 5, 1, 2, 6, 3, 4. Track numbers are now trusted only when every track on the album has one; otherwise the filenames decide the order. Browsing a folder follows album order too, instead of sorting by title.\r\n- **\"Library needs attention\" could not be cleared.** A single unreadable or zero-byte file on the card made every rescan report a problem, permanently. The same fault also stopped deleted files from disappearing from the library, and stopped the last-scan time from updating. The alert now names its cause, and a scan you cancel yourself raises nothing.\r\n- **Bluetooth stem controls needed playback to be started on the player first.** Media-button ownership is now re-taken whenever a headset connects. The first press after connecting is also no longer swallowed.\r\n- **Triple press to skip back did not start playback** when nothing was playing.\r\n- **A connected Bluetooth headset was reported as \"not connected\"** on every screen except the Bluetooth screen.\r\n- **Pressing the track that is already playing restarted it** and rebuilt the queue from whatever list you were looking at, losing your position and your album or queue order. It now just opens Now Playing.\r\n- **ALAC files in an `.m4a` were reported as AAC.** The codec is now read from the container itself, so the format shown is the real one.\r\n- **The on-device log only ever showed the last 12 lines.** It now shows considerably more, and reads them from the end of the file instead of loading the whole thing.\r\n\r\n### New\r\n\r\n- Tracks in a format this device cannot decode are labelled **\"not playable\"** before you press play. A file that fails to play once is remembered, and the note is withdrawn if it ever does play or if you replace the file.\r\n- Technical metadata is now read directly for MP3, M4A, AAC, OGG, Opus and AMR as well, alongside the existing WAV, FLAC, AIFF, WavPack and DSD support.\r\n- **Battery percentage is always shown**, not only while charging or when low.\r\n- Track info states whether the file carries a track number.\r\n\r\n### Performance\r\n\r\n- Playback stutters far less while the library is scanning. Scanning now yields briefly to audio and runs at background priority.\r\n- Less repeated work during playback: audio route, DAC status and progress updates no longer rebuild themselves on every tick.\r\n\r\n### Known limitations\r\n\r\n- **ALAC still cannot be played.** Android 4.4 has no ALAC decoder and one cannot be added from an app. Converting to FLAC is lossless and plays natively \u2014 `ffmpeg -i input.m4a -c:a flac output.flac`.\r\n- Formats some firmware adds, such as WMA and APE, are deliberately left unlabelled rather than guessed at, since they may well play on your device.\r\n\r\n## 1.1\r\n\r\n",
-      "downloads": 176,
+      "downloads": 177,
       "mirror_downloads": 0,
       "download_breakdown": {
         "tag": "ReleaseV1.1",
@@ -32874,7 +32611,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "system.zip",
             "url": "https://github.com/SchulzCode/Y2Player/releases/download/ReleaseV1.1/system.zip",
-            "downloads": 176
+            "downloads": 177
           }
         ],
         "portable": []
@@ -32885,7 +32622,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "system.zip",
           "browser_download_url": "https://github.com/SchulzCode/Y2Player/releases/download/ReleaseV1.1/system.zip",
           "size": 330412470,
-          "download_count": 176,
+          "download_count": 177,
           "content_type": "application/x-zip-compressed"
         }
       ]
@@ -32900,7 +32637,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "",
       "icon_dark_url": "",
       "body": "---\r\n\r\n# Y2Player v1.0\r\n\r\nThis is the first public release of **Y2Player**.\r\n\r\nY2Player is an offline music player and launcher replacement for the **Innioasis Y2**, designed to provide a fast, reliable, and iPod-like music experience while preserving the device's original hardware controls.\r\n\r\n## Installation\r\n\r\n**Please follow the installation instructions in the repository README.**\r\n\r\nY2Player is installed by building and flashing a modified `system.img`. **Do not simply install the APK manually**, as this will not replace the stock launcher or provide the intended experience.\r\n\r\nThe README includes:\r\n\r\n* required files\r\n* build instructions\r\n* flashing instructions\r\n* important safety warnings\r\n* known limitations\r\n\r\nPlease read the instructions carefully before flashing your device.\r\n\r\n## Feedback\r\n\r\nAs this is the first release, bug reports and feedback are greatly appreciated. If you encounter any issues, please open a GitHub issue and include as much information as possible, along with an exported diagnostic log if available.\r\n\r\nThank you for trying Y2Player!\r\n",
-      "downloads": 196,
+      "downloads": 197,
       "mirror_downloads": 0,
       "download_breakdown": {
         "tag": "Release",
@@ -32909,7 +32646,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "system.zip",
             "url": "https://github.com/SchulzCode/Y2Player/releases/download/Release/system.zip",
-            "downloads": 196
+            "downloads": 197
           }
         ],
         "portable": []
@@ -32920,7 +32657,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "system.zip",
           "browser_download_url": "https://github.com/SchulzCode/Y2Player/releases/download/Release/system.zip",
           "size": 330410980,
-          "download_count": 196,
+          "download_count": 197,
           "content_type": "application/x-zip-compressed"
         }
       ]
@@ -32937,7 +32674,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://avatars.githubusercontent.com/u/10089013",
       "icon_dark_url": "",
       "body": "# 2.4.0-koensayr-3.0.7\n\nKoensayr is a mod for the Y1's OS that makes the following improvements to the original OS:\n\nBrowsing the albums of an artist from Main Menu > Artists > Albums\n\nAdds Bluetooth remote control support and track info displayed on your bluetooth receiver, perfect for using your Y1 in a car with the infotainment system.\n\n\n---\n\n## Build metadata\n\nPatched **rom.zip** built from stock **3.0.7** by [koensayr-auto](https://github.com/ryan-specter/koensayr-auto) v2.4.0.\n\n## Upstream\n\n- Repository: [`y1-community/y1-stock-rom`](https://github.com/y1-community/y1-stock-rom)\n- Release tag: `Latest-3.0.7`\n- Asset: `rom.zip`\n- Upstream SHA256: `7cbffcbe7dc1beb823e9ab8d37cea6120d16856bba49e02ed2d6e1548832e695`\n\n## Koensayr build\n\n- Version: `2.4.0`\n- Git revision: `16f65333696597b084d34931d4c94f7c5352e9e5` (includes `com.innioasis.y1` APK patches under `src/patches/`)\n\n## Build output\n\n- Patched `rom.zip` SHA256: `b5b8cfbb651460e989a2cfb93a4f9b5e610a76015103e69bac382ba65f9bf97a` (see `build-manifest.json` on this release)\n- Upstream `rom.zip` was re-hashed at build time; output must differ (CI enforces this).\n\n## Patches (`--all`)\n\n- Music-player UX (Artist\u2192Album navigation)\n- Bluetooth pairing (`audio.conf` / `auto_pairing.conf` / `blacklist.conf` / `build.prop`)\n- System config (ADB debugging, bloatware removal)\n- Root (`/system/xbin/su`, mode 06755)\n- AVRCP 1.3 metadata + control + Y1Bridge\n\nDiagnostic scripts (`tools/dual-capture.sh`, gdb attach, `btlog-dump`) are **not** included in the ROM \u2014 see the repo [Diagnostics](https://github.com/ryan-specter/koensayr-auto#diagnostics).\n\n## After flash\n\nIf AVRCP / MultiDex classes fail to load after upgrading from a prior koensayr build:\n\n```bash\nadb shell rm -rf /data/data/com.innioasis.y1/code_cache/secondary-dexes/\n```\n\n",
-      "downloads": 1038,
+      "downloads": 1039,
       "mirror_downloads": 63,
       "download_breakdown": {
         "tag": "2.4.0-koensayr-3.0.7",
@@ -32946,7 +32683,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom.zip",
             "url": "https://github.com/ryan-specter/koensayr-auto/releases/download/2.4.0-koensayr-3.0.7/rom.zip",
-            "downloads": 988,
+            "downloads": 989,
             "mirror_downloads": 13
           }
         ],
@@ -33009,7 +32746,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom.zip",
           "browser_download_url": "https://github.com/ryan-specter/koensayr-auto/releases/download/2.4.0-koensayr-3.0.7/rom.zip",
           "size": 309074505,
-          "download_count": 975,
+          "download_count": 976,
           "content_type": "application/zip"
         }
       ]
@@ -33024,7 +32761,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://avatars.githubusercontent.com/u/10089013",
       "icon_dark_url": "",
       "body": "# 2.4.0-koensayr-3.0.2\n\nKoensayr is a mod for the Y1's OS that makes the following improvements to the original OS:\n\nBrowsing the albums of an artist from Main Menu > Artists > Albums\n\nAdds Bluetooth remote control support and track info displayed on your bluetooth receiver, perfect for using your Y1 in a car with the infotainment system.\n\n\n---\n\n## Build metadata\n\nPatched **rom.zip** built from stock **3.0.2** by [koensayr-auto](https://github.com/ryan-specter/koensayr-auto) v2.4.0.\n\n## Upstream\n\n- Repository: [`y1-community/y1-stock-rom`](https://github.com/y1-community/y1-stock-rom)\n- Release tag: `3.0.2`\n- Asset: `rom.zip`\n- Upstream SHA256: `7ee9aa5bf1c134f71e1f41d92cb90975f2225f9ad9db9617b392ddf653f764b1`\n\n## Koensayr build\n\n- Version: `2.4.0`\n- Git revision: `16f65333696597b084d34931d4c94f7c5352e9e5` (includes `com.innioasis.y1` APK patches under `src/patches/`)\n\n## Build output\n\n- Patched `rom.zip` SHA256: `a791e3de39a27978f15142be02d051fbac57c3e6a8d79088a73db0dbdb39f1b5` (see `build-manifest.json` on this release)\n- Upstream `rom.zip` was re-hashed at build time; output must differ (CI enforces this).\n\n## Patches (`--all`)\n\n- Music-player UX (Artist\u2192Album navigation)\n- Bluetooth pairing (`audio.conf` / `auto_pairing.conf` / `blacklist.conf` / `build.prop`)\n- System config (ADB debugging, bloatware removal)\n- Root (`/system/xbin/su`, mode 06755)\n- AVRCP 1.3 metadata + control + Y1Bridge\n\nDiagnostic scripts (`tools/dual-capture.sh`, gdb attach, `btlog-dump`) are **not** included in the ROM \u2014 see the repo [Diagnostics](https://github.com/ryan-specter/koensayr-auto#diagnostics).\n\n## After flash\n\nIf AVRCP / MultiDex classes fail to load after upgrading from a prior koensayr build:\n\n```bash\nadb shell rm -rf /data/data/com.innioasis.y1/code_cache/secondary-dexes/\n```\n\n",
-      "downloads": 326,
+      "downloads": 328,
       "mirror_downloads": 51,
       "download_breakdown": {
         "tag": "2.4.0-koensayr-3.0.2",
@@ -33033,7 +32770,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom.zip",
             "url": "https://github.com/ryan-specter/koensayr-auto/releases/download/2.4.0-koensayr-3.0.2/rom.zip",
-            "downloads": 286,
+            "downloads": 288,
             "mirror_downloads": 11
           }
         ],
@@ -33096,7 +32833,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom.zip",
           "browser_download_url": "https://github.com/ryan-specter/koensayr-auto/releases/download/2.4.0-koensayr-3.0.2/rom.zip",
           "size": 329013283,
-          "download_count": 275,
+          "download_count": 277,
           "content_type": "application/zip"
         }
       ]
@@ -33113,7 +32850,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://github.com/Leska1337/better-Y/raw/main/screenshots/plus_logo.png",
       "icon_dark_url": "",
       "body": "![Image](https://github.com/Leska1337/better-Y/blob/main/screenshots/1.2.0/1.2.0-header.png \"Header\")\r\n\r\nSettings marked with \u2699\ufe0f are new rows in the better-Y menu.\r\n\r\n### System\r\n\r\n<details>\r\n<summary>\u2699\ufe0f <b>Customizable screensaver</b></summary>\r\n<div>\r\n<p></p>\r\n\r\nWhen the Sleep time that you set in settings runs out, a screensaver appears.\r\n\r\n- Settings with live preview: \r\n  - Style (Clock / Clock & Date / Currently playing song) \u2014 on the left, in the center or on the right\r\n  - Brightness\r\n  - Background (Light / Dark / Theme background / Custom background)\r\n  - Background tint (Light / Dark / Theme color)\r\n  - Clock and text colors (Light / Dark / Theme color)\r\n- To set a Custom background (does not change when you switch themes): \r\n  - Photos \u2192 Select an image \u2192 Set as \u2192 Screensaver\r\n  - Settings \u2192 Wallpaper \u2192 Screensaver \r\n- To set a Theme background (changes automatically when you switch themes) see the \"Extended theme support\" section below\r\n\r\n<table border=\"0\" style=\"border-collapse: collapse; border: none; margin: 0; width: auto;\">\r\n  <!-- \u0412\u0415\u0420\u0425\u041d\u0418\u0419 \u0420\u042f\u0414: \u0414\u0412\u0415 \u041a\u0410\u0420\u0422\u0418\u041d\u041a\u0418 -->\r\n  <tr style=\"border: none; background: transparent; vertical-align: top;\">\r\n    <!-- \u041f\u0435\u0440\u0432\u0430\u044f \u043a\u043e\u043b\u043e\u043d\u043a\u0430 (\u0431\u0435\u0437 \u043e\u0442\u0441\u0442\u0443\u043f\u0430 \u0441\u043b\u0435\u0432\u0430) -->\r\n    <td width=\"400\" align=\"center\" valign=\"top\" style=\"border: none; padding: 0 15px 0 0; width: 1px;\">\r\n      <img src=\"https://github.com/Leska1337/better-Y/raw/v1.2.1/screenshots/1.2.0/screensaver_clock_date.png\" alt=\"Screensaver Clock & Date\" width=\"373\" style=\"display: block; max-width: none; margin: 0;\">\r\n      <div align=\"center\" style=\"padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;\">\r\n        Clock & Date, center\r\n      </div>\r\n    </td>\r\n    <!-- \u0412\u0442\u043e\u0440\u0430\u044f \u043a\u043e\u043b\u043e\u043d\u043a\u0430 -->\r\n    <td width=\"400\" align=\"center\" valign=\"top\" style=\"border: none; padding: 0 0 0 15px; width: 1px;\">\r\n      <img src=\"https://github.com/Leska1337/better-Y/raw/v1.2.1/screenshots/1.2.0/screensaver_song.png\" alt=\"Screensaver Playing song\" width=\"373\" style=\"display: block; max-width: none; margin: 0;\">\r\n      <div align=\"center\" style=\"padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;\">\r\n        Currently playing song, right\r\n      </div>\r\n    </td>\r\n  </tr>\r\n\r\n  <!-- \u041e\u0422\u0421\u0422\u0423\u041f \u041c\u0415\u0416\u0414\u0423 \u0420\u042f\u0414\u0410\u041c\u0418 -->\r\n  <tr style=\"border: none; background: transparent; height: 20px;\">\r\n    <td colspan=\"2\" valign=\"top\" style=\"border: none; padding: 0;\"></td>\r\n  </tr>\r\n\r\n  <!-- \u041d\u0418\u0416\u041d\u0418\u0419 \u0420\u042f\u0414: \u0422\u0420\u0415\u0422\u042c\u042f \u0418 \u0427\u0415\u0422\u0412\u0415\u0420\u0422\u0410\u042f \u041a\u0410\u0420\u0422\u0418\u041d\u041a\u0418 \u0420\u042f\u0414\u041e\u041c -->\r\n  <tr style=\"border: none; background: transparent; vertical-align: top;\">\r\n    <!-- \u0422\u0440\u0435\u0442\u044c\u044f \u043a\u0430\u0440\u0442\u0438\u043d\u043a\u0430 -->\r\n    <td width=\"400\" align=\"center\" valign=\"top\" style=\"border: none; padding: 0 15px 0 0; width: 1px;\">\r\n      <img src=\"https://github.com/Leska1337/better-Y/raw/v1.2.1/screenshots/1.2.0/screensaver_clock.png\" alt=\"Screensaver Clock center\" width=\"373\" style=\"display: block; max-width: none; margin: 0;\">\r\n      <div align=\"center\" style=\"padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;\">\r\n        Clock, center\r\n      </div>\r\n    </td>\r\n    <!-- \u0427\u0435\u0442\u0432\u0435\u0440\u0442\u0430\u044f \u043a\u0430\u0440\u0442\u0438\u043d\u043a\u0430 -->\r\n    <td width=\"400\" align=\"center\" valign=\"top\" style=\"border: none; padding: 0 0 0 15px; width: 1px;\">\r\n      <img src=\"https://github.com/Leska1337/better-Y/raw/v1.2.1/screenshots/1.2.0/screensaver_clock2.png\" alt=\"Screensaver Clock left\" width=\"373\" style=\"display: block; max-width: none; margin: 0;\">\r\n      <div align=\"center\" style=\"padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;\">\r\n        Clock, left, dark text\r\n      </div>\r\n    </td>\r\n  </tr>\r\n</table>\r\n\r\n</div>\r\n</details>\r\n\r\n<details>\r\n<summary>\u2699\ufe0f <b>.m3u/.m3u8 playlists import/export</b></summary>\r\n<div>\r\n<p></p>\r\n\r\n- **Import**: better-Y \u2192 Tools \u2192 \"Import M3U playlists\" - it reads the `.m3u` and `.m3u8` files from `\\Playlists\\` on the SD card. A song is found by its path, or by its file name when the path leads nowhere. If a playlist with that name exists on the player, you can replace it, add the missing songs or create a new one. Songs that were not found are listed at the end.\r\n- **Export**: hold the top button on a playlist (or on several selected ones) and pick \"Export to m3u\". Favorites exported this way is imported back into Favorites.\r\n- You can specify the music folder that you use on your PC during the import or by editing `\\better-Y\\music_path.txt`. That way, exported playlists will open from anywhere on your computer. The folder on the PC must have the same structure as `\\Music\\` on the player.\r\n\r\n</div>\r\n</details>\r\n\r\n<p>&#9679;&ensp;\u2699\ufe0f <b>Hold center button for 5 seconds to shut down</b> \u2014 releasing the button while a notice is visible cancels the shutdown process</p>\r\n\r\n<details>\r\n<summary><b>Cover Flow</b> \u2014 with iPod-like animations and customization</summary>\r\n<div>\r\n<p></p>\r\n\r\n- Pressing the bottom button twice takes you to the currently playing album.\r\n- To change the cover art displayed in the album list, open the track list, select a song with the desired cover art, open the context menu, and select \"Set as album cover\". To revert the change, open the context menu on the album and select \"Reset cover\". The changes you make will appear in the Albums as well as in Cover Flow, and vice versa.\r\n\r\n<table border=\"0\" style=\"border-collapse: collapse; border: none; margin: 0; width: auto;\">\r\n  <!-- \u0412\u0415\u0420\u0425\u041d\u0418\u0419 \u0420\u042f\u0414: \u0414\u0412\u0415 \u041a\u0410\u0420\u0422\u0418\u041d\u041a\u0418 -->\r\n  <tr style=\"border: none; background: transparent; vertical-align: top;\">\r\n    <!-- \u041f\u0435\u0440\u0432\u0430\u044f \u043a\u043e\u043b\u043e\u043d\u043a\u0430 (\u0431\u0435\u0437 \u043e\u0442\u0441\u0442\u0443\u043f\u0430 \u0441\u043b\u0435\u0432\u0430) -->\r\n    <td width=\"400\" align=\"center\" valign=\"top\" style=\"border: none; padding: 0 15px 0 0; width: 1px;\">\r\n      <img src=\"https://github.com/Leska1337/better-Y/raw/v1.2.1/screenshots/1.2.0/cover_flow_1.png\" alt=\"Cover Flow 1\" width=\"373\" style=\"display: block; max-width: none; margin: 0;\">\r\n      <div align=\"center\" style=\"padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;\">\r\n              Cover Flow with 5 albums on screen\r\n      </div>\r\n    </td>\r\n    <!-- \u0412\u0442\u043e\u0440\u0430\u044f \u043a\u043e\u043b\u043e\u043d\u043a\u0430 -->\r\n    <td width=\"400\" align=\"center\" valign=\"top\" style=\"border: none; padding: 0 0 0 15px; width: 1px;\">\r\n      <img src=\"https://github.com/Leska1337/better-Y/raw/v1.2.1/screenshots/1.2.0/cover_flow_2.png\" alt=\"Cover Flow 2\" width=\"373\" style=\"display: block; max-width: none; margin: 0;\">\r\n      <div align=\"center\" style=\"padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;\">\r\n        Album tracklist\r\n      </div>\r\n    </td>\r\n  </tr>\r\n\r\n  <!-- \u041e\u0422\u0421\u0422\u0423\u041f \u041c\u0415\u0416\u0414\u0423 \u0420\u042f\u0414\u0410\u041c\u0418 -->\r\n  <tr style=\"border: none; background: transparent; height: 20px;\">\r\n    <td colspan=\"2\" valign=\"top\" style=\"border: none; padding: 0;\"></td>\r\n  </tr>\r\n\r\n  <!-- \u041d\u0418\u0416\u041d\u0418\u0419 \u0420\u042f\u0414: \u0422\u0420\u0415\u0422\u042c\u042f \u0418 \u0427\u0415\u0422\u0412\u0415\u0420\u0422\u0410\u042f \u041a\u0410\u0420\u0422\u0418\u041d\u041a\u0418 \u0420\u042f\u0414\u041e\u041c -->\r\n  <tr style=\"border: none; background: transparent; vertical-align: top;\">\r\n    <!-- \u0422\u0440\u0435\u0442\u044c\u044f \u043a\u0430\u0440\u0442\u0438\u043d\u043a\u0430 -->\r\n    <td width=\"400\" align=\"center\" valign=\"top\" style=\"border: none; padding: 0 15px 0 0; width: 1px;\">\r\n      <img src=\"https://github.com/Leska1337/better-Y/raw/v1.2.1/screenshots/1.2.0/cover_flow_3.png\" alt=\"Cover Flow 3\" width=\"373\" style=\"display: block; max-width: none; margin: 0;\">\r\n      <div align=\"center\" style=\"padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;\">\r\n        Press and hold the top button to open the context menu\r\n      </div>\r\n    </td>\r\n    <!-- \u0427\u0435\u0442\u0432\u0435\u0440\u0442\u0430\u044f \u043a\u0430\u0440\u0442\u0438\u043d\u043a\u0430 -->\r\n    <td width=\"400\" align=\"center\" valign=\"top\" style=\"border: none; padding: 0 0 0 15px; width: 1px;\">\r\n      <img src=\"https://github.com/Leska1337/better-Y/raw/v1.2.1/screenshots/1.2.0/cover_flow_4.png\" alt=\"Cover Flow 4\" width=\"373\" style=\"display: block; max-width: none; margin: 0;\">\r\n      <div align=\"center\" style=\"padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;\">\r\n        Available settings\r\n      </div>\r\n    </td>\r\n  </tr>\r\n</table>\r\n\r\n</div>\r\n</details>\r\n\r\n<details>\r\n<summary><b>Custom scroll wheel sounds</b> \u2014 in the new Key Tone menu, along with the ability to turn the sound on and off and adjust the volume</summary>\r\n<div>\r\n<p></p>\r\n\r\n- Global sounds (which will appear in Key tone section for all themes) are stored in `/better-Y/key-tone/`: any name, mp3/ogg/wav.\r\n- To add Theme sounds (changes automatically when you switch themes) see the \"Extended theme support\" section below.\r\n\r\n</div>\r\n</details>\r\n\r\n<details>\r\n<summary><b>Extended theme support</b> \u2014 themes can now store their own screensaver, USB connection screen and Cover Flow backgrounds, better-Y icon, and scroll wheel sounds</summary>\r\n<div>\r\n<p></p>\r\n\r\n- In the future, you won't have to do this manually. Support for better-Y will be added to the [theme editor](https://themes.innioasis.app/studio-test/).\r\n\r\nTo add theme-specific scroll wheel sounds:\r\n1. Place your sound with the name `key-tone.*` in the theme folder. `*mp3/ogg/wav`\r\n2. Go to the Key tone section and switch Sound to Theme\r\n3. Go to Themes, select a theme, hold the top button, and click Save config\r\n\r\nTo add images exclusive to better-Y:\r\n1. Place the images you want to add into the theme folder\r\n2. Go to Themes, select your theme, hold down the top button, and click Save config. A file named better-Y.json will be created in the theme folder\r\n3. Open it on your PC, find the lines in the \"images\" section, and enter the names of your files inside quotation marks\r\n4. Save the changes and reapply your theme\r\n\r\n<table border=\"0\" style=\"border-collapse: collapse; border: none; width: max-content;\">\r\n  <!-- \u041f\u0435\u0440\u0432\u0430\u044f \u0441\u0442\u0440\u043e\u043a\u0430: \u041a\u0430\u0440\u0442\u0438\u043d\u043a\u0438 \u0438 \u0438\u0445 \u043e\u0442\u0434\u0435\u043b\u044c\u043d\u044b\u0435 \u043f\u043e\u0434\u043f\u0438\u0441\u0438 -->\r\n  <tr style=\"border: none; background: transparent; vertical-align: top;\">\r\n        <!-- \u041f\u0435\u0440\u0432\u0430\u044f \u043a\u043e\u043b\u043e\u043d\u043a\u0430 -->\r\n    <td width=\"400\" align=\"center\" valign=\"top\" style=\"border: none; padding: 0 15px 0 0; width: 1px;\">\r\n      <img src=\"https://github.com/Leska1337/better-Y/raw/v1.2.1/screenshots/1.2.0/themes_config_1.png\" alt=\"Config tip 1\" width=\"373\" style=\"display: block; max-width: none; margin: 0 auto;\">\r\n      <div align=\"center\" style=\"padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;\">\r\n        Each new background takes up memory. By default, the theme\u2019s \"Global Wallpaper\" is used, which does not take up any additional memory. If you\u2019re satisfied with how the screens look with it, don\u2019t add backgrounds.\r\n      </div>\r\n    </td>\r\n    <!-- \u0412\u0442\u043e\u0440\u0430\u044f \u043a\u043e\u043b\u043e\u043d\u043a\u0430 -->\r\n    <td width=\"400\" align=\"center\" valign=\"top\" style=\"border: none; padding: 0 0 0 15px; width: 1px;\">\r\n      <img src=\"https://github.com/Leska1337/better-Y/raw/v1.2.1/screenshots/1.2.0/themes_config_2.png\" alt=\"Config tip 2\" width=\"373\" style=\"display: block; max-width: none; margin: 0 auto;\">\r\n      <div align=\"center\" style=\"padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;\">\r\n        You can use a single image for multiple screens, and it will be reused without consuming additional memory: do not duplicate and rename the same image for different screens\r\n      </div>\r\n    </td>\r\n</table>\r\n\r\n</div>\r\n</details>\r\n\r\n<details>\r\n<summary><b>Big libraries support</b> \u2014 tested on 25,000 songs</summary>\r\n<div>\r\n<p></p>\r\n\r\n- All songs, Artists/Album artists, Albums, Genres, and Folders open instantly.\r\n- Reversing the sort order of All songs is now instant.\r\n- Track numbers, discs, album artists and years are kept in the library database, so showing an album no longer opens its files on the SD card.\r\n- Fixed a bug where the \u201cCache library\u201d would freeze and fail to fully cache a library containing a large number of songs.\r\n\r\n</div>\r\n</details>\r\n\r\n<details>\r\n<summary><b>Faster library scan, \"Cache library\" and \"Update library\"</b></summary>\r\n<div>\r\n<p></p>\r\n\r\n- \"Cache library\": 65s for a library with 3500 songs; metadata cache is reduced in size.\r\n- \"Update library\": 0.2s when nothing has changed, 1.3s with 121 changed files for a library with 3200 songs.\r\n- Library scan: 86s \u2192 19s for a library with 3200 songs.\r\n\r\n</div>\r\n</details>\r\n\r\n<details>\r\n<summary><b>Y1 Type B support</b> \u2014 <code>rom_type_b.zip</code></summary>\r\n<div>\r\n<p></p>\r\n\r\nType B is a Y1 that shipped from the factory with an OS older than 2.0.0. On such player the regular\r\n`rom.zip` leaves the scroll wheel dead, so Type B gets its own build.\r\n\r\n- **Never install it on a Type A player** \u2014 it won't work.\r\n\r\n</div>\r\n</details>\r\n\r\n<details>\r\n<summary><b>Y2 experimental support</b> \u2014 working scroll wheel, not tested</summary>\r\n<div>\r\n<p></p>\r\n\r\n- You can try installing better-Y .apk on the Y2 if you know how to do it. The scroll wheel and navigation should work but I'm not sure about everything else - I'd appreciate some feedback.\r\n\r\n</div>\r\n</details>\r\n\r\n<details>\r\n<summary><b>Theme configs</b> \u2014 better-Y settings saved inside a theme</summary>\r\n<div>\r\n<p></p>\r\n\r\n- You can save your current settings to the `better-Y.json` file, which will appear in the selected theme's folder and will be loaded when you switch themes.\r\n- To do this, press and hold the top button on the desired theme and select Save config. A theme with a saved config will be marked with the better-Y icon.\r\n- The following settings are saved:\r\n  - Now Playing: style (except for \"tilt the cover\").\r\n  - Menu: style.\r\n  - Status bar: style and text color.\r\n  - Screensaver: style (except for \"brightness\").\r\n  - Key tone: sound.\r\n\r\n</div>\r\n</details>\r\n\r\n<details>\r\n<summary><b>Rockbox support</b> \u2014 a previously hidden menu item has been added that allows you to switch between better-Y and rockbox-y1 v0.6+</summary>\r\n<div>\r\n<p></p>\r\n\r\n<table border=\"0\" style=\"border-collapse: collapse; border: none;\">\r\n  <tr style=\"border: none; background: transparent; vertical-align: top;\">\r\n    <!-- \u041f\u0435\u0440\u0432\u0430\u044f \u043a\u043e\u043b\u043e\u043d\u043a\u0430 -->\r\n    <td width=\"400\" align=\"center\" valign=\"top\" style=\"border: none; padding: 0 15px 0 0; width: 1px;\">\r\n      <img src=\"https://github.com/Leska1337/better-Y/raw/v1.2.1/screenshots/1.2.0/rockbox_switch.png\" alt=\"Rockbox switch\" width=\"373\" style=\"display: block; max-width: none; margin: 0 auto;\">\r\n      <div align=\"center\" style=\"padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;\">\r\n        It is located in the Settings and supports custom themes\r\n      </div>\r\n    </td>\r\n</table>\r\n\r\n\r\n</div>\r\n</details>\r\n\r\n<p>&#9679;&ensp;<b>.opus, .ogg/oga and .m4b support</b> \u2014 chapters of .m4b are not supported yet</p>\r\n\r\n<p>&#9679;&ensp;<b>Added a smooth screen wake-up animation</b></p>\r\n\r\n<p>&#9679;&ensp;<b>A new cache category that you can clear, \u201cCache of deleted songs\u201d</b> \u2014 contains data for songs that have been deleted from the library</b></p>\r\n\r\n<p>&#9679;&ensp;<b>Moved and renamed songs no longer disappear from playlists and favorites</b></p>\r\n\r\n<p>&#9679;&ensp;<b>Changing a theme no longer restarts the app</b> \u2014 the music keeps playing, and the theme changes in 1\u20132 seconds</p>\r\n\r\n<p>&#9679;&ensp;<b>Wallpapers and theme backgrounds are no longer blurry</b> \u2014 the stock used a resolution of 320x240 for theme backgrounds and stretched them, even if the backgrounds themselves were 480x360, now they are displayed at the screen's 480\u00d7360</p>\r\n\r\n<p>&#9679;&ensp;<b>A picture set as wallpaper is now displayed at 480\u00d7360</b> \u2014 high resolution wallpapers were displayed at their full size, taking up a large amount of memory</p>\r\n\r\n<p>&#9679;&ensp;<b>Reboot moved to Settings</b> \u2014 under Shutdown</p>\r\n\r\n<p>&#9679;&ensp;<b>Fixed a stock behavior that could prevent themes from being applied after a reboot</b></p>\r\n\r\n<p>&#9679;&ensp;<b>Holding the center button to wake the player no longer turns the screen right back off</b></p>\r\n\r\n<p>&#9679;&ensp;<b>Progress windows show progress as a percentage</b> \u2014 the window also no longer jumps as the numbers change</p>\r\n\r\n<p>&#9679;&ensp;<b>The screen stays on during the scan/cache/library update, as well as when a help window is open</b></p>\r\n\r\n<p>&#9679;&ensp;<b>Sleep time setting is now selected using the scroll wheel instead of by pressing a button</b></p>\r\n\r\n<p>&#9679;&ensp;<b>The <code>\\</code> character has been added to the keyboard</b></p>\r\n\r\n<p>&#9679;&ensp;<b>Translation fixes and some other minor changes</b></p>\r\n\r\n### Menu\r\n\r\n<details>\r\n<summary>\u2699\ufe0f <b>Style setting</b> \u2014 \u0441hange the appearance of the menu on a live preview</summary>\r\n<div>\r\n<p></p>\r\n\r\n- Left and right buttons switch the category, the scroll wheel picks the value, exit to save.\r\n\r\n<p><img src=\"https://github.com/Leska1337/better-Y/raw/v1.2.1/screenshots/1.2.0/menu_style.png\" alt=\"Menu style live preview\"></p>\r\n\r\n</div>\r\n</details>\r\n\r\n<details>\r\n<summary>\u2699\ufe0f <b>Status bar customization</b> \u2014 change the text color, choose between standard and centered styles, and hide icons you don't need</summary>\r\n<div>\r\n<p></p>\r\n\r\n<table border=\"0\" style=\"border-collapse: collapse; border: none; margin: 0; width: auto;\">\r\n  <!-- \u0412\u0415\u0420\u0425\u041d\u0418\u0419 \u0420\u042f\u0414: \u0414\u0412\u0415 \u041a\u0410\u0420\u0422\u0418\u041d\u041a\u0418 -->\r\n  <tr style=\"border: none; background: transparent; vertical-align: top;\">\r\n    <!-- \u041f\u0435\u0440\u0432\u0430\u044f \u043a\u043e\u043b\u043e\u043d\u043a\u0430 (\u0431\u0435\u0437 \u043e\u0442\u0441\u0442\u0443\u043f\u0430 \u0441\u043b\u0435\u0432\u0430) -->\r\n    <td width=\"400\" align=\"center\" valign=\"top\" style=\"border: none; padding: 0 15px 0 0; width: 1px;\">\r\n      <img src=\"https://github.com/Leska1337/better-Y/raw/v1.2.1/screenshots/1.2.0/status_bar_default.png\" alt=\"Default status bar\" width=\"373\" style=\"display: block; max-width: none; margin: 0;\">\r\n      <div align=\"center\" style=\"padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;\">\r\n        Default status bar\r\n      </div>\r\n    </td>\r\n    <!-- \u0412\u0442\u043e\u0440\u0430\u044f \u043a\u043e\u043b\u043e\u043d\u043a\u0430 -->\r\n    <td width=\"400\" align=\"center\" valign=\"top\" style=\"border: none; padding: 0 0 0 15px; width: 1px;\">\r\n      <img src=\"https://github.com/Leska1337/better-Y/raw/v1.2.1/screenshots/1.2.0/status_bar_centered.png\" alt=\"Centered status bar\" width=\"373\" style=\"display: block; max-width: none; margin: 0;\">\r\n      <div align=\"center\" style=\"padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;\">\r\n        Centered status bar\r\n      </div>\r\n    </td>\r\n  </tr>\r\n\r\n  <!-- \u041e\u0422\u0421\u0422\u0423\u041f \u041c\u0415\u0416\u0414\u0423 \u0420\u042f\u0414\u0410\u041c\u0418 -->\r\n  <tr style=\"border: none; background: transparent; height: 20px;\">\r\n    <td colspan=\"2\" valign=\"top\" style=\"border: none; padding: 0;\"></td>\r\n  </tr>\r\n\r\n  <!-- \u041d\u0418\u0416\u041d\u0418\u0419 \u0420\u042f\u0414: \u0422\u0420\u0415\u0422\u042c\u042f \u041a\u0410\u0420\u0422\u0418\u041d\u041a\u0410 \u041f\u041e \u0426\u0415\u041d\u0422\u0420\u0423 \u041f\u0415\u0420\u0412\u042b\u0425 \u0414\u0412\u0423\u0425 -->\r\n  <tr style=\"border: none; background: transparent; vertical-align: top;\">\r\n    <td colspan=\"2\" align=\"center\" valign=\"top\" style=\"border: none; padding: 0; text-align: center;\">\r\n      <div style=\"display: inline-block; text-align: center;\">\r\n        <img src=\"https://github.com/Leska1337/better-Y/raw/v1.2.1/screenshots/1.2.0/status_bar_icons.png\" alt=\"Icons visibility\" width=\"373\" style=\"display: block; max-width: none; margin: 0 auto;\">\r\n        <div align=\"center\" style=\"padding-top: 8px; font-size: 14px; line-height: 1.4; text-align: center;\">\r\n          Change the visibility of icons\r\n        </div>\r\n      </div>\r\n    </td>\r\n  </tr>\r\n</table>\r\n\r\n</div>\r\n</details>\r\n\r\n<details>\r\n<summary>\u2699\ufe0f <b>Smooth scroll animations</b></summary>\r\n<div>\r\n<p></p>\r\n\r\n- The selection bar slides from row to row instead of jumping, with a soft start and stop.\r\n- At the edge of a list the selection bounces back a little instead of stopping dead.\r\n\r\n</div>\r\n</details>\r\n\r\n<p>&#9679;&ensp;\u2699\ufe0f <b>Main menu customization</b> \u2014 hide the rows you do not use</p>\r\n\r\n<p>&#9679;&ensp;\u2699\ufe0f <b>List wraparound</b> \u2014 when reaching the end or the beginning of a list, the selection loops back to the opposite side</p>\r\n\r\n<details>\r\n<summary><b>Playlists as a grid of covers</b></summary>\r\n<div>\r\n<p></p>\r\n\r\n- Switch the view between List and Grid in the context menu.\r\n- The cover for the playlist will automatically be set based on the first song you add. To manually set a cover:\r\n  - Photos \u2192 Select an image \u2192 Set as \u2192 Playlist cover \r\n  - Open a playlist \u2192 Select a song with the cover you want \u2192 Set as playlist cover\r\n- To reset the cover art, select a playlist and choose \"Reset cover\".\r\n- The covers are kept on the SD card and survive a firmware update.\r\n\r\n<p><img src=\"https://github.com/Leska1337/better-Y/raw/v1.2.1/screenshots/1.2.0/playlists_grid.png\" alt=\"Playlists grid\"></p>\r\n\r\n</div>\r\n</details>\r\n\r\n<p>&#9679;&ensp;<b>The list of playlists in the context menu has been replaced with a single \"Add to playlist\" option</b> \u2014 clicking it opens the list of playlists</p>\r\n\r\n<p>&#9679;&ensp;<b>The better-Y menu is split into groups</b> \u2014 Tools, Now Playing, Menu, Metadata, System</p>\r\n\r\n<p>&#9679;&ensp;<b>Menu item highlight keeps its shape</b> \u2014 its corners are no longer stretched in wide lists</p>\r\n\r\n<p>&#9679;&ensp;<b>Smoother scrolling</b> \u2014 every list was rebuilt</p>\r\n\r\n<p>&#9679;&ensp;<b>The menu items are aligned with the menu header in the status bar</b></p>\r\n\r\n<p>&#9679;&ensp;<b>In short lists, the empty space between menu items and the edge of the screen is now filled with the theme's menu item background</b></p>\r\n\r\n<p>&#9679;&ensp;<b>With \"Selection follows playing song\" - Off, a list no longer opens on the playing song</b></p>\r\n\r\n<p>&#9679;&ensp;<b>The thumbnails in the Photos, Themes and Wallpaper gallery are no longer blurry and pixelated</b></p>\r\n\r\n<p>&#9679;&ensp;<b>Photos shows the loading window only when a folder takes long to open</b> \u2014 and the grid no longer redraws when the menu opens and closes</p>\r\n\r\n<p>&#9679;&ensp;<b>The context menu of an opened picture in Photos now has only Delete, Rename and Set as</b></p>\r\n\r\n<p>&#9679;&ensp;<b>The cursor stays in place after deleting a song</b></p>\r\n\r\n<p>&#9679;&ensp;<b>Bluetooth and E-books - Library visual fixes</b></p>\r\n\r\n<p>&#9679;&ensp;<b>The context menu automatically expands depending on the width of the menu items</b></p>\r\n\r\n<p>&#9679;&ensp;<b>More theme colors instead of hardcoded ones</b></p>\r\n\r\n### Now Playing\r\n\r\n<details>\r\n<summary>\u2699\ufe0f <b>Style setting</b> \u2014 \u0441hange the appearance of the player on a live preview instead of individual menu items; text boxes color added</summary>\r\n<div>\r\n<p></p>\r\n\r\n- Left and right buttons switch the category, the scroll wheel picks the value, exit to save.\r\n\r\n<p><img src=\"https://github.com/Leska1337/better-Y/raw/v1.2.1/screenshots/1.2.0/now_playing_style.png\" alt=\"Now Playing style live preview\"></p>\r\n\r\n</div>\r\n</details>\r\n\r\n<details>\r\n<summary>\u2699\ufe0f <b>Show Album Artists instead of Artists</b></summary>\r\n<div>\r\n<p></p>\r\n\r\n- With this setting set to On, the artist line shows the album artist instead of the song's own artists. This setting has the following options:\r\n  - \u2699\ufe0f **Replace \"Various Artists\" with an artist** \u2014 on a compilation, shows the song's first artist\r\n  - \u2699\ufe0f **Move featured artists to the title** \u2014 moves the artists hidden by \"Show Album Artists instead of Artists\" into the song title, after a \"feat.\"\r\n- It works as an alternative to \"Show only the first artist\": turning one on turns the other off.\r\n\r\n</div>\r\n</details>\r\n\r\n<details>\r\n<summary><b>Faster track switching and player launch</b></summary>\r\n<div>\r\n<p></p>\r\n\r\n- Switching tracks in Now Playing takes 48 ms instead of 174 ms, and a quick series of presses causes no lag.\r\n- Rare instances of audio stuttering at the start of songs have been fixed.\r\n- The player no longer uses memory for the image that was present but not visible in the stock firmware.\r\n\r\n</div>\r\n</details>\r\n\r\n<p>&#9679;&ensp;<b>The volume icons now change color depending on the Icon color setting</b></p>\r\n\r\n<p>&#9679;&ensp;<b>The album cover placeholder has been changed</b></p>\r\n\r\n<p>&#9679;&ensp;<b>No more lag right after starting an OGG, M4A or WMA songs</b></p>\r\n\r\n### Metadata\r\n\r\n<p>&#9679;&ensp;<b>Album Artists section in Music</b></p>\r\n\r\n<p>&#9679;&ensp;<b>Embedded lyrics support</b> \u2014 priority: <code>.lrc</code> > embedded lyrics</p>\r\n\r\n<p>&#9679;&ensp;<b>Custom metadata parser</b> \u2014 tags are read several times faster</b></p>\r\n\r\n<p>&#9679;&ensp;<b>Album tags are taken from each song on the album instead of just one</b></p>\r\n\r\n<p>&#9679;&ensp;<b>If an album contains tracks with different release dates, the album's release year is now displayed as a range of two dates, from the earliest to the latest</b></p>\r\n\r\n> [!TIP]\r\n> **If you're updating from version 1.0.0 or 1.1.0 and don't want to lose your user data** (settings, likes, playlists, bookmarks and reading progress), there are instructions in the Update section on how to update without losing your user data.\r\n> **After installation, caching the library is recommended** (Settings > better-Y > Tools > Cache library). If you've used better-Y before, clear the existing cache first (Settings > Clear cache).\r\n",
-      "downloads": 703,
+      "downloads": 712,
       "mirror_downloads": 106,
       "download_breakdown": {
         "tag": "v1.2.1",
@@ -33122,7 +32859,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom.zip",
             "url": "https://github.com/Leska1337/better-Y/releases/download/v1.2.1/rom.zip",
-            "downloads": 590,
+            "downloads": 599,
             "mirror_downloads": 8
           },
           {
@@ -33233,7 +32970,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom.zip",
           "browser_download_url": "https://github.com/Leska1337/better-Y/releases/download/v1.2.1/rom.zip",
           "size": 180919261,
-          "download_count": 582,
+          "download_count": 591,
           "content_type": "application/x-zip-compressed"
         },
         {
@@ -33561,7 +33298,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "",
       "icon_dark_url": "",
       "body": "# This is a bare android firmware for modifications to the Innioasis Y2 - it includes flash_tool.exe to install it from Windows systems\r\n# This is not suitable for everyday use - the original firmware is [available here](https://github.com/y1-community/y1-stock-rom/releases/tag/3.1.7)\r\nDisconnect your Y2 from USB, fully power it off using a paper clip or pin between the headphone jack and charging port\r\n\r\nRun flash_tool.exe\r\n\r\nSelect Format All + Download from the dropdown that reads \"Download\"\r\n\r\nClick Download (green arrow)\r\n\r\nConnect your Y2 and wait for install to finish.",
-      "downloads": 541,
+      "downloads": 544,
       "mirror_downloads": 56,
       "download_breakdown": {
         "tag": "y2-ata",
@@ -33570,7 +33307,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom_y2.zip",
             "url": "https://github.com/y1-community/y2-ata-rom/releases/download/y2-ata/rom_y2.zip",
-            "downloads": 497,
+            "downloads": 500,
             "mirror_downloads": 12
           }
         ],
@@ -33611,7 +33348,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom_y2.zip",
           "browser_download_url": "https://github.com/y1-community/y2-ata-rom/releases/download/y2-ata/rom_y2.zip",
           "size": 662798399,
-          "download_count": 485,
+          "download_count": 488,
           "content_type": "application/zip"
         }
       ]
@@ -33628,7 +33365,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "",
       "icon_dark_url": "",
       "body": "This is a release of Linux for the Innioasis Y1 intended for developers to create novel experiences on the Innioasis Y1 audio player.\r\n\r\nCredit to @palutenfan123 for building this.",
-      "downloads": 284,
+      "downloads": 288,
       "mirror_downloads": 73,
       "download_breakdown": {
         "tag": "0.0.1",
@@ -33637,7 +33374,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom.zip",
             "url": "https://github.com/y1-community/y1-linux-rom/releases/download/0.0.1/rom.zip",
-            "downloads": 222,
+            "downloads": 226,
             "mirror_downloads": 11
           }
         ],
@@ -33692,7 +33429,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom.zip",
           "browser_download_url": "https://github.com/y1-community/y1-linux-rom/releases/download/0.0.1/rom.zip",
           "size": 270175226,
-          "download_count": 211,
+          "download_count": 215,
           "content_type": "application/zip"
         }
       ]
@@ -33709,7 +33446,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://nugget-audio.github.io/y1/inupdater/icn.png",
       "icon_dark_url": "",
       "body": "_\ud83c\uddfa\ud83c\uddf8 EN_\r\n# [Welcome to Nugget/Rockbox (240p)!](https://nugget-audio.github.io/y1/) \r\nVer 2.2.2\r\n\r\n> \u26a0\ufe0f **Report issues at https://github.com/nugget-audio/nugget-y1/issues**\r\n\r\n**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.2.1...2.2.2\r\n\r\n1. Optimize UI lists \r\n\r\n## \u2b07\ufe0f Download software\r\n- [Rockbox](https://github.com/Nugget-Audio/rockbox/releases/tag/2.2)\r\n- [MyLunch](https://github.com/Nugget-Audio/mylunch/releases/tag/1.0)\r\n- [Pear](https://github.com/Nugget-Audio/pear/releases/tag/1.0)\r\n- MeUI: It is in this release.\r\n\r\n---\r\n\r\n_\ud83c\uddf0\ud83c\uddf7 KR_\r\n# [Nugget/Rockbox(240p)\uc5d0 \uc624\uc2e0 \uac83\uc744 \ud658\uc601\ud569\ub2c8\ub2e4!](https://nugget-audio.github.io/y1/)\r\nVer 2.2.2\r\n\r\n> \u26a0\ufe0f **\ubb38\uc81c \ubc0f \uc624\ub958 \uc2e0\uace0: https://github.com/nugget-audio/nugget-y1/issues**\r\n\r\n**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.2.1...2.2.2\r\n\r\n1. UI \ubaa9\ub85d \ucd5c\uc801\ud654\r\n\r\n## \u2b07\ufe0f \uc18c\ud504\ud2b8\uc6e8\uc5b4 \ub2e4\uc6b4\ub85c\ub4dc\r\n- [Rockbox](https://github.com/Nugget-Audio/rockbox/releases/tag/2.2)\r\n- [MyLunch](https://github.com/Nugget-Audio/mylunch/releases/tag/1.0)\r\n- [Pear](https://github.com/Nugget-Audio/pear/releases/tag/1.0)\r\n- MeUI: \ud574\ub2f9 \ub9b4\ub9ac\uc2a4\uc5d0 \ud3ec\ud568\ub418\uc5b4 \uc788\uc2b5\ub2c8\ub2e4.",
-      "downloads": 2415,
+      "downloads": 2470,
       "mirror_downloads": 25,
       "download_breakdown": {
         "tag": "2.2.2",
@@ -33718,7 +33455,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "allsdcard.zip",
             "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/allsdcard.zip",
-            "downloads": 84,
+            "downloads": 86,
             "mirror_downloads": 3
           },
           {
@@ -33730,19 +33467,19 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "meui_pkg.zip",
             "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/meui_pkg.zip",
-            "downloads": 59,
+            "downloads": 60,
             "mirror_downloads": 1
           },
           {
             "name": "nugget_system.zip",
             "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/nugget_system.zip",
-            "downloads": 86,
+            "downloads": 87,
             "mirror_downloads": 3
           },
           {
             "name": "rom.zip",
             "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/rom.zip",
-            "downloads": 2159,
+            "downloads": 2210,
             "mirror_downloads": 1
           }
         ],
@@ -33797,7 +33534,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "allsdcard.zip",
           "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/allsdcard.zip",
           "size": 231175732,
-          "download_count": 81,
+          "download_count": 83,
           "content_type": "application/x-zip-compressed"
         },
         {
@@ -33829,7 +33566,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "meui_pkg.zip",
           "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/meui_pkg.zip",
           "size": 27451025,
-          "download_count": 58,
+          "download_count": 59,
           "content_type": "application/x-zip-compressed"
         },
         {
@@ -33837,7 +33574,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "nugget_system.zip",
           "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/nugget_system.zip",
           "size": 198369439,
-          "download_count": 83,
+          "download_count": 84,
           "content_type": "application/x-zip-compressed"
         },
         {
@@ -33845,7 +33582,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom.zip",
           "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.2/rom.zip",
           "size": 6172639,
-          "download_count": 2158,
+          "download_count": 2209,
           "content_type": "application/x-zip-compressed"
         }
       ]
@@ -33860,7 +33597,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://nugget-audio.github.io/y1/inupdater/icn.png",
       "icon_dark_url": "",
       "body": "_\ud83c\uddfa\ud83c\uddf8 EN_\r\n# [Welcome to Nugget/Rockbox (240p)!](https://nugget-audio.github.io/y1/) \r\nVer 2.2.1\r\n\r\n> \u26a0\ufe0f **Report issues at https://github.com/nugget-audio/nugget-y1/issues**\r\n\r\n**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.2...2.2.1\r\n\r\n1. Fix OOM issue when extracting setup zips\r\n\r\n## \u2b07\ufe0f Download software\r\n- [Rockbox](https://github.com/Nugget-Audio/rockbox/releases/tag/2.2)\r\n- [MyLunch](https://github.com/Nugget-Audio/mylunch/releases/tag/1.0)\r\n- [Pear](https://github.com/Nugget-Audio/pear/releases/tag/1.0)\r\n- MeUI: It is in this release.\r\n\r\n---\r\n\r\n_\ud83c\uddf0\ud83c\uddf7 KR_\r\n# [Nugget/Rockbox(240p)\uc5d0 \uc624\uc2e0 \uac83\uc744 \ud658\uc601\ud569\ub2c8\ub2e4!](https://nugget-audio.github.io/y1/)\r\nVer 2.2.1\r\n\r\n> \u26a0\ufe0f **\ubb38\uc81c \ubc0f \uc624\ub958 \uc2e0\uace0: https://github.com/nugget-audio/nugget-y1/issues**\r\n\r\n**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.2...2.2.1\r\n\r\n1. \uc124\uce58 ZIP \ud30c\uc77c \uc555\ucd95 \ud574\uc81c \uc2dc \ubc1c\uc0dd\ud558\ub294 \uba54\ubaa8\ub9ac \ubd80\uc871 \ubb38\uc81c \uc218\uc815.\r\n\r\n## \u2b07\ufe0f \uc18c\ud504\ud2b8\uc6e8\uc5b4 \ub2e4\uc6b4\ub85c\ub4dc\r\n- [Rockbox](https://github.com/Nugget-Audio/rockbox/releases/tag/2.2)\r\n- [MyLunch](https://github.com/Nugget-Audio/mylunch/releases/tag/1.0)\r\n- [Pear](https://github.com/Nugget-Audio/pear/releases/tag/1.0)\r\n- MeUI: \ud574\ub2f9 \ub9b4\ub9ac\uc2a4\uc5d0 \ud3ec\ud568\ub418\uc5b4 \uc788\uc2b5\ub2c8\ub2e4.",
-      "downloads": 125,
+      "downloads": 127,
       "mirror_downloads": 12,
       "download_breakdown": {
         "tag": "2.2.1",
@@ -33893,7 +33630,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom.zip",
             "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.1/rom.zip",
-            "downloads": 89,
+            "downloads": 91,
             "mirror_downloads": 1
           }
         ],
@@ -33996,7 +33733,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom.zip",
           "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2.1/rom.zip",
           "size": 6173107,
-          "download_count": 88,
+          "download_count": 90,
           "content_type": "application/x-zip-compressed"
         }
       ]
@@ -34011,8 +33748,8 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://nugget-audio.github.io/y1/inupdater/icn.png",
       "icon_dark_url": "",
       "body": "_\ud83c\uddfa\ud83c\uddf8 EN_\r\n# [Welcome to Nugget/Rockbox (240p)!](https://nugget-audio.github.io/y1/) \r\nVer 2.2\r\n\r\n> \u26a0\ufe0f **Report issues at https://github.com/nugget-audio/nugget-y1/issues**\r\n\r\n**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.1.9.1...2.2\r\n\r\n1. Add the new products. MyLunch, Pear.\r\n2. Separation of the software. Each software now has the own repo.\r\n\r\n## \u2b07\ufe0f Download software\r\n- [Rockbox](https://github.com/Nugget-Audio/rockbox/releases/tag/2.2)\r\n- [MyLunch](https://github.com/Nugget-Audio/mylunch/releases/tag/1.0)\r\n- [Pear](https://github.com/Nugget-Audio/pear/releases/tag/1.0)\r\n- MeUI: It is in this release.\r\n\r\n---\r\n\r\n_\ud83c\uddf0\ud83c\uddf7 KR_\r\n# [Nugget/Rockbox(240p)\uc5d0 \uc624\uc2e0 \uac83\uc744 \ud658\uc601\ud569\ub2c8\ub2e4!](https://nugget-audio.github.io/y1/)\r\nVer 2.2\r\n\r\n> \u26a0\ufe0f **\ubb38\uc81c \ubc0f \uc624\ub958 \uc2e0\uace0: https://github.com/nugget-audio/nugget-y1/issues**\r\n\r\n**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.1.9.1...2.2\r\n\r\n1. \uc0c8\ub85c\uc6b4 \uc81c\ud488 \ucd94\uac00: MyLunch, Pear.\r\n2. \uc18c\ud504\ud2b8\uc6e8\uc5b4 \ubd84\ub9ac: \uc774\uc81c \uac01 \uc18c\ud504\ud2b8\uc6e8\uc5b4\uac00 \uac1c\ubcc4 \uc800\uc7a5\uc18c\ub97c \uc0ac\uc6a9\ud569\ub2c8\ub2e4.\r\n\r\n## \u2b07\ufe0f \uc18c\ud504\ud2b8\uc6e8\uc5b4 \ub2e4\uc6b4\ub85c\ub4dc\r\n- [Rockbox](https://github.com/Nugget-Audio/rockbox/releases/tag/2.2)\r\n- [MyLunch](https://github.com/Nugget-Audio/mylunch/releases/tag/1.0)\r\n- [Pear](https://github.com/Nugget-Audio/pear/releases/tag/1.0)\r\n- MeUI: \ud574\ub2f9 \ub9b4\ub9ac\uc2a4\uc5d0 \ud3ec\ud568\ub418\uc5b4 \uc788\uc2b5\ub2c8\ub2e4.",
-      "downloads": 67,
-      "mirror_downloads": 11,
+      "downloads": 71,
+      "mirror_downloads": 12,
       "download_breakdown": {
         "tag": "2.2",
         "mirrors": "y1-community/nugget-y1-mirror",
@@ -34020,7 +33757,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "allsdcard.zip",
             "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2/allsdcard.zip",
-            "downloads": 6,
+            "downloads": 7,
             "mirror_downloads": 1
           },
           {
@@ -34038,13 +33775,13 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "nugget_system.zip",
             "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2/nugget_system.zip",
-            "downloads": 8,
+            "downloads": 9,
             "mirror_downloads": 1
           },
           {
             "name": "rom.zip",
             "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2/rom.zip",
-            "downloads": 35,
+            "downloads": 36,
             "mirror_downloads": 1
           }
         ],
@@ -34054,7 +33791,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
             "name": "rom-windows.zip",
             "url": "https://github.com/y1-community/nugget-y1-mirror/releases/download/2.2/rom-windows.zip",
             "size": 195923329,
-            "downloads": 1
+            "downloads": 2
           },
           {
             "platform": "windows-legacy",
@@ -34099,7 +33836,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "allsdcard.zip",
           "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2/allsdcard.zip",
           "size": 231177270,
-          "download_count": 5,
+          "download_count": 6,
           "content_type": "application/x-zip-compressed"
         },
         {
@@ -34139,7 +33876,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "nugget_system.zip",
           "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2/nugget_system.zip",
           "size": 198369437,
-          "download_count": 7,
+          "download_count": 8,
           "content_type": "application/x-zip-compressed"
         },
         {
@@ -34147,7 +33884,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom.zip",
           "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.2/rom.zip",
           "size": 6171784,
-          "download_count": 34,
+          "download_count": 35,
           "content_type": "application/x-zip-compressed"
         },
         {
@@ -34170,7 +33907,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://nugget-audio.github.io/y1/inupdater/icn.png",
       "icon_dark_url": "",
       "body": "_\ud83c\uddfa\ud83c\uddf8 EN_\r\n### [Welcome to Nugget/Rockbox (240p)!](https://nugget-audio.github.io/y1/) \r\nVer 2.1.9.1\r\n\r\n> **Report issues at https://github.com/nugget-audio/nugget-y1/issues**\r\n\r\n**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.1.9...2.1.9.1\r\n\r\n1. Updated Git remotes and web installer URLs from norocoral to Nugget-Audio.\r\n2. Fixed Context Menu \u2192 Cover Flow not launching in Rockbox.\r\n3. Optimized Rockbox Cover Flow to run smoothly at 299 MHz.\r\n4. Fixed 1-second screen-off audio dropouts in Rockbox by restoring the playback tick interval from 5000 ms to 500 ms.\r\n5. Fixed permanent Rockbox freezes when switching tracks by moving module command/toast handling out of IRQ context into its own thread.\r\n6. Hardened Rockbox PCM DMA callback locking and matched MeUI's 4096-frame audio write chunk size.\r\n---\r\n\r\n_\ud83c\uddf0\ud83c\uddf7 KR_\r\n### [Nugget/Rockbox(240p)\uc5d0 \uc624\uc2e0 \uac83\uc744 \ud658\uc601\ud569\ub2c8\ub2e4!](https://nugget-audio.github.io/y1/)\r\nVer 2.1.9.1\r\n\r\n> **\ubb38\uc81c \ubc0f \uc624\ub958 \uc2e0\uace0: https://github.com/nugget-audio/nugget-y1/issues**\r\n\r\n**Full Changelog**: https://github.com/nugget-audio/nugget-y1/compare/2.1.9...2.1.9.1\r\n\r\n1. Git \uc6d0\uaca9 \uc800\uc7a5\uc18c \ubc0f \uc6f9 \uc124\uce58 \ud504\ub85c\uadf8\ub7a8 URL\uc758 norocoral\uc744 Nugget-Audio\ub85c \ubcc0\uacbd\ud588\uc2b5\ub2c8\ub2e4.\r\n2. Rockbox\uc5d0\uc11c \ucee8\ud14d\uc2a4\ud2b8 \uba54\ub274 \u2192 Cover Flow\uac00 \uc2e4\ud589\ub418\uc9c0 \uc54a\ub358 \ubb38\uc81c\ub97c \uc218\uc815\ud588\uc2b5\ub2c8\ub2e4.\r\n3. Rockbox Cover Flow\uac00 299MHz\uc5d0\uc11c \uc6d0\ud65c\ud558\uac8c \uc2e4\ud589\ub418\ub3c4\ub85d \ucd5c\uc801\ud654\ud588\uc2b5\ub2c8\ub2e4.\r\n4. Rockbox\uc5d0\uc11c \ud654\uba74\uc774 \uaebc\uc9c4 \ud6c4 1\ucd08\ub9c8\ub2e4 \ubc1c\uc0dd\ud558\ub358 \uc624\ub514\uc624 \ub04a\uae40 \ud604\uc0c1\uc744 \uc218\uc815\ud588\uc2b5\ub2c8\ub2e4. \uc7ac\uc0dd \ud2f1 \uac04\uaca9\uc744 5000ms\uc5d0\uc11c 500ms\ub85c \ubcf5\uc6d0\ud588\uc2b5\ub2c8\ub2e4.\r\n5. \ud2b8\ub799 \uc804\ud658 \uc2dc Rockbox\uac00 \uc601\uad6c\uc801\uc73c\ub85c \uba48\ucd94\ub358 \ubb38\uc81c\ub97c \uc218\uc815\ud588\uc2b5\ub2c8\ub2e4. \ubaa8\ub4c8 \uba85\ub839 \ubc0f \ud1a0\uc2a4\ud2b8 \uba54\uc2dc\uc9c0 \ucc98\ub9ac\ub97c IRQ \ucee8\ud14d\uc2a4\ud2b8 \uc678\ubd80\ub85c \uc774\ub3d9\ud558\uace0 \ubcc4\ub3c4\uc758 \uc2a4\ub808\ub4dc\uc5d0\uc11c \ucc98\ub9ac\ud558\ub3c4\ub85d \ubcc0\uacbd\ud588\uc2b5\ub2c8\ub2e4.\r\n6. Rockbox PCM DMA \ucf5c\ubc31\uc758 \uc7a0\uae08 \ucc98\ub9ac\ub97c \uac15\ud654\ud558\uace0, MeUI\uc640 \ub3d9\uc77c\ud558\uac8c \uc624\ub514\uc624 \uc4f0\uae30 \uccad\ud06c \ud06c\uae30\ub97c 4096\ud504\ub808\uc784\uc73c\ub85c \ub9de\ucdc4\uc2b5\ub2c8\ub2e4.",
-      "downloads": 338,
+      "downloads": 339,
       "mirror_downloads": 15,
       "download_breakdown": {
         "tag": "2.1.9.1",
@@ -34209,7 +33946,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom.zip",
             "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9.1/rom.zip",
-            "downloads": 174,
+            "downloads": 175,
             "mirror_downloads": 1
           }
         ],
@@ -34320,7 +34057,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom.zip",
           "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.9.1/rom.zip",
           "size": 6172124,
-          "download_count": 173,
+          "download_count": 174,
           "content_type": "application/x-zip-compressed"
         },
         {
@@ -34647,7 +34384,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://nugget-audio.github.io/y1/inupdater/icn.png",
       "icon_dark_url": "",
       "body": "**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1.8.5.1...2.1.8.5.2\r\n\r\n- Fixed https://github.com/norocoral/nugget-y1/issues/8 Updated support for Bluetooth Absolute Volume, should work properly now.",
-      "downloads": 262,
+      "downloads": 263,
       "mirror_downloads": 20,
       "download_breakdown": {
         "tag": "2.1.8.5.2",
@@ -34663,7 +34400,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "rom.zip",
             "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.5.2/rom.zip",
-            "downloads": 237,
+            "downloads": 238,
             "mirror_downloads": 2
           }
         ],
@@ -34742,7 +34479,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "rom.zip",
           "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.8.5.2/rom.zip",
           "size": 6170527,
-          "download_count": 235,
+          "download_count": 236,
           "content_type": "application/x-zip-compressed"
         }
       ]
@@ -36751,7 +36488,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://nugget-audio.github.io/y1/inupdater/icn.png",
       "icon_dark_url": "",
       "body": "**Full Changelog**: https://github.com/norocoral/nugget-y1/compare/2.1...2.1.1\r\n\r\nAdd debugging mode.\r\nAccess in Bootpicker menu -> Debug Info.\r\nYou may use it for attaching when creating issues.",
-      "downloads": 151,
+      "downloads": 152,
       "mirror_downloads": 0,
       "download_breakdown": {
         "tag": "2.1.1",
@@ -36760,7 +36497,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "liby1-sdk.zip",
             "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.1/liby1-sdk.zip",
-            "downloads": 151
+            "downloads": 152
           }
         ],
         "portable": []
@@ -36779,7 +36516,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "liby1-sdk.zip",
           "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1.1/liby1-sdk.zip",
           "size": 99696,
-          "download_count": 151,
+          "download_count": 152,
           "content_type": "application/x-zip-compressed"
         },
         {
@@ -36802,7 +36539,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://nugget-audio.github.io/y1/inupdater/icn.png",
       "icon_dark_url": "",
       "body": "- iPod sync support\r\n- Battery improvement \r\n- Bluetooth improvement\r\n- USB 2.0 high speed fixes\r\n\r\n**Full Changelog**: https://github.com/norocoral/nugget-y1/commits/2.1",
-      "downloads": 149,
+      "downloads": 150,
       "mirror_downloads": 0,
       "download_breakdown": {
         "tag": "2.1",
@@ -36811,7 +36548,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "liby1-sdk.zip",
             "url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1/liby1-sdk.zip",
-            "downloads": 149
+            "downloads": 150
           }
         ],
         "portable": []
@@ -36830,7 +36567,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "liby1-sdk.zip",
           "browser_download_url": "https://github.com/Nugget-Audio/nugget-y1/releases/download/2.1/liby1-sdk.zip",
           "size": 99696,
-          "download_count": 149,
+          "download_count": 150,
           "content_type": "application/x-zip-compressed"
         },
         {
@@ -37040,7 +36777,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://innioasis.app/assets/lithium_icon.jpg",
       "icon_dark_url": "",
       "body": "## Lithium 7 Beta (pre-release) v7.1.06.13.25\r\n\r\n[<img src=\"https://github.com/user-attachments/assets/9167a80e-4368-42c6-885d-6e374467f574\">](https://discord.gg/3zbfaTNN7V)\r\n\r\nThis is a very early beta release of Lithium 7, complete with kernel & ramdisk, with built-in Xposed support. It has achieved a record-setting boot time of just _40 seconds_, as opposed to the 1:04 boot time of Lithium 5.\r\n\r\nIf you have any issues, feel free to join the **[discussion](https://github.com/NoahDomingues/Lithium/discussions)**, or join the **[Discord server](https://discord.gg/3zbfaTNN7V)**. We recommend joining for updates, and even to just to hang out with the community - we even have our own Minecraft server!\r\n\r\n[<img src=\"https://github.com/user-attachments/assets/f61046f5-1dc5-4b0c-87f8-4a94d6cbac96\">](https://discord.gg/3zbfaTNN7V)\r\n\r\n**Full Changelog**: https://github.com/NoahDomingues/Lithium/commits/Lithium-7\r\n\r\n## What's Changed\r\n* Updated initial boot logo\r\n* Added scatter file within flashing package\r\n* Attempted speaker audio fix, but speaker still does not work\r\n\r\n#### A massive thank you to **Meowing Kibble** for the new initial boot logo, and for other contributions (and for working on the speaker issue)!",
-      "downloads": 1489,
+      "downloads": 1493,
       "mirror_downloads": 0,
       "download_breakdown": {
         "tag": "v7.1.06.13.25",
@@ -37049,7 +36786,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "Lithium.Beta.v7.1.06.13.25.zip",
             "url": "https://github.com/NoahDomingues/Lithium/releases/download/v7.1.06.13.25/Lithium.Beta.v7.1.06.13.25.zip",
-            "downloads": 1489
+            "downloads": 1493
           }
         ],
         "portable": []
@@ -37060,7 +36797,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "Lithium.Beta.v7.1.06.13.25.zip",
           "browser_download_url": "https://github.com/NoahDomingues/Lithium/releases/download/v7.1.06.13.25/Lithium.Beta.v7.1.06.13.25.zip",
           "size": 307094451,
-          "download_count": 1489,
+          "download_count": 1493,
           "content_type": "application/x-zip-compressed"
         }
       ]
@@ -37075,7 +36812,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://innioasis.app/assets/lithium_icon.jpg",
       "icon_dark_url": "",
       "body": "## Lithium 7 Beta (pre-release) v7.1.06.09.25\r\n\r\n[<img src=\"https://github.com/user-attachments/assets/9167a80e-4368-42c6-885d-6e374467f574\">](https://discord.gg/3zbfaTNN7V)\r\n\r\nThis is a very early beta release of Lithium 7, complete with kernel & ramdisk, with built-in Xposed support. It has achieved a record-setting boot time of just _40 seconds_, as opposed to the 1:04 boot time of Lithium 5.\r\n\r\nIf you have any issues, feel free to join the **[discussion](https://github.com/NoahDomingues/Lithium/discussions)**, or join the **[Discord server](https://discord.gg/3zbfaTNN7V)**.\r\n\r\n[<img src=\"https://github.com/user-attachments/assets/f61046f5-1dc5-4b0c-87f8-4a94d6cbac96\">](https://discord.gg/3zbfaTNN7V)\r\n\r\n**Full Changelog**: https://github.com/NoahDomingues/Lithium/commits/Lithium-7\r\n\r\n## What's Changed\r\n* Upgraded to Lithium 7 from Lithium 5 by @NoahDomingues in https://github.com/NoahDomingues/Lithium/pull/4\r\n* Update SECURITY.MD and other policies by @ItsNoahDomingues in https://github.com/NoahDomingues/Lithium/pull/5\r\n\r\n## New Contributors\r\n* @NoahDomingues made their first contribution in https://github.com/NoahDomingues/Lithium/pull/4\r\n* @ItsNoahDomingues made their first contribution in https://github.com/NoahDomingues/Lithium/pull/5\r\n\r\n**Full Changelog (since last release)**: https://github.com/NoahDomingues/Lithium/compare/Kernel...v0.1.06.09.25",
-      "downloads": 275,
+      "downloads": 276,
       "mirror_downloads": 0,
       "download_breakdown": {
         "tag": "v7.1.06.09.25",
@@ -37084,7 +36821,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "Lithium.7.v7.1.06.09.25.zip",
             "url": "https://github.com/NoahDomingues/Lithium/releases/download/v7.1.06.09.25/Lithium.7.v7.1.06.09.25.zip",
-            "downloads": 275
+            "downloads": 276
           }
         ],
         "portable": []
@@ -37095,7 +36832,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "Lithium.7.v7.1.06.09.25.zip",
           "browser_download_url": "https://github.com/NoahDomingues/Lithium/releases/download/v7.1.06.09.25/Lithium.7.v7.1.06.09.25.zip",
           "size": 328910851,
-          "download_count": 275,
+          "download_count": 276,
           "content_type": "application/x-zip-compressed"
         }
       ]
@@ -37199,7 +36936,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
       "icon_url": "https://sonoracontroller.com/pocket/img/pocket-icon.png",
       "icon_dark_url": "",
       "body": "Sonora Pocket 0.1.1 fixes problems with waking up, slow speakers, long playlists, and missing pictures.\n\n## What's new\n\n* When the player enters sleep (timing is based on your settings), it turns off the wifi radio.  When it wakes up, it now shows \"Reconnecting to Wi-Fi...\" until it can reach your speakers, usually for a few seconds. We do this because a command sent to speakers before wifi was ready wouldn't work and would just error out anyway. You'll see the same message if Wi-Fi drops while you're using the player.\n* Press Back to put that message away and go on without Wi-Fi. Settings, FM Radio, and Doom don't need it.\n* The page of a music service that has closed down now offers to remove it from Sonos. It used to send you to the Sonos app. Services like that are no longer listed when you add one, either.  Thanks CBC for getting out of the biz so I had a service to test this with.  And thanks to the Sonos team for putting dead services on the \"reaper\" subdomain so Sonora had something obvious to look for!\n* Spinning the wheel fast to jump by letter now works in long lists of Sonos Favorites, Sonos Playlists, My Radio Stations, and My Radio Shows, too.\n* Change Location is now the first row of Local Radio. It used to be the last.\n\n## Fixes\n\n* After a sleep, the player could go on showing what was playing before it, for up to half an hour. It now checks every speaker as soon as Wi-Fi is back.\n* Play, Pause, and Stop show on the screen as soon as you press them. With a speaker on weak Wi-Fi, that could take several seconds.\n* One slow speaker no longer holds up the others.\n* If a speaker doesn't answer, the player names the room and asks you to try again. It used to show a raw network error, sometimes even when the press had worked.\n* If a speaker doesn't take a volume change or a mute, the screen goes back to what the speaker is really set to.\n* A playlist of more than 100 songs was missing a song at every hundred, with a second All Songs row in its place. Past the first hundred, Play from Here started at the wrong song, and Edit removed or moved the wrong one.\n* A long list stays where you left it when the player sleeps. It used to jump back to its first hundred rows.\n* A long message stays inside its row.\n* Some radio stations showed part of their web address as the title. They now keep their name.\n* The player no longer looks up every speaker again each time a room starts or stops playing, which is less work for it and for your Wi-Fi.\n* The message that music was added to the queue now appears once it is there. It used to appear as soon as you pressed, even if the speaker then turned the music down.\n* When This device can't play something, the message no longer says \"This browser.\" If a service needs a sign-in here as well as on your speakers, the message now says so and takes you to it.\n* If your system has two accounts for one music service, This device could ask you to link the service again, and some songs could be missing their cover or format badge. Both are fixed.\n* The cover of what This device played last is there again after you turn the player on. It used to stay blank.\n* Some rows had a blank square instead of a picture, like Likes and Playlists on SoundCloud. Those have SoundCloud's own icons now, and a row without a picture shows a drawing of what it is. If a picture can't be loaded, the player tries again by itself.\n* The songs of an album are numbered.\n* A song's cover stays on the screen until the next one has loaded, and then fades into it. It used to go blank in between.\n* This device names the music service for every song of a list. It used to say \"Queue\" from the second song on.\n* Info & Options shows the music service under its title, and the pages that pick a playlist show the song you're adding.\n\n## Files\n\n### Innioasis Y2\n\n- `sonora-pocket-y2-0.1.1.zip` is for installing from a computer. It puts Sonora Pocket and Y2Linux 1.0 Beta 9.3.73 on the player. Updater CE downloads it for you: follow [devices/y2/INSTALL.md](https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md).\n- `sonora-pocket-y2-update-0.1.1.zip` is the update players install by themselves. You don't need to download it.\n\nSonora Pocket is free software under AGPL-3.0-only. It is not affiliated with Sonos, Inc. or Innioasis.\n",
-      "downloads": 22,
+      "downloads": 23,
       "mirror_downloads": 8,
       "download_breakdown": {
         "tag": "v0.1.1",
@@ -37208,7 +36945,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           {
             "name": "sonora-pocket-y2-0.1.1.zip",
             "url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.1.1/sonora-pocket-y2-0.1.1.zip",
-            "downloads": 8,
+            "downloads": 9,
             "mirror_downloads": 1
           },
           {
@@ -37269,7 +37006,7 @@ window.INNIOASIS_HARDCODED_RELEASES = {
           "name": "sonora-pocket-y2-0.1.1.zip",
           "browser_download_url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.1.1/sonora-pocket-y2-0.1.1.zip",
           "size": 221599013,
-          "download_count": 7,
+          "download_count": 8,
           "content_type": "application/zip"
         },
         {
@@ -37760,98 +37497,98 @@ window.INNIOASIS_RELEASE_ICONS = {
 
 window.INNIOASIS_REPO_STATS = {
   "bretteroo/sonorapocket": {
-    "downloads": 119,
+    "downloads": 120,
     "forks": 0,
     "release_count": 6,
     "stars": 6,
     "updated_at": "2026-12-30T06:40:03Z"
   },
   "classyplayer/classy": {
-    "downloads": 5839,
+    "downloads": 5870,
     "forks": 10,
     "release_count": 43,
     "stars": 33,
     "updated_at": "2026-12-27T00:08:36Z"
   },
   "fabianzettl/inniclassic": {
-    "downloads": 3357,
+    "downloads": 3364,
     "forks": 6,
     "release_count": 15,
     "stars": 18,
     "updated_at": "2026-11-01T09:49:06Z"
   },
   "ismileblue/y1_launcher": {
-    "downloads": 26056,
+    "downloads": 26062,
     "forks": 6,
     "release_count": 30,
     "stars": 27,
     "updated_at": "2026-12-09T22:12:38Z"
   },
   "jarvissax/rondo": {
-    "downloads": 11441,
+    "downloads": 11571,
     "forks": 4,
     "release_count": 40,
     "stars": 9,
     "updated_at": "2026-12-26T22:41:34Z"
   },
   "leska1337/better-y": {
-    "downloads": 1589,
+    "downloads": 1598,
     "forks": 2,
     "release_count": 3,
     "stars": 14,
     "updated_at": "2026-12-25T05:10:42Z"
   },
   "noahdomingues/lithium": {
-    "downloads": 2006,
+    "downloads": 2011,
     "forks": 6,
     "release_count": 5,
     "stars": 11,
     "updated_at": "2026-11-15T07:13:47Z"
   },
   "nugget-audio/nugget-y1": {
-    "downloads": 5910,
+    "downloads": 5974,
     "forks": 1,
     "release_count": 32,
     "stars": 13,
-    "updated_at": "2026-12-23T19:00:55Z"
+    "updated_at": "2026-12-30T10:04:49Z"
   },
   "rockbox-y1/rockbox": {
-    "downloads": 2067,
+    "downloads": 2074,
     "forks": 25,
     "release_count": 27,
     "stars": 89,
     "updated_at": "2026-12-29T03:37:02Z"
   },
   "ryan-specter/koensayr-auto": {
-    "downloads": 1421,
+    "downloads": 1424,
     "forks": 0,
     "release_count": 2,
     "stars": 1,
     "updated_at": "2026-10-15T03:03:06Z"
   },
   "schulzcode/y2linux": {
-    "downloads": 11989,
+    "downloads": 8386,
     "forks": 22,
-    "release_count": 11,
-    "stars": 96,
-    "updated_at": "2026-12-29T22:46:13Z"
+    "release_count": 10,
+    "stars": 98,
+    "updated_at": "2026-12-30T16:17:34Z"
   },
   "schulzcode/y2player": {
-    "downloads": 3724,
+    "downloads": 3732,
     "forks": 4,
     "release_count": 10,
     "stars": 33,
     "updated_at": "2026-12-29T18:44:57Z"
   },
   "spycemagic/y2-rockbox": {
-    "downloads": 9119,
+    "downloads": 9167,
     "forks": 2,
     "release_count": 3,
     "stars": 16,
     "updated_at": "2026-12-28T08:37:50Z"
   },
   "thesolarproject/solar": {
-    "downloads": 6425,
+    "downloads": 6433,
     "forks": 8,
     "release_count": 73,
     "stars": 30,
@@ -37872,7 +37609,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-12T14:38:28Z"
   },
   "y1-community/g1-stock-rom": {
-    "downloads": 1259,
+    "downloads": 1273,
     "forks": 0,
     "release_count": 6,
     "stars": 0,
@@ -37886,7 +37623,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-12T16:18:09Z"
   },
   "y1-community/g3-stock-rom": {
-    "downloads": 727,
+    "downloads": 735,
     "forks": 0,
     "release_count": 6,
     "stars": 0,
@@ -37900,7 +37637,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-12T16:20:12Z"
   },
   "y1-community/g5-stock-rom": {
-    "downloads": 427,
+    "downloads": 429,
     "forks": 0,
     "release_count": 1,
     "stars": 0,
@@ -37921,7 +37658,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-12T15:54:16Z"
   },
   "y1-community/innioasis-updater": {
-    "downloads": 83298,
+    "downloads": 83441,
     "forks": 18,
     "release_count": 75,
     "stars": 56,
@@ -37942,14 +37679,14 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-14T04:57:21Z"
   },
   "y1-community/nugget-y1-mirror": {
-    "downloads": 376,
+    "downloads": 377,
     "forks": 0,
     "release_count": 29,
     "stars": 0,
     "updated_at": "2026-11-21T11:54:55Z"
   },
   "y1-community/pr1-stock-rom": {
-    "downloads": 164,
+    "downloads": 165,
     "forks": 0,
     "release_count": 1,
     "stars": 0,
@@ -37963,14 +37700,14 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-05T06:43:53Z"
   },
   "y1-community/q3-stock-rom-mirror": {
-    "downloads": 40,
+    "downloads": 41,
     "forks": 0,
     "release_count": 3,
     "stars": 0,
     "updated_at": "2026-11-12T13:52:45Z"
   },
   "y1-community/q5-stock-rom": {
-    "downloads": 430,
+    "downloads": 437,
     "forks": 0,
     "release_count": 3,
     "stars": 0,
@@ -37984,14 +37721,14 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-12T13:53:37Z"
   },
   "y1-community/r1-stock-rom": {
-    "downloads": 59,
+    "downloads": 60,
     "forks": 0,
     "release_count": 1,
     "stars": 0,
     "updated_at": "2026-11-05T04:10:35Z"
   },
   "y1-community/rockbox-mirror": {
-    "downloads": 984,
+    "downloads": 1002,
     "forks": 0,
     "release_count": 26,
     "stars": 0,
@@ -38005,7 +37742,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-12T14:35:30Z"
   },
   "y1-community/solar-mirror": {
-    "downloads": 2072,
+    "downloads": 2073,
     "forks": 0,
     "release_count": 74,
     "stars": 0,
@@ -38026,7 +37763,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-05T04:11:50Z"
   },
   "y1-community/updater-ce-neo": {
-    "downloads": 4393,
+    "downloads": 4431,
     "forks": 1,
     "release_count": 6,
     "stars": 2,
@@ -38047,7 +37784,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-12T13:50:47Z"
   },
   "y1-community/y1-linux-rom": {
-    "downloads": 211,
+    "downloads": 215,
     "forks": 0,
     "release_count": 1,
     "stars": 0,
@@ -38061,14 +37798,14 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-12T13:41:34Z"
   },
   "y1-community/y1-stock-rom": {
-    "downloads": 150998,
+    "downloads": 151799,
     "forks": 0,
     "release_count": 11,
     "stars": 9,
     "updated_at": "2026-12-13T22:35:12Z"
   },
   "y1-community/y1-stock-rom-mirror": {
-    "downloads": 1389,
+    "downloads": 1397,
     "forks": 0,
     "release_count": 11,
     "stars": 0,
@@ -38082,7 +37819,7 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-12T17:29:41Z"
   },
   "y1-community/y2-ata-rom": {
-    "downloads": 485,
+    "downloads": 488,
     "forks": 0,
     "release_count": 1,
     "stars": 0,
@@ -38103,9 +37840,9 @@ window.INNIOASIS_REPO_STATS = {
     "updated_at": "2026-11-12T15:05:05Z"
   },
   "y1-community/y2linux-mirror": {
-    "downloads": 3682,
+    "downloads": 3750,
     "forks": 0,
-    "release_count": 147,
+    "release_count": 150,
     "stars": 0,
     "updated_at": "2026-12-17T07:07:30Z"
   },
