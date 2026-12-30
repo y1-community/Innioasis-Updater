@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>For You: recommendations from what you listen to - Innioasis Updater</title>
+  <meta name="description" content="For You: recommendations from what you listen to Approved by the owner on 2026-12-30 and built the same day request: 229 (https://github.com/SchulzCode/Y2Reborn/issues/22">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2reborn-docs-ui-reborn-for-you-plan.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="For You: recommendations from what you listen to - Innioasis Updater">
+  <meta property="og:description" content="For You: recommendations from what you listen to Approved by the owner on 2026-12-30 and built the same day request: 229 (https://github.com/SchulzCode/Y2Reborn/issues/22">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2reborn-docs-ui-reborn-for-you-plan.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="For You: recommendations from what you listen to - Innioasis Updater">
+  <meta name="twitter:description" content="For You: recommendations from what you listen to Approved by the owner on 2026-12-30 and built the same day request: 229 (https://github.com/SchulzCode/Y2Reborn/issues/22">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2reborn-docs-ui-reborn-for-you-plan.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2reborn-docs-ui-reborn-for-you-plan.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../post-install/index.html">← All documentation</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Y2Reborn</p><h1>For You: recommendations from what you listen to</h1><p class="lumen-lead">Documentation published by SchulzCode/Y2Reborn.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../post-install/index.html">All documentation →</a><a class="lumen-button" href="../post-install/index.html">All documentation</a></div></header><article class="lumen-doc-body"><h1 id="for-you-recommendations-from-what-you-listen-to">For You: recommendations from what you listen to</h1>
+<p>Approved by the owner on 2026-12-30 and built the same day (request: <a href="https://github.com/SchulzCode/Y2Reborn/issues/229" target="_blank" rel="noopener noreferrer">#229</a>). For listeners: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSchulzCode%2FY2Linux%2Fblob%2Fmain%2Fdocs%2FFOR-YOU.md">For You</a>. This page says what is recorded, how lists are made, and what is ready for Y2Wrapped.</p>
+<h2 id="decisions">Decisions</h2>
+<ol><li>Music on the player first; music that is not on it is a page of its own.</li><li>In the player before 1.0, marked <strong>Early</strong> in the feature baseline.</li><li>Learning is on from the start. It stays on the player and has a switch.</li><li>Suggestions from Last.fm are off until the listener turns them on. <strong>They wait for a source</strong>, see below.</li><li>Y2Wrapped comes later. What it needs is recorded from now on, because it can&#x27;t be recorded afterwards.</li></ol>
+<h2 id="what-is-recorded">What is recorded</h2>
+<p>One row for each song that stops playing, <strong>skipped ones too</strong>, in <code>state/listening.db</code>. Facts only: what they mean is decided when lists are made, so the rules can improve without losing the past.</p>
+<table><thead><tr><th>Recorded</th><th>What it is for</th></tr></thead><tbody><tr><td>Song: file, artist, title, album, album artist, genre, year, length</td><td>Finding it again after it was moved; counting it after it was deleted</td></tr><tr><td>When it began (UTC) and the time zone</td><td>Old or recent taste; &quot;your year&quot;, the busiest hour in local time</td></tr><tr><td>Where it began and stopped, how long it was heard, its length</td><td>Finished, left late or left at once</td></tr><tr><td>How it came up: in order, shuffle, picked, first of a collection, queued, again, resumed, imported</td><td>A picked song says more than one that came up</td></tr><tr><td>How it ended: finished, Next, Previous, another chosen, stopped</td><td>Only Next and &quot;another chosen&quot; are an opinion</td></tr><tr><td>Where it was played from, and that place&#x27;s name</td><td>Shows whether mixes work; &quot;your playlist of the year&quot;</td></tr><tr><td>Sitting (a new one after 30 minutes)</td><td>Songs heard together belong together; the longest sitting</td></tr><tr><td>Seconds since the last press</td><td>A player nobody touches for hours says little about taste</td></tr><tr><td>Screen dark, Bluetooth, speaker, repeat one, sought back or forward, turned up, lyrics open</td><td>Small signs of attention; facts for Y2Wrapped</td></tr></tbody></table>
+<p>Beside the plays: the heart set or removed, added to a playlist, Less Like This, and what was said about a suggestion.</p>
+<p><strong>Not recorded:</strong> places, names of headphones, search text, radio, podcasts, audiobooks, films.</p>
+<p>At most 300,000 plays are kept. The file is separate from <code>library.db</code>, which can be made again; this one can&#x27;t. A damaged file is put aside, never deleted. An older Reborn ignores it. It is never part of an error report or an image (<code>tools/production/privacy.py</code>), and it is not reachable over USB.</p>
+<h2 id="how-a-list-is-made">How a list is made</h2>
+<ol><li><strong>How much a song is liked.</strong> Every play gives a value: a picked song that was finished counts most, an early skip counts<p>against it. A run of three or more skips is a search and counts little. The same song many times in a day counts less each time, and so do songs after hours without a press. A heart adds, Less Like This takes away.</p></li><li><strong>Now and always.</strong> Each value fades twice: half after 14 days (what you are into) and half after a year (what you love).</li><li><strong>Artists</strong> get the average of their songs, held near neutral while there are few plays.</li><li><strong>What belongs together.</strong> Artists heard in the same sitting or kept in the same playlist, the same genre (a rare genre<p>says more), near years, and Last.fm&#x27;s similar artists when suggestions are on.</p></li><li><strong>The list.</strong> Drawn by weighted chance, the same all day. Four songs between two by one artist, at most three from an<p>album, about 30 % rarely or never played.</p></li></ol>
+<table><thead><tr><th>List</th><th>Rule</th></tr></thead><tbody><tr><td>Daily Mix 1–4</td><td>One for each group of artists heard together; from ten liked songs on</td></tr><tr><td>On Repeat</td><td>What was played most these weeks, 30 songs</td></tr><tr><td>Rediscover</td><td>Liked, not heard for 90 days</td></tr><tr><td>Not Played Yet</td><td>Never played, by artists and genres that are liked</td></tr><tr><td>Start Mix</td><td>50 songs that go with a song, album, artist or genre</td></tr><tr><td>Keep Playing</td><td>Goes on with similar songs at the end of the queue (off at first)</td></tr></tbody></table>
+<p>A list with fewer than five songs is not shown. Songs under 30 seconds (intros, skits) are in no list.</p>
+<h2 id="music-that-is-not-on-the-player">Music that is not on the player</h2>
+<p><strong>Built, and hidden in Beta 10.4.</strong> Since 1 December 2026 Last.fm answers questions only for API keys whose owner has Last.fm Pro (error 33, &quot;Pro Required&quot;); sending plays stays free. Reborn&#x27;s key has no Pro. The first real request on a player showed it on 2026-12-30: thirteen reading methods tried, all refused. Two ways on, for the owner to choose:</p>
+<ul><li><strong>Last.fm Pro</strong> on the account that owns the key: add <code>&quot;reads&quot;: true</code> to the key file of the build<p>(<code>tools/production/build.py</code>), and the page, the switch and the import appear.</p></li><li><strong>ListenBrainz</strong> instead: free, open data, no key for similar artists. It answered from a computer the same day. It needs<p>a new client and names looked up in MusicBrainz first, and it can&#x27;t import Last.fm plays.</p></li></ul>
+<p>How it works once there is a source:</p>
+<p>Last.fm is asked for artists, albums and songs similar to the 15 most liked artists and songs. What the library already has is taken out by name, whatever its spelling, edition or guests. The page of a suggestion says <strong>why</strong> it is there, that it <strong>is not on this player</strong>, and shows a code that opens it on Last.fm, where it can be heard or bought. **Add to Wishlist** keeps it, and the wishlist marks what has since arrived.</p>
+<ul><li>Asked only while the switch is on and Wi-Fi is connected: at most every three days, one question a second. Answers are kept<p>for 30 days. Wi-Fi is never turned on or kept on for it.</p></li><li>Sent: names of artists, albums and songs. Never the history.</li><li>Last.fm&#x27;s terms: not for commercial use, and &quot;Powered by AudioScrobbler&quot; stands on the page. Without the app key or without<p>Last.fm, everything else works the same.</p></li></ul>
+<p><strong>Import from Last.fm</strong> reads up to 20,000 scrobbles from before the first play recorded here, so a new player starts with a taste. They count for less, since Last.fm does not know skips.</p>
+<h2 id="ready-for-y2wrapped">Ready for Y2Wrapped</h2>
+<table><thead><tr><th>Page of a year</th><th>From</th></tr></thead><tbody><tr><td>Minutes, plays, different songs</td><td><code>heard_ms</code>, rows, <code>songs</code></td></tr><tr><td>Top songs, artists, albums, genres, decades</td><td><code>songs</code> through <code>plays</code></td></tr><tr><td>Busiest day and hour, longest streak of days</td><td><code>at</code> and <code>zone_min</code></td></tr><tr><td>Longest sitting</td><td><code>session</code></td></tr><tr><td>Most played in one day, most repeated</td><td><code>at</code>, <code>began</code></td></tr><tr><td>First song of the year, new artists</td><td>the first play of each</td></tr><tr><td>Most skipped, always finished</td><td><code>ended</code>, <code>heard_ms</code>, <code>duration_ms</code></td></tr><tr><td>Favorite playlist, how much came from mixes</td><td><code>origin</code>, <code>origin_name</code></td></tr><tr><td>Headphones, Bluetooth or speaker; day or night</td><td><code>flags</code>, <code>at</code></td></tr></tbody></table>
+<p>Imported plays carry only artist, title, album and time, so minutes must be counted without them or named as an estimate. A play from a time when the clock was unknown is dated once the clock is right, or keeps no date and can&#x27;t be counted in a year. Still open: the pages, a picture to share, and where the export is saved.</p>
+<h2 id="where-it-is-in-the-code">Where it is in the code</h2>
+<table><thead><tr><th>Part</th><th>File</th></tr></thead><tbody><tr><td>What a play is</td><td><code>crates/reborn-core/src/listening.rs</code></td></tr><tr><td>Taste, mixes, suggestions (no files, no network)</td><td><code>crates/reborn-core/src/recommend/</code></td></tr><tr><td>The database</td><td><code>crates/reborn-library/src/history.rs</code></td></tr><tr><td>Questions to Last.fm</td><td><code>crates/reborn-platform/src/lastfm/listen.rs</code></td></tr><tr><td>Recording, the worker, asking</td><td><code>app/reborn/src/for_you/</code></td></tr><tr><td>Pages</td><td><code>crates/reborn-ui/src/for_you.rs</code></td></tr></tbody></table>
+<p>A play is written by a worker when the song ends, and the worker finishes before sleep. Lists are made when For You opens on a new day or with a changed library; until there are 200 plays, after every new play too.</p>
+<h2 id="what-still-has-to-be-learned">What still has to be learned</h2>
+<ul><li>Every value above is a starting value. Compare how often songs are skipped early in mixes and in Shuffle after some weeks<p>of real listening.</p></li><li>Libraries with poor tags depend on sittings and playlists. Reading tempo and timbre from the sound would help them, but<p>costs battery; it waits until the mixes have been used.</p></li></ul></article><p class="lumen-doc-footer-note">These are Y2Reborn's own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?software=schulzcode-y2reborn">SchulzCode's <em>Y2Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=SchulzCode%2FY2Reborn&amp;software=schulzcode-y2reborn" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+
