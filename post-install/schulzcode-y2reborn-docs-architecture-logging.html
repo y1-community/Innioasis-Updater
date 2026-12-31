@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Logging: what Reborn writes down - Innioasis Updater</title>
+  <meta name="description" content="Logging: what Reborn writes down The rules are the same as the platform's Y2Linux docs/LOGGING.md (https://github.com/SchulzCode/Y2Linux/blob/main/docs/LOGGING.md). Rebor">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2reborn-docs-architecture-logging.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Logging: what Reborn writes down - Innioasis Updater">
+  <meta property="og:description" content="Logging: what Reborn writes down The rules are the same as the platform's Y2Linux docs/LOGGING.md (https://github.com/SchulzCode/Y2Linux/blob/main/docs/LOGGING.md). Rebor">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2reborn-docs-architecture-logging.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Logging: what Reborn writes down - Innioasis Updater">
+  <meta name="twitter:description" content="Logging: what Reborn writes down The rules are the same as the platform's Y2Linux docs/LOGGING.md (https://github.com/SchulzCode/Y2Linux/blob/main/docs/LOGGING.md). Rebor">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2reborn-docs-architecture-logging.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2reborn-docs-architecture-logging.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../post-install/index.html">← All documentation</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Y2Reborn</p><h1>Logging: what Reborn writes down</h1><p class="lumen-lead">Documentation published by SchulzCode/Y2Reborn.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../post-install/index.html">All documentation →</a><a class="lumen-button" href="../post-install/index.html">All documentation</a></div></header><article class="lumen-doc-body"><h1 id="logging-what-reborn-writes-down">Logging: what Reborn writes down</h1>
+<p>The rules are the same as the platform&#x27;s (<a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2FSchulzCode%2FY2Linux%2Fblob%2Fmain%2Fdocs%2FLOGGING.md">Y2Linux docs/LOGGING.md</a>). Reborn logs through <code>reborn-observability</code>: <code>emit</code> for an event, <code>add</code>/<code>gauge</code> for a counter, <code>health_set</code> for a part&#x27;s state, <code>incident</code> for something the owner heard or saw. A name that is not in <code>SUBSYSTEMS</code> or <code>METRICS</code> is thrown away, so <code>crates/reborn-observability/tests/names.rs</code> reads the code and fails on an unknown name, on a subsystem that never logs, and on one without a line in the table below.</p>
+<ul><li>An event over 4 KiB loses its largest fields, not all of them; <code>truncated</code> names what went.</li><li>Equal events are written ten times in ten seconds; the next one says how many were <code>suppressed</code>.</li><li>FFmpeg&#x27;s messages are written once a file; <code>library_log_repeated</code> counts the repeats.</li><li><code>Runtime::fail</code> is for Reborn&#x27;s own failures, <code>Runtime::refused</code> for something the owner asked for that did not<p>work. Both add the screen and the last action by name.</p></li><li>Never a title, file name, network, headset name or address. An error text with a path loses the path.</li></ul>
+<table><thead><tr><th>Subsystem</th><th>What it answers</th></tr></thead><tbody><tr><td><code>core</code></td><td>A panic, what the last session left behind</td></tr><tr><td><code>startup</code></td><td>When the first frame showed and input was open</td></tr><tr><td><code>ui</code></td><td>An action that failed, a skin that was refused or held back</td></tr><tr><td><code>graphics</code></td><td>Presentation failures; <code>slow_screen</code>: a screen with ten slow frames or more</td></tr><tr><td><code>input</code></td><td>Lost input devices</td></tr><tr><td><code>media</code></td><td>A file that does not open or decode</td></tr><tr><td><code>ffmpeg</code></td><td>The library&#x27;s own messages, once a file</td></tr><tr><td><code>playback</code></td><td>Start, stop, a track that failed</td></tr><tr><td><code>sleep_timer</code></td><td>When it was set and what it did</td></tr><tr><td><code>audio</code></td><td>The output opened, changed or failed</td></tr><tr><td><code>alsa</code></td><td>Breaks (<code>xrun</code>) and recoveries with the buffer</td></tr><tr><td><code>bluetooth</code></td><td>Requests, links and lost headsets</td></tr><tr><td><code>avrcp</code></td><td>A headset&#x27;s button that could not be carried out</td></tr><tr><td><code>update</code></td><td>Checks, downloads and results</td></tr><tr><td><code>wifi</code></td><td>Requests and what the network answered</td></tr><tr><td><code>library</code></td><td>What the catalogue could not do</td></tr><tr><td><code>scanner</code></td><td>A scan&#x27;s result, refused folders</td></tr><tr><td><code>database</code></td><td>Failed operations; <code>slow_query</code> over one second, by the kind of command</td></tr><tr><td><code>storage</code></td><td>Cards and Internal Storage coming and going</td></tr><tr><td><code>power</code></td><td>Screen, sleep and wake</td></tr><tr><td><code>control</code></td><td>The local control socket</td></tr><tr><td><code>diagnostics</code></td><td><code>incident</code>, <code>marked_by_owner</code>, health with what is not well</td></tr><tr><td><code>radio</code></td><td>Stations started, reconnecting, failed with the server&#x27;s answer</td></tr><tr><td><code>clock</code></td><td>Time set or corrected</td></tr><tr><td><code>platform</code></td><td>Platform tasks that failed, by name</td></tr><tr><td><code>lastfm</code></td><td>The account&#x27;s requests</td></tr><tr><td><code>scrobble</code></td><td>Songs handed in or kept, never which</td></tr><tr><td><code>books</code></td><td>Marks and positions that could not be kept</td></tr><tr><td><code>video</code></td><td>Refused films, decoder, drift</td></tr><tr><td><code>apps</code></td><td>Installs, and why one failed</td></tr><tr><td><code>skins</code></td><td>Downloads and removals, and why one failed</td></tr><tr><td><code>lyrics</code></td><td>Why a song&#x27;s lyrics could not be read</td></tr><tr><td><code>playlists</code></td><td>A playlist that could not be read or written</td></tr><tr><td><code>files</code></td><td>A file that could not be deleted (the errno)</td></tr></tbody></table>
+<p>Covers have counters instead (<code>artwork_missing</code>, <code>artwork_uploads</code>): most files without a cover simply have none.</p>
+<p><strong>Three breaks in a minute</strong> are an incident: codec, output, signal, buffer, load, memory pressure and the last 30 seconds of events go to <code>incident-last.json</code>, and the platform sends one report about it a release (<code>audio_dropout</code>).</p></article><p class="lumen-doc-footer-note">These are Y2Reborn's own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?software=schulzcode-y2reborn">SchulzCode's <em>Y2Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=SchulzCode%2FY2Reborn&amp;software=schulzcode-y2reborn" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

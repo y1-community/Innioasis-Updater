@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Y2Linux 1.0 Beta 10.4.2: error reports that say more - Innioasis Updater</title>
+  <meta name="description" content="Y2Linux 1.0 Beta 10.4.2: error reports that say more Release 1.0.0-beta.10.4.2 , Y2Reborn 1.0.0-beta.10.4.2 , kernel 6.18.71-y2linux-1.0.0-beta.10.4.2 , update sequence 2">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-10.4.2.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Y2Linux 1.0 Beta 10.4.2: error reports that say more - Innioasis Updater">
+  <meta property="og:description" content="Y2Linux 1.0 Beta 10.4.2: error reports that say more Release 1.0.0-beta.10.4.2 , Y2Reborn 1.0.0-beta.10.4.2 , kernel 6.18.71-y2linux-1.0.0-beta.10.4.2 , update sequence 2">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-10.4.2.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Y2Linux 1.0 Beta 10.4.2: error reports that say more - Innioasis Updater">
+  <meta name="twitter:description" content="Y2Linux 1.0 Beta 10.4.2: error reports that say more Release 1.0.0-beta.10.4.2 , Y2Reborn 1.0.0-beta.10.4.2 , kernel 6.18.71-y2linux-1.0.0-beta.10.4.2 , update sequence 2">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-10.4.2.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-10.4.2.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Y2Linux 1.0 Beta 10.4.2: error reports that say more</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="y2linux-10-beta-1042-error-reports-that-say-more">Y2Linux 1.0 Beta 10.4.2: error reports that say more</h1>
+<p>Release <code>1.0.0-beta.10.4.2</code>, Y2Reborn <code>1.0.0-beta.10.4.2</code>, kernel <code>6.18.71-y2linux-1.0.0-beta.10.4.2</code>, update sequence 27300, root <code>2026.08-platform-v1.388</code>. GitHub release <code>baseline-368</code> (build 368). Previous release: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-10.4.1.md">Beta 10.4.1</a>.</p>
+<p>This report is written for people who use the player. A short technical appendix is at the end.</p>
+<h2 id="in-short">In short</h2>
+<ul><li><strong>Restarts without a trace:</strong> the player now keeps the system&#x27;s messages up to the last moment. Until now they were empty after<p>three of four unexpected restarts, so their cause could not be found.</p></li><li><strong>Faults that never became a report</strong> do now: programs and services that end badly, failed starts, breaks in the sound,<p>Bluetooth and Wi-Fi. A report that can&#x27;t be made at once is tried again.</p></li><li><strong>Send Report Now</strong> asks what went wrong and shows a short code for your issue on GitHub.</li><li><strong>Mark a Problem</strong> can be put on a button, to note the moment something goes wrong.</li><li><strong>Weekly Summary</strong> sends a few numbers once a week. It is off until you turn it on.</li><li>Names of songs, headphones and networks stay out of reports, as before. See <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2FERROR-REPORTS.md">error reports</a>.</li></ul>
+<h2 id="how-it-was-tested">How it was tested</h2>
+<ul><li>The platform gate, the platform&#x27;s and Reborn&#x27;s tests and the release image tests passed.</li><li>The developer&#x27;s player (ST7701S panel) was made to restart without warning by its hardware watchdog (build 367, which<p>differs from the release only in which log files a report takes along). All messages up to the last line were there afterwards, 36 KB of them; after a normal restart on the version before there were 100 bytes. About seven minutes later the player had sent a report about it by itself.</p></li><li>It slept for 299 seconds without waking in between. Awake with the screen off it was as quiet as the version before (94 to<p>102 interrupts a second; before, 88 to 102).</p></li><li>Two reports sent by the player were searched for the names of its networks and Bluetooth devices: none was in them.</li><li>The <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Ftests%2FREADME.md">standard test</a> on the same player:</li></ul>
+<table><thead><tr><th>Step</th><th>Result</th><th>What was seen</th></tr></thead><tbody><tr><td>Start</td><td>passed</td><td>1.0.0-beta.10.4.2, every health check is well, no kernel warning</td></tr><tr><td>Play</td><td>passed</td><td>8 s of a song, no gap, no error</td></tr><tr><td>Sleep and wake</td><td>passed</td><td>slept with the kernel suspended (1x), woke up, USB and charging are back</td></tr><tr><td>Update</td><td>passed</td><td>the last update is Acknowledged, looking for updates works</td></tr><tr><td>Restart</td><td>passed</td><td>back after 24 s; 1.0.0-beta.10.4.2, every health check is well, no kernel warning</td></tr></tbody></table>
+<ul><li><strong>Not tested:</strong> battery use over a night, breaks in the sound with a real Bluetooth headset, the new button command and the<p>weekly summary on a player, a player with the GC9503V display panel, and Restore Previous System from this version.</p></li></ul>
+<h2 id="updating">Updating</h2>
+<p>Settings → System → Software Update → <strong>Update Now</strong>. Everything stays.</p>
+<h2 id="known-issues">Known issues</h2>
+<ul><li>With the screen off, the report about a crash can take about seven minutes after the start to be sent.</li><li>A report is larger than before: about 0.9 MB instead of 0.6 MB on the developer&#x27;s player.</li></ul>
+<p>Everything listed for <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-10.4.1.md%23known-issues&amp;anchor=known-issues">Beta 10.4.1</a> still applies.</p>
+<h2 id="technical-appendix">Technical appendix</h2>
+<ul><li>What is logged, where it is kept and the rules for new entries: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2FLOGGING.md">logging</a>.</li><li>Kernel: the console log in memory takes every level; tasks stuck for two minutes and stuck work queues are named, without a<p>restart; load figures (PSI) are available. Several drivers write changes only.</p></li><li>The report receiver was updated before this release. It still takes the reports of older versions.</li><li>No change to memory, partitions or the format of stored data.</li><li>Images built from Linux <code>7a5c6eac</code>, Reborn <code>af7e967e</code>.</li></ul></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

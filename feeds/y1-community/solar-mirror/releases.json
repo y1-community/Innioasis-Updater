@@ -50,7 +50,7 @@
         "name": "rom-linux.zip",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20261201-0314/rom-linux.zip",
         "size": 1215641292,
-        "download_count": 7,
+        "download_count": 8,
         "content_type": "application/zip",
         "created_at": "2026-12-01T11:47:25Z",
         "updated_at": "2026-12-01T11:48:25Z",
@@ -127,7 +127,7 @@
         "name": "rom_a5-linux.zip",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20261201-0314/rom_a5-linux.zip",
         "size": 558884146,
-        "download_count": 7,
+        "download_count": 8,
         "content_type": "application/zip",
         "created_at": "2026-12-01T11:48:25Z",
         "updated_at": "2026-12-01T11:48:54Z",
@@ -281,7 +281,7 @@
         "name": "rom_y2-linux.zip",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20261201-0314/rom_y2-linux.zip",
         "size": 875232274,
-        "download_count": 2,
+        "download_count": 3,
         "content_type": "application/zip",
         "created_at": "2026-12-01T11:51:27Z",
         "updated_at": "2026-12-01T11:52:06Z",
@@ -332,19 +332,19 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/817201323"
       },
       {
-        "id": 977565250,
+        "id": 979682434,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20261201-0314/stats.txt",
         "size": 9551,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:05:01Z",
-        "updated_at": "2026-12-31T11:05:02Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977565250"
+        "created_at": "2026-12-31T18:52:37Z",
+        "updated_at": "2026-12-31T18:52:37Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979682434"
       }
     ],
     "mirror_downloads": 0,
-    "downloads": 66,
+    "downloads": 69,
     "download_breakdown": {
       "tag": "20261201-0314",
       "mirrors": "",
@@ -362,7 +362,7 @@
         {
           "name": "rom-linux.zip",
           "url": "https://github.com/y1-community/solar-mirror/releases/download/20261201-0314/rom-linux.zip",
-          "downloads": 7
+          "downloads": 8
         },
         {
           "name": "rom-macos.zip",
@@ -397,7 +397,7 @@
         {
           "name": "rom_a5-linux.zip",
           "url": "https://github.com/y1-community/solar-mirror/releases/download/20261201-0314/rom_a5-linux.zip",
-          "downloads": 7
+          "downloads": 8
         },
         {
           "name": "rom_a5-macos.zip",
@@ -467,7 +467,7 @@
         {
           "name": "rom_y2-linux.zip",
           "url": "https://github.com/y1-community/solar-mirror/releases/download/20261201-0314/rom_y2-linux.zip",
-          "downloads": 2
+          "downloads": 3
         },
         {
           "name": "rom_y2-macos.zip",
@@ -826,15 +826,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/812061380"
       },
       {
-        "id": 977565046,
+        "id": 979682225,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20261130-0343/stats.txt",
         "size": 9538,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:04:58Z",
-        "updated_at": "2026-12-31T11:04:59Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977565046"
+        "created_at": "2026-12-31T18:52:34Z",
+        "updated_at": "2026-12-31T18:52:35Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979682225"
       }
     ],
     "mirror_downloads": 0,
@@ -1320,15 +1320,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/810791583"
       },
       {
-        "id": 977564823,
+        "id": 979682042,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20261129-2223/stats.txt",
         "size": 9538,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:04:56Z",
-        "updated_at": "2026-12-31T11:04:56Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977564823"
+        "created_at": "2026-12-31T18:52:32Z",
+        "updated_at": "2026-12-31T18:52:32Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979682042"
       }
     ],
     "mirror_downloads": 0,
@@ -1814,15 +1814,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/810721288"
       },
       {
-        "id": 977564610,
+        "id": 979681880,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20261129-2132/stats.txt",
         "size": 9536,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:04:53Z",
-        "updated_at": "2026-12-31T11:04:53Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977564610"
+        "created_at": "2026-12-31T18:52:30Z",
+        "updated_at": "2026-12-31T18:52:30Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979681880"
       }
     ],
     "mirror_downloads": 0,
@@ -2308,15 +2308,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/810649458"
       },
       {
-        "id": 977564395,
+        "id": 979681653,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20261129-2038/stats.txt",
         "size": 9533,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:04:50Z",
-        "updated_at": "2026-12-31T11:04:51Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977564395"
+        "created_at": "2026-12-31T18:52:27Z",
+        "updated_at": "2026-12-31T18:52:27Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979681653"
       }
     ],
     "mirror_downloads": 0,
@@ -2802,15 +2802,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/808132142"
       },
       {
-        "id": 977564173,
+        "id": 979681502,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20261129-0651/stats.txt",
         "size": 9539,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:04:48Z",
-        "updated_at": "2026-12-31T11:04:48Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977564173"
+        "created_at": "2026-12-31T18:52:24Z",
+        "updated_at": "2026-12-31T18:52:25Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979681502"
       }
     ],
     "mirror_downloads": 0,
@@ -3296,15 +3296,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/808058447"
       },
       {
-        "id": 977563978,
+        "id": 979681284,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20261129-0606/stats.txt",
         "size": 9538,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:04:45Z",
-        "updated_at": "2026-12-31T11:04:45Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977563978"
+        "created_at": "2026-12-31T18:52:22Z",
+        "updated_at": "2026-12-31T18:52:22Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979681284"
       }
     ],
     "mirror_downloads": 0,
@@ -3790,15 +3790,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/798301564"
       },
       {
-        "id": 977563798,
+        "id": 979681116,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20261126-1943/stats.txt",
         "size": 9541,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:04:43Z",
-        "updated_at": "2026-12-31T11:04:43Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977563798"
+        "created_at": "2026-12-31T18:52:19Z",
+        "updated_at": "2026-12-31T18:52:20Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979681116"
       }
     ],
     "mirror_downloads": 0,
@@ -4284,15 +4284,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/797671433"
       },
       {
-        "id": 977563629,
+        "id": 979680920,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20261126-1810/stats.txt",
         "size": 9538,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:04:40Z",
-        "updated_at": "2026-12-31T11:04:40Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977563629"
+        "created_at": "2026-12-31T18:52:17Z",
+        "updated_at": "2026-12-31T18:52:17Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979680920"
       }
     ],
     "mirror_downloads": 0,
@@ -4778,15 +4778,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/797591837"
       },
       {
-        "id": 977563455,
+        "id": 979680702,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20261126-1735/stats.txt",
         "size": 9538,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:04:37Z",
-        "updated_at": "2026-12-31T11:04:37Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977563455"
+        "created_at": "2026-12-31T18:52:14Z",
+        "updated_at": "2026-12-31T18:52:15Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979680702"
       }
     ],
     "mirror_downloads": 0,
@@ -5272,15 +5272,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/797508926"
       },
       {
-        "id": 977563227,
+        "id": 979680433,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20261126-1624/stats.txt",
         "size": 9538,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:04:34Z",
-        "updated_at": "2026-12-31T11:04:35Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977563227"
+        "created_at": "2026-12-31T18:52:11Z",
+        "updated_at": "2026-12-31T18:52:11Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979680433"
       }
     ],
     "mirror_downloads": 0,
@@ -5766,15 +5766,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/796678502"
       },
       {
-        "id": 977563084,
+        "id": 979680278,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20261126-1036/stats.txt",
         "size": 9538,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:04:31Z",
-        "updated_at": "2026-12-31T11:04:32Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977563084"
+        "created_at": "2026-12-31T18:52:08Z",
+        "updated_at": "2026-12-31T18:52:09Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979680278"
       }
     ],
     "mirror_downloads": 0,
@@ -6260,15 +6260,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/796574284"
       },
       {
-        "id": 977562916,
+        "id": 979680101,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20261126-0950/stats.txt",
         "size": 9538,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:04:29Z",
-        "updated_at": "2026-12-31T11:04:29Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977562916"
+        "created_at": "2026-12-31T18:52:06Z",
+        "updated_at": "2026-12-31T18:52:06Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979680101"
       }
     ],
     "mirror_downloads": 0,
@@ -6754,15 +6754,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/795487733"
       },
       {
-        "id": 977562720,
+        "id": 979679899,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20261126-0856/stats.txt",
         "size": 9538,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:04:26Z",
-        "updated_at": "2026-12-31T11:04:26Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977562720"
+        "created_at": "2026-12-31T18:52:03Z",
+        "updated_at": "2026-12-31T18:52:04Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979679899"
       }
     ],
     "mirror_downloads": 0,
@@ -7248,15 +7248,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/795388088"
       },
       {
-        "id": 977562527,
+        "id": 979679728,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20261126-0807/stats.txt",
         "size": 9538,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:04:23Z",
-        "updated_at": "2026-12-31T11:04:23Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977562527"
+        "created_at": "2026-12-31T18:52:01Z",
+        "updated_at": "2026-12-31T18:52:01Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979679728"
       }
     ],
     "mirror_downloads": 0,
@@ -7742,15 +7742,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/795285982"
       },
       {
-        "id": 977562353,
+        "id": 979679532,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20261126-0747/stats.txt",
         "size": 9538,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:04:20Z",
-        "updated_at": "2026-12-31T11:04:21Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977562353"
+        "created_at": "2026-12-31T18:51:58Z",
+        "updated_at": "2026-12-31T18:51:59Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979679532"
       }
     ],
     "mirror_downloads": 0,
@@ -8236,15 +8236,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/794572728"
       },
       {
-        "id": 977562144,
+        "id": 979679356,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20261126-0247/stats.txt",
         "size": 9538,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:04:18Z",
-        "updated_at": "2026-12-31T11:04:18Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977562144"
+        "created_at": "2026-12-31T18:51:56Z",
+        "updated_at": "2026-12-31T18:51:56Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979679356"
       }
     ],
     "mirror_downloads": 0,
@@ -8730,15 +8730,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/794503970"
       },
       {
-        "id": 977561946,
+        "id": 979679175,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20261126-0120/stats.txt",
         "size": 9538,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:04:15Z",
-        "updated_at": "2026-12-31T11:04:15Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977561946"
+        "created_at": "2026-12-31T18:51:53Z",
+        "updated_at": "2026-12-31T18:51:54Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979679175"
       }
     ],
     "mirror_downloads": 0,
@@ -9224,15 +9224,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/793818123"
       },
       {
-        "id": 977561755,
+        "id": 979679001,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20261125-2229/stats.txt",
         "size": 9538,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:04:12Z",
-        "updated_at": "2026-12-31T11:04:13Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977561755"
+        "created_at": "2026-12-31T18:51:51Z",
+        "updated_at": "2026-12-31T18:51:52Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979679001"
       }
     ],
     "mirror_downloads": 0,
@@ -9718,15 +9718,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/793750490"
       },
       {
-        "id": 977561537,
+        "id": 979678830,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20261125-2054/stats.txt",
         "size": 9538,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:04:10Z",
-        "updated_at": "2026-12-31T11:04:10Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977561537"
+        "created_at": "2026-12-31T18:51:49Z",
+        "updated_at": "2026-12-31T18:51:49Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979678830"
       }
     ],
     "mirror_downloads": 0,
@@ -10212,15 +10212,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/793682201"
       },
       {
-        "id": 977561332,
+        "id": 979678651,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20261125-1956/stats.txt",
         "size": 9538,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:04:07Z",
-        "updated_at": "2026-12-31T11:04:07Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977561332"
+        "created_at": "2026-12-31T18:51:46Z",
+        "updated_at": "2026-12-31T18:51:47Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979678651"
       }
     ],
     "mirror_downloads": 0,
@@ -10706,15 +10706,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/793618884"
       },
       {
-        "id": 977561118,
+        "id": 979678450,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20261125-1803/stats.txt",
         "size": 9538,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:04:04Z",
-        "updated_at": "2026-12-31T11:04:04Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977561118"
+        "created_at": "2026-12-31T18:51:44Z",
+        "updated_at": "2026-12-31T18:51:44Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979678450"
       }
     ],
     "mirror_downloads": 0,
@@ -11200,15 +11200,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/789669993"
       },
       {
-        "id": 977560933,
+        "id": 979678238,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20261124-2250/stats.txt",
         "size": 9540,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:04:01Z",
-        "updated_at": "2026-12-31T11:04:02Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977560933"
+        "created_at": "2026-12-31T18:51:41Z",
+        "updated_at": "2026-12-31T18:51:42Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979678238"
       }
     ],
     "mirror_downloads": 0,
@@ -11694,15 +11694,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/789620388"
       },
       {
-        "id": 977560712,
+        "id": 979678022,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20261124-2232/stats.txt",
         "size": 9538,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:03:58Z",
-        "updated_at": "2026-12-31T11:03:59Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977560712"
+        "created_at": "2026-12-31T18:51:39Z",
+        "updated_at": "2026-12-31T18:51:39Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979678022"
       }
     ],
     "mirror_downloads": 0,
@@ -12188,15 +12188,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/789568903"
       },
       {
-        "id": 977560497,
+        "id": 979677861,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20261124-2155/stats.txt",
         "size": 9538,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:03:56Z",
-        "updated_at": "2026-12-31T11:03:56Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977560497"
+        "created_at": "2026-12-31T18:51:36Z",
+        "updated_at": "2026-12-31T18:51:37Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979677861"
       }
     ],
     "mirror_downloads": 0,
@@ -12682,15 +12682,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/789516806"
       },
       {
-        "id": 977560297,
+        "id": 979677681,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20261124-2115/stats.txt",
         "size": 9538,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:03:53Z",
-        "updated_at": "2026-12-31T11:03:53Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977560297"
+        "created_at": "2026-12-31T18:51:34Z",
+        "updated_at": "2026-12-31T18:51:34Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979677681"
       }
     ],
     "mirror_downloads": 0,
@@ -13176,15 +13176,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/789456918"
       },
       {
-        "id": 977560099,
+        "id": 979677515,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20261124-1920/stats.txt",
         "size": 9538,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:03:50Z",
-        "updated_at": "2026-12-31T11:03:51Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977560099"
+        "created_at": "2026-12-31T18:51:32Z",
+        "updated_at": "2026-12-31T18:51:32Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979677515"
       }
     ],
     "mirror_downloads": 0,
@@ -13575,15 +13575,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733454301"
       },
       {
-        "id": 977559846,
+        "id": 979677347,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/y2-base/stats.txt",
         "size": 3864,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:03:48Z",
-        "updated_at": "2026-12-31T11:03:48Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977559846"
+        "created_at": "2026-12-31T18:51:30Z",
+        "updated_at": "2026-12-31T18:51:30Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979677347"
       }
     ],
     "mirror_downloads": 0,
@@ -13722,15 +13722,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733473172"
       },
       {
-        "id": 977559554,
+        "id": 979677177,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/type-a-base/stats.txt",
         "size": 3847,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:03:45Z",
-        "updated_at": "2026-12-31T11:03:45Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977559554"
+        "created_at": "2026-12-31T18:51:27Z",
+        "updated_at": "2026-12-31T18:51:27Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979677177"
       }
     ],
     "mirror_downloads": 0,
@@ -13957,15 +13957,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733433850"
       },
       {
-        "id": 977558959,
+        "id": 979676624,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/nightly-20260702-1512/stats.txt",
         "size": 5902,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:03:37Z",
-        "updated_at": "2026-12-31T11:03:37Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977558959"
+        "created_at": "2026-12-31T18:51:19Z",
+        "updated_at": "2026-12-31T18:51:20Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979676624"
       }
     ],
     "mirror_downloads": 0,
@@ -14227,15 +14227,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733454585"
       },
       {
-        "id": 977558531,
+        "id": 979676281,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/nightly-20260701-1454/stats.txt",
         "size": 5899,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:03:32Z",
-        "updated_at": "2026-12-31T11:03:32Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977558531"
+        "created_at": "2026-12-31T18:51:15Z",
+        "updated_at": "2026-12-31T18:51:15Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979676281"
       }
     ],
     "mirror_downloads": 0,
@@ -14497,15 +14497,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733389170"
       },
       {
-        "id": 977556176,
+        "id": 979674515,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/nightly-20260630-1236/stats.txt",
         "size": 5898,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:03:03Z",
-        "updated_at": "2026-12-31T11:03:03Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977556176"
+        "created_at": "2026-12-31T18:50:49Z",
+        "updated_at": "2026-12-31T18:50:49Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979674515"
       }
     ],
     "mirror_downloads": 0,
@@ -14767,15 +14767,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733397304"
       },
       {
-        "id": 977555933,
+        "id": 979674359,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/nightly-20260630-1125/stats.txt",
         "size": 5898,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:03:00Z",
-        "updated_at": "2026-12-31T11:03:01Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977555933"
+        "created_at": "2026-12-31T18:50:46Z",
+        "updated_at": "2026-12-31T18:50:47Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979674359"
       }
     ],
     "mirror_downloads": 0,
@@ -15037,15 +15037,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733393650"
       },
       {
-        "id": 977555736,
+        "id": 979674178,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/nightly-20260630-1120/stats.txt",
         "size": 5901,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:02:57Z",
-        "updated_at": "2026-12-31T11:02:58Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977555736"
+        "created_at": "2026-12-31T18:50:44Z",
+        "updated_at": "2026-12-31T18:50:44Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979674178"
       }
     ],
     "mirror_downloads": 0,
@@ -15307,15 +15307,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733389958"
       },
       {
-        "id": 977555464,
+        "id": 979673849,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/nightly-20260630-1110/stats.txt",
         "size": 5899,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:02:54Z",
-        "updated_at": "2026-12-31T11:02:55Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977555464"
+        "created_at": "2026-12-31T18:50:40Z",
+        "updated_at": "2026-12-31T18:50:41Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979673849"
       }
     ],
     "mirror_downloads": 0,
@@ -15577,15 +15577,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733390942"
       },
       {
-        "id": 977555251,
+        "id": 979673690,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/nightly-20260630-1102/stats.txt",
         "size": 5898,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:02:52Z",
-        "updated_at": "2026-12-31T11:02:52Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977555251"
+        "created_at": "2026-12-31T18:50:37Z",
+        "updated_at": "2026-12-31T18:50:38Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979673690"
       }
     ],
     "mirror_downloads": 0,
@@ -15847,15 +15847,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733373565"
       },
       {
-        "id": 977555080,
+        "id": 979673551,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/nightly-20260630-1035/stats.txt",
         "size": 5899,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:02:49Z",
-        "updated_at": "2026-12-31T11:02:49Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977555080"
+        "created_at": "2026-12-31T18:50:35Z",
+        "updated_at": "2026-12-31T18:50:36Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979673551"
       }
     ],
     "mirror_downloads": 0,
@@ -16117,15 +16117,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733363550"
       },
       {
-        "id": 977554895,
+        "id": 979673397,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/nightly-20260630-1024/stats.txt",
         "size": 5898,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:02:46Z",
-        "updated_at": "2026-12-31T11:02:47Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977554895"
+        "created_at": "2026-12-31T18:50:33Z",
+        "updated_at": "2026-12-31T18:50:33Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979673397"
       }
     ],
     "mirror_downloads": 0,
@@ -16387,15 +16387,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733370286"
       },
       {
-        "id": 977554690,
+        "id": 979673248,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/nightly-20260630-1005/stats.txt",
         "size": 5899,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:02:44Z",
-        "updated_at": "2026-12-31T11:02:44Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977554690"
+        "created_at": "2026-12-31T18:50:30Z",
+        "updated_at": "2026-12-31T18:50:31Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979673248"
       }
     ],
     "mirror_downloads": 0,
@@ -16657,15 +16657,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733368994"
       },
       {
-        "id": 977554473,
+        "id": 979673075,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/nightly-20260630-0957/stats.txt",
         "size": 5899,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:02:41Z",
-        "updated_at": "2026-12-31T11:02:41Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977554473"
+        "created_at": "2026-12-31T18:50:28Z",
+        "updated_at": "2026-12-31T18:50:28Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979673075"
       }
     ],
     "mirror_downloads": 0,
@@ -16927,15 +16927,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733364021"
       },
       {
-        "id": 977554251,
+        "id": 979672944,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/nightly-20260630-0636/stats.txt",
         "size": 5903,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:02:38Z",
-        "updated_at": "2026-12-31T11:02:39Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977554251"
+        "created_at": "2026-12-31T18:50:25Z",
+        "updated_at": "2026-12-31T18:50:25Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979672944"
       }
     ],
     "mirror_downloads": 0,
@@ -17197,15 +17197,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733364966"
       },
       {
-        "id": 977553993,
+        "id": 979672811,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/nightly-20260630-0549/stats.txt",
         "size": 5899,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:02:35Z",
-        "updated_at": "2026-12-31T11:02:35Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977553993"
+        "created_at": "2026-12-31T18:50:23Z",
+        "updated_at": "2026-12-31T18:50:23Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979672811"
       }
     ],
     "mirror_downloads": 0,
@@ -17467,15 +17467,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733337295"
       },
       {
-        "id": 977552770,
+        "id": 979671877,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/nightly-20260629-1616/stats.txt",
         "size": 5902,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:02:19Z",
-        "updated_at": "2026-12-31T11:02:20Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977552770"
+        "created_at": "2026-12-31T18:50:08Z",
+        "updated_at": "2026-12-31T18:50:08Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979671877"
       }
     ],
     "mirror_downloads": 0,
@@ -17737,15 +17737,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733330605"
       },
       {
-        "id": 977552576,
+        "id": 979671729,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/nightly-20260629-1609/stats.txt",
         "size": 5903,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:02:17Z",
-        "updated_at": "2026-12-31T11:02:17Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977552576"
+        "created_at": "2026-12-31T18:50:06Z",
+        "updated_at": "2026-12-31T18:50:06Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979671729"
       }
     ],
     "mirror_downloads": 0,
@@ -18007,15 +18007,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733295073"
       },
       {
-        "id": 977552421,
+        "id": 979671571,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/nightly-20260629-1444/stats.txt",
         "size": 5902,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:02:14Z",
-        "updated_at": "2026-12-31T11:02:14Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977552421"
+        "created_at": "2026-12-31T18:50:03Z",
+        "updated_at": "2026-12-31T18:50:04Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979671571"
       }
     ],
     "mirror_downloads": 0,
@@ -18277,15 +18277,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733270083"
       },
       {
-        "id": 977552283,
+        "id": 979671417,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/nightly-20260629-0955/stats.txt",
         "size": 5903,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:02:11Z",
-        "updated_at": "2026-12-31T11:02:12Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977552283"
+        "created_at": "2026-12-31T18:50:01Z",
+        "updated_at": "2026-12-31T18:50:01Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979671417"
       }
     ],
     "mirror_downloads": 0,
@@ -18547,15 +18547,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733248273"
       },
       {
-        "id": 977552076,
+        "id": 979671289,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/nightly-20260629-0926/stats.txt",
         "size": 5903,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:02:09Z",
-        "updated_at": "2026-12-31T11:02:09Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977552076"
+        "created_at": "2026-12-31T18:49:59Z",
+        "updated_at": "2026-12-31T18:49:59Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979671289"
       }
     ],
     "mirror_downloads": 0,
@@ -18817,15 +18817,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733226857"
       },
       {
-        "id": 977551864,
+        "id": 979671141,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/nightly-20260629-0057/stats.txt",
         "size": 5906,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:02:06Z",
-        "updated_at": "2026-12-31T11:02:06Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977551864"
+        "created_at": "2026-12-31T18:49:56Z",
+        "updated_at": "2026-12-31T18:49:57Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979671141"
       }
     ],
     "mirror_downloads": 0,
@@ -19087,15 +19087,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733200261"
       },
       {
-        "id": 977551615,
+        "id": 979670962,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/nightly-20260628-1907/stats.txt",
         "size": 5905,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:02:03Z",
-        "updated_at": "2026-12-31T11:02:04Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977551615"
+        "created_at": "2026-12-31T18:49:54Z",
+        "updated_at": "2026-12-31T18:49:54Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979670962"
       }
     ],
     "mirror_downloads": 0,
@@ -19357,15 +19357,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733173894"
       },
       {
-        "id": 977551407,
+        "id": 979670817,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/nightly-20260628-1014/stats.txt",
         "size": 5903,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:02:01Z",
-        "updated_at": "2026-12-31T11:02:01Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977551407"
+        "created_at": "2026-12-31T18:49:51Z",
+        "updated_at": "2026-12-31T18:49:52Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979670817"
       }
     ],
     "mirror_downloads": 0,
@@ -19627,15 +19627,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733084347"
       },
       {
-        "id": 977550708,
+        "id": 979670358,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/nightly-20260627-0304/stats.txt",
         "size": 5906,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:01:52Z",
-        "updated_at": "2026-12-31T11:01:53Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977550708"
+        "created_at": "2026-12-31T18:49:44Z",
+        "updated_at": "2026-12-31T18:49:44Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979670358"
       }
     ],
     "mirror_downloads": 0,
@@ -19897,15 +19897,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733054385"
       },
       {
-        "id": 977550480,
+        "id": 979670226,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/nightly-20260627-0209/stats.txt",
         "size": 5903,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:01:50Z",
-        "updated_at": "2026-12-31T11:01:50Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977550480"
+        "created_at": "2026-12-31T18:49:41Z",
+        "updated_at": "2026-12-31T18:49:42Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979670226"
       }
     ],
     "mirror_downloads": 0,
@@ -20615,15 +20615,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733489850"
       },
       {
-        "id": 977559348,
+        "id": 979677005,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20260716-0131/stats.txt",
         "size": 7488,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:03:42Z",
-        "updated_at": "2026-12-31T11:03:43Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977559348"
+        "created_at": "2026-12-31T18:51:24Z",
+        "updated_at": "2026-12-31T18:51:25Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979677005"
       }
     ],
     "mirror_downloads": 0,
@@ -20920,15 +20920,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733464776"
       },
       {
-        "id": 977559158,
+        "id": 979676830,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20260702-1521/stats.txt",
         "size": 5896,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:03:40Z",
-        "updated_at": "2026-12-31T11:03:40Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977559158"
+        "created_at": "2026-12-31T18:51:22Z",
+        "updated_at": "2026-12-31T18:51:22Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979676830"
       }
     ],
     "mirror_downloads": 0,
@@ -21190,15 +21190,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733438577"
       },
       {
-        "id": 977558752,
+        "id": 979676463,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20260701-1453/stats.txt",
         "size": 5895,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:03:34Z",
-        "updated_at": "2026-12-31T11:03:35Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977558752"
+        "created_at": "2026-12-31T18:51:17Z",
+        "updated_at": "2026-12-31T18:51:17Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979676463"
       }
     ],
     "mirror_downloads": 0,
@@ -21460,15 +21460,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733447356"
       },
       {
-        "id": 977558313,
+        "id": 979676105,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20260630-1236/stats.txt",
         "size": 5897,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:03:29Z",
-        "updated_at": "2026-12-31T11:03:30Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977558313"
+        "created_at": "2026-12-31T18:51:12Z",
+        "updated_at": "2026-12-31T18:51:13Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979676105"
       }
     ],
     "mirror_downloads": 0,
@@ -21730,15 +21730,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733438433"
       },
       {
-        "id": 977558130,
+        "id": 979675915,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20260630-1125/stats.txt",
         "size": 5892,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:03:27Z",
-        "updated_at": "2026-12-31T11:03:27Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977558130"
+        "created_at": "2026-12-31T18:51:10Z",
+        "updated_at": "2026-12-31T18:51:10Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979675915"
       }
     ],
     "mirror_downloads": 0,
@@ -22000,15 +22000,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733440246"
       },
       {
-        "id": 977557929,
+        "id": 979675769,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20260630-1120/stats.txt",
         "size": 5893,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:03:24Z",
-        "updated_at": "2026-12-31T11:03:25Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977557929"
+        "created_at": "2026-12-31T18:51:08Z",
+        "updated_at": "2026-12-31T18:51:08Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979675769"
       }
     ],
     "mirror_downloads": 0,
@@ -22270,15 +22270,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733413372"
       },
       {
-        "id": 977557687,
+        "id": 979675607,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20260630-1110/stats.txt",
         "size": 5894,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:03:21Z",
-        "updated_at": "2026-12-31T11:03:22Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977557687"
+        "created_at": "2026-12-31T18:51:05Z",
+        "updated_at": "2026-12-31T18:51:06Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979675607"
       }
     ],
     "mirror_downloads": 0,
@@ -22540,15 +22540,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733412899"
       },
       {
-        "id": 977557460,
+        "id": 979675462,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20260630-1102/stats.txt",
         "size": 5894,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:03:19Z",
-        "updated_at": "2026-12-31T11:03:19Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977557460"
+        "created_at": "2026-12-31T18:51:03Z",
+        "updated_at": "2026-12-31T18:51:03Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979675462"
       }
     ],
     "mirror_downloads": 0,
@@ -22810,15 +22810,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733425220"
       },
       {
-        "id": 977557224,
+        "id": 979675250,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20260630-1023/stats.txt",
         "size": 5891,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:03:16Z",
-        "updated_at": "2026-12-31T11:03:17Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977557224"
+        "created_at": "2026-12-31T18:51:01Z",
+        "updated_at": "2026-12-31T18:51:01Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979675250"
       }
     ],
     "mirror_downloads": 0,
@@ -23080,15 +23080,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733416059"
       },
       {
-        "id": 977557010,
+        "id": 979675053,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20260630-1005/stats.txt",
         "size": 5892,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:03:14Z",
-        "updated_at": "2026-12-31T11:03:14Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977557010"
+        "created_at": "2026-12-31T18:50:58Z",
+        "updated_at": "2026-12-31T18:50:59Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979675053"
       }
     ],
     "mirror_downloads": 0,
@@ -23350,15 +23350,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733413179"
       },
       {
-        "id": 977556813,
+        "id": 979674911,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20260630-0956/stats.txt",
         "size": 5892,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:03:11Z",
-        "updated_at": "2026-12-31T11:03:11Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977556813"
+        "created_at": "2026-12-31T18:50:56Z",
+        "updated_at": "2026-12-31T18:50:56Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979674911"
       }
     ],
     "mirror_downloads": 0,
@@ -23620,15 +23620,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733414035"
       },
       {
-        "id": 977556607,
+        "id": 979674792,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20260630-0636/stats.txt",
         "size": 5892,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:03:08Z",
-        "updated_at": "2026-12-31T11:03:09Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977556607"
+        "created_at": "2026-12-31T18:50:53Z",
+        "updated_at": "2026-12-31T18:50:54Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979674792"
       }
     ],
     "mirror_downloads": 0,
@@ -23890,15 +23890,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733393810"
       },
       {
-        "id": 977556388,
+        "id": 979674658,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20260630-0550/stats.txt",
         "size": 5894,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:03:06Z",
-        "updated_at": "2026-12-31T11:03:06Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977556388"
+        "created_at": "2026-12-31T18:50:51Z",
+        "updated_at": "2026-12-31T18:50:51Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979674658"
       }
     ],
     "mirror_downloads": 0,
@@ -24160,15 +24160,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733352477"
       },
       {
-        "id": 977553759,
+        "id": 979672687,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20260629-1615/stats.txt",
         "size": 5898,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:02:32Z",
-        "updated_at": "2026-12-31T11:02:33Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977553759"
+        "created_at": "2026-12-31T18:50:20Z",
+        "updated_at": "2026-12-31T18:50:21Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979672687"
       }
     ],
     "mirror_downloads": 0,
@@ -24430,15 +24430,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733336401"
       },
       {
-        "id": 977553564,
+        "id": 979672507,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20260629-1610/stats.txt",
         "size": 5896,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:02:30Z",
-        "updated_at": "2026-12-31T11:02:30Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977553564"
+        "created_at": "2026-12-31T18:50:18Z",
+        "updated_at": "2026-12-31T18:50:18Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979672507"
       }
     ],
     "mirror_downloads": 0,
@@ -24700,15 +24700,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733339678"
       },
       {
-        "id": 977553349,
+        "id": 979672328,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20260629-1444/stats.txt",
         "size": 5893,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:02:27Z",
-        "updated_at": "2026-12-31T11:02:27Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977553349"
+        "created_at": "2026-12-31T18:50:15Z",
+        "updated_at": "2026-12-31T18:50:16Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979672328"
       }
     ],
     "mirror_downloads": 0,
@@ -24970,15 +24970,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733338577"
       },
       {
-        "id": 977553132,
+        "id": 979672194,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20260629-0955/stats.txt",
         "size": 5892,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:02:24Z",
-        "updated_at": "2026-12-31T11:02:25Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977553132"
+        "created_at": "2026-12-31T18:50:13Z",
+        "updated_at": "2026-12-31T18:50:13Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979672194"
       }
     ],
     "mirror_downloads": 0,
@@ -25240,15 +25240,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733336583"
       },
       {
-        "id": 977552922,
+        "id": 979672040,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20260629-0057/stats.txt",
         "size": 5894,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:02:22Z",
-        "updated_at": "2026-12-31T11:02:22Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977552922"
+        "created_at": "2026-12-31T18:50:10Z",
+        "updated_at": "2026-12-31T18:50:11Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979672040"
       }
     ],
     "mirror_downloads": 0,
@@ -25510,15 +25510,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733146954"
       },
       {
-        "id": 977551194,
+        "id": 979670636,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20260628-1014/stats.txt",
         "size": 5902,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:01:58Z",
-        "updated_at": "2026-12-31T11:01:58Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977551194"
+        "created_at": "2026-12-31T18:49:48Z",
+        "updated_at": "2026-12-31T18:49:49Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979670636"
       }
     ],
     "mirror_downloads": 0,
@@ -25780,15 +25780,15 @@
         "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/733113876"
       },
       {
-        "id": 977550956,
+        "id": 979670499,
         "name": "stats.txt",
         "browser_download_url": "https://github.com/y1-community/solar-mirror/releases/download/20260627-0304/stats.txt",
         "size": 5898,
         "download_count": 0,
         "content_type": "text/plain; charset=utf-8",
-        "created_at": "2026-12-31T11:01:55Z",
-        "updated_at": "2026-12-31T11:01:55Z",
-        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/977550956"
+        "created_at": "2026-12-31T18:49:46Z",
+        "updated_at": "2026-12-31T18:49:46Z",
+        "url": "https://api.github.com/repos/y1-community/solar-mirror/releases/assets/979670499"
       }
     ],
     "mirror_downloads": 0,
