@@ -17,7 +17,7 @@
         "name": "bootimg.img.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-372/bootimg.img.gz",
         "size": 7665685,
-        "download_count": 84,
+        "download_count": 143,
         "content_type": "application/gzip",
         "created_at": "2026-12-31T20:46:41Z",
         "updated_at": "2026-12-31T20:46:48Z",
@@ -28,7 +28,7 @@
         "name": "linux-6.18.71.tar.xz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-372/linux-6.18.71.tar.xz",
         "size": 155635300,
-        "download_count": 3,
+        "download_count": 4,
         "content_type": "application/x-xz",
         "created_at": "2026-12-31T20:46:49Z",
         "updated_at": "2026-12-31T20:48:59Z",
@@ -39,7 +39,7 @@
         "name": "manifest.json",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-372/manifest.json",
         "size": 4269,
-        "download_count": 283,
+        "download_count": 504,
         "content_type": "application/json",
         "created_at": "2026-12-31T20:47:34Z",
         "updated_at": "2026-12-31T20:47:35Z",
@@ -50,7 +50,7 @@
         "name": "manifest.sig",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-372/manifest.sig",
         "size": 64,
-        "download_count": 288,
+        "download_count": 507,
         "content_type": "application/pgp-signature",
         "created_at": "2026-12-31T20:47:36Z",
         "updated_at": "2026-12-31T20:47:36Z",
@@ -61,7 +61,7 @@
         "name": "recovery.img.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-372/recovery.img.gz",
         "size": 7665702,
-        "download_count": 83,
+        "download_count": 143,
         "content_type": "application/gzip",
         "created_at": "2026-12-31T20:47:37Z",
         "updated_at": "2026-12-31T20:47:47Z",
@@ -72,7 +72,7 @@
         "name": "releases.json",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-372/releases.json",
         "size": 303,
-        "download_count": 288,
+        "download_count": 516,
         "content_type": "application/json",
         "created_at": "2026-12-31T20:47:48Z",
         "updated_at": "2026-12-31T20:47:48Z",
@@ -83,7 +83,7 @@
         "name": "releases.sig",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-372/releases.sig",
         "size": 64,
-        "download_count": 286,
+        "download_count": 512,
         "content_type": "application/pgp-signature",
         "created_at": "2026-12-31T20:47:50Z",
         "updated_at": "2026-12-31T20:47:50Z",
@@ -94,7 +94,7 @@
         "name": "rootfs.ext4.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-372/rootfs.ext4.gz",
         "size": 58179841,
-        "download_count": 82,
+        "download_count": 142,
         "content_type": "application/gzip",
         "created_at": "2026-12-31T20:47:51Z",
         "updated_at": "2026-12-31T20:48:37Z",
@@ -105,7 +105,7 @@
         "name": "SHA256SUMS",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-372/SHA256SUMS",
         "size": 1051,
-        "download_count": 8,
+        "download_count": 10,
         "content_type": "application/octet-stream",
         "created_at": "2026-12-31T20:46:15Z",
         "updated_at": "2026-12-31T20:46:15Z",
@@ -116,7 +116,7 @@
         "name": "Y2Linux-1.0.0-beta.10.4.5-first-install.zip",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-372/Y2Linux-1.0.0-beta.10.4.5-first-install.zip",
         "size": 74530476,
-        "download_count": 93,
+        "download_count": 135,
         "content_type": "application/zip",
         "created_at": "2026-12-31T20:46:15Z",
         "updated_at": "2026-12-31T20:47:33Z",
@@ -167,8 +167,8 @@
         "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/980143806"
       }
     ],
-    "mirror_downloads": 7,
-    "downloads": 100,
+    "mirror_downloads": 9,
+    "downloads": 144,
     "download_breakdown": {
       "tag": "baseline-372",
       "mirrors": "y1-community/y2linux-mirror",
@@ -176,7 +176,7 @@
         {
           "name": "Y2Linux-1.0.0-beta.10.4.5-first-install.zip",
           "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-372/Y2Linux-1.0.0-beta.10.4.5-first-install.zip",
-          "downloads": 94,
+          "downloads": 136,
           "mirror_downloads": 1
         }
       ],
@@ -186,7 +186,7 @@
           "name": "Y2Linux-1.0.0-beta.10.4.5-first-install-windows.zip",
           "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-372/Y2Linux-1.0.0-beta.10.4.5-first-install-windows.zip",
           "size": 264031690,
-          "downloads": 1
+          "downloads": 3
         },
         {
           "platform": "windows-legacy",
@@ -343,7 +343,7 @@
         "name": "Y2Linux-1.0.0-beta.10.4.4-first-install.zip",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-371/Y2Linux-1.0.0-beta.10.4.4-first-install.zip",
         "size": 74515416,
-        "download_count": 36,
+        "download_count": 38,
         "content_type": "application/zip",
         "created_at": "2026-12-31T18:42:43Z",
         "updated_at": "2026-12-31T18:44:23Z",
@@ -394,8 +394,8 @@
         "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/979642096"
       }
     ],
-    "mirror_downloads": 7,
-    "downloads": 43,
+    "mirror_downloads": 8,
+    "downloads": 46,
     "download_breakdown": {
       "tag": "baseline-371",
       "mirrors": "y1-community/y2linux-mirror",
@@ -403,7 +403,7 @@
         {
           "name": "Y2Linux-1.0.0-beta.10.4.4-first-install.zip",
           "url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-371/Y2Linux-1.0.0-beta.10.4.4-first-install.zip",
-          "downloads": 37,
+          "downloads": 39,
           "mirror_downloads": 1
         }
       ],
@@ -413,7 +413,7 @@
           "name": "Y2Linux-1.0.0-beta.10.4.4-first-install-windows.zip",
           "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-371/Y2Linux-1.0.0-beta.10.4.4-first-install-windows.zip",
           "size": 264027550,
-          "downloads": 1
+          "downloads": 2
         },
         {
           "platform": "windows-legacy",
@@ -621,8 +621,8 @@
         "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/979078009"
       }
     ],
-    "mirror_downloads": 7,
-    "downloads": 20,
+    "mirror_downloads": 8,
+    "downloads": 21,
     "download_breakdown": {
       "tag": "baseline-369",
       "mirrors": "y1-community/y2linux-mirror",
@@ -640,7 +640,7 @@
           "name": "Y2Linux-1.0.0-beta.10.4.3-first-install-windows.zip",
           "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-369/Y2Linux-1.0.0-beta.10.4.3-first-install-windows.zip",
           "size": 264023797,
-          "downloads": 1
+          "downloads": 2
         },
         {
           "platform": "windows-legacy",
@@ -698,7 +698,7 @@
         "name": "bootimg.img.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-368/bootimg.img.gz",
         "size": 7664898,
-        "download_count": 16,
+        "download_count": 17,
         "content_type": "application/gzip",
         "created_at": "2026-12-31T16:03:51Z",
         "updated_at": "2026-12-31T16:04:01Z",
@@ -720,7 +720,7 @@
         "name": "manifest.json",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-368/manifest.json",
         "size": 4268,
-        "download_count": 40,
+        "download_count": 41,
         "content_type": "application/json",
         "created_at": "2026-12-31T16:04:41Z",
         "updated_at": "2026-12-31T16:04:41Z",
@@ -731,7 +731,7 @@
         "name": "manifest.sig",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-368/manifest.sig",
         "size": 64,
-        "download_count": 39,
+        "download_count": 40,
         "content_type": "application/pgp-signature",
         "created_at": "2026-12-31T16:04:42Z",
         "updated_at": "2026-12-31T16:04:43Z",
@@ -742,7 +742,7 @@
         "name": "recovery.img.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-368/recovery.img.gz",
         "size": 7664916,
-        "download_count": 15,
+        "download_count": 16,
         "content_type": "application/gzip",
         "created_at": "2026-12-31T16:04:44Z",
         "updated_at": "2026-12-31T16:05:09Z",
@@ -775,7 +775,7 @@
         "name": "rootfs.ext4.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-368/rootfs.ext4.gz",
         "size": 58151175,
-        "download_count": 17,
+        "download_count": 18,
         "content_type": "application/gzip",
         "created_at": "2026-12-31T16:05:13Z",
         "updated_at": "2026-12-31T16:06:12Z",
@@ -925,7 +925,7 @@
         "name": "bootimg.img.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-364/bootimg.img.gz",
         "size": 7648735,
-        "download_count": 72,
+        "download_count": 74,
         "content_type": "application/gzip",
         "created_at": "2026-12-31T12:44:38Z",
         "updated_at": "2026-12-31T12:44:47Z",
@@ -947,7 +947,7 @@
         "name": "manifest.json",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-364/manifest.json",
         "size": 4268,
-        "download_count": 169,
+        "download_count": 171,
         "content_type": "application/json",
         "created_at": "2026-12-31T12:45:41Z",
         "updated_at": "2026-12-31T12:45:42Z",
@@ -958,7 +958,7 @@
         "name": "manifest.sig",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-364/manifest.sig",
         "size": 64,
-        "download_count": 165,
+        "download_count": 167,
         "content_type": "application/pgp-signature",
         "created_at": "2026-12-31T12:45:43Z",
         "updated_at": "2026-12-31T12:45:43Z",
@@ -969,7 +969,7 @@
         "name": "recovery.img.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-364/recovery.img.gz",
         "size": 7648759,
-        "download_count": 68,
+        "download_count": 70,
         "content_type": "application/gzip",
         "created_at": "2026-12-31T12:45:44Z",
         "updated_at": "2026-12-31T12:45:56Z",
@@ -1002,7 +1002,7 @@
         "name": "rootfs.ext4.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-364/rootfs.ext4.gz",
         "size": 58060477,
-        "download_count": 70,
+        "download_count": 72,
         "content_type": "application/gzip",
         "created_at": "2026-12-31T12:46:00Z",
         "updated_at": "2026-12-31T12:46:47Z",
@@ -1075,8 +1075,8 @@
         "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/978011659"
       }
     ],
-    "mirror_downloads": 7,
-    "downloads": 67,
+    "mirror_downloads": 8,
+    "downloads": 68,
     "download_breakdown": {
       "tag": "baseline-364",
       "mirrors": "y1-community/y2linux-mirror",
@@ -1094,7 +1094,7 @@
           "name": "Y2Linux-1.0.0-beta.10.4.1-first-install-windows.zip",
           "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-364/Y2Linux-1.0.0-beta.10.4.1-first-install-windows.zip",
           "size": 263884808,
-          "downloads": 1
+          "downloads": 2
         },
         {
           "platform": "windows-legacy",
@@ -1152,7 +1152,7 @@
         "name": "bootimg.img.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-363/bootimg.img.gz",
         "size": 7649637,
-        "download_count": 222,
+        "download_count": 225,
         "content_type": "application/gzip",
         "created_at": "2026-12-30T18:45:13Z",
         "updated_at": "2026-12-30T18:45:23Z",
@@ -1174,7 +1174,7 @@
         "name": "manifest.json",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-363/manifest.json",
         "size": 4262,
-        "download_count": 728,
+        "download_count": 731,
         "content_type": "application/json",
         "created_at": "2026-12-30T18:45:47Z",
         "updated_at": "2026-12-30T18:45:47Z",
@@ -1185,7 +1185,7 @@
         "name": "manifest.sig",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-363/manifest.sig",
         "size": 64,
-        "download_count": 724,
+        "download_count": 727,
         "content_type": "application/pgp-signature",
         "created_at": "2026-12-30T18:45:48Z",
         "updated_at": "2026-12-30T18:45:49Z",
@@ -1196,7 +1196,7 @@
         "name": "recovery.img.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-363/recovery.img.gz",
         "size": 7649646,
-        "download_count": 212,
+        "download_count": 215,
         "content_type": "application/gzip",
         "created_at": "2026-12-30T18:45:50Z",
         "updated_at": "2026-12-30T18:46:13Z",
@@ -1229,7 +1229,7 @@
         "name": "rootfs.ext4.gz",
         "browser_download_url": "https://github.com/SchulzCode/Y2Linux/releases/download/baseline-363/rootfs.ext4.gz",
         "size": 58066401,
-        "download_count": 214,
+        "download_count": 217,
         "content_type": "application/gzip",
         "created_at": "2026-12-30T18:46:17Z",
         "updated_at": "2026-12-30T18:47:15Z",
@@ -1529,8 +1529,8 @@
         "url": "https://api.github.com/repos/SchulzCode/Y2Linux/releases/assets/972962960"
       }
     ],
-    "mirror_downloads": 7,
-    "downloads": 47,
+    "mirror_downloads": 8,
+    "downloads": 48,
     "download_breakdown": {
       "tag": "baseline-361",
       "mirrors": "y1-community/y2linux-mirror",
@@ -1548,7 +1548,7 @@
           "name": "Y2Linux-1.0.0-beta.10.3.2-first-install-windows.zip",
           "url": "https://github.com/y1-community/y2linux-mirror/releases/download/baseline-361/Y2Linux-1.0.0-beta.10.3.2-first-install-windows.zip",
           "size": 263701465,
-          "downloads": 1
+          "downloads": 2
         },
         {
           "platform": "windows-legacy",

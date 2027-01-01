@@ -1,5 +1,106 @@
 [
   {
+    "id": 506108895,
+    "tag_name": "v0.1.2",
+    "name": "Sonora Pocket 0.1.2",
+    "body": "Sonora Pocket 0.1.2 plays more music on \"This device,\" makes playlists quick to edit, and shows how much battery each style uses.\n\n## What's new\n\n* More music services now play on This device.\n* If Wi-Fi drops while This device is playing, the music picks up again once it's back: a song from the same spot, a station live. Before, the song was skipped and a station just stopped. After three minutes without Wi-Fi it gives up, but it keeps your place for the next time you press Play.\n* This device's queue has Edit Queue, Save Queue, and Clear Queue, like a speaker's.\n* Songs you move or remove in a playlist change on the screen right away. If the speaker turns a change down, it's undone and you're told why.\n* The Style page describes each style and shows how much battery it uses. The rating depends on your Maximum Frame Rate setting.\n* Covers have rounded corners, artists are in circles, and large covers have a soft shadow, all to match Sonora's CR300 theme.\n* The letters for jumping through a long list come up only when you *really* spin the wheel. Before it was too sensitive and they'd pop up during ordinary scrolling. Press OK to go to the letter on the screen, or just stop scrolling.\n* A queue of more than 100 songs opens at the song that's playing.\n* When a speaker can't play something, more of the messages say why in regular human language. Some used to show only a code, like ERROR_CANT_REACH_SERVER.\n* Updates are smaller: about 20 MB from now on instead of 35. This one is 51 MB, because it also updates the player's copy of Python.\n\n## Fixes\n\n* When rooms were grouped from another app, the Home screen could switch to a different room by itself. Your next press of Play or a volume button then went to that room.\n* If the room you chose drops out for a while, for example because its speaker restarts, the player goes back to it once it returns. It used to stay on another room.\n* Long lists scroll smoothly, even with tens of thousands of songs (#6). Thanks to @complexsplit for reporting it.\n* Album art from music services loads faster (#7). Thanks to @complexsplit for reporting it.\n* Spinning through a long list takes less work (#8). Thanks to @complexsplit for reporting it.\n* Night Cab takes a little less work to draw (#5). Thanks again to @complexsplit.\n* A press could get lost if it was sent about five seconds after the one before. That was rare, but it's fixed.\n* A song left paused on This device for hours goes on from where you paused it. It used to say the song couldn't be played and move on to the next one.\n* When This device comes to a song it can't play, it goes on to the next one and tells you which it skipped. It used to stop there while the screen said it was still playing.\n* On This device, pressing Next twice goes two songs ahead, and Pause and Stop work while a song is loading. Those presses used to get lost.\n* A song picked from This device's queue right after you turn on the player is the one that plays. It used to play the song from last time.\n* Songs and podcasts in MP4 format start much sooner on This device. They used to be downloaded whole first.\n* Some stations showed no song titles on This device, like SomaFM's Groove Salad, and some didn't play at all. Both are fixed.\n* Adding music to This device's empty queue no longer starts it. Press Play when you're ready, as on a speaker.\n* A room you had paused could start playing again by itself if a station had just had trouble with a song.\n* Pandora could refuse to open, and Amazon Music could be missing most of its rows, when the sign-in your speakers hold for them had expired. The player now renews it.\n* On S2 systems, Nova, Smooth, FIVEAA, and Star 104.5 now start a sign-in, which they used to refuse. The QR code for JazzGroove.org leads to its sign-in page; it used to lead to the page for new accounts.\n* A music service you have two accounts with can be searched, and its favorites open right after you turn on the player.\n* When you pick music for an alarm, you see what that alarm's own room can play.\n* Info & Options for a song playing from a queue now has Album Info and Artist Info.\n* Twelve styles, like First Snow, were drawn more often at 30 or 15 fps than at 60, which wasted battery.\n* The cover moves smoothly between Now Playing and its menu, and it no longer flashes when you open a song's choices.\n* After a restart, a station's logo no longer takes the place of a song's own cover.\n* The wheel no longer slips from Edit Queue, Save Queue, or Clear Queue to the last song when the list is refreshed. Pressing OK then played that song.\n* You can delete a favorite whose music service is gone.\n\n## Files\n\n### Innioasis Y2\n\n- `sonora-pocket-y2-0.1.2.zip` is for installing from a computer. It puts Sonora Pocket and Y2Linux 1.0 Beta 9.3.73 on the player. Updater CE downloads it for you: follow [devices/y2/INSTALL.md](https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md).\n- `sonora-pocket-y2-update-0.1.2.zip` is the update players install by themselves. You don't need to download it.\n\nSonora Pocket is free software under AGPL-3.0-only. It is not affiliated with Sonos, Inc. or Innioasis.\n",
+    "draft": false,
+    "prerelease": false,
+    "created_at": "2027-01-01T04:03:09Z",
+    "published_at": "2027-01-01T04:05:22Z",
+    "html_url": "https://github.com/Bretteroo/SonoraPocket/releases/tag/v0.1.2",
+    "icon_url": "https://sonoracontroller.com/pocket/img/pocket-icon.png",
+    "icon_dark_url": "",
+    "assets": [
+      {
+        "id": 981732211,
+        "name": "sonora-pocket-y2-0.1.2.zip",
+        "browser_download_url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.1.2/sonora-pocket-y2-0.1.2.zip",
+        "size": 175844664,
+        "download_count": 3,
+        "content_type": "application/zip",
+        "created_at": "2027-01-01T04:03:45Z",
+        "updated_at": "2027-01-01T04:05:21Z",
+        "url": "https://api.github.com/repos/Bretteroo/SonoraPocket/releases/assets/981732211"
+      },
+      {
+        "id": 981732205,
+        "name": "sonora-pocket-y2-update-0.1.2.zip",
+        "browser_download_url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.1.2/sonora-pocket-y2-update-0.1.2.zip",
+        "size": 51078384,
+        "download_count": 8,
+        "content_type": "application/zip",
+        "created_at": "2027-01-01T04:03:45Z",
+        "updated_at": "2027-01-01T04:04:39Z",
+        "url": "https://api.github.com/repos/Bretteroo/SonoraPocket/releases/assets/981732205"
+      }
+    ],
+    "mirror_downloads": 8,
+    "downloads": 19,
+    "download_breakdown": {
+      "tag": "v0.1.2",
+      "mirrors": "y1-community/sonorapocket-mirror",
+      "firmware": [
+        {
+          "name": "sonora-pocket-y2-0.1.2.zip",
+          "url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.1.2/sonora-pocket-y2-0.1.2.zip",
+          "downloads": 4,
+          "mirror_downloads": 1
+        },
+        {
+          "name": "sonora-pocket-y2-update-0.1.2.zip",
+          "url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.1.2/sonora-pocket-y2-update-0.1.2.zip",
+          "downloads": 9,
+          "mirror_downloads": 1
+        }
+      ],
+      "portable": [
+        {
+          "platform": "windows",
+          "name": "sonora-pocket-y2-0.1.2-windows.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.2/sonora-pocket-y2-0.1.2-windows.zip",
+          "size": 366157574,
+          "downloads": 1
+        },
+        {
+          "platform": "windows-legacy",
+          "name": "sonora-pocket-y2-0.1.2-windows-legacy.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.2/sonora-pocket-y2-0.1.2-windows-legacy.zip",
+          "size": 251250592,
+          "downloads": 1
+        },
+        {
+          "platform": "linux",
+          "name": "sonora-pocket-y2-0.1.2-linux.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.2/sonora-pocket-y2-0.1.2-linux.zip",
+          "size": 478094812,
+          "downloads": 1
+        },
+        {
+          "platform": "linux-arm64",
+          "name": "sonora-pocket-y2-0.1.2-linux-arm64.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.2/sonora-pocket-y2-0.1.2-linux-arm64.zip",
+          "size": 302997882,
+          "downloads": 1
+        },
+        {
+          "platform": "linux-legacy",
+          "name": "sonora-pocket-y2-0.1.2-linux-legacy.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.2/sonora-pocket-y2-0.1.2-linux-legacy.zip",
+          "size": 249664877,
+          "downloads": 1
+        },
+        {
+          "platform": "macos",
+          "name": "sonora-pocket-y2-0.1.2-macos.zip",
+          "url": "https://github.com/y1-community/sonorapocket-mirror/releases/download/v0.1.2/sonora-pocket-y2-0.1.2-macos.zip",
+          "size": 285667458,
+          "downloads": 1
+        }
+      ]
+    }
+  },
+  {
     "id": 501723059,
     "tag_name": "v0.1.1",
     "name": "Sonora Pocket 0.1.1",
@@ -17,7 +118,7 @@
         "name": "sonora-pocket-y2-0.1.1.zip",
         "browser_download_url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.1.1/sonora-pocket-y2-0.1.1.zip",
         "size": 221599013,
-        "download_count": 43,
+        "download_count": 47,
         "content_type": "application/zip",
         "created_at": "2026-12-29T01:38:38Z",
         "updated_at": "2026-12-29T01:41:05Z",
@@ -28,7 +129,7 @@
         "name": "sonora-pocket-y2-update-0.1.1.zip",
         "browser_download_url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.1.1/sonora-pocket-y2-update-0.1.1.zip",
         "size": 74034397,
-        "download_count": 47,
+        "download_count": 48,
         "content_type": "application/zip",
         "created_at": "2026-12-29T01:38:38Z",
         "updated_at": "2026-12-29T01:39:45Z",
@@ -36,7 +137,7 @@
       }
     ],
     "mirror_downloads": 8,
-    "downloads": 98,
+    "downloads": 103,
     "download_breakdown": {
       "tag": "v0.1.1",
       "mirrors": "y1-community/sonorapocket-mirror",
@@ -44,13 +145,13 @@
         {
           "name": "sonora-pocket-y2-0.1.1.zip",
           "url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.1.1/sonora-pocket-y2-0.1.1.zip",
-          "downloads": 44,
+          "downloads": 48,
           "mirror_downloads": 1
         },
         {
           "name": "sonora-pocket-y2-update-0.1.1.zip",
           "url": "https://github.com/Bretteroo/SonoraPocket/releases/download/v0.1.1/sonora-pocket-y2-update-0.1.1.zip",
-          "downloads": 48,
+          "downloads": 49,
           "mirror_downloads": 1
         }
       ],
