@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Media Sync: music and videos from your own servers, in one app - Innioasis Updater</title>
+  <meta name="description" content="Media Sync: music and videos from your own servers, in one app Status: accepted by the owner, 2027-01-01. Steps 1 to 3 are built: music and the new look, then movies and">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-planning-media-sync-app-plan.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Media Sync: music and videos from your own servers, in one app - Innioasis Updater">
+  <meta property="og:description" content="Media Sync: music and videos from your own servers, in one app Status: accepted by the owner, 2027-01-01. Steps 1 to 3 are built: music and the new look, then movies and">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-planning-media-sync-app-plan.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Media Sync: music and videos from your own servers, in one app - Innioasis Updater">
+  <meta name="twitter:description" content="Media Sync: music and videos from your own servers, in one app Status: accepted by the owner, 2027-01-01. Steps 1 to 3 are built: music and the new look, then movies and">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-planning-media-sync-app-plan.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-planning-media-sync-app-plan.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Media Sync: music and videos from your own servers, in one app</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="media-sync-music-and-videos-from-your-own-servers-in-one-app">Media Sync: music and videos from your own servers, in one app</h1>
+<p>Status: accepted by the owner, 2027-01-01. Steps 1 to 3 are built: music and the new look, then movies and shows with 1.0 Beta 10.5. Checked against Y2Linux <code>fb89b7c2</code> and Y2Reborn <code>064e5296</code> (1.0 Beta 10.4.7).</p>
+<h2 id="goal">Goal</h2>
+<p>Somebody with a Jellyfin, Navidrome or similar server installs one app from Get Apps, connects it with as little typing as possible, and has chosen music and videos offline in Reborn. They can see in Reborn what came from a sync app. A new service is an app update, not a system release.</p>
+<h2 id="what-changed-from-the-first-version">What changed from the first version</h2>
+<table><thead><tr><th>The owner&#x27;s wish</th><th>What it means</th></tr></thead><tbody><tr><td>Music and videos in one app</td><td>New permission <code>video</code> in Y2Linux, so a system release. The app is called Media Sync</td></tr><tr><td>Simplest way to connect</td><td>Each service gets its own easiest way: find the server, approve a code, or fill in a form on the phone</td></tr><tr><td>New services are easy to add</td><td>One file and one line for each; the pages build themselves from what a service says it can do</td></tr><tr><td>A mark in Reborn</td><td>A small change in Reborn. It works for every sync app, not only this one</td></tr></tbody></table>
+<h2 id="connecting">Connecting</h2>
+<table><thead><tr><th>Service</th><th>What the owner does</th><th>Typing on the player</th></tr></thead><tbody><tr><td><strong>Jellyfin</strong></td><td>Choose the server found in the home network, approve the shown code in Jellyfin on the phone</td><td>None</td></tr><tr><td><strong>Navidrome and other Subsonic servers</strong></td><td>Scan the QR code, fill in address, user and password on the phone</td><td>None</td></tr><tr><td><strong>Plex</strong> (later)</td><td>Enter the shown code at plex.tv/link, choose the server</td><td>None</td></tr><tr><td><strong>Emby</strong> (later)</td><td>Like Subsonic</td><td>None</td></tr></tbody></table>
+<p><strong>When the easy way doesn&#x27;t work,</strong> the app goes on to the next one by itself:</p>
+<ul><li>Jellyfin not found (away from home, or in Docker with its usual network): write the address, by phone or wheel.</li><li>Codes switched off on the Jellyfin server: user and password.</li><li>No phone at hand: everything can be written with the wheel.</li></ul>
+<p><strong>The phone form.</strong> The player shows a QR code; the phone opens a small page from the player in the same Wi-Fi. The page is there only while the QR code is shown, and only for the link in it. Two ways to protect it:</p>
+<table><thead><tr><th></th><th>For</th><th>Against</th></tr></thead><tbody><tr><td><code>http</code> (proposed)</td><td>Opens at once</td><td>The password crosses the home Wi-Fi unencrypted, as with every server at home without <code>https</code>. The page says so</td></tr><tr><td><code>https</code> with the player&#x27;s own certificate</td><td>Encrypted</td><td>Every browser shows a large warning first; a large library in the app. Audiobook Sync does it this way</td></tr></tbody></table>
+<p>It is built as a part of the SDK, so other apps can use it too.</p>
+<p><strong>To try early on the player:</strong> finding servers (a UDP broadcast) and receiving the phone&#x27;s page. Apps may open sockets of their own, but no app in the store does either yet.</p>
+<h2 id="pages">Pages</h2>
+<pre><code class="language-text">Media Sync                     Home Jellyfin
+  Sync Now        Last: 2 h ago  Sync This Server
+  Home Jellyfin   412 songs      Playlists         3 chosen
+  Navidrome       Not synced yet Artists, Albums   5 chosen
+  Add Server                     Movies, Shows     (with step 5)
+  Settings                       Account, Remove Server</code></pre>
+<ul><li><strong>Version 2 looks like Reborn:</strong> rows at the left and a card about the row in focus at the right, covers when choosing and while it<p>syncs. The look is in the SDK (<code>y2reborn.h</code>), so other apps can have it too.</p></li><li><strong>Music:</strong> playlists, favorites, artists, albums. A chosen artist includes albums added later.</li><li><strong>Videos:</strong> films and shows. For a show: all episodes, or only the next unwatched ones (3, 5 or 10).</li><li>A server shows only what it has: no Videos for Navidrome.</li><li><strong>Settings:</strong> where to save, audio format, video quality. Good without being opened.</li></ul>
+<h2 id="videos">Videos</h2>
+<p>The screen is 480×360, and the player can&#x27;t show HEVC or AV1. So the app decides for each video:</p>
+<table><thead><tr><th>The file on the server</th><th>What is loaded</th></tr></thead><tbody><tr><td>H.264 or Xvid, a sound format the player knows, and small</td><td>The original</td></tr><tr><td>Anything else</td><td>The server converts it: H.264 and AAC, 360 lines, about 1 Mbit/s. A two-hour film is then under 1 GB</td></tr></tbody></table>
+<p>Text subtitles come along as <code>.srt</code>. Two things are open and get tried before the rest is built:</p>
+<ol><li><strong>Did a converted file arrive whole?</strong> Its size isn&#x27;t known beforehand. If the server&#x27;s converter stops early, the app has to notice.</li><li><strong>Does Reborn seek properly</strong> in a file converted this way?</li></ol>
+<p>Converting is as fast as the server is, which can be slow on a small one. Only services with videos get this; Jellyfin is the first.</p>
+<h2 id="y2linux-the-permission-video">Y2Linux: the permission <code>video</code></h2>
+<ul><li>Like <code>music</code>, with a folder of its own: <code>App Videos/&lt;id&gt;</code> on each storage, written by the session daemon and never by the app.</li><li>Allowed kinds: what Reborn plays (<code>mp4 m4v mov mkv webm avi</code>), subtitles (<code>srt ass ssa vtt</code>) and pictures.</li><li>A permission of its own, not a silent addition to <code>music</code>: the owner is told before installing.</li><li>It is interface 6. Number 5 is taken by the <code>listening</code> permission, built but not released.</li><li>Files over 4 GB don&#x27;t fit on a FAT32 card: the app says so before loading.</li></ul>
+<p>The feature baseline says for Videos &quot;no new sources, apps or import paths&quot;. The owner&#x27;s wish of 2027-01-01 changes that line.</p>
+<h2 id="reborn-where-a-file-comes-from">Reborn: where a file comes from</h2>
+<p>Files of apps lie in <code>App Music/&lt;id&gt;</code> and <code>App Videos/&lt;id&gt;</code>. So Reborn can tell by the path alone: no tags are changed, the library stays as it is, and music synced before the update gets its mark too.</p>
+<table><thead><tr><th>Where</th><th>What is shown</th></tr></thead><tbody><tr><td>Song Info, and the same for videos</td><td>A line <strong>Synced by: Media Sync</strong></td></tr><tr><td>Song and video lists</td><td>A small cloud icon at the end of the row</td></tr><tr><td>Albums, playlists, shows</td><td>The same icon when everything in it was synced</td></tr><tr><td>Now Playing</td><td>Nothing: it is full, and the skins design it</td></tr></tbody></table>
+<ul><li>The name comes from the installed apps. If the app was removed: &quot;Synced by an app&quot;.</li><li>A file that the owner moves to another folder loses the mark. That is right: no sync will touch it any more.</li><li>No new setting. The icon has to look right in every skin, so the previews of all shipped skins are checked.</li></ul>
+<h2 id="how-a-new-service-is-added">How a new service is added</h2>
+<p>Each service fills in one description, and everything else follows from it:</p>
+<pre><code class="language-c">const service jellyfin = {
+    .id = &quot;jellyfin&quot;, .name = &quot;Jellyfin&quot;,
+    .has = MUSIC | VIDEOS,
+    .connect = {FIND_SERVER, APPROVE_CODE, PASSWORD},     /* easiest first */
+    ...                                                   /* sign in, lists, files, sign out */
+};</code></pre>
+<ol><li>Write <code>services/&lt;name&gt;.c</code>, and add one line to the list of services.</li><li>Write its small test server. <strong>The same tests run for every service:</strong> wrong login, empty and huge lists, a server that stops.</li><li>Publish the app. The store offers the update; servers, choices and files stay as they are.</li></ol>
+<p>People can send a service as a pull request with only that file and its test. **Services that are loaded separately, as plug-ins, are not proposed:** the store checks and signs whole apps, and an update does the same with less that can go wrong.</p>
+<p>Changes to the example&#x27;s <code>service.h</code>: headers with each download (Jellyfin wants its token there), the ways to connect, paged lists with a search, and videos.</p>
+<h2 id="rules-for-several-servers">Rules for several servers</h2>
+<ul><li><strong>A folder for each server,</strong> for example <code>App Music/media-sync/&lt;server&gt;/Artist/Album/01 Song.flac</code>. Names such as <code>Audiobooks</code> and<p><code>Podcasts</code> are refused, because Reborn would move the music to those shelves.</p></li><li><strong>Each server has its own selection, index and clean-up.</strong> One that is off or answers with an error never makes songs look unwanted.</li><li><strong>The same album on two servers is loaded twice.</strong> Matching across servers goes wrong too easily.</li><li><strong>About 15,000 songs in total:</strong> the player lists 20,000 entries for each app and storage, folders and covers included.</li></ul>
+<h2 id="not-in-this-app">Not in this app</h2>
+<ul><li><strong>Audiobooks:</strong> <a href="https://github.com/SchulzCode/Y2Reborn/issues/371" target="_blank" rel="noopener noreferrer">Audiobook Sync</a> is submitted and covers Audiobookshelf and BookOrbit.</li><li><strong>Sync in the background.</strong> The app has to be open, the screen may be off, and Reborn&#x27;s music stops meanwhile.</li><li><strong>Streaming,</strong> and services such as Spotify or YouTube.</li><li><strong>Watched and played sent back to the server.</strong> Apps can&#x27;t read that from Reborn, and <code>listening</code> is refused together with <code>network</code>.<p>So &quot;next unwatched&quot; goes by what the server knows.</p></li></ul>
+<h2 id="steps">Steps</h2>
+<p>Version 2 of the app is the new look, without videos; the videos come with version 3.</p>
+<table><thead><tr><th>Step</th><th>Result</th><th>System release?</th></tr></thead><tbody><tr><td>1. Try the unknowns</td><td>Finding servers, phone form, a converted video: each tried on the player</td><td>No</td></tr><tr><td>2. Music</td><td>Several servers, Subsonic and Jellyfin, easy connecting. <strong>Version 1 in the store</strong>, runs on Beta 10.1 and later</td><td>No</td></tr><tr><td>3. The mark</td><td>Song Info and icons in Reborn</td><td>Yes</td></tr><tr><td>4. <code>video</code> permission</td><td>Y2Linux, SDK and simulator</td><td>Yes, the same one as step 3</td></tr><tr><td>5. Videos</td><td>Jellyfin films and shows. <strong>Version 3 in the store</strong>, needs that release</td><td>No</td></tr><tr><td>6. Plex, then Emby</td><td>One file each</td><td>No</td></tr></tbody></table>
+<p>Before step 6: whether downloads by other apps need Plex Pass or Emby Premiere has to be tried on real servers.</p>
+<p><strong>Checks on the player:</strong> both services with the screen off; Wi-Fi lost and back; Back and exit in the middle; library and marks afterwards; a film of two hours; full SD card; SD card pulled during a sync (needs the owner); battery use of a long sync.</p>
+<h2 id="results-2027-01-01">Results, 2027-01-01</h2>
+<p><strong>Step 1, on the owner&#x27;s player (build 379) and a temporary Jellyfin 12.4:</strong> see the entry in <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fplanning%2Froadmap-gap-audit.md">roadmap-gap-audit.md</a>. Found on the way: Jellyfin keeps one sign-in for each device id, so every server added gets an id of its own.</p>
+<p><strong>Step 2, on the player:</strong> an album from the public Navidrome demo over Wi-Fi. Most of it ran with the screen off, and it went on by itself after 7 s without Wi-Fi. Songs were in the library after leaving; removing the server with its music took all of it away. An update of the app keeps its servers.</p>
+<p><strong>In the simulator:</strong> the same tests for both services, plus a real Jellyfin 12.4 (playlists, favorites, an artist, MP3, something deleted).</p>
+<p><strong>Owed:</strong> Jellyfin from the player itself with a code; the QR code scanned by a real phone; a large library; the SD card pulled during a sync; a full SD card; battery use of a long sync.</p>
+<p><strong>Version 2, on the player with the public Navidrome demo:</strong> browsing playlists with covers, a sync of an album with the screen off for half a minute, stopping and going on, the result and the start page. The app takes 11 MB of memory. An app learns neither the time zone nor the battery, so there is no clock and no battery in its title line.</p>
+<p><strong>Steps 3 to 5, in the simulator with a real Jellyfin 12.4 (version 3 of the app):</strong> two films and the next three episodes of a show. HEVC and large files came converted to 480×270, small H.264 as it was, each with its picture, text subtitles beside it. A second sync loaded nothing. Two episodes marked as watched on the server: the app asked, removed both and brought the next two. With the converter killed in the middle the film was not kept, and came whole the next time.</p>
+<p><strong>Left out:</strong> what was watched on the player is not reported to the server, because an app can&#x27;t see it. Albums are marked when every song in them is synced.</p>
+<h2 id="decisions">Decisions</h2>
+<p>The owner accepted all four proposals on 2027-01-01.</p>
+<table><thead><tr><th>#</th><th>Question</th><th>Proposal</th></tr></thead><tbody><tr><td>1</td><td>Name and id? The id can&#x27;t change later</td><td><strong>Media Sync</strong>, <code>media-sync</code></td></tr><tr><td>2</td><td>Music first, videos as an update?</td><td>Yes. Music needs no system release and doesn&#x27;t have to wait</td></tr><tr><td>3</td><td>Phone form over <code>http</code>?</td><td>Yes, with the note on the page</td></tr><tr><td>4</td><td>Icon in lists, or only the line in Song Info?</td><td>Both</td></tr></tbody></table>
+<p>Before step 2, <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fplanning%2Froadmap-gap-audit.md">roadmap-gap-audit.md</a> gets an entry: the one of 2026-12-29 says &quot;no sync service of our own&quot;. <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2FFEATURE-BASELINE.md">FEATURE-BASELINE.md</a> changes with step 4.</p></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

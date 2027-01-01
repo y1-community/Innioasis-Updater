@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Y2Linux 1.0 Beta 10.4.10: Wi-Fi no longer interrupts Bluetooth - Innioasis Updater</title>
+  <meta name="description" content="Y2Linux 1.0 Beta 10.4.10: Wi-Fi no longer interrupts Bluetooth Release 1.0.0-beta.10.4.10 , Y2Reborn 1.0.0-beta.10.4.10 , kernel 6.18.71-y2linux-1.0.0-beta.10.4.10 , upda">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-10.4.10.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Y2Linux 1.0 Beta 10.4.10: Wi-Fi no longer interrupts Bluetooth - Innioasis Updater">
+  <meta property="og:description" content="Y2Linux 1.0 Beta 10.4.10: Wi-Fi no longer interrupts Bluetooth Release 1.0.0-beta.10.4.10 , Y2Reborn 1.0.0-beta.10.4.10 , kernel 6.18.71-y2linux-1.0.0-beta.10.4.10 , upda">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-10.4.10.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Y2Linux 1.0 Beta 10.4.10: Wi-Fi no longer interrupts Bluetooth - Innioasis Updater">
+  <meta name="twitter:description" content="Y2Linux 1.0 Beta 10.4.10: Wi-Fi no longer interrupts Bluetooth Release 1.0.0-beta.10.4.10 , Y2Reborn 1.0.0-beta.10.4.10 , kernel 6.18.71-y2linux-1.0.0-beta.10.4.10 , upda">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-10.4.10.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-10.4.10.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Y2Linux 1.0 Beta 10.4.10: Wi-Fi no longer interrupts Bluetooth</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="y2linux-10-beta-10410-wi-fi-no-longer-interrupts-bluetooth">Y2Linux 1.0 Beta 10.4.10: Wi-Fi no longer interrupts Bluetooth</h1>
+<p>Release <code>1.0.0-beta.10.4.10</code>, Y2Reborn <code>1.0.0-beta.10.4.10</code>, kernel <code>6.18.71-y2linux-1.0.0-beta.10.4.10</code>, update sequence 28400, root <code>2026.08-platform-v1.399</code>. GitHub release <code>baseline-379</code> (build 379). Previous release: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-10.4.7.md">Beta 10.4.7</a>. 10.4.8 and 10.4.9 were test builds and are contained in this one.</p>
+<p>This report is written for people who use the player. A short technical appendix is at the end.</p>
+<h2 id="in-short">In short</h2>
+<ul><li><strong>Turning on Wi-Fi</strong> no longer interrupts music over Bluetooth.</li><li><strong>A song you continue after starting the player</strong> now counts: in the listening history, its play count and Last.fm.</li><li><strong>Apps can show what you played,</strong> if you allow it. Such an app reads your songs and when you played them. It can&#x27;t change<p>anything, doesn&#x27;t see favorites, playlists or the wishlist, and isn&#x27;t allowed to use the internet. No app in the store uses it yet.</p></li></ul>
+<h2 id="how-it-was-tested">How it was tested</h2>
+<ul><li>The platform gate, the platform&#x27;s and Reborn&#x27;s tests and the release image tests passed.</li><li>Installed over the air on the developer&#x27;s player (ST7701S display panel), then restarted; the player&#x27;s own checks passed.</li><li>With AirPods (AAC), an earlier build with the same Wi-Fi fix turned Wi-Fi on 12 times: the longest gap in sending was 0.04 s, before<p>the fix 0.7 s. On this build Wi-Fi came on three times during music without a gap.</p></li><li>An app with the new permission was opened and left with a library of 5,345 songs. An app that also wants the internet was refused.</li><li><strong>Not tested on a player:</strong> other Bluetooth headphones and cars, a library of 20,000 songs with such an app, a night asleep, battery<p>use, and players with the GC9503V display panel.</p></li></ul>
+<h2 id="updating">Updating</h2>
+<p>Settings → System → Software Update → <strong>Update Now</strong>. Everything stays.</p>
+<h2 id="known-issues">Known issues</h2>
+<ul><li>Everything listed for <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-10.4.7.md%23known-issues&amp;anchor=known-issues">Beta 10.4.7</a> still applies, except the interruption when Wi-Fi turns on.</li></ul>
+<h2 id="technical-appendix">Technical appendix</h2>
+<ul><li>The Wi-Fi driver waited for the chip in a loop that never gave the processor away while it loaded its firmware. It sleeps now, and<p>lets other work run between two pieces.</p></li><li>Program interface 5: the permission <code>listening</code> (<a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fplanning%2FAPP-LISTENING-PLAN.md">plan</a>). The copy an app reads is in memory and<p>is deleted when Reborn is back.</p></li><li>No change to memory, partitions or the format of stored data.</li><li>Images built from Linux <code>c5446181</code>, Reborn <code>fd27f81a</code>.</li></ul></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+

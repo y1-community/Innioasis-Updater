@@ -171,6 +171,22 @@ static bool go_on(void *with, int64_t have, int64_t all) {
     return !g-&gt;stop &amp;&amp; !g-&gt;end;
 }</code></pre>
 <p>Around it: <code>y2_keep_awake(p, true)</code> before the first file and <code>false</code> after the last, on every way out. Otherwise the player sleeps in the middle, or never again while the app is open.</p>
+<h2 id="what-was-played-most">What was played most</h2>
+<p><code>from</code> and <code>until</code> are days of local time, counted from 1970: <code>(at + zone) / 86400</code>. Skipped songs don&#x27;t count, and neither do those stopped before the half.</p>
+<pre><code class="language-c">/* The song played most in these days, or -1; `times` has room for one number for each song. */
+static int most_played(const y2_listening *l, int64_t from, int64_t until, int *times) {
+    int best = -1;
+    memset(times, 0, (size_t)l-&gt;song_count * sizeof(*times));
+    for (int i = 0; i &lt; l-&gt;play_count; i++) {
+        const y2_played *one = &amp;l-&gt;plays[i];
+        int64_t day = (one-&gt;at + one-&gt;zone) / 86400;
+        bool heard = one-&gt;end == Y2_FINISHED || (one-&gt;end == Y2_STOPPED &amp;&amp; one-&gt;heard * 2 &gt;= l-&gt;songs[one-&gt;song].seconds);
+        if (!one-&gt;at || day &lt; from || day &gt; until || !heard) continue;
+        times[one-&gt;song]++;
+        if (best &lt; 0 || times[one-&gt;song] &gt; times[best]) best = one-&gt;song;
+    }
+    return best;
+}</code></pre>
 <h2 id="logic-you-can-test-without-a-player">Logic you can test without a player</h2>
 <p>Put what thinks (rules of a game, comparing two lists, reading an answer) into files that don&#x27;t call the SDK. A plain C program can then check them in a second:</p>
 <pre><code>my-app/              the repository

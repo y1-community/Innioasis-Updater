@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apps may read the listening history: the listening permission - Innioasis Updater</title>
+  <meta name="description" content="Apps may read the listening history: the listening permission Status: phases 0 to 2 built on 2027-01-01, released in 1.0 Beta 10.4.10; measured on a player the same day r">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-planning-app-listening-plan.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Apps may read the listening history: the listening permission - Innioasis Updater">
+  <meta property="og:description" content="Apps may read the listening history: the listening permission Status: phases 0 to 2 built on 2027-01-01, released in 1.0 Beta 10.4.10; measured on a player the same day r">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-planning-app-listening-plan.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Apps may read the listening history: the listening permission - Innioasis Updater">
+  <meta name="twitter:description" content="Apps may read the listening history: the listening permission Status: phases 0 to 2 built on 2027-01-01, released in 1.0 Beta 10.4.10; measured on a player the same day r">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-planning-app-listening-plan.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-planning-app-listening-plan.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Apps may read the listening history: the listening permission</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="apps-may-read-the-listening-history-the-listening-permission">Apps may read the listening history: the <code>listening</code> permission</h1>
+<p>Status: phases 0 to 2 built on 2027-01-01, released in 1.0 Beta 10.4.10; measured on a player the same day (results in the <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fplanning%2Froadmap-gap-audit.md">audit</a>). Checked against Y2Linux <code>fb89b7c2</code> (1.0 Beta 10.4.7) and Y2Reborn <code>main</code> of the same day. First user: <a href="https://github.com/SchulzCode/Y2Reborn/issues/416" target="_blank" rel="noopener noreferrer">Listening Stats</a>.</p>
+<h2 id="goal">Goal</h2>
+<p>An app can show what was played, for how long and when, from the data Reborn records since Beta 10.4. It can&#x27;t change that data, and the data doesn&#x27;t leave the player.</p>
+<p><code>.scrobbler.log</code> stays what it is: a file to pass plays on to Last.fm. It has no heard time, skips, genre, album artist or time zone.</p>
+<h2 id="decisions">Decisions</h2>
+<p>Proposed, and accepted with the owner&#x27;s &quot;build the listening permission like you planned&quot; (2027-01-01).</p>
+<table><thead><tr><th>#</th><th>Question</th><th>Proposal</th></tr></thead><tbody><tr><td>1</td><td>A new permission inside the 1.0 feature freeze?</td><td>Yes; the audit entry records it</td></tr><tr><td>2</td><td>May an app have <code>listening</code> and <code>network</code> together?</td><td>No, for now. Then &quot;it stays on the player&quot; in <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2FFOR-YOU.md">FOR-YOU.md</a> stays true for every app without full access. Can be opened later, for example for ListenBrainz</td></tr><tr><td>3</td><td>Does it include songs that were never played?</td><td>Yes. &quot;Not played yet&quot; needs them, and Reborn already knows the tags of every format</td></tr></tbody></table>
+<h2 id="a-copy-not-the-database">A copy, not the database</h2>
+<p>The app gets a read-only copy with chosen fields, made by Reborn. It never gets <code>listening.db</code> itself:</p>
+<ul><li>The database also holds hearts, Less Like This, the wishlist, playlist names and Last.fm&#x27;s answers. An app needs none of them.</li><li>Its tables may change with any version of Reborn. A fixed format keeps apps working.</li><li>SQLite is not in the SDK, and a database in WAL mode can&#x27;t simply be handed over as one read-only file.</li><li>The platform would have to know Reborn&#x27;s tables.</li></ul>
+<h2 id="what-an-app-gets">What an app gets</h2>
+<p>In the SDK, <code>&quot;api&quot;: 5</code>:</p>
+<pre><code class="language-c">/* ---- What was played: permission &quot;listening&quot; ---- */
+
+typedef struct {
+    const char *artist, *title, *album, *album_artist, *genre;   /* &quot;&quot; when not known */
+    const char *path;                /* &quot;sd/Artist/01 Song.flac&quot; for y2_open_file(), or &quot;&quot; when it is gone */
+    int year, seconds;               /* 0: not known */
+} y2_song;
+
+typedef enum { Y2_STOPPED, Y2_FINISHED, Y2_SKIPPED } y2_play_end;
+
+typedef struct {
+    int song;                        /* in songs[] */
+    int64_t at;                      /* when it began, seconds since 1970, UTC; 0: the clock wasn&#x27;t set */
+    int zone;                        /* local time was this many seconds ahead of UTC */
+    int heard;                       /* seconds that were really heard */
+    y2_play_end end;
+} y2_played;
+
+typedef struct {
+    const y2_song *songs;   int song_count;      /* on the player now, and those played that are gone */
+    const y2_played *plays; int play_count;      /* oldest first, skipped ones too */
+    int zone;                                    /* local time now */
+    bool recording;                              /* Learn from What I Play is on */
+} y2_listening;
+
+/* Everything in one piece, for y2_listening_free(); NULL with errno set. No plays yet is no error. */
+y2_listening *y2_listening_read(y2_program *);
+void y2_listening_free(y2_listening *);</code></pre>
+<p>Songs without a play are in <code>songs</code> with no entry in <code>plays</code>. Reading a cover still needs <code>files</code>.</p>
+<p><strong>Left out:</strong> hearts, Less Like This, wishlist, playlist names, where a song was played from, sittings, screen, Bluetooth, speaker and lyrics. A field can be added later; one that was given can&#x27;t be taken back. Plays imported from Last.fm are left out as well: they have no heard time.</p>
+<h2 id="how-it-gets-there">How it gets there</h2>
+<ol><li>The owner opens an app. Reborn knows its permissions. With <code>listening</code>, it notes that a copy is wanted.</li><li>The session ends Reborn, as today. Reborn writes the song that was playing into the history first (<code>for_you/mod.rs</code>, <code>settle</code>), then<p>the copy. So the last song is in it, and nothing can change until the app is left.</p></li><li>The copy is <code>/run/y2/listening</code> (0600, in memory, named in <code>y2p-contract</code>), written beside and renamed. An old one is deleted first: if writing fails, the app gets<p>none, never an old one.</p></li><li>The app asks the session <code>{&quot;op&quot;:&quot;listening&quot;}</code>. The session opens that one file and passes a read-only descriptor, as <code>file</code> does.<p>Reasons: <code>not_allowed</code>, <code>busy</code>, <code>no_history</code>.</p></li><li>Reborn deletes the copy when it starts again, so there is none while it runs.</li></ol>
+<p>The format on the wire is text, a line each, fields divided by tabs, with a version in the first line. Only the SDK reads it; the format is written down in PROGRAMS.md for programs in other languages. Readers ignore fields they don&#x27;t know at the end of a line.</p>
+<h2 id="work">Work</h2>
+<h3 id="phase-0-audit">Phase 0: audit</h3>
+<p>An entry in <code>roadmap-gap-audit.md</code>, a line in the feature baseline under Apps, and the three answers above.</p>
+<h3 id="phase-1-y2linux">Phase 1: Y2Linux</h3>
+<table><thead><tr><th>Part</th><th>Change</th></tr></thead><tbody><tr><td><code>y2p-contract/src/programs.rs</code></td><td><code>API</code> 5, <code>Permission::Listening</code>, <code>since</code> 5</td></tr><tr><td><code>session/catalog.rs</code></td><td>Refuses <code>listening</code> with <code>network</code> (<code>manifest_listening_and_network</code>)</td></tr><tr><td><code>session/storage.rs</code>, <code>server.rs</code>, <code>running.rs</code></td><td>The request, on the thread that opens files for apps</td></tr><tr><td><code>sdk/c/y2listening.c</code> (new), <code>y2program.h</code></td><td>Reading, with every number and length checked</td></tr><tr><td><code>sdk/y2app</code>, <code>y2sim.c</code>, <code>app_standard.py</code></td><td>The permission; <code>y2app sim --listening empty</code>, <code>none</code> or a file. Without it: a made-up history that is the same each time</td></tr><tr><td>Documents</td><td>APP-GUIDE, APP-RECIPES, PROGRAMS, app-isolation, APPS, FOR-YOU (&quot;apps you allow can read it&quot;)</td></tr></tbody></table>
+<p>The made-up history also gives Listening Stats real pictures in the store, which today shows only its first question.</p>
+<h3 id="phase-2-y2reborn">Phase 2: Y2Reborn</h3>
+<table><thead><tr><th>Part</th><th>Change</th></tr></thead><tbody><tr><td>Contract</td><td><code>release.py sync-contract</code></td></tr><tr><td><code>reborn-core/src/apps.rs</code></td><td>The permission, in words: &quot;see your songs and what you played&quot;</td></tr><tr><td><code>reborn-library</code></td><td><code>history/share.rs</code>: one query for songs, one for plays, written line by line</td></tr><tr><td><code>app/reborn/src/for_you/</code></td><td>A job for the copy, run after the last play at the end; deleting it</td></tr><tr><td><code>tools/apps/app_source.py</code>, <code>site/apps/apps.js</code></td><td>The words, and the refusal together with <code>network</code></td></tr><tr><td><code>docs/APP-STORE.md</code></td><td>What to look at in such an app</td></tr></tbody></table>
+<p>The copy is in memory and never on a partition, so neither an image nor an error report can hold it.</p>
+<h3 id="phase-3-listening-stats">Phase 3: Listening Stats</h3>
+<p>The maker moves to the new call. The time zone page, the reading of genres and lengths, and the matching of plays to files go away.</p>
+<h2 id="tests">Tests</h2>
+<ul><li>Contract: <code>listening</code> with <code>api</code> 4, and together with <code>network</code>, is refused. Without the permission the answer is <code>not_allowed</code>.</li><li>The copy: skipped plays, a play without a clock, a deleted song, a song never played, tabs and line breaks in tags, an empty history.</li><li>Private things stay private: a history with a wishlist, a heart and a playlist name, and none of them in the copy.</li><li>SDK: cut off, empty and damaged files, with the compiler&#x27;s memory checks.</li><li>Writing fails or takes too long: no old copy is handed out, and Reborn still ends in time.</li></ul>
+<h2 id="to-measure-on-a-player-before-publishing">To measure on a player before publishing</h2>
+<ul><li>How long the copy takes and how large it is with 1,000, 20,000 and 300,000 plays (the most Reborn keeps), and 20,000 songs. Reborn has<p>to end within the session&#x27;s limit. If the largest case is too slow, the copy is limited to the newest plays and says so.</p></li><li>Opening an app while music plays: that song is in the copy.</li><li>Leaving the app: the copy is gone, For You works as before.</li><li>An older player refuses the app and says it needs a newer version.</li></ul>
+<h2 id="not-part-of-this">Not part of this</h2>
+<p>Writing to the history, a live view while music plays, reading hearts or playlists, and Y2Wrapped. Y2Wrapped stays a page of Reborn for later, because music stops while an app is open.</p></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+
