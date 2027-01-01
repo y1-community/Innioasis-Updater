@@ -241,6 +241,17 @@ window.INNIOASIS_FIRMWARE_CATALOG = [
         "description": "A Y2 custom Software."
     },
     {
+        "slug": "sonora-pocket-y2",
+        "name": "Sonora Pocket",
+        "model": "Y2",
+        "repo": "Bretteroo/SonoraPocket",
+        "portable_zips": "y1-community/sonorapocket-mirror",
+        "packageName": "sonora-pocket-y2-[0-9]*.zip",
+        "icon": "https://sonoracontroller.com/pocket/img/pocket-icon.png",
+        "post_install": "https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md#3-enable-wi-fi",
+        "description": "A controller for Sonos devices. It runs on the player itself through your home's Wi-Fi."
+    },
+    {
         "slug": "koensayr-y1",
         "name": "Koensayr",
         "model": "Y1",

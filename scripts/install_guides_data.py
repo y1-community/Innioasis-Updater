@@ -198,6 +198,18 @@ FAMILIES = {
         "post": "Let the library scan finish before judging the first start.",
         "restore": "Restore Original Software for Y2 if you want the stock interface back.",
     },
+    "sonora-pocket": {
+        "key": "sonora-pocket",
+        "name": "Sonora Pocket",
+        "h1_name": "Sonora Pocket",
+        "action": "install",
+        "aliases": ["SonoraPocket", "Sonora for Y2", "Sonora Y2"],
+        "summary": "A controller for Sonos devices that runs on the Innioasis Y2 itself.",
+        "why": "Sonora Pocket turns the Y2 into a dedicated remote for the Sonos speakers in your home, S1 and S2 alike. Choose rooms, browse your music services, and change the volume with the click wheel. It works over your home's Wi-Fi and needs no server.",
+        "preinstall": "Sonora Pocket is for the Y2 only. Installing erases everything on the player, music included, so copy anything you want to keep to your computer first.",
+        "post": "To turn on Wi-Fi, plug the player in again and copy <code>system.img</code> from the stock Y2 package into its <strong>Firmware</strong> folder. The <a href=\"https://github.com/Bretteroo/SonoraPocket/blob/main/devices/y2/INSTALL.md#3-enable-wi-fi\">Sonora Pocket installation guide</a> has the exact steps.",
+        "restore": "Restore Original Software for Y2 if you want the stock player back.",
+    },
     "koensayr": {
         "key": "koensayr",
         "name": "Koensayr",
