@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+    analytics_storage: 'granted',
+    functionality_storage: 'granted',
+    security_storage: 'granted',
+    wait_for_update: 500
+  });
+  dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TNDGC37L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8">
+  <meta name="author" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="creator" content="Ryan Specter &amp; Innioasis Community">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Y2Linux 1.0 Beta 10.6: the screen in apps - Innioasis Updater</title>
+  <meta name="description" content="Y2Linux 1.0 Beta 10.6: the screen in apps Release 1.0.0-beta.10.6 , Y2Reborn 1.0.0-beta.10.6 , kernel 6.18.71-y2linux-1.0.0-beta.10.6 , update sequence 28900, root 2026.0">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-10.6.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Innioasis Updater">
+  <meta property="og:title" content="Y2Linux 1.0 Beta 10.6: the screen in apps - Innioasis Updater">
+  <meta property="og:description" content="Y2Linux 1.0 Beta 10.6: the screen in apps Release 1.0.0-beta.10.6 , Y2Reborn 1.0.0-beta.10.6 , kernel 6.18.71-y2linux-1.0.0-beta.10.6 , update sequence 28900, root 2026.0">
+  <meta property="og:url" content="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-10.6.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Y2Linux 1.0 Beta 10.6: the screen in apps - Innioasis Updater">
+  <meta name="twitter:description" content="Y2Linux 1.0 Beta 10.6: the screen in apps Release 1.0.0-beta.10.6 , Y2Reborn 1.0.0-beta.10.6 , kernel 6.18.71-y2linux-1.0.0-beta.10.6 , update sequence 28900, root 2026.0">
+  <link rel="icon" href="../y1_illustration.png">
+  <link rel="stylesheet" href="../site-theme.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../lumen.css?v=20261124fixes2">
+  <link rel="stylesheet" href="../site-pages.css?v=20260818">
+  <link rel="stylesheet" href="../site-toolbar.css?v=20261124fixes1">
+  <link rel="stylesheet" href="../docs-viewer.css?v=20261112cites">
+  <meta name="innioasis-download-proxy" content="/download-proxy">
+  <script src="../site-init.js?v=20261124init4" defer></script>
+<link rel="alternate" hreflang="en" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-10.6.html"><link rel="alternate" hreflang="x-default" href="https://innioasis.app/post-install/schulzcode-y2linux-docs-validation-y2-linux-1.0-beta-10.6.html">
+</head>
+<body class="site-themes-app">
+<a class="lumen-skip-link" href="#main">Skip to content</a>
+<div id="nav-root"></div>
+<main id="main" class="lumen-guide lumen-doc-page"><p class="lumen-doc-back"><a href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">← Firmware Downloads</a></p><header class="lumen-doc-head"><p class="lumen-kicker">Post-install setup · Reborn (Y2Linux) · Y2</p><h1>Y2Linux 1.0 Beta 10.6: the screen in apps</h1><p class="lumen-lead">Debian-based Linux with a fast clickwheel interface for the Innioasis Y2.</p><p class="lumen-doc-source">Instructions published by the project, shown here word for word.</p><div class="lumen-doc-actions"><a class="lumen-button lumen-button--primary" href="../firmware.html?model=Y2&amp;software=reborn-y2linux-y2">Firmware Downloads →</a><a class="lumen-button" href="../guide.html?model=Y2&amp;software=reborn-y2linux-y2">Install guide</a></div></header><article class="lumen-doc-body"><h1 id="y2linux-10-beta-106-the-screen-in-apps">Y2Linux 1.0 Beta 10.6: the screen in apps</h1>
+<p>Release <code>1.0.0-beta.10.6</code>, Y2Reborn <code>1.0.0-beta.10.6</code>, kernel <code>6.18.71-y2linux-1.0.0-beta.10.6</code>, update sequence 28900, root <code>2026.08-platform-v1.404</code>. GitHub release <code>baseline-384</code> (build 384). Previous release: <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-10.5.1.md">Beta 10.5.1</a>.</p>
+<p>This report is written for people who use the player. A short technical appendix is at the end.</p>
+<h2 id="in-short">In short</h2>
+<ul><li><strong>Apps go dark when you want them to.</strong> The screen in an app turned off after one minute, whatever you had chosen. Now it follows<p>Settings → Display &amp; Battery → Screen Off After, and Battery Saver. That helps when you read a book, for example.</p></li><li><strong>Apps can keep the screen on</strong> while you watch something without pressing a button. Power still turns it off at any time. The player<p>lets go by itself when the battery is at 15 %, after three hours without a button, and when the app hangs.</p></li><li>Apps have to use the second part; no app in the store does yet.</li></ul>
+<h2 id="how-it-was-tested">How it was tested</h2>
+<ul><li>The platform gate, the platform&#x27;s, the SDK&#x27;s and Reborn&#x27;s tests and the release image tests passed.</li><li>On the developer&#x27;s player (ST7701S display panel), with a small test app: the screen went dark after the time that was set, stayed on while the app asked for it and went dark after it stopped asking. An app that hung lost the screen too, and Power darkened it at once. The same app on Beta 10.5.1 went dark after a minute and had no trouble with the new call.</li><li>Installed over the air on that player. Start, playing a song, sleep and wake, the update and a restart passed.</li><li><strong>Not tested on a player:</strong> the limit of three hours, the limit on a low battery (both only in tests on the computer), a night asleep, and players with the GC9503V display panel.</li></ul>
+<h2 id="updating">Updating</h2>
+<p>Settings → System → Software Update → <strong>Update Now</strong>. Everything stays.</p>
+<h2 id="known-issues">Known issues</h2>
+<ul><li>With Screen Off After set to Never, an app&#x27;s screen stays on until you press Power or the battery is at 15 %.</li><li>Everything listed for <a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fvalidation%2FY2-LINUX-1.0-BETA-10.5.md%23known-issues&amp;anchor=known-issues">Beta 10.5</a> still applies.</li></ul>
+<h2 id="technical-appendix">Technical appendix</h2>
+<ul><li>Y2Reborn #437. <code>y2_keep_lit</code> in the SDK, <code>keep_lit</code> on the session socket (<a href="https://innioasis.app/post_install.html?url=https%3A%2F%2Fgithub.com%2Fschulzcode%2Fy2linux%2Fblob%2FHEAD%2Fdocs%2Fdeveloper%2FPROGRAMS.md">programs</a>). No new permission and<p>no new interface number: older players take no notice of it.</p></li><li>Reborn leaves the time in <code>/run/y2/screen-timeout</code>; without that file it is 60 seconds.</li><li>No change to the kernel, memory or partitions.</li><li>Images built from Linux <code>51e7416f</code>, Reborn <code>a030e678</code>.</li></ul></article><p class="lumen-doc-footer-note">These are Reborn (Y2Linux)'s own instructions, shown here word for word.</p><p class="lumen-doc-sources">Published by <a href="https://innioasis.app/firmware.html?model=Y2&amp;software=reborn-y2linux-y2">schulzcode's <em>Reborn</em></a> project <a class="lumen-cite" href="https://innioasis.app/firmware_info.html?repo=schulzcode%2Fy2linux&amp;software=reborn-y2linux-y2" title="Firmware Archive page">[1]</a></p></main><div id="footer-root"></div><div id="support-toolbar-slot"></div>
+<script src="../firmware-catalog.js?v=20261106mirror" defer></script>
+<script src="../docs-viewer.js?v=20261104cite" defer></script>
+<script src="../portable-zip-links.js?v=20261124arm64v1" defer></script>
+<script src="../nav.js?v=20261124fixes1" defer></script>
+<script src="../site-locale.js?v=20261124arm64v1" defer></script>
+<script src="../site-i18n.js?v=20260830" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var D = window.InnioasisDocs;
+  if (D && D.applyPostInstall2Links) D.applyPostInstall2Links(document);
+});
+</script>
+</body></html>
+
